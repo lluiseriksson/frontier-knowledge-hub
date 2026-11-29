@@ -1,0 +1,290 @@
+{
+  "schema_version": "EQUIANGULAR-FIXED-ANGLE-CERT-1.0",
+  "author": "Lluis Eriksson",
+  "affiliation": "Independent Researcher, Östersund, Sweden",
+  "certificates": [
+    {
+      "name": "CERT-1-EXPLICIT-SEIDEL-AND-EXACT-Q-GRAM-CONSTRUCTIONS",
+      "seeds_verified": [
+        {
+          "k": 2,
+          "M": 3,
+          "a": 2,
+          "b": 2,
+          "seidel_minpoly_exact_Z": true,
+          "sample_q": 11,
+          "t": 6,
+          "r": 0,
+          "d_minus": 16,
+          "d_plus": 19,
+          "lines_at_d_plus": 21,
+          "gram_q_ldlt_psd_and_rank_exact": true
+        },
+        {
+          "k": 3,
+          "M": 4,
+          "a": 3,
+          "b": 2,
+          "seidel_minpoly_exact_Z": true,
+          "sample_q": 35,
+          "t": 18,
+          "r": 0,
+          "d_minus": 69,
+          "d_plus": 73,
+          "lines_at_d_plus": 76,
+          "gram_q_ldlt_psd_and_rank_exact": true
+        },
+        {
+          "k": 5,
+          "M": 10,
+          "a": 3,
+          "b": 4,
+          "seidel_minpoly_exact_Z": true,
+          "sample_q": 15,
+          "t": 4,
+          "r": 0,
+          "d_minus": 35,
+          "d_plus": 35,
+          "lines_at_d_plus": 40,
+          "gram_q_ldlt_psd_and_rank_exact": true
+        },
+        {
+          "k": 6,
+          "M": 16,
+          "a": 3,
+          "b": 6,
+          "seidel_minpoly_exact_Z": true,
+          "sample_q": 11,
+          "t": 2,
+          "r": 0,
+          "d_minus": 26,
+          "d_plus": 26,
+          "lines_at_d_plus": 32,
+          "gram_q_ldlt_psd_and_rank_exact": true
+        },
+        {
+          "k": 7,
+          "M": 28,
+          "a": 3,
+          "b": 10,
+          "seidel_minpoly_exact_Z": true,
+          "sample_q": 19,
+          "t": 2,
+          "r": 0,
+          "d_minus": 49,
+          "d_plus": 51,
+          "lines_at_d_plus": 58,
+          "gram_q_ldlt_psd_and_rank_exact": true
+        }
+      ],
+      "pass": true,
+      "sha256": "92fb39e839e2c4b97cb868ec1fbb0d00494d968b97a87f886becbe722c1015c8"
+    },
+    {
+      "name": "CERT-2-SEVEN-SEED-EXACT-SHARP-THRESHOLDS",
+      "seeds": [
+        {
+          "k": 2,
+          "M": 3,
+          "a": 2,
+          "b": 2,
+          "first_hit": {
+            "q": 3,
+            "t": 2,
+            "r": 0,
+            "d_minus": 4,
+            "d_plus": 4
+          },
+          "exact_sharp_q0": 11,
+          "verified_every_odd_q_up_to": 49,
+          "dly_2026_q0": null,
+          "improvement_over_dly": "NEW_FAMILY"
+        },
+        {
+          "k": 3,
+          "M": 4,
+          "a": 3,
+          "b": 2,
+          "first_hit": {
+            "q": 7,
+            "t": 4,
+            "r": 0,
+            "d_minus": 13,
+            "d_plus": 13
+          },
+          "exact_sharp_q0": 35,
+          "verified_every_odd_q_up_to": 99,
+          "dly_2026_q0": null,
+          "improvement_over_dly": "NEW_FAMILY"
+        },
+        {
+          "k": 5,
+          "M": 10,
+          "a": 3,
+          "b": 4,
+          "first_hit": {
+            "q": 15,
+            "t": 4,
+            "r": 0,
+            "d_minus": 35,
+            "d_plus": 35
+          },
+          "exact_sharp_q0": 155,
+          "verified_every_odd_q_up_to": 319,
+          "dly_2026_q0": null,
+          "improvement_over_dly": "NEW_FAMILY"
+        },
+        {
+          "k": 6,
+          "M": 16,
+          "a": 3,
+          "b": 6,
+          "first_hit": {
+            "q": 11,
+            "t": 2,
+            "r": 0,
+            "d_minus": 26,
+            "d_plus": 26
+          },
+          "exact_sharp_q0": 207,
+          "verified_every_odd_q_up_to": 419,
+          "dly_2026_q0": null,
+          "improvement_over_dly": "NEW_FAMILY"
+        },
+        {
+          "k": 7,
+          "M": 28,
+          "a": 3,
+          "b": 10,
+          "first_hit": {
+            "q": 19,
+            "t": 2,
+            "r": 0,
+            "d_minus": 49,
+            "d_plus": 51
+          },
+          "exact_sharp_q0": 263,
+          "verified_every_odd_q_up_to": 419,
+          "dly_2026_q0": 319,
+          "improvement_over_dly": 56
+        },
+        {
+          "k": 22,
+          "M": 176,
+          "a": 5,
+          "b": 36,
+          "first_hit": {
+            "q": 71,
+            "t": 2,
+            "r": 0,
+            "d_minus": 330,
+            "d_plus": 331
+          },
+          "exact_sharp_q0": 8643,
+          "verified_every_odd_q_up_to": 10019,
+          "dly_2026_q0": null,
+          "improvement_over_dly": "NEW_FAMILY"
+        },
+        {
+          "k": 23,
+          "M": 276,
+          "a": 5,
+          "b": 56,
+          "first_hit": {
+            "q": 109,
+            "t": 2,
+            "r": 1,
+            "d_minus": 529,
+            "d_plus": 529
+          },
+          "exact_sharp_q0": 5267,
+          "verified_every_odd_q_up_to": 6019,
+          "dly_2026_q0": 5599,
+          "improvement_over_dly": 332
+        }
+      ],
+      "pass": true,
+      "sha256": "aa4cd2f363961d128b374789f1a7831514e986e570f28509853cd01731605075"
+    },
+    {
+      "name": "CERT-3-COMPLETE-POSITIVE-SLOPE-ETF-CLASSIFICATION",
+      "a_range": [
+        2,
+        60
+      ],
+      "gerzon_pairs_checked_a_ge_5": 112,
+      "impossibility_pairs_checked_a_ge_5": 71792,
+      "small_a_positive_tuples": [
+        {
+          "a": 2,
+          "k": 2,
+          "integral_etf": true,
+          "M": 3,
+          "neumann_ok": true
+        },
+        {
+          "a": 3,
+          "k": 3,
+          "integral_etf": true,
+          "M": 4,
+          "neumann_ok": true
+        },
+        {
+          "a": 3,
+          "k": 4,
+          "integral_etf": false,
+          "M": null,
+          "neumann_ok": false
+        },
+        {
+          "a": 3,
+          "k": 5,
+          "integral_etf": true,
+          "M": 10,
+          "neumann_ok": true
+        },
+        {
+          "a": 3,
+          "k": 6,
+          "integral_etf": true,
+          "M": 16,
+          "neumann_ok": true
+        },
+        {
+          "a": 3,
+          "k": 7,
+          "integral_etf": true,
+          "M": 28,
+          "neumann_ok": true
+        },
+        {
+          "a": 4,
+          "k": 12,
+          "integral_etf": true,
+          "M": 45,
+          "neumann_ok": false
+        },
+        {
+          "a": 4,
+          "k": 13,
+          "integral_etf": true,
+          "M": 65,
+          "neumann_ok": false
+        },
+        {
+          "a": 4,
+          "k": 14,
+          "integral_etf": true,
+          "M": 105,
+          "neumann_ok": false
+        }
+      ],
+      "exact_rational_L6": "14/5",
+      "exact_rational_L22": "69/14",
+      "pass": true,
+      "sha256": "adf2d8b37ca4ea71e91d6eefae0cd5e9123836a6bd075951b4ecf1ade589201f"
+    }
+  ],
+  "overall_pass": true,
+  "bundle_sha256": "30b3f68629e7ec0fb277667add531c9a288a93294ce6cba3b3facfe2afbdd5b7"
+}

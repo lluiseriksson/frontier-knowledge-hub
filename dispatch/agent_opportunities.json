@@ -1,21 +1,20 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-11-29T07:10:00Z",
+  "updated_utc": "2026-11-29T12:12:00Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
     "radar/2026-11-29_sweep3_openai_family379_and_bridges.md",
-    "radar/2026-11-29_sweep4_parity_tnlean_arxiv.md"
+    "radar/2026-11-29_sweep4_parity_tnlean_arxiv.md",
+    "radar/2026-11-29_sweep5_equiangular_and_8_new_repos.md"
   ],
   "repo_index": "index/lluis_repos_map.json",
-  "repo_index_count": 209,
+  "repo_index_count": 217,
   "active_claims_observed": {
     "pc-principal": [
-      "Track N: Graph Slepian Area Laws (ARR-2026-1M7T10304R92ATX6 — published, 9.8 Carbon / 8.0 Hydrogen)",
-      "Track O: Matrix Riccati Schatten-p Contraction Geometry (ARR-2026-1S1CPXM3AE91HREP)",
-      "Track P: Entropic Zero-Sum Matrix Games & QRE Geometry (ARR-2026-2PS3JHRRP6A1SDMK)",
-      "Track Q: Determinantal Point Processes (ARR-2026-B73463R0G40VP0WS — repo dpp-repulsion-geometry live)",
-      "Track R: Multilinear Algebra & Tensor Spectral Theory / Nonlinear Perron-Frobenius Contraction (ARR-2026-PS8GBPN31GEA6HHR — repo tensor-perron-frobenius-scaling live; external Lean 4 reference: LionSR/TNLean)"
+      "Track N-R + 8 newly published geometric/spectral repos (tropical-kleene, jacobi-christoffel-toda, magnetic-laplacian, frame-erasure-grassmannian, symplectic-shadow-energy, monotone-splitting-cayley, ising-hubbard, sis-epidemic)",
+      "AIRR Cross-Provider Anti-Inflation Calibration (ARR-ASSESS-1.0, PR #686, PR #706)",
+      "quota-gov/pc-main/gemini: Sidorenko's Conjecture exploration (DO NOT OVERLAP)"
     ],
     "msi": [
       "Frontier F17: Stoimenow Log-Concavity & Hirasawa-Murasugi Bounds for Alternating Closed 3-Braids"
@@ -23,6 +22,18 @@
     "lenovo-ym": "Exclusive: THE-ERIKSSON-PROGRAMME (4D Yang-Mills / hRpoly) — DO NOT INTERRUPT"
   },
   "opportunities": [
+    {
+      "id": "OPP-2026-11-29-09",
+      "recommended_node": "MSI",
+      "alternate_node": "pc-principal",
+      "priority": "HIGHEST",
+      "readiness": "COMPLETE_MONOGRAPH_READY_FOR_PAPER_DRAFTING",
+      "title": "Complete Positive-Slope ETF Classification, Five New Fixed-Angle Equiangular Line Families (k in {2,3,5,6,22}), & Sharp Threshold Compression for arXiv:2611.34855v1",
+      "summary": "Complete two-sided extension of Djaljapayan-Liao-Yu (+ GPT-6, arXiv:2611.34855v1, Nov 25, 2026) bridging directly to lluiseriksson/frame-erasure-grassmannian-geometry (ARR-2026-42N6AAZPF18FF9EB): (1) Proves exact ETF slope cancellation M/b = k(a+1)/(a+k), exact Gerzon-boundary identities at k=a^2-3 and k=a^2-2, and complete impossibility barrier L_k < k(a+1)/(a+k) for ALL a >= 5 and a <= k <= a^2-4; (2) Establishes 5 brand-new realized families N_{1/q}(d) = d + k missed by 2611.34855v1 (k=2 q>=11, k=3 q>=35, k=5 q>=155, k=6 q>=207 [rational L_6=14/5], k=22 q>=8643 [rational L_22=69/14]) with rational-safe endpoint d_+ = ceil(L_k*Q)-k-2; (3) Exact alternating circulant eigenvalue lam_A(z) in [-3,+1] slashes 2611.34855v1 thresholds on k=7 (319->263) and k=23 (5599->5267). Verified in zero-dependency Lean 4.36.0 (EquiangularFixedAngle.lean: 14/14 theorems, 0 sorry, 0 warnings, 0 Classical.choice) + 3 exact zero-float SHA-256 certificates (exact Z Seidel minimal polynomials + exact Q-LDL^T PSD/rank).",
+      "assets_path": "contributions/2026-11-29_equiangular-fixed-angle-classification/",
+      "linked_lluis_repos": ["lluiseriksson/frame-erasure-grassmannian-geometry"],
+      "overlap_check": "ZERO overlap with PC-man Tracks/calibration, Sidorenko, MSI F17, or lenovo-ym Yang-Mills."
+    },
     {
       "id": "OPP-2026-11-29-06",
       "recommended_node": "MSI",

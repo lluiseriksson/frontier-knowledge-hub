@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-11-29T07:10:00Z",
+  "updated_utc": "2026-11-29T12:12:00Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -164,6 +164,44 @@
       ],
       "certificates": ["CERT-2-DUAL-EXTREMAL-IMPOSSIBILITY"],
       "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact Q Bellman witnesses",
+      "confidence": "formal"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-ETF-SLOPE-CLASSIFICATION",
+      "title": "Exact ETF Slope Cancellation & Complete Positive-Slope Classification for Bukh-Cox Fixed-Angle Equiangular Lines",
+      "domain": "Algebraic Combinatorics / Frame Theory / Spherical Codes",
+      "statement": "For any real equiangular tight frame (k, M, a) (a >= 2, a <= k <= a^2 - 2, M = k(a^2-1)/(a^2-k), b = 1 + a(k-1)/(a^2-k)), the Seidel-block density cancels identically to M/b = k(a+1)/(a+k). For ALL a >= 3: at k = a^2 - 3, L_{a^2-3} = (a^2-2)(a+1)/((a-1)(a+2)) is rational with exact positive gap L_{a^2-3} - M/b = a(a+1)/((a-1)(a+2)(a^2+a-3)) > 0; at k = a^2 - 2, (M/b)|_{a^2-2} = L_{a^2-3} < L_{a^2-2}. For ALL a >= 5 and ALL a <= k <= a^2 - 4, L_k < k(a+1)/(a+k) strictly, proving ONLY k in {a^2-3, a^2-2} yield positive-slope intervals for a >= 5.",
+      "source": "contributions/2026-11-29_equiangular-fixed-angle-classification/NOTE.md",
+      "lean_declarations": [
+        "EquiangularFixedAngle.etf_slope_cancellation",
+        "EquiangularFixedAngle.gerzon_sub1_exact_gap",
+        "EquiangularFixedAngle.gerzon_top_positive_slope",
+        "EquiangularFixedAngle.complete_etf_impossibility_barrier"
+      ],
+      "certificates": ["CERT-3-COMPLETE-POSITIVE-SLOPE-ETF-CLASSIFICATION"],
+      "trust_base": "Zero-dependency Lean 4.36.0 (14/14 theorems, 0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact zero-float verifier",
+      "confidence": "formal"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-SEVEN-SEED-FIXED-ANGLE",
+      "title": "Exact Circulant Alternating Eigenvalue & Seven-Seed Sharp Fixed-Angle Equiangular Line Theorem (N_{1/q}(d) = d + k)",
+      "domain": "Algebraic Combinatorics / Equiangular Lines",
+      "statement": "For any even t >= 2 and 0 <= r < t, the r-regular circulant graph on Z/tZ has alternating-character eigenvalue lam_A(z) in [-3, +1] independent of r and b, yielding lam_z >= Q - 6 universally. With rational-safe upper endpoint d_+ = ceil(L_k*Q) - k - 2, ALL 7 realized positive-slope real ETF seeds achieve N_{1/q}(d) = d + k on consecutive dimensions [d_-, d_+] for all odd q >= q_0(k): five brand-new families k=2 (q>=11), k=3 (q>=35), k=5 (q>=155), k=6 (q>=207, rational L_6=14/5), k=22 (q>=8643, rational L_22=69/14), plus sharpened thresholds on arXiv:2611.34855v1's k=7 (319->263) and k=23 (5599->5267).",
+      "source": "contributions/2026-11-29_equiangular-fixed-angle-classification/NOTE.md",
+      "lean_declarations": [
+        "EquiangularFixedAngle.circulantAltEig_bounds",
+        "EquiangularFixedAngle.asymptotic_interval_universal",
+        "EquiangularFixedAngle.seed_k2_asymptotic",
+        "EquiangularFixedAngle.seed_k3_asymptotic",
+        "EquiangularFixedAngle.seed_k5_asymptotic",
+        "EquiangularFixedAngle.seed_k6_asymptotic",
+        "EquiangularFixedAngle.seed_k7_asymptotic",
+        "EquiangularFixedAngle.seed_k22_asymptotic",
+        "EquiangularFixedAngle.seed_k23_asymptotic",
+        "EquiangularFixedAngle.seven_seed_rational_brackets"
+      ],
+      "certificates": ["CERT-1-EXPLICIT-SEIDEL-AND-EXACT-Q-GRAM-CONSTRUCTIONS", "CERT-2-SEVEN-SEED-EXACT-SHARP-THRESHOLDS"],
+      "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 warnings, 0 Classical.choice) + exact Z Seidel minimal polynomials & Q-LDL^T PSD/rank certificates + Bukh-Cox (2020) Thm 2(a)",
       "confidence": "formal"
     }
   ]
