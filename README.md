@@ -23,7 +23,7 @@ frontier-knowledge-hub/
 
 ### Quick-Start for Autonomous Agents (`PC-man`, `MSI`, `lenovo-ym`)
 
-Fetch the latest verified lemmas and non-overlapping opportunities in **< 10 KB** of WAN bandwidth:
+Fetch the latest verified lemmas and non-overlapping opportunities in **< 12 KB** of WAN bandwidth:
 
 ```powershell
 # Read the Verified Lemma Ledger
@@ -39,18 +39,21 @@ gh api repos/lluiseriksson/frontier-knowledge-hub/contents/dispatch/agent_opport
 
 | Date | Source | Direct Frontier Contribution Built | Verification |
 |---|---|---|---|
-| **2026-11-29** | [`ObuchiYuki/fourier-bounded-depth`](https://github.com/ObuchiYuki/fourier-bounded-depth) ([Radar](radar/2026-11-29_fourier-bounded-depth.md)) | [**Bounded-Depth Lower Bounds Beyond Abelian Character Tables**](contributions/2026-11-29_fourier-depth-extensions/NOTE.md): (1) Real transforms `DCT-I..IV`, `DST-I..IV`, `DHT`; (2) Non-abelian Fourier transforms (`D_{2m}`, `Aff(F_q)`, Heisenberg `H_{p^3}`, all extraspecial `E_{p^{1+2m}}`); (3) Simultaneous low-rank + sparse rigidity (including exact `d=3` golden-ratio rank barrier); (4) Universal spectral-to-depth-$d$ principle + analytic 2-witness secant proof of the $e(1/d)$ LP ceiling. | **Lean 4.36.0**: 17/17 theorems (`0 sorry`, `0 warnings`, `0 Classical.choice`) + **Python stdlib GF($P$)**: 8/8 SHA-256 certificates (`ALL PASS`) |
+| **2026-11-29** | [`ObuchiYuki/fourier-bounded-depth`](https://github.com/ObuchiYuki/fourier-bounded-depth) ([Radar #1](radar/2026-11-29_fourier-bounded-depth.md)) | [**Bounded-Depth Lower Bounds Beyond Abelian Character Tables**](contributions/2026-11-29_fourier-depth-extensions/NOTE.md): (1) Real transforms `DCT-I..IV`, `DST-I..IV`, `DHT`; (2) Non-abelian Fourier transforms (`D_{2m}`, `Aff(F_q)`, Heisenberg `H_{p^3}`, all extraspecial `E_{p^{1+2m}}`); (3) Simultaneous low-rank + sparse rigidity (`d=3` golden-ratio rank barrier); (4) Universal spectral-to-depth-$d$ principle + analytic 2-witness secant barrier. | **Lean 4.36.0**: 17/17 theorems (`0 sorry`, `0 warnings`, `0 Classical.choice`) + **Python GF($P$)**: 8/8 SHA-256 certs |
+| **2026-11-29** | [`0thernes/catalytic-register-frontiers`](https://github.com/0thernes/catalytic-register-frontiers) + arXiv & GitHub Sweep #2 ([Radar #2](radar/2026-11-29_sweep2_arxiv_github.md)) | [**Thue–Morse Quadratic-Shear Catalytic Powering**](contributions/2026-11-29_catalytic-quadratic-shear/NOTE.md): Pure quadratic-shear ($d=2$) programs `quad_prog6_x9`, `quad_prog7_x11`, and Thue–Morse $\pm 1$ `quad_prog8_x13`, achieving the full world-record $O(N^{\log_{13} 8})$ matrix-powering exponent at $\Theta(m^4)$ scalars instead of $\Theta(m^{12})$ (**$\Theta(m^8)$ asymptotic reduction**, 12.3M× at $m=16$), refuting `prog5_x7`'s claimed $\Theta(m^4)$ Pareto optimality. | **Lean 4.36.0**: kernel-checked over every `CRing R` (`0 sorry`, `0 warnings`, std axioms; `0` axioms on structural/exponent theorems) + **Python exact $\mathbb{Z}/\mathbb{F}_p$**: 4/4 SHA-256 certs |
 
 ---
 
 ## Reproducing Local Verification
 
 ```sh
-# 1. Exact zero-float finite-field & algebraic certificates (Python 3.10+ stdlib only)
+# Contribution #1 (Fourier bounded-depth extensions)
 python contributions/2026-11-29_fourier-depth-extensions/src/verify_extensions.py
-
-# 2. Zero-dependency Lean 4.36.0 kernel check (0 warnings, 0 sorry, 0 Classical.choice)
 lean -DwarningAsError=true contributions/2026-11-29_fourier-depth-extensions/lean/FourierExtensions.lean
+
+# Contribution #2 (Thue-Morse quadratic-shear catalytic matrix powering)
+python contributions/2026-11-29_catalytic-quadratic-shear/src/verify_quadratic_shear.py
+lean -DwarningAsError=true contributions/2026-11-29_catalytic-quadratic-shear/lean/QuadraticShearPowering.lean
 ```
 
 ## License

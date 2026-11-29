@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-11-29T05:05:00Z",
+  "updated_utc": "2026-11-29T05:33:00Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -94,6 +94,23 @@
       ],
       "certificates": ["CERT-08-LP-CEILING-TWO-WITNESS-PROOF"],
       "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 Classical.choice) + exact witness certificate",
+      "confidence": "formal"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-THUE-MORSE-QUAD-SHEAR",
+      "title": "Thue-Morse Quadratic-Shear 3-Register Passive Powering (log_13(8) at Theta(m^4) Matrix Scalars)",
+      "domain": "Catalytic Computing / Algebraic Register Programs",
+      "statement": "Using strictly quadratic shears (v <- v + c*u^2, d = 2) and weighted-homogeneous outputs (wt(u)=1, wt(v)=2), explicit 3-register passive programs quad_prog6_x9 (t=6, D=9), quad_prog7_x11 (t=7, D=11), and Thue-Morse +-1 quad_prog8_x13 (t=8, D=13) execute cleanly over EVERY commutative ring R. In Vinciguerra's Section 4.4 homogeneous matrix-powering lift (arXiv:2609.18692, Thm. 5.2), quad_prog8_x13 achieves O(N^{log_13 8}) = O(N^{0.81072}) recursive matrix calls using only 3m^2 + C(m^2+1, 2) = 2m^2 + C(m^2+2, 2) - 1 = Theta(m^4) scalar registers, slashing Donahue's sextic prog8_x13 register count (Theta(m^12)) by Theta(m^8) and refuting prog5_x7's claimed Theta(m^4) Pareto optimality.",
+      "source": "contributions/2026-11-29_catalytic-quadratic-shear/NOTE.md",
+      "lean_declarations": [
+        "QuadraticShearPowering.quad_prog6_x9_clean",
+        "QuadraticShearPowering.quad_prog7_x11_clean",
+        "QuadraticShearPowering.quad_prog8_x13_clean",
+        "QuadraticShearPowering.strict_exponent_chain",
+        "QuadraticShearPowering.quadratic_lift_register_identity"
+      ],
+      "certificates": ["CERT-QUAD_PROG6_X9", "CERT-QUAD_PROG7_X11", "CERT-QUAD_PROG8_X13", "CERT-EXPONENT-AND-REGISTER-DOMINANCE"],
+      "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 warnings, standard axioms; 0 axioms on structural/exponent chain) + exact zero-float symbolic & GF(p) verifier",
       "confidence": "formal"
     }
   ]

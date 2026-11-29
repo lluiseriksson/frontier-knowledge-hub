@@ -1,0 +1,120 @@
+{
+  "all_passed": true,
+  "certificates": [
+    {
+      "id": "CERT-QUAD_PROG6_X9",
+      "passed": true,
+      "details": {
+        "program": "quad_prog6_x9",
+        "accesses": 6,
+        "degree": 9,
+        "shear_degree": 2,
+        "all_shears_quadratic": true,
+        "weighted_homogeneous_deg_D": true,
+        "max_v_degree_in_addOut": 4,
+        "nonzero_addOut_terms": 30,
+        "scaling_integer_D_t": "628293510000",
+        "scaling_digits": 12,
+        "symbolic_Z_clean": true,
+        "gfp_monic_tested_primes": [
+          101,
+          1009,
+          65537,
+          1000003
+        ],
+        "gfp_all_pass": true
+      },
+      "sha256": "91eb31bce039e0c0f766fab20fff3980784c56a9f5bb4e6f4732cc7a12470557"
+    },
+    {
+      "id": "CERT-QUAD_PROG7_X11",
+      "passed": true,
+      "details": {
+        "program": "quad_prog7_x11",
+        "accesses": 7,
+        "degree": 11,
+        "shear_degree": 2,
+        "all_shears_quadratic": true,
+        "weighted_homogeneous_deg_D": true,
+        "max_v_degree_in_addOut": 5,
+        "nonzero_addOut_terms": 42,
+        "scaling_integer_D_t": "68107253326913729312080063731083520",
+        "scaling_digits": 35,
+        "symbolic_Z_clean": true,
+        "gfp_monic_tested_primes": [
+          101,
+          1009,
+          65537,
+          1000003
+        ],
+        "gfp_all_pass": true
+      },
+      "sha256": "4d579b888b3ab3fdd4babaa6a3077a50533259ae342f63cba8683c437e80cc83"
+    },
+    {
+      "id": "CERT-QUAD_PROG8_X13",
+      "passed": true,
+      "details": {
+        "program": "quad_prog8_x13",
+        "accesses": 8,
+        "degree": 13,
+        "shear_degree": 2,
+        "all_shears_quadratic": true,
+        "weighted_homogeneous_deg_D": true,
+        "max_v_degree_in_addOut": 6,
+        "nonzero_addOut_terms": 56,
+        "scaling_integer_D_t": "9591082661793476441622432240000000",
+        "scaling_digits": 34,
+        "symbolic_Z_clean": true,
+        "gfp_monic_tested_primes": [
+          101,
+          1009,
+          65537,
+          1000003
+        ],
+        "gfp_all_pass": true
+      },
+      "sha256": "64699c745b60a0f376dd4bde5d9d913fe2076c2d9aeb8564865f6f8c1fc035c3"
+    },
+    {
+      "id": "CERT-EXPONENT-AND-REGISTER-DOMINANCE",
+      "passed": true,
+      "details": {
+        "strict_exponent_chain_exact_nat": true,
+        "matrix_powering_register_savings": [
+          {
+            "m": 2,
+            "quad_d2_scalars": 22,
+            "donahue_d6_scalars": 96,
+            "reduction_factor_floor": 4
+          },
+          {
+            "m": 3,
+            "quad_d2_scalars": 72,
+            "donahue_d6_scalars": 3030,
+            "reduction_factor_floor": 42
+          },
+          {
+            "m": 4,
+            "quad_d2_scalars": 184,
+            "donahue_d6_scalars": 54312,
+            "reduction_factor_floor": 295
+          },
+          {
+            "m": 8,
+            "quad_d2_scalars": 2272,
+            "donahue_d6_scalars": 119877664,
+            "reduction_factor_floor": 52763
+          },
+          {
+            "m": 16,
+            "quad_d2_scalars": 33664,
+            "donahue_d6_scalars": 414356273280,
+            "reduction_factor_floor": 12308587
+          }
+        ]
+      },
+      "sha256": "ba963b1ee9a935c332d408c664adf2b2e67ae6b99d96f663af6def8543fa89f2"
+    }
+  ]
+}
