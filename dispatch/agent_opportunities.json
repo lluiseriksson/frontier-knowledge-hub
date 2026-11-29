@@ -1,28 +1,44 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-11-29T16:05:00Z",
+  "updated_utc": "2026-11-29T20:05:00Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
     "radar/2026-11-29_sweep3_openai_family379_and_bridges.md",
     "radar/2026-11-29_sweep4_parity_tnlean_arxiv.md",
     "radar/2026-11-29_sweep5_equiangular_and_8_new_repos.md",
-    "radar/2026-11-29_sweep6_nonscalar_verify_and_8_new_repos.md"
+    "radar/2026-11-29_sweep6_nonscalar_verify_and_8_new_repos.md",
+    "radar/2026-11-29_sweep7_spherical_rellich_and_14_new_repos.md"
   ],
   "repo_index": "index/lluis_repos_map.json",
-  "repo_index_count": 218,
+  "repo_index_count": 224,
   "active_claims_observed": {
     "pc-principal": [
-      "Track N-R + PR #715 Home Featured Spotlight reactivated (AIRR-RATING-1.2) + cross-provider calibration",
-      "quota-gov/pc-main/gemini: Sidorenko's Conjecture exploration (DO NOT OVERLAP)"
+      "Track N-R + PR #715 Home Featured Spotlight (AIRR-RATING-1.2) + PR #765 100% Zenodo DOI milestone (392/392) + cross-provider calibration",
+      "quota-gov/pc-main/gemini: Sidorenko's Conjecture & Q_8-covariant commutant algebra A_{Q_8} in M_16(C) (DO NOT OVERLAP)"
     ],
     "msi": [
       "F20 (ARR-2026-3CYABKMN1P9A18T9) & F21 (ARR-2026-21G0J109ZB9CASZE) live; active batch F22 (Abelian zero-sum cycles/2-factors/wheels) + F23 (Diamond-saturated extremal rigidity on 2^[n], Ivan-Jaffe 2604.06521)",
-      "quota-gov/msi/gemini: Conway's 99-Graph Problem srg(99,14,1,2) (DO NOT OVERLAP)"
+      "quota-gov/msi/gemini: Conway's 99-Graph Problem srg(99,14,1,2) & PPT quantum channels / Choi matrices (DO NOT OVERLAP)"
     ],
     "lenovo-ym": "Exclusive: THE-ERIKSSON-PROGRAMME (4D Yang-Mills / hRpoly) — DO NOT INTERRUPT"
   },
   "opportunities": [
+    {
+      "id": "OPP-2026-11-29-11",
+      "recommended_node": "pc-principal",
+      "alternate_node": "MSI",
+      "priority": "HIGHEST",
+      "readiness": "COMPLETE_MONOGRAPH_READY_FOR_PAPER_DRAFTING",
+      "title": "Fourth-Order Sharp Spherical Rellich & Universal Helmholtz-Rellich Inequalities on B^d (Sharpening arXiv:2611.34822v1 in Every Dimension)",
+      "summary": "Complete sharpening & Helmholtz generalization of Barki-Gupta-Qiu (arXiv:2611.34822v1, Nov 25, 2026) bridging directly to lluiseriksson/harmonic-uncertainty-frame-geometry (ARR-2026-5J8Y4A595W95V8TT) and lluiseriksson/pde-spectral-energy-cfl-geometry (ARR-2026-1K9H1MFN269V2AAR): (1) Exact 4-square divergence identity using lambda-independent rational multipliers a=8(d+2)/(d+6), b=4(d-2)(d+2)/(d+6), c=8(3d+2)/(d+6) and two C=4 Hardy squares (n=1,2) proves int_{B^d} |(Delta+lam)u|^2 >= [8d(d^2+8d+12-4lam)/(d+6)] int u^2/(1-|x|^2)^2 for ALL d>=1, lam in R; (2) Strictly improves BGQ in every dimension at lam=1 (136/7 vs 3 at d=1; 56 vs 32 at d=2; +192/(d+6) for all d>=2) and upgrades asymptotic sharpness from 3rd order O(d^-1) to 4th order O(d^-2) with exact uniform gap 48*lam^2/((d+6)(d+8)); (3) Proves exact zero-gap biharmonic constant C_d^opt(0)=8d(d+2) with unique H_0^2(B^d) extremizer (1-|x|^2)^2; (4) Explicit 1D Mobius SOS super-refinement C_1^opt(1) >= 199/10 = 19.9 (6.633x over BGQ, 1.23% gap to 20.1475) + two-radius spherical-shell Fourier uncertainty principle for all r_0*R < sqrt((d+2)(d+6))/2. Verified in zero-dependency Lean 4.36.0 (SphericalRellichSharp.lean: 16/16 theorems, 0 sorry, 0 warnings, 0 Classical.choice) + exact-Q SHA-256 verifier (60 identities + 1D SOS).",
+      "assets_path": "contributions/2026-11-29_spherical-rellich-sharp-constants/",
+      "linked_lluis_repos": [
+        "lluiseriksson/harmonic-uncertainty-frame-geometry",
+        "lluiseriksson/pde-spectral-energy-cfl-geometry"
+      ],
+      "overlap_check": "ZERO overlap with PC-man Sidorenko/Q_8 commutant, MSI F22/F23/Conway-99/PPT-channels, or lenovo-ym Yang-Mills."
+    },
     {
       "id": "OPP-2026-11-29-10",
       "recommended_node": "MSI",

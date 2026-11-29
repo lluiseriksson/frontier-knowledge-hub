@@ -1,0 +1,139 @@
+{
+  "contribution": "2026-11-29_spherical-rellich-sharp-constants",
+  "target_paper": "arXiv:2611.34822v1 (Barki-Gupta-Qiu, Nov 2026)",
+  "arithmetic": "exact_Q_fractions_zero_float",
+  "checks": {
+    "universal_helmholtz_rellich_4square": {
+      "status": "PASS",
+      "dimensions_checked": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        10,
+        20,
+        50,
+        100
+      ],
+      "lambdas_checked": [
+        "-3",
+        "-1",
+        "0",
+        "1",
+        "2",
+        "5"
+      ],
+      "total_exact_identities": 60,
+      "lambda_1_benchmarks": [
+        {
+          "d": 1,
+          "C_BGQ": "3",
+          "C_new": "136/7",
+          "R0": "424/21",
+          "R1_witness": "2337468/115973",
+          "gap_R0_minus_C_new": "16/21",
+          "surplus_over_BGQ": "115/7"
+        },
+        {
+          "d": 2,
+          "C_BGQ": "32",
+          "C_new": "56",
+          "R0": "283/5",
+          "R1_witness": "2122835/37541",
+          "gap_R0_minus_C_new": "3/5",
+          "surplus_over_BGQ": "24"
+        },
+        {
+          "d": 3,
+          "C_BGQ": "88",
+          "C_new": "328/3",
+          "R0": "1208/11",
+          "R1_witness": "4867012/44343",
+          "gap_R0_minus_C_new": "16/33",
+          "surplus_over_BGQ": "64/3"
+        },
+        {
+          "d": 4,
+          "C_BGQ": "160",
+          "C_new": "896/5",
+          "R0": "898/5",
+          "R1_witness": "29684943/165340",
+          "gap_R0_minus_C_new": "2/5",
+          "surplus_over_BGQ": "96/5"
+        },
+        {
+          "d": 5,
+          "C_BGQ": "248",
+          "C_new": "2920/11",
+          "R0": "38008/143",
+          "R1_witness": "129094284/485809",
+          "gap_R0_minus_C_new": "48/143",
+          "surplus_over_BGQ": "192/11"
+        },
+        {
+          "d": 6,
+          "C_BGQ": "352",
+          "C_new": "368",
+          "R0": "2578/7",
+          "R1_witness": "64341377/174732",
+          "gap_R0_minus_C_new": "2/7",
+          "surplus_over_BGQ": "16"
+        },
+        {
+          "d": 10,
+          "C_BGQ": "928",
+          "C_new": "940",
+          "R0": "5641/6",
+          "R1_witness": "576313719/613019",
+          "gap_R0_minus_C_new": "1/6",
+          "surplus_over_BGQ": "12"
+        },
+        {
+          "d": 20,
+          "C_BGQ": "3488",
+          "C_new": "45440/13",
+          "R0": "318086/91",
+          "R1_witness": "39515321731/11304856",
+          "gap_R0_minus_C_new": "6/91",
+          "surplus_over_BGQ": "96/13"
+        },
+        {
+          "d": 50,
+          "C_BGQ": "20768",
+          "C_new": "145400/7",
+          "R0": "4216603/203",
+          "R1_witness": "22632609908727/1089602477",
+          "gap_R0_minus_C_new": "3/203",
+          "surplus_over_BGQ": "24/7"
+        },
+        {
+          "d": 100,
+          "C_BGQ": "81568",
+          "C_new": "4323200/53",
+          "R0": "38908802/477",
+          "R1_witness": "3990332988715587/48919236212",
+          "gap_R0_minus_C_new": "2/477",
+          "surplus_over_BGQ": "96/53"
+        }
+      ]
+    },
+    "refined_1d_mobius_sos": {
+      "status": "PASS",
+      "K_lower_1d": "199/10",
+      "R1_upper_1d": "89316/4433",
+      "ratio_over_BGQ_3": "199/30",
+      "mobius_u_coeffs_low_to_high": [
+        27,
+        -66,
+        1567,
+        3980,
+        295
+      ],
+      "sos_form": "295*u^4 + 3980*u^3 + 1518*u^2 + (7*u - 5)^2 + 4*u + 2 >= 2 > 0"
+    }
+  },
+  "overall": "ALL PASS",
+  "sha256": "55aac1b03402456e46c1a7b0c163b85b36eac927a6957c482dc504e43f5c9192"
+}

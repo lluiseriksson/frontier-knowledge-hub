@@ -239,6 +239,45 @@
       "certificates": ["CERT-2-TRILINEAR-JET3-FAA-DI-BRUNO-AND-POLARIZATION"],
       "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 warnings, 0 Classical.choice) + exact Q Jet3 Faa di Bruno verifier",
       "confidence": "formal"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-HELMHOLTZ-RELLICH-4TH-ORDER",
+      "title": "Universal 4-Square Helmholtz-Rellich Inequality on B^d, Fourth-Order Asymptotic Sharpness, & Exact Biharmonic Extremizer",
+      "domain": "Functional Analysis / PDE Spectral Theory / Harmonic Uncertainty Principles",
+      "statement": "For every dimension d >= 1, every real Helmholtz parameter lam in R, and every u in C_c^infty(B^d), the lambda-independent multipliers a = 8(d+2)/(d+6), b = 4(d-2)(d+2)/(d+6), c = 8(3d+2)/(d+6) with two weighted Hardy squares (n=1,2; C=4) yield an exact 4-square divergence identity proving int_{B^d} |(Delta + lam) u|^2 dx >= [8 d (d^2 + 8 d + 12 - 4 lam) / (d + 6)] * int_{B^d} |u|^2 / (1 - |x|^2)^2 dx, sandwiched above by R_0(d, lam) = C_new(d, lam) + 48 * lam^2 / ((d + 6)(d + 8)) on u_*(x) = (1 - |x|^2)^2. At lam = 1 this strictly improves Barki-Gupta-Qiu (arXiv:2611.34822v1) in every d >= 1 (136/7 vs 3 at d=1; +192/(d+6) for all d >= 2) and upgrades asymptotic sharpness from O(d^(-1)) to fourth order O(d^(-2)); at lam = 0 the gap vanishes identically with unique H_0^2(B^d) extremizer u_* and exact constant C_d^opt(0) = 8 d (d + 2).",
+      "source": "contributions/2026-11-29_spherical-rellich-sharp-constants/NOTE.md",
+      "lean_declarations": [
+        "SphericalRellichSharp.multiplier_relations",
+        "SphericalRellichSharp.p0_exact_zero",
+        "SphericalRellichSharp.p1_exact_zero",
+        "SphericalRellichSharp.p3_exact_zero",
+        "SphericalRellichSharp.p2_exact_formula",
+        "SphericalRellichSharp.square_weights_nonneg",
+        "SphericalRellichSharp.surplus_over_bgq_identity",
+        "SphericalRellichSharp.strict_dominance_all_dims",
+        "SphericalRellichSharp.exact_fourth_order_sandwich",
+        "SphericalRellichSharp.biharmonic_exact_zero_gap",
+        "SphericalRellichSharp.ground_state_annihilation",
+        "SphericalRellichSharp.helmholtz_positivity_threshold"
+      ],
+      "certificates": ["spherical_rellich_certs.json#universal_helmholtz_rellich_4square"],
+      "trust_base": "Zero-dependency Lean 4.36.0 (16/16 theorems, 0 sorry, 0 warnings, 0 Classical.choice) + exact-Q Laurent-polynomial & Beta-integral verifier (60 identities, SHA-256 55aac1b03402456e)",
+      "confidence": "formal"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-RELLICH-1D-199-10-SOS",
+      "title": "Explicit 1D Spherical Rellich Super-Refinement C_1^opt(1) >= 199/10 = 19.9 via Mobius SOS Certificate",
+      "domain": "Functional Analysis / Harmonic Uncertainty Principles",
+      "statement": "For every u in C_c^infty(-1, 1), int_{-1}^1 |u'' + u|^2 dx >= (199/10) * int_{-1}^1 |u|^2 / (1 - x^2)^2 dx, proved via f(x) = 7/(3(1-x^2)), g(x) = 25/(18(1-x^2)^2) + 23/(18(1-x^2)) + 1/2, three C=4 Hardy squares (n=0,1,2), and the exact Mobius SOS polynomial 1620*(1+u)^4*(P_1(1/(1+u)) - 199/(10*(1+u)^2)) = 295 u^4 + 3980 u^3 + 1518 u^2 + (7u - 5)^2 + 4u + 2 >= 2 > 0 for all u >= 0. Improves Barki-Gupta-Qiu's C_1 = 3 by 6.633x and sandwiches C_1^opt(1) in [199/10, 89316/4433] (1.23% gap).",
+      "source": "contributions/2026-11-29_spherical-rellich-sharp-constants/NOTE.md",
+      "lean_declarations": [
+        "SphericalRellichSharp.mobius_1d_transform_exact",
+        "SphericalRellichSharp.mobius_1d_strictly_positive",
+        "SphericalRellichSharp.concrete_dimension_witnesses"
+      ],
+      "certificates": ["spherical_rellich_certs.json#refined_1d_mobius_sos"],
+      "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 warnings, 0 Classical.choice) + exact-Q Mobius SOS & 2-term Rayleigh verifier (SHA-256 55aac1b03402456e)",
+      "confidence": "formal"
     }
   ]
 }
