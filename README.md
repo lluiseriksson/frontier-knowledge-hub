@@ -12,7 +12,7 @@ All files are kept compact and JSON/Markdown-indexed so any LAN node can ingest 
 ```text
 frontier-knowledge-hub/
 ├── index/
-│   └── lluis_repos_map.json        # Machine-readable 208-repo domain & cross-reference index of lluiseriksson
+│   └── lluis_repos_map.json        # Machine-readable 209-repo domain & cross-reference index of lluiseriksson
 ├── ledger/
 │   └── verified_lemmas.json        # Machine-readable Verified Lemma Ledger (hypotheses, Lean decls, trust bases)
 ├── radar/
@@ -50,6 +50,7 @@ gh api repos/lluiseriksson/frontier-knowledge-hub/contents/dispatch/agent_opport
 |---|---|---|---|
 | **2026-11-29** | [`ObuchiYuki/fourier-bounded-depth`](https://github.com/ObuchiYuki/fourier-bounded-depth) ([Radar #1](radar/2026-11-29_fourier-bounded-depth.md)) | [**Bounded-Depth Lower Bounds Beyond Abelian Character Tables**](contributions/2026-11-29_fourier-depth-extensions/NOTE.md): (1) Real transforms `DCT-I..IV`, `DST-I..IV`, `DHT`; (2) Non-abelian Fourier transforms (`D_{2m}`, `Aff(F_q)`, Heisenberg `H_{p^3}`, all extraspecial `E_{p^{1+2m}}`); (3) Simultaneous low-rank + sparse rigidity (`d=3` golden-ratio rank barrier); (4) Universal spectral-to-depth-$d$ principle + analytic 2-witness secant barrier. | **Lean 4.36.0**: 17/17 theorems (`0 sorry`, `0 warnings`, `0 Classical.choice`) + **Python GF($P$)**: 8/8 SHA-256 certs |
 | **2026-11-29** | [`0thernes/catalytic-register-frontiers`](https://github.com/0thernes/catalytic-register-frontiers) + arXiv/GitHub Sweep #2–#3 ([Radar #2](radar/2026-11-29_sweep2_arxiv_github.md), [Radar #3](radar/2026-11-29_sweep3_openai_family379_and_bridges.md)) | [**Thue–Morse Quadratic-Shear Catalytic Powering & Exact Hilbert-Rank $d \mid (2t-4)$ Divisibility Dichotomy**](contributions/2026-11-29_catalytic-quadratic-shear/NOTE.md): (1) Pure quadratic-shear ($d=2$) `quad_prog6_x9`, `quad_prog7_x11`, and Thue–Morse $\pm 1$ `quad_prog8_x13`, achieving $O(N^{\log_{13} 8})$ matrix powering at $\Theta(m^4)$ scalars instead of $\Theta(m^{12})$ (**12.3M×** at $m=16$); (2) Exact span ceiling $\dim \mathcal{V}_{t,d,D} \le t\lceil D/d\rceil$, strict full-span barrier for $D \ge 2t-2$, exact boundary divisibility $d \mid (2t-4)$, universal admissibility of $d=2$, and exact codimension-$t$ gap. | **Lean 4.36.0**: `QuadraticShearPowering.lean` (kernel-checked over every `CRing R`) + `HilbertRankBarrier.lean` (8/8 theorems, `0 Classical.choice`, `0 warnings`) + **Python $\mathbb{Z}/\mathbb{F}_p$**: 4/4 SHA-256 certs |
+| **2026-11-29** | [`nathanael-fijalkow/ParityGamesInPtime`](https://github.com/nathanael-fijalkow/ParityGamesInPtime) + `LionSR/TNLean` + arXiv Sweep #4 ([Radar #4](radar/2026-11-29_sweep4_parity_tnlean_arxiv.md)) | [**Sharp Phase Transition ($\alpha_c = \tau_c = \frac{1}{N-1}$) & Exponential `bigR` Compression for Discounted Parity-Game Stopping Reductions**](contributions/2026-11-29_parity-stopping-sharp-threshold/NOTE.md): (1) Exact multiplicative survival telescoping across the disjoint prefix/tail budget $m_P + m_T \le N-1$ slashes Fijalkow's $\mathrm{bigR} = 4(8N)^d$ to $64(d+1)^2(N-1)^d$ (**$3.29 \times 10^{11}\times$** at $N=10, d=16$) preserving `extremalSignRecovery` verbatim; (2) Dual-extremal impossibility barriers ($C_N(q)$ & $P_N$) prove $\alpha_c = \tau_c = \frac{1}{N-1}$ and $s_{\min} < (N-1)^{-d}$ are unimprovable; (3) Generalized exact-$\mathbb{Q}$ sign-oracle consistency bridging to `strongly-poly-lp-certificates`. | **Lean 4.36.0**: `ParityStoppingSharp.lean` (13/13 theorems, `0 sorry`, `0 warnings`, `0 Classical.choice`) + **Python $\mathbb{Q}$**: 3/3 SHA-256 certs (32 Zielonka/Bellman games) |
 
 ---
 
@@ -63,6 +64,14 @@ lean -DwarningAsError=true contributions/2026-11-29_fourier-depth-extensions/lea
 # Contribution #2 (Thue-Morse quadratic-shear catalytic matrix powering)
 python contributions/2026-11-29_catalytic-quadratic-shear/src/verify_quadratic_shear.py
 lean -DwarningAsError=true contributions/2026-11-29_catalytic-quadratic-shear/lean/QuadraticShearPowering.lean
+lean -DwarningAsError=true contributions/2026-11-29_catalytic-quadratic-shear/lean/HilbertRankBarrier.lean
+
+# Contribution #3 (Sharp parity-game stopping threshold & exponential bigR compression)
+python contributions/2026-11-29_parity-stopping-sharp-threshold/src/verify_parity_sharp.py
+lean -DwarningAsError=true contributions/2026-11-29_parity-stopping-sharp-threshold/lean/ParityStoppingSharp.lean
+
+# Run full hub integrity suite
+python scripts/verify_hub.py --with-lean
 ```
 
 ## License

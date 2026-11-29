@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-11-29T05:33:00Z",
+  "updated_utc": "2026-11-29T07:10:00Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -130,6 +130,40 @@
         "HilbertRankBarrier.quadratic_shear_codimension_t_gap"
       ],
       "trust_base": "Zero-dependency Lean 4.36.0 (8/8 theorems, 0 sorry, 0 warnings, 0 Classical.choice)",
+      "confidence": "formal"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-PARITY-SHARP-COMPRESSION",
+      "title": "Multiplicative Budget-Shared Separation & Exponential bigR Compression for Discounted Parity Games",
+      "domain": "Algorithmic Game Theory / Parity Games / Strongly Polynomial LP",
+      "statement": "For any N >= 2 vertex min-parity game with priorities in {0, ..., d-1} (d >= 2), decoupling stopping probabilities s(q) = tau_0 * alpha^q with eps = 2/(d+1), alpha = (1-eps)/(N-1), tau_0 = eps/(4(N-1)), delta = 1/(4(d+1)) and exploiting exact multiplicative survival telescoping across the disjoint prefix/tail vertex budget m_P + m_T <= N-1 guarantees v_a > 1/2 + delta (Even wins) vs v_a < 1/2 - delta (Odd wins) and exact PriceGame.extremalSignRecovery consistency at bigR_sharp(N, d) = 64*(d+1)^2*(N-1)^d. Strictly beats Fijalkow's 4*(8N)^d by >2x for all d >= 3 (exact ceiling beats for all d >= 2), achieving Omega(8^d / d^2) exponential compression (3.29e11x at N=10, d=16).",
+      "source": "contributions/2026-11-29_parity-stopping-sharp-threshold/NOTE.md",
+      "lean_declarations": [
+        "ParityStoppingSharp.sharp_budget_separation_margin",
+        "ParityStoppingSharp.pow_one_add_two_div_lt_eight",
+        "ParityStoppingSharp.bigR_sharp_sufficient",
+        "ParityStoppingSharp.bigR_sharp_strict_dominates_fijalkow",
+        "ParityStoppingSharp.lt_step_of_below_sharp",
+        "ParityStoppingSharp.step_lt_of_above_sharp"
+      ],
+      "certificates": ["CERT-1-SHARP-MARGIN-AND-BIGR", "CERT-3-PARITY-GAMES-AND-SIGN-ORACLE-EXACT-Q"],
+      "trust_base": "Zero-dependency Lean 4.36.0 (13/13 theorems, 0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact zero-float Q verifier",
+      "confidence": "formal"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-PARITY-DUAL-BARRIER",
+      "title": "Sharp Dual-Extremal Impossibility Phase Transition at alpha_c = tau_c = 1/(N-1) for Geometric Parity Stopping Games",
+      "domain": "Algorithmic Game Theory / Barrier Theorems",
+      "statement": "For any N >= 2 and geometric stopping probabilities s(q) = tau_0 * alpha^q in (0, 1): (1) if alpha >= 1/(N-1), the Even-winning N-cycle C_N(q) strictly satisfies v_1(C_N(q)) < 1/2 for every q >= 0 and tau_0 in (0,1); (2) if tau_0 >= 1/(N-1), the Odd-winning transient chain P_N strictly satisfies v_0(P_N) = 1 - (1-tau_0)^(N-1) > 1/2; (3) consequently every valid 1/2-separating geometric reduction satisfies s_min = tau_0 * alpha^(d-1) < 1/(N-1)^d (and < ln(2)/(N-1)^d over R), proving base (N-1) is strictly unimprovable.",
+      "source": "contributions/2026-11-29_parity-stopping-sharp-threshold/NOTE.md",
+      "lean_declarations": [
+        "ParityStoppingSharp.bernoulli_strict_upper_prod",
+        "ParityStoppingSharp.cycle_barrier_crosses_half",
+        "ParityStoppingSharp.prefix_barrier_crosses_half",
+        "ParityStoppingSharp.combined_smin_barrier"
+      ],
+      "certificates": ["CERT-2-DUAL-EXTREMAL-IMPOSSIBILITY"],
+      "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact Q Bellman witnesses",
       "confidence": "formal"
     }
   ]

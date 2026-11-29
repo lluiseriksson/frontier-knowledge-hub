@@ -1,0 +1,139 @@
+{
+  "schema_version": "PARITY-STOPPING-SHARP-CERT-1.0",
+  "author": "Lluis Eriksson",
+  "affiliation": "Independent Researcher, Östersund, Sweden",
+  "certificates": [
+    {
+      "name": "CERT-1-SHARP-MARGIN-AND-BIGR",
+      "grid_tested": 36,
+      "highlights": [
+        {
+          "N": 2,
+          "d": 2,
+          "bigR_sharp": 576,
+          "bigR_fijalkow": 1024,
+          "compression_floor": 1,
+          "bigR_times_delta_smin_ge_1": true
+        },
+        {
+          "N": 2,
+          "d": 8,
+          "bigR_sharp": 5184,
+          "bigR_fijalkow": 17179869184,
+          "compression_floor": 3314017,
+          "bigR_times_delta_smin_ge_1": true
+        },
+        {
+          "N": 10,
+          "d": 4,
+          "bigR_sharp": 10497600,
+          "bigR_fijalkow": 163840000,
+          "compression_floor": 15,
+          "bigR_times_delta_smin_ge_1": true
+        },
+        {
+          "N": 10,
+          "d": 8,
+          "bigR_sharp": 223154201664,
+          "bigR_fijalkow": 6710886400000000,
+          "compression_floor": 30072,
+          "bigR_times_delta_smin_ge_1": true
+        },
+        {
+          "N": 10,
+          "d": 16,
+          "bigR_sharp": 34273461413003651136,
+          "bigR_fijalkow": 11258999068426240000000000000000,
+          "compression_floor": 328504872407,
+          "bigR_times_delta_smin_ge_1": true
+        },
+        {
+          "N": 100,
+          "d": 16,
+          "bigR_sharp": 1574856293417081983087418656405624896,
+          "bigR_fijalkow": 112589990684262400000000000000000000000000000000,
+          "compression_floor": 71492231484,
+          "bigR_times_delta_smin_ge_1": true
+        }
+      ],
+      "pass": true,
+      "sha256": "df11976d20518c654d88227c7676fb63e6cfce45a372540c6cf0c267f0f1df70"
+    },
+    {
+      "name": "CERT-2-DUAL-EXTREMAL-IMPOSSIBILITY",
+      "cycle_checks": 45,
+      "prefix_checks": 10,
+      "witnesses": [
+        {
+          "type": "cycle_C_N_q",
+          "N": 2,
+          "q": 0,
+          "tau0": "1/5",
+          "alpha": "1",
+          "true_winner": "Even",
+          "v_worst_exact": "4/9",
+          "crosses_half": true
+        },
+        {
+          "type": "prefix_P_N",
+          "N": 3,
+          "tau0": "1/2",
+          "true_winner": "Odd",
+          "v0_exact": "3/4",
+          "crosses_half": true
+        },
+        {
+          "type": "cycle_C_N_q",
+          "N": 6,
+          "q": 2,
+          "tau0": "1/20",
+          "alpha": "1/5",
+          "true_winner": "Even",
+          "v_worst_exact": "97461093687512499/195039249931262999",
+          "crosses_half": true
+        },
+        {
+          "type": "prefix_P_N",
+          "N": 6,
+          "tau0": "1/5",
+          "true_winner": "Odd",
+          "v0_exact": "2101/3125",
+          "crosses_half": true
+        },
+        {
+          "type": "cycle_C_N_q",
+          "N": 10,
+          "q": 0,
+          "tau0": "1/100",
+          "alpha": "1/9",
+          "true_winner": "Even",
+          "v_worst_exact": "383563458231675132606848099/769266535064161871922038199",
+          "crosses_half": true
+        },
+        {
+          "type": "prefix_P_N",
+          "N": 10,
+          "tau0": "1/9",
+          "true_winner": "Odd",
+          "v0_exact": "253202761/387420489",
+          "crosses_half": true
+        }
+      ],
+      "pass": true,
+      "sha256": "d6c77ea4ef98589bd6f347580ba43d9d670a9b3a1187a84ca10354a7180f8469"
+    },
+    {
+      "name": "CERT-3-PARITY-GAMES-AND-SIGN-ORACLE-EXACT-Q",
+      "games_verified": 32,
+      "all_zielonka_match_sharp_margin": true,
+      "all_sign_oracle_consistent": true,
+      "min_observed_margin_over_delta_num": 952,
+      "min_observed_margin_over_delta_den": 167,
+      "min_observed_margin_gt_delta": true,
+      "pass": true,
+      "sha256": "66bbd2a4321a4a0ed93acb6ae43c72dd5c689cc24fd59f1125625cdfa2034720"
+    }
+  ],
+  "overall_pass": true,
+  "bundle_sha256": "c66be825b663331736727424e5d58fc62aca5e297586c91f2bf6145e1f4d1af0"
+}

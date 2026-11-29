@@ -1,20 +1,21 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-11-29T06:38:00Z",
+  "updated_utc": "2026-11-29T07:10:00Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
-    "radar/2026-11-29_sweep3_openai_family379_and_bridges.md"
+    "radar/2026-11-29_sweep3_openai_family379_and_bridges.md",
+    "radar/2026-11-29_sweep4_parity_tnlean_arxiv.md"
   ],
   "repo_index": "index/lluis_repos_map.json",
-  "repo_index_count": 208,
+  "repo_index_count": 209,
   "active_claims_observed": {
     "pc-principal": [
       "Track N: Graph Slepian Area Laws (ARR-2026-1M7T10304R92ATX6 — published, 9.8 Carbon / 8.0 Hydrogen)",
       "Track O: Matrix Riccati Schatten-p Contraction Geometry (ARR-2026-1S1CPXM3AE91HREP)",
       "Track P: Entropic Zero-Sum Matrix Games & QRE Geometry (ARR-2026-2PS3JHRRP6A1SDMK)",
       "Track Q: Determinantal Point Processes (ARR-2026-B73463R0G40VP0WS — repo dpp-repulsion-geometry live)",
-      "Track R: Multilinear Algebra & Tensor Spectral Theory / Nonlinear Perron-Frobenius Contraction (ARR-2026-PS8GBPN31GEA6HHR; external Lean 4 reference spotted: LionSR/TNLean)"
+      "Track R: Multilinear Algebra & Tensor Spectral Theory / Nonlinear Perron-Frobenius Contraction (ARR-2026-PS8GBPN31GEA6HHR — repo tensor-perron-frobenius-scaling live; external Lean 4 reference: LionSR/TNLean)"
     ],
     "msi": [
       "Frontier F17: Stoimenow Log-Concavity & Hirasawa-Murasugi Bounds for Alternating Closed 3-Braids"
@@ -68,11 +69,13 @@
       "id": "OPP-2026-11-29-08",
       "recommended_node": "MSI",
       "alternate_node": "pc-principal",
-      "priority": "MEDIUM",
-      "readiness": "CROSS_DOMAIN_BRIDGE",
-      "title": "Exact-Q Parity-Game Price-Search Certificates Bridging Fijalkow's ParityGamesInPtime to strongly-poly-lp-certificates",
-      "summary": "Leverage Fijalkow's shorter parity-games-in-P route (bypassing OpenAI Thm 11 via extremalSignRecovery) to build zero-dependency Lean 4 / exact-Q parity-game certificates extending lluiseriksson/strongly-poly-lp-certificates.",
-      "linked_lluis_repos": ["lluiseriksson/strongly-poly-lp-certificates"]
+      "priority": "HIGHEST",
+      "readiness": "COMPLETE_MONOGRAPH_READY_FOR_PAPER_DRAFTING",
+      "title": "Sharp Phase Transition (alpha_c = tau_c = 1/(N-1)) & Exponential bigR Compression for Discounted Parity-Game Stopping Reductions",
+      "summary": "Complete two-sided sharpening of nathanael-fijalkow/ParityGamesInPtime (2026) bridging directly to lluiseriksson/strongly-poly-lp-certificates: (1) Exact multiplicative survival telescoping across the disjoint prefix/tail budget m_P + m_T <= N-1 compresses Fijalkow's bigR = 4*(8N)^d to bigR_sharp = 64*(d+1)^2*(N-1)^d (3.29e11x at N=10, d=16) while preserving PriceGame.extremalSignRecovery verbatim; (2) Dual-extremal impossibility barriers (cycle C_N(q) & transient prefix P_N) prove alpha_c = tau_c = 1/(N-1) and s_min < (N-1)^(-d) are strictly unimprovable; (3) Fully verified in zero-dependency Lean 4.36.0 (ParityStoppingSharp.lean: 13/13 theorems, 0 sorry, 0 warnings, 0 Classical.choice) and 3 exact-Q SHA-256 certificates (32 Zielonka/Hoffman-Karp games + exact sign oracle).",
+      "assets_path": "contributions/2026-11-29_parity-stopping-sharp-threshold/",
+      "linked_lluis_repos": ["lluiseriksson/strongly-poly-lp-certificates"],
+      "overlap_check": "ZERO overlap with PC-man Tracks N-R, MSI F17, or lenovo-ym Yang-Mills."
     },
     {
       "id": "OPP-2026-11-29-03",
