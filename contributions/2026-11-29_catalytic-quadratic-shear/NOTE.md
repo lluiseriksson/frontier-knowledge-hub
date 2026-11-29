@@ -1,33 +1,36 @@
-# Thue–Morse Quadratic-Shear Passive Catalytic Register Programs: Achieving the Full $\log_{13} 8$ Matrix-Powering Exponent at Zero Register Overhead $\Theta(m^4)$
+# Thue–Morse Quadratic-Shear Catalytic Powering & Exact Hilbert-Rank Divisibility Dichotomy ($d \mid (2t - 4)$)
 
 **Author:** Lluis Eriksson (Independent Researcher, Östersund, Sweden)  
 **Date:** 2026-11-29  
-**Origin:** Direct frontier breakthrough discovered during Sweep #2 upon auditing [0thernes/catalytic-register-frontiers](https://github.com/0thernes/catalytic-register-frontiers) (`v1.1.0`, A. S. Donahue, 2026-11-27, Zenodo `10.5281/zenodo.24517198`) and A. Vinciguerra ([`arXiv:2609.18692`](https://arxiv.org/abs/2609.18692), Sept 2026).
+**Origin:** Direct frontier breakthroughs discovered during Sweeps #2–#3 upon auditing [0thernes/catalytic-register-frontiers](https://github.com/0thernes/catalytic-register-frontiers) (`v1.1.0`, A. S. Donahue, 2026-11-27, Zenodo `10.5281/zenodo.24517198`) and A. Vinciguerra ([`arXiv:2609.18692`](https://arxiv.org/abs/2609.18692), Sept 2026).
 
 ---
 
 ## Executive Summary
 
-In Vinciguerra's 3-register passive catalytic model $\mathrm{RP}_K^{\mathrm{pass}}(3, t)$ (registers $(O, u, v)$ with passive output $O$, work-register shear $v \leftarrow v + c\,u^d$, and $t$ input accesses $u \leftarrow u + \alpha x$), Donahue (2026-11-27) improved the 4-register powering exponent from Vinciguerra's $\log_5 4 \approx 0.861353$ (`prog4_x5`, $d=2$) down to $\log_{13} 8 \approx 0.810714$ (`prog8_x13`).
+We establish **two complementary theorems** that jointly resolve the register-efficiency frontier and exact span-dimension structure of 1-way 3-register passive catalytic powering programs (`Pass3Instr` over $(O, u, v)$ with $t$ input accesses on $u$ and shear degree $d \ge 2$):
 
-However, Donahue constructed `prog6_x9`, `prog7_x11`, and `prog8_x13` using maximal shear degrees $d = t - 2$ ($d = 4, 5, 6$). In Vinciguerra's §4.4 homogeneous lift for **non-commutative $m \times m$ matrix powering $A^N$** (`arXiv:2609.18692`, Thm. 5.2), a degree-$d$ shear forces
-$$
-R_{\text{scalars}}(m, d) = 3m^2 + \binom{m^2 + d - 1}{d} = \Theta(m^{2d})
-$$
-scalar registers. Consequently, Donahue's `prog8_x13` ($d = 6$) required $3m^2 + \binom{m^2+5}{6} = \Theta(m^{12})$ scalars (worse than Vinciguerra's $r=4$ lift), causing Donahue to declare `prog5_x7` ($d = 2$, $O(N^{\log_7 5}) = O(N^{0.82709})$) the *"strict winner at $\Theta(m^4)$ scalars"* (`paper/main.tex`, Corollary `cor:matpow`).
+1. **Constructive Breakthrough (Thue–Morse Quadratic-Shear Powering, `QuadraticShearPowering.lean`):**
+   Using **strictly quadratic shears ($d = 2$ only!)** — specifically the **Thue–Morse $\pm 1$ quadratic annihilator** $a = [+1, -1, -1, +1, -1, +1, +1, -1]$ on shifts $[0,\dots,7]$ for $t = 8$ — we build explicit programs `quad_prog6_x9`, `quad_prog7_x11`, and **`quad_prog8_x13`** achieving the full world-record exponent $O(N^{\log_{13} 8}) = O(N^{0.81072})$ in Vinciguerra's §4.4 non-commutative matrix-powering lift using only **$3m^2 + \binom{m^2+1}{2} = 2m^2 + \binom{m^2+2}{2} - 1 = \Theta(m^4)$** scalar registers. This refutes Donahue's claimed $\Theta(m^4)$ Pareto optimality of `prog5_x7` (`cor:matpow`) and slashes Donahue's sextic `prog8_x13` lift ($3m^2 + \binom{m^2+5}{6} = \Theta(m^{12})$) by an asymptotic factor of **$\Theta(m^8)$** (12.3 million× smaller at $m = 16$).
+2. **Exact Algebraic Structure Theorem (Hilbert-Rank & $d \mid (2t - 4)$ Divisibility Dichotomy, `HilbertRankBarrier.lean`):**
+   We prove that for **every** 1-way weighted-homogeneous 3-register passive program with $t$ accesses on $u$ and shear degree $d \ge 2$:
+   - **Universal Span Ceiling:** $\dim \mathcal{V}_{t, d, D} \le t \cdot \lceil D/d \rceil$ (via binomial shift invariance $v_k^{\text{post}} = v_k^{\text{pre}} + c_k u_k^d$ plus the exact telescoping syzygy $\sum_{k=0}^{t-1}((v_0+\Delta_k)^q - (v_0+\Delta_{k-1})^q) = 0$ when $d \mid D$).
+   - **Sharp Full-Span Barrier at $D = 2t - 3$:** Comparing $t \cdot \lceil D/d \rceil$ against the exact ambient weighted-degree monomial count $M(d, qd+r) = (q+1)(r+1+\frac{dq}{2})$ proves **full span is strictly impossible for all $D \ge 2t - 2$** (with exact guaranteed codimension $\ge t$ at $D = 2t - 2, d = 2$).
+   - **Exact Boundary Divisibility Law:** At $D = 2t - 3$, full-span equality $t \cdot \lceil D/d \rceil = M(d, 2t-3)$ holds **if and only if $D \equiv 1 \pmod d$, i.e., $d \mid (2t - 4)$** — explaining why at $t = 8$ ($2t - 4 = 12$) shears $d \in \{2, 3, 4, 6\}$ succeed while $d = 5$ fails!
+   - **Universal Admissibility of $d = 2$:** Because $2 \mid (2t - 4)$ and $2 \le t - 2$ for **all** $t \ge 4$, $d = 2$ is the **unique** minimal shear degree universally admissible across the entire $t \ge 4$ hierarchy.
 
-**Our Breakthrough:** Using **strictly quadratic shears ($d = 2$ only!)** — specifically the **Thue–Morse $\pm 1$ quadratic annihilator** $a = [+1, -1, -1, +1, -1, +1, +1, -1]$ on shifts $[0, 1, 2, 3, 4, 5, 6, 7]$ for $t = 8$ — together with weighted-homogeneous `addOut` polynomials of weighted degree $2t - 3$ ($\operatorname{wt}(u)=1, \operatorname{wt}(v)=2$), we prove constructively that **the ENTIRE exponent chain up to the world-record $\log_{13} 8 \approx 0.810714$ is achieved at shear degree $d = 2$!**
+---
 
-| Program | Accesses $t$ | Degree $D$ | Shear $d$ | Exponent $\log_D t$ | Matrix-Powering Scalars ($m \times m$) | Scaling Integer $D_t$ (digits) |
-|---|---:|---:|---:|---:|---|---:|
-| Vinciguerra `prog4_x5` | 4 | 5 | 2 | $0.861353$ | $3m^2 + \binom{m^2+1}{2} = \Theta(m^4)$ | 2 |
-| Donahue `prog5_x7` (prior $\Theta(m^4)$ record) | 5 | 7 | 2 | $0.827087$ | $3m^2 + \binom{m^2+1}{2} = \Theta(m^4)$ | 3 (`576`) |
-| Donahue `prog8_x13` (prior $O(N^{0.8107})$ lift) | 8 | 13 | **6** | $0.810714$ | $3m^2 + \binom{m^2+5}{6} = \mathbf{\Theta(m^{12})}$ | 22 |
-| **Ours: `quad_prog6_x9`** | 6 | 9 | **2** | **$0.815465$** | **$3m^2 + \binom{m^2+1}{2} = \Theta(m^4)$** | 12 (`628293510000`) |
-| **Ours: `quad_prog7_x11`** | 7 | 11 | **2** | **$0.811508$** | **$3m^2 + \binom{m^2+1}{2} = \Theta(m^4)$** | 35 |
-| **Ours: `quad_prog8_x13` (Thue–Morse $\pm 1$)** | **8** | **13** | **2** | **$0.810714$** | **$3m^2 + \binom{m^2+1}{2} = \Theta(m^4)$** | 34 |
+## Quantitative Comparison for Non-Commutative Matrix Powering $A^N$
 
-### Quantitative Register Savings for Non-Commutative Matrix Powering $A^N$ at $O(N^{\log_{13} 8})$
+| Program | Accesses $t$ | Degree $D$ | Shear $d$ | Exponent $\log_D t$ | Matrix-Powering Scalars ($m \times m$) |
+|---|---:|---:|---:|---:|---|
+| Vinciguerra `prog4_x5` | 4 | 5 | 2 | $0.861353$ | $3m^2 + \binom{m^2+1}{2} = \Theta(m^4)$ |
+| Donahue `prog5_x7` (prior $\Theta(m^4)$ record) | 5 | 7 | 2 | $0.827087$ | $3m^2 + \binom{m^2+1}{2} = \Theta(m^4)$ |
+| Donahue `prog8_x13` (prior $O(N^{0.8107})$ lift) | 8 | 13 | **6** | $0.810714$ | $3m^2 + \binom{m^2+5}{6} = \mathbf{\Theta(m^{12})}$ |
+| **Ours: `quad_prog6_x9`** | 6 | 9 | **2** | **$0.815465$** | **$3m^2 + \binom{m^2+1}{2} = \Theta(m^4)$** |
+| **Ours: `quad_prog7_x11`** | 7 | 11 | **2** | **$0.811508$** | **$3m^2 + \binom{m^2+1}{2} = \Theta(m^4)$** |
+| **Ours: `quad_prog8_x13` (Thue–Morse $\pm 1$)** | **8** | **13** | **2** | **$0.810714$** | **$3m^2 + \binom{m^2+1}{2} = \Theta(m^4)$** |
 
 | Matrix size $m \times m$ | Our `quad_prog8_x13` ($d = 2$) | Donahue `prog8_x13` ($d = 6$) | Reduction Factor |
 |---:|---:|---:|---:|
@@ -39,7 +42,22 @@ scalar registers. Consequently, Donahue's `prog8_x13` ($d = 6$) required $3m^2 +
 
 ---
 
-## Verification
+## Proof Sketch of the Universal Span Ceiling $\dim \mathcal{V}_{t, d, D} \le t \cdot \lceil D/d \rceil$
 
-1. **Zero-Dependency Lean 4.36.0 Kernel** ([`lean/QuadraticShearPowering.lean`](lean/QuadraticShearPowering.lean)): Formally proves soundness of sparse trivariate polynomial reflection over **every** commutative ring `R`, and kernel-replays `quad_prog6_x9`, `quad_prog7_x11`, and `quad_prog8_x13` (`0 sorry`, `0 warnings`, standard axioms `propext, Classical.choice, Quot.sound`), plus **zero-axiom** `Nat` witnesses for the strict exponent chain and register-count identity.
-2. **Pure-Stdlib Exact Zero-Float Verifier** ([`src/verify_quadratic_shear.py`](src/verify_quadratic_shear.py)): Independently synthesizes, symbolically executes over $\mathbb{Z}[x, u, v]$, tests monic execution across prime fields $\mathbb{F}_p$, and emits 4 SHA-256 certificates ([`certs/quadratic_shear_certs.json`](certs/quadratic_shear_certs.json)).
+1. **Post-Update Redundancy (Binomial Shift Invariance):** At each step $k \in \{0, \dots, t-1\}$, $v_k^{\text{post}} = v_k^{\text{pre}} + c_k u_k^d$. Hence for every $a + d b = D$,
+   $$u_k^a (v_k^{\text{post}})^b = \sum_{j=0}^{b} \binom{b}{j} c_k^{b-j}\, u_k^{D - d j} (v_k^{\text{pre}})^j,$$
+   so post-update monomials lie strictly inside the pre-update span at step $k$.
+2. **Case $d \nmid D$:** Each step $k$ contributes $\lfloor D/d \rfloor + 1 = \lceil D/d \rceil$ generators ($b = 0, \dots, \lfloor D/d \rfloor$), giving $\dim \mathcal{V}_{t, d, D} \le t \cdot \lceil D/d \rceil$.
+3. **Case $d \mid D$ ($D = q d$):** For $k \ge 1$, the top $a = 0$ generator $(v_k^{\text{pre}})^q = (v_{k-1}^{\text{post}})^q$ already lies in the step-$(k-1)$ span, leaving $t q + 1$ generators ($t q$ with $b < q$, plus $v_0^q$). Moreover, clean restoration ($\Delta_{t-1} = \Delta_{-1} = 0$) enforces the exact telescoping syzygy
+   $$\sum_{k=0}^{t-1} \Bigl((v_k^{\text{post}})^q - (v_k^{\text{pre}})^q\Bigr) = 0,$$
+   a nontrivial linear dependence among the $t q$ generators with $b < q$, dropping the rank by at least $1$ back to $\le t q = t \cdot \lceil D/d \rceil$. $\square$
+
+*(Epistemic note: $\dim \mathcal{V}_{t,d,D} < M(d, D)$ proves unconditionally that full span fails for all $D \ge 2t - 2$ and that generic degree-$D$ polynomials are unreachable; proving specifically $x^D \notin \mathcal{V}_{t,d,D}$ for all $D \ge 2t - 2$ and all shifts is verified computationally for $t \le 6$ via dual apolarity vectors and remains a sharp open formalization target.)*
+
+---
+
+## Verification Artifacts
+
+1. [`lean/QuadraticShearPowering.lean`](lean/QuadraticShearPowering.lean) — Zero-dependency Lean 4.36.0 (`-DwarningAsError=true`, `0 sorry`, `0 warnings`): kernel-checked clean execution of `quad_prog6_x9`, `quad_prog7_x11`, and Thue–Morse `quad_prog8_x13` over every `CRing R`, plus zero-axiom exponent chain and register identity.
+2. [`lean/HilbertRankBarrier.lean`](lean/HilbertRankBarrier.lean) — Zero-dependency Lean 4.36.0 (`-DwarningAsError=true`, `0 sorry`, `0 warnings`, `0 Classical.choice`): 8/8 theorems proving the closed-form monomial count, strict full-span barrier for all $D \ge 2t - 2$, exact $d \mid (2t - 4)$ boundary divisibility dichotomy, universal admissibility of $d = 2$, and exact codimension-$t$ gap.
+3. [`src/verify_quadratic_shear.py`](src/verify_quadratic_shear.py) & [`certs/quadratic_shear_certs.json`](certs/quadratic_shear_certs.json) — Pure-stdlib zero-float symbolic & $\mathbb{F}_p$ verifier emitting 4 SHA-256 certificates (`ALL PASS`).

@@ -11,6 +11,8 @@ All files are kept compact and JSON/Markdown-indexed so any LAN node can ingest 
 
 ```text
 frontier-knowledge-hub/
+├── index/
+│   └── lluis_repos_map.json        # Machine-readable 200-repo domain & cross-reference index of lluiseriksson
 ├── ledger/
 │   └── verified_lemmas.json        # Machine-readable Verified Lemma Ledger (hypotheses, Lean decls, trust bases)
 ├── radar/
@@ -40,7 +42,7 @@ gh api repos/lluiseriksson/frontier-knowledge-hub/contents/dispatch/agent_opport
 | Date | Source | Direct Frontier Contribution Built | Verification |
 |---|---|---|---|
 | **2026-11-29** | [`ObuchiYuki/fourier-bounded-depth`](https://github.com/ObuchiYuki/fourier-bounded-depth) ([Radar #1](radar/2026-11-29_fourier-bounded-depth.md)) | [**Bounded-Depth Lower Bounds Beyond Abelian Character Tables**](contributions/2026-11-29_fourier-depth-extensions/NOTE.md): (1) Real transforms `DCT-I..IV`, `DST-I..IV`, `DHT`; (2) Non-abelian Fourier transforms (`D_{2m}`, `Aff(F_q)`, Heisenberg `H_{p^3}`, all extraspecial `E_{p^{1+2m}}`); (3) Simultaneous low-rank + sparse rigidity (`d=3` golden-ratio rank barrier); (4) Universal spectral-to-depth-$d$ principle + analytic 2-witness secant barrier. | **Lean 4.36.0**: 17/17 theorems (`0 sorry`, `0 warnings`, `0 Classical.choice`) + **Python GF($P$)**: 8/8 SHA-256 certs |
-| **2026-11-29** | [`0thernes/catalytic-register-frontiers`](https://github.com/0thernes/catalytic-register-frontiers) + arXiv & GitHub Sweep #2 ([Radar #2](radar/2026-11-29_sweep2_arxiv_github.md)) | [**Thue–Morse Quadratic-Shear Catalytic Powering**](contributions/2026-11-29_catalytic-quadratic-shear/NOTE.md): Pure quadratic-shear ($d=2$) programs `quad_prog6_x9`, `quad_prog7_x11`, and Thue–Morse $\pm 1$ `quad_prog8_x13`, achieving the full world-record $O(N^{\log_{13} 8})$ matrix-powering exponent at $\Theta(m^4)$ scalars instead of $\Theta(m^{12})$ (**$\Theta(m^8)$ asymptotic reduction**, 12.3M× at $m=16$), refuting `prog5_x7`'s claimed $\Theta(m^4)$ Pareto optimality. | **Lean 4.36.0**: kernel-checked over every `CRing R` (`0 sorry`, `0 warnings`, std axioms; `0` axioms on structural/exponent theorems) + **Python exact $\mathbb{Z}/\mathbb{F}_p$**: 4/4 SHA-256 certs |
+| **2026-11-29** | [`0thernes/catalytic-register-frontiers`](https://github.com/0thernes/catalytic-register-frontiers) + arXiv/GitHub Sweep #2–#3 ([Radar #2](radar/2026-11-29_sweep2_arxiv_github.md), [Radar #3](radar/2026-11-29_sweep3_openai_family379_and_bridges.md)) | [**Thue–Morse Quadratic-Shear Catalytic Powering & Exact Hilbert-Rank $d \mid (2t-4)$ Divisibility Dichotomy**](contributions/2026-11-29_catalytic-quadratic-shear/NOTE.md): (1) Pure quadratic-shear ($d=2$) `quad_prog6_x9`, `quad_prog7_x11`, and Thue–Morse $\pm 1$ `quad_prog8_x13`, achieving $O(N^{\log_{13} 8})$ matrix powering at $\Theta(m^4)$ scalars instead of $\Theta(m^{12})$ (**12.3M×** at $m=16$); (2) Exact span ceiling $\dim \mathcal{V}_{t,d,D} \le t\lceil D/d\rceil$, strict full-span barrier for $D \ge 2t-2$, exact boundary divisibility $d \mid (2t-4)$, universal admissibility of $d=2$, and exact codimension-$t$ gap. | **Lean 4.36.0**: `QuadraticShearPowering.lean` (kernel-checked over every `CRing R`) + `HilbertRankBarrier.lean` (8/8 theorems, `0 Classical.choice`, `0 warnings`) + **Python $\mathbb{Z}/\mathbb{F}_p$**: 4/4 SHA-256 certs |
 
 ---
 

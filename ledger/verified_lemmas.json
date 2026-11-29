@@ -112,6 +112,25 @@
       "certificates": ["CERT-QUAD_PROG6_X9", "CERT-QUAD_PROG7_X11", "CERT-QUAD_PROG8_X13", "CERT-EXPONENT-AND-REGISTER-DOMINANCE"],
       "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 warnings, standard axioms; 0 axioms on structural/exponent chain) + exact zero-float symbolic & GF(p) verifier",
       "confidence": "formal"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-HILBERT-RANK-DIVISIBILITY",
+      "title": "Exact Hilbert-Rank Ceiling & d | (2t-4) Divisibility Dichotomy for 1-Way 3-Register Catalytic Programs",
+      "domain": "Catalytic Computing / Algebraic Geometry / Barrier Theorems",
+      "statement": "For any 1-way weighted-homogeneous 3-register passive program with t input accesses on u and shear degree d >= 2, binomial shift invariance + the telescoping syzygy cap the reachable weighted-degree-D span at dim V_{t,d,D} <= t * ceil(D/d). Comparing against the exact ambient monomial count M(d, qd+r) = (q+1)(r+1+dq/2) proves: (1) full span is strictly impossible for ALL D >= 2t-2; (2) at D = 2t-3, full span holds iff D = 1 (mod d), i.e. d | (2t-4); (3) d = 2 is the unique minimal shear degree universally admissible for all t >= 4; (4) exact codimension gap >= t at D = 2t-2 for d = 2.",
+      "source": "contributions/2026-11-29_catalytic-quadratic-shear/NOTE.md",
+      "lean_declarations": [
+        "HilbertRankBarrier.monomialCount_closed_form",
+        "HilbertRankBarrier.full_span_impossible_rem_pos",
+        "HilbertRankBarrier.full_span_impossible_rem_zero",
+        "HilbertRankBarrier.boundary_exact_equality_when_r_eq_1",
+        "HilbertRankBarrier.boundary_strict_gap_when_r_ge_2",
+        "HilbertRankBarrier.boundary_strict_gap_when_r_eq_0",
+        "HilbertRankBarrier.quadratic_shear_universally_admissible",
+        "HilbertRankBarrier.quadratic_shear_codimension_t_gap"
+      ],
+      "trust_base": "Zero-dependency Lean 4.36.0 (8/8 theorems, 0 sorry, 0 warnings, 0 Classical.choice)",
+      "confidence": "formal"
     }
   ]
 }

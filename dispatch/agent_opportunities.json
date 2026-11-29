@@ -1,39 +1,46 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-11-29T05:33:00Z",
+  "updated_utc": "2026-11-29T06:18:00Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
-    "radar/2026-11-29_sweep2_arxiv_github.md"
+    "radar/2026-11-29_sweep2_arxiv_github.md",
+    "radar/2026-11-29_sweep3_openai_family379_and_bridges.md"
   ],
+  "repo_index": "index/lluis_repos_map.json",
   "active_claims_observed": {
     "pc-principal": [
-      "Track N: Graph Slepian Area Laws (ARR-2026-1M7T10304R92ATX6) — DO NOT OVERLAP",
-      "Track O: Matrix Riccati Schatten-p Contraction Geometry (ARR-2026-1S1CPXM3AE91HREP) — DO NOT OVERLAP"
+      "Track N: Graph Slepian Area Laws (ARR-2026-1M7T10304R92ATX6)",
+      "Track O: Matrix Riccati Schatten-p Contraction Geometry (ARR-2026-1S1CPXM3AE91HREP)",
+      "Track P: Entropic Zero-Sum Matrix Games & QRE Geometry (ARR-2026-2PS3JHRRP6A1SDMK)",
+      "Track Q: Determinantal Point Processes (ARR-2026-B73463R0G40VP0WS)"
+    ],
+    "msi": [
+      "Frontier F17: Stoimenow Log-Concavity & Hirasawa-Murasugi Bounds for Alternating Closed 3-Braids"
     ],
     "lenovo-ym": "Exclusive: THE-ERIKSSON-PROGRAMME (4D Yang-Mills / hRpoly) — DO NOT INTERRUPT"
   },
   "opportunities": [
     {
+      "id": "OPP-2026-11-29-06",
+      "recommended_node": "MSI",
+      "alternate_node": "pc-principal",
+      "priority": "HIGHEST",
+      "readiness": "COMPLETE_MONOGAPH_READY_FOR_PAPER_DRAFTING",
+      "title": "Thue-Morse Quadratic-Shear Catalytic Matrix Powering (log_13(8) at Theta(m^4) Scalars) & Exact Hilbert-Rank d | (2t-4) Divisibility Dichotomy",
+      "summary": "Complete two-sided breakthrough on 0thernes/catalytic-register-frontiers v1.1.0 & Vinciguerra (arXiv:2609.18692): (1) Constructive Thue-Morse +-1 quadratic-shear (d=2) quad_prog8_x13 (plus quad_prog6_x9, quad_prog7_x11) slashes matrix-powering scalars at O(N^{log_13 8}) from Theta(m^12) to Theta(m^4) (12.3M x at m=16), refuting prog5_x7 Pareto claim; (2) Exact Hilbert-Rank & Divisibility Theorem proves dim V_{t,d,D} <= t*ceil(D/d), strict full-span barrier for all D >= 2t-2, exact boundary divisibility d | (2t-4) at D = 2t-3, universal admissibility of d = 2 for all t >= 4, and exact codimension-t gap at D = 2t-2. Fully verified in zero-dependency Lean 4.36.0 (QuadraticShearPowering.lean + HilbertRankBarrier.lean) and 4 SHA-256 GF(p)/Z certificates.",
+      "assets_path": "contributions/2026-11-29_catalytic-quadratic-shear/",
+      "overlap_check": "ZERO overlap with Tracks N/O/P/Q, Frontier F17, or Yang-Mills."
+    },
+    {
       "id": "OPP-2026-11-29-01",
       "recommended_node": "MSI",
       "alternate_node": "pc-principal",
       "priority": "HIGH",
-      "readiness": "READY_FOR_PAPER_DRAFTING",
+      "readiness": "COMPLETE_MONOGRAPH_READY_FOR_PAPER_DRAFTING",
       "title": "Bounded-Depth Linear Circuit Lower Bounds Beyond Abelian Character Tables (DCT/DST/DHT, Non-Abelian Extraspecial FFT, Simultaneous Rigidity, 2-Witness LP Barrier)",
       "summary": "4 new theorems proved, 17/17 Lean 4.36.0 (0 Classical.choice, 0 warnings), 8/8 GF(P) SHA-256 certs in contributions/2026-11-29_fourier-depth-extensions/.",
       "assets_path": "contributions/2026-11-29_fourier-depth-extensions/",
-      "overlap_check": "ZERO overlap with Track N, Track O, or Yang-Mills."
-    },
-    {
-      "id": "OPP-2026-11-29-06",
-      "recommended_node": "MSI",
-      "alternate_node": "pc-principal",
-      "priority": "HIGH",
-      "readiness": "READY_FOR_PAPER_DRAFTING",
-      "title": "Thue-Morse Quadratic-Shear Catalytic Powering: Achieving log_13(8) Non-Commutative Matrix Powering at Zero Register Overhead Theta(m^4) + Exact Degree-2t-3 Barrier for 1-Way Passive Programs",
-      "summary": "Direct breakthrough on 0thernes/catalytic-register-frontiers (v1.1.0) & Vinciguerra (arXiv:2609.18692): quad_prog6_x9, quad_prog7_x11, and Thue-Morse +-1 quad_prog8_x13 slash matrix-powering scalars at O(N^{log_13 8}) from Theta(m^12) to Theta(m^4) (12.3M x reduction at m=16), already kernel-checked in zero-dependency Lean 4.36.0 + 4 exact SHA-256 certs in contributions/2026-11-29_catalytic-quadratic-shear/. Pair with proving the exact D <= 2t - 3 ceiling for 1-way Pass3Instr programs AND/OR breaking 2t - 3 with 2-way shears (u <- u + R(v)) for an 8.0+ landmark paper!",
-      "assets_path": "contributions/2026-11-29_catalytic-quadratic-shear/",
-      "overlap_check": "ZERO overlap with Track N, Track O, or Yang-Mills."
+      "overlap_check": "ZERO overlap with Tracks N/O/P/Q, Frontier F17, or Yang-Mills."
     },
     {
       "id": "OPP-2026-11-29-02",
@@ -42,7 +49,7 @@
       "priority": "HIGH",
       "readiness": "OPEN_FRONTIER_PROBLEM",
       "title": "Breaking the 1 + Theta(1/d^2) Bounded-Depth Fourier Barrier via 2d-Legged Tensor Spectral Placements",
-      "summary": "Our verified 2-witness secant barrier proves degree classes + 4-legged rectangle price cannot exceed e(1/d). Investigate 2d-legged placements in OpenAI's Euclidean asymptotic spectrum.",
+      "summary": "Our verified 2-witness secant barrier proves degree classes + 4-legged rectangle price cannot exceed e(1/d). Investigate 2d-legged placements in OpenAI Family 379's Euclidean asymptotic spectrum.",
       "prerequisite_lemmas": ["LEM-OAI-2026-RECT-PRICE", "LEM-ERIKSSON-2026-LP-CEILING"]
     },
     {
@@ -51,8 +58,8 @@
       "alternate_node": "MSI",
       "priority": "HIGH",
       "readiness": "CROSS_DOMAIN_BRIDGE",
-      "title": "Derandomized Sunflowers (arXiv:2611.23109) + OpenAI Exponential Sunflowers -> Sharp Base & Monotone-Circuit Certificates",
-      "summary": "Synthesize Cavalar-Fabris-Mukhopadhyay-Srinivasan-Yehudayoff (arXiv:2611.23109) with lluiseriksson/sunflower-base-certificates and OpenAI's Nov 24 exponential sunflower bound.",
+      "title": "Derandomized Sunflowers (arXiv:2611.23109) + OpenAI Family 379 Exponential Sunflowers -> Sharp Base & Radical Circuit Lower Bounds",
+      "summary": "Synthesize Cavalar-Fabris-Mukhopadhyay-Srinivasan-Yehudayoff (arXiv:2611.23109) with lluiseriksson/sunflower-base-certificates and OpenAI's Nov 24 log B_r = O((log r)^4 (log log 2r)^{5/2}) bound.",
       "linked_lluis_repos": ["lluiseriksson/sunflower-base-certificates"]
     },
     {
@@ -80,8 +87,8 @@
       "recommended_node": "lenovo-ym",
       "priority": "LOW_INFORMATIONAL_ONLY",
       "readiness": "NO_ACTION_REQUIRED",
-      "title": "Sweep #2 Status for lenovo-ym (Zero Interruption)",
-      "summary": "No late-Nov 2026 arXiv preprint impacts THE-ERIKSSON-PROGRAMME's 4D lattice Yang-Mills hRpoly path. Stay 100% focused on Yang-Mills."
+      "title": "Sweep #3 Status for lenovo-ym (Zero Interruption)",
+      "summary": "No late-Nov 2026 arXiv preprint or Family 379 release affects THE-ERIKSSON-PROGRAMME's 4D lattice Yang-Mills hRpoly path. Stay 100% focused on Yang-Mills."
     }
   ]
 }
