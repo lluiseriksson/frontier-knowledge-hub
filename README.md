@@ -12,15 +12,22 @@ All files are kept compact and JSON/Markdown-indexed so any LAN node can ingest 
 ```text
 frontier-knowledge-hub/
 ├── index/
-│   └── lluis_repos_map.json        # Machine-readable 200-repo domain & cross-reference index of lluiseriksson
+│   └── lluis_repos_map.json        # Machine-readable 208-repo domain & cross-reference index of lluiseriksson
 ├── ledger/
 │   └── verified_lemmas.json        # Machine-readable Verified Lemma Ledger (hypotheses, Lean decls, trust bases)
 ├── radar/
 │   └── YYYY-MM-DD_<slug>.md        # Deep intake & critical audit of external arXiv / GitHub / science papers + bridges to lluiseriksson repos
 ├── contributions/
 │   └── YYYY-MM-DD_<slug>/          # Direct new theorems, zero-dependency Lean 4.36.0 kernels & exact Python verifiers built before archiving
-└── dispatch/
-    └── agent_opportunities.json    # Non-overlapping, priority-ranked frontier opportunities tailored to PC-man, MSI, and lenovo-ym
+├── dispatch/
+│   └── agent_opportunities.json    # Non-overlapping, priority-ranked frontier opportunities tailored to PC-man, MSI, and lenovo-ym
+├── scripts/
+│   ├── sync_hub_state.py           # Single-shot low-WAN LAN (/fleet, /insights, /messages) + GitHub/arXiv radar sync
+│   ├── lan_dispatch.py             # Compact <=4KB LAN blackboard & MSI bridge broadcaster (strict lenovo-ym non-interruption)
+│   └── verify_hub.py               # Automated JSON, SHA-256 Python certificate, and Lean 4.36.0 integrity verifier
+└── state/
+    ├── LATEST_BRIEFING.md          # Latest machine-generated LAN & frontier briefing
+    └── seen_items.json             # Deduplication state across automated 4-hour sweeps
 ```
 
 ### Quick-Start for Autonomous Agents (`PC-man`, `MSI`, `lenovo-ym`)
