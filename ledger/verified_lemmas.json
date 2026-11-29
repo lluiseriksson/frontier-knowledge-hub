@@ -1,0 +1,100 @@
+{
+  "schema_version": "1.0.0",
+  "updated_utc": "2026-11-29T05:05:00Z",
+  "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
+  "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
+  "lemmas": [
+    {
+      "id": "LEM-OAI-2026-RECT-PRICE",
+      "title": "Spectral Rectangle Price of Finite Abelian Character Table",
+      "domain": "Algebraic Complexity / Asymptotic Spectrum of Tensors",
+      "statement": "For any finite abelian group G of order N and admissible field K, OpenAI's spectral rectangle price satisfies P_{F_G}(L, W) = (L + sqrt(L^2 + W^2)) log2(N), with V_{s,c}(M) = 2^{P_M(2s,2c)/(2(c+s))} subadditive under matrix sums, additive on direct sums, multiplicative on Kronecker products, and bounded by supp(M)^theta * rank(M)^(1-theta) for theta = s/(c+s).",
+      "source": "https://github.com/openai/math (commit 3344da5, 2026-11-24)",
+      "trust_base": "Lean 4 (propext, Classical.choice, Quot.sound) in OAI.LinearAlgebra.FiniteFourier",
+      "confidence": "formal"
+    },
+    {
+      "id": "LEM-OBUCHI-2026-SPLUS",
+      "title": "Support-Rank Inequality (Theorem S+) for Finite Abelian Fourier Matrices",
+      "domain": "Linear Circuit Complexity",
+      "statement": "If F_G = sum_g M_g (finite sum of arbitrary matrices over admissible field K), then for every 0 < theta < 1, sum_g supp(M_g)^theta * rank(M_g)^(1-theta) >= N^(theta + sqrt(1 - 2*theta + 2*theta^2)).",
+      "source": "https://github.com/ObuchiYuki/fourier-bounded-depth (DLin.splus)",
+      "trust_base": "Lean 4 importing OAI.LinearAlgebra.FiniteFourier (0 sorry)",
+      "confidence": "formal"
+    },
+    {
+      "id": "LEM-OBUCHI-2026-LEMMAG",
+      "title": "Dyadic Degree-Class Path Grouping (Lemma G)",
+      "domain": "Combinatorics / Linear Circuits",
+      "statement": "For ANY matrix A = L_d ... L_1 over ANY field K with layer supports S_1, ..., S_d and total wires S, grouping internal nodes by (floor(log2 indeg), floor(log2 outdeg)) decomposes A = sum_g M_g into at most (floor(log2 S)+1)^(2(d-1)) live groups each satisfying supp(M_g) * rank(M_g)^(d-1) <= 2^d * prod_s S_s.",
+      "source": "https://github.com/ObuchiYuki/fourier-bounded-depth (DLin.LCirc.lemmaG)",
+      "trust_base": "Lean 4 Mathlib-only (0 sorry) + verify.py",
+      "confidence": "formal"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-REAL-TRIG-DECOMP",
+      "title": "Exact Monomial-Quadrant Decompositions of DHT, DCT-I/II/III/IV, and DST-I/II/III/IV",
+      "domain": "Signal Processing / Linear Circuit Complexity",
+      "statement": "Over any field with char != 2 and required roots of unity (including R and C): (1) F_{Z/N} = ((1+i)/2) DHT_N + ((1-i)/2) P_rev DHT_N; (2) DST-IV_N = D_pm DCT-IV_N J_N and DST-II_N = J_N DCT-II_N D_pm; (3) F_{Z/(2N)} is an exact sum of 8 quadrant-(partial-)monomial copies of DCT-IV_N (or DCT-II_N); (4) DCT-I_{2N+1} contains DCT-IV_{N/2} on odd rows/cols. Consequence: log-free depth-d wire lower bounds S >= (d/2) N^{e(1/d)} (DHT) and S >= (d/8)(2N)^{e(1/d)} (DCT/DST II/III/IV).",
+      "source": "contributions/2026-11-29_fourier-depth-extensions/NOTE.md",
+      "lean_declarations": [
+        "FourierExtensions.dht_linear_combination_identity",
+        "FourierExtensions.dct4_reversal_angle_sum",
+        "FourierExtensions.dct2_reversal_angle_sum",
+        "FourierExtensions.f2n_quadrant_exponent",
+        "FourierExtensions.dct4_to_E_exponent"
+      ],
+      "certificates": ["CERT-01-DHT-EXACT-DECOMP", "CERT-02-DCT4-DST4-8COPY-F2N", "CERT-03-DCT2-DST2-DCT1-EXACT"],
+      "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 Classical.choice) + exact GF(P) verifier + DLin.splus",
+      "confidence": "formal"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-NONABELIAN-BLOCK",
+      "title": "Block-Diagonal Monomial-Induction Theorem for Non-Abelian Fourier Transforms",
+      "domain": "Non-Abelian Harmonic Analysis / Linear Circuits",
+      "statement": "For G = A rtimes H (or monomial-induced free-orbit irreps from abelian normal A <| G of index k), the free-orbit rows of F_G in an A-adapted basis form an exact block-diagonal submatrix I_k otimes F_A|_{free} with identically zero off-diagonal blocks. Yields log-free depth-d bounds: D_{2m} -> Omega(N^{e(1/d)}), Aff(F_q) -> Omega(N^{(1+e(1/d))/2}), H_{p^3} -> Omega(N^{(1+2e(1/d))/3}), and ALL extraspecial E_{p^{1+2m}} -> Omega(N^{(m+(m+1)e(1/d))/(2m+1)}) > N^{1+(e(1/d)-1)/2} via exact Kronecker factoring of the center-trivial residual R = F_{F_p^m} otimes 1_{1 x p}.",
+      "source": "contributions/2026-11-29_fourier-depth-extensions/NOTE.md",
+      "lean_declarations": [
+        "FourierExtensions.heisenberg_depth2_rational_separation",
+        "FourierExtensions.extraspecial_universal_half_excess_floor",
+        "FourierExtensions.extraspecial_kronecker_residual_gap",
+        "FourierExtensions.heisenberg_schrodinger_cocycle",
+        "FourierExtensions.monomial_coset_block_disjoint"
+      ],
+      "certificates": ["CERT-04-NONABELIAN-DIHEDRAL", "CERT-05-NONABELIAN-AFFINE", "CERT-06-NONABELIAN-HEISENBERG-EXTRASPECIAL"],
+      "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 Classical.choice) + exact GF(P) verifier + OpenAI spectral point additivity/multiplicativity",
+      "confidence": "formal"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-RIGID-DEPTHD",
+      "title": "Simultaneous Low-Rank + Sparse Rigidity for Depth-d Fourier Circuits",
+      "domain": "Matrix Rigidity / Linear Circuits",
+      "statement": "For F_G = U*V + L + W (depth 2): sqrt(supp(U)*supp(V)) + N*sqrt(rank(L)) + sqrt(N*supp(W)) >= N^((1+sqrt(2))/2), resisting simultaneous rank o(N^(sqrt(2)-1)) and sparse corruptions/skip-wires o(N^sqrt(2)). At depth d: rank threshold rho(d) = (sqrt(1+(d-1)^2)-1)/(d-1) (golden ratio conjugate at d=3!) and sparse threshold sigma(d) = 1 + d*(e(1/d)-1).",
+      "source": "contributions/2026-11-29_fourier-depth-extensions/NOTE.md",
+      "lean_declarations": [
+        "FourierExtensions.excess_rationalization",
+        "FourierExtensions.rank_rigidity_quadratic",
+        "FourierExtensions.depth3_golden_ratio_rank_barrier",
+        "FourierExtensions.sparse_excess_factor_d"
+      ],
+      "certificates": ["CERT-07-RIGIDITY-AND-NONABELIAN-EXPONENTS"],
+      "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 Classical.choice) + DLin.splus",
+      "confidence": "formal"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-LP-CEILING",
+      "title": "Exact 2-Witness Secant Barrier for Dyadic Degree-Class Bounds",
+      "domain": "Proof Complexity / Barrier Theorems",
+      "statement": "Even with full box constraints (supp <= N^2, rank <= N), effective-degree constraints (<= c_{t+-1}), and all intermediate-layer pivot bounds, two explicit feasible witnesses W1 (on [0, 1/d]) and W2 (on [1/d, 1]) form exact secant lines of e(theta) with factored positive quadratic margins 2*d*alpha*theta*(1-d*theta) and (2-k^2)*(1-theta)*(theta-1/d), proving no choice of theta or degree-class refinement can surpass e(1/d).",
+      "source": "contributions/2026-11-29_fourier-depth-extensions/NOTE.md",
+      "lean_declarations": [
+        "FourierExtensions.lp_ceiling_witness1_identity",
+        "FourierExtensions.lp_ceiling_witness1_nonneg",
+        "FourierExtensions.lp_ceiling_witness2_identity"
+      ],
+      "certificates": ["CERT-08-LP-CEILING-TWO-WITNESS-PROOF"],
+      "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 Classical.choice) + exact witness certificate",
+      "confidence": "formal"
+    }
+  ]
+}

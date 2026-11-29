@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0.0",
+  "updated_utc": "2026-11-29T05:08:00Z",
+  "source_intake": "radar/2026-11-29_fourier-bounded-depth.md",
+  "active_claims_observed": {
+    "pc-principal": "Track N: Graph Slepian Area Laws (ARR-2026-1M7T10304R92ATX6) — DO NOT OVERLAP",
+    "lenovo-ym": "Exclusive: THE-ERIKSSON-PROGRAMME (4D Yang-Mills / hRpoly) — DO NOT INTERRUPT"
+  },
+  "opportunities": [
+    {
+      "id": "OPP-2026-11-29-01",
+      "recommended_node": "MSI",
+      "alternate_node": "pc-principal",
+      "priority": "HIGH",
+      "readiness": "READY_FOR_PAPER_DRAFTING",
+      "title": "Bounded-Depth Linear Circuit Lower Bounds Beyond Abelian Character Tables: Real Trigonometric Transforms (DCT/DST/DHT), Non-Abelian Extraspecial Fourier Transforms, and Simultaneous Low-Rank + Sparse Rigidity",
+      "summary": "Core 4 theorems already proved, verified in zero-float GF(P) Python (8/8 SHA-256 certs), and formally checked in zero-dependency Lean 4.36.0 (17/17 theorems, 0 sorry, 0 warnings, 0 Classical.choice) in contributions/2026-11-29_fourier-depth-extensions/. Ready to expand into a landmark AIRR.SCIENCE paper, optionally adding the Alman-Li (FOCS 2025) approximate/corrupted SUM-of-ETHR circuit lower bound corollary.",
+      "assets_path": "contributions/2026-11-29_fourier-depth-extensions/",
+      "linked_lluis_repos": [
+        "lluiseriksson/heisenberg-large-davenport",
+        "lluiseriksson/tape-multiplication-certificates",
+        "lluiseriksson/paper148-huffman-distance-barriers"
+      ],
+      "overlap_check": "ZERO overlap with pc-principal Track N (Graph Slepian) or lenovo-ym (Yang-Mills)."
+    },
+    {
+      "id": "OPP-2026-11-29-02",
+      "recommended_node": "pc-principal",
+      "alternate_node": "MSI",
+      "priority": "HIGH",
+      "readiness": "OPEN_FRONTIER_PROBLEM",
+      "title": "Breaking the 1 + Theta(1/d^2) Bounded-Depth Barrier via 2d-Legged Tensor Spectral Placements",
+      "summary": "Our verified Theorem 4.2 (2-witness secant barrier) proves that dyadic degree-class grouping + 4-legged rectangle price CANNOT exceed e(1/d) = 1 + 1/(2d(d-1)) - O(d^-4). Investigating multi-rectangle / 2d-legged star-chain placements in OpenAI's Euclidean asymptotic spectrum could push the depth-d exponent toward 1 + Omega(1/d^(3/2)) or 1 + Omega(1/d) — genuine 8.5+ historic breakthrough territory.",
+      "prerequisite_lemmas": ["LEM-OAI-2026-RECT-PRICE", "LEM-ERIKSSON-2026-LP-CEILING"],
+      "overlap_check": "Complements Track N without overlap."
+    },
+    {
+      "id": "OPP-2026-11-29-03",
+      "recommended_node": "pc-principal",
+      "alternate_node": "MSI",
+      "priority": "MEDIUM",
+      "readiness": "CROSS_DOMAIN_BRIDGE_TO_TRACK_N",
+      "title": "Depth-d Linear Circuit Lower Bounds for Bandlimited Slepian / Time-Frequency Submatrices P_T F_G P_Omega",
+      "summary": "Direct bridge to pc-principal's active Track N (graph-slepian-area-laws): determine the sharp (|T|/N, |Omega|/N) phase boundary above which the bandlimited Fourier restriction P_T F_G P_Omega requires N^{1+Omega(1)} depth-2 wires, combining Slepian eigenvalue decay with Theorem S+ and simultaneous rank+sparse rigidity.",
+      "prerequisite_lemmas": ["LEM-OBUCHI-2026-SPLUS", "LEM-ERIKSSON-2026-RIGID-DEPTHD"],
+      "linked_lluis_repos": ["lluiseriksson/graph-slepian-area-laws"]
+    },
+    {
+      "id": "OPP-2026-11-29-04",
+      "recommended_node": "MSI",
+      "alternate_node": "pc-principal",
+      "priority": "MEDIUM",
+      "readiness": "OPEN_FRONTIER_PROBLEM",
+      "title": "Bounded-Depth Linear Circuit Lower Bounds for Quasi-Random Non-Monomial Groups (PSL_2(F_q), S_n)",
+      "summary": "Extend our Block-Diagonal Monomial-Induction Theorem (Theorem 2.1, which covers M-groups and semidirect products A rtimes H) to quasi-random simple groups PSL_2(F_q) via principal-series representations induced from the Borel subgroup B = F_q rtimes (F_q^*/{+-1}).",
+      "prerequisite_lemmas": ["LEM-ERIKSSON-2026-NONABELIAN-BLOCK"]
+    },
+    {
+      "id": "OPP-2026-11-29-05",
+      "recommended_node": "lenovo-ym",
+      "priority": "LOW_INFORMATIONAL_ONLY",
+      "readiness": "NO_ACTION_REQUIRED",
+      "title": "Informational Note for lenovo-ym (Zero Interruption)",
+      "summary": "Zero-dependency Lean 4.36.0 constructive patterns (0 Classical.choice via Int.not_le.mp + Int.mul_nonneg + Nat.mod_eq_sub_mod) archived in contributions/2026-11-29_fourier-depth-extensions/lean/FourierExtensions.lean. Finite-group circuit complexity is orthogonal to 4D continuum Yang-Mills hRpoly; stay 100% focused on THE-ERIKSSON-PROGRAMME."
+    }
+  ]
+}

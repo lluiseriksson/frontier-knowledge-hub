@@ -1,0 +1,401 @@
+{
+  "all_passed": true,
+  "certificates": [
+    {
+      "id": "CERT-01-DHT-EXACT-DECOMP",
+      "passed": true,
+      "details": {
+        "cases": [
+          {
+            "N": 4,
+            "P": 5,
+            "exact_match": true
+          },
+          {
+            "N": 5,
+            "P": 41,
+            "exact_match": true
+          },
+          {
+            "N": 6,
+            "P": 13,
+            "exact_match": true
+          },
+          {
+            "N": 8,
+            "P": 17,
+            "exact_match": true
+          },
+          {
+            "N": 9,
+            "P": 37,
+            "exact_match": true
+          },
+          {
+            "N": 12,
+            "P": 13,
+            "exact_match": true
+          },
+          {
+            "N": 16,
+            "P": 17,
+            "exact_match": true
+          }
+        ]
+      },
+      "sha256": "676c197e42d5f7db768cb6171356d74defb7b0358a585fb40fa1e4ecc5879c6a"
+    },
+    {
+      "id": "CERT-02-DCT4-DST4-8COPY-F2N",
+      "passed": true,
+      "details": {
+        "cases": [
+          {
+            "N": 3,
+            "P": 73,
+            "monomial_dst4": true,
+            "E_from_dct4": true,
+            "F2N_from_8_dct4": true
+          },
+          {
+            "N": 4,
+            "P": 97,
+            "monomial_dst4": true,
+            "E_from_dct4": true,
+            "F2N_from_8_dct4": true
+          },
+          {
+            "N": 5,
+            "P": 41,
+            "monomial_dst4": true,
+            "E_from_dct4": true,
+            "F2N_from_8_dct4": true
+          },
+          {
+            "N": 6,
+            "P": 97,
+            "monomial_dst4": true,
+            "E_from_dct4": true,
+            "F2N_from_8_dct4": true
+          },
+          {
+            "N": 8,
+            "P": 193,
+            "monomial_dst4": true,
+            "E_from_dct4": true,
+            "F2N_from_8_dct4": true
+          },
+          {
+            "N": 12,
+            "P": 97,
+            "monomial_dst4": true,
+            "E_from_dct4": true,
+            "F2N_from_8_dct4": true
+          }
+        ]
+      },
+      "sha256": "2f98cdf1566c0c264ca518e4064580e0bbdc183b54a6d08f4a125d348db81831"
+    },
+    {
+      "id": "CERT-03-DCT2-DST2-DCT1-EXACT",
+      "passed": true,
+      "details": {
+        "cases": [
+          {
+            "N": 4,
+            "P": 97,
+            "monomial_dst2": true,
+            "E_from_dct2": true,
+            "dct4_submatrix_of_dct1": true
+          },
+          {
+            "N": 6,
+            "P": 97,
+            "monomial_dst2": true,
+            "E_from_dct2": true,
+            "dct4_submatrix_of_dct1": true
+          },
+          {
+            "N": 8,
+            "P": 193,
+            "monomial_dst2": true,
+            "E_from_dct2": true,
+            "dct4_submatrix_of_dct1": true
+          },
+          {
+            "N": 10,
+            "P": 241,
+            "monomial_dst2": true,
+            "E_from_dct2": true,
+            "dct4_submatrix_of_dct1": true
+          }
+        ]
+      },
+      "sha256": "317a27e79d7099a46398eb84d4a004959de73e96c24fa6270c26eef5e710e56c"
+    },
+    {
+      "id": "CERT-04-NONABELIAN-DIHEDRAL",
+      "passed": true,
+      "details": {
+        "cases": [
+          {
+            "m": 5,
+            "N": 10,
+            "P": 11,
+            "hom_ok": true,
+            "off_zero": true,
+            "diag_match": true
+          },
+          {
+            "m": 7,
+            "N": 14,
+            "P": 29,
+            "hom_ok": true,
+            "off_zero": true,
+            "diag_match": true
+          },
+          {
+            "m": 9,
+            "N": 18,
+            "P": 19,
+            "hom_ok": true,
+            "off_zero": true,
+            "diag_match": true
+          },
+          {
+            "m": 11,
+            "N": 22,
+            "P": 23,
+            "hom_ok": true,
+            "off_zero": true,
+            "diag_match": true
+          }
+        ]
+      },
+      "sha256": "4e720167d7428c77a9ada43a6ae9e14c300a88d8d140d13477f904cac1b0f496"
+    },
+    {
+      "id": "CERT-05-NONABELIAN-AFFINE",
+      "passed": true,
+      "details": {
+        "cases": [
+          {
+            "q": 5,
+            "N": 20,
+            "P": 11,
+            "hom_ok": true,
+            "off_zero": true,
+            "diag_match": true
+          },
+          {
+            "q": 7,
+            "N": 42,
+            "P": 29,
+            "hom_ok": true,
+            "off_zero": true,
+            "diag_match": true
+          },
+          {
+            "q": 11,
+            "N": 110,
+            "P": 23,
+            "hom_ok": true,
+            "off_zero": true,
+            "diag_match": true
+          }
+        ]
+      },
+      "sha256": "9894fbe81216e9ecab664734919b995cc4085222376b228f63be241983da91fc"
+    },
+    {
+      "id": "CERT-06-NONABELIAN-HEISENBERG-EXTRASPECIAL",
+      "passed": true,
+      "details": {
+        "cases": [
+          {
+            "group": "H_27",
+            "p": 3,
+            "m": 1,
+            "order": 27,
+            "P": 7,
+            "num_disjoint_blocks": 3,
+            "block_shape": [
+              6,
+              9
+            ],
+            "hom_ok": true,
+            "off_zero": true,
+            "diag_match": true,
+            "kron_residual_ok": true
+          },
+          {
+            "group": "H_125",
+            "p": 5,
+            "m": 1,
+            "order": 125,
+            "P": 11,
+            "num_disjoint_blocks": 5,
+            "block_shape": [
+              20,
+              25
+            ],
+            "hom_ok": true,
+            "off_zero": true,
+            "diag_match": true,
+            "kron_residual_ok": true
+          },
+          {
+            "group": "E_3^{1+4}",
+            "p": 3,
+            "m": 2,
+            "order": 243,
+            "P": 7,
+            "num_disjoint_blocks": 9,
+            "block_shape": [
+              18,
+              27
+            ],
+            "hom_ok": true,
+            "off_zero": true,
+            "diag_match": true,
+            "kron_residual_ok": true
+          }
+        ]
+      },
+      "sha256": "357b799308a71e98c8888951b9865452856748eec730d0c955db2345d570d493"
+    },
+    {
+      "id": "CERT-07-RIGIDITY-AND-NONABELIAN-EXPONENTS",
+      "passed": true,
+      "details": {
+        "d3_golden_ratio_exact": true,
+        "table": [
+          {
+            "d": 2,
+            "e_1_over_d": 1.207107,
+            "rank_rigidity_exp": 0.414214,
+            "sparse_rigidity_exp": 1.414214,
+            "heisenberg_exp": 1.138071,
+            "affine_and_extraspecial_inf_exp": 1.103553
+          },
+          {
+            "d": 3,
+            "e_1_over_d": 1.078689,
+            "rank_rigidity_exp": 0.618034,
+            "sparse_rigidity_exp": 1.236068,
+            "heisenberg_exp": 1.05246,
+            "affine_and_extraspecial_inf_exp": 1.039345
+          },
+          {
+            "d": 4,
+            "e_1_over_d": 1.040569,
+            "rank_rigidity_exp": 0.720759,
+            "sparse_rigidity_exp": 1.162278,
+            "heisenberg_exp": 1.027046,
+            "affine_and_extraspecial_inf_exp": 1.020285
+          },
+          {
+            "d": 5,
+            "e_1_over_d": 1.024621,
+            "rank_rigidity_exp": 0.780776,
+            "sparse_rigidity_exp": 1.123106,
+            "heisenberg_exp": 1.016414,
+            "affine_and_extraspecial_inf_exp": 1.012311
+          },
+          {
+            "d": 6,
+            "e_1_over_d": 1.016503,
+            "rank_rigidity_exp": 0.819804,
+            "sparse_rigidity_exp": 1.09902,
+            "heisenberg_exp": 1.011002,
+            "affine_and_extraspecial_inf_exp": 1.008252
+          },
+          {
+            "d": 7,
+            "e_1_over_d": 1.011823,
+            "rank_rigidity_exp": 0.847127,
+            "sparse_rigidity_exp": 1.082763,
+            "heisenberg_exp": 1.007882,
+            "affine_and_extraspecial_inf_exp": 1.005912
+          },
+          {
+            "d": 8,
+            "e_1_over_d": 1.008883,
+            "rank_rigidity_exp": 0.867295,
+            "sparse_rigidity_exp": 1.071068,
+            "heisenberg_exp": 1.005922,
+            "affine_and_extraspecial_inf_exp": 1.004442
+          },
+          {
+            "d": 9,
+            "e_1_over_d": 1.006918,
+            "rank_rigidity_exp": 0.882782,
+            "sparse_rigidity_exp": 1.062258,
+            "heisenberg_exp": 1.004612,
+            "affine_and_extraspecial_inf_exp": 1.003459
+          },
+          {
+            "d": 10,
+            "e_1_over_d": 1.005539,
+            "rank_rigidity_exp": 0.895043,
+            "sparse_rigidity_exp": 1.055385,
+            "heisenberg_exp": 1.003692,
+            "affine_and_extraspecial_inf_exp": 1.002769
+          }
+        ]
+      },
+      "sha256": "becf5621154fe6d8d9b28709b51fae68e091360aa5eaefce6e5163f4b4542786"
+    },
+    {
+      "id": "CERT-08-LP-CEILING-TWO-WITNESS-PROOF",
+      "passed": true,
+      "details": {
+        "checks": [
+          {
+            "d": 2,
+            "alpha": 0.207107,
+            "min_margin_over_all_theta": 0.0,
+            "ceiling_certified": true
+          },
+          {
+            "d": 3,
+            "alpha": 0.078689,
+            "min_margin_over_all_theta": 0.000105439,
+            "ceiling_certified": true
+          },
+          {
+            "d": 4,
+            "alpha": 0.040569,
+            "min_margin_over_all_theta": 0.0,
+            "ceiling_certified": true
+          },
+          {
+            "d": 5,
+            "alpha": 0.024621,
+            "min_margin_over_all_theta": 0.0,
+            "ceiling_certified": true
+          },
+          {
+            "d": 6,
+            "alpha": 0.016503,
+            "min_margin_over_all_theta": 7.7315e-05,
+            "ceiling_certified": true
+          },
+          {
+            "d": 8,
+            "alpha": 0.008883,
+            "min_margin_over_all_theta": 0.0,
+            "ceiling_certified": true
+          },
+          {
+            "d": 12,
+            "alpha": 0.00378,
+            "min_margin_over_all_theta": 1.6356e-05,
+            "ceiling_certified": true
+          }
+        ]
+      },
+      "sha256": "56b38e2706d05189bb12ae1c148c073aa5052a60e194746b8fca2909ad5ff472"
+    }
+  ]
+}
