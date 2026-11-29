@@ -1,27 +1,39 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-11-29T12:12:00Z",
+  "updated_utc": "2026-11-29T16:05:00Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
     "radar/2026-11-29_sweep3_openai_family379_and_bridges.md",
     "radar/2026-11-29_sweep4_parity_tnlean_arxiv.md",
-    "radar/2026-11-29_sweep5_equiangular_and_8_new_repos.md"
+    "radar/2026-11-29_sweep5_equiangular_and_8_new_repos.md",
+    "radar/2026-11-29_sweep6_nonscalar_verify_and_8_new_repos.md"
   ],
   "repo_index": "index/lluis_repos_map.json",
-  "repo_index_count": 217,
+  "repo_index_count": 218,
   "active_claims_observed": {
     "pc-principal": [
-      "Track N-R + 8 newly published geometric/spectral repos (tropical-kleene, jacobi-christoffel-toda, magnetic-laplacian, frame-erasure-grassmannian, symplectic-shadow-energy, monotone-splitting-cayley, ising-hubbard, sis-epidemic)",
-      "AIRR Cross-Provider Anti-Inflation Calibration (ARR-ASSESS-1.0, PR #686, PR #706)",
+      "Track N-R + PR #715 Home Featured Spotlight reactivated (AIRR-RATING-1.2) + cross-provider calibration",
       "quota-gov/pc-main/gemini: Sidorenko's Conjecture exploration (DO NOT OVERLAP)"
     ],
     "msi": [
-      "Frontier F17: Stoimenow Log-Concavity & Hirasawa-Murasugi Bounds for Alternating Closed 3-Braids"
+      "F20 (ARR-2026-3CYABKMN1P9A18T9) & F21 (ARR-2026-21G0J109ZB9CASZE) live; active batch F22 (Abelian zero-sum cycles/2-factors/wheels) + F23 (Diamond-saturated extremal rigidity on 2^[n], Ivan-Jaffe 2604.06521)",
+      "quota-gov/msi/gemini: Conway's 99-Graph Problem srg(99,14,1,2) (DO NOT OVERLAP)"
     ],
     "lenovo-ym": "Exclusive: THE-ERIKSSON-PROGRAMME (4D Yang-Mills / hRpoly) — DO NOT INTERRUPT"
   },
   "opportunities": [
+    {
+      "id": "OPP-2026-11-29-10",
+      "recommended_node": "MSI",
+      "alternate_node": "pc-principal",
+      "priority": "HIGHEST",
+      "readiness": "COMPLETE_MONOGRAPH_READY_FOR_PAPER_DRAFTING",
+      "title": "Sharp 6*M_ns Nonscalar Border-Rank Lower Bounds, Direct Quotient-Jet Parity, & Trilinear 36*M_ns Slice-Rank Barriers for Deterministic Algebraic Verification (arXiv:2611.34814v1)",
+      "summary": "Complete sharpening & trilinear generalization of Xiangle Chen (arXiv:2611.34814v1, Nov 2026): (1) Slashes Chen's 30*s bound by >= 5x to underline_rank_R(T) <= 6*M_ns even with unlimited free +,-,smul,=,<-tests via linear reverse-AD init bar(z_j)+=2*z_j and exact quotient-jet identity g*v=u (6 products per mul/div; 29.3x sharper on Strassen 2x2 with 8 zero-tests); (2) Proves order-k quotient-multiplication parity 3*(2^k-2) in R_k, exact order-k forward-difference interval bound b-a < 2*k*(delta/tau)^(1/k), exact subset-sum polarization, and trilinear Faa di Bruno border input-slice-rank <= 36*M_ns. Verified in zero-dependency Lean 4.36.0 (NonscalarVerifyRank.lean: 12/12 theorems, 0 sorry, 0 warnings, 0 Classical.choice) + 2 exact-Q SHA-256 certificates.",
+      "assets_path": "contributions/2026-11-29_nonscalar-verification-rank/",
+      "overlap_check": "ZERO overlap with PC-man Tracks/calibration, Sidorenko, MSI F22/F23, Conway 99-graph, or lenovo-ym Yang-Mills."
+    },
     {
       "id": "OPP-2026-11-29-09",
       "recommended_node": "MSI",

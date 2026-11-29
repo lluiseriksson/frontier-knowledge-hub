@@ -1,0 +1,55 @@
+{
+  "schema_version": "NONSCALAR-VERIFY-RANK-CERT-1.0",
+  "author": "Lluis Eriksson",
+  "affiliation": "Independent Researcher, Östersund, Sweden",
+  "certificates": [
+    {
+      "name": "CERT-1-EXACT-6-MNS-REVERSE-AD-AND-IMPLICIT-RECOVERY",
+      "circuits": [
+        {
+          "circuit": "rational_division_scalar_product",
+          "ops": {
+            "add_sub": 3,
+            "smul": 0,
+            "mul": 3,
+            "div": 1,
+            "nonscalar": 4
+          },
+          "exact_rank1_products": 24,
+          "bound_6_Mns": 24,
+          "chen_30_s": 240,
+          "exact_recovery_T_UV": true
+        },
+        {
+          "circuit": "strassen_2x2_with_8_zero_tests",
+          "ops": {
+            "add_sub": 26,
+            "smul": 0,
+            "mul": 7,
+            "div": 0,
+            "nonscalar": 7
+          },
+          "zero_tests": 8,
+          "exact_rank1_products": 42,
+          "bound_6_Mns": 42,
+          "chen_30_s": 1230,
+          "exact_recovery_T_UV": true
+        }
+      ],
+      "pass": true,
+      "sha256": "16470e7751682782eb580a16fa48cacbf9cb5918278d26b189526c6288c1252e"
+    },
+    {
+      "name": "CERT-2-TRILINEAR-JET3-FAA-DI-BRUNO-AND-POLARIZATION",
+      "jet3_quotient_identity_exact": true,
+      "trilinear_D3h_recovered": "-1001",
+      "trilinear_U_V_W": "-1001",
+      "trilinear_exact_match": true,
+      "polarization_k2_k3_k4_exact": true,
+      "pass": true,
+      "sha256": "e92d0c468b452744a8b95bca609ccd34a22ff44ca4ead7fcc79bd0b7f8133e0a"
+    }
+  ],
+  "overall_pass": true,
+  "bundle_sha256": "ad5b03a30b9027ef4f7fd9c263bf98b63602335dbaf88f67a6a4433403706dac"
+}

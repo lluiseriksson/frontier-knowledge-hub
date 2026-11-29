@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-11-29T12:12:00Z",
+  "updated_utc": "2026-11-29T16:05:00Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -202,6 +202,42 @@
       ],
       "certificates": ["CERT-1-EXPLICIT-SEIDEL-AND-EXACT-Q-GRAM-CONSTRUCTIONS", "CERT-2-SEVEN-SEED-EXACT-SHARP-THRESHOLDS"],
       "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 warnings, 0 Classical.choice) + exact Z Seidel minimal polynomials & Q-LDL^T PSD/rank certificates + Bukh-Cox (2020) Thm 2(a)",
+      "confidence": "formal"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-NONSCALAR-VERIFY-6MNS",
+      "title": "Sharp 6*M_ns Nonscalar Border-Rank Lower Bound & Direct Quotient-Jet Parity for Deterministic Algebraic Verification",
+      "domain": "Algebraic Complexity / Bilinear Verification / Border Rank",
+      "statement": "For any bilinear map T : R^p x R^q -> R^m decided by a real decision tree using at most M_ns = q_mul + q_div nonscalar operations per path (with UNLIMITED free additions, subtractions, scalar multiplications, equality tests, and sign comparisons), underline_rank_C(T) <= underline_rank_R(T) <= 6 * M_ns <= 6 * s. Slashes Xiangle Chen's 30*s bound (arXiv:2611.34814v1) by >= 5x and upgrades to the nonscalar model via linear reverse-AD init bar(z_j) += 2*z_j (0 products) and direct quotient-jet differentiation g*v = u (2 forward + 4 reverse = 6 products per division, matching multiplication).",
+      "source": "contributions/2026-11-29_nonscalar-verification-rank/NOTE.md",
+      "lean_declarations": [
+        "NonscalarVerifyRank.jet2_mul_ab",
+        "NonscalarVerifyRank.jet2_sq_ab",
+        "NonscalarVerifyRank.jet2_div_ab_identity",
+        "NonscalarVerifyRank.jet2_div_reverse_adjoint_identity",
+        "NonscalarVerifyRank.jet2PathBudget_eq_six_mul_nonscalar",
+        "NonscalarVerifyRank.strict_5x_dominance_over_chen"
+      ],
+      "certificates": ["CERT-1-EXACT-6-MNS-REVERSE-AD-AND-IMPLICIT-RECOVERY"],
+      "trust_base": "Zero-dependency Lean 4.36.0 (12/12 theorems, 0 sorry, 0 warnings, 0 Classical.choice) + exact Q reverse-AD verifier",
+      "confidence": "formal"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-TRILINEAR-VERIFY-36MNS",
+      "title": "Order-k Exterior Jet Quotient Parity, Forward-Difference Lemma, & Trilinear 36*M_ns Border Slice-Rank Barrier",
+      "domain": "Algebraic Complexity / Multilinear Tensors / Slice Rank",
+      "statement": "In R_k = R[a_1,...,a_k]/(a_i^2), both multiplication and division (via g*v = u) introduce at most 2^k - 2 partition-rank-1 cross-terms on forward and 2*(2^k - 2) on reverse (total 3*(2^k - 2) per nonscalar gate). Combined with the order-k forward-difference interval bound b - a < 2*k*(delta/tau)^(1/k) (using sum C(k,j) = 2^k) and exact subset-sum polarization, trilinear Faa di Bruno implicit differentiation yields border input-slice-rank <= (18 + 3*6)*M_ns = 36*M_ns for deterministic trilinear verification y = T(u, v, w).",
+      "source": "contributions/2026-11-29_nonscalar-verification-rank/NOTE.md",
+      "lean_declarations": [
+        "NonscalarVerifyRank.jet3_div_123_identity",
+        "NonscalarVerifyRank.trilinear_faa_di_bruno_budget",
+        "NonscalarVerifyRank.forward_diff_binom_sum",
+        "NonscalarVerifyRank.order_k_interval_bound",
+        "NonscalarVerifyRank.polarization_k2",
+        "NonscalarVerifyRank.polarization_k3"
+      ],
+      "certificates": ["CERT-2-TRILINEAR-JET3-FAA-DI-BRUNO-AND-POLARIZATION"],
+      "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 warnings, 0 Classical.choice) + exact Q Jet3 Faa di Bruno verifier",
       "confidence": "formal"
     }
   ]
