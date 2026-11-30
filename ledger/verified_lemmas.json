@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-11-30T18:16:00Z",
+  "updated_utc": "2026-11-30T18:29:30Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -1181,6 +1181,41 @@
         "RadiciSalaUniversal.higher_degree_circuit_exponent_decay"
       ],
       "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + AST-pure Python Q SHA-256 c009f94a260c4f1f",
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-NONABELIAN-CM-DRB-MT-DIVISION-CRITERION",
+      "domain": "arithmetic-geometry-motives-cm-periods",
+      "title": "Non-Abelian Left-Equivariant Weight Bookkeeping, Division-Algebra Multiplicity-Free Criterion, Dicyclic/Hamiltonian-Amitsur Families, & Explicit Zero-Divisor Obstructions for G_dRB = MT",
+      "statement": "For any Galois CM field E/Q with group G = Gal(E/Q) and central complex conjugation c in Z(G), w([tau]_Psi) = 1_{tau*Psi^{-1}} is a CM type and strictly left G-equivariant, yielding X*(MT(A_E)) tensor Q ~= Q*1_G + Q[G]^- as left Q[G]-modules. Thus Q[G]^- is multiplicity-free iff it is a direct product of division algebras; when every factor also contains a nonzero {0, +-1} vector, G_dRB(B) = MT(B) unconditionally. This holds for ALL Dic_n x C_2^a (n>=2, a>=0, including all Q_{2^k}) via Ramanujan central idempotents, and for Q_8 x C_2^a x A_odd iff ord_p(2) is odd for all primes p | |A_odd| (e.g. Q_8 x C_7), while D_8, Q_8 x C_3, and Q_{2^k} x C_p (k>=4, Hilbert reciprocity) fail via explicit zero-divisors.",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-11-30_nonabelian-cm-drb-mt-koblitz-ogus/lean/NonAbelianCMdRB.lean",
+      "lean_decls": [
+        "NonAbelianCMdRB.CMGroup.weightFn_is_cm_type",
+        "NonAbelianCMdRB.CMGroup.weightFn_left_equivariant",
+        "NonAbelianCMdRB.CMGroup.cm_type_inv_is_cm_type",
+        "NonAbelianCMdRB.CMGroup.weightFn_one_inv",
+        "NonAbelianCMdRB.quat_int_norm_zero_iff",
+        "NonAbelianCMdRB.q8_c3_explicit_zero_divisor",
+        "NonAbelianCMdRB.q16_c7_explicit_zero_divisor",
+        "NonAbelianCMdRB.d8_explicit_zero_divisor",
+        "NonAbelianCMdRB.hasse_ord2_parity_witnesses"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice, 8 zero-axiom thms) + AST-pure Python Q SHA-256 7d427d81c2b4f950",
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-KOBLITZ-OGUS-GAMMA-BETA-BIDIRECTIONAL",
+      "domain": "arithmetic-geometry-motives-cm-periods",
+      "title": "Complete Bidirectional Galois-Invariant Koblitz-Ogus Gamma-Monomial Equivalence for Fermat Curves via 6-Line Telescoping Identity",
+      "statement": "For every N >= 3, m = (m_1,...,m_{N-1}) in Z^{N-1}, and k in (1/2)Z: prod_{r=1}^{N-1} Gamma(<u*r/N>)^{m_r} in Qbar^* * pi^k for all u in (Z/NZ)^* iff sum_{r=1}^{N-1} m_r <u*r/N> = k for all u in (Z/NZ)^*. Proved without distribution relations via the exact Gal(Q(mu_N)/Q)-equivariant telescoping identity 2N[r] = 2r*rho(1) + sum_{j=1}^{N-2} 2*c_j(e_r)*beta(1, j) resolving Krisman hexagon:2611.01273v1 Remark 5.2.",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-11-30_nonabelian-cm-drb-mt-koblitz-ogus/lean/NonAbelianCMdRB.lean",
+      "lean_decls": [
+        "NonAbelianCMdRB.betaWeightSum_closed",
+        "NonAbelianCMdRB.koblitz_ogus_gamma_beta_universal"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + AST-pure Python Q SHA-256 7d427d81c2b4f950 (5322 identities N=3..30)",
       "verified_date": "2026-11-30"
     }
   ]
