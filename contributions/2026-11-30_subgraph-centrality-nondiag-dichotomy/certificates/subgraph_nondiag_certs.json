@@ -1,0 +1,99 @@
+{
+  "contribution": "OPP-2026-11-30-21",
+  "sha256": "c66f9c88fe1078624c401599ff1aa3ec5df70195bfabb3670580189b11bde89d",
+  "target_arxiv": "2111.06944",
+  "target_problem": "Deniskin & Benzi (2021) Open Problem 1 (left open by Okidoki9903/unsolved-science#88)",
+  "theorem1_minimal_4x4_beta1": {
+    "beta_star": "1",
+    "diag_v0_k1_k2_k3": [
+      1,
+      6,
+      16
+    ],
+    "diag_v1_k1_k2_k3": [
+      2,
+      4,
+      16
+    ],
+    "dimension": 4,
+    "exact_diff_poly": "beta * (beta - 1)",
+    "matrix_A4": [
+      [
+        1,
+        0,
+        2,
+        1
+      ],
+      [
+        0,
+        2,
+        0,
+        2
+      ],
+      [
+        2,
+        2,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        2,
+        1
+      ]
+    ],
+    "power_law": "A4^4 = 4 * A4^3 (exact, hence A4^k = 4^(k-1)*J4 for all k >= 3)",
+    "status": "PASS",
+    "strongly_connected": true,
+    "taylor_diff_k0_to_30_at_beta1": "0"
+  },
+  "theorem2_loopless_8x8_and_simple01_12x12": {
+    "loopless_8x8_beta1": {
+      "beta_star": "1",
+      "diag_v0_k2_k4_k6": [
+        6,
+        216,
+        3456
+      ],
+      "diag_v1_k2_k4_k6": [
+        12,
+        144,
+        3456
+      ],
+      "dimension": 8,
+      "loopless": true,
+      "power_law": "A8^8 = 24 * A8^6",
+      "strongly_connected": true,
+      "taylor_diff_k0_to_24": "0"
+    },
+    "simple_unweighted_12x12_beta_sqrt6": {
+      "beta_star": "sqrt(6) (algebraic integer, beta^2 = 6)",
+      "diag_v0_k2_k4_k6": [
+        1,
+        6,
+        16
+      ],
+      "diag_v1_k2_k4_k6": [
+        2,
+        4,
+        16
+      ],
+      "dimension": 12,
+      "edge_count": 24,
+      "entries_in_01": true,
+      "exact_diff_poly": "beta^2 * (beta^2 - 6) / 12",
+      "loopless": true,
+      "power_law": "A12^10 = 4 * A12^8 (and top-left 4x4 block satisfies (A12^{2k})_{0..3,0..3} = A4^k for all k >= 0)",
+      "strongly_connected": true,
+      "taylor_diff_k0_to_24_at_beta2_eq_6": "0"
+    },
+    "status": "PASS"
+  },
+  "theorem3_sharpness_n_le_3_and_dichotomy": {
+    "minimal_counterexample_dimension": 4,
+    "n_le_3_open_problem_1_true": true,
+    "positive_boundary": "At most one defective eigenvalue lambda_0, with max Jordan block size <= 2",
+    "status": "PASS"
+  }
+}

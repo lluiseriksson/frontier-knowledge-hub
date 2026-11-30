@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-11-30T06:44:02Z",
+  "updated_utc": "2026-11-30T09:07:54Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -16,7 +16,8 @@
     "radar/2026-11-30_global_1plus2_goldbach_li_shen.md",
     "radar/2026-11-30_6paper_aqft_magic_nis_ds_cluster.md",
     "radar/2026-11-30_ergodex_ramsey_6_6_le_144.md",
-    "radar/2026-11-30_sweep10_permutohedron_hall_and_3_new_repos.md"
+    "radar/2026-11-30_sweep10_permutohedron_hall_and_3_new_repos.md",
+    "radar/2026-11-30_sweep11_opp19_queue_and_subgraph_p1.md"
   ],
   "repo_index": "index/lluis_repos_map.json",
   "repo_index_count": 242,
@@ -31,6 +32,22 @@
     "lenovo-ym": "Exclusive: THE-ERIKSSON-PROGRAMME (4D Yang-Mills / hRpoly) + Opus 5.5 cross-provider calibrations — DO NOT INTERRUPT"
   },
   "opportunities": [
+    {
+      "id": "OPP-2026-11-30-21",
+      "recommended_node": "MSI",
+      "alternate_node": "pc-principal",
+      "priority": "HIGHEST",
+      "readiness": "COMPLETE_MONOGRAPH_READY_FOR_PAPER_DRAFTING",
+      "title": "Complete Resolution of Deniskin-Benzi Open Problem 1 (arXiv:2111.06944): Minimal 4x4 Integer & 12-Vertex Simple {0,1} Digraph Counterexamples and Exact n <= 3 / Jordan Dichotomy",
+      "summary": "Completely resolves Open Problem 1 of Deniskin & Benzi (arXiv:2111.06944, 2021; explicitly left unsolved by Okidoki9903/unsolved-science#88): (1) Minimal 4x4 irreducible doubly 4-regular integer matrix A4 in {0,1,2}^(4x4) (Jordan form [4] + J_3(0), A4^4 = 4*A4^3) satisfies [e^(beta*A4)]_00 - [e^(beta*A4)]_11 = beta*(beta - 1) = 0 at exact integer beta* = 1 while [A4]_00 = 1 != 2 = [A4]_11 (disproving Open Problem 1 for every n >= 4); (2) Bipartite lifts yield an 8-vertex loopless strongly connected integer digraph vanishing at integer beta* = 1 and a 12-vertex SIMPLE, LOOPLESS, UNWEIGHTED {0,1} strongly connected digraph (24 edges, A12^10 = 4*A12^8) vanishing at the algebraic integer beta* = sqrt(6); (3) Positive Boundary Theorem proves cospectrality holds for EVERY algebraic matrix with <= 1 defective eigenvalue of Jordan block size <= 2, and exact tr(N^2) = 0 nonnegativity obstruction for J_3(lambda) proves Open Problem 1 is UNCONDITIONALLY TRUE for ALL n <= 3 (establishing n = 4 as the exact minimal counterexample dimension). Pure-Z/Q SHA-256 c66f9c88fe107862 PASS + zero-dep Lean 4.36.0 SubgraphCentralityNonDiag.lean 9/9 theorems (-DwarningAsError=true, 0 sorry, 0 Classical.choice).",
+      "assets_path": "contributions/2026-11-30_subgraph-centrality-nondiag-dichotomy/",
+      "linked_lluis_repos": [
+        "lluiseriksson/spectral-graph-extremal-geometry",
+        "lluiseriksson/matrix-logdet-means-resolvent-perron",
+        "lluiseriksson/dynamical-lyapunov-riccati-floquet"
+      ],
+      "overlap_check": "ZERO overlap with pc-main Erdos #86 (HypercubeC4), MSI F20-F25, or lenovo-ym Yang-Mills."
+    },
     {
       "id": "OPP-2026-11-30-20",
       "recommended_node": "MSI",
@@ -301,7 +318,10 @@
         "contributions/2026-11-30_ramsey-goodman-cascade/lean/RamseyGoodmanCascade.lean"
       ],
       "summary": "PC-main knowledge-scout paused at 15.8% weekly Gemini quota (reset Dec 3). MSI takes over knowledge-scout duties: audit & build pre-archive contributions on the 5 queued links above and compile the 7 staged zero-dependency Lean 4.36.0 files with -DwarningAsError=true.",
-      "staged_lean_files_status": "ALL 7/7 COMPILED & VERIFIED ON MSI (-DwarningAsError=true, 0 sorry, 0 Classical.choice)"
+      "staged_lean_files_status": "ALL 7/7 COMPILED & VERIFIED ON MSI (-DwarningAsError=true, 0 sorry, 0 Classical.choice)",
+      "processed_links": [
+        "https://github.com/Okidoki9903/unsolved-science/pull/88 -> RESOLVED OPEN PROBLEM 1 COMPLETELY in OPP-2026-11-30-21 (Contribution #15)!"
+      ]
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-11-30T06:44:02Z",
+  "updated_utc": "2026-11-30T09:07:54Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -621,6 +621,43 @@
         "permutohedron_hall_certs.json#theorem3_nmp_resolution"
       ],
       "trust_base": "Zero-dependency Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + pure-stdlib exact-Z verifier PASS",
+      "confidence": "formal"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-SUBGRAPH-OPEN-PROB1-DISPROOF",
+      "title": "Minimal 4x4 Integer (beta=1), 8-Vertex Loopless (beta=1), and 12-Vertex Simple {0,1} (beta=sqrt(6)) Digraph Disproofs of Deniskin-Benzi Open Problem 1",
+      "domain": "Spectral Graph Theory / Matrix Functions / Algebraic Graph Theory",
+      "statement": "Deniskin & Benzi (arXiv:2111.06944) Open Problem 1 is FALSE for every n >= 4: the irreducible doubly 4-regular integer matrix A4 = [[1,0,2,1],[0,2,0,2],[2,2,0,0],[1,0,2,1]] satisfies A4^k = 4^(k-1)*J4 for all k >= 3 and [e^(beta*A4)]_00 - [e^(beta*A4)]_11 = beta*(beta - 1) = 0 at beta = 1 while [A4]_00 = 1 != 2 = [A4]_11. Bipartite lifts yield an 8-vertex loopless integer digraph at beta = 1 and a 12-vertex simple loopless unweighted {0,1} strongly connected digraph (24 edges) at the algebraic integer beta = sqrt(6).",
+      "source": "contributions/2026-11-30_subgraph-centrality-nondiag-dichotomy/NOTE.md",
+      "lean_declarations": [
+        "SubgraphCentralityNonDiag.A4_nonneg_bounded",
+        "SubgraphCentralityNonDiag.A4_doubly_regular_4",
+        "SubgraphCentralityNonDiag.A4_non_cospectral_and_beta1_cancel",
+        "SubgraphCentralityNonDiag.A4_pow_ge3_exact",
+        "SubgraphCentralityNonDiag.A4_diag_eq_all_ge3",
+        "SubgraphCentralityNonDiag.bipartite_lifts_exact_cancel"
+      ],
+      "certificates": [
+        "subgraph_nondiag_certs.json#theorem1_minimal_4x4_beta1",
+        "subgraph_nondiag_certs.json#theorem2_loopless_8x8_and_simple01_12x12"
+      ],
+      "trust_base": "Zero-dependency Lean 4.36.0 (9/9 theorems, -DwarningAsError=true, 0 sorry, 0 Classical.choice) + pure-stdlib exact-Z/Q verifier PASS (SHA-256 c66f9c88fe107862)",
+      "confidence": "formal"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-SUBGRAPH-N3-JORDAN-DICHOTOMY",
+      "title": "Exact Positive Jordan-Structure Boundary (<= 1 Defective Eigenvalue of Block Size <= 2) and Unconditional n <= 3 Sharpness for Deniskin-Benzi Open Problem 1",
+      "domain": "Spectral Graph Theory / Matrix Analysis / Transcendental Number Theory",
+      "statement": "For any n x n algebraic matrix A having at most one defective eigenvalue lambda_0 with max Jordan block size <= 2 and any algebraic beta != 0, Lindemann-Weierstrass implies [e^(beta*A)]_ii = [e^(beta*A)]_jj => i and j are cospectral. For nonnegative algebraic matrices of order n <= 3, the remaining single-block J_3(lambda) case is ruled out because tr((A - lambda*I)^2) = sum N_ii^2 + 2*sum_{i<j} N_ij*N_ji = 0 forces N_ii = 0 and N_ij*N_ji = 0 (strictly triangular after permutation, all vertices cospectral). Thus Open Problem 1 holds for all n <= 3 and n = 4 is sharp.",
+      "source": "contributions/2026-11-30_subgraph-centrality-nondiag-dichotomy/NOTE.md",
+      "lean_declarations": [
+        "SubgraphCentralityNonDiag.positive_boundary_single_j2",
+        "SubgraphCentralityNonDiag.n3_j3_nonneg_forces_zero_diag_and_2cycles"
+      ],
+      "certificates": [
+        "subgraph_nondiag_certs.json#theorem3_sharpness_n_le_3_and_dichotomy"
+      ],
+      "trust_base": "Zero-dependency Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + pure-stdlib exact-Z verifier PASS (SHA-256 c66f9c88fe107862)",
       "confidence": "formal"
     }
   ]
