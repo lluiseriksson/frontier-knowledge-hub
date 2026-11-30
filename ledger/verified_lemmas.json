@@ -278,6 +278,40 @@
       "certificates": ["spherical_rellich_certs.json#refined_1d_mobius_sos"],
       "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 warnings, 0 Classical.choice) + exact-Q Mobius SOS & 2-term Rayleigh verifier (SHA-256 55aac1b03402456e)",
       "confidence": "formal"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-ZMOMENT-CHRISTOFFEL-REPULSION",
+      "title": "Unit-Interval Exclusion, Exact Lagrange-Christoffel Formula, Outer-Repulsion Interlacing, & Universal Gap Bound for Truncated Z-Moments",
+      "domain": "Moment Problems / Orthogonal Polynomials / Discrete Convex Geometry",
+      "statement": "For every I-representable odd-order moment vector m = (m_1, ..., m_{2r-1}) on Z with extremal Hamburger measure sum_{j=1}^r lam_j delta_{y_j}: (1) No open integer interval (a, a+1) contains two Hamburger nodes y_j < y_{j+1}; (2) For any non-integer node y_k in (a, a+1), the reduced orthogonal polynomial qtilde_{r-1} of M_a(m) satisfies qtilde_{r-1}(y_j) = C_a / (lam_j * B_a(y_j) * q_r'(y_j)) with C_a = (sum_j 1/(lam_j * B_a(y_j) * q_r'(y_j)^2))^(-1) < 0, forcing strict two-sided outer-repulsion interlacing z_1 < y_1 < ... < z_{k-1} < y_{k-1} < y_k < y_{k+1} < z_k < ... < y_r < z_{r-1}; (3) Universal Hamburger-vs-Z gap lower bound tau_Z(m) - tau_R(m) >= max_{a in A_H(m)} (-C_a) > 0 (exact equality at r=1; 14/3 vs 5 on Infusino-Onnis Example 6.2), and M_a o M_b = M_b o M_a.",
+      "source": "contributions/2026-11-29_truncated-z-moment-block-pivot/NOTE.md",
+      "lean_declarations": [
+        "TruncatedZMomentPivot.latticeBlock_nonneg",
+        "TruncatedZMomentPivot.latticeBlock_pos_outside",
+        "TruncatedZMomentPivot.christoffel_block_comm"
+      ],
+      "certificates": ["z_moment_pivot_certs.json#lagrange_christoffel_repulsion_and_commutativity"],
+      "trust_base": "Pure-stdlib exact-Q verifier PASS (SHA-256 6f5cd454f8da54c5); Lean 4.36.0 draft TruncatedZMomentPivot.lean staged (compile pending host Windows lean.exe stall recovery or MSI compile)",
+      "confidence": "exact_Q_certified_lean_staged"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-ZMOMENT-BLOCK-PIVOT-DESCENT",
+      "title": "Exact Contiguous-Run Block-Shift Identities, No-Spurious-Local-Minima Theorem, & Root-Free Pure-Q BlockPivotZ Algorithm",
+      "domain": "Moment Problems / Discrete Optimization / Exact Rational Algorithms",
+      "statement": "For any I-representable m = (m_1, ..., m_{2r-1}) on Z and any lattice-block polynomial p = T_{b,s} R in E_{2r} with unique Vandermonde weights (w_z)_{z in Z(p)} computed in O(r^2) pure-Q arithmetic via Lagrange interpolation, shifting a contiguous s-block run T_{b,s}(x) = prod_{i=0}^{2s-1}(x - b - i) by +-1 satisfies Phi_m(T_{b-1,s} R) - Phi_m(T_{b,s} R) = (2s)! * R(b + 2s - 1) * w_{b+2s-1} and Phi_m(T_{b+1,s} R) - Phi_m(T_{b,s} R) = (2s)! * R(b) * w_b with R > 0. Consequently Phi_m has NO spurious local minima on E_{2r} under contiguous-run unit shifts: every local minimum satisfies w_z >= 0 everywhere and is certifiably the unique global optimum (zero primal-dual gap). The resulting BlockPivotZ algorithm terminates in finitely many O(r^2) exact-Q pivots from ANY initial p^(0) in E_{2r}, eliminating both Infusino-Onnis's O(r!) factorial recursion and irrational Hamburger root-finding.",
+      "source": "contributions/2026-11-29_truncated-z-moment-block-pivot/NOTE.md",
+      "lean_declarations": [
+        "TruncatedZMomentPivot.fallProd_left_shift_diff",
+        "TruncatedZMomentPivot.fallProd_right_shift_diff",
+        "TruncatedZMomentPivot.contiguous_run_left_shift_endpoint",
+        "TruncatedZMomentPivot.contiguous_run_right_shift_endpoint",
+        "TruncatedZMomentPivot.strict_descent_on_negative_weight",
+        "TruncatedZMomentPivot.primal_dual_zero_gap",
+        "TruncatedZMomentPivot.example_6_2_exact_certificate"
+      ],
+      "certificates": ["z_moment_pivot_certs.json#block_pivot_z_root_free_exact_Q"],
+      "trust_base": "Pure-stdlib exact-Q verifier PASS (Example 6.2 + root-free r=1..6 touching-block cases, SHA-256 6f5cd454f8da54c5); Lean 4.36.0 draft TruncatedZMomentPivot.lean staged (compile pending host Windows lean.exe stall recovery or MSI compile)",
+      "confidence": "exact_Q_certified_lean_staged"
     }
   ]
 }

@@ -1,0 +1,124 @@
+{
+  "contribution": "2026-11-29_truncated-z-moment-block-pivot",
+  "target_paper": "arXiv:2611.34748v1 (Infusino-Onnis, Nov 25, 2026)",
+  "arithmetic": "exact_Q_fractions_zero_float",
+  "checks": {
+    "block_pivot_z_root_free_exact_Q": {
+      "status": "PASS",
+      "example_6_2_pivots_from_pH": 1,
+      "example_6_2_pivots_from_naive": 8,
+      "example_6_2_tau_Z": "37",
+      "root_free_exact_Q_cases": [
+        {
+          "name": "r1_basic",
+          "r": 1,
+          "pivots_from_root_free_start": 4,
+          "optimal_blocks": [
+            1
+          ],
+          "tau_Z": "1",
+          "tau_R": "1",
+          "gap_tauZ_minus_tauR": "0"
+        },
+        {
+          "name": "r2_touching",
+          "r": 2,
+          "pivots_from_root_free_start": 4,
+          "optimal_blocks": [
+            -2,
+            0
+          ],
+          "tau_Z": "43/6",
+          "tau_R": "119/18",
+          "gap_tauZ_minus_tauR": "5/9"
+        },
+        {
+          "name": "r3_asymmetric",
+          "r": 3,
+          "pivots_from_root_free_start": 9,
+          "optimal_blocks": [
+            -5,
+            1,
+            6
+          ],
+          "tau_Z": "144957/10",
+          "tau_R": "912117639/64670",
+          "gap_tauZ_minus_tauR": "2531928/6467"
+        },
+        {
+          "name": "r4_spread",
+          "r": 4,
+          "pivots_from_root_free_start": 19,
+          "optimal_blocks": [
+            -9,
+            -2,
+            4,
+            11
+          ],
+          "tau_Z": "510385672/15",
+          "tau_R": "8799115622096302952/259833293715",
+          "gap_tauZ_minus_tauR": "2793137285596032/17322219581"
+        },
+        {
+          "name": "r5_touching_tight",
+          "r": 5,
+          "pivots_from_root_free_start": 14,
+          "optimal_blocks": [
+            -6,
+            -3,
+            0,
+            3,
+            5
+          ],
+          "tau_Z": "10952414",
+          "tau_R": "5859955306/539",
+          "gap_tauZ_minus_tauR": "43395840/539"
+        },
+        {
+          "name": "r6_multiscale",
+          "r": 6,
+          "pivots_from_root_free_start": 32,
+          "optimal_blocks": [
+            -15,
+            -9,
+            -2,
+            4,
+            12,
+            17
+          ],
+          "tau_Z": "468057335573837/14",
+          "tau_R": "78438806546165102578304206641607489619033/2347960641749909419717597526",
+          "gap_tauZ_minus_tauR": "29889655835271220285679618647691673600/1173980320874954709858798763"
+        }
+      ]
+    },
+    "lagrange_christoffel_repulsion_and_commutativity": {
+      "status": "PASS",
+      "exact_rational_node_checks": [
+        {
+          "name": "r2_rational_nodes",
+          "r": 2,
+          "true_gap_tauZ_minus_tauR": "99/16",
+          "thm3_max_neg_C_a": "99/26",
+          "commutativity_pairs_verified": 0
+        },
+        {
+          "name": "r3_rational_nodes",
+          "r": 3,
+          "true_gap_tauZ_minus_tauR": "1587316931/11943936",
+          "thm3_max_neg_C_a": "113359640625/1807728256",
+          "commutativity_pairs_verified": 3
+        },
+        {
+          "name": "r4_rational_nodes",
+          "r": 4,
+          "true_gap_tauZ_minus_tauR": "5116667309455/1289945088",
+          "thm3_max_neg_C_a": "1112103178848135899425/413448021753916608",
+          "commutativity_pairs_verified": 6
+        }
+      ]
+    }
+  },
+  "overall": "ALL PASS",
+  "sha256": "6f5cd454f8da54c53099cf7059aaaaefbd2e7afacba65a49f2af06ea3d72cb9b"
+}
