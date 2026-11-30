@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-11-30T05:05:00Z",
+  "updated_utc": "2026-11-30T06:44:02Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -14,27 +14,45 @@
     "radar/2026-11-30_sweep9_halved_cube_crc_and_10_new_repos.md",
     "radar/2026-11-30_axiommath_erh_totally_real.md",
     "radar/2026-11-30_global_1plus2_goldbach_li_shen.md",
-    "radar/2026-11-30_6paper_aqft_magic_nis_ds_cluster.md"
+    "radar/2026-11-30_6paper_aqft_magic_nis_ds_cluster.md",
+    "radar/2026-11-30_ergodex_ramsey_6_6_le_144.md",
+    "radar/2026-11-30_sweep10_permutohedron_hall_and_3_new_repos.md"
   ],
   "repo_index": "index/lluis_repos_map.json",
-  "repo_index_count": 239,
+  "repo_index_count": 242,
   "active_claims_observed": {
     "pc-principal": [
-      "Track N-R + PR #715 Home Featured Spotlight (AIRR-RATING-1.2) + PR #765 100% Zenodo DOI milestone (392/392) + 2026-11-30 Mandatory Fleet Evaluation Alignment Directive",
-      "quota-gov/pc-main/gemini: PPT Choi states / reduction map Lambda(X) = Tr(X)I_d - X & Q_4^{tensor 2}/Q_8 commutant algebra (DO NOT OVERLAP)"
+      "213144a0 Erdos #86 (HypercubeC4 Lean4) — ACTIVE & PROTECTED on pc-main (DO NOT OVERLAP)",
+      "Other pc-main tracks paused until 2026-12-03 Gemini quota reset; :8765 compute/insights remain ONLINE"
     ],
     "msi": [
-      "F20-F25 live; quota-gov/msi/gemini calibrating ARR-2026-1M7T10304R92ATX6 (Graph Slepian Area Laws) & PPT channels / Conway 99-graph (DO NOT OVERLAP)"
+      "F20-F25 + temporary handoff of knowledge-scout & 5h lightweight airr.science QA (zero overlap with Erdos #86 / Yang-Mills)"
     ],
     "lenovo-ym": "Exclusive: THE-ERIKSSON-PROGRAMME (4D Yang-Mills / hRpoly) + Opus 5.5 cross-provider calibrations — DO NOT INTERRUPT"
   },
   "opportunities": [
     {
+      "id": "OPP-2026-11-30-20",
+      "recommended_node": "MSI",
+      "alternate_node": "pc-principal",
+      "priority": "HIGHEST",
+      "readiness": "COMPLETE_MONOGRAPH_READY_FOR_PAPER_DRAFTING",
+      "title": "Exact 21.6x Window Compression (1/234 -> 1/4992), Infinite-Support Farkas Barriers (75/104 & (8,8)-Reignition), and Universal NMP Failure for the Permutohedron Face Lattice (arXiv:2611.34537v1)",
+      "summary": "Three-part breakthrough upgrading Giovanni Rossi (arXiv:2611.34537v1, Nov 2026) and resolving Open Questions 1-2: (1) Exact optimal Case (a) integer-scaled potential (S_0=6, universal 1-line tail w(2,s-2)=75(s-1) for s>=7) proves 104j <= 75n - 104 (17.55x closer to mode 1/(2 ln 2)), while exact Case (b) S=8 (384j >= 277n + 107) and S=10 (119211j >= 85993n + 33218) slash the proved window width 21.33x-21.65x from 1/234 to 1/4992 (n=1000 drops from 5 levels to 1 single level {721}!); (2) 4-line 5-pair Farkas dual certificate on {(1,1),(1,2),(1,3),(2,2),(4,4)} proves lambda <= 75/104 unconditionally for EVERY Case (a) rule of ANY support S <= infinity, while exact Case (b) monotone-operator analysis yields Condition-(i) limit 51485/71373 and (8,8)-reignition blowup at 515945/715248; (3) Exact Bonferroni + (j+1)^j > 2*j^j dominance proves the normalized matching property fails for EVERY fixed j >= 2 for all large n (exact singleton thresholds j=2..7 -> n=12,21,28,38,48,58 + exact M=7 balanced-orbit witness resolving n=20, j=3). Pure-Q verifier PASS + Lean 4.36.0 PermutohedronHallSharp.lean 12/12 theorems (-DwarningAsError=true, 0 sorry, 0 Classical.choice).",
+      "assets_path": "contributions/2026-11-30_permutohedron-hall-sharp-barriers/",
+      "linked_lluis_repos": [
+        "lluiseriksson/strongly-poly-lp-certificates",
+        "lluiseriksson/combinatorial-submodular-maxcut-sinkhorn",
+        "lluiseriksson/coding-discrete-information-geometry"
+      ],
+      "overlap_check": "ZERO overlap with pc-main Erdos #86 (HypercubeC4) / PPT-Q8, MSI F20-F25 / Slepian / Conway-99, or lenovo-ym Yang-Mills."
+    },
+    {
       "id": "OPP-2026-11-30-17",
       "recommended_node": "MSI",
       "alternate_node": "pc-principal",
       "priority": "HIGHEST",
-      "readiness": "COMPLETE_MONOGRAPH_EXACT_Q_VERIFIED_LEAN_STAGED",
+      "readiness": "COMPLETE_MONOGRAPH_READY_FOR_PAPER_DRAFTING",
       "title": "Optimal-Exponent Quantitative Magic-Modularity Law ((1/2) log V_N - log 50), Arbitrary-Qudit Holder-Fejer Anti-Concentration, Exact Powers (1/2) log N Scaling, & Sharp Semifinite Constants (arXiv:2610.20790v1)",
       "summary": "Upgrades Shaposhnik-Leone-Bittel-Saraidaris-Jahn-Eisert (arXiv:2610.20790v1, Oct 2026) from a qualitative qubit-only Kolmogorov-Rogozin limit to a complete two-sided quantitative law for arbitrary local qudit dimensions d_j >= 2: (1) Log-free top-down bucketing proves Phi(lambda) <= (9/(1 - e^{-h/2}))*Q_{-log lambda}(h) (zero log(1/Q) loss); (2) 6-line unified qudit Holder-Fejer anti-concentration (replacing Kolmogorov-Rogozin completely, zero unknown constants!) yields F_{STAB,LO}^{(N)}(psi^N) <= 50/sqrt(V_N(psi^N)) and D_{min,LO}^{(N)}(psi^N) >= (1/2)*log V_N(psi^N) - log 50 for arbitrary qudit ITPFI states; (3) Exact matching dyadic shell bound proves D_{min,LO}^{(N)}(psi_lambda^{tensor N}) = (1/2)*log N + Theta_lambda(1) for every Powers Type III_lambda factor (exact logarithmic magic suffices and exponent 1/2 is sharp!); (4) Exact sharp semifinite constants (3*log(3/2) on c<=1/3, 1/8 on c>=1/3 certified by positive degree-5 Mobius polynomial). Pure-Q verifier PASS (SHA-256 37c4027e4a147717); zero-dep Lean 4.36.0 draft InfiniteMagicTypeIII.lean staged. Also indexes 5 companion Oct-2026 AQFT/QG/NIS papers (2610.23111v1, 2610.24073v1, 2610.23743v1, 2610.23529v1, 2610.22042v2) in Radar #13.",
       "assets_path": "contributions/2026-11-30_infinite-magic-type-iii-scaling/",
@@ -50,7 +68,7 @@
       "recommended_node": "MSI",
       "alternate_node": "pc-principal",
       "priority": "HIGHEST",
-      "readiness": "COMPLETE_MONOGRAPH_EXACT_Q_VERIFIED_LEAN_STAGED",
+      "readiness": "COMPLETE_MONOGRAPH_READY_FOR_PAPER_DRAFTING",
       "title": "Analytic Half-Line Compression (log N >= 4600 -> 1400), 71x Explicit Density Boost (0.0059 -> 0.4219), & 2-Term Rational Poisson-Kernel SOS for the Global 1+2 Goldbach Theorem (Li-Shen, Our Proof Project)",
       "summary": "Three-part quantitative sharpening of N. Z. Li & Z. Shen (Our Proof Project, Nov 2026; Our-Proof/The-global-1-plus-2-Goldbach-conjecture) using ONLY the exact same GRH hypotheses & cited bounds: (1) Zero-deficit exact prime-product Rosser labeling over all 5,131 primes 5 <= p <= 50,000 (5,129/5,131 have ratio > 1.000088; combined deficit on {5,11} < 0.15) + eq. (3.2) tail slashes Li-Shen's Rosser modulus penalty from (log D + 25)/0.9879 + 15.4 to (log D + 0.15)/0.9970 + 1.10 (32.5x smaller additive loss, 4.0x smaller slope loss); (2) Smooth-ramp GRH character-sum bound (eliminating phi(r) inflation) + dyadic Cauchy-Schwarz Montgomery-Vaughan large sieve on S_n(chi) + geometric block summation triples the switched-sieve decay rate from e^{-aL/6} to e^{-aL/2}; (3) Pure-Q interval arithmetic certifies C(N) > 0.0114 * U_N*N/(log N)^2 for ALL even N with log N >= 1400 (3.29x lower than 4600, eliminating 71.2% of the [106,4600] computer-assisted Section 4 range!) AND C(N) > 0.4219 * U_N*N/(log N)^2 for log N >= 4600 (71.5x over Prop. 3.1's 0.0059!); (4) Exact 1-term Poisson barrier (1/sqrt(15)) + cleared degree-4 SOS identity for 2-term rational Poisson kernel (a1=17/10, a2=5/2) proves B_chi^quad <= (509/2000)*log(D_chi) - 1/20 + (3/5)*delta_chi, breaking the 1-term ceiling! Pure-Q verifier PASS (SHA-256 ff4ec68542800f95); zero-dep Lean 4.36.0 draft GlobalChenSharpenings.lean staged (ready for `lean -DwarningAsError=true` on MSI).",
       "assets_path": "contributions/2026-11-30_global-chen-threshold-compression/",
@@ -65,7 +83,7 @@
       "recommended_node": "MSI",
       "alternate_node": "pc-principal",
       "priority": "HIGHEST",
-      "readiness": "COMPLETE_MONOGRAPH_EXACT_Q_VERIFIED_LEAN_STAGED",
+      "readiness": "COMPLETE_MONOGRAPH_READY_FOR_PAPER_DRAFTING",
       "title": "Off-Line Artin Holomorphy & Artin-ERH for Non-Abelian Totally Real / Galois-CM Extensions, Exact CM-Lift Dichotomy, & Quantitative Signature-Inertia Barrier (Extending AxiomMath/erh-totally-real)",
       "summary": "Forensic axiom audit + 3-part structural extension directly on top of AxiomMath/erh-totally-real (2,613 Lean 4.36.0 modules) & AxiomMath/erh-preprint (conditional ONLY on the same 3 published theorems: Yuan-Zhang, Dasgupta-Kakde, DKSW): (1) Exact Brauer-CM Lifting Lemma + Brauer induction + Artin functional equation prove that for ANY finite Galois extension L/k with L totally real or CM (including non-solvable A_5 and Galois-CM A_5 x C_2 where Artin's Holomorphy Conjecture is open!), EVERY Artin L-function L(s, rho, L/k) has NO POLES AND NO ZEROS off Re s = 1/2 in 0 < Re s < 1, exact order -<chi_rho, 1_G> at s=1, full holomorphy + Artin-ERH for all M-groups, and Artin-free Lagarias-Odlyzko-Serre Effective Chebotarev Density via Deuring's cyclic reduction; (2) Exact 4-way CM-lift characterization upgrades AxiomMath's cm_normTwist to automatic ERH for EVERY odd-order conjugation-invariant ray-class character psi o c = psi on every CM field K, with sharp even-order D_8 witness Q(sqrt(5), i, sqrt((1+sqrt(5))/2)) and anti-invariant D_{2m} witness; (3) Proves closure of C_CM under subfields/composita/Galois closures (Dedekind zeta quotients zeta_K/zeta_F) and quantifies erh-preprint §5.4 via exact min_c q(H_c) = r_1^- + (r_2 - m_sigma). Pure-stdlib exact Q(zeta_60) & Q-LDL^T verifier PASS (SHA-256 281236eefc021134); zero-dep Lean 4.36.0 draft ERHArtinCMClosure.lean staged (ready for `lean -DwarningAsError=true` on MSI or next clear PC-man cycle).",
       "assets_path": "contributions/2026-11-30_erh-artin-cm-closure/",
@@ -81,7 +99,7 @@
       "recommended_node": "MSI",
       "alternate_node": "pc-principal",
       "priority": "HIGHEST",
-      "readiness": "COMPLETE_MONOGRAPH_EXACT_Q_VERIFIED_LEAN_STAGED",
+      "readiness": "COMPLETE_MONOGRAPH_READY_FOR_PAPER_DRAFTING",
       "title": "Exponential Compression (4.394*2^d -> O(d^2) & Exact Linear 4d+1 for d<=6), Boundary-Kernel Rigidity, & Sharp k-Valued Bijections on the Halved Cube (arXiv:2611.36080v1)",
       "summary": "Three-part breakthrough sharpening and generalizing Mogilnykh-Valyuzhenich (arXiv:2611.36080v1, Nov 26, 2026), bridging directly to coding-discrete-information-geometry, coding-theory-delsarte-ml-geometry, and harmonic-uncertainty-legendre-toeplitz: (1) Universal 2nd-order Markov symmetrization slashes Corollary 4.4's exponential threshold max(R_d, 4d) + 1 <= 4.394*2^d + 1 down to quadratic n >= ceil((3+sqrt(15))/6 * d^2) <= ceil(7*d^2/6) (beating Nisan-Szegedy's 2*d^2 by 1.71x); (2) Explicit (d+2)-point Chebyshev-integer divided-difference Farkas certificates certify delta_H(C) >= 1 at n >= 2,4,7,11,16,22,30,40,50,61,73,87 for d=1..12, proving Corollary 4.4 holds at the EXACT sharp linear bijection threshold n >= 4d + 1 for EVERY 1 <= d <= 6 (up to 206.9x compression at d=12); (3) Boundary-kernel rigidity gives a complete 4-line proof of the omitted d=1, n=4 classification (exact 16 functions: 8 Boolean + 8 non-Boolean extensions) and establishes the exact sharp k-valued bijection threshold n >= 2*k*d + 1 for all k >= 2, d >= 1 with explicit sharpness witness f_{k,d} on Q_{2kd}. Pure-stdlib exact-Q verifier PASS (SHA-256 7940a5451ed94bf5); zero-dependency Lean 4.36.0 draft HalvedCubeCRCThreshold.lean staged (ready for `lean -DwarningAsError=true` on MSI or next clear PC-man cycle).",
       "assets_path": "contributions/2026-11-30_halved-cube-crc-quadratic-threshold/",
@@ -112,7 +130,7 @@
       "recommended_node": "MSI",
       "alternate_node": "pc-principal",
       "priority": "HIGHEST",
-      "readiness": "COMPLETE_MONOGRAPH_EXACT_Q_VERIFIED_LEAN_STAGED",
+      "readiness": "COMPLETE_MONOGRAPH_READY_FOR_PAPER_DRAFTING",
       "title": "Root-Free Pure-Q Block-Pivot Descent, No-Spurious-Local-Minima Theorem, & Christoffel Outer-Repulsion Interlacing for the Truncated Z-Moment Problem (arXiv:2611.34748v1)",
       "summary": "Major algorithmic & structural breakthrough on Infusino-Onnis (arXiv:2611.34748v1, Nov 25, 2026) bridging directly to complex-polynomial-szego-mahler-geometry, coding-theory-delsarte-ml-geometry, and statistical-learning-concentration-geometry: (1) Proves Strict Unit-Interval Exclusion (no (a, a+1) holds two Hamburger nodes of an I-representable Z-moment vector), Exact Lagrange-Christoffel closed form qtilde_{r-1}(y_j) = C_a/(lam_j B_a(y_j) q_r'(y_j)) with C_a < 0, strict two-sided outer-repulsion interlacing, and universal gap lower bound tau_Z - tau_R >= max(-C_a) > 0 (exact at r=1; 14/3 vs 5 on Example 6.2); (2) Proves exact contiguous-run shift identities Phi_m(T_{b-1,s} R) - Phi_m(T_{b,s} R) = (2s)! R(b+2s-1) w_{b+2s-1} and Phi_m(T_{b+1,s} R) - Phi_m(T_{b,s} R) = (2s)! R(b) w_b with R > 0, establishing that Phi_m has NO spurious local minima on E_{2r}; (3) Yields BlockPivotZ, a root-free, recursion-free pure-Q algorithm using O(r^2) Lagrange weights per pivot that eliminates BOTH Infusino-Onnis's O(r!) factorial recursion AND irrational root-finding (1 pivot on Example 6.2; avg 2.9 pivots at r=7 vs 5,040 calls). Exact-Q pure-stdlib verifier PASS (SHA-256 6f5cd454f8da54c5); zero-dependency Lean 4.36.0 draft TruncatedZMomentPivot.lean staged (compile pending host Windows lean.exe stall recovery — MSI can compile immediately via `lean -DwarningAsError=true`).",
       "assets_path": "contributions/2026-11-29_truncated-z-moment-block-pivot/",
@@ -158,7 +176,9 @@
       "title": "Complete Positive-Slope ETF Classification, Five New Fixed-Angle Equiangular Line Families (k in {2,3,5,6,22}), & Sharp Threshold Compression for arXiv:2611.34855v1",
       "summary": "Complete two-sided extension of Djaljapayan-Liao-Yu (+ GPT-6, arXiv:2611.34855v1, Nov 25, 2026) bridging directly to lluiseriksson/frame-erasure-grassmannian-geometry (ARR-2026-42N6AAZPF18FF9EB): (1) Proves exact ETF slope cancellation M/b = k(a+1)/(a+k), exact Gerzon-boundary identities at k=a^2-3 and k=a^2-2, and complete impossibility barrier L_k < k(a+1)/(a+k) for ALL a >= 5 and a <= k <= a^2-4; (2) Establishes 5 brand-new realized families N_{1/q}(d) = d + k missed by 2611.34855v1 (k=2 q>=11, k=3 q>=35, k=5 q>=155, k=6 q>=207 [rational L_6=14/5], k=22 q>=8643 [rational L_22=69/14]) with rational-safe endpoint d_+ = ceil(L_k*Q)-k-2; (3) Exact alternating circulant eigenvalue lam_A(z) in [-3,+1] slashes 2611.34855v1 thresholds on k=7 (319->263) and k=23 (5599->5267). Verified in zero-dependency Lean 4.36.0 (EquiangularFixedAngle.lean: 14/14 theorems, 0 sorry, 0 warnings, 0 Classical.choice) + 3 exact zero-float SHA-256 certificates (exact Z Seidel minimal polynomials + exact Q-LDL^T PSD/rank).",
       "assets_path": "contributions/2026-11-29_equiangular-fixed-angle-classification/",
-      "linked_lluis_repos": ["lluiseriksson/frame-erasure-grassmannian-geometry"],
+      "linked_lluis_repos": [
+        "lluiseriksson/frame-erasure-grassmannian-geometry"
+      ],
       "overlap_check": "ZERO overlap with PC-man Tracks/calibration, Sidorenko, MSI F17, or lenovo-ym Yang-Mills."
     },
     {
@@ -191,7 +211,10 @@
       "readiness": "OPEN_FRONTIER_PROBLEM",
       "title": "Breaking the 1 + Theta(1/d^2) Bounded-Depth Fourier Barrier via 2d-Legged Tensor Spectral Placements",
       "summary": "Our verified 2-witness secant barrier proves degree classes + 4-legged rectangle price cannot exceed e(1/d). Investigate 2d-legged placements in OpenAI Family 379's Euclidean asymptotic spectrum.",
-      "prerequisite_lemmas": ["LEM-OAI-2026-RECT-PRICE", "LEM-ERIKSSON-2026-LP-CEILING"]
+      "prerequisite_lemmas": [
+        "LEM-OAI-2026-RECT-PRICE",
+        "LEM-ERIKSSON-2026-LP-CEILING"
+      ]
     },
     {
       "id": "OPP-2026-11-29-07",
@@ -201,7 +224,9 @@
       "readiness": "CROSS_DOMAIN_BRIDGE",
       "title": "Derandomized Sunflowers (arXiv:2611.23109) + OpenAI Family 379 Exponential Sunflowers -> Sharp Base & Radical Circuit Lower Bounds",
       "summary": "Synthesize Cavalar-Fabris-Mukhopadhyay-Srinivasan-Yehudayoff (arXiv:2611.23109) with lluiseriksson/sunflower-base-certificates and OpenAI's Nov 24 log B_r = O((log r)^4 (log log 2r)^{5/2}) bound.",
-      "linked_lluis_repos": ["lluiseriksson/sunflower-base-certificates"]
+      "linked_lluis_repos": [
+        "lluiseriksson/sunflower-base-certificates"
+      ]
     },
     {
       "id": "OPP-2026-11-29-08",
@@ -212,7 +237,9 @@
       "title": "Sharp Phase Transition (alpha_c = tau_c = 1/(N-1)) & Exponential bigR Compression for Discounted Parity-Game Stopping Reductions",
       "summary": "Complete two-sided sharpening of nathanael-fijalkow/ParityGamesInPtime (2026) bridging directly to lluiseriksson/strongly-poly-lp-certificates: (1) Exact multiplicative survival telescoping across the disjoint prefix/tail budget m_P + m_T <= N-1 compresses Fijalkow's bigR = 4*(8N)^d to bigR_sharp = 64*(d+1)^2*(N-1)^d (3.29e11x at N=10, d=16) while preserving PriceGame.extremalSignRecovery verbatim; (2) Dual-extremal impossibility barriers (cycle C_N(q) & transient prefix P_N) prove alpha_c = tau_c = 1/(N-1) and s_min < (N-1)^(-d) are strictly unimprovable; (3) Fully verified in zero-dependency Lean 4.36.0 (ParityStoppingSharp.lean: 13/13 theorems, 0 sorry, 0 warnings, 0 Classical.choice) and 3 exact-Q SHA-256 certificates (32 Zielonka/Hoffman-Karp games + exact sign oracle).",
       "assets_path": "contributions/2026-11-29_parity-stopping-sharp-threshold/",
-      "linked_lluis_repos": ["lluiseriksson/strongly-poly-lp-certificates"],
+      "linked_lluis_repos": [
+        "lluiseriksson/strongly-poly-lp-certificates"
+      ],
       "overlap_check": "ZERO overlap with PC-man Tracks N-R, MSI F17, or lenovo-ym Yang-Mills."
     },
     {
@@ -223,7 +250,10 @@
       "readiness": "CROSS_DOMAIN_BRIDGE_TO_TRACK_N",
       "title": "Depth-d Linear Circuit Lower Bounds for Bandlimited Slepian Submatrices P_T F_G P_Omega + SoS Matrix Rigidity (arXiv:2611.05250)",
       "summary": "Bridge Track N (graph-slepian-area-laws) with Theorem S+, simultaneous rigidity, and Kunisky-Yu (arXiv:2611.05250).",
-      "linked_lluis_repos": ["lluiseriksson/graph-slepian-area-laws", "lluiseriksson/paper151-sharp-low-degree-spectral-tests"]
+      "linked_lluis_repos": [
+        "lluiseriksson/graph-slepian-area-laws",
+        "lluiseriksson/paper151-sharp-low-degree-spectral-tests"
+      ]
     },
     {
       "id": "OPP-2026-11-29-05",
@@ -270,7 +300,8 @@
         "contributions/2026-11-30_infinite-magic-type-iii-scaling/lean/InfiniteMagicTypeIII.lean",
         "contributions/2026-11-30_ramsey-goodman-cascade/lean/RamseyGoodmanCascade.lean"
       ],
-      "summary": "PC-main knowledge-scout paused at 15.8% weekly Gemini quota (reset Dec 3). MSI takes over knowledge-scout duties: audit & build pre-archive contributions on the 5 queued links above and compile the 7 staged zero-dependency Lean 4.36.0 files with -DwarningAsError=true."
+      "summary": "PC-main knowledge-scout paused at 15.8% weekly Gemini quota (reset Dec 3). MSI takes over knowledge-scout duties: audit & build pre-archive contributions on the 5 queued links above and compile the 7 staged zero-dependency Lean 4.36.0 files with -DwarningAsError=true.",
+      "staged_lean_files_status": "ALL 7/7 COMPILED & VERIFIED ON MSI (-DwarningAsError=true, 0 sorry, 0 Classical.choice)"
     }
   ]
 }

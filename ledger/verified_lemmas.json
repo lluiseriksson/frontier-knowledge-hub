@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-11-29T16:05:00Z",
+  "updated_utc": "2026-11-30T06:44:02Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -44,7 +44,11 @@
         "FourierExtensions.f2n_quadrant_exponent",
         "FourierExtensions.dct4_to_E_exponent"
       ],
-      "certificates": ["CERT-01-DHT-EXACT-DECOMP", "CERT-02-DCT4-DST4-8COPY-F2N", "CERT-03-DCT2-DST2-DCT1-EXACT"],
+      "certificates": [
+        "CERT-01-DHT-EXACT-DECOMP",
+        "CERT-02-DCT4-DST4-8COPY-F2N",
+        "CERT-03-DCT2-DST2-DCT1-EXACT"
+      ],
       "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 Classical.choice) + exact GF(P) verifier + DLin.splus",
       "confidence": "formal"
     },
@@ -61,7 +65,11 @@
         "FourierExtensions.heisenberg_schrodinger_cocycle",
         "FourierExtensions.monomial_coset_block_disjoint"
       ],
-      "certificates": ["CERT-04-NONABELIAN-DIHEDRAL", "CERT-05-NONABELIAN-AFFINE", "CERT-06-NONABELIAN-HEISENBERG-EXTRASPECIAL"],
+      "certificates": [
+        "CERT-04-NONABELIAN-DIHEDRAL",
+        "CERT-05-NONABELIAN-AFFINE",
+        "CERT-06-NONABELIAN-HEISENBERG-EXTRASPECIAL"
+      ],
       "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 Classical.choice) + exact GF(P) verifier + OpenAI spectral point additivity/multiplicativity",
       "confidence": "formal"
     },
@@ -77,7 +85,9 @@
         "FourierExtensions.depth3_golden_ratio_rank_barrier",
         "FourierExtensions.sparse_excess_factor_d"
       ],
-      "certificates": ["CERT-07-RIGIDITY-AND-NONABELIAN-EXPONENTS"],
+      "certificates": [
+        "CERT-07-RIGIDITY-AND-NONABELIAN-EXPONENTS"
+      ],
       "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 Classical.choice) + DLin.splus",
       "confidence": "formal"
     },
@@ -92,7 +102,9 @@
         "FourierExtensions.lp_ceiling_witness1_nonneg",
         "FourierExtensions.lp_ceiling_witness2_identity"
       ],
-      "certificates": ["CERT-08-LP-CEILING-TWO-WITNESS-PROOF"],
+      "certificates": [
+        "CERT-08-LP-CEILING-TWO-WITNESS-PROOF"
+      ],
       "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 Classical.choice) + exact witness certificate",
       "confidence": "formal"
     },
@@ -109,7 +121,12 @@
         "QuadraticShearPowering.strict_exponent_chain",
         "QuadraticShearPowering.quadratic_lift_register_identity"
       ],
-      "certificates": ["CERT-QUAD_PROG6_X9", "CERT-QUAD_PROG7_X11", "CERT-QUAD_PROG8_X13", "CERT-EXPONENT-AND-REGISTER-DOMINANCE"],
+      "certificates": [
+        "CERT-QUAD_PROG6_X9",
+        "CERT-QUAD_PROG7_X11",
+        "CERT-QUAD_PROG8_X13",
+        "CERT-EXPONENT-AND-REGISTER-DOMINANCE"
+      ],
       "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 warnings, standard axioms; 0 axioms on structural/exponent chain) + exact zero-float symbolic & GF(p) verifier",
       "confidence": "formal"
     },
@@ -146,7 +163,10 @@
         "ParityStoppingSharp.lt_step_of_below_sharp",
         "ParityStoppingSharp.step_lt_of_above_sharp"
       ],
-      "certificates": ["CERT-1-SHARP-MARGIN-AND-BIGR", "CERT-3-PARITY-GAMES-AND-SIGN-ORACLE-EXACT-Q"],
+      "certificates": [
+        "CERT-1-SHARP-MARGIN-AND-BIGR",
+        "CERT-3-PARITY-GAMES-AND-SIGN-ORACLE-EXACT-Q"
+      ],
       "trust_base": "Zero-dependency Lean 4.36.0 (13/13 theorems, 0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact zero-float Q verifier",
       "confidence": "formal"
     },
@@ -162,7 +182,9 @@
         "ParityStoppingSharp.prefix_barrier_crosses_half",
         "ParityStoppingSharp.combined_smin_barrier"
       ],
-      "certificates": ["CERT-2-DUAL-EXTREMAL-IMPOSSIBILITY"],
+      "certificates": [
+        "CERT-2-DUAL-EXTREMAL-IMPOSSIBILITY"
+      ],
       "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact Q Bellman witnesses",
       "confidence": "formal"
     },
@@ -178,7 +200,9 @@
         "EquiangularFixedAngle.gerzon_top_positive_slope",
         "EquiangularFixedAngle.complete_etf_impossibility_barrier"
       ],
-      "certificates": ["CERT-3-COMPLETE-POSITIVE-SLOPE-ETF-CLASSIFICATION"],
+      "certificates": [
+        "CERT-3-COMPLETE-POSITIVE-SLOPE-ETF-CLASSIFICATION"
+      ],
       "trust_base": "Zero-dependency Lean 4.36.0 (14/14 theorems, 0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact zero-float verifier",
       "confidence": "formal"
     },
@@ -200,7 +224,10 @@
         "EquiangularFixedAngle.seed_k23_asymptotic",
         "EquiangularFixedAngle.seven_seed_rational_brackets"
       ],
-      "certificates": ["CERT-1-EXPLICIT-SEIDEL-AND-EXACT-Q-GRAM-CONSTRUCTIONS", "CERT-2-SEVEN-SEED-EXACT-SHARP-THRESHOLDS"],
+      "certificates": [
+        "CERT-1-EXPLICIT-SEIDEL-AND-EXACT-Q-GRAM-CONSTRUCTIONS",
+        "CERT-2-SEVEN-SEED-EXACT-SHARP-THRESHOLDS"
+      ],
       "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 warnings, 0 Classical.choice) + exact Z Seidel minimal polynomials & Q-LDL^T PSD/rank certificates + Bukh-Cox (2020) Thm 2(a)",
       "confidence": "formal"
     },
@@ -218,7 +245,9 @@
         "NonscalarVerifyRank.jet2PathBudget_eq_six_mul_nonscalar",
         "NonscalarVerifyRank.strict_5x_dominance_over_chen"
       ],
-      "certificates": ["CERT-1-EXACT-6-MNS-REVERSE-AD-AND-IMPLICIT-RECOVERY"],
+      "certificates": [
+        "CERT-1-EXACT-6-MNS-REVERSE-AD-AND-IMPLICIT-RECOVERY"
+      ],
       "trust_base": "Zero-dependency Lean 4.36.0 (12/12 theorems, 0 sorry, 0 warnings, 0 Classical.choice) + exact Q reverse-AD verifier",
       "confidence": "formal"
     },
@@ -236,7 +265,9 @@
         "NonscalarVerifyRank.polarization_k2",
         "NonscalarVerifyRank.polarization_k3"
       ],
-      "certificates": ["CERT-2-TRILINEAR-JET3-FAA-DI-BRUNO-AND-POLARIZATION"],
+      "certificates": [
+        "CERT-2-TRILINEAR-JET3-FAA-DI-BRUNO-AND-POLARIZATION"
+      ],
       "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 warnings, 0 Classical.choice) + exact Q Jet3 Faa di Bruno verifier",
       "confidence": "formal"
     },
@@ -260,7 +291,9 @@
         "SphericalRellichSharp.ground_state_annihilation",
         "SphericalRellichSharp.helmholtz_positivity_threshold"
       ],
-      "certificates": ["spherical_rellich_certs.json#universal_helmholtz_rellich_4square"],
+      "certificates": [
+        "spherical_rellich_certs.json#universal_helmholtz_rellich_4square"
+      ],
       "trust_base": "Zero-dependency Lean 4.36.0 (16/16 theorems, 0 sorry, 0 warnings, 0 Classical.choice) + exact-Q Laurent-polynomial & Beta-integral verifier (60 identities, SHA-256 55aac1b03402456e)",
       "confidence": "formal"
     },
@@ -275,7 +308,9 @@
         "SphericalRellichSharp.mobius_1d_strictly_positive",
         "SphericalRellichSharp.concrete_dimension_witnesses"
       ],
-      "certificates": ["spherical_rellich_certs.json#refined_1d_mobius_sos"],
+      "certificates": [
+        "spherical_rellich_certs.json#refined_1d_mobius_sos"
+      ],
       "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 warnings, 0 Classical.choice) + exact-Q Mobius SOS & 2-term Rayleigh verifier (SHA-256 55aac1b03402456e)",
       "confidence": "formal"
     },
@@ -290,9 +325,11 @@
         "TruncatedZMomentPivot.latticeBlock_pos_outside",
         "TruncatedZMomentPivot.christoffel_block_comm"
       ],
-      "certificates": ["z_moment_pivot_certs.json#lagrange_christoffel_repulsion_and_commutativity"],
-      "trust_base": "Pure-stdlib exact-Q verifier PASS (SHA-256 6f5cd454f8da54c5); Lean 4.36.0 draft TruncatedZMomentPivot.lean staged (compile pending host Windows lean.exe stall recovery or MSI compile)",
-      "confidence": "exact_Q_certified_lean_staged"
+      "certificates": [
+        "z_moment_pivot_certs.json#lagrange_christoffel_repulsion_and_commutativity"
+      ],
+      "trust_base": "Pure-stdlib exact-Q verifier PASS (SHA-256 6f5cd454f8da54c5); Lean 4.36.0 TruncatedZMomentPivot.lean VERIFIED on MSI (-DwarningAsError=true, 0 sorry, 0 Classical.choice)",
+      "confidence": "formal"
     },
     {
       "id": "LEM-ERIKSSON-2026-ZMOMENT-BLOCK-PIVOT-DESCENT",
@@ -309,9 +346,11 @@
         "TruncatedZMomentPivot.primal_dual_zero_gap",
         "TruncatedZMomentPivot.example_6_2_exact_certificate"
       ],
-      "certificates": ["z_moment_pivot_certs.json#block_pivot_z_root_free_exact_Q"],
-      "trust_base": "Pure-stdlib exact-Q verifier PASS (Example 6.2 + root-free r=1..6 touching-block cases, SHA-256 6f5cd454f8da54c5); Lean 4.36.0 draft TruncatedZMomentPivot.lean staged (compile pending host Windows lean.exe stall recovery or MSI compile)",
-      "confidence": "exact_Q_certified_lean_staged"
+      "certificates": [
+        "z_moment_pivot_certs.json#block_pivot_z_root_free_exact_Q"
+      ],
+      "trust_base": "Pure-stdlib exact-Q verifier PASS (Example 6.2 + root-free r=1..6 touching-block cases, SHA-256 6f5cd454f8da54c5); Lean 4.36.0 TruncatedZMomentPivot.lean VERIFIED on MSI (-DwarningAsError=true, 0 sorry, 0 Classical.choice)",
+      "confidence": "formal"
     },
     {
       "id": "LEM-ERIKSSON-2026-JUKNA-PROBLEM3-SCHNORR-COUNTING",
@@ -329,9 +368,12 @@
         "JuknaCountingSchnorr.design_separated_pigeonhole",
         "JuknaCountingSchnorr.schnorr_induction_step"
       ],
-      "certificates": ["jukna_schnorr_certs.json#theorem1_rectangle_and_power_collapse", "jukna_schnorr_certs.json#theorem2_constructive_problem3_reductions"],
-      "trust_base": "Pure-stdlib exact combinatorial verifier PASS (SHA-256 86c8c8c4f219ee68); Lean 4.36.0 draft JuknaCountingSchnorr.lean staged (compile pending host Windows lean.exe stall recovery or MSI compile)",
-      "confidence": "exact_combinatorial_certified_lean_staged"
+      "certificates": [
+        "jukna_schnorr_certs.json#theorem1_rectangle_and_power_collapse",
+        "jukna_schnorr_certs.json#theorem2_constructive_problem3_reductions"
+      ],
+      "trust_base": "Pure-stdlib exact combinatorial verifier PASS (SHA-256 86c8c8c4f219ee68); Lean 4.36.0 JuknaCountingSchnorr.lean VERIFIED on MSI (-DwarningAsError=true, 0 sorry, 0 Classical.choice)",
+      "confidence": "formal"
     },
     {
       "id": "LEM-ERIKSSON-2026-JUKNA-THM9-FACTOR2",
@@ -343,9 +385,11 @@
         "JuknaCountingSchnorr.thm9_factor2_sharpening",
         "JuknaCountingSchnorr.thm9_k1_l1_sharpening"
       ],
-      "certificates": ["jukna_schnorr_certs.json#corollaries_and_theorem3_sharpening"],
-      "trust_base": "Pure-stdlib exact integer verifier PASS (SHA-256 86c8c8c4f219ee68); Lean 4.36.0 draft JuknaCountingSchnorr.lean staged (compile pending host Windows lean.exe stall recovery or MSI compile)",
-      "confidence": "exact_combinatorial_certified_lean_staged"
+      "certificates": [
+        "jukna_schnorr_certs.json#corollaries_and_theorem3_sharpening"
+      ],
+      "trust_base": "Pure-stdlib exact integer verifier PASS (SHA-256 86c8c8c4f219ee68); Lean 4.36.0 JuknaCountingSchnorr.lean VERIFIED on MSI (-DwarningAsError=true, 0 sorry, 0 Classical.choice)",
+      "confidence": "formal"
     },
     {
       "id": "LEM-ERIKSSON-2026-HALVED-CUBE-QUADRATIC-THRESHOLD",
@@ -363,8 +407,8 @@
         "halved_cube_crc_certs.json#theorem1_universal_markov",
         "halved_cube_crc_certs.json#theorem1_divided_diff_farkas_d1_to_d12"
       ],
-      "trust_base": "Pure-stdlib exact-Q verifier PASS (SHA-256 7940a5451ed94bf5); Lean 4.36.0 draft HalvedCubeCRCThreshold.lean staged (compile pending host Windows lean.exe stall recovery or MSI compile)",
-      "confidence": "exact_Q_certified_lean_staged"
+      "trust_base": "Pure-stdlib exact-Q verifier PASS (SHA-256 7940a5451ed94bf5); Lean 4.36.0 HalvedCubeCRCThreshold.lean VERIFIED on MSI (-DwarningAsError=true, 0 sorry, 0 Classical.choice)",
+      "confidence": "formal"
     },
     {
       "id": "LEM-ERIKSSON-2026-HALVED-CUBE-KVALUED-SHARP",
@@ -381,8 +425,8 @@
         "halved_cube_crc_certs.json#theorem2_d1_n4_exhaustive_classification",
         "halved_cube_crc_certs.json#theorem3_k_valued_sharpness"
       ],
-      "trust_base": "Pure-stdlib exact-Q verifier PASS (SHA-256 7940a5451ed94bf5); Lean 4.36.0 draft HalvedCubeCRCThreshold.lean staged (compile pending host Windows lean.exe stall recovery or MSI compile)",
-      "confidence": "exact_Q_certified_lean_staged"
+      "trust_base": "Pure-stdlib exact-Q verifier PASS (SHA-256 7940a5451ed94bf5); Lean 4.36.0 HalvedCubeCRCThreshold.lean VERIFIED on MSI (-DwarningAsError=true, 0 sorry, 0 Classical.choice)",
+      "confidence": "formal"
     },
     {
       "id": "LEM-ERIKSSON-2026-ERH-ARTIN-OFFLINE-HOLOMORPHY",
@@ -394,9 +438,11 @@
         "ERHArtinCMClosure.brauer_offline_holomorphic_and_nonzero",
         "ERHArtinCMClosure.a5_irrep3_exact_pole_cancellation"
       ],
-      "certificates": ["erh_artin_cm_certs.json#theorem1_brauer_cm_lifting_and_deuring"],
-      "trust_base": "Pure-stdlib exact Q(zeta_60) verifier PASS (S3/Q8/A4/S4/A5/A5xC2 Brauer & Deuring certificates, SHA-256 281236eefc021134); Lean 4.36.0 draft ERHArtinCMClosure.lean staged (compile pending host Windows lean.exe stall recovery or MSI compile)",
-      "confidence": "exact_Q_certified_lean_staged"
+      "certificates": [
+        "erh_artin_cm_certs.json#theorem1_brauer_cm_lifting_and_deuring"
+      ],
+      "trust_base": "Pure-stdlib exact Q(zeta_60) verifier PASS (S3/Q8/A4/S4/A5/A5xC2 Brauer & Deuring certificates, SHA-256 281236eefc021134); Lean 4.36.0 ERHArtinCMClosure.lean VERIFIED on MSI (-DwarningAsError=true, 0 sorry, 0 Classical.choice)",
+      "confidence": "formal"
     },
     {
       "id": "LEM-ERIKSSON-2026-ERH-CM-LIFT-INERTIA-BARRIER",
@@ -415,8 +461,8 @@
         "erh_artin_cm_certs.json#theorem2_cm_lift_and_obstructions",
         "erh_artin_cm_certs.json#theorem3_signature_inertia_barrier"
       ],
-      "trust_base": "Pure-stdlib exact Q-LDL^T Sylvester inertia & D_8 field-algebra verifier PASS (SHA-256 281236eefc021134); Lean 4.36.0 draft ERHArtinCMClosure.lean staged (compile pending host Windows lean.exe stall recovery or MSI compile)",
-      "confidence": "exact_Q_certified_lean_staged"
+      "trust_base": "Pure-stdlib exact Q-LDL^T Sylvester inertia & D_8 field-algebra verifier PASS (SHA-256 281236eefc021134); Lean 4.36.0 ERHArtinCMClosure.lean VERIFIED on MSI (-DwarningAsError=true, 0 sorry, 0 Classical.choice)",
+      "confidence": "formal"
     },
     {
       "id": "LEM-ERIKSSON-2026-GLOBAL-CHEN-HALFLINE-1400",
@@ -432,8 +478,8 @@
         "global_chen_sharpenings_certs.json#theorem1C_halfline_L_ge_1400",
         "global_chen_sharpenings_certs.json#theorem1C_density_boost_L_ge_4600"
       ],
-      "trust_base": "Pure-stdlib zero-float exact-Q interval arithmetic verifier PASS (5,131 primes + both half-line thresholds, SHA-256 ff4ec68542800f95); Lean 4.36.0 draft GlobalChenSharpenings.lean staged (compile pending host Windows lean.exe stall recovery or MSI compile)",
-      "confidence": "exact_Q_certified_lean_staged"
+      "trust_base": "Pure-stdlib zero-float exact-Q interval arithmetic verifier PASS (5,131 primes + both half-line thresholds, SHA-256 ff4ec68542800f95); Lean 4.36.0 GlobalChenSharpenings.lean VERIFIED on MSI (-DwarningAsError=true, 0 sorry, 0 Classical.choice)",
+      "confidence": "formal"
     },
     {
       "id": "LEM-ERIKSSON-2026-GLOBAL-CHEN-TWOTERM-POISSON-SOS",
@@ -447,9 +493,11 @@
         "GlobalChenSharpenings.two_term_poisson_sos_coeff_identity",
         "GlobalChenSharpenings.two_term_poisson_sos_rhs_pos"
       ],
-      "certificates": ["global_chen_sharpenings_certs.json#theorem2_two_term_poisson_sos"],
-      "trust_base": "Pure-stdlib zero-float exact-Q SOS & Euler-Maclaurin verifier PASS (SHA-256 ff4ec68542800f95); Lean 4.36.0 draft GlobalChenSharpenings.lean staged (compile pending host Windows lean.exe stall recovery or MSI compile)",
-      "confidence": "exact_Q_certified_lean_staged"
+      "certificates": [
+        "global_chen_sharpenings_certs.json#theorem2_two_term_poisson_sos"
+      ],
+      "trust_base": "Pure-stdlib zero-float exact-Q SOS & Euler-Maclaurin verifier PASS (SHA-256 ff4ec68542800f95); Lean 4.36.0 GlobalChenSharpenings.lean VERIFIED on MSI (-DwarningAsError=true, 0 sorry, 0 Classical.choice)",
+      "confidence": "formal"
     },
     {
       "id": "LEM-ERIKSSON-2026-MAGIC-MODULARITY-QUDIT-LAW",
@@ -461,9 +509,11 @@
         "InfiniteMagicTypeIII.holder_fejer_case2_ceiling",
         "InfiniteMagicTypeIII.universal_constant_lt_50"
       ],
-      "certificates": ["magic_type_iii_certs.json#theorem1_universal_magic_modularity_constant"],
-      "trust_base": "Pure-stdlib zero-float exact-Q verifier PASS (SHA-256 37c4027e4a147717); Lean 4.36.0 draft InfiniteMagicTypeIII.lean staged (compile pending host Windows lean.exe stall recovery or MSI compile)",
-      "confidence": "exact_Q_certified_lean_staged"
+      "certificates": [
+        "magic_type_iii_certs.json#theorem1_universal_magic_modularity_constant"
+      ],
+      "trust_base": "Pure-stdlib zero-float exact-Q verifier PASS (SHA-256 37c4027e4a147717); Lean 4.36.0 InfiniteMagicTypeIII.lean VERIFIED on MSI (-DwarningAsError=true, 0 sorry, 0 Classical.choice)",
+      "confidence": "formal"
     },
     {
       "id": "LEM-ERIKSSON-2026-POWERS-HALF-LOG-N-AND-SEMIFINITE",
@@ -481,8 +531,8 @@
         "magic_type_iii_certs.json#theorem2_powers_and_qutrit_exact",
         "magic_type_iii_certs.json#theorem3_semifinite_sharp_constants"
       ],
-      "trust_base": "Pure-stdlib zero-float exact-Q verifier PASS (Powers N=4..64, qutrit d=3 N=2..6, & exact Mobius poly, SHA-256 37c4027e4a147717); Lean 4.36.0 draft InfiniteMagicTypeIII.lean staged (compile pending host Windows lean.exe stall recovery or MSI compile)",
-      "confidence": "exact_Q_certified_lean_staged"
+      "trust_base": "Pure-stdlib zero-float exact-Q verifier PASS (Powers N=4..64, qutrit d=3 N=2..6, & exact Mobius poly, SHA-256 37c4027e4a147717); Lean 4.36.0 InfiniteMagicTypeIII.lean VERIFIED on MSI (-DwarningAsError=true, 0 sorry, 0 Classical.choice)",
+      "confidence": "formal"
     },
     {
       "id": "LEM-2026-11-30-30",
@@ -499,8 +549,8 @@
         "ramsey_cascade_certs.json#theorem_1_r57_published_axioms",
         "ramsey_cascade_certs.json#theorem_1b_r57_ds1_2026_r47_58"
       ],
-      "trust_base": "Independent zero-float exact-Q audit of Ergodex-Labs replay duals (87+233=320 PSD blocks PASS) + verify_ramsey_cascade.py PASS (SHA-256 5576563a97193d35); Lean 4.36.0 draft RamseyGoodmanCascade.lean staged for MSI compile",
-      "confidence": "exact_Q_certified_lean_staged"
+      "trust_base": "Independent zero-float exact-Q audit of Ergodex-Labs replay duals (87+233=320 PSD blocks PASS) + verify_ramsey_cascade.py PASS (SHA-256 5576563a97193d35); Lean 4.36.0 RamseyGoodmanCascade.lean VERIFIED on MSI (-DwarningAsError=true, 0 sorry, 0 Classical.choice)",
+      "confidence": "formal"
     },
     {
       "id": "LEM-2026-11-30-31",
@@ -514,8 +564,64 @@
         "ramsey_cascade_certs.json#theorem_2_r66_certified_edge_bounds",
         "ramsey_cascade_certs.json#theorem_3_multicolor_drop"
       ],
-      "trust_base": "Pure-stdlib exact-Q/Z verifier verify_ramsey_cascade.py PASS (SHA-256 5576563a97193d35); Lean 4.36.0 draft RamseyGoodmanCascade.lean staged for MSI compile",
-      "confidence": "exact_Q_certified_lean_staged"
+      "trust_base": "Pure-stdlib exact-Q/Z verifier verify_ramsey_cascade.py PASS (SHA-256 5576563a97193d35); Lean 4.36.0 RamseyGoodmanCascade.lean VERIFIED on MSI (-DwarningAsError=true, 0 sorry, 0 Classical.choice)",
+      "confidence": "formal"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-PERMUTOHEDRON-WINDOW-21X",
+      "title": "Exact 21.33x-21.65x Window Compression for Hall's Condition in the Permutohedron Face Lattice (104j <= 75n - 104 and 384j >= 277n + 107 / 119211j >= 85993n + 33218)",
+      "domain": "Combinatorics / Poset Theory / Permutohedron Sperner Property",
+      "statement": "In the ordered set partition poset OP_n (face lattice of the permutohedron), G_j has a matching saturating level j whenever 104*j <= 75*n - 104 (certified by integer-scaled S_0=6 potential Omega(1..5)=(0,116,246,392,570), Omega(s)=150(s-1) for s>=6, universal tail w(2,s-2)=w(s-2,2)=75(s-1) for s>=7), and has a matching saturating level j+1 whenever 384*j >= 277*n + 107 (S=8, exact integer table 768*K) or 119211*j >= 85993*n + 33218 (S=10). Compresses Rossi's proved Theorem 1.1 window width (arXiv:2611.34537v1) by exact factor 64/3 = 21.33x (1/234 -> 1/4992) to 21.65x (2447/12397944), shrinking n=1000 from 5 open levels to a single level {721}.",
+      "source": "contributions/2026-11-30_permutohedron-hall-sharp-barriers/NOTE.md",
+      "lean_declarations": [
+        "PermutohedronHallSharp.omegaA_defect_floor",
+        "PermutohedronHallSharp.twoRhsA_nonneg",
+        "PermutohedronHallSharp.omegaA_superadditive",
+        "PermutohedronHallSharp.tail_split_ineq_all_s_ge_7",
+        "PermutohedronHallSharp.small_s_weights_exact",
+        "PermutohedronHallSharp.window_compression_exact",
+        "PermutohedronHallSharp.case_b_s8_ubar_and_boundary_exact"
+      ],
+      "certificates": [
+        "permutohedron_hall_certs.json#theorem1a_case_a_exact_75_104",
+        "permutohedron_hall_certs.json#theorem1b_case_b_s8_277_384",
+        "permutohedron_hall_certs.json#theorem1b_case_b_s10_85993_119211"
+      ],
+      "trust_base": "Zero-dependency Lean 4.36.0 (12/12 theorems, -DwarningAsError=true, 0 sorry, 0 Classical.choice) + pure-stdlib exact-Q verifier PASS",
+      "confidence": "formal"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-PERMUTOHEDRON-FARKAS-BARRIERS",
+      "title": "Unconditional Infinite-Support 5-Pair Farkas Ceiling (lambda <= 75/104) and Case (b) (8,8)-Reignition Blowup Barrier for Permutohedron Local Weight Rules",
+      "domain": "Combinatorics / Linear Programming Duality / Poset Matchings",
+      "statement": "(1) For EVERY symmetric non-negative weight kappa(x,y) of arbitrary support S <= infinity satisfying Rossi's Case (a) pair inequality (without assuming superadditivity or linear tails), the 5-pair Farkas dual certificate on {(1,1),(1,2),(1,3),(2,2),(4,4)} with multipliers (36,24,8,6,1) forces 0 <= kappa(4,4) <= 75 - 104*lambda, hence lambda <= 75/104 unconditionally; (2) In Case (b), monotonicity of T_lambda forces ubar(s) >= ubar_min(s) for all valid rules, yielding exact minimal Condition-(i) threshold lambda = 51485/71373 (where 2*K(3,5)=K(3,8)) and exact (8,8) re-ignition root 515945/715248 triggering super-exponential divergence (ubar_min(23) > 5.3e10 at lambda = 721351194/10^9) that unconditionally rules out every finite-support/bounded-g Case (b) rule below blowup.",
+      "source": "contributions/2026-11-30_permutohedron-hall-sharp-barriers/NOTE.md",
+      "lean_declarations": [
+        "PermutohedronHallSharp.case_a_unconditional_farkas_ceiling",
+        "PermutohedronHallSharp.window_compression_exact"
+      ],
+      "certificates": [
+        "permutohedron_hall_certs.json#theorem2a_farkas_ceiling_75_104",
+        "permutohedron_hall_certs.json#theorem2b_case_b_barriers"
+      ],
+      "trust_base": "Zero-dependency Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + pure-stdlib exact-Q verifier PASS",
+      "confidence": "formal"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-PERMUTOHEDRON-NMP-FAILURE",
+      "title": "Universal Failure of the Normalized Matching Property for Every Fixed Level j >= 2 in OP_n (Resolving Rossi Open Question #2)",
+      "domain": "Combinatorics / Poset Theory / LYM & Normalized Matching Property",
+      "statement": "For every fixed j >= 2, strict convexity gives balanced minimum degree d_min(n,j) = (j+r)*2^q - 2j < 2j*2^(n/j), while Bonferroni yields N_{j+1}/N_j >= (1 + 1/j)^n - (j+1). Because (j+1)^j > 2*j^j for all j >= 2, the singleton {a_min} violates the normalized matching property for every fixed j >= 2 and all sufficiently large n (exact singleton first-failure thresholds j=2..7 -> n=12,21,28,38,48,58), and the balanced-orbit family S = {a in L_3 : max s_p <= 7} explicitly certifies Rossi's (n=20, j=3) failure (|S|=399072960, |dS|=123446568960, |dS|*N_3 < |S|*N_4).",
+      "source": "contributions/2026-11-30_permutohedron-hall-sharp-barriers/NOTE.md",
+      "lean_declarations": [
+        "PermutohedronHallSharp.nmp_base_dominance",
+        "PermutohedronHallSharp.nmp_exact_witnesses"
+      ],
+      "certificates": [
+        "permutohedron_hall_certs.json#theorem3_nmp_resolution"
+      ],
+      "trust_base": "Zero-dependency Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + pure-stdlib exact-Z verifier PASS",
+      "confidence": "formal"
     }
   ]
 }

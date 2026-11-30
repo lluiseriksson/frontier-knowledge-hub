@@ -43,17 +43,19 @@ theorem one_term_poisson_barrier (c_num c_den a_num a_den : Nat)
     calc (15 * c_num * a_den) * (c_num * a_num)
         = 15 * c_num * (a_den * (c_num * a_num)) := by rw [Nat.mul_assoc]
       _ = 15 * c_num * (c_num * (a_num * a_den)) := by
-          rw [Nat.mul_comm c_num a_num, Nat.mul_left_comm a_den a_num c_num, Nat.mul_comm a_den a_num]
+          rw [Nat.mul_left_comm a_den c_num a_num, Nat.mul_comm a_den a_num]
       _ = (15 * (c_num * c_num)) * (a_num * a_den) := by
-          rw [← Nat.mul_assoc 15 c_num c_num, Nat.mul_assoc 15 c_num (c_num * (a_num * a_den)),
-              Nat.mul_assoc (15 * c_num) c_num (a_num * a_den)]
+          rw [Nat.mul_assoc 15 c_num (c_num * (a_num * a_den)),
+              ← Nat.mul_assoc c_num c_num (a_num * a_den),
+              ← Nat.mul_assoc 15 (c_num * c_num) (a_num * a_den)]
   have hrhs : (4 * c_den * a_num) * (c_den * a_den) = (4 * (c_den * c_den)) * (a_num * a_den) := by
     calc (4 * c_den * a_num) * (c_den * a_den)
         = 4 * c_den * (a_num * (c_den * a_den)) := by rw [Nat.mul_assoc]
       _ = 4 * c_den * (c_den * (a_num * a_den)) := by rw [Nat.mul_left_comm a_num c_den a_den]
       _ = (4 * (c_den * c_den)) * (a_num * a_den) := by
-          rw [← Nat.mul_assoc 4 c_den c_den, Nat.mul_assoc 4 c_den (c_den * (a_num * a_den)),
-              Nat.mul_assoc (4 * c_den) c_den (a_num * a_den)]
+          rw [Nat.mul_assoc 4 c_den (c_den * (a_num * a_den)),
+              ← Nat.mul_assoc c_den c_den (a_num * a_den),
+              ← Nat.mul_assoc 4 (c_den * c_den) (a_num * a_den)]
   rw [hlhs, hrhs] at hprod
   have hpos : a_num * a_den > 0 := Nat.mul_pos ha_num ha_den
   exact Nat.le_of_mul_le_mul_right hprod hpos
@@ -95,13 +97,21 @@ theorem two_term_poisson_sos_coeff_identity :
   decide
 
 /-- Strictly positive for every `x >= 0` (`S(x)^2 + c2*x^2 + c1*x + c0 > 0`). -/
+private theorem int_sq_nonneg (x : Int) : x * x ≥ 0 := by
+  by_cases hx : x ≥ 0
+  · exact Int.mul_nonneg hx hx
+  · have hnx : -x ≥ 0 := by omega
+    have h := Int.mul_nonneg hnx hnx
+    rw [Int.neg_mul, Int.mul_neg, Int.neg_neg] at h
+    exact h
+
 theorem two_term_poisson_sos_rhs_pos (x : Int) (hx : x ≥ 0) :
     poissonSosBase x * poissonSosBase x +
     130454284723847168 * (x * x) +
     60245558855363543040 * x +
     3394414079758795776 > 0 := by
-  have hsq : poissonSosBase x * poissonSosBase x ≥ 0 := Int.mul_self_nonneg _
-  have hx2 : x * x ≥ 0 := Int.mul_self_nonneg x
+  have hsq : poissonSosBase x * poissonSosBase x ≥ 0 := int_sq_nonneg _
+  have hx2 : x * x ≥ 0 := int_sq_nonneg x
   omega
 
 /-! ### 3. Section 3 Threshold Compression & 71x Density Amplification Checks -/

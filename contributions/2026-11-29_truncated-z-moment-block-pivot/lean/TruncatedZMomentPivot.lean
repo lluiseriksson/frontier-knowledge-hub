@@ -50,17 +50,21 @@ theorem latticeBlock_pos_outside (a x : Int) (hne1 : x ≠ a) (hne2 : x ≠ a + 
     latticeBlock a x ≥ 2 := by
   unfold latticeBlock
   by_cases h1 : x ≥ a + 2
-  · have hm := Int.mul_le_mul (a := 2) (b := x - a) (c := 1) (d := x - a - 1)
-      (by omega) (by omega) (by omega) (by omega)
+  · have hxa : (2 : Int) ≤ x - a := by omega
+    have hxa1 : (1 : Int) ≤ x - a - 1 := by omega
+    have hm1 : (2 : Int) * 1 ≤ (x - a) * 1 := Int.mul_le_mul_of_nonneg_right hxa (by omega)
+    have hm2 : (x - a) * 1 ≤ (x - a) * (x - a - 1) := Int.mul_le_mul_of_nonneg_left hxa1 (by omega)
     omega
   · have hle : x ≤ a - 1 := by omega
     have heq : (x - a) * (x - a - 1) = (a - x) * (a + 1 - x) := by
       have s1 : x - a = -(a - x) := by omega
       have s2 : x - a - 1 = -(a + 1 - x) := by omega
-      rw [s1, s2, Int.neg_mul, Int.mul_neg, Int.neg_neg]
+      rw [s2, s1, Int.neg_mul, Int.mul_neg, Int.neg_neg]
     rw [heq]
-    have hm := Int.mul_le_mul (a := 1) (b := a - x) (c := 2) (d := a + 1 - x)
-      (by omega) (by omega) (by omega) (by omega)
+    have hax : (1 : Int) ≤ a - x := by omega
+    have hax1 : (2 : Int) ≤ a + 1 - x := by omega
+    have hm1 : (1 : Int) * 2 ≤ (a - x) * 2 := Int.mul_le_mul_of_nonneg_right hax (by omega)
+    have hm2 : (a - x) * 2 ≤ (a - x) * (a + 1 - x) := Int.mul_le_mul_of_nonneg_left hax1 (by omega)
     omega
 
 /-- Christoffel commutativity at the polynomial level: `B_a(x) * B_b(x) = B_b(x) * B_a(x)`. -/
@@ -80,8 +84,10 @@ theorem factInt_pos : ∀ n : Nat, factInt n ≥ 1
   | n + 1 => by
     simp only [factInt]
     have ih := factInt_pos n
-    have h1 : Int.ofNat (n + 1) ≥ 1 := by omega
-    have hm := Int.mul_le_mul h1 ih (by omega) (by omega)
+    have h1 : (1 : Int) ≤ Int.ofNat (n + 1) := by simp only [Int.ofNat_eq_natCast]; omega
+    have hm1 : (1 : Int) * 1 ≤ Int.ofNat (n + 1) * 1 := Int.mul_le_mul_of_nonneg_right h1 (by omega)
+    have hm2 : Int.ofNat (n + 1) * 1 ≤ Int.ofNat (n + 1) * factInt n :=
+      Int.mul_le_mul_of_nonneg_left ih (by omega)
     omega
 
 /-- Falling shifted product `fallProd b k x = prod_{i=0}^{k-1} (x - b - i)`.
@@ -95,13 +101,15 @@ def fallProd (b : Int) : Nat → Int → Int
 theorem fallProd_succ_left (b x : Int) :
     ∀ k : Nat, fallProd b (k + 1) x = (x - b) * fallProd (b + 1) k x
   | 0 => by
-    simp only [fallProd]
-    have h : x - b - Int.ofNat 0 = x - b := by omega
+    simp only [fallProd, Int.ofNat_eq_natCast]
+    have h : x - b - ((0 : Nat) : Int) = x - b := by omega
     rw [h, Int.one_mul, Int.mul_one]
   | k + 1 => by
-    simp only [fallProd]
+    change fallProd b (k + 1) x * (x - b - Int.ofNat (k + 1)) =
+      (x - b) * (fallProd (b + 1) k x * (x - (b + 1) - Int.ofNat k))
     rw [fallProd_succ_left b x k, Int.mul_assoc]
-    have h : x - b - Int.ofNat (k + 1) = x - (b + 1) - Int.ofNat k := by omega
+    have h : x - b - Int.ofNat (k + 1) = x - (b + 1) - Int.ofNat k := by
+      simp only [Int.ofNat_eq_natCast]; omega
     rw [h]
 
 /-- Exact left-shift polynomial identity for ANY length `k : Nat`, start `b`, and point `x`:
@@ -117,7 +125,8 @@ theorem fallProd_left_shift_diff (b x : Int) (k : Nat) :
     exact h1
   have hR : fallProd b (k + 1) x = fallProd b k x * (x - b - Int.ofNat k) := rfl
   rw [hL, hR, Int.mul_comm (fallProd b k x) (x - b - Int.ofNat k), ← Int.sub_mul]
-  have hcoef : (x - (b - 1)) - (x - b - Int.ofNat k) = Int.ofNat (k + 1) := by omega
+  have hcoef : (x - (b - 1)) - (x - b - Int.ofNat k) = Int.ofNat (k + 1) := by
+    simp only [Int.ofNat_eq_natCast]; omega
   rw [hcoef]
 
 /-- Exact right-shift polynomial identity for ANY length `k + 1`, start `b`, and point `x`:
@@ -129,7 +138,8 @@ theorem fallProd_right_shift_diff (b x : Int) (k : Nat) :
       fallProd (b + 1) k x * (x - (b + 1) - Int.ofNat k) := rfl
   have hR := fallProd_succ_left b x k
   rw [hL, hR, Int.mul_comm (fallProd (b + 1) k x) (x - (b + 1) - Int.ofNat k), ← Int.sub_mul]
-  have hcoef : (x - (b + 1) - Int.ofNat k) - (x - b) = -Int.ofNat (k + 1) := by omega
+  have hcoef : (x - (b + 1) - Int.ofNat k) - (x - b) = -Int.ofNat (k + 1) := by
+    simp only [Int.ofNat_eq_natCast]; omega
   rw [hcoef]
 
 /-- Exact vanishing of `fallProd b k x` at every interior integer `x = b + j` (`j < k`). -/
@@ -152,7 +162,8 @@ theorem fallProd_eval_right (b : Int) :
   | 0 => rfl
   | k + 1 => by
     rw [fallProd_succ_left b (b + Int.ofNat (k + 1)) k]
-    have hshift : b + Int.ofNat (k + 1) = (b + 1) + Int.ofNat k := by omega
+    have hshift : b + Int.ofNat (k + 1) = (b + 1) + Int.ofNat k := by
+      simp only [Int.ofNat_eq_natCast]; omega
     have hfac : b + Int.ofNat (k + 1) - b = Int.ofNat (k + 1) := by omega
     rw [hfac, hshift, fallProd_eval_right (b + 1) k]
     rfl
@@ -170,7 +181,7 @@ theorem negOnePow_odd (s : Nat) : negOnePow (2 * s + 1) = -1 := by
   | succ m ih =>
     have h : 2 * (m + 1) + 1 = (2 * m + 1) + 2 := by omega
     rw [h]
-    simp only [negOnePow]
+    change -(-negOnePow (2 * m + 1)) = -1
     rw [ih]
     rfl
 
@@ -180,7 +191,8 @@ theorem fallProd_eval_left (b : Int) :
   | k + 1 => by
     simp only [fallProd, negOnePow, factInt]
     rw [fallProd_eval_left b k]
-    have h : b - 1 - b - Int.ofNat k = -Int.ofNat (k + 1) := by omega
+    have h : b - 1 - b - Int.ofNat k = -Int.ofNat (k + 1) := by
+      simp only [Int.ofNat_eq_natCast]; omega
     rw [h, Int.mul_neg, Int.neg_mul]
     have hcomm : negOnePow k * factInt k * Int.ofNat (k + 1) =
         negOnePow k * (Int.ofNat (k + 1) * factInt k) := by
@@ -194,12 +206,12 @@ theorem contiguous_run_left_shift_endpoint (b : Int) (s : Nat) (hs : s ≥ 1) :
     fallProd (b - 1) (2 * s) (b + Int.ofNat (2 * s - 1)) -
       fallProd b (2 * s) (b + Int.ofNat (2 * s - 1)) = factInt (2 * s) ∧
     factInt (2 * s) ≥ 1 := by
-  have hk : 2 * s = (2 * s - 1) + 1 := by omega
-  rw [hk, fallProd_left_shift_diff b (b + Int.ofNat (2 * s - 1)) (2 * s - 1),
-      fallProd_eval_right b (2 * s - 1)]
+  have hm : 2 * s = (2 * s - 1) + 1 := by omega
+  generalize hkdef : 2 * s - 1 = k at hm ⊢
+  rw [hm, fallProd_left_shift_diff b (b + Int.ofNat k) k, fallProd_eval_right b k]
   constructor
   · rfl
-  · exact factInt_pos ((2 * s - 1) + 1)
+  · exact factInt_pos (k + 1)
 
 /-- **Master Right-Shift Endpoint Theorem (ALL contiguous runs of `s >= 1` blocks):**
     At `x = b`, `T_{b+1, s}(b) - T_{b, s}(b) = +(2s)! > 0`
@@ -207,14 +219,19 @@ theorem contiguous_run_left_shift_endpoint (b : Int) (s : Nat) (hs : s ≥ 1) :
 theorem contiguous_run_right_shift_endpoint (b : Int) (s : Nat) (hs : s ≥ 1) :
     fallProd (b + 1) (2 * s) b - fallProd b (2 * s) b = factInt (2 * s) ∧
     factInt (2 * s) ≥ 1 := by
-  have hk : 2 * s = (2 * s - 1) + 1 := by omega
+  have hm : 2 * s = (2 * s - 1) + 1 := by omega
   have hodd : 2 * s - 1 = 2 * (s - 1) + 1 := by omega
-  rw [hk, fallProd_right_shift_diff b b (2 * s - 1)]
-  have hb : b = (b + 1) - 1 := by omega
-  rw [hb, fallProd_eval_left (b + 1) (2 * s - 1), hodd, negOnePow_odd (s - 1)]
+  generalize hkdef : 2 * s - 1 = k at hm hodd
+  rw [hm, fallProd_right_shift_diff b b k]
+  have hEval : fallProd (b + 1) k b = negOnePow k * factInt k := by
+    have h1 := fallProd_eval_left (b + 1) k
+    have hb : (b + 1) - 1 = b := by omega
+    rw [hb] at h1
+    exact h1
+  rw [hEval, hodd, negOnePow_odd (s - 1)]
   have hmul : (-Int.ofNat (2 * (s - 1) + 1 + 1)) * (-1 * factInt (2 * (s - 1) + 1)) =
       Int.ofNat (2 * (s - 1) + 1 + 1) * factInt (2 * (s - 1) + 1) := by
-    rw [Int.neg_mul, Int.one_mul, Int.mul_neg, Int.neg_mul, Int.neg_neg]
+    rw [Int.neg_mul, Int.neg_mul, Int.one_mul, Int.mul_neg, Int.neg_neg]
   rw [hmul]
   constructor
   · rfl
@@ -230,10 +247,15 @@ theorem strict_descent_on_negative_weight (s : Nat) (Rval wNum : Int)
     factInt (2 * s) * Rval * wNum < 0 := by
   have hf : factInt (2 * s) ≥ 1 := factInt_pos (2 * s)
   have hpos : factInt (2 * s) * Rval ≥ 1 := by
-    have hm := Int.mul_le_mul hf (by omega : Rval ≥ 1) (by omega) (by omega)
+    have hm1 : (1 : Int) * 1 ≤ factInt (2 * s) * 1 := Int.mul_le_mul_of_nonneg_right hf (by omega)
+    have hm2 : factInt (2 * s) * 1 ≤ factInt (2 * s) * Rval :=
+      Int.mul_le_mul_of_nonneg_left (by omega : (1 : Int) ≤ Rval) (by omega)
     omega
   have hneg : -wNum ≥ 1 := by omega
-  have hprod := Int.mul_le_mul hpos hneg (by omega) (by omega)
+  have hprod1 : (1 : Int) * 1 ≤ (factInt (2 * s) * Rval) * 1 :=
+    Int.mul_le_mul_of_nonneg_right hpos (by omega)
+  have hprod2 : (factInt (2 * s) * Rval) * 1 ≤ (factInt (2 * s) * Rval) * (-wNum) :=
+    Int.mul_le_mul_of_nonneg_left hneg (by omega)
   have hsign : (factInt (2 * s) * Rval) * (-wNum) = -(factInt (2 * s) * Rval * wNum) := by
     rw [Int.mul_neg]
   omega
@@ -273,8 +295,7 @@ theorem example_6_2_exact_certificate :
     -- Exact 4th moment tau_Z = 37 (scaled by 420: 15540) > tau_R = 32, and -C_0 = 14/3 <= 5 = tau_Z - tau_R
     (5 * 1296 + 14 * 625 + 91 * 0 + 310 * 1 = 37 * 420) ∧
     (14 < 3 * (37 - 32)) := by
-  unfold latticeBlock
-  omega
+  decide
 
 #print axioms latticeBlock_nonneg
 #print axioms latticeBlock_pos_outside

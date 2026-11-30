@@ -72,7 +72,21 @@ theorem a5_irrep3_exact_pole_cancellation :
 theorem odd_order_unique_involution_lift (k a : Nat) (ha : a < 2 * k + 1)
     (hinv : (2 * a) % (2 * k + 1) = 0) :
     a = 0 := by
-  omega
+  have hdiv : (2 * k + 1) * ((2 * a) / (2 * k + 1)) + (2 * a) % (2 * k + 1) = 2 * a :=
+    Nat.div_add_mod (2 * a) (2 * k + 1)
+  rw [hinv, Nat.add_zero] at hdiv
+  match hq : (2 * a) / (2 * k + 1) with
+  | 0 =>
+    rw [hq] at hdiv
+    omega
+  | 1 =>
+    rw [hq] at hdiv
+    omega
+  | q + 2 =>
+    rw [hq] at hdiv
+    have hge : (2 * k + 1) * (q + 2) ≥ (2 * k + 1) * 2 := Nat.mul_le_mul_left (2 * k + 1) (by omega)
+    rw [hdiv] at hge
+    omega
 
 /-- For every even order `m = 2*k` (`k >= 1`), `a = k` is a SECOND distinct involution lift
     (`a ≠ 0`, `a < 2*k`, and `(2 * a) % (2 * k) = 0`), showing why even-order conjugation-invariant
@@ -100,10 +114,18 @@ theorem dihedral_reflection_non_central (m : Nat) (hm : m ≥ 3) :
     form `2*Re((a + b*i)*(u + i*v)^2) = 2a(u^2 - v^2) - 4buv` has `2x2` matrix
     `[[2a, -2b], [-2b, -2a]]`, whose determinant is `-4*(a^2 + b^2) < 0` for every `(a, b) ≠ (0, 0)`.
     Thus every such pair ALWAYS contributes exact Sylvester inertia `(1, 1)` (1 negative eigenvalue). -/
+private theorem int_sq_nonneg (x : Int) : x * x ≥ 0 := by
+  by_cases hx : x ≥ 0
+  · exact Int.mul_nonneg hx hx
+  · have hnx : -x ≥ 0 := by omega
+    have h := Int.mul_nonneg hnx hnx
+    rw [Int.neg_mul, Int.mul_neg, Int.neg_neg] at h
+    exact h
+
 theorem complex_pair_hessian_det_neg (a b : Int) (hne : a ≠ 0 ∨ b ≠ 0) :
     (2 * a) * (-(2 * a)) - (-(2 * b)) * (-(2 * b)) < 0 := by
-  have ha2 : a * a ≥ 0 := Int.mul_self_nonneg a
-  have hb2 : b * b ≥ 0 := Int.mul_self_nonneg b
+  have ha2 : a * a ≥ 0 := int_sq_nonneg a
+  have hb2 : b * b ≥ 0 := int_sq_nonneg b
   have hpos : a * a + b * b > 0 := by
     cases hne with
     | inl ha =>
@@ -139,7 +161,7 @@ theorem signature_inertia_exact_iff (r1_swap r2 m_sigma t_sigma s_sigma : Nat)
     (hr2 : r2 = m_sigma + t_sigma + 2 * s_sigma) :
     (r1_swap + t_sigma + 2 * s_sigma = r1_swap + (r2 - m_sigma)) ∧
     (r1_swap + t_sigma + 2 * s_sigma = 0 ↔ r1_swap = 0 ∧ m_sigma = r2) := by
-  omega
+  refine ⟨by omega, ⟨fun h => ⟨by omega, by omega⟩, fun ⟨h1, h2⟩ => by omega⟩⟩
 
 #print axioms brauer_offline_holomorphic_and_nonzero
 #print axioms a5_irrep3_exact_pole_cancellation

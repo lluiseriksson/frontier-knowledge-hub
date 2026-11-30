@@ -52,6 +52,7 @@ def IsSeparated (A : α → Prop) : Prop :=
 theorem separated_antichain {A : α → Prop} (hSep : IsSeparated A)
     {a c : α} (ha : A a) (hc : A c) (hle : sub c a) : c = a := by
   have hle' : sub c (j a a) := by
+    dsimp only [j]
     rw [JoinSemilattice.join_idem a]
     exact hle
   cases hSep a a c ha ha hc hle' with
@@ -125,7 +126,9 @@ theorem separated_2x2_collapse {A : α → Prop} (hSep : IsSeparated A)
     cases hSep _ _ _ h11 h22 h21 hsub21 with
     | inl e21 =>
       -- Both a12 = a11 and a21 = a11 -> forces a22 = a11!
-      rw [e12, e21, JoinSemilattice.join_idem] at hsub22
+      rw [e12, e21] at hsub22
+      dsimp only [j] at hsub22
+      rw [JoinSemilattice.join_idem] at hsub22
       have e22 : j b2 c2 = j b1 c1 := separated_antichain hSep h11 h22 hsub22
       exact Or.inl ⟨e12.symm, e21.trans e22.symm⟩
     | inr e21 =>
@@ -138,7 +141,9 @@ theorem separated_2x2_collapse {A : α → Prop} (hSep : IsSeparated A)
       exact Or.inr ⟨e21.symm, e12⟩
     | inr e21 =>
       -- Both a12 = a22 and a21 = a22 -> forces a11 = a22!
-      rw [e12, e21, JoinSemilattice.join_idem] at hsub11
+      rw [e12, e21] at hsub11
+      dsimp only [j] at hsub11
+      rw [JoinSemilattice.join_idem] at hsub11
       have e11 : j b1 c1 = j b2 c2 := separated_antichain hSep h22 h11 hsub11
       exact Or.inr ⟨e11.trans e21.symm, e12⟩
 

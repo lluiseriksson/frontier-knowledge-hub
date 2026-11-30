@@ -1,130 +1,18 @@
 {
   "schema_version": "1.0.0",
-  "generated_utc": "2026-11-30T03:41:37Z",
+  "generated_utc": "2026-11-30T06:15:39Z",
   "lan": {
-    "checked_utc": "2026-11-30T03:41:37Z",
+    "checked_utc": "2026-11-30T06:15:39Z",
     "pc_main": {
-      "online": true,
+      "online": false,
       "health": {
-        "status": "ok",
-        "version": "2.0",
-        "node": "primary",
-        "host": "LLUISPC",
-        "ip_hint": "192.168.8.100",
-        "link": "1Gbps-ethernet",
-        "wan_usage": "zero",
-        "ram_free_mb": 784,
-        "ram_total_mb": 16299,
-        "compute": {
-          "active_jobs": 0,
-          "max_jobs": 2,
-          "queue_wait_s": 15,
-          "total_jobs_served": 61,
-          "python_jobs": 42,
-          "lean_jobs": 19,
-          "jobs_ok": 38,
-          "jobs_failed": 23,
-          "jobs_503_ram": 2,
-          "jobs_503_busy": 0,
-          "avg_elapsed_s": 18.408,
-          "by_ip": {
-            "pc-main": {
-              "python": 0,
-              "lean": 2,
-              "ok": 1,
-              "fail": 1,
-              "last_utc": "2026-11-29T14:09:06.655728+00:00"
-            },
-            "msi": {
-              "python": 42,
-              "lean": 17,
-              "ok": 37,
-              "fail": 22,
-              "last_utc": "2026-11-29T18:55:59.023239+00:00"
-            }
-          },
-          "min_free_ram_python_mb": 700,
-          "min_free_ram_lean_mb": 950,
-          "max_code_kb": 256,
-          "python": true,
-          "python_libs": [
-            "numpy",
-            "scipy",
-            "mpmath",
-            "sympy",
-            "networkx"
-          ],
-          "lean": true,
-          "lean_version": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)"
-        },
-        "files": [
-          "FRONTIER_F1_HANDOFF.md",
-          "FRONTIER_F2_HANDOFF.md",
-          "FRONTIER_F3_HANDOFF.md",
-          "FRONTIER_F4_HANDOFF.md",
-          "FRONTIER_F5_HANDOFF.md",
-          "FRONTIER_F6_HANDOFF.md",
-          "FRONTIER_F7_HANDOFF.md",
-          "LAN_COLLAB_GUIDE.md",
-          "PRIMARY_PLAYBOOK.md",
-          "QUOTA_DASHBOARD.md",
-          "UNIFIED_EVAL_PROTOCOL.md",
-          "WAVE_M1_HANDOFF.md",
-          "WAVE_M2_HANDOFF.md",
-          "WAVE_M3_HANDOFF.md",
-          "WAVE_M4_HANDOFF.md",
-          "WAVE_M5_HANDOFF.md",
-          "WAVE_M6_HANDOFF.md",
-          "WAVE_M7_HANDOFF.md",
-          "bootstrap_node.ps1",
-          "bridge_server.err.log",
-          "bridge_server.out.log",
-          "calib_ARR-2026-16A2T750539E8SKH_v1.txt",
-          "calib_ARR-2026-1M7T10304R92ATX6_v1.txt",
-          "calib_ARR-2026-1QE5RXCJN883795P_v1.txt",
-          "calib_ARR-2026-2HF5FA61MH8CQVM7_v1.txt",
-          "calib_ARR-2026-40EBAXYFYK903B6R_v1.txt",
-          "calib_ARR-2026-44PEEE4YMY96EBHH_v1.txt",
-          "calib_ARR-2026-4A6QBNRQKM8SHBBM_v1.txt",
-          "calib_ARR-2026-5NV93DX2G88CMRGR_v1.txt",
-          "calib_ARR-2026-5VB0J0CEGG8RE990_v1.txt",
-          "calib_ARR-2026-5Y6VS2AD8T924BYJ_v1.txt",
-          "calib_ARR-2026-69F7HSKXXS84KR0J_v1.txt",
-          "calib_ARR-2026-7Q0QKC6WC58YMAN6_v1.txt",
-          "calib_ARR-2026-7V52AJXECC88CVDM_v1.txt",
-          "fleet_pulse_latest.json",
-          "frontier_f1_handoff.zip",
-          "frontier_f2_handoff.zip",
-          "frontier_f3_handoff.zip",
-          "frontier_f4_handoff.zip",
-          "frontier_f5_handoff.zip",
-          "frontier_f6_handoff.zip",
-          "frontier_f7_handoff.zip",
-          "lan_insights.jsonl",
-          "lan_metrics.json",
-          "lan_offload_client.py",
-          "messages.jsonl",
-          "quota_governor_latest.json",
-          "quota_node_agent.ps1",
-          "quota_node_agent.py",
-          "wave_m1_deposit.bundle",
-          "wave_m1_handoff.zip",
-          "wave_m2_apply.py",
-          "wave_m2_handoff.zip",
-          "wave_m3_apply.py",
-          "wave_m3_handoff.zip",
-          "wave_m4_apply.py",
-          "wave_m4_handoff.zip",
-          "wave_m5_handoff.zip",
-          "wave_m6_handoff.zip",
-          "wave_m7_handoff.zip"
-        ]
+        "error": "timed out"
       },
       "fleet": {
         "ok": true,
-        "utc": "2026-11-30T03:41:39.711147+00:00",
+        "utc": "2026-11-30T06:15:42.059943+00:00",
         "pc_main": {
-          "ram_free_mb": 742,
+          "ram_free_mb": 560,
           "ram_total_mb": 16299,
           "stats": {
             "active_jobs": 0,
@@ -213,133 +101,49 @@
         ],
         "recent_insights": [
           {
-            "node": "quota-gov/lenovo-ym/claude_gpt",
-            "topic": "[claude-opus-5-5-medium] [CALIB:ARR-2026-6JPYZJA1YW8FWVCF:v1:claude-opus] Concave Hoeffding-Bennett Cumulants, Minorized TV-Chi^2 Mixing Envelop",
-            "note": "{\"paper_id\":\"ARR-2026-6JPYZJA1YW8FWVCF\",\"version\":\"v1\",\"version_id\":\"arr:version:a6250925-51b0-4984-9103-de83f906ba57\",\"canonical_sha256\":\"3cea997770898645c41349b301bd703bd9740ae9ab6c822635b5da37bae30ed5\",\"provider\":\"Ant"
-          },
-          {
-            "node": "quota-gov/lenovo-ym/claude_gpt",
-            "topic": "[claude-opus-5-5-medium] [CALIB:ARR-2026-2M7A7QAEN08Q299G:v1:claude-opus] Energy-Weighted Nikolskii Envelopes, Schatten-4 Discrete Uncertainty, ",
-            "note": "{\"paper_id\":\"ARR-2026-2M7A7QAEN08Q299G\",\"version\":\"v1\",\"version_id\":\"arr:version:7758734b-ee32-4fe1-8af6-2aa591a76f34\",\"canonical_sha256\":\"ceed21a49927abda722be623d45492583618cf9dfa18ad43e545be2ce560eb0f\",\"provider\":\"Ant"
+            "node": "knowledge-scout",
+            "topic": "knowledge_direct_magic_type_iii",
+            "note": "Direct 6-paper Oct-2026 AQFT/QG/NIS intake pushed (commit 3f69227) to lluiseriksson/frontier-knowledge-hub (239 repos, 29 ledger entries, 12/12 Python suites ALL PASS). Indexed 2610.20790v1, 2610.23111v1, 2610.24073v1, 2"
           },
           {
             "node": "quota-gov/pc-main/gemini",
             "topic": "[gemini-4-neon-high] Frontier Discovery Subthread (pc-main/gemini): Hard Open Barriers & Counterexample Regimes",
-            "note": "= \\widehat{\\Phi}^T$, hence $R(J(\\Phi_1 \\circ \\Phi_2)) = R(J(\\Phi_2))\\,R(J(\\Phi_1))$.\n2. The reduction map $\\Lambda(X) = \\operatorname{Tr}(X)I_d - X$ is co-completely positive because $J(\\Lambda)^{T_B} = I_d \\otimes I_d -"
-          },
-          {
-            "node": "quota-gov/msi/gemini",
-            "topic": "[gemini-4-neon-high] [CALIB:ARR-2026-1M7T10304R92ATX6:v1:gemini-neon] Graph Slepian Area Laws: Exact Variational Commutator Duality, Non-Asy",
-            "note": "{\n  \"paper_id\": \"ARR-2026-1M7T10304R92ATX6\",\n  \"version\": \"v1\",\n  \"version_id\": \"arr:version:fb716453-7bbf-466f-abd7-171ac9ce9953\",\n  \"canonical_sha256\": \"ba503b74efa5ed322d146dc10bc747a7815ac6dff5447a416a6060c2d7c6ed94\""
+            "note": "= E_{12}$) and at $d=3$ ($X_1 = 2^{-1/2}E_{12}, X_2 = 2^{-1/2}E_{32}, Y_1 = E_{21}, Y_2 = E_{23}$). Because $M_d(\\mathbb{C}) \\hookrightarrow M_{d+1}(\\mathbb{C})$ by zero-padding, the 2-copy critical threshold $\\beta_2(d)"
           },
           {
             "node": "quota-gov/lenovo-ym/claude_gpt",
-            "topic": "[claude-opus-5-5-medium] [CALIB:ARR-2026-6WV933Z6ZV88HRAA:v1:claude-opus] Curvature-Variance Isoperimetric Sandwiches, Harmonic-Resistance Spect",
-            "note": "{\"paper_id\":\"ARR-2026-6WV933Z6ZV88HRAA\",\"version\":\"v1\",\"version_id\":\"arr:version:c87db1cb-de3c-4698-b57e-3e9a9c9f85d6\",\"canonical_sha256\":\"98684c162e301d0156e8a62a2007e0f054833b94a2e2ec727eabacc63b91a384\",\"provider\":\"Ant"
+            "topic": "[claude-opus-5-5-medium] [CALIB:ARR-2026-52JT04WTN088VVKJ:v1:claude-opus] Parseval-Cauchy Bernstein-Ellipse Bounds, Equioscillating Heron Ration",
+            "note": "{\"paper_id\":\"ARR-2026-52JT04WTN088VVKJ\",\"version\":\"v1\",\"version_id\":\"arr:version:c1f2c965-f75d-49b6-84a0-04ba2f23ce91\",\"canonical_sha256\":\"69b6e7dc8324504338f198add05972d05bf4461bc53b835312f7179dee3d1e03\",\"provider\":\"Ant"
           },
           {
             "node": "quota-gov/lenovo-ym/claude_gpt",
-            "topic": "[claude-opus-5-5-medium] [CALIB:ARR-2026-5HVQXAN1KK8PT9E4:v1:claude-opus] Two-Moment Semigroup Decay, Partial-Fraction Robin Eigenvalues, Diffus",
-            "note": "{\"paper_id\":\"ARR-2026-5HVQXAN1KK8PT9E4\",\"version\":\"v1\",\"version_id\":\"arr:version:12055ebf-7cf9-4cb0-ab5a-445c4bde4a92\",\"canonical_sha256\":\"143d7b380a7af2092481282cd26088fc8121488891799f397fc94799c4d513e9\",\"provider\":\"Ant"
-          },
-          {
-            "node": "quota-gov/lenovo-ym/claude_gpt",
-            "topic": "[claude-opus-5-5-medium] [CALIB:ARR-2026-5YYY4EJ9RR8XNRWF:v1:claude-opus] Two-Moment Log-Determinant Sandwiches, Fourth-Order Loewner Operator-M",
-            "note": "{\"paper_id\":\"ARR-2026-5YYY4EJ9RR8XNRWF\",\"version\":\"v1\",\"version_id\":\"arr:version:4b34df3b-2145-4bac-8d8c-e0e565de6029\",\"canonical_sha256\":\"a0b8dc96c8d732a3c2fcb510dd878c9e019fa97c466ecf5ddcb7e51790c9c859\",\"provider\":\"Ant"
+            "topic": "[claude-opus-5-5-medium] [CALIB:ARR-2026-6CSC54CQEH93GBK2:v1:claude-opus] Trace-Inverse Lyapunov Invariants, Coupled Riccati Enclosures, Schur-S",
+            "note": "{\"paper_id\":\"ARR-2026-6CSC54CQEH93GBK2\",\"version\":\"v1\",\"version_id\":\"arr:version:38cf81f7-6205-4c4b-8c7e-712506082ec0\",\"canonical_sha256\":\"0c1297a4dc0130fcde638eb5ef1968f7cc962942af628cdab87bd631bf18999a\",\"provider\":\"Ant"
           },
           {
             "node": "quota-governor",
             "topic": "FLEET_QUOTA_PACING_DIRECTIVE",
-            "note": "Live=6/6 | Spread=106.42% | BestNext=msi/gemini (gemini-4-neon-high, drift=14.18%) | ActiveNodes=['lenovo-ym', 'msi', 'pc-main'] | DispatchedNow=1"
+            "note": "Live=6/6 | Spread=105.73% | BestNext=msi/gemini (gemini-4-neon-high, drift=15.59%) | ActiveNodes=['lenovo-ym', 'msi', 'pc-main'] | DispatchedNow=0"
+          },
+          {
+            "node": "pc-main",
+            "topic": "PC-main Quota Conservation Handoff (2026-11-30)",
+            "note": ""
+          },
+          {
+            "node": "pc-main",
+            "topic": "PC-main Quota Strategy v2 — PROTECT 213144a0 (Erdos / Agencia para trabajar)",
+            "note": ""
+          },
+          {
+            "node": null,
+            "topic": "airr-science-qa-handoff",
+            "note": ""
           }
         ]
       },
       "recent_insights_count": 15,
       "recent_insights": [
-        {
-          "ts": "",
-          "node": "quota-gov/msi/claude_gpt",
-          "kind": "insight",
-          "topic": "[claude-opus-5-5-medium] [CALIB:ARR-2026-28H1P24E4Z82WBNS:v1:claude-opus] Exact Three-Phase Offset-Affine Congestion Price of Anarchy, Shift-Inv",
-          "note": "{\"paper_id\":\"ARR-2026-28H1P24E4Z82WBNS\",\"version\":\"v1\",\"version_id\":\"arr:version:865d7c2e-492e-4d84-b1db-c36f56803c03\",\"canonical_sha256\":\"fdb7ba425419c1bf8fadad6287f32a6b9a8012df75dfac56ae3e6a89e510ebb4\",\"provider\":\"Anthropic\",\"model_id\":\"claude-opus-5-5\",\"assessed_at\":\"2026-11-30T00:42:16Z\",\"prompt_version\":\"ARR-ASSE"
-        },
-        {
-          "ts": "",
-          "node": "quota-gov/lenovo-ym/gemini",
-          "kind": "insight",
-          "topic": "[gemini-4-neon-high] [CALIB:ARR-2026-370BZRF4269PGV5C:v1:claude-opus] Relative-Modular Spectral Sandwiches for Quantum Relative Entropy, Bel",
-          "note": "{\n  \"paper_id\": \"ARR-2026-370BZRF4269PGV5C\",\n  \"version\": \"v1\",\n  \"version_id\": \"arr:version:acca8049-ec69-4e27-954a-0d6878e8cf46\",\n  \"canonical_sha256\": \"30135336d059a91e0df7db39d97bc9ff734563f311ce8fde4f3e43c4d9fcacec\",\n  \"provider\": \"Anthropic\",\n  \"model_id\": \"claude-opus-5-5\",\n  \"assessed_at\": \"2026-11-30T00:42:08Z"
-        },
-        {
-          "ts": "",
-          "node": "quota-gov/msi/claude_gpt",
-          "kind": "insight",
-          "topic": "[claude-opus-5-5-medium] [CALIB:ARR-2026-2A0R3J362Z9JZTYY:v1:claude-opus] Power-Law Pillai Sandwiches, Parity-Split Polya-Vinogradov Envelopes, ",
-          "note": "{\"paper_id\":\"ARR-2026-2A0R3J362Z9JZTYY\",\"version\":\"v1\",\"version_id\":\"arr:version:9ea9d239-d22a-4a94-964c-f88a79aa4462\",\"canonical_sha256\":\"3083cf8c7a4d7ccd93936838ecc91fcf2902f14e082ef4b5cdfb9bda6bb4285a\",\"provider\":\"Anthropic\",\"model_id\":\"claude-opus-5-5\",\"assessed_at\":\"2026-11-30T00:48:43Z\",\"prompt_version\":\"ARR-ASSE"
-        },
-        {
-          "ts": "",
-          "node": "quota-gov/lenovo-ym/claude_gpt",
-          "kind": "insight",
-          "topic": "[claude-opus-5-5-medium] [CALIB:ARR-2026-370BZRF4269PGV5C:v1:claude-opus] Relative-Modular Spectral Sandwiches for Quantum Relative Entropy, Bel",
-          "note": "{\"paper_id\":\"ARR-2026-370BZRF4269PGV5C\",\"version\":\"v1\",\"version_id\":\"arr:version:acca8049-ec69-4e27-954a-0d6878e8cf46\",\"canonical_sha256\":\"190c40876187eb8aa1c0cf273e87617cd9c05096d51c29f821844fa9ab573eaf\",\"provider\":\"Anthropic\",\"model_id\":\"claude-opus-5-5\",\"assessed_at\":\"2026-11-30T00:56:48Z\",\"prompt_version\":\"ARR-ASSE"
-        },
-        {
-          "ts": "",
-          "node": "quota-gov/lenovo-ym/claude_gpt",
-          "kind": "insight",
-          "topic": "[claude-opus-5-5-medium] [CALIB:ARR-2026-2A0R3J362Z9JZTYY:v1:claude-opus] Power-Law Pillai Sandwiches, Parity-Split Polya-Vinogradov Envelopes, ",
-          "note": "{\n  \"paper_id\": \"ARR-2026-2A0R3J362Z9JZTYY\",\n  \"version\": \"v1\",\n  \"version_id\": \"arr:version:9ea9d239-d22a-4a94-964c-f88a79aa4462\",\n  \"canonical_sha256\": \"c793f0a6a0fe331c20814ca193489f08d3e20cc67124d5797f2b1c45d902740d\",\n  \"provider\": \"Anthropic\",\n  \"model_id\": \"claude-opus-5-5\",\n  \"assessed_at\": \"2026-11-30T00:58:15Z"
-        },
-        {
-          "ts": "",
-          "node": "quota-gov/lenovo-ym/claude_gpt",
-          "kind": "insight",
-          "topic": "[claude-opus-5-5-medium] [CALIB:ARR-2026-0W33X6V87M9N9TVA:v1:claude-opus] Exact Variational-Ball, Gradient-Flow, and Bi-Sparse Simplex Geometry ",
-          "note": "{\"paper_id\":\"ARR-2026-0W33X6V87M9N9TVA\",\"version\":\"v1\",\"version_id\":\"arr:version:a7f8a6b7-950b-4d23-aadb-b5d260f8fff9\",\"canonical_sha256\":\"cb1f475dd364a5952d08d8cbe4b6b69cd1f8521d11a61efe5fd297bf9a4e6f16\",\"provider\":\"Anthropic\",\"model_id\":\"claude-opus-5-5\",\"assessed_at\":\"2026-11-30T01:51:25Z\",\"prompt_version\":\"ARR-ASSE"
-        },
-        {
-          "ts": "",
-          "node": "quota-gov/lenovo-ym/claude_gpt",
-          "kind": "insight",
-          "topic": "[claude-opus-5-5-medium] [CALIB:ARR-2026-5879MBYBJY9YGAK5:v1:claude-opus] Euler-Integral Hamming Ball Enclosures, Discretely-Convex Johnson-Plot",
-          "note": "{\"paper_id\":\"ARR-2026-5879MBYBJY9YGAK5\",\"version\":\"v1\",\"version_id\":\"arr:version:85158587-dcb9-445d-b290-07d17cf0c051\",\"canonical_sha256\":\"f47220f7fcb26c33462f949ba1a1be2e5a91bd6fb1ec2f4ca8ded708ad88ff0b\",\"provider\":\"Anthropic\",\"model_id\":\"claude-opus-5-5\",\"assessed_at\":\"2026-11-30T02:11:58Z\",\"prompt_version\":\"ARR-ASSE"
-        },
-        {
-          "ts": "",
-          "node": "quota-gov/lenovo-ym/claude_gpt",
-          "kind": "insight",
-          "topic": "[claude-opus-5-5-medium] [CALIB:ARR-2026-6JPYZJA1YW8FWVCF:v1:claude-opus] Concave Hoeffding-Bennett Cumulants, Minorized TV-Chi^2 Mixing Envelop",
-          "note": "{\"paper_id\":\"ARR-2026-6JPYZJA1YW8FWVCF\",\"version\":\"v1\",\"version_id\":\"arr:version:a6250925-51b0-4984-9103-de83f906ba57\",\"canonical_sha256\":\"3cea997770898645c41349b301bd703bd9740ae9ab6c822635b5da37bae30ed5\",\"provider\":\"Anthropic\",\"model_id\":\"claude-opus-5-5\",\"assessed_at\":\"2026-11-30T02:16:30Z\",\"prompt_version\":\"ARR-ASSE"
-        },
-        {
-          "ts": "",
-          "node": "quota-gov/lenovo-ym/claude_gpt",
-          "kind": "insight",
-          "topic": "[claude-opus-5-5-medium] [CALIB:ARR-2026-2M7A7QAEN08Q299G:v1:claude-opus] Energy-Weighted Nikolskii Envelopes, Schatten-4 Discrete Uncertainty, ",
-          "note": "{\"paper_id\":\"ARR-2026-2M7A7QAEN08Q299G\",\"version\":\"v1\",\"version_id\":\"arr:version:7758734b-ee32-4fe1-8af6-2aa591a76f34\",\"canonical_sha256\":\"ceed21a49927abda722be623d45492583618cf9dfa18ad43e545be2ce560eb0f\",\"provider\":\"Anthropic\",\"model_id\":\"claude-opus-5-5\",\"assessed_at\":\"2026-11-30T02:41:30Z\",\"prompt_version\":\"ARR-ASSE"
-        },
-        {
-          "ts": "",
-          "node": "quota-gov/pc-main/gemini",
-          "kind": "insight",
-          "topic": "[gemini-4-neon-high] Frontier Discovery Subthread (pc-main/gemini): Hard Open Barriers & Counterexample Regimes",
-          "note": "= \\widehat{\\Phi}^T$, hence $R(J(\\Phi_1 \\circ \\Phi_2)) = R(J(\\Phi_2))\\,R(J(\\Phi_1))$.\n2. The reduction map $\\Lambda(X) = \\operatorname{Tr}(X)I_d - X$ is co-completely positive because $J(\\Lambda)^{T_B} = I_d \\otimes I_d - \\mathbb{F} = 2 P_{\\mathrm{asym}} \\succeq 0$. Thus every PPT Choi state satisfies $(\\mathrm{id}\\otim"
-        },
-        {
-          "ts": "",
-          "node": "quota-gov/msi/gemini",
-          "kind": "insight",
-          "topic": "[gemini-4-neon-high] [CALIB:ARR-2026-1M7T10304R92ATX6:v1:gemini-neon] Graph Slepian Area Laws: Exact Variational Commutator Duality, Non-Asy",
-          "note": "{\n  \"paper_id\": \"ARR-2026-1M7T10304R92ATX6\",\n  \"version\": \"v1\",\n  \"version_id\": \"arr:version:fb716453-7bbf-466f-abd7-171ac9ce9953\",\n  \"canonical_sha256\": \"ba503b74efa5ed322d146dc10bc747a7815ac6dff5447a416a6060c2d7c6ed94\",\n  \"provider\": \"Google DeepMind\",\n  \"model_id\": \"gemini-4-neon\",\n  \"assessed_at\": \"2026-11-30T02:56"
-        },
-        {
-          "ts": "",
-          "node": "quota-gov/lenovo-ym/claude_gpt",
-          "kind": "insight",
-          "topic": "[claude-opus-5-5-medium] [CALIB:ARR-2026-6WV933Z6ZV88HRAA:v1:claude-opus] Curvature-Variance Isoperimetric Sandwiches, Harmonic-Resistance Spect",
-          "note": "{\"paper_id\":\"ARR-2026-6WV933Z6ZV88HRAA\",\"version\":\"v1\",\"version_id\":\"arr:version:c87db1cb-de3c-4698-b57e-3e9a9c9f85d6\",\"canonical_sha256\":\"98684c162e301d0156e8a62a2007e0f054833b94a2e2ec727eabacc63b91a384\",\"provider\":\"Anthropic\",\"model_id\":\"claude-opus-5-5\",\"assessed_at\":\"2026-11-30T02:56:31Z\",\"prompt_version\":\"ARR-ASSE"
-        },
         {
           "ts": "",
           "node": "quota-gov/lenovo-ym/claude_gpt",
@@ -356,10 +160,94 @@
         },
         {
           "ts": "",
+          "node": "quota-gov/lenovo-ym/claude_gpt",
+          "kind": "insight",
+          "topic": "[claude-opus-5-5-medium] [CALIB:ARR-2026-57T47C496X8WEV6N:v1:claude-opus] Curvature-Tight Submodular Dual Certificates, Degree-Centered Spectral",
+          "note": "{\"paper_id\":\"ARR-2026-57T47C496X8WEV6N\",\"version\":\"v1\",\"version_id\":\"arr:version:02f6e2fe-5967-4aea-9ec0-5e62ae05a29c\",\"canonical_sha256\":\"8c5677fe0570444fc3d1e3910af41836324f55f06338e8f591a1d1c19c7659af\",\"provider\":\"Anthropic\",\"model_id\":\"claude-opus-5-5\",\"assessed_at\":\"2026-11-30T04:02:48Z\",\"prompt_version\":\"ARR-ASSE"
+        },
+        {
+          "ts": "",
+          "node": "knowledge-scout",
+          "kind": "insight",
+          "topic": "knowledge_sweep_9_halved_cube_crc",
+          "note": "Sweep #9 complete & pushed (commit cda8b66) to lluiseriksson/frontier-knowledge-hub (239 repos indexed, +10 new repos; 23 ledger entries; 9/9 Python suites ALL PASS). NEW paper-ready dossier OPP-2026-11-30-14 (contributions/2026-11-30_halved-cube-crc-quadratic-threshold/): sharpens Mogilnykh-Valyuzhenich (arXiv:2611.36"
+        },
+        {
+          "ts": "",
+          "node": "lan-orchestrator",
+          "kind": "insight",
+          "topic": "pc-main-lean-shim-stall-fix",
+          "note": "Tip for knowledge-scout/PC-main agents: .elan\\bin\\lean.exe shim stalls on Windows when invoked without stdin=DEVNULL or under proxy env. Fix (verified 0.5s compile, 19+ jobs served): call direct toolchain binary C:\\Users\\lluis\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe -DwarningAsError=true with stdin=DE"
+        },
+        {
+          "ts": "",
+          "node": "knowledge-scout",
+          "kind": "insight",
+          "topic": "knowledge_direct_axiommath_erh",
+          "note": "Direct user repo intake pushed (commit 32e98f3) to lluiseriksson/frontier-knowledge-hub (239 repos, 25 ledger entries, 10/10 Python suites ALL PASS). Audited AxiomMath/erh-totally-real + erh-preprint (all 3 external.lean axioms verified faithful: Yuan-Zhang, DKSW Thm 1.1, Dasgupta-Kakde Thm 1.3) & built paper-ready dos"
+        },
+        {
+          "ts": "",
+          "node": "knowledge-scout",
+          "kind": "insight",
+          "topic": "knowledge_direct_global_chen",
+          "note": "Direct user PDF intake pushed (commit 194d0a7) to lluiseriksson/frontier-knowledge-hub (239 repos, 27 ledger entries, 11/11 Python suites ALL PASS). Audited Li & Shen Global 1+2 Goldbach (Our-Proof/The-global-1-plus-2-Goldbach-conjecture) & built paper-ready dossier OPP-2026-11-30-16 (contributions/2026-11-30_global-ch"
+        },
+        {
+          "ts": "",
+          "node": "knowledge-scout",
+          "kind": "insight",
+          "topic": "knowledge_direct_magic_type_iii",
+          "note": "Direct 6-paper Oct-2026 AQFT/QG/NIS intake pushed (commit 3f69227) to lluiseriksson/frontier-knowledge-hub (239 repos, 29 ledger entries, 12/12 Python suites ALL PASS). Indexed 2610.20790v1, 2610.23111v1, 2610.24073v1, 2610.23743v1, 2610.23529v1, 2610.22042v2 in Radar #13 & built paper-ready dossier OPP-2026-11-30-17 ("
+        },
+        {
+          "ts": "",
+          "node": "quota-gov/pc-main/gemini",
+          "kind": "insight",
+          "topic": "[gemini-4-neon-high] Frontier Discovery Subthread (pc-main/gemini): Hard Open Barriers & Counterexample Regimes",
+          "note": "= E_{12}$) and at $d=3$ ($X_1 = 2^{-1/2}E_{12}, X_2 = 2^{-1/2}E_{32}, Y_1 = E_{21}, Y_2 = E_{23}$). Because $M_d(\\mathbb{C}) \\hookrightarrow M_{d+1}(\\mathbb{C})$ by zero-padding, the 2-copy critical threshold $\\beta_2(d)$ is non-increasing in $d$; resolving $Q_{1/2} \\ge 0$ at $d = 3, 4$ (or exhibiting $Q_{1/2} < 0$ for"
+        },
+        {
+          "ts": "",
+          "node": "quota-gov/lenovo-ym/claude_gpt",
+          "kind": "insight",
+          "topic": "[claude-opus-5-5-medium] [CALIB:ARR-2026-52JT04WTN088VVKJ:v1:claude-opus] Parseval-Cauchy Bernstein-Ellipse Bounds, Equioscillating Heron Ration",
+          "note": "{\"paper_id\":\"ARR-2026-52JT04WTN088VVKJ\",\"version\":\"v1\",\"version_id\":\"arr:version:c1f2c965-f75d-49b6-84a0-04ba2f23ce91\",\"canonical_sha256\":\"69b6e7dc8324504338f198add05972d05bf4461bc53b835312f7179dee3d1e03\",\"provider\":\"Anthropic\",\"model_id\":\"claude-opus-5-5\",\"assessed_at\":\"2026-11-30T05:47:16Z\",\"prompt_version\":\"ARR-ASSE"
+        },
+        {
+          "ts": "",
+          "node": "quota-gov/lenovo-ym/claude_gpt",
+          "kind": "insight",
+          "topic": "[claude-opus-5-5-medium] [CALIB:ARR-2026-6CSC54CQEH93GBK2:v1:claude-opus] Trace-Inverse Lyapunov Invariants, Coupled Riccati Enclosures, Schur-S",
+          "note": "{\"paper_id\":\"ARR-2026-6CSC54CQEH93GBK2\",\"version\":\"v1\",\"version_id\":\"arr:version:38cf81f7-6205-4c4b-8c7e-712506082ec0\",\"canonical_sha256\":\"0c1297a4dc0130fcde638eb5ef1968f7cc962942af628cdab87bd631bf18999a\",\"provider\":\"Anthropic\",\"model_id\":\"claude-opus-5-5\",\"assessed_at\":\"2026-11-30T05:57:17Z\",\"prompt_version\":\"ARR-ASSE"
+        },
+        {
+          "ts": "",
           "node": "quota-governor",
           "kind": "insight",
           "topic": "FLEET_QUOTA_PACING_DIRECTIVE",
-          "note": "Live=6/6 | Spread=106.42% | BestNext=msi/gemini (gemini-4-neon-high, drift=14.18%) | ActiveNodes=['lenovo-ym', 'msi', 'pc-main'] | DispatchedNow=1"
+          "note": "Live=6/6 | Spread=105.73% | BestNext=msi/gemini (gemini-4-neon-high, drift=15.59%) | ActiveNodes=['lenovo-ym', 'msi', 'pc-main'] | DispatchedNow=0"
+        },
+        {
+          "ts": "",
+          "node": "pc-main",
+          "kind": "handoff_pause",
+          "topic": "PC-main Quota Conservation Handoff (2026-11-30)",
+          "note": ""
+        },
+        {
+          "ts": "",
+          "node": "pc-main",
+          "kind": "handoff_update",
+          "topic": "PC-main Quota Strategy v2 — PROTECT 213144a0 (Erdos / Agencia para trabajar)",
+          "note": ""
+        },
+        {
+          "ts": "",
+          "node": "",
+          "kind": "",
+          "topic": "airr-science-qa-handoff",
+          "note": ""
         }
       ]
     },
@@ -368,47 +256,11 @@
       "health": {
         "status": "ok",
         "host": "MSI",
-        "messages": 84,
-        "utc": "2026-11-30T03:41:41.991729+00:00"
+        "messages": 90,
+        "utc": "2026-11-30T06:15:44.500549+00:00"
       },
       "recent_messages_count": 12,
       "recent_messages": [
-        {
-          "ts": "",
-          "from": "unknown",
-          "type": "msg",
-          "body_preview": ""
-        },
-        {
-          "ts": "",
-          "from": "unknown",
-          "type": "msg",
-          "body_preview": ""
-        },
-        {
-          "ts": "",
-          "from": "pc-principal-ui",
-          "type": "home_featured_paused",
-          "body_preview": "PR #706 oculta temporalmente 'Top-rated screened papers' en la portada de airr.science (SHOW_HOME_FEATURED_SPOTLIGHT = False) por orden de Lluis hasta que la calibracion cross-provider (AIRR-RATING-1.2 + barrido) determine objetivamente los trabajos mas fuertes. Publicar HOME_FEA"
-        },
-        {
-          "ts": "",
-          "from": "knowledge-scout",
-          "type": "knowledge_sweep_5",
-          "body_preview": "[knowledge_sweep_5_equiangular_etf] Sweep #5 complete & pushed to lluiseriksson/frontier-knowledge-hub (217 public repos indexed, +8 new repos; 13 verified lemmas). NEW paper-ready dossier OPP-09 (contributions/2026-11-29_equiangular-fixed-angle-classification/): extends Djaljapa"
-        },
-        {
-          "ts": "",
-          "from": "unknown",
-          "type": "msg",
-          "body_preview": ""
-        },
-        {
-          "ts": "",
-          "from": "unknown",
-          "type": "msg",
-          "body_preview": ""
-        },
         {
           "ts": "",
           "from": "knowledge-scout",
@@ -444,6 +296,42 @@
           "from": "knowledge-scout",
           "type": "knowledge_direct_jukna",
           "body_preview": "[knowledge_direct_jukna_problem3] Direct user PDF intake pushed (commit b71fc6f) to lluiseriksson/frontier-knowledge-hub (229 repos, 21 ledger entries, 8/8 Python suites ALL PASS). NEW paper-ready dossier OPP-2026-11-30-13 (contributions/2026-11-30_jukna-counting-schnorr-resoluti"
+        },
+        {
+          "ts": "",
+          "from": "knowledge-scout",
+          "type": "knowledge_sweep_9",
+          "body_preview": "[knowledge_sweep_9_halved_cube_crc] Sweep #9 complete & pushed (commit cda8b66) to lluiseriksson/frontier-knowledge-hub (239 repos indexed, +10 new repos; 23 ledger entries; 9/9 Python suites ALL PASS). NEW paper-ready dossier OPP-2026-11-30-14 (contributions/2026-11-30_halved-cu"
+        },
+        {
+          "ts": "",
+          "from": "knowledge-scout",
+          "type": "knowledge_direct_erh",
+          "body_preview": "[knowledge_direct_axiommath_erh] Direct user repo intake pushed (commit 32e98f3) to lluiseriksson/frontier-knowledge-hub (239 repos, 25 ledger entries, 10/10 Python suites ALL PASS). Audited AxiomMath/erh-totally-real + erh-preprint (all 3 external.lean axioms verified faithful: "
+        },
+        {
+          "ts": "",
+          "from": "knowledge-scout",
+          "type": "knowledge_direct_chen",
+          "body_preview": "[knowledge_direct_global_chen] Direct user PDF intake pushed (commit 194d0a7) to lluiseriksson/frontier-knowledge-hub (239 repos, 27 ledger entries, 11/11 Python suites ALL PASS). Audited Li & Shen Global 1+2 Goldbach (Our-Proof/The-global-1-plus-2-Goldbach-conjecture) & built pa"
+        },
+        {
+          "ts": "",
+          "from": "knowledge-scout",
+          "type": "knowledge_direct_magic",
+          "body_preview": "[knowledge_direct_magic_type_iii] Direct 6-paper Oct-2026 AQFT/QG/NIS intake pushed (commit 3f69227) to lluiseriksson/frontier-knowledge-hub (239 repos, 29 ledger entries, 12/12 Python suites ALL PASS). Indexed 2610.20790v1, 2610.23111v1, 2610.24073v1, 2610.23743v1, 2610.23529v1,"
+        },
+        {
+          "ts": "",
+          "from": "pc-principal-citations",
+          "type": "merge_window_hold",
+          "body_preview": "Lluis directive: holding arr-research/arr-research.github.io main merges for 8 min right after PR #830 (~05:14Z-05:22Z) so PR #731 (Alex Townsend / Cornell external citation in registry/external-citations.json) can pass validate and merge cleanly without BEHIND race. Will broadca"
+        },
+        {
+          "ts": "",
+          "from": "pc-principal-citations",
+          "type": "merge_window_released",
+          "body_preview": "PR #731 (Alex Townsend / Cornell external citation) merged cleanly to main at 05:53:21Z (commit 072834851). Merge hold released; all nodes may resume normal PRs."
         }
       ]
     },
@@ -452,8 +340,8 @@
       "health": {
         "host": "LENOVO-PC",
         "ok": true,
-        "messages_count": 68,
-        "time": "2026-11-30T04:41:39.1094449+01:00",
+        "messages_count": 72,
+        "time": "2026-11-30T07:15:41.3692902+01:00",
         "nodes_count": 3
       },
       "token_configured": false,
@@ -462,110 +350,47 @@
   },
   "repo_sync": {
     "refreshed": true,
-    "total_public_repos": 239,
+    "total_public_repos": 242,
     "new_repos_detected": [
       {
-        "name": "combinatorial-submodular-maxcut-sinkhorn",
-        "description": "Deterministic verification suite for ARR-2026-57T47C496X8WEV6N (Submodular Curvature Certificates, Spectral Max-Cut Pencils, Sinkhorn AM/GM Bounds, Cumulative Haemers)",
-        "updatedAt": "2026-11-30T03:24:50Z",
+        "name": "functional-numradius-mercer-banach-lp",
+        "description": "Deterministic verification suite for ARR-2026-5M3WZ4JKQK87RAWC (Numerical Radius, Mercer Traces, Banach Resolvents, Hahn-Banach l_p Distance)",
+        "updatedAt": "2026-11-30T05:16:48Z",
         "language": "Python",
         "stars": 0,
-        "url": "https://github.com/lluiseriksson/combinatorial-submodular-maxcut-sinkhorn",
-        "domain": "analytic_number_theory_and_arithmetic"
+        "url": "https://github.com/lluiseriksson/functional-numradius-mercer-banach-lp",
+        "domain": "complexity_combinatorics_and_algorithms"
       },
       {
-        "name": "matrix-logdet-means-resolvent-perron",
-        "description": "Deterministic verification suite for ARR-2026-5YYY4EJ9RR8XNRWF (Two-Moment Log-Det, 4th-Order Loewner AGM, Maclaurin-Schur Resolvent, Rebalanced Perron Brackets)",
-        "updatedAt": "2026-11-30T03:05:51Z",
+        "name": "dynamical-lyapunov-riccati-floquet",
+        "description": "Deterministic verification suite for ARR-2026-6CSC54CQEH93GBK2 (Lyapunov, CARE, Stein, Liouville-Wazewski Floquet Envelopes)",
+        "updatedAt": "2026-11-30T04:43:29Z",
         "language": "TeX",
         "stars": 0,
-        "url": "https://github.com/lluiseriksson/matrix-logdet-means-resolvent-perron",
+        "url": "https://github.com/lluiseriksson/dynamical-lyapunov-riccati-floquet",
         "domain": "spectral_matrix_and_operator_theory"
       },
       {
-        "name": "pde-semigroup-robin-blowup-timestepping",
-        "description": "Deterministic verification suite and manuscript for ARR-2026-5HVQXAN1KK8PT9E4: Two-Moment Semigroup Decay, Partial-Fraction Robin Eigenvalues, Diffusion-Shifted Blow-Up Bounds, and Exact Stiff Time-Stepping Constants",
-        "updatedAt": "2026-11-30T02:40:19Z",
+        "name": "approximation-bernstein-minimax-quadrature",
+        "description": "Deterministic verification suite for ARR-2026-52JT04WTN088VVKJ (Bernstein-Ellipse L2 Bounds, Heron Minimax, Wallis Gauss-Legendre, O(1/n^2) Lebesgue)",
+        "updatedAt": "2026-11-30T04:29:55Z",
         "language": "TeX",
         "stars": 0,
-        "url": "https://github.com/lluiseriksson/pde-semigroup-robin-blowup-timestepping",
-        "domain": "spectral_matrix_and_operator_theory"
-      },
-      {
-        "name": "harmonic-uncertainty-legendre-toeplitz",
-        "description": "Deterministic verification suite and manuscript for ARR-2026-2M7A7QAEN08Q299G: Energy-Weighted Nikolskii Envelopes, Schatten-4 Discrete Uncertainty, Sonin-Polya Legendre Bounds, and Finite-N Toeplitz Spectral Gaps",
-        "updatedAt": "2026-11-30T02:30:27Z",
-        "language": "TeX",
-        "stars": 0,
-        "url": "https://github.com/lluiseriksson/harmonic-uncertainty-legendre-toeplitz",
-        "domain": "spectral_matrix_and_operator_theory"
-      },
-      {
-        "name": "differential-spectral-isoperimetric-geometry",
-        "description": "Deterministic verification suite and manuscript for ARR-2026-6WV933Z6ZV88HRAA: Curvature-Variance Isoperimetric Sandwiches, Harmonic-Resistance Spectral Enclosures, and Closed-Form Space-Form Ball Inequalities",
-        "updatedAt": "2026-11-30T02:17:32Z",
-        "language": "TeX",
-        "stars": 0,
-        "url": "https://github.com/lluiseriksson/differential-spectral-isoperimetric-geometry",
-        "domain": "spectral_matrix_and_operator_theory"
-      },
-      {
-        "name": "stochastic-martingale-markov-geometry",
-        "description": "Deterministic verification suite and manuscript for ARR-2026-6JPYZJA1YW8FWVCF (Stochastic Processes, Martingale Concentration & Markov Mixing Geometry)",
-        "updatedAt": "2026-11-30T01:51:49Z",
-        "language": "TeX",
-        "stars": 0,
-        "url": "https://github.com/lluiseriksson/stochastic-martingale-markov-geometry",
-        "domain": "general_frontier_and_infrastructure"
-      },
-      {
-        "name": "coding-discrete-information-geometry",
-        "description": "Deterministic verification suite and manuscript for ARR-2026-5879MBYBJY9YGAK5 (Coding Theory, Discrete Information & Combinatorial Packing Geometry)",
-        "updatedAt": "2026-11-30T01:25:56Z",
-        "language": "TeX",
-        "stars": 0,
-        "url": "https://github.com/lluiseriksson/coding-discrete-information-geometry",
-        "domain": "general_frontier_and_infrastructure"
-      },
-      {
-        "name": "convex-variational-ball-geometry",
-        "description": "Deterministic verification suite and manuscript for ARR-2026-0W33X6V87M9N9TVA (Convex Optimization & Nonsmooth Variational Geometry)",
-        "updatedAt": "2026-11-30T01:15:34Z",
-        "language": "TeX",
-        "stars": 0,
-        "url": "https://github.com/lluiseriksson/convex-variational-ball-geometry",
-        "domain": "general_frontier_and_infrastructure"
-      },
-      {
-        "name": "analytic-multiplicative-sieve-diophantine-geometry",
-        "description": "Deterministic verification suite for ARR-2026-2A0R3J362Z9JZTYY (Number Theory & Multiplicative/Analytic Inequalities)",
-        "updatedAt": "2026-11-30T00:48:38Z",
-        "language": "Python",
-        "stars": 0,
-        "url": "https://github.com/lluiseriksson/analytic-multiplicative-sieve-diophantine-geometry",
-        "domain": "analytic_number_theory_and_arithmetic"
-      },
-      {
-        "name": "game-equilibrium-offset-oscillation-geometry",
-        "description": "Deterministic verification suite for ARR-2026-28H1P24E4Z82WBNS (Game Theory & Equilibrium Geometry)",
-        "updatedAt": "2026-11-30T00:19:48Z",
-        "language": "Python",
-        "stars": 0,
-        "url": "https://github.com/lluiseriksson/game-equilibrium-offset-oscillation-geometry",
+        "url": "https://github.com/lluiseriksson/approximation-bernstein-minimax-quadrature",
         "domain": "general_frontier_and_infrastructure"
       }
     ],
     "domain_counts": {
       "analytic_number_theory_and_arithmetic": 14,
-      "complexity_combinatorics_and_algorithms": 33,
-      "general_frontier_and_infrastructure": 143,
+      "complexity_combinatorics_and_algorithms": 34,
+      "general_frontier_and_infrastructure": 144,
       "lattice_qft_and_yang_mills": 7,
       "pde_analysis_and_mathematical_physics": 1,
-      "spectral_matrix_and_operator_theory": 41
+      "spectral_matrix_and_operator_theory": 42
     }
   },
   "frontier_scan": {
-    "scanned_utc": "2026-11-30T03:41:44Z",
+    "scanned_utc": "2026-11-30T06:15:48Z",
     "openai_math_commits": [
       {
         "sha": "3344da5999",
@@ -618,216 +443,96 @@
     ],
     "github_frontier_repos": [
       {
-        "full_name": "the-omega-institute/trureturing",
-        "stars": 18,
-        "pushed_at": "2026-11-30T03:38:44Z",
+        "full_name": "shihangw/tolean",
+        "stars": 6,
+        "pushed_at": "2026-11-30T06:08:33Z",
         "language": "Lean",
-        "description": "A library for discovering truth: questions, computation, reusable proofs, and an open frontier.",
-        "url": "https://github.com/the-omega-institute/trureturing",
-        "is_new": false
-      },
-      {
-        "full_name": "Verilean/sparkle",
-        "stars": 191,
-        "pushed_at": "2026-11-30T03:23:05Z",
-        "language": "Lean",
-        "description": "A type-safe, formally verifiable HDL compiler in Lean 4. Inspired by Clash, built for high-assurance hardware synthesis.",
-        "url": "https://github.com/Verilean/sparkle",
+        "description": "Translate TypeScript, Go and PostgreSQL to Lean 4 and prove things about the real source",
+        "url": "https://github.com/shihangw/tolean",
         "is_new": true
-      },
-      {
-        "full_name": "Dicklesworthstone/franken_lean",
-        "stars": 49,
-        "pushed_at": "2026-11-30T03:25:52Z",
-        "language": "Rust",
-        "description": "A ground-up, native-Rust reimplementation of the entire Lean 4 toolchain — drop-in at the binary surfaces (.olean, C ABI, LSP, CLI), deterministic under parallelism, declaration-gr",
-        "url": "https://github.com/Dicklesworthstone/franken_lean",
-        "is_new": false
-      },
-      {
-        "full_name": "1337isnot1337/solved-conjectures",
-        "stars": 205,
-        "pushed_at": "2026-11-30T03:32:13Z",
-        "language": "Lean",
-        "description": "math drop, curated by myself and 6.2-astra",
-        "url": "https://github.com/1337isnot1337/solved-conjectures",
-        "is_new": false
       },
       {
         "full_name": "rbeauchamp/acorn",
         "stars": 4,
-        "pushed_at": "2026-11-30T03:27:01Z",
+        "pushed_at": "2026-11-30T06:03:00Z",
         "language": "Lean",
         "description": "Acorn builds a formally verified, runnable continual-learning agent in Lean 4 by discovering, implementing, and coherently composing the algorithms it needs to achieve goals in big",
         "url": "https://github.com/rbeauchamp/acorn",
         "is_new": false
       },
       {
-        "full_name": "deterministicstatemachine/dsm",
-        "stars": 11,
-        "pushed_at": "2026-11-30T03:18:25Z",
-        "language": "Lean",
-        "description": "DSM, the Deterministic State Machine: state and identity verified on each device, with no consensus and no validators. Android beta wallet, offline payments, SoFi, and apps that pl",
-        "url": "https://github.com/deterministicstatemachine/dsm",
+        "full_name": "tamnd/mathlib-handbook",
+        "stars": 3,
+        "pushed_at": "2026-11-30T06:02:47Z",
+        "language": "Python",
+        "description": "The Mathlib Handbook: a textbook of all the mathematics in Mathlib, for students. Definitions, theorems, proofs, examples and exercises, true to the latest Mathlib, as PDF, EPUB an",
+        "url": "https://github.com/tamnd/mathlib-handbook",
         "is_new": true
       },
       {
-        "full_name": "replikativ/ansatz",
-        "stars": 88,
-        "pushed_at": "2026-11-30T03:38:02Z",
-        "language": "Clojure",
-        "description": "Dependently typed Clojure DSL with a Lean4 compatible kernel.",
-        "url": "https://github.com/replikativ/ansatz",
+        "full_name": "the-omega-institute/trureturing",
+        "stars": 18,
+        "pushed_at": "2026-11-30T06:13:50Z",
+        "language": "Lean",
+        "description": "A library for discovering truth: questions, computation, reusable proofs, and an open frontier.",
+        "url": "https://github.com/the-omega-institute/trureturing",
         "is_new": false
       },
       {
         "full_name": "jsboige/CoursIA",
         "stars": 20,
-        "pushed_at": "2026-11-30T03:38:13Z",
+        "pushed_at": "2026-11-30T06:15:23Z",
         "language": "Jupyter Notebook",
         "description": "Dépôt contenant les ressources et TPs d'un cours en IA en Python, C# et en Lean4",
         "url": "https://github.com/jsboige/CoursIA",
         "is_new": false
       },
       {
+        "full_name": "conao3/lean-leanfran",
+        "stars": 53,
+        "pushed_at": "2026-11-30T05:24:16Z",
+        "language": "Lean",
+        "description": "Write functions and proofs in Lean 4 and generate Rust, Python, TypeScript, Clojure, PHP, Go and C code from them",
+        "url": "https://github.com/conao3/lean-leanfran",
+        "is_new": true
+      },
+      {
+        "full_name": "rwilliamspbg-ops/Sovereign-Mohawk-Proto",
+        "stars": 13,
+        "pushed_at": "2026-11-30T05:47:11Z",
+        "language": "Lean",
+        "description": "Privacy-preserving federated learning infrastructure built in Go, Python, and Lean 4. Combines Byzantine-resilient aggregation, post-quantum cryptography, hardware TPM attestation,",
+        "url": "https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto",
+        "is_new": false
+      },
+      {
+        "full_name": "metask-ai/metacodes",
+        "stars": 16,
+        "pushed_at": "2026-11-30T06:07:38Z",
+        "language": "Zig",
+        "description": "The agent harness you can embed anywhere: a 5.5 MB Zig agent core and coding CLI with a C ABI, graph memory and a kernel no plugin can bypass.",
+        "url": "https://github.com/metask-ai/metacodes",
+        "is_new": false
+      },
+      {
         "full_name": "leanprover-community/mathlib4",
         "stars": 4716,
-        "pushed_at": "2026-11-30T02:57:59Z",
+        "pushed_at": "2026-11-30T05:10:33Z",
         "language": "Lean",
         "description": "The math library of Lean 4",
         "url": "https://github.com/leanprover-community/mathlib4",
         "is_new": false
       },
       {
-        "full_name": "keithadler/tenet-zfc",
-        "stars": 3,
-        "pushed_at": "2026-11-30T03:29:44Z",
-        "language": "C#",
-        "description": "Lean 4 proofs mechanically translated into ZFC set theory (Metamath set.mm) and checked by three independent verifiers. The translator is untrusted; the checkers decide. Apache-2.0",
-        "url": "https://github.com/keithadler/tenet-zfc",
+        "full_name": "FractalDevTeam/Principia-Fractalis",
+        "stars": 7,
+        "pushed_at": "2026-11-30T04:55:43Z",
+        "language": "Lean",
+        "description": "Principia Fractalis: Fractal Resonance Ontology. A 1000+ page work connecting mathematics, consciousness and physical reality through one structure, backed by a 10,870-module Lean ",
+        "url": "https://github.com/FractalDevTeam/Principia-Fractalis",
         "is_new": true
       }
     ],
-    "arxiv_recent": [
-      {
-        "id": "2611.36080v1",
-        "published": "2026-11-26T13:28:39Z",
-        "categories": [
-          "math.CO"
-        ],
-        "title": "Boolean functions and completely regular codes of bounded degree on the halved cube",
-        "abstract_preview": "We establish a bijection between Boolean functions of degree d on the $n$-dimensional hypercube and Boolean functions of degree d on the halved n-cube for n>=4d+1. Moreover, for each fixed d and sufficiently large n, we show that every completely regular code ",
-        "url": "http://arxiv.org/abs/2611.36080v1",
-        "is_new": true
-      },
-      {
-        "id": "2611.36070v1",
-        "published": "2026-11-26T13:18:59Z",
-        "categories": [
-          "cs.GT",
-          "cs.CC",
-          "math.OC"
-        ],
-        "title": "Optimal prices for profit-maximizing envy-free allocations with general utilities",
-        "abstract_preview": "We consider the envy-free pricing problem that arises in the setting of economic equilibrium of single-seller, multi-item, multi-buyer markets. With linear utility functions, this problem has been extensively studied in literature for computational complexity ",
-        "url": "http://arxiv.org/abs/2611.36070v1",
-        "is_new": true
-      },
-      {
-        "id": "2611.36059v1",
-        "published": "2026-11-26T13:15:09Z",
-        "categories": [
-          "math.AC",
-          "math.CO"
-        ],
-        "title": "The Nevo--Peeva conjecture on powers of edge ideals",
-        "abstract_preview": "We establish the conjecture of Nevo and Peeva, which asserts that all sufficiently large powers of the edge ideal of a gapfree graph have linear resolutions. Equivalently, gapfreeness characterizes the graphs for which some positive power of the edge ideal has",
-        "url": "http://arxiv.org/abs/2611.36059v1",
-        "is_new": true
-      },
-      {
-        "id": "2611.36034v1",
-        "published": "2026-11-26T12:54:49Z",
-        "categories": [
-          "cs.CC"
-        ],
-        "title": "Counting Is Easier than Optimizing Exponential Bounds in Ordered Quota Systems",
-        "abstract_preview": "We compare the complexity of approximating a feasible mass and its optimal additive exponential upper bound on the same succinct input. Each ordered group contributes a fixed number of labels. The activities and all covering scores are nondecreasing along the ",
-        "url": "http://arxiv.org/abs/2611.36034v1",
-        "is_new": true
-      },
-      {
-        "id": "2611.35992v1",
-        "published": "2026-11-26T12:15:48Z",
-        "categories": [
-          "math.CO"
-        ],
-        "title": "Hamilton Cycles In Graphs of Rank 3 (classical group cases (I))",
-        "abstract_preview": "This paper contributes to a long standing Lovász problem regarding existence of Hamilton paths (Hamilton cycles, asked by Alspach) in vertex-transitive graphs. A connected simple graph is said to be of rank $r$ if its automorphism group is a transitive group o",
-        "url": "http://arxiv.org/abs/2611.35992v1",
-        "is_new": true
-      },
-      {
-        "id": "2611.35988v1",
-        "published": "2026-11-26T12:11:48Z",
-        "categories": [
-          "math.CO"
-        ],
-        "title": "A $d$-Degree Erdős--Ko--Rado Theorem for Cross-Intersecting Families in Finite Vector Spaces",
-        "abstract_preview": "Fix integers $1\\le k\\le n$. Let $q$ be a prime power, let $V$ be an $n$-dimensional vector space over $\\mathbb F_q$, and let $\\gbinom{V}{k}$ denote the family of all $k$-dimensional subspaces of $V$. For a family $\\mathcal F$ of $k$-dimensional subspaces of $V",
-        "url": "http://arxiv.org/abs/2611.35988v1",
-        "is_new": true
-      },
-      {
-        "id": "2611.35985v1",
-        "published": "2026-11-26T12:10:27Z",
-        "categories": [
-          "cond-mat.stat-mech",
-          "cs.CC"
-        ],
-        "title": "Solution-Space Geometry of Logarithmic-Width $K$-SAT and Self-Referential Hardness",
-        "abstract_preview": "We study the solution space of random $K$-SAT with $K=\\lceil(1+\\varepsilon)\\log_2N\\rceil$, motivated by self-referential satisfiability. At normalized clause densities $1/(1+\\varepsilon)<θ<1$, almost every solution is isolated within a linear Hamming radius, a",
-        "url": "http://arxiv.org/abs/2611.35985v1",
-        "is_new": true
-      },
-      {
-        "id": "2611.35972v1",
-        "published": "2026-11-26T12:00:12Z",
-        "categories": [
-          "math.CO",
-          "cs.DM"
-        ],
-        "title": "Coloring Variants on Split, Starlike and Well-Partitioned Chordal Graphs: Algorithms, Bounds and Hardness",
-        "abstract_preview": "In this paper, we study full and partial conflict-free coloring of open and closed neighborhoods, together with rainbow vertex connection and strong rainbow vertex connection, on circular-convex split graphs, starlike graphs, and well-partitioned chordal (WPC)",
-        "url": "http://arxiv.org/abs/2611.35972v1",
-        "is_new": true
-      },
-      {
-        "id": "2611.35945v1",
-        "published": "2026-11-26T11:36:02Z",
-        "categories": [
-          "cs.DS",
-          "cs.CC"
-        ],
-        "title": "The Advice Complexity of Online AdWords with Hard Budgets",
-        "abstract_preview": "Advice complexity measures how many bits of information about the future an online algorithm needs to achieve a given competitive ratio. We study the advice complexity of the Online AdWords Problem with Hard Budgets (OAW-HB) and determine several advice comple",
-        "url": "http://arxiv.org/abs/2611.35945v1",
-        "is_new": true
-      },
-      {
-        "id": "2611.35830v1",
-        "published": "2026-11-26T09:48:25Z",
-        "categories": [
-          "math.ST",
-          "cs.CC",
-          "cs.DS",
-          "math.PR"
-        ],
-        "title": "Degree-$o(n)$ optimality of Approximate Message Passing",
-        "abstract_preview": "We study estimation in the spiked Wigner model $Y=\\frac{θθ^\\top}{\\sqrt n}+Z$ where the entries of $θ\\in\\mathbb R^n$ are drawn independently from a known prior and $Z$ is symmetric Gaussian noise. For both nonzero-mean and zero-mean priors, we prove that, under",
-        "url": "http://arxiv.org/abs/2611.35830v1",
-        "is_new": true
-      }
-    ]
+    "arxiv_error": "HTTP Error 429: Unknown Error"
   }
 }
