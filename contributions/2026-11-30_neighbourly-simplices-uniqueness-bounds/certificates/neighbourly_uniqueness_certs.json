@@ -1,0 +1,130 @@
+{
+  "contribution": "Contribution #17 / OPP-2026-11-30-23",
+  "target_paper": "Grytczuk-Kisielewicz-Przeslawski (arXiv:2611.35194v1, Nov 2026)",
+  "theorem1_comparison_sequences": {
+    "k=4": {
+      "all_exact": true,
+      "b_F": "17/20",
+      "c1_F": "61/60",
+      "delta_k": "1/60",
+      "g": 12,
+      "tri_F": "5/4",
+      "z_F": "14/15"
+    },
+    "k=5": {
+      "all_exact": true,
+      "b_drops": [
+        "1/15",
+        "1/8",
+        "1/6"
+      ],
+      "c1_F": "23/22",
+      "c1_no2_drop": "1/15",
+      "delta_k": "1/264",
+      "g": 24,
+      "tri_F": "31/24",
+      "z_F": "127/132"
+    },
+    "k=6": {
+      "all_exact": true,
+      "b_drops": [
+        "1/15",
+        "1/8",
+        "1/6"
+      ],
+      "c1_F": "587/552",
+      "c1_no2_drop": "1/15",
+      "delta_k": "1/1104",
+      "g": 48,
+      "tri_F": "21/16",
+      "z_F": "541/552"
+    },
+    "k=7": {
+      "all_exact": true,
+      "b_drops": [
+        "1/15",
+        "1/8",
+        "1/6"
+      ],
+      "c1_F": "807/752",
+      "c1_no2_drop": "1/15",
+      "delta_k": "1/4512",
+      "g": 96,
+      "tri_F": "127/96",
+      "z_F": "2233/2256"
+    }
+  },
+  "theorem2_k3_uniqueness": {
+    "exhaustive_labeled_count": 10,
+    "forced_non_tri_c": [
+      1,
+      2,
+      2
+    ],
+    "mod4_forced_m": 3,
+    "unique_profile": true
+  },
+  "theorem2_k4_to_k7_uniqueness": {
+    "k=4": {
+      "consequence": "b_4 <= 11 (unpierced & pierced)",
+      "lhs_lb": "96/5",
+      "margin": "36/5",
+      "method": "Penalized Prop 6.7 (eq:balance2), no r2 needed",
+      "rhs_ub": "12",
+      "unique_G4": true
+    },
+    "k=5": {
+      "consequence": "S_4 <= 23 unconditionally, b_5 <= 23",
+      "lhs_lb_trivial_r2_le_r": "32",
+      "lhs_lb_with_r2_lt_r": "78",
+      "margin_with_r2_lt_r": "604/11",
+      "method": "Penalized Thm B (eq:final) (holds even without r2<=r-1!)",
+      "rhs_ub": "254/11",
+      "unique_Gk": true
+    },
+    "k=6": {
+      "consequence": "S_5 <= 47 unconditionally, b_6 <= 47",
+      "lhs_lb_trivial_r2_le_r": "32",
+      "lhs_lb_with_r2_lt_r": "78",
+      "margin_with_r2_lt_r": "980/23",
+      "method": "Penalized Thm B (eq:final) + m>2r => r2<=r-1",
+      "rhs_ub": "814/23",
+      "unique_Gk": true
+    },
+    "k=7": {
+      "consequence": "S_6 <= 95 unconditionally, b_7 <= 95",
+      "lhs_lb_trivial_r2_le_r": "32",
+      "lhs_lb_with_r2_lt_r": "78",
+      "margin_with_r2_lt_r": "580/47",
+      "method": "Penalized Thm B (eq:final) + m>2r => r2<=r-1",
+      "rhs_ub": "3086/47",
+      "unique_Gk": true
+    }
+  },
+  "theorem4_lp_and_c20_barrier": {
+    "c20_witness_S_size": 3,
+    "c20_witness_gadgets": 2,
+    "c20_witness_size": 11,
+    "c20_witness_verified": true,
+    "c20_witness_weight": 4,
+    "cleared_24_slacks": {
+      "Ep": "0",
+      "H": "4/3",
+      "Jtot": "2/3",
+      "b": "0",
+      "c2_2": "0",
+      "cmark": "0",
+      "e": "0",
+      "m": "0",
+      "m2": "8",
+      "r": "60",
+      "r2": "-36",
+      "rho": "7/3",
+      "sigma": "3",
+      "sigma_m": "3",
+      "t": "0",
+      "z": "22"
+    },
+    "r_term": "60*r - 36*r2 >= 24*r > 0"
+  }
+}
