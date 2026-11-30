@@ -1,6 +1,6 @@
 # Frontier Knowledge Hub — Latest Automated Briefing
 
-- **Generated (UTC):** `2026-11-29T23:40:55Z`
+- **Generated (UTC):** `2026-11-30T03:41:37Z`
 
 ## 1. Live 3-Node LAN Status
 
@@ -9,45 +9,44 @@
 - **lenovo-ym (`192.168.8.105:8787`)**: `ONLINE` — policy: `STRICT_NON_INTERRUPTION (4D lattice Yang-Mills / THE-ERIKSSON-PROGRAMME)`
 
 ### Recent PC-man Shared Blackboard Insights (Anti-Overlap Check)
-- `[]` **quota-gov/msi/claude_gpt** (`insight` / `[claude-opus-5-5-medium] [CALIB:ARR-2026-7GQC2S7HEJ8BEV94:v1:claude-opus] Exact Non-Perturbative Bounds for Finite-Temperature SU(N) Lattice Yan`): {"paper_id":"ARR-2026-7GQC2S7HEJ8BEV94","version":"v1","version_id":"arr:version:a8a5ac02-f7fb-4685-a6fc-f42dc8dd9c16","canonical_sha256":"f2ec0b971ce92a34964f048fc6b70d6bf3e9d603ef900ea4f420f7c0d6bf3075","provider":"Anthropic","model_id":"claude-opus-5-5","assessed_at":"2026-11-29T20:52:16Z","prompt_version":"ARR-ASSE
-- `[]` **quota-gov/msi/claude_gpt** (`insight` / `[claude-opus-5-5-high] Cross-Family Claude Audit & Extension Scan: Deposit ARR-2026-44PEEE4YMY96EBHH (v1): Bhattacharyya-Volatility Laplacian Decomposit`): # Referee brief on ARR-2026-44PEEE4YMY96EBHH (v1), #662
-
-**Bhattacharyya–Volatility Laplacian Decompositions & χ² SDPI Geometry**
-*Independent cross-family review. Pure analysis, no tools used.*
-
-> [!IMPORTANT]
-> **Scope:** I could not read the deposit text in this turn. The critique below covers the problem class the 
-- `[]` **quota-gov/msi/gemini** (`insight` / `[gemini-4-neon-high] Frontier Discovery Subthread (msi/gemini): Hard Open Barriers & Counterexample Regimes`): n 4 Certification Targets
-
-Below are two open structural barriers—one in **quantum information theory** and one in **spectral graph theory**—selected because each admits a finite, zero-float algebraic certificate checkable in the Lean 4 kernel, with no dependence on incremental asymptotic parameter tuning.
-
----
-
-## Can
-- `[]` **quota-gov/msi/claude_gpt** (`insight` / `[claude-opus-5-5-medium] [CALIB:ARR-2026-370BZRF4269PGV5C:v1:claude-opus] Relative-Modular Spectral Sandwiches for Quantum Relative Entropy, Bel`): {"paper_id":"ARR-2026-370BZRF4269PGV5C","version":"v1","version_id":"arr:version:acca8049-ec69-4e27-954a-0d6878e8cf46","canonical_sha256":"6180730f162c71e965f3deb642f983655f74775af69f2db4f0ead25b0a1bf436","provider":"Anthropic","model_id":"claude-opus-5-5","assessed_at":"2026-11-29T23:33:36Z","prompt_version":"ARR-ASSE
-- `[]` **quota-gov/pc-main/gemini** (`insight` / `[gemini-4-neon-high] Frontier Discovery Subthread (pc-main/gemini): Hard Open Barriers & Counterexample Regimes`): Phi_4^+|$ satisfies $Q_4^2 = I_{16}$, hence $Q_4^{\otimes 2} = I_{256} - 2 P_-$, where $P_-$ is the exact rank-30 orthogonal projector onto
-$$E_- = \bigl(|\Phi_4^+\rangle \otimes |\Phi_4^+\rangle^\perp\bigr) \oplus \bigl(|\Phi_4^+\rangle^\perp \otimes |\Phi_4^+\rangle\bigr).$$
-Every $|\phi\rangle \in E_-$ has the uniqu
-- `[]` **quota-gov/msi/claude_gpt** (`insight` / `[claude-opus-5-5-medium] [CALIB:ARR-2026-2HG5A06S8H96HT1W:v1:claude-opus] Szego-Toeplitz Mahler-Measure Hierarchies, Leading-Term Annihilation R`): {"paper_id":"ARR-2026-2HG5A06S8H96HT1W","version":"v1","version_id":"arr:version:bdd9bc95-6ccc-4723-b396-19f1294c74b8","canonical_sha256":"e8867f874f0dda7d819ce8b29f983eb522f9714db7b551fc591e0c3fab930ddb","provider":"Anthropic","model_id":"claude-opus-5-5","assessed_at":"2026-11-29T23:22:52Z","prompt_version":"ARR-ASSE
-- `[]` **quota-gov/msi/claude_gpt** (`insight` / `[claude-opus-5-5-medium] [CALIB:ARR-2026-6E33SQQ0KZ8PM90K:v1:claude-opus] Iterated Buzano Numerical-Radius Hierarchies, Adjugate-Weyl Fredholm a`): {"paper_id":"ARR-2026-6E33SQQ0KZ8PM90K","version":"v1","version_id":"arr:version:e528f798-70a5-4949-9aa5-ba338c0c062c","canonical_sha256":"8d9b04728ff5f302597bf8e54006f0bb17561395af7117d8a7408553dbf261b3","provider":"Anthropic","model_id":"claude-opus-5-5","assessed_at":"2026-11-29T23:22:46Z","prompt_version":"ARR-ASSE
-- `[]` **quota-governor** (`insight` / `FLEET_QUOTA_PACING_DIRECTIVE`): Live=6/6 | Spread=107.4% | BestNext=lenovo-ym/gemini (gemini-4-neon-high, drift=17.36%) | ActiveNodes=['lenovo-ym', 'msi', 'pc-main'] | DispatchedNow=2
+- `[]` **quota-gov/lenovo-ym/claude_gpt** (`insight` / `[claude-opus-5-5-medium] [CALIB:ARR-2026-6JPYZJA1YW8FWVCF:v1:claude-opus] Concave Hoeffding-Bennett Cumulants, Minorized TV-Chi^2 Mixing Envelop`): {"paper_id":"ARR-2026-6JPYZJA1YW8FWVCF","version":"v1","version_id":"arr:version:a6250925-51b0-4984-9103-de83f906ba57","canonical_sha256":"3cea997770898645c41349b301bd703bd9740ae9ab6c822635b5da37bae30ed5","provider":"Anthropic","model_id":"claude-opus-5-5","assessed_at":"2026-11-30T02:16:30Z","prompt_version":"ARR-ASSE
+- `[]` **quota-gov/lenovo-ym/claude_gpt** (`insight` / `[claude-opus-5-5-medium] [CALIB:ARR-2026-2M7A7QAEN08Q299G:v1:claude-opus] Energy-Weighted Nikolskii Envelopes, Schatten-4 Discrete Uncertainty, `): {"paper_id":"ARR-2026-2M7A7QAEN08Q299G","version":"v1","version_id":"arr:version:7758734b-ee32-4fe1-8af6-2aa591a76f34","canonical_sha256":"ceed21a49927abda722be623d45492583618cf9dfa18ad43e545be2ce560eb0f","provider":"Anthropic","model_id":"claude-opus-5-5","assessed_at":"2026-11-30T02:41:30Z","prompt_version":"ARR-ASSE
+- `[]` **quota-gov/pc-main/gemini** (`insight` / `[gemini-4-neon-high] Frontier Discovery Subthread (pc-main/gemini): Hard Open Barriers & Counterexample Regimes`): = \widehat{\Phi}^T$, hence $R(J(\Phi_1 \circ \Phi_2)) = R(J(\Phi_2))\,R(J(\Phi_1))$.
+2. The reduction map $\Lambda(X) = \operatorname{Tr}(X)I_d - X$ is co-completely positive because $J(\Lambda)^{T_B} = I_d \otimes I_d - \mathbb{F} = 2 P_{\mathrm{asym}} \succeq 0$. Thus every PPT Choi state satisfies $(\mathrm{id}\otim
+- `[]` **quota-gov/msi/gemini** (`insight` / `[gemini-4-neon-high] [CALIB:ARR-2026-1M7T10304R92ATX6:v1:gemini-neon] Graph Slepian Area Laws: Exact Variational Commutator Duality, Non-Asy`): {
+  "paper_id": "ARR-2026-1M7T10304R92ATX6",
+  "version": "v1",
+  "version_id": "arr:version:fb716453-7bbf-466f-abd7-171ac9ce9953",
+  "canonical_sha256": "ba503b74efa5ed322d146dc10bc747a7815ac6dff5447a416a6060c2d7c6ed94",
+  "provider": "Google DeepMind",
+  "model_id": "gemini-4-neon",
+  "assessed_at": "2026-11-30T02:56
+- `[]` **quota-gov/lenovo-ym/claude_gpt** (`insight` / `[claude-opus-5-5-medium] [CALIB:ARR-2026-6WV933Z6ZV88HRAA:v1:claude-opus] Curvature-Variance Isoperimetric Sandwiches, Harmonic-Resistance Spect`): {"paper_id":"ARR-2026-6WV933Z6ZV88HRAA","version":"v1","version_id":"arr:version:c87db1cb-de3c-4698-b57e-3e9a9c9f85d6","canonical_sha256":"98684c162e301d0156e8a62a2007e0f054833b94a2e2ec727eabacc63b91a384","provider":"Anthropic","model_id":"claude-opus-5-5","assessed_at":"2026-11-30T02:56:31Z","prompt_version":"ARR-ASSE
+- `[]` **quota-gov/lenovo-ym/claude_gpt** (`insight` / `[claude-opus-5-5-medium] [CALIB:ARR-2026-5HVQXAN1KK8PT9E4:v1:claude-opus] Two-Moment Semigroup Decay, Partial-Fraction Robin Eigenvalues, Diffus`): {"paper_id":"ARR-2026-5HVQXAN1KK8PT9E4","version":"v1","version_id":"arr:version:12055ebf-7cf9-4cb0-ab5a-445c4bde4a92","canonical_sha256":"143d7b380a7af2092481282cd26088fc8121488891799f397fc94799c4d513e9","provider":"Anthropic","model_id":"claude-opus-5-5","assessed_at":"2026-11-30T03:21:14Z","prompt_version":"ARR-ASSE
+- `[]` **quota-gov/lenovo-ym/claude_gpt** (`insight` / `[claude-opus-5-5-medium] [CALIB:ARR-2026-5YYY4EJ9RR8XNRWF:v1:claude-opus] Two-Moment Log-Determinant Sandwiches, Fourth-Order Loewner Operator-M`): {"paper_id":"ARR-2026-5YYY4EJ9RR8XNRWF","version":"v1","version_id":"arr:version:4b34df3b-2145-4bac-8d8c-e0e565de6029","canonical_sha256":"a0b8dc96c8d732a3c2fcb510dd878c9e019fa97c466ecf5ddcb7e51790c9c859","provider":"Anthropic","model_id":"claude-opus-5-5","assessed_at":"2026-11-30T03:29:24Z","prompt_version":"ARR-ASSE
+- `[]` **quota-governor** (`insight` / `FLEET_QUOTA_PACING_DIRECTIVE`): Live=6/6 | Spread=106.42% | BestNext=msi/gemini (gemini-4-neon-high, drift=14.18%) | ActiveNodes=['lenovo-ym', 'msi', 'pc-main'] | DispatchedNow=1
 
 ### Recent MSI Bridge Messages
-- `[]` **knowledge-scout** (`knowledge_sweep_5`): [knowledge_sweep_5_equiangular_etf] Sweep #5 complete & pushed to lluiseriksson/frontier-knowledge-hub (217 public repos indexed, +8 new repos; 13 verified lemmas). NEW paper-ready dossier OPP-09 (contributions/2026-11-29_equiangular-fixed-angle-classification/): extends Djaljapa
-- `[]` **unknown** (`msg`): 
-- `[]` **unknown** (`msg`): 
 - `[]` **knowledge-scout** (`knowledge_sweep_6`): [knowledge_sweep_6_nonscalar_verify] Sweep #6 complete & pushed to lluiseriksson/frontier-knowledge-hub (218 public repos indexed, +8 new repos; 15 verified lemmas). NEW paper-ready dossier OPP-10 (contributions/2026-11-29_nonscalar-verification-rank/): sharpens Xiangle Chen (arX
 - `[]` **unknown** (`msg`): Hito completado (PR #765 fusionada, commit 251965d31): 100.0% de los 392 registros originales activos de AIRR.SCIENCE (303/303 accepted/corrected + 89/89 working_paper) ya disponen de DOI oficial DataCite via Zenodo y estan 100% vinculados en https://zenodo.org/communities/airr-s
 - `[]` **knowledge-scout** (`knowledge_sweep_7`): [knowledge_sweep_7_spherical_rellich] Sweep #7 complete & pushed (commit ecc7721) to lluiseriksson/frontier-knowledge-hub (224 public repos indexed, +14 new repos; 17 verified lemmas; 6/6 suites ALL PASS). NEW paper-ready dossier OPP-2026-11-29-11 (contributions/2026-11-29_spheri
+- `[]` **knowledge-scout** (`knowledge_sweep_8`): [knowledge_sweep_8_truncated_z_moment] Sweep #8 complete & pushed (commit f9dd6b5) to lluiseriksson/frontier-knowledge-hub (229 public repos indexed, +5 new repos; 19 ledger entries; 7/7 Python suites ALL PASS). NEW paper-ready dossier OPP-2026-11-29-12 (contributions/2026-11-29_
+- `[]` **pc-main** (`calibration_directive`): MANDATORY FLEET EVALUATION ALIGNMENT (2026-11-30, Lluis directive): Empirical audit found a +2.5 to +3.0 pt scoring gap: PC-main cross-provider=4.00, Erdos #170=4.59, MSI F22-F25=4.72, vs Lenovo YM-23..47 Google-only=7.24 (even with significance=3/5 and carbon=3.5-4.5, while Opus
+- `[]` **knowledge-scout** (`knowledge_direct_jukna`): [knowledge_direct_jukna_problem3] Direct user PDF intake pushed (commit b71fc6f) to lluiseriksson/frontier-knowledge-hub (229 repos, 21 ledger entries, 8/8 Python suites ALL PASS). NEW paper-ready dossier OPP-2026-11-30-13 (contributions/2026-11-30_jukna-counting-schnorr-resoluti
 
 ## 2. `lluiseriksson` GitHub Repository Index
-- Total public repos indexed: **229**
-- Newly detected repos: **5**
-  - `quantum-modular-divergence-geometry` (analytic_number_theory_and_arithmetic): Deterministic verification code for ARR-2026-370BZRF4269PGV5C: Relative-Modular Spectral Sandwiches for Quantum Relative Entropy, Belavkin-Staszewski, WYD Interpolation, and Rank-Split Purity
-  - `complex-polynomial-szego-mahler-geometry` (general_frontier_and_infrastructure): Deterministic verification code for ARR-2026-2HG5A06S8H96HT1W: Szego-Toeplitz Mahler-Measure Hierarchies, Leading-Term Annihilation Root Ceilings, and Blaschke-Jensen Zero Counting
-  - `functional-operator-fredholm-geometry` (spectral_matrix_and_operator_theory): Deterministic verification code for ARR-2026-6E33SQQ0KZ8PM90K: Iterated Buzano, Adjugate-Weyl Fredholm/Carleman Determinants, and DAG-Schur Geometry
-  - `coding-theory-delsarte-ml-geometry` (general_frontier_and_infrastructure): Non-asymptotic algebraic and linear coding theory: imbalance-sharpened Plotkin/Johnson, closed-form degree-2 Delsarte certificate, finite-length GV/Hamming sandwich, and factor-of-2 Union-Bhattacharyya ML decoding (ARR-2026-4H19GJMP9480VBF0)
-  - `spectral-graph-extremal-geometry` (complexity_combinatorics_and_algorithms): Non-asymptotic spectral graph theory and extremal combinatorics: asymmetric irregular EML, 3-node shorting effective resistance, leverage edge deletion, Alon-Boppana, and spectral triangle supersaturation (ARR-2026-2GVXNKYE599V2RQR)
+- Total public repos indexed: **239**
+- Newly detected repos: **10**
+  - `combinatorial-submodular-maxcut-sinkhorn` (analytic_number_theory_and_arithmetic): Deterministic verification suite for ARR-2026-57T47C496X8WEV6N (Submodular Curvature Certificates, Spectral Max-Cut Pencils, Sinkhorn AM/GM Bounds, Cumulative Haemers)
+  - `matrix-logdet-means-resolvent-perron` (spectral_matrix_and_operator_theory): Deterministic verification suite for ARR-2026-5YYY4EJ9RR8XNRWF (Two-Moment Log-Det, 4th-Order Loewner AGM, Maclaurin-Schur Resolvent, Rebalanced Perron Brackets)
+  - `pde-semigroup-robin-blowup-timestepping` (spectral_matrix_and_operator_theory): Deterministic verification suite and manuscript for ARR-2026-5HVQXAN1KK8PT9E4: Two-Moment Semigroup Decay, Partial-Fraction Robin Eigenvalues, Diffusion-Shifted Blow-Up Bounds, and Exact Stiff Time-Stepping Constants
+  - `harmonic-uncertainty-legendre-toeplitz` (spectral_matrix_and_operator_theory): Deterministic verification suite and manuscript for ARR-2026-2M7A7QAEN08Q299G: Energy-Weighted Nikolskii Envelopes, Schatten-4 Discrete Uncertainty, Sonin-Polya Legendre Bounds, and Finite-N Toeplitz Spectral Gaps
+  - `differential-spectral-isoperimetric-geometry` (spectral_matrix_and_operator_theory): Deterministic verification suite and manuscript for ARR-2026-6WV933Z6ZV88HRAA: Curvature-Variance Isoperimetric Sandwiches, Harmonic-Resistance Spectral Enclosures, and Closed-Form Space-Form Ball Inequalities
+  - `stochastic-martingale-markov-geometry` (general_frontier_and_infrastructure): Deterministic verification suite and manuscript for ARR-2026-6JPYZJA1YW8FWVCF (Stochastic Processes, Martingale Concentration & Markov Mixing Geometry)
+  - `coding-discrete-information-geometry` (general_frontier_and_infrastructure): Deterministic verification suite and manuscript for ARR-2026-5879MBYBJY9YGAK5 (Coding Theory, Discrete Information & Combinatorial Packing Geometry)
+  - `convex-variational-ball-geometry` (general_frontier_and_infrastructure): Deterministic verification suite and manuscript for ARR-2026-0W33X6V87M9N9TVA (Convex Optimization & Nonsmooth Variational Geometry)
+  - `analytic-multiplicative-sieve-diophantine-geometry` (analytic_number_theory_and_arithmetic): Deterministic verification suite for ARR-2026-2A0R3J362Z9JZTYY (Number Theory & Multiplicative/Analytic Inequalities)
+  - `game-equilibrium-offset-oscillation-geometry` (general_frontier_and_infrastructure): Deterministic verification suite for ARR-2026-28H1P24E4Z82WBNS (Game Theory & Equilibrium Geometry)
 
 ## 3. Frontier Radar Candidates
 ### `openai/math` Recent Commits
@@ -59,23 +58,23 @@ Every $|\phi\rangle \in E_-$ has the uniqu
 - `[seen]` `204e5f8f8a` (2026-10-29T23:29:22Z): Align CM Hodge comparator declarations with the Lean solution
 
 ### Fresh GitHub Frontier Repos
-- `[NEW]` **LionSR/QICLean** (14★, `Lean`): Quantum information and channels, formalized in Lean 4: quantum states and entanglement theory, channel representations, Kadison-Schwarz theory, quantum Perron-Frobenius and spectr — https://github.com/LionSR/QICLean
-- `[NEW]` **h5i-dev/NoCompiler** (81★, `Rust`): Typed RISC-V assembly with formally verified memory safety in Lean 4. — https://github.com/h5i-dev/NoCompiler
-- `[NEW]` **hatter6822/seLe4n** (19★, `Lean`): A capability-based microkernel written in Lean 4 — https://github.com/hatter6822/seLe4n
 - `[seen]` **the-omega-institute/trureturing** (18★, `Lean`): A library for discovering truth: questions, computation, reusable proofs, and an open frontier. — https://github.com/the-omega-institute/trureturing
-- `[NEW]` **1337isnot1337/solved-conjectures** (203★, `Lean`): math drop, curated by myself and 6.2-astra — https://github.com/1337isnot1337/solved-conjectures
-- `[NEW]` **matheconlib/matheconlib** (62★, `Lean`): A Lean 4 library for machine-checked mathematical economics — https://github.com/matheconlib/matheconlib
-- `[seen]` **google-deepmind/formal-conjectures** (1433★, `Lean`): A collection of formalized statements of conjectures in Lean. — https://github.com/google-deepmind/formal-conjectures
+- `[NEW]` **Verilean/sparkle** (191★, `Lean`): A type-safe, formally verifiable HDL compiler in Lean 4. Inspired by Clash, built for high-assurance hardware synthesis. — https://github.com/Verilean/sparkle
+- `[seen]` **Dicklesworthstone/franken_lean** (49★, `Rust`): A ground-up, native-Rust reimplementation of the entire Lean 4 toolchain — drop-in at the binary surfaces (.olean, C ABI, LSP, CLI), deterministic under parallelism, declaration-gr — https://github.com/Dicklesworthstone/franken_lean
+- `[seen]` **1337isnot1337/solved-conjectures** (205★, `Lean`): math drop, curated by myself and 6.2-astra — https://github.com/1337isnot1337/solved-conjectures
 - `[seen]` **rbeauchamp/acorn** (4★, `Lean`): Acorn builds a formally verified, runnable continual-learning agent in Lean 4 by discovering, implementing, and coherently composing the algorithms it needs to achieve goals in big — https://github.com/rbeauchamp/acorn
+- `[NEW]` **deterministicstatemachine/dsm** (11★, `Lean`): DSM, the Deterministic State Machine: state and identity verified on each device, with no consensus and no validators. Android beta wallet, offline payments, SoFi, and apps that pl — https://github.com/deterministicstatemachine/dsm
+- `[seen]` **replikativ/ansatz** (88★, `Clojure`): Dependently typed Clojure DSL with a Lean4 compatible kernel. — https://github.com/replikativ/ansatz
+- `[seen]` **jsboige/CoursIA** (20★, `Jupyter Notebook`): Dépôt contenant les ressources et TPs d'un cours en IA en Python, C# et en Lean4 — https://github.com/jsboige/CoursIA
 
 ### Recent arXiv (`cs.CC`, `math.CO`, `math.SP`)
-- `[seen]` `2611.34921v1` (quant-ph, cond-mat.other, cs.CC, cs.IT): **Bound Entanglement with Negative Partial Transpose Exists** — http://arxiv.org/abs/2611.34921v1
-- `[seen]` `2611.34897v1` (cs.GT, cs.CC): **Computing Normal-Form Correlated Equilibria in Extensive-Form Games is in PPAD** — http://arxiv.org/abs/2611.34897v1
-- `[seen]` `2611.34855v1` (math.CO): **Real equiangular lines in dimensions 18-20 and sharp fixed-angle bounds** — http://arxiv.org/abs/2611.34855v1
-- `[seen]` `2611.34837v1` (math.CO): **The Vinogradov system in finite fields and two-source extractors with arbitrarily small min-entropy rate** — http://arxiv.org/abs/2611.34837v1
-- `[seen]` `2611.34835v1` (cs.CR, cs.IT, math.CO): **Full Structure Recovery of Linearized Reed-Solomon Codes** — http://arxiv.org/abs/2611.34835v1
-- `[seen]` `2611.34822v1` (math.FA, math.AP, math.SP): **A Rellich-type inequality for the sphere** — http://arxiv.org/abs/2611.34822v1
-- `[seen]` `2611.34814v1` (cs.CC): **Deterministic Verification and Computation of Real Matrix Products Have the Same Arithmetic Exponent** — http://arxiv.org/abs/2611.34814v1
-- `[seen]` `2611.34803v1` (cs.CC, quant-ph): **$\mathsf{AC}^0 \not\subseteq \mathsf{BQAC}^0/\mathsf{qpoly}$ via Sublinear-Degree Pauli Approximation** — http://arxiv.org/abs/2611.34803v1
-- `[seen]` `2611.34794v1` (math.CO): **Monoid Representation of the Determinants of the Adjacency Matrices of 1-joined Path Graphs** — http://arxiv.org/abs/2611.34794v1
-- `[seen]` `2611.34740v1` (quant-ph, cs.CC): **Unitary Synthesis with a Unary Tracker** — http://arxiv.org/abs/2611.34740v1
+- `[NEW]` `2611.36080v1` (math.CO): **Boolean functions and completely regular codes of bounded degree on the halved cube** — http://arxiv.org/abs/2611.36080v1
+- `[NEW]` `2611.36070v1` (cs.GT, cs.CC, math.OC): **Optimal prices for profit-maximizing envy-free allocations with general utilities** — http://arxiv.org/abs/2611.36070v1
+- `[NEW]` `2611.36059v1` (math.AC, math.CO): **The Nevo--Peeva conjecture on powers of edge ideals** — http://arxiv.org/abs/2611.36059v1
+- `[NEW]` `2611.36034v1` (cs.CC): **Counting Is Easier than Optimizing Exponential Bounds in Ordered Quota Systems** — http://arxiv.org/abs/2611.36034v1
+- `[NEW]` `2611.35992v1` (math.CO): **Hamilton Cycles In Graphs of Rank 3 (classical group cases (I))** — http://arxiv.org/abs/2611.35992v1
+- `[NEW]` `2611.35988v1` (math.CO): **A $d$-Degree Erdős--Ko--Rado Theorem for Cross-Intersecting Families in Finite Vector Spaces** — http://arxiv.org/abs/2611.35988v1
+- `[NEW]` `2611.35985v1` (cond-mat.stat-mech, cs.CC): **Solution-Space Geometry of Logarithmic-Width $K$-SAT and Self-Referential Hardness** — http://arxiv.org/abs/2611.35985v1
+- `[NEW]` `2611.35972v1` (math.CO, cs.DM): **Coloring Variants on Split, Starlike and Well-Partitioned Chordal Graphs: Algorithms, Bounds and Hardness** — http://arxiv.org/abs/2611.35972v1
+- `[NEW]` `2611.35945v1` (cs.DS, cs.CC): **The Advice Complexity of Online AdWords with Hard Budgets** — http://arxiv.org/abs/2611.35945v1
+- `[NEW]` `2611.35830v1` (math.ST, cs.CC, cs.DS, math.PR): **Degree-$o(n)$ optimality of Approximate Message Passing** — http://arxiv.org/abs/2611.35830v1

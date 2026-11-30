@@ -346,6 +346,43 @@
       "certificates": ["jukna_schnorr_certs.json#corollaries_and_theorem3_sharpening"],
       "trust_base": "Pure-stdlib exact integer verifier PASS (SHA-256 86c8c8c4f219ee68); Lean 4.36.0 draft JuknaCountingSchnorr.lean staged (compile pending host Windows lean.exe stall recovery or MSI compile)",
       "confidence": "exact_combinatorial_certified_lean_staged"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-HALVED-CUBE-QUADRATIC-THRESHOLD",
+      "title": "Exponential Compression (4.394*2^d -> O(d^2)) & Exact Sharp Linear Threshold n >= 4d + 1 (1 <= d <= 6) for Halved-Cube Completely Regular Codes",
+      "domain": "Coding Theory / Boolean Fourier Analysis / Polynomial Approximation",
+      "statement": "Let f: Q_n -> {0, 1} be a non-constant degree-d Boolean function on the halved cube Q_n with unique degree-d real extension to H_n and support C = f^{-1}(1) subseteq H_n. (1) Universal 2nd-order Markov non-isolation: if 6*n^2 - 6*d^2*n - d^2*(d^2 - 1) > 0 (in particular for all n >= ceil((3+sqrt(15))/6 * d^2), cleanly n >= ceil(7*d^2/6), beating Nisan-Szegedy's 2*d^2 by 1.71x), then C has no isolated vertex in H_n (delta_H(C) >= 1), slashing Mogilnykh-Valyuzhenich Corollary 4.4 (arXiv:2611.36080v1) from exponential max(R_d, 4d) + 1 <= 4.394*2^d + 1 down to quadratic O(d^2); (2) Explicit (d+2)-point Chebyshev-integer divided-difference Farkas certificates prove delta_H(C) >= 1 for d = 1..12 at n >= 2, 4, 7, 11, 16, 22, 30, 40, 50, 61, 73, 87, establishing that Corollary 4.4 holds at the EXACT sharp linear bijection threshold n >= 4d + 1 for EVERY 1 <= d <= 6 (zero dimension penalty beyond Theorem 1.1; up to 206.9x compression at d = 12).",
+      "source": "contributions/2026-11-30_halved-cube-crc-quadratic-threshold/NOTE.md",
+      "lean_declarations": [
+        "HalvedCubeCRCThreshold.markov_2nd_order_threshold",
+        "HalvedCubeCRCThreshold.beats_nisan_szegedy_2d2",
+        "HalvedCubeCRCThreshold.divided_diff_farkas_contradiction",
+        "HalvedCubeCRCThreshold.exact_linear_4d_plus_1_for_d_le_6"
+      ],
+      "certificates": [
+        "halved_cube_crc_certs.json#theorem1_universal_markov",
+        "halved_cube_crc_certs.json#theorem1_divided_diff_farkas_d1_to_d12"
+      ],
+      "trust_base": "Pure-stdlib exact-Q verifier PASS (SHA-256 7940a5451ed94bf5); Lean 4.36.0 draft HalvedCubeCRCThreshold.lean staged (compile pending host Windows lean.exe stall recovery or MSI compile)",
+      "confidence": "exact_Q_certified_lean_staged"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-HALVED-CUBE-KVALUED-SHARP",
+      "title": "Boundary-Kernel Rigidity (d=1, n=4 Complete Classification) & Exact Sharp k-Valued Halved-Cube Bijection Threshold n >= 2kd + 1",
+      "domain": "Coding Theory / Boolean Fourier Analysis / Algebraic Combinatorics",
+      "statement": "(1) At the sharp Boolean boundary n = 4d, any degree-d Boolean function on Q_{4d} whose unique degree-d real extension f to H_{4d} is non-Boolean satisfies f^2 - f = sum_{|u|=2d} c_u (chi_u - chi_{overline{u}}) != 0; for d = 1, n = 4 this yields a complete 4-line classification of all 16 degree-1 Boolean functions on Q_4 (8 Boolean extensions x_i, 1 - x_i + 8 non-Boolean extensions (+-x_1 +- x_2 +- x_3 +- x_4)/2 + c with odd minus count), filling the omitted proof on p. 6 of arXiv:2611.36080v1; (2) For every integer k >= 2, degree d >= 1, and k-element real alphabet S, the restriction map between degree-d S-valued functions on H_n and Q_n is bijective for all n >= 2*k*d + 1 (via the degree <= kd annihilating polynomial prod_{s in S}(f - s)), and this threshold is EXACTLY SHARP at n = 2*k*d via f_{k,d}(x) = (1/2)*(sum_{i=1}^{2k-1} y_i - y_{2k}) with y_i = XOR_{j=1}^d x_{d(i-1)+j} (taking values {0,...,k-1} on Q_{2kd} and (2k-1)/2 on H_{2kd} \\ Q_{2kd}).",
+      "source": "contributions/2026-11-30_halved-cube-crc-quadratic-threshold/NOTE.md",
+      "lean_declarations": [
+        "HalvedCubeCRCThreshold.boundary_d1_n4_equal_squares",
+        "HalvedCubeCRCThreshold.k_valued_sharpness_range",
+        "HalvedCubeCRCThreshold.k_valued_sharpness_witness_odd"
+      ],
+      "certificates": [
+        "halved_cube_crc_certs.json#theorem2_d1_n4_exhaustive_classification",
+        "halved_cube_crc_certs.json#theorem3_k_valued_sharpness"
+      ],
+      "trust_base": "Pure-stdlib exact-Q verifier PASS (SHA-256 7940a5451ed94bf5); Lean 4.36.0 draft HalvedCubeCRCThreshold.lean staged (compile pending host Windows lean.exe stall recovery or MSI compile)",
+      "confidence": "exact_Q_certified_lean_staged"
     }
   ]
 }

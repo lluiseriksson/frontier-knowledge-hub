@@ -1,0 +1,300 @@
+{
+  "contribution": "2026-11-30_halved-cube-crc-quadratic-threshold",
+  "target_paper": "arXiv:2611.36080v1 (Mogilnykh-Valyuzhenich, Nov 26, 2026)",
+  "arithmetic": "exact_Q_fractions_zero_float",
+  "checks": {
+    "theorem1_universal_markov": {
+      "status": "PASS",
+      "d_range": "1..200",
+      "formula": "n >= ceil(7*d^2 / 6) => 6*n^2 - 6*d^2*n - d^2*(d^2 - 1) > 0"
+    },
+    "theorem1_divided_diff_farkas_d1_to_d12": {
+      "status": "PASS",
+      "certificates_d1_to_d12": [
+        {
+          "d": 1,
+          "nodes": [
+            0,
+            1,
+            2
+          ],
+          "n_cert_no_isolated": 2,
+          "new_cor44_threshold": 5,
+          "exact_4d_plus_1": true,
+          "farkas_margin_ratio": "infinity"
+        },
+        {
+          "d": 2,
+          "nodes": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "n_cert_no_isolated": 4,
+          "new_cor44_threshold": 9,
+          "exact_4d_plus_1": true,
+          "farkas_margin_ratio": "3"
+        },
+        {
+          "d": 3,
+          "nodes": [
+            0,
+            1,
+            2,
+            5,
+            7
+          ],
+          "n_cert_no_isolated": 7,
+          "new_cor44_threshold": 13,
+          "exact_4d_plus_1": true,
+          "farkas_margin_ratio": "12/7"
+        },
+        {
+          "d": 4,
+          "nodes": [
+            0,
+            1,
+            2,
+            6,
+            10,
+            11
+          ],
+          "n_cert_no_isolated": 11,
+          "new_cor44_threshold": 17,
+          "exact_4d_plus_1": true,
+          "farkas_margin_ratio": "60/49"
+        },
+        {
+          "d": 5,
+          "nodes": [
+            0,
+            1,
+            2,
+            6,
+            11,
+            15,
+            16
+          ],
+          "n_cert_no_isolated": 16,
+          "new_cor44_threshold": 21,
+          "exact_4d_plus_1": true,
+          "farkas_margin_ratio": "2275/2068"
+        },
+        {
+          "d": 6,
+          "nodes": [
+            0,
+            1,
+            2,
+            6,
+            11,
+            17,
+            21,
+            22
+          ],
+          "n_cert_no_isolated": 22,
+          "new_cor44_threshold": 25,
+          "exact_4d_plus_1": true,
+          "farkas_margin_ratio": "2000/1949"
+        },
+        {
+          "d": 7,
+          "nodes": [
+            0,
+            1,
+            2,
+            6,
+            12,
+            19,
+            25,
+            29,
+            30
+          ],
+          "n_cert_no_isolated": 30,
+          "new_cor44_threshold": 30,
+          "exact_4d_plus_1": false,
+          "farkas_margin_ratio": "5236/4975"
+        },
+        {
+          "d": 8,
+          "nodes": [
+            0,
+            1,
+            2,
+            7,
+            13,
+            20,
+            28,
+            34,
+            39,
+            40
+          ],
+          "n_cert_no_isolated": 40,
+          "new_cor44_threshold": 40,
+          "exact_4d_plus_1": false,
+          "farkas_margin_ratio": "2894859/2697149"
+        },
+        {
+          "d": 9,
+          "nodes": [
+            0,
+            1,
+            2,
+            7,
+            13,
+            21,
+            30,
+            38,
+            44,
+            49,
+            50
+          ],
+          "n_cert_no_isolated": 50,
+          "new_cor44_threshold": 50,
+          "exact_4d_plus_1": false,
+          "farkas_margin_ratio": "49876259/47381620"
+        },
+        {
+          "d": 10,
+          "nodes": [
+            0,
+            1,
+            2,
+            7,
+            13,
+            22,
+            31,
+            40,
+            49,
+            55,
+            60,
+            61
+          ],
+          "n_cert_no_isolated": 61,
+          "new_cor44_threshold": 61,
+          "exact_4d_plus_1": false,
+          "farkas_margin_ratio": "505192066128/491619211657"
+        },
+        {
+          "d": 11,
+          "nodes": [
+            0,
+            1,
+            2,
+            7,
+            13,
+            22,
+            32,
+            42,
+            52,
+            61,
+            67,
+            72,
+            73
+          ],
+          "n_cert_no_isolated": 73,
+          "new_cor44_threshold": 73,
+          "exact_4d_plus_1": false,
+          "farkas_margin_ratio": "747464193727734375/743273763092262532"
+        },
+        {
+          "d": 12,
+          "nodes": [
+            0,
+            1,
+            2,
+            7,
+            14,
+            22,
+            33,
+            44,
+            55,
+            65,
+            74,
+            81,
+            86,
+            87
+          ],
+          "n_cert_no_isolated": 87,
+          "new_cor44_threshold": 87,
+          "exact_4d_plus_1": false,
+          "farkas_margin_ratio": "789595627591680/784673291293993"
+        }
+      ]
+    },
+    "theorem2_d1_n4_exhaustive_classification": {
+      "status": "PASS",
+      "total_boolean_on_Q4_checked": 256,
+      "degree_1_on_Q4_total": 16,
+      "boolean_extension_class_size": 8,
+      "nonboolean_extension_class_size": 8
+    },
+    "theorem3_k_valued_sharpness": {
+      "status": "PASS",
+      "sharp_boundary_checks": [
+        {
+          "k": 2,
+          "d": 1,
+          "n_sharp_boundary": 4,
+          "vertices_checked": 16,
+          "Q_n_image_exact": [
+            0,
+            1
+          ],
+          "non_alphabet_witness_on_Hn_minus_Qn": "3/2"
+        },
+        {
+          "k": 2,
+          "d": 2,
+          "n_sharp_boundary": 8,
+          "vertices_checked": 256,
+          "Q_n_image_exact": [
+            0,
+            1
+          ],
+          "non_alphabet_witness_on_Hn_minus_Qn": "3/2"
+        },
+        {
+          "k": 3,
+          "d": 1,
+          "n_sharp_boundary": 6,
+          "vertices_checked": 64,
+          "Q_n_image_exact": [
+            0,
+            1,
+            2
+          ],
+          "non_alphabet_witness_on_Hn_minus_Qn": "5/2"
+        },
+        {
+          "k": 3,
+          "d": 2,
+          "n_sharp_boundary": 12,
+          "vertices_checked": 4096,
+          "Q_n_image_exact": [
+            0,
+            1,
+            2
+          ],
+          "non_alphabet_witness_on_Hn_minus_Qn": "5/2"
+        },
+        {
+          "k": 4,
+          "d": 1,
+          "n_sharp_boundary": 8,
+          "vertices_checked": 256,
+          "Q_n_image_exact": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "non_alphabet_witness_on_Hn_minus_Qn": "7/2"
+        }
+      ]
+    }
+  },
+  "overall": "ALL PASS",
+  "sha256": "7940a5451ed94bf56d5af6853445ae17a5c056870ca89a95ec74f479fd13d2de"
+}

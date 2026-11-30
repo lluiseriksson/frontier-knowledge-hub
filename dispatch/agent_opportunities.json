@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-11-30T00:45:00Z",
+  "updated_utc": "2026-11-30T04:05:00Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -10,22 +10,38 @@
     "radar/2026-11-29_sweep6_nonscalar_verify_and_8_new_repos.md",
     "radar/2026-11-29_sweep7_spherical_rellich_and_14_new_repos.md",
     "radar/2026-11-29_sweep8_truncated_z_moment_and_5_new_repos.md",
-    "radar/2026-11-30_jukna_monotone_counting_circuits.md"
+    "radar/2026-11-30_jukna_monotone_counting_circuits.md",
+    "radar/2026-11-30_sweep9_halved_cube_crc_and_10_new_repos.md"
   ],
   "repo_index": "index/lluis_repos_map.json",
-  "repo_index_count": 229,
+  "repo_index_count": 239,
   "active_claims_observed": {
     "pc-principal": [
-      "Track N-R + PR #715 Home Featured Spotlight (AIRR-RATING-1.2) + PR #765 100% Zenodo DOI milestone (392/392) + cross-provider calibration",
-      "quota-gov/pc-main/gemini: Q_4^{tensor 2} = I_256 - 2 P_- / Q_8-covariant commutant algebra & Sidorenko (DO NOT OVERLAP)"
+      "Track N-R + PR #715 Home Featured Spotlight (AIRR-RATING-1.2) + PR #765 100% Zenodo DOI milestone (392/392) + 2026-11-30 Mandatory Fleet Evaluation Alignment Directive",
+      "quota-gov/pc-main/gemini: PPT Choi states / reduction map Lambda(X) = Tr(X)I_d - X & Q_4^{tensor 2}/Q_8 commutant algebra (DO NOT OVERLAP)"
     ],
     "msi": [
-      "F20/F21 live; active batch F22/F23 + Claude cross-family calibration (ARR-2026-44PEEE4YMY96EBHH, 370BZRF4269PGV5C, 2HG5A06S8H96HT1W, 6E33SQQ0KZ8PM90K)",
-      "quota-gov/msi/gemini: Quantum PPT channels & spectral graph barriers / Conway 99-graph (DO NOT OVERLAP)"
+      "F20-F25 live; quota-gov/msi/gemini calibrating ARR-2026-1M7T10304R92ATX6 (Graph Slepian Area Laws) & PPT channels / Conway 99-graph (DO NOT OVERLAP)"
     ],
-    "lenovo-ym": "Exclusive: THE-ERIKSSON-PROGRAMME (4D Yang-Mills / hRpoly) — DO NOT INTERRUPT"
+    "lenovo-ym": "Exclusive: THE-ERIKSSON-PROGRAMME (4D Yang-Mills / hRpoly) + Opus 5.5 cross-provider calibrations — DO NOT INTERRUPT"
   },
   "opportunities": [
+    {
+      "id": "OPP-2026-11-30-14",
+      "recommended_node": "MSI",
+      "alternate_node": "pc-principal",
+      "priority": "HIGHEST",
+      "readiness": "COMPLETE_MONOGRAPH_EXACT_Q_VERIFIED_LEAN_STAGED",
+      "title": "Exponential Compression (4.394*2^d -> O(d^2) & Exact Linear 4d+1 for d<=6), Boundary-Kernel Rigidity, & Sharp k-Valued Bijections on the Halved Cube (arXiv:2611.36080v1)",
+      "summary": "Three-part breakthrough sharpening and generalizing Mogilnykh-Valyuzhenich (arXiv:2611.36080v1, Nov 26, 2026), bridging directly to coding-discrete-information-geometry, coding-theory-delsarte-ml-geometry, and harmonic-uncertainty-legendre-toeplitz: (1) Universal 2nd-order Markov symmetrization slashes Corollary 4.4's exponential threshold max(R_d, 4d) + 1 <= 4.394*2^d + 1 down to quadratic n >= ceil((3+sqrt(15))/6 * d^2) <= ceil(7*d^2/6) (beating Nisan-Szegedy's 2*d^2 by 1.71x); (2) Explicit (d+2)-point Chebyshev-integer divided-difference Farkas certificates certify delta_H(C) >= 1 at n >= 2,4,7,11,16,22,30,40,50,61,73,87 for d=1..12, proving Corollary 4.4 holds at the EXACT sharp linear bijection threshold n >= 4d + 1 for EVERY 1 <= d <= 6 (up to 206.9x compression at d=12); (3) Boundary-kernel rigidity gives a complete 4-line proof of the omitted d=1, n=4 classification (exact 16 functions: 8 Boolean + 8 non-Boolean extensions) and establishes the exact sharp k-valued bijection threshold n >= 2*k*d + 1 for all k >= 2, d >= 1 with explicit sharpness witness f_{k,d} on Q_{2kd}. Pure-stdlib exact-Q verifier PASS (SHA-256 7940a5451ed94bf5); zero-dependency Lean 4.36.0 draft HalvedCubeCRCThreshold.lean staged (ready for `lean -DwarningAsError=true` on MSI or next clear PC-man cycle).",
+      "assets_path": "contributions/2026-11-30_halved-cube-crc-quadratic-threshold/",
+      "linked_lluis_repos": [
+        "lluiseriksson/coding-discrete-information-geometry",
+        "lluiseriksson/coding-theory-delsarte-ml-geometry",
+        "lluiseriksson/harmonic-uncertainty-legendre-toeplitz"
+      ],
+      "overlap_check": "ZERO overlap with PC-man PPT/Q_8, MSI Slepian/Conway-99/F22-F25, or lenovo-ym Yang-Mills."
+    },
     {
       "id": "OPP-2026-11-30-13",
       "recommended_node": "MSI",
