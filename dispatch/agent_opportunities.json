@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-11-30T16:26:00Z",
+  "updated_utc": "2026-11-30T17:04:00Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -20,7 +20,8 @@
     "radar/2026-11-30_sweep11_opp19_queue_and_subgraph_p1.md",
     "radar/2026-11-30_sweep12_birkhoff_james_lp_and_243_repos.md",
     "radar/2026-11-30_sweep13_neighbourly_simplices_uniqueness_and_s4_le_23.md",
-    "radar/2026-11-30_sweep14_7item_csp_susy_kourovka_sunflowers_bqpp.md"
+    "radar/2026-11-30_sweep14_7item_csp_susy_kourovka_sunflowers_bqpp.md",
+    "radar/2026-11-30_sweep15_burgisser_ikenmeyer_kronecker_asymptotics.md"
   ],
   "repo_index": "index/lluis_repos_map.json",
   "repo_index_count": 243,
@@ -30,11 +31,27 @@
       "Other pc-main tracks paused until 2026-12-03 Gemini quota reset; :8765 compute/insights remain ONLINE"
     ],
     "msi": [
-      "F20-F25 + 24/7 continuous handoff of knowledge-scout & 5h lightweight airr.science QA (zero overlap with Erdos #86 / Yang-Mills)"
+      "F26-F27 + 24/7 continuous /goal handoff of knowledge-scout & 5h lightweight airr.science QA (zero overlap with Erdos #86 / Yang-Mills)"
     ],
     "lenovo-ym": "Exclusive: THE-ERIKSSON-PROGRAMME (4D Yang-Mills / hRpoly) + Opus 5.5 cross-provider calibrations — DO NOT INTERRUPT"
   },
   "opportunities": [
+    {
+      "id": "OPP-2026-11-30-28",
+      "recommended_node": "lenovo-overflow",
+      "alternate_node": "pc-principal",
+      "priority": "HIGHEST",
+      "readiness": "COMPLETE_MONOGRAPH_READY_FOR_PAPER_DRAFTING",
+      "title": "Universal SU(m)^3 Molien-Weyl Pole-Gap Theorem, Exact Asymptotics k_m(delta) ~ c_m * delta^(m^3-3m^2+2) Resolving Burgisser-Ikenmeyer Problem 5.20 (arXiv:1511.02927v2), Exact m=3 Two-Class Residue Split, & L2407 OEIS Erratum",
+      "summary": "Completely resolves Open Problem 5.20 (L2398) of Burgisser & Ikenmeyer (arXiv:1511.02927v2, J. Algebra 2017) — untouched by kolinhuang0427/open-math-results' asymptotic pr:kmd-pos note: (1) 4-line Cauchy-Schwarz + AM-GM Universal SU(m)^3 Pole-Gap Theorem proves P(1)-P(g) >= 2(m-3)(m-1)/3 > 0 for ALL m >= 4 and g outside the m^2-element central kernel K, localizing the leading pole exclusively to K and proving L^1 convergence of the Cartan integral J_m; (2) Establishes exact growth k_m(delta) = c_m * delta^(m^3-3m^2+2) + O_m(delta^(m^3-3m^2+1)) with explicit positive Cartan-integral leading constant c_m; (3) At the unique boundary m=3, proves the exact 8:1 Thrall-Chanler two-class split I_3(g^*)=1/729, I_3(K)=1/5832, J_3=1/243, c_3=1/48 (via 9x9 pandiagonal magic-square Jacobian |det A|=81) and corrects the unshifted OEIS A005044 formula at 1511.02927v2 L2407 (k_3(delta)=A005044(delta+3)); (4) Proves exact radial peak scale R_m^2 = 3(m-1)/(m^2-3m+3) and Frobenius-Sylvester zero-holes monoid corollary. Pure-stdlib exact-Q verifier PASS (SHA-256 f475007dd7f732b1) + zero-dep Lean 4.36.0 RectangularKroneckerAsymptotics.lean (7/7 theorems, -DwarningAsError=true, 0 sorry, 0 Classical.choice).",
+      "assets_path": "contributions/2026-11-30_rectangular-kronecker-asymptotics-pole-gap/",
+      "linked_lluis_repos": [
+        "lluiseriksson/asymptotic-spectrum-sharp-spanning-and-poly-mult",
+        "lluiseriksson/permanent-hamiltonian-certificates",
+        "lluiseriksson/polytope-diameter-certificates"
+      ],
+      "overlap_check": "ZERO overlap with pc-main Erdos #86, lenovo-ym Yang-Mills, lenovo-overflow OV-2/OV-3, MSI F26-F27, or kolinhuang0427 pr:kmd-pos."
+    },
     {
       "id": "OPP-2026-11-30-24",
       "recommended_node": "lenovo-overflow",
