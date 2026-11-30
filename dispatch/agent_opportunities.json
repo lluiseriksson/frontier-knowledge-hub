@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-11-30T18:45:30Z",
+  "updated_utc": "2026-11-30T19:41:33Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -31,15 +31,31 @@
   "repo_index_count": 243,
   "active_claims_observed": {
     "pc-principal": [
-      "213144a0 Erdos #86 (HypercubeC4 Lean4, ARR-2026-4WCE218Y8P9ZMTG6) — ACTIVE & PROTECTED on pc-main (DO NOT OVERLAP)",
+      "213144a0 Erdos #86 (HypercubeC4 Lean4, ARR-2026-4WCE218Y8P9ZMTG6) \u2014 ACTIVE & PROTECTED on pc-main (DO NOT OVERLAP)",
       "Other pc-main tracks paused until 2026-12-03 Gemini quota reset; :8765 compute/insights remain ONLINE"
     ],
     "msi": [
       "F26-F27 + 24/7 continuous /goal handoff of knowledge-scout & 5h lightweight airr.science QA (zero overlap with Erdos #86 / Yang-Mills)"
     ],
-    "lenovo-ym": "Exclusive: THE-ERIKSSON-PROGRAMME (4D Yang-Mills / hRpoly) + Opus 5.5 cross-provider calibrations — DO NOT INTERRUPT"
+    "lenovo-ym": "Exclusive: THE-ERIKSSON-PROGRAMME (4D Yang-Mills / hRpoly) + Opus 5.5 cross-provider calibrations \u2014 DO NOT INTERRUPT"
   },
   "opportunities": [
+    {
+      "id": "OPP-2026-11-30-38",
+      "priority": "P0_COMPLETE_MONOGRAPH_READY_FOR_AIRR_SCREENING",
+      "assigned_node": "airr-screening-pipeline / msi-or-pc-main",
+      "status": "READY_FOR_BLIND_ARR_CALIB_2026_SCREENING",
+      "domain": "lattice-yang-mills-4d-hypercubic-rg",
+      "title": "Four-Pillar Weak-Coupling RG Barriers & Spectral-Gap Preservation for 4D Hypercubic Lattice Yang-Mills (ym-4d-hypercubic-rg-barriers)",
+      "source": "https://github.com/lluiseriksson/ym-4d-hypercubic-rg-barriers",
+      "contribution_dir": "contributions/2026-11-30_ym-4d-hypercubic-rg-barriers",
+      "summary": "24 constructive Lean 4.36.0 theorems (0 sorry, 0 warnings, 0 Classical.choice), 8 AST-pure zero-float Z/Q SHA-256 certificates (master_sha256=ea9542f25044cda6), 15/15 adversarial pytest PASS, and compiled Tectonic PDF (paper/main.pdf, 198 KB) uniting 20+ lluiseriksson repos and late-2026 frontier arXiv (2610.35286, 2609.28091, 2608.31049, 2611.35889, 2611.37496). Zero overlap with Erdos #86, F26-F28, or lenovo-ym.",
+      "next_open_tracks": [
+        "Blind dual-provider ARR-CALIB-2026 screening and live airr.science release of ym-4d-hypercubic-rg-barriers",
+        "Boundary-coupled 4D Balaban axial-gauge small-field O(g_k^4) commutator distortion bound uniting Pillars I & II",
+        "Interacting 4D SU(N) gauge-action realization of T_{OS+diag} preserving Link-RP + Diagonal-RP"
+      ]
+    },
     {
       "id": "OPP-2026-11-30-32",
       "recommended_node": "lenovo-overflow",
@@ -112,7 +128,7 @@
       "priority": "HIGHEST",
       "readiness": "COMPLETE_MONOGRAPH_READY_FOR_PAPER_DRAFTING",
       "title": "Universal SU(m)^3 Molien-Weyl Pole-Gap Theorem, Exact Asymptotics k_m(delta) ~ c_m * delta^(m^3-3m^2+2) Resolving Burgisser-Ikenmeyer Problem 5.20 (arXiv:1511.02927v2), Exact m=3 Two-Class Residue Split, & L2407 OEIS Erratum",
-      "summary": "Completely resolves Open Problem 5.20 (L2398) of Burgisser & Ikenmeyer (arXiv:1511.02927v2, J. Algebra 2017) — untouched by kolinhuang0427/open-math-results' asymptotic pr:kmd-pos note: (1) 4-line Cauchy-Schwarz + AM-GM Universal SU(m)^3 Pole-Gap Theorem proves P(1)-P(g) >= 2(m-3)(m-1)/3 > 0 for ALL m >= 4 and g outside the m^2-element central kernel K, localizing the leading pole exclusively to K and proving L^1 convergence of the Cartan integral J_m; (2) Establishes exact growth k_m(delta) = c_m * delta^(m^3-3m^2+2) + O_m(delta^(m^3-3m^2+1)) with explicit positive Cartan-integral leading constant c_m; (3) At the unique boundary m=3, proves the exact 8:1 Thrall-Chanler two-class split I_3(g^*)=1/729, I_3(K)=1/5832, J_3=1/243, c_3=1/48 (via 9x9 pandiagonal magic-square Jacobian |det A|=81) and corrects the unshifted OEIS A005044 formula at 1511.02927v2 L2407 (k_3(delta)=A005044(delta+3)); (4) Proves exact radial peak scale R_m^2 = 3(m-1)/(m^2-3m+3) and Frobenius-Sylvester zero-holes monoid corollary. Pure-stdlib exact-Q verifier PASS (SHA-256 f475007dd7f732b1) + zero-dep Lean 4.36.0 RectangularKroneckerAsymptotics.lean (7/7 theorems, -DwarningAsError=true, 0 sorry, 0 Classical.choice).",
+      "summary": "Completely resolves Open Problem 5.20 (L2398) of Burgisser & Ikenmeyer (arXiv:1511.02927v2, J. Algebra 2017) \u2014 untouched by kolinhuang0427/open-math-results' asymptotic pr:kmd-pos note: (1) 4-line Cauchy-Schwarz + AM-GM Universal SU(m)^3 Pole-Gap Theorem proves P(1)-P(g) >= 2(m-3)(m-1)/3 > 0 for ALL m >= 4 and g outside the m^2-element central kernel K, localizing the leading pole exclusively to K and proving L^1 convergence of the Cartan integral J_m; (2) Establishes exact growth k_m(delta) = c_m * delta^(m^3-3m^2+2) + O_m(delta^(m^3-3m^2+1)) with explicit positive Cartan-integral leading constant c_m; (3) At the unique boundary m=3, proves the exact 8:1 Thrall-Chanler two-class split I_3(g^*)=1/729, I_3(K)=1/5832, J_3=1/243, c_3=1/48 (via 9x9 pandiagonal magic-square Jacobian |det A|=81) and corrects the unshifted OEIS A005044 formula at 1511.02927v2 L2407 (k_3(delta)=A005044(delta+3)); (4) Proves exact radial peak scale R_m^2 = 3(m-1)/(m^2-3m+3) and Frobenius-Sylvester zero-holes monoid corollary. Pure-stdlib exact-Q verifier PASS (SHA-256 f475007dd7f732b1) + zero-dep Lean 4.36.0 RectangularKroneckerAsymptotics.lean (7/7 theorems, -DwarningAsError=true, 0 sorry, 0 Classical.choice).",
       "assets_path": "contributions/2026-11-30_rectangular-kronecker-asymptotics-pole-gap/",
       "linked_lluis_repos": [
         "lluiseriksson/asymptotic-spectrum-sharp-spanning-and-poly-mult",
@@ -128,7 +144,7 @@
       "priority": "HIGHEST",
       "readiness": "COMPLETE_MONOGRAPH_READY_FOR_PAPER_DRAFTING",
       "title": "Universal Odd-Prime Group & Coset-Generating Polymorphism NP-Completeness, Burnside Involution Abelianization, BCH-Frobenius Distance-5 Codes, and Unary Cyclic-Group P-Dichotomy (Extending Chen-Larose 1604.00932, Bodirsky-Weiss 2602.00778, & Kolin Huang)",
-      "summary": "Resolves the odd-order group & odd-prime p-group open problems explicitly left open by Chen-Larose (arXiv:1604.00932v2 §8 L2157), Bodirsky-Weiss (arXiv:2602.00778v2), and kolinhuang0427/open-math-results/targets/chen-1604.00932-group-polymorphism (Scope Remark L283), and establishes a sharp P-dichotomy for unary cyclic groups: (1) For EVERY odd prime p>=3 and isomorphism-closed class C containing {Z_p^d} (all odd-order groups, odd-order abelian/nilpotent/metabelian/solvable groups, p-groups, elementary abelian p-groups), both GroupPoly(C) and CosetGen(C) are NP-complete via O_p(log N)-space / O_p(N^{r_p})-time reductions from (p+1)-Colorability using unary relations of sizes {1,p,p^2,p^3} + 1 binary FPF involution R_inv; (2) Burnside FPF involution abelianization overcomes the explicit non-abelian exponent-p Heisenberg H_{p^3} obstruction; (3) Unified Frobenius-reduced BCH-Vandermonde E_p = {j in {1..4} : p not| j} yields d_min >= 5 over F_{p^k}; (4) Exact O(n*s log n) Venn-atom signature multiset algorithm places Unary GroupPoly(Cyclic) in P. Pure-stdlib verifier PASS (SHA-256 db19ad5e2d5e8695) + zero-dep Lean 4.36.0 OddPrimeGroupPoly.lean (-DwarningAsError=true, 0 sorry, 0 Classical.choice).",
+      "summary": "Resolves the odd-order group & odd-prime p-group open problems explicitly left open by Chen-Larose (arXiv:1604.00932v2 \u00a78 L2157), Bodirsky-Weiss (arXiv:2602.00778v2), and kolinhuang0427/open-math-results/targets/chen-1604.00932-group-polymorphism (Scope Remark L283), and establishes a sharp P-dichotomy for unary cyclic groups: (1) For EVERY odd prime p>=3 and isomorphism-closed class C containing {Z_p^d} (all odd-order groups, odd-order abelian/nilpotent/metabelian/solvable groups, p-groups, elementary abelian p-groups), both GroupPoly(C) and CosetGen(C) are NP-complete via O_p(log N)-space / O_p(N^{r_p})-time reductions from (p+1)-Colorability using unary relations of sizes {1,p,p^2,p^3} + 1 binary FPF involution R_inv; (2) Burnside FPF involution abelianization overcomes the explicit non-abelian exponent-p Heisenberg H_{p^3} obstruction; (3) Unified Frobenius-reduced BCH-Vandermonde E_p = {j in {1..4} : p not| j} yields d_min >= 5 over F_{p^k}; (4) Exact O(n*s log n) Venn-atom signature multiset algorithm places Unary GroupPoly(Cyclic) in P. Pure-stdlib verifier PASS (SHA-256 db19ad5e2d5e8695) + zero-dep Lean 4.36.0 OddPrimeGroupPoly.lean (-DwarningAsError=true, 0 sorry, 0 Classical.choice).",
       "assets_path": "contributions/2026-11-30_odd-prime-group-polymorphism-dichotomy/",
       "linked_lluis_repos": [
         "lluiseriksson/coding-discrete-information-geometry",
@@ -284,7 +300,7 @@
       "priority": "HIGHEST",
       "readiness": "COMPLETE_MONOGRAPH_READY_FOR_PAPER_DRAFTING",
       "title": "Off-Line Artin Holomorphy & Artin-ERH for Non-Abelian Totally Real / Galois-CM Extensions, Exact CM-Lift Dichotomy, & Quantitative Signature-Inertia Barrier (Extending AxiomMath/erh-totally-real)",
-      "summary": "Forensic axiom audit + 3-part structural extension directly on top of AxiomMath/erh-totally-real (2,613 Lean 4.36.0 modules) & AxiomMath/erh-preprint (conditional ONLY on the same 3 published theorems: Yuan-Zhang, Dasgupta-Kakde, DKSW): (1) Exact Brauer-CM Lifting Lemma + Brauer induction + Artin functional equation prove that for ANY finite Galois extension L/k with L totally real or CM (including non-solvable A_5 and Galois-CM A_5 x C_2 where Artin's Holomorphy Conjecture is open!), EVERY Artin L-function L(s, rho, L/k) has NO POLES AND NO ZEROS off Re s = 1/2 in 0 < Re s < 1, exact order -<chi_rho, 1_G> at s=1, full holomorphy + Artin-ERH for all M-groups, and Artin-free Lagarias-Odlyzko-Serre Effective Chebotarev Density via Deuring's cyclic reduction; (2) Exact 4-way CM-lift characterization upgrades AxiomMath's cm_normTwist to automatic ERH for EVERY odd-order conjugation-invariant ray-class character psi o c = psi on every CM field K, with sharp even-order D_8 witness Q(sqrt(5), i, sqrt((1+sqrt(5))/2)) and anti-invariant D_{2m} witness; (3) Proves closure of C_CM under subfields/composita/Galois closures (Dedekind zeta quotients zeta_K/zeta_F) and quantifies erh-preprint §5.4 via exact min_c q(H_c) = r_1^- + (r_2 - m_sigma). Pure-stdlib exact Q(zeta_60) & Q-LDL^T verifier PASS (SHA-256 281236eefc021134); zero-dep Lean 4.36.0 draft ERHArtinCMClosure.lean staged (ready for `lean -DwarningAsError=true` on MSI or next clear PC-man cycle).",
+      "summary": "Forensic axiom audit + 3-part structural extension directly on top of AxiomMath/erh-totally-real (2,613 Lean 4.36.0 modules) & AxiomMath/erh-preprint (conditional ONLY on the same 3 published theorems: Yuan-Zhang, Dasgupta-Kakde, DKSW): (1) Exact Brauer-CM Lifting Lemma + Brauer induction + Artin functional equation prove that for ANY finite Galois extension L/k with L totally real or CM (including non-solvable A_5 and Galois-CM A_5 x C_2 where Artin's Holomorphy Conjecture is open!), EVERY Artin L-function L(s, rho, L/k) has NO POLES AND NO ZEROS off Re s = 1/2 in 0 < Re s < 1, exact order -<chi_rho, 1_G> at s=1, full holomorphy + Artin-ERH for all M-groups, and Artin-free Lagarias-Odlyzko-Serre Effective Chebotarev Density via Deuring's cyclic reduction; (2) Exact 4-way CM-lift characterization upgrades AxiomMath's cm_normTwist to automatic ERH for EVERY odd-order conjugation-invariant ray-class character psi o c = psi on every CM field K, with sharp even-order D_8 witness Q(sqrt(5), i, sqrt((1+sqrt(5))/2)) and anti-invariant D_{2m} witness; (3) Proves closure of C_CM under subfields/composita/Galois closures (Dedekind zeta quotients zeta_K/zeta_F) and quantifies erh-preprint \u00a75.4 via exact min_c q(H_c) = r_1^- + (r_2 - m_sigma). Pure-stdlib exact Q(zeta_60) & Q-LDL^T verifier PASS (SHA-256 281236eefc021134); zero-dep Lean 4.36.0 draft ERHArtinCMClosure.lean staged (ready for `lean -DwarningAsError=true` on MSI or next clear PC-man cycle).",
       "assets_path": "contributions/2026-11-30_erh-artin-cm-closure/",
       "linked_lluis_repos": [
         "lluiseriksson/analytic-multiplicative-sieve-diophantine-geometry",
@@ -331,7 +347,7 @@
       "priority": "HIGHEST",
       "readiness": "COMPLETE_MONOGRAPH_READY_FOR_PAPER_DRAFTING",
       "title": "Root-Free Pure-Q Block-Pivot Descent, No-Spurious-Local-Minima Theorem, & Christoffel Outer-Repulsion Interlacing for the Truncated Z-Moment Problem (arXiv:2611.34748v1)",
-      "summary": "Major algorithmic & structural breakthrough on Infusino-Onnis (arXiv:2611.34748v1, Nov 25, 2026) bridging directly to complex-polynomial-szego-mahler-geometry, coding-theory-delsarte-ml-geometry, and statistical-learning-concentration-geometry: (1) Proves Strict Unit-Interval Exclusion (no (a, a+1) holds two Hamburger nodes of an I-representable Z-moment vector), Exact Lagrange-Christoffel closed form qtilde_{r-1}(y_j) = C_a/(lam_j B_a(y_j) q_r'(y_j)) with C_a < 0, strict two-sided outer-repulsion interlacing, and universal gap lower bound tau_Z - tau_R >= max(-C_a) > 0 (exact at r=1; 14/3 vs 5 on Example 6.2); (2) Proves exact contiguous-run shift identities Phi_m(T_{b-1,s} R) - Phi_m(T_{b,s} R) = (2s)! R(b+2s-1) w_{b+2s-1} and Phi_m(T_{b+1,s} R) - Phi_m(T_{b,s} R) = (2s)! R(b) w_b with R > 0, establishing that Phi_m has NO spurious local minima on E_{2r}; (3) Yields BlockPivotZ, a root-free, recursion-free pure-Q algorithm using O(r^2) Lagrange weights per pivot that eliminates BOTH Infusino-Onnis's O(r!) factorial recursion AND irrational root-finding (1 pivot on Example 6.2; avg 2.9 pivots at r=7 vs 5,040 calls). Exact-Q pure-stdlib verifier PASS (SHA-256 6f5cd454f8da54c5); zero-dependency Lean 4.36.0 draft TruncatedZMomentPivot.lean staged (compile pending host Windows lean.exe stall recovery — MSI can compile immediately via `lean -DwarningAsError=true`).",
+      "summary": "Major algorithmic & structural breakthrough on Infusino-Onnis (arXiv:2611.34748v1, Nov 25, 2026) bridging directly to complex-polynomial-szego-mahler-geometry, coding-theory-delsarte-ml-geometry, and statistical-learning-concentration-geometry: (1) Proves Strict Unit-Interval Exclusion (no (a, a+1) holds two Hamburger nodes of an I-representable Z-moment vector), Exact Lagrange-Christoffel closed form qtilde_{r-1}(y_j) = C_a/(lam_j B_a(y_j) q_r'(y_j)) with C_a < 0, strict two-sided outer-repulsion interlacing, and universal gap lower bound tau_Z - tau_R >= max(-C_a) > 0 (exact at r=1; 14/3 vs 5 on Example 6.2); (2) Proves exact contiguous-run shift identities Phi_m(T_{b-1,s} R) - Phi_m(T_{b,s} R) = (2s)! R(b+2s-1) w_{b+2s-1} and Phi_m(T_{b+1,s} R) - Phi_m(T_{b,s} R) = (2s)! R(b) w_b with R > 0, establishing that Phi_m has NO spurious local minima on E_{2r}; (3) Yields BlockPivotZ, a root-free, recursion-free pure-Q algorithm using O(r^2) Lagrange weights per pivot that eliminates BOTH Infusino-Onnis's O(r!) factorial recursion AND irrational root-finding (1 pivot on Example 6.2; avg 2.9 pivots at r=7 vs 5,040 calls). Exact-Q pure-stdlib verifier PASS (SHA-256 6f5cd454f8da54c5); zero-dependency Lean 4.36.0 draft TruncatedZMomentPivot.lean staged (compile pending host Windows lean.exe stall recovery \u2014 MSI can compile immediately via `lean -DwarningAsError=true`).",
       "assets_path": "contributions/2026-11-29_truncated-z-moment-block-pivot/",
       "linked_lluis_repos": [
         "lluiseriksson/complex-polynomial-szego-mahler-geometry",
@@ -488,7 +504,7 @@
       "queued_links": [
         "https://hexagonmath.org/2611.01273v1",
         "https://hexagonmath.org/2611.01223v1",
-        "https://github.com/Okidoki9903/unsolved-science/pull/88 (ARXC-30049: Open Problem 4 proved, Open Problem 3 disproved — subgraph centrality, Deniskin & Benzi arXiv:2111.06944)",
+        "https://github.com/Okidoki9903/unsolved-science/pull/88 (ARXC-30049: Open Problem 4 proved, Open Problem 3 disproved \u2014 subgraph centrality, Deniskin & Benzi arXiv:2111.06944)",
         "https://arxiv.org/abs/2611.21549",
         "https://github.com/kolinhuang0427/open-math-results/tree/main/targets/radici-2609.07769-open (via https://t.co/txgppFFEsl)"
       ],

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-11-30T18:45:30Z",
+  "updated_utc": "2026-11-30T19:35:48Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -167,7 +167,7 @@
         "CERT-1-SHARP-MARGIN-AND-BIGR",
         "CERT-3-PARITY-GAMES-AND-SIGN-ORACLE-EXACT-Q"
       ],
-      "trust_base": "Zero-dependency Lean 4.36.0 (13/13 theorems, 0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact zero-float Q verifier",
+      "trust_base": "Zero-dependency Lean 4.36.0 (13/13 theorems, 0 sorry, 0 warnings, 0 Classical.choice \u2014 [propext, Quot.sound] only) + exact zero-float Q verifier",
       "confidence": "formal"
     },
     {
@@ -185,7 +185,7 @@
       "certificates": [
         "CERT-2-DUAL-EXTREMAL-IMPOSSIBILITY"
       ],
-      "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact Q Bellman witnesses",
+      "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 warnings, 0 Classical.choice \u2014 [propext, Quot.sound] only) + exact Q Bellman witnesses",
       "confidence": "formal"
     },
     {
@@ -203,7 +203,7 @@
       "certificates": [
         "CERT-3-COMPLETE-POSITIVE-SLOPE-ETF-CLASSIFICATION"
       ],
-      "trust_base": "Zero-dependency Lean 4.36.0 (14/14 theorems, 0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact zero-float verifier",
+      "trust_base": "Zero-dependency Lean 4.36.0 (14/14 theorems, 0 sorry, 0 warnings, 0 Classical.choice \u2014 [propext, Quot.sound] only) + exact zero-float verifier",
       "confidence": "formal"
     },
     {
@@ -448,7 +448,7 @@
       "id": "LEM-ERIKSSON-2026-ERH-CM-LIFT-INERTIA-BARRIER",
       "title": "Exact CM-Lift Characterization (Automatic Odd-Order Conjugation-Invariant ERH), Closure of C_CM, & Quantitative Signature-Inertia Obstruction min_c q(H_c) = r_1^- + r_2 - m_sigma",
       "domain": "Algebraic Number Theory / CM Fields / Quadratic Forms",
-      "statement": "(1) For any CM field K (k = K^+, complex conjugation c) and finite-order ray-class character psi of K with cyclic class field L/K, L is CM <=> (psi o c = psi and all archimedean c_v in Gal(L/k) agree) <=> psi = xi o N_{K/k} for a uniform-sign character xi of k <=> Gal(L/k) ~= Gal(L/K) x <c_L>. When psi o c = psi and ord(psi) is ODD, C_m x C_2 has a unique involution so L is ALWAYS CM and ERH holds for L_K(s, psi) (strictly generalizing AxiomMath's cm_normTwist). Sharpness is witnessed by even-order m=2 D_8 field Q(sqrt(5), i, sqrt((1+sqrt(5))/2)) and anti-invariant D_{2m} (m>=3); (2) C_CM is closed under subfields, composita, and Galois closures, giving Off-Line Artin Holomorphy & ERH for every Dedekind zeta quotient zeta_K/zeta_F in C_CM; (3) Quantifying AxiomMath/erh-preprint §5.4: for any number field K of signature (r_1, r_2) and involution sigma in Aut(K), the non-degenerate K-compatible sigma-Hermitian trace form H_c(x,y) = Tr_{K/Q}(c x sigma(y)) satisfies min_{c in (K^sigma)^*} q(H_c) = r_1^- + (r_2 - m_sigma), which vanishes iff K in C_CM and sigma = c_K.",
+      "statement": "(1) For any CM field K (k = K^+, complex conjugation c) and finite-order ray-class character psi of K with cyclic class field L/K, L is CM <=> (psi o c = psi and all archimedean c_v in Gal(L/k) agree) <=> psi = xi o N_{K/k} for a uniform-sign character xi of k <=> Gal(L/k) ~= Gal(L/K) x <c_L>. When psi o c = psi and ord(psi) is ODD, C_m x C_2 has a unique involution so L is ALWAYS CM and ERH holds for L_K(s, psi) (strictly generalizing AxiomMath's cm_normTwist). Sharpness is witnessed by even-order m=2 D_8 field Q(sqrt(5), i, sqrt((1+sqrt(5))/2)) and anti-invariant D_{2m} (m>=3); (2) C_CM is closed under subfields, composita, and Galois closures, giving Off-Line Artin Holomorphy & ERH for every Dedekind zeta quotient zeta_K/zeta_F in C_CM; (3) Quantifying AxiomMath/erh-preprint \u00a75.4: for any number field K of signature (r_1, r_2) and involution sigma in Aut(K), the non-degenerate K-compatible sigma-Hermitian trace form H_c(x,y) = Tr_{K/Q}(c x sigma(y)) satisfies min_{c in (K^sigma)^*} q(H_c) = r_1^- + (r_2 - m_sigma), which vanishes iff K in C_CM and sigma = c_K.",
       "source": "contributions/2026-11-30_erh-artin-cm-closure/NOTE.md",
       "lean_declarations": [
         "ERHArtinCMClosure.odd_order_unique_involution_lift",
@@ -1313,6 +1313,78 @@
       ],
       "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice, 4 zero-axiom CRing/Nat proofs) + AST-pure Python Z[psi] SHA-256 871a2acea487ee1d",
       "verified_date": "2026-11-30"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-YM4D-B2-PARITY-SCHUR-CK-OG4",
+      "domain": "lattice-yang-mills-multiscale-rg",
+      "title": "4D Balaban B_2 Spanning-Tree Floor, Non-Commutative Parity-Harmonic Schur O(g^4), Riccati-Thompson-Basel Closure, and Connes-Kreimer Weighted Antipode Truncation",
+      "statement": "On B_2={0,1}^4 (17 physical links, 17/24 cubic-free plaquettes), (258/1000)I_17 <= H_T <= (15/2)I_17; for non-commuting H_+- = M_0 +- D, H_+!H_- = M_0 - D M_0^{-1} D and kappa(S_2, H_+#H_-) = sqrt(1 + eta^4/(4(1-eta^2))); multiscale Riccati-Thompson telescopes with factor (sqrt(1+gamma_max)+1)/2; Connes-Kreimer quotient (phi_{<=m} o S)*phi vanishes identically on all nonempty forests of weight <= m.",
+      "lean_file": "contributions/2026-11-30_ym-4d-hypercubic-rg-barriers/lean/YM4DHypercubicRG.lean",
+      "lean_decls": [
+        "YM4DHypercubicRG.parity_harmonic_schur_identity",
+        "YM4DHypercubicRG.fourth_order_ahm_gap_identity",
+        "YM4DHypercubicRG.parity_geometric_distortion_sq",
+        "YM4DHypercubicRG.riccati_thompson_telescoping",
+        "YM4DHypercubicRG.riccati_thompson_beats_leelim",
+        "YM4DHypercubicRG.connes_kreimer_antipode_truncation_og4"
+      ],
+      "python_verifier": "contributions/2026-11-30_ym-4d-hypercubic-rg-barriers/src/verify_ym_4d_hypercubic_rg.py",
+      "trust_base": "Lean 4.36.0 core (0 sorry, 0 warnings, 0 Classical.choice) + AST-pure zero-float Z/Q (CERT-1, CERT-2)",
+      "source_repo": "https://github.com/lluiseriksson/ym-4d-hypercubic-rg-barriers"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-YM4D-SUN-FRUSTRATION-BIANCHI-PEIERLS",
+      "domain": "lattice-yang-mills-multiscale-rg",
+      "title": "All-SU(N) Operator-Schur & Unistochastic Mixing-Graph Frustration Gap, 4D Bianchi 9/5-Star, and Inductive-Peeling Large-Field Peierls Suppression",
+      "statement": "For all N>=2, lambda_min(F) > 0 <=> lambda_2(L_mix) > 0 with exact sandwich delta_1*gamma_1/(delta_1+M) <= r_* <= lambda_min(F) <= gamma_1 (exact 1.000000 equality on SU(2), SU(3) Weyl-Heisenberg, SU(4) Clock-Hadamard) and 4D K_4 1-factorization floor 1/8; 4D Bianchi 9/5-star + inductive Haar plaquette-peeling (d-1)(L^d-1) + chessboard give unconditional 4D weak-coupling large-field Peierls suppression (C_4(SU(2))<5, C_4(SU(3))<16).",
+      "lean_file": "contributions/2026-11-30_ym-4d-hypercubic-rg-barriers/lean/YM4DHypercubicRG.lean",
+      "lean_decls": [
+        "YM4DHypercubicRG.operator_schur_rational_floor",
+        "YM4DHypercubicRG.su3_kirchhoff_discriminant_nonneg",
+        "YM4DHypercubicRG.su4_hadamard_minpoly_exact",
+        "YM4DHypercubicRG.bianchi_five_term_cauchy_schwarz",
+        "YM4DHypercubicRG.inductive_peeling_count_identity",
+        "YM4DHypercubicRG.four_d_onefactor_gap_doubling"
+      ],
+      "python_verifier": "contributions/2026-11-30_ym-4d-hypercubic-rg-barriers/src/verify_ym_4d_hypercubic_rg.py",
+      "trust_base": "Lean 4.36.0 core (0 sorry, 0 warnings, 0 Classical.choice) + AST-pure zero-float Z/Q (CERT-3, CERT-4)",
+      "source_repo": "https://github.com/lluiseriksson/ym-4d-hypercubic-rg-barriers"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-YM4D-WILSON-TRICHOTOMY-LINEAR-SDPI",
+      "domain": "lattice-yang-mills-multiscale-rg",
+      "title": "All-N Single-Plaquette Wilson Trichotomy (N>=5 Center Minima), SUSY-Darboux/Barta Staple Gaps, Universal Dobrushin Wall = 3, and Pure-Linear-Area chi^2-SDPI",
+      "statement": "For every N>=5, nontrivial center elements are strict local minima separated by Delta V_N = cos(2pi/N) - ((N-2)/N)cos(pi/(N-2)) > 0 causing exponential C_P, C_LS blowup; single-link W_1-Dobrushin fails universally (limit 3 > 1, x_* in [1.44, 1.45]); SU(2) Barta/SUSY proves lambda_1(nu_kappa) >= max(3/2, kappa/4); pure-linear-area n=10*beta certifies prior-free chi^2-SDPI < 1/50, Sinkhorn < 1/4, and linear Law-of-Total-Variance RG.",
+      "lean_file": "contributions/2026-11-30_ym-4d-hypercubic-rg-barriers/lean/YM4DHypercubicRG.lean",
+      "lean_decls": [
+        "YM4DHypercubicRG.barta_h1_and_susy_h0_positivity",
+        "YM4DHypercubicRG.antipodal_lsi_ratio_lower_bound",
+        "YM4DHypercubicRG.wilson_n_ge_10_center_barrier_pos",
+        "YM4DHypercubicRG.adjoint_psu2_sd_and_parity_gap",
+        "YM4DHypercubicRG.birkhoff_sinkhorn_tanh_collapse",
+        "YM4DHypercubicRG.law_of_total_variance_telescoping"
+      ],
+      "python_verifier": "contributions/2026-11-30_ym-4d-hypercubic-rg-barriers/src/verify_ym_4d_hypercubic_rg.py",
+      "trust_base": "Lean 4.36.0 core (0 sorry, 0 warnings, 0 Classical.choice) + AST-pure zero-float Z/Q (CERT-5, CERT-6)",
+      "source_repo": "https://github.com/lluiseriksson/ym-4d-hypercubic-rg-barriers"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-YM4D-OH-CONSERVATION-OS-DIAG-SURVIVAL",
+      "domain": "lattice-yang-mills-multiscale-rg",
+      "title": "4D Nearest-Slice Anisotropy Conservation Law, OS+Diagonal-RP Stencil Triangle T_{OS+diag}, All-SU(N) Luscher-Weisz Obstruction, and Amplitude-Free OS Continuum Survival",
+      "statement": "Every {-1,0,1}^4 Laplacian obeys 4*beta_4 - 10*alpha_4 + beta_6 = -4; |H_6| <= |p|^6/16 has zero-axiom SOS & 17-term sorted certificates; T_{OS+diag} vertex v_1=(1/4,1/2,1/4,0) achieves O(a^2) isotropy + Link-RP + Diagonal-RP while beating Symanzik by 88/13 in L^inf and 7.58x in RMS (D_4 beats Symanzik by 11x / sqrt(71)x); all-SU(N) Luscher-Weisz temporal rectangles break OS for all N>=2, beta>0; amplitude-free OS contraction preserves continuum gap Delta_0 >= m_* with >300x tighter Chebyshev exclusion.",
+      "lean_file": "contributions/2026-11-30_ym-4d-hypercubic-rg-barriers/lean/YM4DHypercubicRG.lean",
+      "lean_decls": [
+        "YM4DHypercubicRG.four_d_nearest_slice_conservation_law",
+        "YM4DHypercubicRG.h6_upper_bound_sos",
+        "YM4DHypercubicRG.h6_lower_bound_sorted_pos",
+        "YM4DHypercubicRG.os_diag_triangle_v1_beats_symanzik",
+        "YM4DHypercubicRG.symanzik_range2_hankel_det_neg",
+        "YM4DHypercubicRG.os_amplitude_free_contraction_step"
+      ],
+      "python_verifier": "contributions/2026-11-30_ym-4d-hypercubic-rg-barriers/src/verify_ym_4d_hypercubic_rg.py",
+      "trust_base": "Lean 4.36.0 core (0 sorry, 0 warnings, 0 Classical.choice) + AST-pure zero-float Z/Q (CERT-7, CERT-8)",
+      "source_repo": "https://github.com/lluiseriksson/ym-4d-hypercubic-rg-barriers"
     }
   ]
 }
