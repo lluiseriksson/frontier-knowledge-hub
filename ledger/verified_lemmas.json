@@ -483,6 +483,39 @@
       ],
       "trust_base": "Pure-stdlib zero-float exact-Q verifier PASS (Powers N=4..64, qutrit d=3 N=2..6, & exact Mobius poly, SHA-256 37c4027e4a147717); Lean 4.36.0 draft InfiniteMagicTypeIII.lean staged (compile pending host Windows lean.exe stall recovery or MSI compile)",
       "confidence": "exact_Q_certified_lean_staged"
+    },
+    {
+      "id": "LEM-2026-11-30-30",
+      "domain": "extremal-combinatorics-ramsey-theory",
+      "statement": "Under strict published axioms (R(3,7)=23, R(4,7)<=61 MR97, R(5,5)<=46 AM26) plus Ergodex-Labs' independently verified R(5,6)<=81 and e(5,6; 74..80), exact integer Goodman surplus satisfies S(135, d) <= -17 < 0 for all d in [54,60], proving R(5,7)<=135 (and with DS1-2026 R(4,7)<=58, S(134, d) <= -8 < 0 for all d in [53,57], proving R(5,7)<=134).",
+      "source": "contributions/2026-11-30_ramsey-goodman-cascade/NOTE.md (Theorem 1) built on Ergodex-Labs/Ramsey-6-6-result",
+      "lean_decls": [
+        "RamseyGoodmanCascade.r57_n135_all_degrees_negative",
+        "RamseyGoodmanCascade.r57_n134_all_degrees_negative",
+        "RamseyGoodmanCascade.ergodex_farkas_margins"
+      ],
+      "certificates": [
+        "ramsey_cascade_certs.json#ergodex_headline_audit",
+        "ramsey_cascade_certs.json#theorem_1_r57_published_axioms",
+        "ramsey_cascade_certs.json#theorem_1b_r57_ds1_2026_r47_58"
+      ],
+      "trust_base": "Independent zero-float exact-Q audit of Ergodex-Labs replay duals (87+233=320 PSD blocks PASS) + verify_ramsey_cascade.py PASS (SHA-256 5576563a97193d35); Lean 4.36.0 draft RamseyGoodmanCascade.lean staged for MSI compile",
+      "confidence": "exact_Q_certified_lean_staged"
+    },
+    {
+      "id": "LEM-2026-11-30-31",
+      "domain": "extremal-combinatorics-ramsey-theory",
+      "statement": "Forward vertex-deletion averaging, symmetric Goodman, Moon-Moser, and complement symmetry applied to Ergodex-Labs' certified R(5,6; 60..80) bounds yield exact non-trivial edge intervals for R(6,6; m) on m in [125,143], including [4478, 5675] at m=143 (-45 below 40m; d=80 excluded via S(143,80)=-50), [4384, 5627] at m=142 (-53), [4272, 5598] at m=141 (-42), and [2969, 4781] at m=125 (-219), plus multicolor recurrence drops R(3,5,6) -4 and R(3,6,6) -24.",
+      "source": "contributions/2026-11-30_ramsey-goodman-cascade/NOTE.md (Theorems 2-3) built on Ergodex-Labs/Ramsey-6-6-result",
+      "lean_decls": [
+        "RamseyGoodmanCascade.r66_n143_deg80_excluded"
+      ],
+      "certificates": [
+        "ramsey_cascade_certs.json#theorem_2_r66_certified_edge_bounds",
+        "ramsey_cascade_certs.json#theorem_3_multicolor_drop"
+      ],
+      "trust_base": "Pure-stdlib exact-Q/Z verifier verify_ramsey_cascade.py PASS (SHA-256 5576563a97193d35); Lean 4.36.0 draft RamseyGoodmanCascade.lean staged for MSI compile",
+      "confidence": "exact_Q_certified_lean_staged"
     }
   ]
 }

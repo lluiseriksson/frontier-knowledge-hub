@@ -1,0 +1,329 @@
+{
+  "contribution": "2026-11-30_ramsey-goodman-cascade",
+  "ds1_rev18_april_2026_benchmark_note": {
+    "R(5,6)": {
+      "ds1_2026": 85,
+      "ergodex": 81
+    },
+    "R(5,7)": {
+      "ds1_2026": 133,
+      "goodman_1level_ds1_r47": 134,
+      "goodman_1level_published": 135
+    },
+    "R(6,6)": {
+      "ds1_2026": 160,
+      "ergodex": 144
+    },
+    "R(6,7)": {
+      "ds1_2026": 270,
+      "goodman_1level_ds1_r47": 277
+    },
+    "R(7,7)": {
+      "ds1_2026": 492,
+      "goodman_1level_ds1_r47": 538
+    }
+  },
+  "ergodex_headline_audit": {
+    "r56_n81": {
+      "U": "0",
+      "dd_blocks": 87,
+      "eq": 308,
+      "ldlt_blocks": 0,
+      "le": 185,
+      "psd_blocks": 87,
+      "rhs_approx": "2.159083560e-06",
+      "status": "PASS_INDEPENDENT_EXACT_Q",
+      "vars": 1722
+    },
+    "r66_n144": {
+      "U_approx": "3.598971006e-14",
+      "dd_blocks": 232,
+      "eq": 280,
+      "ldlt_blocks": 1,
+      "le": 624,
+      "psd_blocks": 233,
+      "ratio": "4058023.9x",
+      "rhs_approx": "1.460471052e-07",
+      "status": "PASS_INDEPENDENT_EXACT_Q",
+      "vars": 7194
+    },
+    "repo": "https://github.com/Ergodex-Labs/Ramsey-6-6-result"
+  },
+  "overall": "ALL PASS",
+  "sha256_prefix": "5576563a97193d35",
+  "theorem_1_r57_published_axioms": {
+    "argmax_b": 75,
+    "argmax_d": 59,
+    "d_range": [
+      54,
+      60
+    ],
+    "max_S": -17,
+    "r47_ub": 61,
+    "rows": [
+      {
+        "S": -146,
+        "b": 80,
+        "d": 54,
+        "e56_lb": 1396,
+        "lhs2": 4862,
+        "rhs2": 4716
+      },
+      {
+        "S": -97,
+        "b": 79,
+        "d": 55,
+        "e56_lb": 1341,
+        "lhs2": 4787,
+        "rhs2": 4690
+      },
+      {
+        "S": -62,
+        "b": 78,
+        "d": 56,
+        "e56_lb": 1291,
+        "lhs2": 4718,
+        "rhs2": 4656
+      },
+      {
+        "S": -37,
+        "b": 77,
+        "d": 57,
+        "e56_lb": 1244,
+        "lhs2": 4655,
+        "rhs2": 4618
+      },
+      {
+        "S": -24,
+        "b": 76,
+        "d": 58,
+        "e56_lb": 1201,
+        "lhs2": 4598,
+        "rhs2": 4574
+      },
+      {
+        "S": -17,
+        "b": 75,
+        "d": 59,
+        "e56_lb": 1159,
+        "lhs2": 4547,
+        "rhs2": 4530
+      },
+      {
+        "S": -18,
+        "b": 74,
+        "d": 60,
+        "e56_lb": 1119,
+        "lhs2": 4502,
+        "rhs2": 4484
+      }
+    ],
+    "target_n": 135,
+    "verified": true
+  },
+  "theorem_1b_r57_ds1_2026_r47_58": {
+    "argmax_b": 76,
+    "argmax_d": 57,
+    "d_range": [
+      53,
+      57
+    ],
+    "max_S": -8,
+    "r47_ub": 58,
+    "rows": [
+      {
+        "S": -142,
+        "b": 80,
+        "d": 53,
+        "e56_lb": 1396,
+        "lhs2": 4836,
+        "rhs2": 4694
+      },
+      {
+        "S": -90,
+        "b": 79,
+        "d": 54,
+        "e56_lb": 1341,
+        "lhs2": 4758,
+        "rhs2": 4668
+      },
+      {
+        "S": -52,
+        "b": 78,
+        "d": 55,
+        "e56_lb": 1291,
+        "lhs2": 4686,
+        "rhs2": 4634
+      },
+      {
+        "S": -24,
+        "b": 77,
+        "d": 56,
+        "e56_lb": 1244,
+        "lhs2": 4620,
+        "rhs2": 4596
+      },
+      {
+        "S": -8,
+        "b": 76,
+        "d": 57,
+        "e56_lb": 1201,
+        "lhs2": 4560,
+        "rhs2": 4552
+      }
+    ],
+    "target_n": 134,
+    "verified": true
+  },
+  "theorem_2_r66_certified_edge_bounds": {
+    "m_125_to_143": {
+      "125": {
+        "E66_ub": 4781,
+        "S_ub_at_d80": -390,
+        "e66_lb": 2969,
+        "gain_over_degree_bound": 219,
+        "trivial_E66_ub": 5000
+      },
+      "126": {
+        "E66_ub": 4844,
+        "S_ub_at_d80": -350,
+        "e66_lb": 3031,
+        "gain_over_degree_bound": 196,
+        "trivial_E66_ub": 5040
+      },
+      "127": {
+        "E66_ub": 4905,
+        "S_ub_at_d80": -310,
+        "e66_lb": 3096,
+        "gain_over_degree_bound": 175,
+        "trivial_E66_ub": 5080
+      },
+      "128": {
+        "E66_ub": 4966,
+        "S_ub_at_d80": -272,
+        "e66_lb": 3162,
+        "gain_over_degree_bound": 154,
+        "trivial_E66_ub": 5120
+      },
+      "129": {
+        "E66_ub": 5028,
+        "S_ub_at_d80": -234,
+        "e66_lb": 3228,
+        "gain_over_degree_bound": 132,
+        "trivial_E66_ub": 5160
+      },
+      "130": {
+        "E66_ub": 5089,
+        "S_ub_at_d80": -196,
+        "e66_lb": 3296,
+        "gain_over_degree_bound": 111,
+        "trivial_E66_ub": 5200
+      },
+      "131": {
+        "E66_ub": 5150,
+        "S_ub_at_d80": -160,
+        "e66_lb": 3365,
+        "gain_over_degree_bound": 90,
+        "trivial_E66_ub": 5240
+      },
+      "132": {
+        "E66_ub": 5211,
+        "S_ub_at_d80": -122,
+        "e66_lb": 3435,
+        "gain_over_degree_bound": 69,
+        "trivial_E66_ub": 5280
+      },
+      "133": {
+        "E66_ub": 5271,
+        "S_ub_at_d80": -86,
+        "e66_lb": 3507,
+        "gain_over_degree_bound": 49,
+        "trivial_E66_ub": 5320
+      },
+      "134": {
+        "E66_ub": 5331,
+        "S_ub_at_d80": -50,
+        "e66_lb": 3580,
+        "gain_over_degree_bound": 29,
+        "trivial_E66_ub": 5360
+      },
+      "135": {
+        "E66_ub": 5391,
+        "S_ub_at_d80": -14,
+        "e66_lb": 3654,
+        "gain_over_degree_bound": 9,
+        "trivial_E66_ub": 5400
+      },
+      "136": {
+        "E66_ub": 5440,
+        "S_ub_at_d80": 20,
+        "e66_lb": 3740,
+        "gain_over_degree_bound": 0,
+        "trivial_E66_ub": 5440
+      },
+      "137": {
+        "E66_ub": 5480,
+        "S_ub_at_d80": 56,
+        "e66_lb": 3836,
+        "gain_over_degree_bound": 0,
+        "trivial_E66_ub": 5480
+      },
+      "138": {
+        "E66_ub": 5520,
+        "S_ub_at_d80": 90,
+        "e66_lb": 3933,
+        "gain_over_degree_bound": 0,
+        "trivial_E66_ub": 5520
+      },
+      "139": {
+        "E66_ub": 5560,
+        "S_ub_at_d80": 126,
+        "e66_lb": 4031,
+        "gain_over_degree_bound": 0,
+        "trivial_E66_ub": 5560
+      },
+      "140": {
+        "E66_ub": 5600,
+        "S_ub_at_d80": 156,
+        "e66_lb": 4130,
+        "gain_over_degree_bound": 0,
+        "trivial_E66_ub": 5600
+      },
+      "141": {
+        "E66_ub": 5598,
+        "S_ub_at_d80": -34,
+        "e66_lb": 4272,
+        "gain_over_degree_bound": 42,
+        "trivial_E66_ub": 5640
+      },
+      "142": {
+        "E66_ub": 5627,
+        "S_ub_at_d80": -62,
+        "e66_lb": 4384,
+        "gain_over_degree_bound": 53,
+        "trivial_E66_ub": 5680
+      },
+      "143": {
+        "E66_ub": 5675,
+        "S_ub_at_d80": -50,
+        "e66_lb": 4478,
+        "gain_over_degree_bound": 45,
+        "trivial_E66_ub": 5720
+      }
+    },
+    "verified": true
+  },
+  "theorem_3_multicolor_drop": {
+    "R_3_5_6_formula_drop": {
+      "delta": -4,
+      "new_from_81": 576,
+      "old_from_85": 580
+    },
+    "R_3_6_6_formula_drop": {
+      "delta": -24,
+      "new_from_144": 1295,
+      "old_from_160": 1319
+    },
+    "verified": true
+  }
+}

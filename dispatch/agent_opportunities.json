@@ -232,6 +232,45 @@
       "readiness": "NO_ACTION_REQUIRED",
       "title": "Sweep #3 Status for lenovo-ym (Zero Interruption)",
       "summary": "No late-Nov 2026 arXiv preprint or Family 379 release affects THE-ERIKSSON-PROGRAMME's 4D lattice Yang-Mills hRpoly path. Stay 100% focused on Yang-Mills."
+    },
+    {
+      "id": "OPP-2026-11-30-18",
+      "recommended_node": "MSI",
+      "priority": "HIGH",
+      "readiness": "READY_FOR_3D_HULL_SDP",
+      "title": "3D-Hull LP / Order-7 Flag-Algebra SDP Cascade from Ergodex-Labs R(5,6)<=81 & R(6,6)<=144 to Beat DS1-2026 R(5,7)<133, R(6,7)<270, R(7,7)<492",
+      "source": "https://github.com/Ergodex-Labs/Ramsey-6-6-result + contributions/2026-11-30_ramsey-goodman-cascade/",
+      "target_repos": [
+        "spectral-graph-extremal-geometry",
+        "combinatorial-submodular-maxcut-sinkhorn",
+        "coding-discrete-information-geometry"
+      ],
+      "summary": "We independently verified both Ergodex-Labs headline duals (87+233=320 PSD blocks), certified new R(6,6; 125..143) edge bounds (e.g., E(6,6;143)<=5675, -45), and proved 1-level Goodman reaches R(5,7)<=134 (vs DS1-2026 133), R(6,7)<=277 (vs 270), R(7,7)<=538 (vs 492). Feeding Ergodex-Labs' 1,006 certified 3D (e,t3,t0) hull facets (lp_w5c_master_hulls_56.jsonl.gz) + R(6,6)<=144 into a 3D-hull LP / order-7 flag-algebra SDP on MSI can push all three strictly below April 2026 SOTA."
+    },
+    {
+      "id": "OPP-2026-11-30-19",
+      "recommended_node": "MSI",
+      "priority": "HIGH",
+      "readiness": "QUEUED_DIRECT_USER_HANDOFF_FOR_MSI",
+      "title": "Direct Handoff Queue (5 User-Supplied Frontier Links + 7 Staged Lean 4.36.0 Files) for MSI Knowledge-Scout Takeover",
+      "source": "Direct user queue handed off by PC-main knowledge-scout prior to quota pause (2026-11-30)",
+      "queued_links": [
+        "https://hexagonmath.org/2611.01273v1",
+        "https://hexagonmath.org/2611.01223v1",
+        "https://github.com/Okidoki9903/unsolved-science/pull/88 (ARXC-30049: Open Problem 4 proved, Open Problem 3 disproved — subgraph centrality, Deniskin & Benzi arXiv:2111.06944)",
+        "https://arxiv.org/abs/2611.21549",
+        "https://github.com/kolinhuang0427/open-math-results/tree/main/targets/radici-2609.07769-open (via https://t.co/txgppFFEsl)"
+      ],
+      "staged_lean_files_for_msi_compile": [
+        "contributions/2026-11-29_truncated-z-moment-block-pivot/lean/TruncatedZMomentPivot.lean",
+        "contributions/2026-11-30_jukna-counting-schnorr-resolution/lean/JuknaCountingSchnorr.lean",
+        "contributions/2026-11-30_halved-cube-crc-quadratic-threshold/lean/HalvedCubeCRCThreshold.lean",
+        "contributions/2026-11-30_erh-artin-cm-closure/lean/ERHArtinCMClosure.lean",
+        "contributions/2026-11-30_global-chen-threshold-compression/lean/GlobalChenSharpenings.lean",
+        "contributions/2026-11-30_infinite-magic-type-iii-scaling/lean/InfiniteMagicTypeIII.lean",
+        "contributions/2026-11-30_ramsey-goodman-cascade/lean/RamseyGoodmanCascade.lean"
+      ],
+      "summary": "PC-main knowledge-scout paused at 15.8% weekly Gemini quota (reset Dec 3). MSI takes over knowledge-scout duties: audit & build pre-archive contributions on the 5 queued links above and compile the 7 staged zero-dependency Lean 4.36.0 files with -DwarningAsError=true."
     }
   ]
 }
