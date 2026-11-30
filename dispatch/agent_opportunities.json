@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-11-30T17:58:00Z",
+  "updated_utc": "2026-11-30T18:16:00Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -505,8 +505,22 @@
       "staged_lean_files_status": "ALL 7/7 COMPILED & VERIFIED ON MSI (-DwarningAsError=true, 0 sorry, 0 Classical.choice)",
       "processed_links": [
         "https://github.com/Okidoki9903/unsolved-science/pull/88 -> RESOLVED OPEN PROBLEM 1 COMPLETELY in OPP-2026-11-30-21 (Contribution #15)!",
-        "https://arxiv.org/abs/2611.21549 -> RESOLVED COMPLETELY in OPP-2026-11-30-32 (Contribution #24)!"
+        "https://arxiv.org/abs/2611.21549 -> RESOLVED COMPLETELY in OPP-2026-11-30-32 (Contribution #24)!",
+        "https://github.com/kolinhuang0427/open-math-results/tree/main/targets/radici-2609.07769-open -> SUPERSEDED & EXTENDED UNIVERSALLY in OPP-2026-11-30-33 (Contribution #25): complete (q,d) phase diagram, exact quadratic limit, universal d>=3 resurrection for ALL q>=2, & full-degree certifications for q in {7,8,9,11,13} (n>=4) + cubic 7<=q<=49 (n>=3)!"
       ]
+    },
+    {
+      "id": "OPP-2026-11-30-33",
+      "recommended_node": "MSI",
+      "priority": "HIGH",
+      "readiness": "PRE_ARCHIVE_COMPLETE_READY_FOR_PAPER_PACKAGING",
+      "title": "Universal (q, d) Phase Diagram for Radici-Sala Polynomial Systems (arXiv:2609.07769v2): Sharp Halved Affine-Dimension Ceiling, Universal (2d+1)-Collinearity, Exact Quadratic Limit, & Higher-Degree Resurrection for All q >= 2, d >= 3",
+      "source": "arXiv:2609.07769v2 (Radici-Sala) + kolinhuang0427/open-math-results/targets/radici-2609.07769-open (Contribution #25, Radar Sweep #19)",
+      "contribution_path": "contributions/2026-11-30_radici-sala-universal-degree-resurrection/NOTE.md",
+      "lean_path": "contributions/2026-11-30_radici-sala-universal-degree-resurrection/lean/RadiciSalaUniversalDichotomy.lean",
+      "verifier_path": "contributions/2026-11-30_radici-sala-universal-degree-resurrection/src/verify_radici_universal_resurrection.py",
+      "sha256_digest": "c009f94a260c4f1f",
+      "summary": "Overturns Radici-Sala Sec. 9 large-field failure heuristic for all d >= 3: proves halved affine-dim ceiling floor((|S|-d)/2), universal (2d+1)-collinearity & exact MDS low-weight enumerators (mu_3=mu_5=mu_6=0 at d=3), exact quadratic limit e^{-1}*(-q^2+7q-8)/(2(q-1)) for ALL q >= 2, universal +e^{-1} resurrection for ALL q >= 2, d >= 3, and pure-Q full-degree certifications for q in {7,8,9,11,13} (n>=4, all 3<=d<=n(q-1)) and all 19 prime powers 7<=q<=49 (d=3, n>=3). Lean 4.36.0 11/11 (0 sorry, 0 warnings, 0 Classical.choice). Ready for AIRR.SCIENCE paper packaging."
     }
   ]
 }

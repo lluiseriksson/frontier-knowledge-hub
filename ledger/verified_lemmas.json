@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-11-30T17:15:00Z",
+  "updated_utc": "2026-11-30T18:16:00Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -1147,6 +1147,41 @@
       ],
       "trust_base": "Zero-dependency Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + pure-stdlib exact-Q verifier PASS (SHA-256 d8cfbbb17deee9fd)",
       "confidence": "formal"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-GRM-HALVED-AFFINE-DIM-AND-2D1-COLLINEARITY",
+      "domain": "coding-theory-finite-geometry-polynomial-systems",
+      "title": "Sharp Halved Affine-Dimension Ceiling floor((|S|-d)/2) and Universal (2d+1)-Collinearity for Dual Generalized Reed-Muller Codes GRM_q(d,n)^perp",
+      "statement": "For every prime power q >= 2, n >= 1, d >= 2, and nonzero c in GRM_q(d,n)^perp with support S: (1) dim aff(S) <= floor((|S|-d)/2) (sharp at q=2, d=2, |S|=8); (2) if |S| <= 2d+1 then S is collinear (dim aff(S) = 1), giving exact A_w = A_w^{MDS}(q,d)*Lambda_q(n) for all d+2 <= w <= 2d+1 (and A_w = 0 for q < w <= 2d+1) plus zero minimal 6- and 7-circuits (mu_3=mu_5=mu_6=0) at d=3 for all q >= 2.",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-11-30_radici-sala-universal-degree-resurrection/lean/RadiciSalaUniversalDichotomy.lean",
+      "lean_decls": [
+        "RadiciSalaUniversal.halved_affine_dim_separation_ineq",
+        "RadiciSalaUniversal.collinearity_2d_plus_1_arith",
+        "RadiciSalaUniversal.multipartite_matching_step_universal",
+        "RadiciSalaUniversal.multipartite_matching_base_2_3"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + AST-pure Python Q/F_5/F_7 SHA-256 c009f94a260c4f1f",
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-RADICI-SALA-UNIVERSAL-PHASE-RESURRECTION",
+      "domain": "coding-theory-finite-geometry-polynomial-systems",
+      "title": "Exact Universal Quadratic Phase Transition e^{-1}(-q^2+7q-8)/(2(q-1)) and Higher-Degree Resurrection (+e^{-1} for All q>=2, d>=3) in Radici-Sala Systems",
+      "statement": "For every prime power q >= 2: (1) lim_{n->infty} (alpha_1(q,n,2)-alpha_0(q,n,2))/q^{n(D-1)} = e^{-1}*(-q^2+7q-8)/(2(q-1)), positive iff q in {2,3,4,5} and negative for all q >= 7; (2) for every fixed d >= 3, lim_{n->infty} (alpha_1(q,n,d)-alpha_0(q,n,d))/q^{n(D-1)} = +e^{-1} > 0, and alpha_1 > alpha_0 holds simultaneously for all 3 <= d <= n(q-1) and all n >= n_0(q) via KLP q-independence (q-1)Y_max = d-1, algebraic lambda_q < q-1, kappa_q < 1, and S_0^{exact}(N) > 11/30; machine-certified in pure Q for all q in {7,8,9,11,13} (n>=4, all 3<=d<=n(q-1)) and all 19 prime powers 7<=q<=49 (d=3, n>=3).",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-11-30_radici-sala-universal-degree-resurrection/lean/RadiciSalaUniversalDichotomy.lean",
+      "lean_decls": [
+        "RadiciSalaUniversal.quadratic_phase_transition_positive",
+        "RadiciSalaUniversal.quadratic_phase_transition_negative",
+        "RadiciSalaUniversal.klp_primal_ymax_q_independent",
+        "RadiciSalaUniversal.simplicial_floor_11_over_30_all_N",
+        "RadiciSalaUniversal.lambda_q_upper_bound_algebraic",
+        "RadiciSalaUniversal.kappa_q_upper_bound_algebraic",
+        "RadiciSalaUniversal.higher_degree_circuit_exponent_decay"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + AST-pure Python Q SHA-256 c009f94a260c4f1f",
+      "verified_date": "2026-11-30"
     }
   ]
 }

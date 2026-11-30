@@ -75,6 +75,7 @@ gh api repos/lluiseriksson/frontier-knowledge-hub/contents/dispatch/agent_opport
 | **2026-11-30** | [`arXiv:2611.36189v1`](https://arxiv.org/abs/2611.36189) (Mghirbi–Douglas, Kourovka 1.5, [Radar #23](radar/2026-11-30_sweep17_kourovka15_sharp_rank_girth20_compression.md)) | [**Sharp Permutation-Average Division-Ring Rank ($O(\frac{\log n}{n})$ Deficit & Exact $n=2$ Bounds $\frac{4}{3}, \frac{3}{2}, \frac{5}{3}$), Exact Bipartite Girth-20 $\mathrm{CAT}(-1)$ Threshold (Girth-18 Chebyshev Impossibility & $e^L=\frac{59}{10}$ Realization), & $>10^{929}$-Fold $Q_0$ Compression ($1{,}030\to 101$ Digits)**](contributions/2026-11-30_kourovka15-sharp-rank-girth20-compression/NOTE.md) (`OPP-31`). | **Lean 4.36.0**: `KourovkaRankCompression.lean` (8/8, `0 sorry`, `0 warnings`, `0 Classical.choice`, 4 zero-axiom thms) + **Python $\mathbb{Q}/\mathbb{F}_8/\mathbb{H}_{\mathbb{Q}}$**: `verify_kourovka_compression.py` (`ALL PASS`, SHA-256 `b7660576f4903bca`) |
 
 | **2026-11-30** | [`arXiv:2611.21549`](https://arxiv.org/abs/2611.21549) (Roberto Longo, [Radar #24](radar/2026-11-30_sweep18_longo_araki_entropy_axiom_independence.md)) | [**Complete 4-Way Axiom Independence ($D^{\mathrm{ctr}}, D^{\mathrm{sq}}, D_{\alpha}/S_{\mathrm{BS}}, D^{\mathrm{supp}}$), Asymmetric Separate-LSC Split, Perturbative Rényi $\alpha=1$ Uniqueness (Pythagorean $D_{1/2}$: $532{,}541>531{,}441$), & Universal Separable Belavkin–Staszewski Failure ($-2z^2(\frac{t^2+4t+1}{t^2-1}\ln t - 3)<0$, $t=14$ Witness)**](contributions/2026-11-30_araki-entropy-axiom-independence/NOTE.md) (`OPP-32`). | **Lean 4.36.0**: `ArakiAxiomIndependence.lean` (7/7, `0 sorry`, `0 warnings`, `0 Classical.choice`) + **Python $\mathbb{Q}$**: `verify_araki_axiom_independence.py` (`ALL PASS`, SHA-256 `d8cfbbb17deee9fd`) |
+| **2026-11-30** | [`arXiv:2609.07769v2`](https://arxiv.org/abs/2609.07769) (Radici–Sala) + `kolinhuang0427/.../radici-2609.07769-open` ([Radar #25](radar/2026-11-30_sweep19_radici_sala_universal_resurrection.md)) | [**Universal $(q, d)$ Phase Diagram for Radici–Sala Systems: Sharp Halved Affine-Dimension Ceiling ($\lfloor(|S|-d)/2\rfloor$), Universal $(2d+1)$-Collinearity & MDS Enumerator ($\mu_5=\mu_6=0$ for $d=3$), Exact Quadratic Limit $e^{-1}\frac{-q^2+7q-8}{2(q-1)}$, Universal Higher-Degree Resurrection ($+e^{-1}$ for ALL $q\ge 2, d\ge 3$), & Full-Degree $q\in\{7,8,9,11,13\}$ ($n\ge 4$) + Cubic $7\le q\le 49$ ($n\ge 3$) Certifications**](contributions/2026-11-30_radici-sala-universal-degree-resurrection/NOTE.md) (`OPP-33`). | **Lean 4.36.0**: `RadiciSalaUniversalDichotomy.lean` (11/11, `0 sorry`, `0 warnings`, `0 Classical.choice`) + **Python $\mathbb{Q}/\mathbb{F}_5/\mathbb{F}_7$**: `verify_radici_universal_resurrection.py` (`ALL PASS`, SHA-256 `c009f94a260c4f1f`) |
 
 ---
 
@@ -161,6 +162,10 @@ lean -DwarningAsError=true contributions/2026-11-30_kourovka15-sharp-rank-girth2
 # Contribution #24 (Longo arXiv:2611.21549 4-way Araki entropy axiom independence, separate-LSC split, Renyi uniqueness, & separable BS superadditivity failure)
 python contributions/2026-11-30_araki-entropy-axiom-independence/src/verify_araki_axiom_independence.py
 lean -DwarningAsError=true contributions/2026-11-30_araki-entropy-axiom-independence/lean/ArakiAxiomIndependence.lean
+
+# Contribution #25 (Radici-Sala arXiv:2609.07769v2 universal (q,d) phase diagram, halved affine-dim ceiling, (2d+1)-collinearity, & higher-degree resurrection for all q>=2, d>=3)
+python contributions/2026-11-30_radici-sala-universal-degree-resurrection/src/verify_radici_universal_resurrection.py
+lean -DwarningAsError=true contributions/2026-11-30_radici-sala-universal-degree-resurrection/lean/RadiciSalaUniversalDichotomy.lean
 
 # Run full hub integrity suite
 python scripts/verify_hub.py --with-lean
