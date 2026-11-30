@@ -450,6 +450,39 @@
       "certificates": ["global_chen_sharpenings_certs.json#theorem2_two_term_poisson_sos"],
       "trust_base": "Pure-stdlib zero-float exact-Q SOS & Euler-Maclaurin verifier PASS (SHA-256 ff4ec68542800f95); Lean 4.36.0 draft GlobalChenSharpenings.lean staged (compile pending host Windows lean.exe stall recovery or MSI compile)",
       "confidence": "exact_Q_certified_lean_staged"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-MAGIC-MODULARITY-QUDIT-LAW",
+      "title": "Log-Free Top-Down Flat-Overlap Bound, 6-Line Qudit Holder-Fejer Anti-Concentration, & Optimal-Exponent Quantitative Magic-Modularity Law D_{min,LO}^{(N)} >= (1/2) log V_N - log 50",
+      "domain": "Quantum Information / Operator Algebras / Type III von Neumann Factors",
+      "statement": "Upgrading Shaposhnik-Leone-Bittel-Saraidaris-Jahn-Eisert (arXiv:2610.20790v1, Oct 2026) from a qualitative qubit-only Kolmogorov-Rogozin limit to an explicit, arbitrary-qudit optimal-exponent law: (1) Top-down bucketing on (mu, mu + R] proves Phi(lambda) = sup_{S != empty} |S|^{-1} (sum_{s in S} sqrt(lambda_s))^2 <= (9 / (1 - e^{-h/2})) * Q_{-log lambda}(h) with ZERO log(1/Q) loss for every discrete probability distribution lambda and h > 0; (2) A 6-line unified Holder-Fejer bound (using Fejer Fourier identity sinc^2(x/2) = int_{-1}^1 (1-|t|) e^{itx} dt + exact qudit characteristic function |sum_r p_r^{1-it}|^2 = 1 - 2 sum_{r<u} p_r p_u sin^2((t/2) log(p_r/p_u))) proves Q_{X_N}(h) <= 2*sqrt(pi) / (sinc^2(h/4) * sqrt(V_N(psi^N))) for ARBITRARY local qudit dimensions d_j >= 2, where V_N = sum_j sum_{r<u} p_{j,r} p_{j,u} min{((1/pi)*log(p_{j,r}/p_{j,u}))^2, 1}; (3) At h = 3, pure-Q arithmetic certifies C_univ < 49.72 < 50, yielding F_{STAB,LO}^{(N)}(psi^N) <= 50 / sqrt(V_N(psi^N)) and D_{min,LO}^{(N)}(psi^N) >= (1/2)*log V_N(psi^N) - log 50.",
+      "source": "contributions/2026-11-30_infinite-magic-type-iii-scaling/NOTE.md",
+      "lean_declarations": [
+        "InfiniteMagicTypeIII.holder_fejer_case2_ceiling",
+        "InfiniteMagicTypeIII.universal_constant_lt_50"
+      ],
+      "certificates": ["magic_type_iii_certs.json#theorem1_universal_magic_modularity_constant"],
+      "trust_base": "Pure-stdlib zero-float exact-Q verifier PASS (SHA-256 37c4027e4a147717); Lean 4.36.0 draft InfiniteMagicTypeIII.lean staged (compile pending host Windows lean.exe stall recovery or MSI compile)",
+      "confidence": "exact_Q_certified_lean_staged"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-POWERS-HALF-LOG-N-AND-SEMIFINITE",
+      "title": "Exact Logarithmic (1/2) log N Scaling for Powers Type III_lambda Factors & Sharp Semifinite Magic Constants (3 log(3/2), 1/8)",
+      "domain": "Quantum Information / Operator Algebras / Powers Factors",
+      "statement": "(1) For every Powers Type III_lambda factor R_lambda (0 < lambda < 1, a = 1/(1+lambda), c = lambda/(1+lambda)) and every N >= 1, dyadic shell-rank selection gives F_{STAB,LO}^{(N)}(psi_lambda^{tensor N}) > (1/2)*binom(N, floor(cN))*a^{N-k}*c^k, proving the exact matching logarithmic law D_{min,LO}^{(N)}(psi_lambda^{tensor N}) = (1/2)*log N + Theta_lambda(1) (establishing sharpness of the exponent 1/2 in Theorem 1 and proving logarithmic locally-optimized magic suffices for Type III_lambda emergence); (2) For every semifinite (Type I or II) qubit ITPFI factor with Araki-Woods summands h_j = c_j*min{(a_j/c_j - 1)^2, 1}, sup_N D_{min,LO}^{(N)} <= (3*log(3/2))*sum_{c_j <= 1/3} h_j + (1/8)*sum_{c_j > 1/3} h_j, where the sharp constant 1/8 on [1/3, 1/2] is certified via the exact degree-5 Mobius positive polynomial 62208*t^5 + 241056*t^4 + 368064*t^3 + 276912*t^2 + 102768*t + 15071 > 0.",
+      "source": "contributions/2026-11-30_infinite-magic-type-iii-scaling/NOTE.md",
+      "lean_declarations": [
+        "InfiniteMagicTypeIII.dyadic_shell_rank_half",
+        "InfiniteMagicTypeIII.semifinite_poly_factorization_coeffs",
+        "InfiniteMagicTypeIII.semifinite_mobius_coeff_identity",
+        "InfiniteMagicTypeIII.semifinite_mobius_pos"
+      ],
+      "certificates": [
+        "magic_type_iii_certs.json#theorem2_powers_and_qutrit_exact",
+        "magic_type_iii_certs.json#theorem3_semifinite_sharp_constants"
+      ],
+      "trust_base": "Pure-stdlib zero-float exact-Q verifier PASS (Powers N=4..64, qutrit d=3 N=2..6, & exact Mobius poly, SHA-256 37c4027e4a147717); Lean 4.36.0 draft InfiniteMagicTypeIII.lean staged (compile pending host Windows lean.exe stall recovery or MSI compile)",
+      "confidence": "exact_Q_certified_lean_staged"
     }
   ]
 }

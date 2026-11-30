@@ -1,0 +1,228 @@
+{
+  "contribution": "2026-11-30_infinite-magic-type-iii-scaling",
+  "target_paper": "Shaposhnik-Leone-Bittel-Saraidaris-Jahn-Eisert, arXiv:2610.20790v1 (Oct 2026)",
+  "arithmetic": "pure-stdlib exact Fraction / integer interval arithmetic (ZERO floats)",
+  "checks": {
+    "theorem1_universal_magic_modularity_constant": {
+      "h": 3,
+      "sinc_3_4_lo": "0.908851",
+      "one_minus_exp_neg_3_2_lo": "0.776870",
+      "C_HF_hi": "4.291711",
+      "C_univ_hi": "49.719275",
+      "certified_C_univ_lt_50": true,
+      "status": "PASS"
+    },
+    "theorem2_powers_and_qutrit_exact": {
+      "powers_qubit_checks": [
+        {
+          "a": "9/10",
+          "c": "1/10",
+          "N": 4,
+          "F_exact_mid": "0.656100",
+          "thm2_shell_lb_on_F": "0.328050",
+          "thm1_ub_on_F": "119.150315",
+          "both_bounds_certified": true
+        },
+        {
+          "a": "9/10",
+          "c": "1/10",
+          "N": 8,
+          "F_exact_mid": "0.597871",
+          "thm2_shell_lb_on_F": "0.215234",
+          "thm1_ub_on_F": "84.251996",
+          "both_bounds_certified": true
+        },
+        {
+          "a": "9/10",
+          "c": "1/10",
+          "N": 16,
+          "F_exact_mid": "0.504433",
+          "thm2_shell_lb_on_F": "0.164713",
+          "thm1_ub_on_F": "59.575157",
+          "both_bounds_certified": true
+        },
+        {
+          "a": "9/10",
+          "c": "1/10",
+          "N": 32,
+          "F_exact_mid": "0.361385",
+          "thm2_shell_lb_on_F": "0.116811",
+          "thm1_ub_on_F": "42.125998",
+          "both_bounds_certified": true
+        },
+        {
+          "a": "9/10",
+          "c": "1/10",
+          "N": 64,
+          "F_exact_mid": "0.270962",
+          "thm2_shell_lb_on_F": "0.083166",
+          "thm1_ub_on_F": "29.787579",
+          "both_bounds_certified": true
+        },
+        {
+          "a": "3/4",
+          "c": "1/4",
+          "N": 4,
+          "F_exact_mid": "0.757792",
+          "thm2_shell_lb_on_F": "0.210938",
+          "thm1_ub_on_F": "165.099519",
+          "both_bounds_certified": true
+        },
+        {
+          "a": "3/4",
+          "c": "1/4",
+          "N": 8,
+          "F_exact_mid": "0.686117",
+          "thm2_shell_lb_on_F": "0.155731",
+          "thm1_ub_on_F": "116.742990",
+          "both_bounds_certified": true
+        },
+        {
+          "a": "3/4",
+          "c": "1/4",
+          "N": 16,
+          "F_exact_mid": "0.580544",
+          "thm2_shell_lb_on_F": "0.112600",
+          "thm1_ub_on_F": "82.549760",
+          "both_bounds_certified": true
+        },
+        {
+          "a": "3/4",
+          "c": "1/4",
+          "N": 32,
+          "F_exact_mid": "0.457809",
+          "thm2_shell_lb_on_F": "0.080520",
+          "thm1_ub_on_F": "58.371495",
+          "both_bounds_certified": true
+        },
+        {
+          "a": "3/4",
+          "c": "1/4",
+          "N": 64,
+          "F_exact_mid": "0.365229",
+          "thm2_shell_lb_on_F": "0.057258",
+          "thm1_ub_on_F": "41.274880",
+          "both_bounds_certified": true
+        },
+        {
+          "a": "3/5",
+          "c": "2/5",
+          "N": 4,
+          "F_exact_mid": "0.960200",
+          "thm2_shell_lb_on_F": "0.172800",
+          "thm1_ub_on_F": "395.395560",
+          "both_bounds_certified": true
+        },
+        {
+          "a": "3/5",
+          "c": "2/5",
+          "N": 8,
+          "F_exact_mid": "0.921984",
+          "thm2_shell_lb_on_F": "0.139346",
+          "thm1_ub_on_F": "279.586882",
+          "both_bounds_certified": true
+        },
+        {
+          "a": "3/5",
+          "c": "2/5",
+          "N": 16,
+          "F_exact_mid": "0.850055",
+          "thm2_shell_lb_on_F": "0.099167",
+          "thm1_ub_on_F": "197.697780",
+          "both_bounds_certified": true
+        },
+        {
+          "a": "3/5",
+          "c": "2/5",
+          "N": 32,
+          "F_exact_mid": "0.739109",
+          "thm2_shell_lb_on_F": "0.069251",
+          "thm1_ub_on_F": "139.793441",
+          "both_bounds_certified": true
+        },
+        {
+          "a": "3/5",
+          "c": "2/5",
+          "N": 64,
+          "F_exact_mid": "0.652049",
+          "thm2_shell_lb_on_F": "0.050298",
+          "thm1_ub_on_F": "98.848890",
+          "both_bounds_certified": true
+        }
+      ],
+      "qutrit_d3_checks": [
+        {
+          "d": 3,
+          "p": [
+            "1/2",
+            "1/3",
+            "1/6"
+          ],
+          "N": 2,
+          "Phi_hi": "0.912185",
+          "thm1_ub": "282.423682",
+          "certified": true
+        },
+        {
+          "d": 3,
+          "p": [
+            "1/2",
+            "1/3",
+            "1/6"
+          ],
+          "N": 4,
+          "Phi_hi": "0.852039",
+          "thm1_ub": "199.703701",
+          "certified": true
+        },
+        {
+          "d": 3,
+          "p": [
+            "1/2",
+            "1/3",
+            "1/6"
+          ],
+          "N": 6,
+          "Phi_hi": "0.804271",
+          "thm1_ub": "163.057389",
+          "certified": true
+        }
+      ],
+      "status": "PASS"
+    },
+    "theorem3_semifinite_sharp_constants": {
+      "c_le_1_3_sharp_constant": "3*log(3/2) in (1.21639, 1.21640)",
+      "c_ge_1_3_sharp_constant": "1/8 = 0.125 (exact contact at x = 0)",
+      "exact_poly_Q_coeffs": [
+        0,
+        0,
+        0,
+        256,
+        -864,
+        960,
+        -336,
+        -16,
+        -1
+      ],
+      "exact_poly_R_coeffs": [
+        256,
+        -864,
+        960,
+        -336,
+        -16,
+        -1
+      ],
+      "mobius_t_ge_0_all_positive_coeffs": [
+        15071,
+        102768,
+        276912,
+        368064,
+        241056,
+        62208
+      ],
+      "status": "PASS"
+    }
+  },
+  "overall": "ALL PASS",
+  "sha256": "37c4027e4a1477176d2d00c7924ff4cf76d6df4be7f0fcb1aac4ce8687dcbce4"
+}

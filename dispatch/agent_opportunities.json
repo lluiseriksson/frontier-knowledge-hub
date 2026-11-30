@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-11-30T04:50:00Z",
+  "updated_utc": "2026-11-30T05:05:00Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -13,7 +13,8 @@
     "radar/2026-11-30_jukna_monotone_counting_circuits.md",
     "radar/2026-11-30_sweep9_halved_cube_crc_and_10_new_repos.md",
     "radar/2026-11-30_axiommath_erh_totally_real.md",
-    "radar/2026-11-30_global_1plus2_goldbach_li_shen.md"
+    "radar/2026-11-30_global_1plus2_goldbach_li_shen.md",
+    "radar/2026-11-30_6paper_aqft_magic_nis_ds_cluster.md"
   ],
   "repo_index": "index/lluis_repos_map.json",
   "repo_index_count": 239,
@@ -28,6 +29,22 @@
     "lenovo-ym": "Exclusive: THE-ERIKSSON-PROGRAMME (4D Yang-Mills / hRpoly) + Opus 5.5 cross-provider calibrations — DO NOT INTERRUPT"
   },
   "opportunities": [
+    {
+      "id": "OPP-2026-11-30-17",
+      "recommended_node": "MSI",
+      "alternate_node": "pc-principal",
+      "priority": "HIGHEST",
+      "readiness": "COMPLETE_MONOGRAPH_EXACT_Q_VERIFIED_LEAN_STAGED",
+      "title": "Optimal-Exponent Quantitative Magic-Modularity Law ((1/2) log V_N - log 50), Arbitrary-Qudit Holder-Fejer Anti-Concentration, Exact Powers (1/2) log N Scaling, & Sharp Semifinite Constants (arXiv:2610.20790v1)",
+      "summary": "Upgrades Shaposhnik-Leone-Bittel-Saraidaris-Jahn-Eisert (arXiv:2610.20790v1, Oct 2026) from a qualitative qubit-only Kolmogorov-Rogozin limit to a complete two-sided quantitative law for arbitrary local qudit dimensions d_j >= 2: (1) Log-free top-down bucketing proves Phi(lambda) <= (9/(1 - e^{-h/2}))*Q_{-log lambda}(h) (zero log(1/Q) loss); (2) 6-line unified qudit Holder-Fejer anti-concentration (replacing Kolmogorov-Rogozin completely, zero unknown constants!) yields F_{STAB,LO}^{(N)}(psi^N) <= 50/sqrt(V_N(psi^N)) and D_{min,LO}^{(N)}(psi^N) >= (1/2)*log V_N(psi^N) - log 50 for arbitrary qudit ITPFI states; (3) Exact matching dyadic shell bound proves D_{min,LO}^{(N)}(psi_lambda^{tensor N}) = (1/2)*log N + Theta_lambda(1) for every Powers Type III_lambda factor (exact logarithmic magic suffices and exponent 1/2 is sharp!); (4) Exact sharp semifinite constants (3*log(3/2) on c<=1/3, 1/8 on c>=1/3 certified by positive degree-5 Mobius polynomial). Pure-Q verifier PASS (SHA-256 37c4027e4a147717); zero-dep Lean 4.36.0 draft InfiniteMagicTypeIII.lean staged. Also indexes 5 companion Oct-2026 AQFT/QG/NIS papers (2610.23111v1, 2610.24073v1, 2610.23743v1, 2610.23529v1, 2610.22042v2) in Radar #13.",
+      "assets_path": "contributions/2026-11-30_infinite-magic-type-iii-scaling/",
+      "linked_lluis_repos": [
+        "lluiseriksson/quantum-information-channels-geometry",
+        "lluiseriksson/stochastic-martingale-markov-geometry",
+        "lluiseriksson/harmonic-uncertainty-legendre-toeplitz"
+      ],
+      "overlap_check": "ZERO overlap with PC-man PPT/Q_8, MSI Slepian/Conway-99/F22-F25, or lenovo-ym Yang-Mills."
+    },
     {
       "id": "OPP-2026-11-30-16",
       "recommended_node": "MSI",
