@@ -1447,6 +1447,41 @@
       ],
       "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + zero-float exact integer DP & Z[i] verifier SHA-256 775f1670bf817091",
       "verified_date": "2026-11-30"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-K4-CIRCUIT-TENFOLD-AND-KM-BARRIER",
+      "domain": "algebraic-complexity-tensor-rank-arithmetic-circuits",
+      "title": "6-Interval Pure-Integer Circuit Upper Bound tau_F(K_4) <= 4 - 97/50000 (10.122x Saving Over arXiv:2611.37796v1) & All-m Complete-Graph Lower Bound tau_F(K_m) >= 9(m-1)/8 with Exact 3-Terminal Baur-Strassen Barrier",
+      "statement": "Over every fixed field F: (1) Optimizing Fischer's q-ary swap recursion at (q=256, gamma=2/25, n=2^(100d)) using exact reindexing conservation q + q(q-1) = q^2, piecewise convexity of U(x(p),x(p),y(p)) on [0,1/9] and [1/9,1], and a 6-interval pure-integer binomial-anchor certificate proves tau_F(K_4) <= 4 - 97/50000 = 3.99806, improving the exponent saving of arXiv:2611.37796v1 Prop. 7.3 (4 - 23/120000) by 1164/115 = 10.122x and capturing 99.36% of the exact Fischer saddlepoint optimum (3.99804744...); (2) For EVERY m >= 3, routing m-3 vertices as 3-way q-ary coordinate matchings proves tau_F(K_m) >= 9(m-1)/8 (strictly beating input size m-1 by factor 9/8), and the exact ring factorization 9(a+b)abc - 2(ab+ac+bc)^2 = (2ab-(a+b)c)(2(a+b)c-ab) >= 0 proves 9(m-1)/8 is the sharp ceiling of all 3-terminal Baur-Strassen reductions.",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-11-30_graph-tensor-circuit-and-near-bipartite-ratio-sharpenings/lean/GraphTensorSharpenings.lean",
+      "lean_decls": [
+        "GraphTensorSharpenings.fischer_reindexing_conservation",
+        "GraphTensorSharpenings.three_terminal_baur_strassen_factorization",
+        "GraphTensorSharpenings.three_terminal_baur_strassen_barrier",
+        "GraphTensorSharpenings.uniform_clique_three_block_identity",
+        "GraphTensorSharpenings.uniform_clique_balanced_partition",
+        "GraphTensorSharpenings.sharpening_comparison_bounds"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + AST-pure exact-Z/Q verifier SHA-256 6825d45a5e707146",
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-CALIBRATED-ISOSCELES-NEAR-BIPARTITE-RATIOS",
+      "domain": "algebraic-complexity-tensor-rank-metric-geometry",
+      "title": "Calibrated Isosceles Three-Point SOS Family & Pure-Q Bernstein Sharpening of Near-Bipartite Three-Block Ratios (19/18 -> 45/43 for K_4-Free Two-Deletion & 23/22 for One-Deletion Graphs)",
+      "statement": "For every alpha in [0,1], the isosceles 3-point distance table q_alpha = (1-alpha^2, (1+alpha)/2, (1+alpha)/2) satisfies Zhou's quadratic mass inequality identically via the exact ring SOS identity (x+y+z)^2 - 4*M_{q_alpha}(x,y,z) = (1-alpha^2)(x-y)^2 + (z - alpha(x+y))^2 >= 0 and realizes U(1, 2*alpha, 2*alpha) = (1+alpha)^2 over every field F. Combining q_alpha on a proper 3-coloring with |C_3| <= r, the edge-capped diameter odd-cycle envelope min(f_k(u), (1-u^2)(1+1/(2k))), and the polynomial convexity split x_*(u) = u^2/2 + u^4 + 2*u^6 certifies via pure-Q Bernstein polynomials (10 polynomials x 16 subintervals) that over every field F and all w >= 0: (1) Gamma_F <= B_PZ <= (45/43)*L_3 on all K_4-free two-deletion graphs (alpha=9/20, 1.194x excess reduction over 19/18); (2) Gamma_F <= B_PZ <= (23/22)*L_3 on all one-deletion graphs (alpha=91/200, 1.222x excess reduction over 19/18).",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-11-30_graph-tensor-circuit-and-near-bipartite-ratio-sharpenings/lean/GraphTensorSharpenings.lean",
+      "lean_decls": [
+        "GraphTensorSharpenings.isosceles_zhou_sos_identity",
+        "GraphTensorSharpenings.isosceles_zhou_mass_nonneg",
+        "GraphTensorSharpenings.isosceles_rectangular_match",
+        "GraphTensorSharpenings.diameter_odd_cycle_envelope_identity",
+        "GraphTensorSharpenings.sharpening_comparison_bounds"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + AST-pure exact-Q Bernstein verifier SHA-256 6825d45a5e707146",
+      "verified_date": "2026-11-30"
     }
   ]
 }
