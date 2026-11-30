@@ -1549,6 +1549,40 @@
       ],
       "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + AST-pure exact-Z verifier SHA-256 b3422ead1bb86980",
       "verified_date": "2026-11-30"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-AT-OHBA-EXTREMAL-EXACT",
+      "domain": "algebraic-graph-theory-alon-tarsi-colouring",
+      "title": "Complete Affirmative Resolution of Sikora's Open Question 3 (arXiv:2611.37757v1): Exact Extremal Function F(n) = f(K_{ceil(n/2), floor(n/2)}) = floor((n-2)^2/8) & Complete Extremal Graph Classification for All n >= 2",
+      "statement": "For every n-vertex graph G (n >= 2) with chi = chi(G) >= 2 and proper chi-colouring class sizes m_1,...,m_chi, applying Lemma lem:halfdeg directly to M^+(m_1,...,m_chi) with the exact cancellation ceil(((m_i-1)(m_j-1)+1)/2) - 1 = floor((m_i-1)(m_j-1)/2) yields f(G) <= floor((n - chi)^2 / 8) <= floor((n - 2)^2 / 8) = f(K_{ceil(n/2), floor(n/2)}), completely settling Sikora's Open Question 3 (F(n) = f(K_{ceil(n/2), floor(n/2)}) for ALL n >= 2). Moreover, for all n >= 5: (1) every graph with chi >= 3 satisfies f(G) < F(n) strictly; (2) every disconnected bipartite graph satisfies f(G) < F(n) strictly; (3) the extremal graphs are uniquely K_{ceil(n/2), floor(n/2)} when n != 0 (mod 4), and precisely {K_{n/2,n/2}, K_{n/2,n/2}-e, K_{n/2+1,n/2-1}} when n == 0 (mod 4). For uniquely chi-colourable G, the same cancellation improves Theorem thm:edges by >= (n - 1)/2.",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-11-30_alon-tarsi-ohba-extremal-and-tripartite/lean/AlonTarsiOhbaExtremal.lean",
+      "lean_decls": [
+        "AlonTarsiOhbaExtremal.complete_multipartite_extremal_bound",
+        "AlonTarsiOhbaExtremal.strict_nonbipartite_gap",
+        "AlonTarsiOhbaExtremal.disconnected_bipartite_suboptimal",
+        "AlonTarsiOhbaExtremal.bipartite_extremal_classification"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + AST-pure exact-Z verifier SHA-256 8e5a37d7e5aab059",
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-AT-OHBA-TRIPARTITE-FINITENESS-M234",
+      "domain": "algebraic-graph-theory-alon-tarsi-colouring",
+      "title": "Universal Tripartite Hyperbola Reduction, Mod-3 Boundary Ray Obstruction, Nonzero Leading-Coefficient Fixed-m1 Finiteness, & Complete Closure of Sikora Open Question 1 for ALL K_{2,m2,m3}, K_{3,m2,m3}, K_{4,m2,m3}",
+      "statement": "Writing (a,b,c) = (m_1-1, m_2-1, m_3-1) with 1 <= a < b < c for K_{m_1,m_2,m_3}: (1) central-tightness is equivalent to the hyperbola (b - 2a)(c - 2a) <= 4a^2 + 3, leaving at most a infinite rays b in {a+1..2a} plus a finite hyperbola for every fixed m_1; (2) for every a != 0 (mod 3) and all m >= 1, K_{a+1, 2a+1, m} has e == 2 (mod 3), never central-tight; (3) along every central-tight ray c = 3t + r_3 (a < b <= 2a), the Wigner 3j central sum equals a positive prefactor times a degree-2p integer polynomial P_{a,b,r3}(t) (p = ab + 1) with universally nonzero leading coefficient [t^{2p}] P = 3^p (a+b)^p (a-b)^p != 0, proving at most finitely many exceptions for EVERY fixed m_1 >= 2; (4) complete unconditional closure (zero exceptions) for ALL K_{2,m2,m3}, K_{3,m2,m3}, K_{4,m2,m3} via 6 strictly single-signed Taylor-shifted polynomials (degrees 14, 26, 32, 38x3) + 42 exact finite hyperbola certificates.",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-11-30_alon-tarsi-ohba-extremal-and-tripartite/lean/AlonTarsiOhbaExtremal.lean",
+      "lean_decls": [
+        "AlonTarsiOhbaExtremal.tripartite_hyperbola_equivalence",
+        "AlonTarsiOhbaExtremal.mod3_ray_never_central_tight",
+        "AlonTarsiOhbaExtremal.altBinomSum_eq_pow",
+        "AlonTarsiOhbaExtremal.ray_leading_coeff_nonzero",
+        "AlonTarsiOhbaExtremal.k2_k3_complete_closure_certified",
+        "AlonTarsiOhbaExtremal.Q23_pos_all_nonneg"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + AST-pure exact-Z verifier SHA-256 8e5a37d7e5aab059",
+      "verified_date": "2026-11-30"
     }
   ]
 }

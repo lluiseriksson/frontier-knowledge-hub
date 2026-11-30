@@ -659,6 +659,19 @@
       "verifier_path": "contributions/2026-11-30_incomparable-uncomplemented-component-deficit/src/verify_incomparable_deficit.py",
       "sha256_digest": "b3422ead1bb86980",
       "summary": "Unconditionally advances Böttcher-Noohi-Skokan-Talbot (arXiv:2611.37859v1) across five results: (1) Exact Component-Deficit Hierarchy c(D cap ~I) <= F(n, Delta) = min(3*2^{n-3}, Delta*n - g_merge(Delta)) <= Delta*(n-1) + 1 (OEIS A003314; F(n,1)=n, F(n,2)=2n-2; exhaustively verified across all 28,660 Dedekind pairs for n=2,3,4); (2) Exact sharpness of k <= n in Proposition 1.3 (sum |A_i| <= 2^{n-1}-2 for all k >= n+1; <= 2^{n-1} - ceil((k-1)/(n-1))); (3) Doubled Non-Degenerate Deficit Law for k >= 4 (sum |A_i| <= 2^{n-1} - 2*ceil((k-2)/(n-2)); <= 2^{n-1}-4 for k >= n+1; <= 2^{n-1}-6 for k >= 2n-2); (4) Universal Singleton/Co-Singleton Exclusion (2 <= |A| <= n-2) & complete small-n classification (n<=3 impossible; n=4 exact max 6=2^3-2 proving Theorem 1.4 sharp; n=5 k=3 exact max 12=2^4-4 and k>=4 impossible); (5) Parametric all-n >= 5 non-degenerate construction of size 2^{n-1}-4 with constant |A_2|=4, formally verified for ALL n >= 5 in Lean 4.36.0 (12/12, 0 sorry, 0 warnings, 0 Classical.choice) + Python SHA-256 b3422ead1bb86980."
+    },
+    {
+      "id": "OPP-2026-11-30-43",
+      "recommended_node": "MSI",
+      "priority": "HIGHEST",
+      "readiness": "PRE_ARCHIVE_COMPLETE_READY_FOR_PAPER_PACKAGING",
+      "title": "Complete Resolution of Sikora's Open Question 3 (Exact F(n) = f(K_{ceil(n/2),floor(n/2)}) & Extremal Classification) and Fixed-m1 Finiteness + Complete m1 in {2,3,4} Closure of Open Question 1 on arXiv:2611.37757v1",
+      "source": "arXiv:2611.37757v1 (Witold Sikora, 27 Nov 2026 — An Alon-Tarsi analogue of Ohba's theorem, Open Questions 1 & 3) (Contribution #35, Radar Sweep #28)",
+      "contribution_path": "contributions/2026-11-30_alon-tarsi-ohba-extremal-and-tripartite/NOTE.md",
+      "lean_path": "contributions/2026-11-30_alon-tarsi-ohba-extremal-and-tripartite/lean/AlonTarsiOhbaExtremal.lean",
+      "verifier_path": "contributions/2026-11-30_alon-tarsi-ohba-extremal-and-tripartite/src/verify_at_ohba_extremal_tripartite.py",
+      "sha256_digest": "8e5a37d7e5aab059",
+      "summary": "Unconditionally resolves Sikora (arXiv:2611.37757v1) Open Question 3 for ALL n >= 2 and advances Open Question 1 across four results: (1) Direct Lemma lem:halfdeg on M^+(m_1..m_chi) with exact cancellation ceil((x+1)/2)-1=floor(x/2) proves f(G) <= floor((n-chi)^2/8) <= floor((n-2)^2/8) = f(K_{ceil(n/2),floor(n/2)}), completely settling Open Question 3 (F(n) = f(K_{ceil(n/2),floor(n/2)}) for all n >= 2), plus strict chi>=3 & disconnected separation and complete extremal graph classification (unique K_{ceil(n/2),floor(n/2)} for n != 0 mod 4; exact triple {K_{m,m}, K_{m,m}-e, K_{m+1,m-1}} for n=2m == 0 mod 4); (2) Sharpened uniquely-colourable edge bound improving Theorem thm:edges by >= (n-1)/2; (3) Central-tight hyperbola (b-2a)(c-2a)<=4a^2+3, universal mod-3 boundary ray K_{a+1,2a+1,m} (3 nmid a), and universal exact leading coefficient [t^{2p}]P = 3^p(a+b)^p(a-b)^p != 0 proving at most finitely many tripartite exceptions for EVERY fixed m1 >= 2; (4) Complete unconditional closure of Conjecture conj:M for ALL K_{2,m2,m3}, K_{3,m2,m3}, K_{4,m2,m3} via 6 strictly single-signed Taylor-shifted polynomials (deg 14, 26, 32, 38x3) + 42 hyperbola certificates. Lean 4.36.0 10/10 (0 sorry, 0 warnings, 0 Classical.choice) + Python SHA-256 8e5a37d7e5aab059."
     }
   ]
 }
