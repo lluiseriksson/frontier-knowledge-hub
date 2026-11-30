@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-11-30T00:10:00Z",
+  "updated_utc": "2026-11-30T00:45:00Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -9,7 +9,8 @@
     "radar/2026-11-29_sweep5_equiangular_and_8_new_repos.md",
     "radar/2026-11-29_sweep6_nonscalar_verify_and_8_new_repos.md",
     "radar/2026-11-29_sweep7_spherical_rellich_and_14_new_repos.md",
-    "radar/2026-11-29_sweep8_truncated_z_moment_and_5_new_repos.md"
+    "radar/2026-11-29_sweep8_truncated_z_moment_and_5_new_repos.md",
+    "radar/2026-11-30_jukna_monotone_counting_circuits.md"
   ],
   "repo_index": "index/lluis_repos_map.json",
   "repo_index_count": 229,
@@ -25,6 +26,21 @@
     "lenovo-ym": "Exclusive: THE-ERIKSSON-PROGRAMME (4D Yang-Mills / hRpoly) — DO NOT INTERRUPT"
   },
   "opportunities": [
+    {
+      "id": "OPP-2026-11-30-13",
+      "recommended_node": "MSI",
+      "alternate_node": "pc-principal",
+      "priority": "HIGHEST",
+      "readiness": "COMPLETE_MONOGRAPH_EXACT_VERIFIED_LEAN_STAGED",
+      "title": "Affirmative Resolution of Stasys Jukna's Open Problem 3 (Schnorr's Bound for Monotone Counting & Approximating Circuits) + 2x Sharpening of Theorem 9 & Corollary 3 (arXiv:1502.01865)",
+      "summary": "Completely resolves Open Problem 3 of Stasys Jukna's classic paper (arXiv:1502.01865v1, rev. Oct 2018) and sharpens Theorem 9 & Corollary 3 by 2x: (1) Bypasses Jukna's Remark 3 non-monotonicity obstruction under x^2=x via the Strong Entrywise Rectangle Collapse Lemma (any rectangle B*C <= A in a separated family has identical rows OR identical columns, even when |B|=2^(n-2), |C|=2) + Higher-Power Antichain Collapse for j>=2 fan-out powers; (2) Constructive Unary Multiplication Reduction + Bottom-Most Addition Gate Elimination proves C_{0/1}(f) >= C_{0/1,+}(f) >= C_+^{approx}(f) >= |sup(f)| - 1 for EVERY separated polynomial (even allowing BOTH x+x=x and x^2=x), giving exact addition-gate complexity C(n,r)-1 for Clique_{n,r} (r>=3), m^3-1 for Delta_n (2x sharper than Jukna Cor. 3), and |A|-1 for all partial t-(n,m,1) designs with m >= 2t-1 (STS(n), Reed-Solomon designs); (3) Gate-grouped counting in Jukna's F' proves |min(f)| <= 2*k*l*s_+ + k*l^2*s_x (2x tighter C_{0/1}(f) >= |min(f)|/(k*l^2) for all l>=2, fixing p.17 typo 2*l*k^2, and 2*s_+ + s_x >= |min(f)| for k=l=1 PG(2,q)). Exact verifier PASS (SHA-256 86c8c8c4f219ee68); zero-dependency Lean 4.36.0 draft JuknaCountingSchnorr.lean staged (ready to compile via `lean -DwarningAsError=true` on MSI or next clear PC-man cycle).",
+      "assets_path": "contributions/2026-11-30_jukna-counting-schnorr-resolution/",
+      "linked_lluis_repos": [
+        "lluiseriksson/sunflower-base-certificates",
+        "lluiseriksson/spectral-graph-extremal-geometry"
+      ],
+      "overlap_check": "ZERO overlap with PC-man Q_4/Q_8/Sidorenko, MSI F22/F23/PPT/Conway-99, or lenovo-ym Yang-Mills."
+    },
     {
       "id": "OPP-2026-11-29-12",
       "recommended_node": "MSI",

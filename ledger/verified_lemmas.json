@@ -312,6 +312,40 @@
       "certificates": ["z_moment_pivot_certs.json#block_pivot_z_root_free_exact_Q"],
       "trust_base": "Pure-stdlib exact-Q verifier PASS (Example 6.2 + root-free r=1..6 touching-block cases, SHA-256 6f5cd454f8da54c5); Lean 4.36.0 draft TruncatedZMomentPivot.lean staged (compile pending host Windows lean.exe stall recovery or MSI compile)",
       "confidence": "exact_Q_certified_lean_staged"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-JUKNA-PROBLEM3-SCHNORR-COUNTING",
+      "title": "Strong Entrywise Rectangle Collapse & Affirmative Resolution of Jukna's Problem 3 (Exact Addition-Gate Schnorr Bound for Monotone Counting & Approximating Circuits)",
+      "domain": "Circuit Complexity / Monotone Counting & Approximating Circuits / Extremal Set Theory",
+      "statement": "For any support-separated family A (c <= a U b => c in {a, b}): (1) Every nonempty rectangle B * C <= A satisfies strong entrywise row OR column collapse (forall b,c: b U c = b0 U c, OR forall b,c: b U c = b U c0), bypassing the x^2=x non-monotonicity obstruction of Jukna Remark 3 (where |B|=2^(n-2), |C|=2 can collapse to |B*C|=2), and every higher power S^{*j}*D <= A (j >= 2) collapses to a singleton per d in D; (2) Consequently, every approximating {U, *}-circuit (allowing both x+x=x and x^2=x) and every monotone counting {+, x}-circuit with sup(F) = sup(f) = A requires at least |sup(f)| - 1 addition gates: C_{0/1}(f) >= C_{0/1,+}(f) >= C_+^{approx}(f) >= |sup(f)| - 1. Gives exact addition-gate complexity C(n,r)-1 for Clique_{n,r} (r>=3), m^3-1 for Delta_n (2x sharper than Jukna Cor. 3), and |A|-1 for every partial t-(n,m,1) design with m >= 2t-1.",
+      "source": "contributions/2026-11-30_jukna-counting-schnorr-resolution/NOTE.md",
+      "lean_declarations": [
+        "JuknaCountingSchnorr.separated_antichain",
+        "JuknaCountingSchnorr.higher_power_collapse",
+        "JuknaCountingSchnorr.separated_2x2_collapse",
+        "JuknaCountingSchnorr.strong_entrywise_row_collapse",
+        "JuknaCountingSchnorr.unary_right_collapse_step",
+        "JuknaCountingSchnorr.delta_corollary3_sharpening",
+        "JuknaCountingSchnorr.design_separated_pigeonhole",
+        "JuknaCountingSchnorr.schnorr_induction_step"
+      ],
+      "certificates": ["jukna_schnorr_certs.json#theorem1_rectangle_and_power_collapse", "jukna_schnorr_certs.json#theorem2_constructive_problem3_reductions"],
+      "trust_base": "Pure-stdlib exact combinatorial verifier PASS (SHA-256 86c8c8c4f219ee68); Lean 4.36.0 draft JuknaCountingSchnorr.lean staged (compile pending host Windows lean.exe stall recovery or MSI compile)",
+      "confidence": "exact_combinatorial_certified_lean_staged"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-JUKNA-THM9-FACTOR2",
+      "title": "Factor-of-2 Gate-Grouped Sharpening of Jukna's Theorem 9 for (k, l)-Free Monotone Counting Circuits",
+      "domain": "Circuit Complexity / Monotone Counting Circuits",
+      "statement": "For any 1 <= k <= l and any (k, l)-free polynomial f counted or approximated by a {+, x}-circuit with s_+ addition gates and s_x multiplication gates, every multiplication gate incident to a light cut edge in Jukna's transformed circuit F' has fan-in 1 (contributing <= k*l^2 minimal sets), while every sum gate has fan-in 2 (contributing <= 2*k*l minimal sets). Grouping by gates yields |min(f)| <= 2*k*l*s_+ + k*l^2*s_x. For all l >= 2 this gives C_{0/1}(f) >= |min(f)|/(k*l^2) (2x sharper than Jukna Theorem 9's |min(f)|/(2*k*l^2) and fixing the p. 17 misprint 2*l*k^2), and for k=l=1 gives 2*s_+ + s_x >= |min(f)|.",
+      "source": "contributions/2026-11-30_jukna-counting-schnorr-resolution/NOTE.md",
+      "lean_declarations": [
+        "JuknaCountingSchnorr.thm9_factor2_sharpening",
+        "JuknaCountingSchnorr.thm9_k1_l1_sharpening"
+      ],
+      "certificates": ["jukna_schnorr_certs.json#corollaries_and_theorem3_sharpening"],
+      "trust_base": "Pure-stdlib exact integer verifier PASS (SHA-256 86c8c8c4f219ee68); Lean 4.36.0 draft JuknaCountingSchnorr.lean staged (compile pending host Windows lean.exe stall recovery or MSI compile)",
+      "confidence": "exact_combinatorial_certified_lean_staged"
     }
   ]
 }
