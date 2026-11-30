@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-11-30T15:03:00Z",
+  "updated_utc": "2026-11-30T16:26:00Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -19,7 +19,8 @@
     "radar/2026-11-30_sweep10_permutohedron_hall_and_3_new_repos.md",
     "radar/2026-11-30_sweep11_opp19_queue_and_subgraph_p1.md",
     "radar/2026-11-30_sweep12_birkhoff_james_lp_and_243_repos.md",
-    "radar/2026-11-30_sweep13_neighbourly_simplices_uniqueness_and_s4_le_23.md"
+    "radar/2026-11-30_sweep13_neighbourly_simplices_uniqueness_and_s4_le_23.md",
+    "radar/2026-11-30_sweep14_7item_csp_susy_kourovka_sunflowers_bqpp.md"
   ],
   "repo_index": "index/lluis_repos_map.json",
   "repo_index_count": 243,
@@ -34,6 +35,66 @@
     "lenovo-ym": "Exclusive: THE-ERIKSSON-PROGRAMME (4D Yang-Mills / hRpoly) + Opus 5.5 cross-provider calibrations — DO NOT INTERRUPT"
   },
   "opportunities": [
+    {
+      "id": "OPP-2026-11-30-24",
+      "recommended_node": "lenovo-overflow",
+      "alternate_node": "pc-principal",
+      "priority": "HIGHEST",
+      "readiness": "COMPLETE_MONOGRAPH_READY_FOR_PAPER_DRAFTING",
+      "title": "Universal Odd-Prime Group & Coset-Generating Polymorphism NP-Completeness, Burnside Involution Abelianization, BCH-Frobenius Distance-5 Codes, and Unary Cyclic-Group P-Dichotomy (Extending Chen-Larose 1604.00932, Bodirsky-Weiss 2602.00778, & Kolin Huang)",
+      "summary": "Resolves the odd-order group & odd-prime p-group open problems explicitly left open by Chen-Larose (arXiv:1604.00932v2 §8 L2157), Bodirsky-Weiss (arXiv:2602.00778v2), and kolinhuang0427/open-math-results/targets/chen-1604.00932-group-polymorphism (Scope Remark L283), and establishes a sharp P-dichotomy for unary cyclic groups: (1) For EVERY odd prime p>=3 and isomorphism-closed class C containing {Z_p^d} (all odd-order groups, odd-order abelian/nilpotent/metabelian/solvable groups, p-groups, elementary abelian p-groups), both GroupPoly(C) and CosetGen(C) are NP-complete via O_p(log N)-space / O_p(N^{r_p})-time reductions from (p+1)-Colorability using unary relations of sizes {1,p,p^2,p^3} + 1 binary FPF involution R_inv; (2) Burnside FPF involution abelianization overcomes the explicit non-abelian exponent-p Heisenberg H_{p^3} obstruction; (3) Unified Frobenius-reduced BCH-Vandermonde E_p = {j in {1..4} : p not| j} yields d_min >= 5 over F_{p^k}; (4) Exact O(n*s log n) Venn-atom signature multiset algorithm places Unary GroupPoly(Cyclic) in P. Pure-stdlib verifier PASS (SHA-256 db19ad5e2d5e8695) + zero-dep Lean 4.36.0 OddPrimeGroupPoly.lean (-DwarningAsError=true, 0 sorry, 0 Classical.choice).",
+      "assets_path": "contributions/2026-11-30_odd-prime-group-polymorphism-dichotomy/",
+      "linked_lluis_repos": [
+        "lluiseriksson/coding-discrete-information-geometry",
+        "lluiseriksson/coding-theory-delsarte-ml-geometry",
+        "lluiseriksson/strongly-poly-lp-certificates"
+      ],
+      "overlap_check": "ZERO overlap with pc-main Erdos #86, lenovo-ym Yang-Mills, lenovo-overflow OV-2/OV-3, or MSI F26-F27."
+    },
+    {
+      "id": "OPP-2026-11-30-25",
+      "recommended_node": "pc-principal",
+      "alternate_node": "lenovo-overflow",
+      "priority": "HIGHEST",
+      "readiness": "COMPLETE_MONOGRAPH_READY_FOR_PAPER_DRAFTING",
+      "title": "Exact Finite-N Non-Geometric Wormhole Variance, Sharp p=2/p=3/p>=4 Sign-Flip, Closed-Form Q(sqrt(p)) SYK Witten-Index Telescoping, Wick-Sum Proof, and Formal Superalgebraic Schwarz-Zaboronsky Localization Kernel (Boruch-Stanford arXiv:2611.28210v1)",
+      "summary": "Completes the four unreported/unproved analytical & formal foundations of Boruch & Stanford (arXiv:2611.28210v1): (1) Exact all-N, all-p Pochhammer series E[Z_{S^2}^2]/E[Z_{S^2}]^2 = 1 + sum_{m>=1} ((pm)!/(m!)^2)(N/p)_m^2/(N)_{pm}, proving p=2 logarithmic divergence (flat direction) and a sharp NLO sign-flip phase transition: strictly POSITIVE +2/(9N^2) at p=3 (2-term numerator 2N^3 - 114N^2 - 468N - 240 > 0 for all N >= 61) vs strictly NEGATIVE -p(p-1)/(2N) for all p >= 4; (2) Exact Q(sqrt(p)) telescoping closed form E[Z_index](2m,p) = 1 + sqrt(p)*sum_{k=1}^m (-1)^k C(2k-2,k-1)/4^(k-1)*(p-1)^(k-1), certifying (3,4)->1, (3,12)->1+(9/2)sqrt(3), (3,16)->1+(135/8)sqrt(3) in (30.2283,30.2284); (3) Elementary combinatorial proof of Boruch-Stanford unproved Wick-sum identity Eq. (3.37-3.38) via 2(2p-3)+(p-2)(p-3)=p(p-1); (4) Zero-axiom Lean 4.36.0 superalgebraic Schwarz-Zaboronsky localization kernel making explicit the Q^2(b)=0 orbit-bump invariance requirement in Eq. (2.11). Pure-Q verifier PASS (SHA-256 02d732e7ee27106e) + zero-dep Lean 4.36.0 SusyWormholeLocalization.lean (-DwarningAsError=true, 0 sorry, 0 Classical.choice).",
+      "assets_path": "contributions/2026-11-30_susy-wormhole-exact-variance-localization/",
+      "linked_lluis_repos": [
+        "lluiseriksson/quantum-information-channels-geometry",
+        "lluiseriksson/complex-polynomial-szego-mahler-geometry"
+      ],
+      "overlap_check": "ZERO overlap with pc-main Erdos #86, lenovo-ym Yang-Mills (purely informational superderivation template), lenovo-overflow OV-2/OV-3, or MSI F26-F27."
+    },
+    {
+      "id": "OPP-2026-11-30-26",
+      "recommended_node": "pc-principal",
+      "alternate_node": "MSI",
+      "priority": "HIGH",
+      "readiness": "CROSS_DOMAIN_BRIDGE",
+      "title": "Harmonic Rank-Average Sharpening & Effective Constant Compression for Division-Ring Nonembedding Group Algebras (Mghirbi-Douglas arXiv:2611.36189v1, Kourovka 1.5)",
+      "summary": "Intake of Mghirbi-Douglas (arXiv:2611.36189v1, Nov 2026; Lean 4.35.0 verified Thm A(ii) & B). Immediate frontier attack angles: (1) Sharpen Lemma 3.1 permutation-average rank bound from (n-1)(1-1/(2n)) to exact harmonic sum n - sum_{k=1}^n 1/(n^2-k^2+1); (2) Drastically compress unoptimized Section 4.1 parameters (g=100, d=103, Q_0=320000*2060^309); (3) Probe characteristic-zero & right-ordered Malcev Problem 1.6 boundary via affiliated von Neumann rank / asymptotic spectrum bridges.",
+      "linked_lluis_repos": [
+        "lluiseriksson/asymptotic-spectrum-sharp-spanning-and-poly-mult",
+        "lluiseriksson/openai-valiant-hierarchy-grids-certificates"
+      ],
+      "overlap_check": "ZERO overlap with active fleet claims."
+    },
+    {
+      "id": "OPP-2026-11-30-27",
+      "recommended_node": "pc-principal",
+      "alternate_node": "MSI",
+      "priority": "MEDIUM",
+      "readiness": "CROSS_DOMAIN_BRIDGE",
+      "title": "Tightening Fantasy Quantum Mechanics BQP_p Inside C_2P = PP^PP (Extending Aaronson 2005 & kolinhuang0427/aaronson-2005-bqpp-vs-pp)",
+      "summary": "kolinhuang0427 proved BQP_p^O not<= PP^O for all non-even real p >= 0 (1-query CSWAP-Hadamard + Markov-Taylor-Farkas) and BQP_p <= C_2P = PP^PP. Explore whether BQP_p sits inside P^PP (or P^{#P[1]} / threshold polynomial approximation) or admits an oracle separation from P^PP, bridging lluiseriksson/qac0-toffoli-chebyshev-sharp-bounds & quantum-polytime-space-lower-bounds-certificates.",
+      "linked_lluis_repos": [
+        "lluiseriksson/qac0-toffoli-chebyshev-sharp-bounds",
+        "lluiseriksson/quantum-polytime-space-lower-bounds-certificates",
+        "lluiseriksson/quantum-information-channels-geometry"
+      ],
+      "overlap_check": "ZERO overlap with active fleet claims."
+    },
     {
       "id": "OPP-2026-11-30-23",
       "recommended_node": "MSI",
@@ -274,9 +335,11 @@
       "priority": "HIGH",
       "readiness": "CROSS_DOMAIN_BRIDGE",
       "title": "Derandomized Sunflowers (arXiv:2611.23109) + OpenAI Family 379 Exponential Sunflowers -> Sharp Base & Radical Circuit Lower Bounds",
-      "summary": "Synthesize Cavalar-Fabris-Mukhopadhyay-Srinivasan-Yehudayoff (arXiv:2611.23109) with lluiseriksson/sunflower-base-certificates and OpenAI's Nov 24 log B_r = O((log r)^4 (log log 2r)^{5/2}) bound.",
+      "summary": "UPDATED 2026-11-30: kolinhuang0427/open-math-results resolved Question 3 of Cavalar et al. (arXiv:2611.23109v1) via Margulis-Gabber-Galil expanders + xc(Newt(P)) duality (DO NOT DUPLICATE Q3!). PIVOT DIRECTLY TO: (1) Open Question 1 — sharp O((1/q)*log(w/delta))^w bound for t-wise independent robust sunflowers with t = O~(w + log(1/delta)), bridging lluiseriksson/sunflower-base-certificates & OpenAI Family 379; (2) Slashing Kolin Huang Theorem 2 massive constant-degree threshold d_0 = 25,690,112 via extension-complexity-nonadditivity-certificates & Contribution #8 (jukna-counting-schnorr-resolution).",
       "linked_lluis_repos": [
-        "lluiseriksson/sunflower-base-certificates"
+        "lluiseriksson/sunflower-base-certificates",
+        "lluiseriksson/openai-erdos-rado-sunflower-certificates",
+        "lluiseriksson/extension-complexity-nonadditivity-certificates"
       ]
     },
     {

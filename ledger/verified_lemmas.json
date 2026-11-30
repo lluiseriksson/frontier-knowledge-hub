@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-11-30T09:07:54Z",
+  "updated_utc": "2026-11-30T16:26:00Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -762,6 +762,118 @@
         "neighbourly_uniqueness_certs.json#theorem4_lp_and_c20_barrier"
       ],
       "trust_base": "Zero-dependency Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + pure-stdlib exact-Q/Z verifier PASS (SHA-256 8d2a0b56d6c87b43)",
+      "confidence": "formal"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-ODD-PRIME-GROUP-POLY-NPC",
+      "title": "Universal Odd-Prime GroupPoly(C) & CosetGen(C) NP-Completeness via Burnside FPF Involution & Heisenberg H_{p^3} Obstruction",
+      "domain": "Universal Algebra / CSP Meta-Complexity / Finite Groups",
+      "statement": "For every odd prime p >= 3 and every isomorphism-closed class C of finite groups containing {(Z_p^d, +) : d >= 1} with NP-decidable table membership (including all odd-order groups, odd-order abelian/nilpotent/metabelian/solvable groups, p-groups, and elementary abelian p-groups), both GroupPoly(C) and CosetGen(C) are NP-complete via O_p(log N)-space / O_p(N^{r_p})-time reductions (r_3=3, r_p=4 for p>=5) from (p+1)-Colorability using unary relations of sizes in {1, p, p^2, p^3} plus one binary fixed-point-free involution relation R_inv = {(x, iota(x))}. Unlike p=2, exponent-p unary pinning alone admits the non-abelian Heisenberg group H_{p^3}, whereas Burnside FPF involution abelianization forces iota(x)=x^{-1} and (H,.) ~= (Z_p^d, +) unconditionally.",
+      "source": "contributions/2026-11-30_odd-prime-group-polymorphism-dichotomy/NOTE.md",
+      "lean_declarations": [
+        "OddPrimeGroupPoly.burnside_fpf_phi_inj",
+        "OddPrimeGroupPoly.burnside_fpf_eq_inv",
+        "OddPrimeGroupPoly.burnside_fpf_abelian",
+        "OddPrimeGroupPoly.shifted_heap_invariant",
+        "OddPrimeGroupPoly.h27_exponent_3",
+        "OddPrimeGroupPoly.h27_nonabelian",
+        "OddPrimeGroupPoly.soundness_edge_properness",
+        "OddPrimeGroupPoly.p3_active_fits_domain",
+        "OddPrimeGroupPoly.odd_prime_active_divisibility"
+      ],
+      "certificates": [
+        "CERT-02-BURNSIDE-AND-HEISENBERG-H27",
+        "CERT-03-P3-REDUCTION-SOUNDNESS-COMPLETENESS"
+      ],
+      "trust_base": "Zero-dependency Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + pure-stdlib zero-float verifier PASS (SHA-256 db19ad5e2d5e8695)",
+      "confidence": "formal"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-BCH-FROBENIUS-DMIN5",
+      "title": "Unified Frobenius-Reduced BCH-Vandermonde Non-Collision Lemma for All Primes p >= 2",
+      "domain": "Algebraic Coding Theory / Finite Fields",
+      "statement": "For every prime p >= 2 and k >= 1, setting E_p := {j in {1,2,3,4} : p not| j} (E_2={1,3}, E_3={1,2,4}, E_p={1,2,3,4} for p>=5), any pairwise distinct nonzero elements alpha_1, ..., alpha_N in F_{p^k}^* define vectors pi_u = (alpha_u^j)_{j in E_p} in F_{p^k}^{|E_p|} with F_p-minimum distance >= 5 (every 4 distinct columns are F_p-linearly independent by Frobenius completion + 4x4 Vandermonde determinant). Hence all 1 + (p-1)N + (p-1)^2 C(N,2) combinations 0, t*pi_u, s*pi_u + t*pi_v (s,t in F_p^*) are pairwise distinct.",
+      "source": "contributions/2026-11-30_odd-prime-group-polymorphism-dichotomy/NOTE.md",
+      "lean_declarations": [
+        "OddPrimeGroupPoly.frobenius_fin2",
+        "OddPrimeGroupPoly.frobenius_fin3",
+        "OddPrimeGroupPoly.fermat_fin3"
+      ],
+      "certificates": [
+        "CERT-01-BCH-FROBENIUS-NONCOLLISION"
+      ],
+      "trust_base": "Zero-dependency Lean 4.36.0 + pure-stdlib exhaustive F_9, F_27, F_25 verifier PASS (SHA-256 db19ad5e2d5e8695)",
+      "confidence": "formal"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-UNARY-CYCLIC-PTIME",
+      "title": "Exact Venn-Atom Signature Multiset Theorem & O(n*s log n) Algorithm for Unary GroupPoly(Cyclic)",
+      "domain": "Universal Algebra / CSP Meta-Complexity / Algorithms",
+      "statement": "A unary relational structure H = <H; R_1, ..., R_s> on |H| = n admits a cyclic group polymorphism C_n if and only if every non-empty |R_i| divides n and the multiset of membership bitvectors {(1_{x in R_i})_{i=1}^s : x in H} equals the canonical divisor-subgroup signature multiset {(1_{y in H_{|R_i|}})_{i=1}^s : y in Z/nZ}. Decidable with explicit witness construction in deterministic O(n*s log n) time.",
+      "source": "contributions/2026-11-30_odd-prime-group-polymorphism-dichotomy/NOTE.md",
+      "lean_declarations": [
+        "OddPrimeGroupPoly.cyclic_subgroup_div_inclusion"
+      ],
+      "certificates": [
+        "CERT-04-UNARY-CYCLIC-PTIME"
+      ],
+      "trust_base": "Zero-dependency Lean 4.36.0 + pure-stdlib verifier PASS (SHA-256 db19ad5e2d5e8695)",
+      "confidence": "formal"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-S2-SYK-EXACT-POCHHAMMER",
+      "title": "Exact All-N Pochhammer Series & Sharp p=2 / p=3 / p>=4 Phase Transition for N=(2,2) S^2 SYK Partition Function Variance",
+      "domain": "Mathematical Physics / Supersymmetric SYK / Special Functions",
+      "statement": "For all N >= 2 and p >= 2, Boruch-Stanford Eq. (3.10) evaluates exactly to E[Z_{S^2}^2]/E[Z_{S^2}]^2 = 1 + sum_{m>=1} t_m(N,p) with t_m(N,p) = ((pm)!/(m!)^2) * (N/p)_m^2 / (N)_{pm} in Q_{>0}. At p=2, t_m(N,2) ~ c/m diverges logarithmically (infinite second moment along flat direction G^{LL}=G^{RR}=|G^{LR}|, arg G^{LR}=pi/2). For all p >= 3 the series converges; at p=3 the m=2 double-loop term +20/(9N^2) overcomes the m=1 suppression -2/N^2 giving a strictly positive +2/(9N^2) NLO excess (2-term numerator 2N^3 - 114N^2 - 468N - 240 > 0 for all N >= 61), whereas for all p >= 4 the NLO correction is strictly negative -(p(p-1))/(2N).",
+      "source": "contributions/2026-11-30_susy-wormhole-exact-variance-localization/NOTE.md",
+      "lean_declarations": [
+        "SusyWormholeLocalization.s2_p_ge_4_subleading_exponent",
+        "SusyWormholeLocalization.s2_p3_nlo_sign_flip_exact",
+        "SusyWormholeLocalization.s2_p3_two_term_positive_all_N_ge_61",
+        "SusyWormholeLocalization.s2_p3_two_term_threshold_sharp"
+      ],
+      "certificates": [
+        "CERT-01-S2-POCHHAMMER-AND-SIGN-FLIP"
+      ],
+      "trust_base": "Zero-dependency Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + pure-stdlib exact-Q verifier PASS (SHA-256 02d732e7ee27106e)",
+      "confidence": "formal"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-SYK-INDEX-TELESCOPING-WICK",
+      "title": "Exact Q(sqrt(p)) Telescoping Closed Form for N=2 Superfield SYK Witten Index & Elementary Proof of Boruch-Stanford Wick-Sum Identity",
+      "domain": "Mathematical Physics / Combinatorics / Asymptotic Analysis",
+      "statement": "(1) For every even N=2m (m>=1) and p>=2, Boruch-Stanford Eq. (3.26) evaluates in exact closed form to E[Z_index](2m,p) = 1 + sqrt(p)*sum_{k=1}^m (-1)^k * C(2k-2,k-1)/4^(k-1) * (p-1)^(k-1) in Q(sqrt(p)), giving exact integer 1 at (3,4), 1+(9/2)sqrt(3) at (3,12), and 1+(135/8)sqrt(3) in (30.2283, 30.2284) at (3,16), with sharp asymptotics (-1)^m E[Z_index] ~ (p-1)^(N/2)/sqrt(pi*p*N/2) for p>=3 and vanishing for p=2. (2) For all p>=2, sum_{r=p mod 2} C(p,r)^2 r! [(p-r-1)!!]^2 [p(p-r)/(2(p-1))]^2 = p^4*(2p-5)!!/4 via exact internal-edge pair counting and universal polynomial cancellation 2(2p-3)+(p-2)(p-3) = p(p-1).",
+      "source": "contributions/2026-11-30_susy-wormhole-exact-variance-localization/NOTE.md",
+      "lean_declarations": [
+        "SusyWormholeLocalization.wick_polynomial_cancellation",
+        "SusyWormholeLocalization.syk_p3_exact_benchmarks",
+        "SusyWormholeLocalization.syk_p3_N16_numeric_bracket"
+      ],
+      "certificates": [
+        "CERT-02-SYK-INDEX-EXACT-TELESCOPING",
+        "CERT-03-WICK-SUM-EXACT-IDENTITY"
+      ],
+      "trust_base": "Zero-dependency Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + pure-stdlib exact-Q verifier PASS (SHA-256 02d732e7ee27106e)",
+      "confidence": "formal"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-SZ-SUPERALGEBRA-ORBIT-BUMP",
+      "title": "Constructive Superalgebraic Schwarz-Zaboronsky Localization Kernel & Q^2-Invariant Orbit-Bump Exactness",
+      "domain": "Supergeometry / Supersymmetric Localization / Formal Algebra",
+      "statement": "In any Z_2-graded associative unital superalgebra with odd superderivation Q, if sigma is odd with Q^2(sigma)=0 and (Q sigma)*u = u*(Q sigma) = 1, then beta := sigma*u satisfies Q(beta)=1, every Q-closed density mu satisfies mu = Q(beta*mu), and for any even bump b with Q^2(b)=0 and nilpotent beta^2=0, the supersymmetrized bump chi := Q(beta*b) satisfies Q(chi)=0, beta*chi = beta*b, and chi*mu = Q(beta*b*mu), formalizing and making explicit the Q^2-invariance hypothesis in Boruch-Stanford Eq. (2.11).",
+      "source": "contributions/2026-11-30_susy-wormhole-exact-variance-localization/NOTE.md",
+      "lean_declarations": [
+        "SusyWormholeLocalization.Q_inv_eq_zero",
+        "SusyWormholeLocalization.sz_Q_beta_eq_one",
+        "SusyWormholeLocalization.sz_density_exact",
+        "SusyWormholeLocalization.sz_orbit_bump_closed",
+        "SusyWormholeLocalization.sz_beta_mul_chi",
+        "SusyWormholeLocalization.sz_orbit_bump_density_exact"
+      ],
+      "certificates": [
+        "CERT-04-SUPERALGEBRA-SZ-LOCALIZATION"
+      ],
+      "trust_base": "Zero-dependency Lean 4.36.0 (0 axioms, 0 sorry, 0 Classical.choice) + concrete Lambda(psi1,psi2) exact-Q verifier PASS (SHA-256 02d732e7ee27106e)",
       "confidence": "formal"
     }
   ]
