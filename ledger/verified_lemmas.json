@@ -1513,6 +1513,42 @@
       ],
       "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + AST-pure exact-Z verifier SHA-256 90b2816f5f4973ad (uses Lindsey 1964 for H(3,3) & H(4,3); H(2,3) exhaustively verified over all 512 subsets)",
       "verified_date": "2026-11-30"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-INCOMP-COMPONENT-DEFICIT-MERGESORT",
+      "domain": "extremal-set-theory-boolean-lattice",
+      "title": "Exact Binary Merge-Sort Component-Deficit Hierarchy c(D cap ~I) <= F(n, Delta) & Sharp k <= n Ceiling for 2^{n-1} - 1 in Pairwise Incomparable Uncomplemented Families (arXiv:2611.37859v1)",
+      "statement": "For every n >= 3, every pair of downsets D, I subseteq 2^[n], and C = D cap ~I with deficit Delta(D, I) = |D cap I| - |C| - |d(C)| <= t (t >= 1), the number of connected components of G(C) satisfies c(C) <= F(n, t) := min(3*2^{n-3}, t*n - g_merge(t)) <= t*(n-1) + 1, where g_merge(t) = t*floor(log2 t) + 2*(t - 2^floor(log2 t)) is OEIS A003314 (in particular F(n,1) = n and F(n,2) = 2n - 2). Consequently, for every n >= 3 and k >= 3 non-empty uncomplemented pairwise incomparable families A_1..A_k subseteq 2^[n]: (1) sum |A_i| = 2^{n-1} - 1 forces k <= n (proving Proposition 1.3 of arXiv:2611.37859v1 is exact and sum |A_i| <= 2^{n-1} - 2 for all k >= n + 1); (2) sum |A_i| <= 2^{n-1} - min{t >= 1 : F(n,t) >= k} <= 2^{n-1} - ceil((k-1)/(n-1)).",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-11-30_incomparable-uncomplemented-component-deficit/lean/IncomparableDeficit.lean",
+      "lean_decls": [
+        "IncomparableDeficit.gMerge_subadd",
+        "IncomparableDeficit.gMerge_closed_form",
+        "IncomparableDeficit.FBound_step_same",
+        "IncomparableDeficit.FBound_step_split",
+        "IncomparableDeficit.FBound_step_gamma",
+        "IncomparableDeficit.FBound_exact_and_linear"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + AST-pure exact-Z verifier SHA-256 b3422ead1bb86980 (exhaustive over 28,660 Dedekind pairs for n=2,3,4 & 16,383 subsets of 2^[4])",
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-INCOMP-NONDEG-DOUBLED-AND-ALLN5",
+      "domain": "extremal-set-theory-boolean-lattice",
+      "title": "Universal Singleton/Co-Singleton Exclusion, Doubled Non-Degenerate Deficit Law (k >= 4), Exact n <= 5 Classification, & Parametric All-n >= 5 Construction of Size 2^{n-1} - 4 (|A_2| = 4)",
+      "statement": "For non-degenerate pairwise incomparable uncomplemented families A_1..A_k subseteq 2^[n] (k >= 3): (1) no singleton {x} or co-singleton [n]\\{x} can occur (2 <= |A| <= n-2); (2) for every coordinate x, at most one family avoids slice 0 and at most one avoids slice 1, yielding a 4-line proof of sum |A_i| <= 2^{n-1} - 2 for k >= 4 and the Doubled Deficit Law sum |A_i| <= 2^{n-1} - 2*ceil((k-2)/(n-2)) (<= 2^{n-1} - 4 for all k >= n+1; <= 2^{n-1} - 6 for all k >= 2n-2, n >= 5); (3) exact small-n classification: n <= 3 impossible, n=4 max = 6 = 2^3 - 2 (Theorem 1.4 sharp), n=5 k=3 max = 12 = 2^4 - 4 (72 witnesses) and k >= 4 impossible, n=6 k=4,5 realized via C(6,3); (4) uniform parametric all-n >= 5 construction with |A_1|=2^{n-3}-1, |A_2|=4, |A_3|=3*2^{n-3}-7, sum = 2^{n-1}-4, formally verified for ALL n >= 5 in Lean 4.36.0.",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-11-30_incomparable-uncomplemented-component-deficit/lean/IncomparableDeficit.lean",
+      "lean_decls": [
+        "IncomparableDeficit.singleton_cosingleton_exclusion",
+        "IncomparableDeficit.nondeg_at_most_one_avoids_slice",
+        "IncomparableDeficit.doubled_nondeg_deficit_corollary",
+        "IncomparableDeficit.all_n_ge_5_construction_valid",
+        "IncomparableDeficit.all_n_ge_5_exact_cardinality",
+        "IncomparableDeficit.n4_theorem3rd_sharp"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + AST-pure exact-Z verifier SHA-256 b3422ead1bb86980",
+      "verified_date": "2026-11-30"
     }
   ]
 }
