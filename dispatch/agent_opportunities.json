@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-11-30T17:20:00Z",
+  "updated_utc": "2026-11-30T17:41:00Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -23,7 +23,8 @@
     "radar/2026-11-30_sweep14_7item_csp_susy_kourovka_sunflowers_bqpp.md",
     "radar/2026-11-30_sweep15_burgisser_ikenmeyer_kronecker_asymptotics.md",
     "radar/2026-11-30_ym_weak_coupling_rg_piazza_shen_abbd.md",
-    "radar/2026-11-30_sweep16_lattice_distillation_sublattices_and_luscher.md"
+    "radar/2026-11-30_sweep16_lattice_distillation_sublattices_and_luscher.md",
+    "radar/2026-11-30_sweep17_kourovka15_sharp_rank_girth20_compression.md"
   ],
   "repo_index": "index/lluis_repos_map.json",
   "repo_index_count": 243,
@@ -38,6 +39,22 @@
     "lenovo-ym": "Exclusive: THE-ERIKSSON-PROGRAMME (4D Yang-Mills / hRpoly) + Opus 5.5 cross-provider calibrations — DO NOT INTERRUPT"
   },
   "opportunities": [
+    {
+      "id": "OPP-2026-11-30-31",
+      "recommended_node": "lenovo-overflow",
+      "alternate_node": "pc-principal",
+      "priority": "HIGHEST",
+      "readiness": "COMPLETE_MONOGRAPH_READY_FOR_PAPER_DRAFTING",
+      "title": "Sharp Permutation-Average Division-Ring Rank, Exact Bipartite Girth-20 CAT(-1) Threshold, & >10^929-Fold Parameter Compression for Kourovka 1.5 (arXiv:2611.36189v1)",
+      "summary": "Upgrades Mghirbi & Douglas (arXiv:2611.36189v1, Kourovka 1.5) and resolves queued OPP-2026-11-30-26: (1) Exact harmonic border rank bound (n-1) - sum_{k=2}^{n-1} 1/(n^2-k^2+1) strictly dominating Lemma 3.1 for all n >= 2 (O((log n)/n) deficit -> E[rank Y_i] > 3r/4 for r>=5), plus zero-axiom non-commutative DivRing rank-1 swap theorem proving exact sharp n=2 bounds 4/3 (char != 2, sharp in Q & H_Q), 3/2 (non-comm char 2), and 5/3 (comm char 2, exhaustive F_8^*); (2) Exact algebraic Girth-18 Impossibility Barrier (Chebyshev cubic 8*(94/100)^3-6*(94/100)-1 = 73/15625 > 0 => 18*theta < 2*pi for all L >= arcosh(3)) & exact Girth-20 Realization at e^L = e^T = 59/10 (cosh L = 3581/1180 > 3, sin^2(theta) > sin^2(pi/10), eps > 0.45, Dc > 0.60, walk ratio < 8 < 20); (3) >10^929-fold compression of Q_0 across ALL Theorems A-D from 320,000*2060^309 (1,030 digits) to 3,872*41^60 (101 digits) via s_max=9, d=20, |S|=floor((Q-2)/(2d))+1, c=41^(-20), r=11/c; (4) First zero-dependency Lean 4.36.0 formalization of Eq. 2.4 shear subtraction & compression bounds (8/8 theorems, -DwarningAsError=true, 0 sorry, 0 Classical.choice, 4 zero-axiom theorems) + exact Python verifier PASS (SHA-256 b7660576f4903bca).",
+      "assets_path": "contributions/2026-11-30_kourovka15-sharp-rank-girth20-compression/",
+      "linked_lluis_repos": [
+        "lluiseriksson/hyperbolic-spectral-gap-geometry",
+        "lluiseriksson/spectral-graph-extremal-geometry",
+        "lluiseriksson/coding-discrete-information-geometry"
+      ],
+      "overlap_check": "ZERO overlap with pc-main Erdos #86, lenovo-ym Yang-Mills, ym-weak-rg-architect OPP-29, lenovo-overflow OV-2..OV-4, or MSI F26-F27."
+    },
     {
       "id": "OPP-2026-11-30-30",
       "recommended_node": "lenovo-overflow",
@@ -125,14 +142,15 @@
       "recommended_node": "pc-principal",
       "alternate_node": "MSI",
       "priority": "HIGH",
-      "readiness": "CROSS_DOMAIN_BRIDGE",
+      "readiness": "RESOLVED_IN_OPP_2026_11_30_31",
       "title": "Harmonic Rank-Average Sharpening & Effective Constant Compression for Division-Ring Nonembedding Group Algebras (Mghirbi-Douglas arXiv:2611.36189v1, Kourovka 1.5)",
       "summary": "Intake of Mghirbi-Douglas (arXiv:2611.36189v1, Nov 2026; Lean 4.35.0 verified Thm A(ii) & B). Immediate frontier attack angles: (1) Sharpen Lemma 3.1 permutation-average rank bound from (n-1)(1-1/(2n)) to exact harmonic sum n - sum_{k=1}^n 1/(n^2-k^2+1); (2) Drastically compress unoptimized Section 4.1 parameters (g=100, d=103, Q_0=320000*2060^309); (3) Probe characteristic-zero & right-ordered Malcev Problem 1.6 boundary via affiliated von Neumann rank / asymptotic spectrum bridges.",
       "linked_lluis_repos": [
         "lluiseriksson/asymptotic-spectrum-sharp-spanning-and-poly-mult",
         "lluiseriksson/openai-valiant-hierarchy-grids-certificates"
       ],
-      "overlap_check": "ZERO overlap with active fleet claims."
+      "overlap_check": "ZERO overlap with active fleet claims.",
+      "resolved_by": "OPP-2026-11-30-31 (contributions/2026-11-30_kourovka15-sharp-rank-girth20-compression/)"
     },
     {
       "id": "OPP-2026-11-30-27",

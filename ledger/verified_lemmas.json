@@ -1048,6 +1048,56 @@
       ],
       "trust_base": "Zero-dependency Lean 4.36.0 (0 axioms, 0 sorry, 0 Classical.choice) + exact non-commuting singular-K/singular-F 3x3 Q-matrix verifier PASS (SHA-256 db15424e796a0774)",
       "confidence": "formal"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-KOUROVKA-HARMONIC-SHARP-RANK",
+      "title": "Exact Harmonic Border Rank Bound & Sharp n=2 Non-Commutative Division-Ring Permutation-Rank Theorem (Upgrading Mghirbi-Douglas Lemma 3.1)",
+      "domain": "Non-Commutative Algebra / Division Rings / Probabilistic Combinatorics",
+      "statement": "For any n >= 2 and n^2 pairwise distinct nonzero elements of ANY (possibly non-commutative) division ring D, the uniform permutation average satisfies E_pi[rank_D B^pi] >= (n - 1) - sum_{k=2}^{n-1} 1/(n^2 - k^2 + 1), strictly dominating Mghirbi-Douglas Lemma 3.1's (n - 1)*(1 - 1/(2n)) for every n >= 2 with O((log n)/n) -> 0 deficit and giving E[rank_D Y_i^pi] > (3/4)*r for all r >= 5 and > (7/8)*r for all r >= 12. At n = 2, the zero-axiom non-commutative involution theorem (d = c*a^{-1}*b and c = d*a^{-1}*b with a != b => b = -a) proves sharp bounds E[rank_D B^pi] >= 4/3 over every division ring of char != 2 (attained in Q and H_Q), >= 3/2 over every division ring of char = 2, and >= 5/3 over every commutative field of char = 2 (attained on 21/35 subsets of F_8^*). Also formalizes Mghirbi-Douglas Eq. (2.4) shear diagonal subtraction over any associative unital ring with zero axioms.",
+      "source": "contributions/2026-11-30_kourovka15-sharp-rank-girth20-compression/NOTE.md",
+      "lean_declarations": [
+        "KourovkaRankCompression.URing.shear_diagonal_subtraction",
+        "KourovkaRankCompression.DivRing.rank1_swap_forces_neg",
+        "KourovkaRankCompression.harmonic_denominator_dominance",
+        "KourovkaRankCompression.harmonic_denominator_strict_interior"
+      ],
+      "certificates": [
+        "CERT-01-HARMONIC-AND-SHARP-N2-RANK"
+      ],
+      "trust_base": "Zero-dependency Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice; 2 zero-axiom algebraic theorems) + exact Q/F_8/H_Q verifier PASS (SHA-256 b7660576f4903bca)",
+      "confidence": "formal"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-KOUROVKA-EXACT-GIRTH20-BARRIER",
+      "title": "Exact Bipartite Girth-18 Impossibility Barrier & Girth-20 Realization at e^L = 59/10 for Right-Isosceles CAT(-1) Complexes (Mghirbi-Douglas Sections 5-6)",
+      "domain": "Geometric Group Theory / CAT(-1) Spaces / Hyperbolic Geometry",
+      "statement": "For the right-isosceles hyperbolic triangle metric of Mghirbi-Douglas (arXiv:2611.36189v1 Sections 5-6): (1) For EVERY leg length L >= arcosh(3) required by Bowditch's Midpoint Criterion, sin^2(theta) = 1/(cosh^2 L + 1) <= 1/10 < 1164/10000 < sin^2(pi/9) (certified via Chebyshev cubic 8*(94/100)^3 - 6*(94/100) - 1 = 73/15625 > 0), forcing 18*theta < 2*pi unconditionally (bipartite girth 18 is geometrically impossible); (2) At e^L = e^T = 59/10 (exact rational cosh L = 3581/1180 > 3), exact integer verification certifies sin^2(theta) = 1392400/14215961 > (3 - sqrt(5))/8 = sin^2(pi/10) => 20*theta > 2*pi, and pure-Q interval arithmetic certifies all Section 5 & Section 6 passage, cone-filling, and tree-walk margins (eps > 0.45, D_c > 0.60, 4h > T, D_c + 2h > T, 2T/min(eps, D_c) < 8 < 20).",
+      "source": "contributions/2026-11-30_kourovka15-sharp-rank-girth20-compression/NOTE.md",
+      "lean_declarations": [
+        "KourovkaRankCompression.girth18_impossibility_chebyshev_cubic",
+        "KourovkaRankCompression.girth20_realization_59_10"
+      ],
+      "certificates": [
+        "CERT-02-SHARP-GIRTH20-AND-GIRTH18-BARRIER"
+      ],
+      "trust_base": "Zero-dependency Lean 4.36.0 (0 axioms, 0 sorry, 0 Classical.choice) + pure-Q math.isqrt interval verifier PASS (SHA-256 b7660576f4903bca)",
+      "confidence": "formal"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-KOUROVKA-Q0-COMPRESSION-929",
+      "title": "Universal Sharp Lagrange-Grid Bounds & >10^929-Fold Field-Size Compression (1030 -> 101 Digits) for Kourovka 1.5 Group Algebras",
+      "domain": "Combinatorial Group Theory / Finite Geometries / Probabilistic Method",
+      "statement": "Combining sharp bipartite girth >= 20 (s_max = 9), exact sharp probabilistic deletion dimension d = 2*s_max + 2 = 20, universal sharp Lagrange grid |S| = floor((Q - 2)/(2d)) + 1 (proved to satisfy 2d(|S|-1) <= Q-2 and (2d+1)|S| >= Q for all d >= 1, Q >= 2d+1, giving c = 41^(-20)), and r = 11*c^(-1) (enabled by sharpened rank lower bounds with 5/2 < 11/4 = cr/4) compresses the base field threshold across ALL Main Theorems A-D of arXiv:2611.36189v1 from Q0_orig = 320000 * 2060^309 (1,030 digits) to Q0_new = 3872 * 41^60 (101 digits), a formally verified >10^929-fold reduction.",
+      "source": "contributions/2026-11-30_kourovka15-sharp-rank-girth20-compression/NOTE.md",
+      "lean_declarations": [
+        "KourovkaRankCompression.grid_size_sharp_bounds",
+        "KourovkaRankCompression.compression_exceeds_10_pow_929"
+      ],
+      "certificates": [
+        "CERT-03-KOUROVKA-PARAMETER-COMPRESSION"
+      ],
+      "trust_base": "Zero-dependency Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + exact integer verifier PASS (SHA-256 b7660576f4903bca)",
+      "confidence": "formal"
     }
   ]
 }

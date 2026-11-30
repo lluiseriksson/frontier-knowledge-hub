@@ -72,6 +72,8 @@ gh api repos/lluiseriksson/frontier-knowledge-hub/contents/dispatch/agent_opport
 
 | **2026-11-30** | [`arXiv:2611.37496v1`](https://arxiv.org/abs/2611.37496) (Jonas Stump, [Radar #22](radar/2026-11-30_sweep16_lattice_distillation_sublattices_and_luscher.md)) | [**Optimal BCC/FCC/$D_4$ Sublattice Position-Space Distillation Sampling (Breaking the $64\times$ Cost Wall, Exact $2\times$/$4\times$ Continuum & $16\times$ $s=2$ Laplacian Speedup), Exact Finite-Torus Poisson–Parseval Variance Conservation, & Zero-Axiom Kernel-Free Non-Commutative Lüscher Resummation**](contributions/2026-11-30_optimal-sublattice-distillation-luscher/NOTE.md) (`OPP-30`). | **Lean 4.36.0**: `OptimalSublatticeDistillation.lean` (8/8, `0 sorry`, `0 warnings`, `0 Classical.choice`, 0-axiom `URing` Lüscher) + **Python $\mathbb{Q}(i)/\mathbb{Q}(\sqrt{2})$**: `verify_sublattice_distillation.py` (`ALL PASS`, SHA-256 `db15424e796a0774`) |
 
+| **2026-11-30** | [`arXiv:2611.36189v1`](https://arxiv.org/abs/2611.36189) (Mghirbi–Douglas, Kourovka 1.5, [Radar #23](radar/2026-11-30_sweep17_kourovka15_sharp_rank_girth20_compression.md)) | [**Sharp Permutation-Average Division-Ring Rank ($O(\frac{\log n}{n})$ Deficit & Exact $n=2$ Bounds $\frac{4}{3}, \frac{3}{2}, \frac{5}{3}$), Exact Bipartite Girth-20 $\mathrm{CAT}(-1)$ Threshold (Girth-18 Chebyshev Impossibility & $e^L=\frac{59}{10}$ Realization), & $>10^{929}$-Fold $Q_0$ Compression ($1{,}030\to 101$ Digits)**](contributions/2026-11-30_kourovka15-sharp-rank-girth20-compression/NOTE.md) (`OPP-31`). | **Lean 4.36.0**: `KourovkaRankCompression.lean` (8/8, `0 sorry`, `0 warnings`, `0 Classical.choice`, 4 zero-axiom thms) + **Python $\mathbb{Q}/\mathbb{F}_8/\mathbb{H}_{\mathbb{Q}}$**: `verify_kourovka_compression.py` (`ALL PASS`, SHA-256 `b7660576f4903bca`) |
+
 ---
 
 ## Reproducing Local Verification
@@ -149,6 +151,10 @@ lean -DwarningAsError=true contributions/2026-11-30_ym-multiscale-rg-gap/lean/YM
 # Contribution #22 (Optimal BCC/FCC/D4 sublattice distillation sampling, Poisson-Parseval variance conservation, & kernel-free non-commutative Luscher resummation)
 python contributions/2026-11-30_optimal-sublattice-distillation-luscher/src/verify_sublattice_distillation.py
 lean -DwarningAsError=true contributions/2026-11-30_optimal-sublattice-distillation-luscher/lean/OptimalSublatticeDistillation.lean
+
+# Contribution #23 (Kourovka 1.5 sharp permutation-average division-ring rank, exact girth-20 CAT(-1) threshold, & >10^929-fold Q_0 compression)
+python contributions/2026-11-30_kourovka15-sharp-rank-girth20-compression/src/verify_kourovka_compression.py
+lean -DwarningAsError=true contributions/2026-11-30_kourovka15-sharp-rank-girth20-compression/lean/KourovkaRankCompression.lean
 
 # Run full hub integrity suite
 python scripts/verify_hub.py --with-lean
