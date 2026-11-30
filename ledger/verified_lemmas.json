@@ -167,7 +167,7 @@
         "CERT-1-SHARP-MARGIN-AND-BIGR",
         "CERT-3-PARITY-GAMES-AND-SIGN-ORACLE-EXACT-Q"
       ],
-      "trust_base": "Zero-dependency Lean 4.36.0 (13/13 theorems, 0 sorry, 0 warnings, 0 Classical.choice \u2014 [propext, Quot.sound] only) + exact zero-float Q verifier",
+      "trust_base": "Zero-dependency Lean 4.36.0 (13/13 theorems, 0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact zero-float Q verifier",
       "confidence": "formal"
     },
     {
@@ -185,7 +185,7 @@
       "certificates": [
         "CERT-2-DUAL-EXTREMAL-IMPOSSIBILITY"
       ],
-      "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 warnings, 0 Classical.choice \u2014 [propext, Quot.sound] only) + exact Q Bellman witnesses",
+      "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact Q Bellman witnesses",
       "confidence": "formal"
     },
     {
@@ -203,7 +203,7 @@
       "certificates": [
         "CERT-3-COMPLETE-POSITIVE-SLOPE-ETF-CLASSIFICATION"
       ],
-      "trust_base": "Zero-dependency Lean 4.36.0 (14/14 theorems, 0 sorry, 0 warnings, 0 Classical.choice \u2014 [propext, Quot.sound] only) + exact zero-float verifier",
+      "trust_base": "Zero-dependency Lean 4.36.0 (14/14 theorems, 0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact zero-float verifier",
       "confidence": "formal"
     },
     {
@@ -448,7 +448,7 @@
       "id": "LEM-ERIKSSON-2026-ERH-CM-LIFT-INERTIA-BARRIER",
       "title": "Exact CM-Lift Characterization (Automatic Odd-Order Conjugation-Invariant ERH), Closure of C_CM, & Quantitative Signature-Inertia Obstruction min_c q(H_c) = r_1^- + r_2 - m_sigma",
       "domain": "Algebraic Number Theory / CM Fields / Quadratic Forms",
-      "statement": "(1) For any CM field K (k = K^+, complex conjugation c) and finite-order ray-class character psi of K with cyclic class field L/K, L is CM <=> (psi o c = psi and all archimedean c_v in Gal(L/k) agree) <=> psi = xi o N_{K/k} for a uniform-sign character xi of k <=> Gal(L/k) ~= Gal(L/K) x <c_L>. When psi o c = psi and ord(psi) is ODD, C_m x C_2 has a unique involution so L is ALWAYS CM and ERH holds for L_K(s, psi) (strictly generalizing AxiomMath's cm_normTwist). Sharpness is witnessed by even-order m=2 D_8 field Q(sqrt(5), i, sqrt((1+sqrt(5))/2)) and anti-invariant D_{2m} (m>=3); (2) C_CM is closed under subfields, composita, and Galois closures, giving Off-Line Artin Holomorphy & ERH for every Dedekind zeta quotient zeta_K/zeta_F in C_CM; (3) Quantifying AxiomMath/erh-preprint \u00a75.4: for any number field K of signature (r_1, r_2) and involution sigma in Aut(K), the non-degenerate K-compatible sigma-Hermitian trace form H_c(x,y) = Tr_{K/Q}(c x sigma(y)) satisfies min_{c in (K^sigma)^*} q(H_c) = r_1^- + (r_2 - m_sigma), which vanishes iff K in C_CM and sigma = c_K.",
+      "statement": "(1) For any CM field K (k = K^+, complex conjugation c) and finite-order ray-class character psi of K with cyclic class field L/K, L is CM <=> (psi o c = psi and all archimedean c_v in Gal(L/k) agree) <=> psi = xi o N_{K/k} for a uniform-sign character xi of k <=> Gal(L/k) ~= Gal(L/K) x <c_L>. When psi o c = psi and ord(psi) is ODD, C_m x C_2 has a unique involution so L is ALWAYS CM and ERH holds for L_K(s, psi) (strictly generalizing AxiomMath's cm_normTwist). Sharpness is witnessed by even-order m=2 D_8 field Q(sqrt(5), i, sqrt((1+sqrt(5))/2)) and anti-invariant D_{2m} (m>=3); (2) C_CM is closed under subfields, composita, and Galois closures, giving Off-Line Artin Holomorphy & ERH for every Dedekind zeta quotient zeta_K/zeta_F in C_CM; (3) Quantifying AxiomMath/erh-preprint §5.4: for any number field K of signature (r_1, r_2) and involution sigma in Aut(K), the non-degenerate K-compatible sigma-Hermitian trace form H_c(x,y) = Tr_{K/Q}(c x sigma(y)) satisfies min_{c in (K^sigma)^*} q(H_c) = r_1^- + (r_2 - m_sigma), which vanishes iff K in C_CM and sigma = c_K.",
       "source": "contributions/2026-11-30_erh-artin-cm-closure/NOTE.md",
       "lean_declarations": [
         "ERHArtinCMClosure.odd_order_unique_involution_lift",
@@ -1481,6 +1481,37 @@
         "GraphTensorSharpenings.sharpening_comparison_bounds"
       ],
       "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + AST-pure exact-Q Bernstein verifier SHA-256 6825d45a5e707146",
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-F3N-ODD-PRIME-SUPERADDITIVITY",
+      "domain": "additive-combinatorics-finite-vector-spaces",
+      "title": "Universal Odd-Prime Complement Duality, Parameter-Free Quadratic Subadditivity, & Subspace-Contained A Closure for Additive Triple Spectra (All Odd Primes p >= 3, k >= 1, n >= k)",
+      "statement": "For every odd prime p = 2q + 1 >= 3, every k >= 1, M = p^{k-1}, h = p^k = (2q+1)M, and s in [(p-2)M, h], define c_{p,k}(x) = max(0, x - qM, 2x - h), phi_{p,h,s}(x) = x^2 - (h-s)*c_{p,k}(x), and L_{p,h,s}(t) = s*(t - r) + phi_{p,h,s}(r) (r = t mod h). Then: (1) c_{p,k}(h-x) = c_{p,k}(x) + h - 2x and phi_{p,h,s}(h-x) = phi_{p,h,s}(x) + s*(h - 2x) for all x in [0, h]; (2) M*(c_{p,k}(x+y) - c_{p,k}(x) - c_{p,k}(y)) <= x*y for all x, y >= 0 with x + y <= h; (3) phi_{p,h,s}(x) + phi_{p,h,s}(y) <= phi_{p,h,s}(x+y) (x+y <= h) and <= s*h + phi_{p,h,s}(x+y-h) (x+y >= h), hence L_{p,h,s} is universally superadditive on all N^2; (4) by p-cycle decomposition (max(0, 2x - p) >= x - q pointwise), r(A, B, B) <= L_{p,h,s}(|B|) unconditionally for every n >= k, every k-subspace H of F_p^n, every A subseteq H of size s, and every B subseteq F_p^n.",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-11-30_additive-triple-spectrum-f3n-problem61-resolution/lean/AdditiveTripleEndpoints.lean",
+      "lean_decls": [
+        "AdditiveTripleEndpoints.c_complement_duality",
+        "AdditiveTripleEndpoints.phi_complement_duality",
+        "AdditiveTripleEndpoints.c_subadd_quadratic_bound",
+        "AdditiveTripleEndpoints.phi_superadditive_small",
+        "AdditiveTripleEndpoints.phi_superadditive_large"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + AST-pure exact-Z verifier SHA-256 90b2816f5f4973ad",
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-F3N-PROBLEM61-H9-CLOSURE",
+      "domain": "additive-combinatorics-finite-vector-spaces",
+      "title": "Complete Unconditional Resolution of Johnson-Ravi Open Problem 6.1 (arXiv:2611.37848) for the Entire h_s = 9 Block (s in {4,5,6,7,8,9}, All n >= 3, All t in [0, 3^n])",
+      "statement": "For every dimension n >= 3, every s in {4, 5, 6, 7, 8, 9}, and every t in [0, 3^n], the exact upper endpoint of the additive triple spectrum in F_3^n is g_n(s, t) = L_{3,9,s}(t) = s*(t - r) + r^2 - (9 - s)*max(0, r - 3, 2r - 9) (r = t mod 9), and by complement duality f_n(3^n - s, t) = t^2 - L_{3,9,s}(t). Proved via symmetry reduction (0 in A*, N_{-a} = N_a), exact midpoint linearity 2*L9(6,t) = L9(5,t) + L9(7,t) and 2*L9(8,t) = L9(7,t) + L9(9,t) eliminating even s=6,8, automatic 2D span for s=4,5, complete GL(n,3)-orbit classification of all C(13,4) = 715 4-line configurations in PG(2,3) = 13(2D) + 468(3a) + 234(3b) plus 4D H(4,3), exact 220-triple plane-slice bound (Orbit 3a), 4/3-averaged Lindsey + corner complement bound (Orbit 3b), and Lindsey's Hamming-graph edge-isoperimetric theorem on H(3,3) and H(4,3).",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-11-30_additive-triple-spectrum-f3n-problem61-resolution/lean/AdditiveTripleEndpoints.lean",
+      "lean_decls": [
+        "AdditiveTripleEndpoints.L9_midpoint_linearity_6_8",
+        "AdditiveTripleEndpoints.all_non2d_orbits_s7_s9_certified"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + AST-pure exact-Z verifier SHA-256 90b2816f5f4973ad (uses Lindsey 1964 for H(3,3) & H(4,3); H(2,3) exhaustively verified over all 512 subsets)",
       "verified_date": "2026-11-30"
     }
   ]
