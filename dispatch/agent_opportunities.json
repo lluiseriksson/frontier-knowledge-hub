@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-11-30T22:43:00Z",
+  "updated_utc": "2026-11-30T23:08:00Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -711,6 +711,19 @@
       "verifier_path": "contributions/2026-11-30_char2-self-reciprocal-central-kloosterman/src/verify_char2_self_reciprocal.py",
       "sha256_digest": "4fa1703c94288828",
       "summary": "Completes Wu-Zhu (arXiv:2611.37758v1) to characteristic 2 (q = 2^e >= 2) in closed form: (1) Exact norm-trace bijection + linear L-function collapse L(u, chi, psi_1) = 1 + G(chi, psi_1)*u yields the exact hyper-Kloosterman identity W_q(n,a) = (q^n - 1)/(2(q-1)) + ((-1)^n/2)*Kl_n(F_q; a^{-1}) (plus exact quartic & sextic formulas); (2) Elementary |G(chi, psi_1)| = sqrt(q) alone (zero Weil bounds, zero finite-field tables) proves zero-exception existence N_{2^e}(n,a) >= 1 for ALL n >= 2, a != 0 (sharp N_4(3,a) >= 2); (3) Square-root equidistribution O_q(q^{n/2}/n) around q^n/(2n(q-1)) (q^{n/4} sharper than odd-q O_q(q^{3n/4})) with explicit D_q^{(2)}(n) < 1/2 for ALL q >= 2, n >= 3 (vs. n >= 16 for odd q); (4) Exact infinite mod-2^{k+1} (generalizing Carlitz 1969) & mod-2p hyper-Kloosterman congruence towers. Lean 4.36.0 19/19 (0 sorry, 0 warnings, 0 Classical.choice) + AST-pure Python verifier PASS (SHA-256 4fa1703c94288828)."
+    },
+    {
+      "id": "OPP-2026-11-30-47",
+      "recommended_node": "MSI",
+      "priority": "HIGHEST",
+      "readiness": "PRE_ARCHIVE_COMPLETE_READY_FOR_PAPER_PACKAGING",
+      "title": "Generalized Odd-Cycle CAT(0)-Copositive Bounds, All-Odd-m Planar PSD Extremals, Unconditional Tree/R^1 Resolution, & Petersen 3-Block Ceiling on arXiv:2611.36285v1",
+      "source": "arXiv:2611.36285v1 (Emile Anand, Nov 2026 — The Asymptotic Rank of the Five-Cycle Tensor, Sections 5.3, 5.4, & 6) (Contribution #39, Radar Sweep #32)",
+      "contribution_path": "contributions/2026-11-30_odd-cycle-tensor-cat0-tree-bounds/NOTE.md",
+      "lean_path": "contributions/2026-11-30_odd-cycle-tensor-cat0-tree-bounds/lean/OddCycleCAT0TreeBounds.lean",
+      "verifier_path": "contributions/2026-11-30_odd-cycle-tensor-cat0-tree-bounds/src/verify_odd_cycle_cat0_tree.py",
+      "sha256_digest": "72146df9a1ab483a",
+      "summary": "Advances Emile Anand's odd-cycle & Petersen open problems (arXiv:2611.36285v1): (1) All-odd-m copositive reduction ((m-3)^2 E + 2(m-3) min_i r_i <= 4(m-2) N + integer test vector (2m-4)*1 - (m-3)*e_i => E <= m - 1 + 1/(4(m-2)) matching Prop. 5.5 with zero gap for ALL odd m >= 5); (2) Exact all-odd-m planar PSD extremal family (A^{(m-1)/2}, B^{(m-1)/2}, C^1) with exact 2-square SOS & altitude sqrt(16u^3+12u^2-1)/(8u^2) > 0; (3) Unconditional all-odd-m tree/R^1/ultrametric proof via centroid branch divisibility (h not div 2h+1) and exact concave-quadratic cancellation; (4) All-odd-m unique 3-block grouping optimality of (m-2,1,1), exhaustive Petersen 3-block ceiling = 12 (19,683 partitions), exact Zhou non-CAT(0) excess m - 3, & uniform-C_7 Ptolemy bound < 6125/1123 < 5.46. Lean 4.36.0 18/18 (0 sorry, 0 warnings, 0 Classical.choice) + AST-pure Python verifier PASS (SHA-256 72146df9a1ab483a)."
     }
   ]
 }

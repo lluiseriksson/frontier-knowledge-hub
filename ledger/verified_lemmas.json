@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-11-30T22:43:00Z",
+  "updated_utc": "2026-11-30T23:08:00Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -1730,6 +1730,60 @@
         "Char2SelfReciprocalKloosterman.cert_odd_prime_congruences_F4_F8_F16"
       ],
       "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice, [propext]-only decide) + AST-pure exact-Z verifier SHA-256 4fa1703c94288828",
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-ODD-CYCLE-COPOSITIVE-EXTREMALS",
+      "domain": "algebraic-complexity-tensor-rank-metric-geometry",
+      "title": "All-Odd-m Copositive Reduction & Exact Planar PSD Extremal Family (A^{(m-1)/2}, B^{(m-1)/2}, C^1) for Odd-Cycle Graph Tensors",
+      "statement": "For every odd m >= 5, if a pseudometric P with J - 2P copositive satisfies the generalized selection inequality (m-3)^2 E(C_m) + 2(m-3) min_i r_i <= 4(m-2) N(C_m), then copositivity at the integer test vector v^{(m,i)} = (2m-4)*1 - (m-3)*e_i proves E(C_m) <= (2m-3)^2/(4(m-2)) = m - 1 + 1/(4(m-2)), matching Anand's Proposition 5.5 rectangular-grouping lower bound identically. Moreover, the 3-point planar isosceles triangle (A^{(m-1)/2}, B^{(m-1)/2}, C^1) with a*=(4u^2-1)/(4u^2), b*=(2u+1)/(4u), h*=sqrt(16u^3+12u^2-1)/(8u^2) > 0 (u=m-2) satisfies J - 2P* >= 0 via an exact 2-square SOS certificate and attains equality in both inequalities for every odd m >= 5.",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-11-30_odd-cycle-tensor-cat0-tree-bounds/lean/OddCycleCAT0TreeBounds.lean",
+      "lean_decls": [
+        "OddCycleCAT0TreeBounds.optimal_exponent_decomp",
+        "OddCycleCAT0TreeBounds.sq_shift_identity",
+        "OddCycleCAT0TreeBounds.copositive_reduction_all_odd_m",
+        "OddCycleCAT0TreeBounds.planar_altitude_strictly_positive",
+        "OddCycleCAT0TreeBounds.extremal_selection_equality",
+        "OddCycleCAT0TreeBounds.extremal_cycle_sum_exact"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + AST-pure exact-Q verifier SHA-256 72146df9a1ab483a",
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-ODD-CYCLE-TREE-SELECTION-ALL-M",
+      "domain": "algebraic-complexity-tensor-rank-metric-geometry",
+      "title": "Unconditional All-Odd-m Tree, R^1, & Ultrametric Selection Theorem via Centroid Divisibility & Concave-Quadratic Cancellation",
+      "statement": "For every odd m >= 5 and every m points z_0,...,z_{m-1} in any weighted tree T (including all R^1 configurations, ultrametrics, and finite R-trees), (m-3)^2 E(C_m) + 2(m-3) min_i r_i <= 4(m-2) N(C_m), whence E(C_m) <= m - 1 + 1/(4(m-2)) whenever J - 2P is copositive. Proved unconditionally via centroid branch divisibility ((m-1)/2 does not divide m) and the exact factorization k(m-2)(m-1-2k) - (m-3)(m-2k) = (k-1)((m-2)(m-3-2k) + 2(m-3)) >= 0 for all 1 <= k <= (m-3)/2.",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-11-30_odd-cycle-tensor-cat0-tree-bounds/lean/OddCycleCAT0TreeBounds.lean",
+      "lean_decls": [
+        "OddCycleCAT0TreeBounds.cut_bound_larger_side",
+        "OddCycleCAT0TreeBounds.concave_quadratic_cancellation",
+        "OddCycleCAT0TreeBounds.cut_bound_smaller_side_centroid_branch",
+        "OddCycleCAT0TreeBounds.centroid_branch_exists",
+        "OddCycleCAT0TreeBounds.tree_conic_closure"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + AST-pure exact-Q verifier SHA-256 72146df9a1ab483a",
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-ODD-CYCLE-GROUPING-PETERSEN-PTOLEMY",
+      "domain": "algebraic-complexity-tensor-rank-metric-geometry",
+      "title": "All-Odd-m Unique 3-Block Grouping Optimality of (m-2,1,1), Petersen 3-Block Ceiling = 12, & Exact Zhou/Ptolemy Separation",
+      "statement": "Generalizing Anand (arXiv:2611.36285v1) Prop. 5.2 to all odd m >= 5: (m-2,1,1) uniquely maximizes omega_F(a,b,c) over all 3-block Eulerian groupings of C_m. Exhaustively across all 3^9 = 19,683 3-block partitions of the Petersen graph (73 distinct triples), max omega_F(a,b,c) = 12 (zero triples > 12). For every odd m >= 5, the non-CAT(0) Zhou metric violates the generalized selection inequality by exact excess m - 3 > 0 and Ptolemy by 2x; for uniform-chord C_7 Ptolemaic metrics, Ptolemy forces u = (s_2+s_3)/s_1 >= u* (u^3+u^2-2u-1=0) and E(C_7) < 6125/1123 < 5.46 < 49/8.",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-11-30_odd-cycle-tensor-cat0-tree-bounds/lean/OddCycleCAT0TreeBounds.lean",
+      "lean_decls": [
+        "OddCycleCAT0TreeBounds.rect_gap_le_c_sq",
+        "OddCycleCAT0TreeBounds.grouping_c_ge_2_suboptimal",
+        "OddCycleCAT0TreeBounds.grouping_c1_b_ge_2_flat",
+        "OddCycleCAT0TreeBounds.grouping_c1_b1_strictly_increasing",
+        "OddCycleCAT0TreeBounds.zhou_metric_exact_excess",
+        "OddCycleCAT0TreeBounds.cert_uniform_C7_ptolemy_cubic",
+        "OddCycleCAT0TreeBounds.cert_odd_cycle_window_5_7_9_11"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice, 2 zero-axiom certs) + AST-pure exact-Q verifier SHA-256 72146df9a1ab483a",
       "verified_date": "2026-11-30"
     }
   ]
