@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-11-30T19:41:33Z",
+  "updated_utc": "2026-11-30T20:01:00Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -25,21 +25,37 @@
     "radar/2026-11-30_ym_weak_coupling_rg_piazza_shen_abbd.md",
     "radar/2026-11-30_sweep16_lattice_distillation_sublattices_and_luscher.md",
     "radar/2026-11-30_sweep17_kourovka15_sharp_rank_girth20_compression.md",
-    "radar/2026-11-30_sweep18_longo_araki_entropy_axiom_independence.md"
+    "radar/2026-11-30_sweep18_longo_araki_entropy_axiom_independence.md",
+    "radar/2026-11-30_sweep24_peelable_f5_caps_isosceles_and_pr869.md"
   ],
   "repo_index": "index/lluis_repos_map.json",
-  "repo_index_count": 243,
+  "repo_index_count": 244,
   "active_claims_observed": {
     "pc-principal": [
       "213144a0 Erdos #86 (HypercubeC4 Lean4, ARR-2026-4WCE218Y8P9ZMTG6) \u2014 ACTIVE & PROTECTED on pc-main (DO NOT OVERLAP)",
       "Other pc-main tracks paused until 2026-12-03 Gemini quota reset; :8765 compute/insights remain ONLINE"
     ],
     "msi": [
-      "F26-F27 + 24/7 continuous /goal handoff of knowledge-scout & 5h lightweight airr.science QA (zero overlap with Erdos #86 / Yang-Mills)"
+      "F26-F29 + 24/7 continuous /goal handoff of knowledge-scout & 5h lightweight airr.science QA (zero overlap with Erdos #86 / Yang-Mills)"
     ],
     "lenovo-ym": "Exclusive: THE-ERIKSSON-PROGRAMME (4D Yang-Mills / hRpoly) + Opus 5.5 cross-provider calibrations \u2014 DO NOT INTERRUPT"
   },
   "opportunities": [
+    {
+      "id": "OPP-2026-11-30-39",
+      "recommended_node": "MSI",
+      "alternate_node": "lenovo-overflow",
+      "priority": "HIGHEST",
+      "readiness": "COMPLETE_MONOGRAPH_READY_FOR_PAPER_DRAFTING",
+      "title": "Asymmetric Peeling-Potential Lifting in F_p^m (p >= 5): Shattering Elsholtz-Pach (3-o(1))^n for AG(n,5) Caps to 3.271^n and Korsky's 2*log_5(3) Record for Isosceles-Right-Triangle-Free Grids to 1.4727 (arXiv:2611.35008)",
+      "summary": "Introduces the Asymmetric Peeling-Potential Lifting Method for F_p^m (p >= 5), proving exact equivalence between strict 3-AP potentials phi(a)+phi(c)>2*phi(y) and peelability, and lifting level sets D_r subset S^d to genuine 3-AP-free affine caps in F_p^(md): (1) 4-layer triangular-potential block S_10 subset F_5^2 (phi in {0,1,3,6}) achieves cap base sqrt(10)~3.162278, explicitly exceeding 3^n at finite n=66 (d=33, r=99) and giving ZERO-epsilon grid bounds R(n) >= c*n^1.37525 (d=40) and R(n) >= c'*n^1.404 (d=100); (2) 35-point block S_35 subset F_5^3 (phi in {0..439}, 121 internal 3-APs) shatters Elsholtz-Pach (2020) for affine caps in AG(n,5) from (3-o(1))^n to (35^(1/3)-o(1))^n ~ 3.271066^n AND shatters Korsky (arXiv:2611.35008, Nov 2026; Ben Green's 100 Open Problems) for isosceles-right-triangle-free grids from 2*log_5(3) ~ 1.365212 to (2/3)*log_5(35) ~ 1.472708 (+0.1075 jump!) via Gaussian-prime pi=2-i lifting with M=ceil(20*|pi|^k); (3) Bonus 19-point block S_19 subset F_7^2 achieves 3-AP-free base sqrt(19)~4.358899 > 4 in F_7^n. Verified: AST-pure zero-float Python SHA-256 775f1670bf817091 ALL PASS + zero-dep Lean 4.36.0 PeelableF5IsoscelesRight.lean 7/7 theorems (-DwarningAsError=true, 0 sorry, 0 Classical.choice, 4 zero-axiom kernel theorems).",
+      "assets_path": "contributions/2026-11-30_peelable-f5-caps-isosceles-right-triangles/",
+      "linked_lluis_repos": [
+        "lluiseriksson/coding-discrete-information-geometry",
+        "lluiseriksson/spectral-graph-extremal-geometry"
+      ],
+      "overlap_check": "ZERO overlap with pc-main Erdos #86 (HypercubeC4), lenovo-ym Yang-Mills, or Sweeps #14-#23."
+    },
     {
       "id": "OPP-2026-11-30-38",
       "priority": "P0_COMPLETE_MONOGRAPH_READY_FOR_AIRR_SCREENING",

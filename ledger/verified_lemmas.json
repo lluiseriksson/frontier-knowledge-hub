@@ -1416,6 +1416,37 @@
       ],
       "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice, 0 Quot.sound, 3 zero-axiom thms) + AST-pure Python Z SHA-256 69ba86479961c724",
       "verified_date": "2026-11-30"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-PEELABLE-FP-LEVELSET-LIFTING",
+      "domain": "additive-combinatorics-finite-geometry-caps",
+      "title": "Exact Peeling-Potential Equivalence & Universal All-d Level-Set 3-AP-Freeness Lifting in F_p^m (p >= 5)",
+      "statement": "A finite subset S of F_p^m admits a strict 3-AP potential phi(a)+phi(c) > 2*phi(y) for all nontrivial a+c = 2y (mod p) iff S is peelable. For every d >= 1 and level r, the level set D_r = {x in S^d : sum_j phi(x_j) = r} in F_p^(md) is 100% 3-AP-free (and an affine cap for p=5), yielding max_r |D_r| >= |S|^d / (Phi_max*d + 1). Explicit zero-axiom kernel-certified blocks S_10 subset F_5^2 (phi in {0,1,3,6}, 13 3-APs), S_35 subset F_5^3 (phi in {0..439}, 121 3-APs), and S_19 subset F_7^2 (phi in {0..220}, 52 3-APs) prove r_3(F_5^n) >= Omega(35^(n/3)/n) = (3.271066...-o(1))^n (breaking Elsholtz-Pach 2020's (3-o(1))^n, explicitly exceeding 3^n at n=66) and r_3(F_7^n) >= Omega(19^(n/2)/n) = (4.358898...-o(1))^n.",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-11-30_peelable-f5-caps-isosceles-right-triangles/lean/PeelableF5IsoscelesRight.lean",
+      "lean_decls": [
+        "PeelableF5IsoscelesRight.sumPhi_ap_ge",
+        "PeelableF5IsoscelesRight.level_set_3ap_free_universal",
+        "PeelableF5IsoscelesRight.S10_F5_2_certified",
+        "PeelableF5IsoscelesRight.S35_F5_3_certified",
+        "PeelableF5IsoscelesRight.S19_F7_2_certified"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice, 4 zero-axiom thms) + zero-float exact integer Python SHA-256 775f1670bf817091",
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-ISOSCELES-RIGHT-GRID-RECORD-14727",
+      "domain": "discrete-geometry-additive-combinatorics",
+      "title": "Gaussian-Prime pi = 2 - i Lifting of Arbitrary 3-AP-Free F_5^N Blocks: Shattering Korsky's 2*log_5(3) Isosceles-Right-Triangle Grid Record to (2/3)*log_5(35) ~ 1.472708 (and Zero-Epsilon > 1.404)",
+      "statement": "For all integer digits a,b,c, (2-i) | ((c-a) - i*(b-a)) in Z[i] iff 5 | (a+c-2b). Lifting any 3-AP-free D subset {0,1,2,3,4}^N via base-(2-i) expansions and M = ceil(20*|2-i|^k) yields R(n) >= c_D * n^((2/N)*log_5|D|) with zero -epsilon loss for fixed D. Applied to S_35 subset F_5^3 and S_10 subset F_5^2, this proves R(n) >= Omega_eps(n^((2/3)*log_5(35) - eps)) = Omega_eps(n^(1.47270797... - eps)) (jumping +0.1075 above Korsky's arXiv:2611.35008 record 2*log_5(3) ~ 1.365212), plus concrete zero-epsilon bounds R(n) >= c_40 * n^1.37525 (d=40) and R(n) >= c_100 * n^1.404 (d=100).",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-11-30_peelable-f5-caps-isosceles-right-triangles/lean/PeelableF5IsoscelesRight.lean",
+      "lean_decls": [
+        "PeelableF5IsoscelesRight.gaussian_pi_2_minus_i_iff",
+        "PeelableF5IsoscelesRight.exponent_beats_korsky_and_elsholtz_pach"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + zero-float exact integer DP & Z[i] verifier SHA-256 775f1670bf817091",
+      "verified_date": "2026-11-30"
     }
   ]
 }

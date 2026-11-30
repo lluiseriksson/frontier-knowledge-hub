@@ -1,0 +1,77 @@
+{
+  "S10_F5_2": {
+    "field": "F_5^2",
+    "internal_3aps": 13,
+    "max_phi": 6,
+    "min_potential_margin": 1,
+    "peel_layers": 4,
+    "size": 10,
+    "verified": true
+  },
+  "S19_F7_2": {
+    "field": "F_7^2",
+    "internal_3aps": 52,
+    "max_phi": 220,
+    "min_potential_margin": 1,
+    "peel_layers": 10,
+    "size": 19,
+    "verified": true
+  },
+  "S35_F5_3": {
+    "field": "F_5^3",
+    "internal_3aps": 121,
+    "max_phi": 439,
+    "min_potential_margin": 1,
+    "peel_layers": 12,
+    "size": 35,
+    "verified": true
+  },
+  "concrete_caps_and_grid": {
+    "F_5^4": {
+      "r": 4,
+      "size": 18,
+      "zero_collinear_triples": true
+    },
+    "F_5^6": {
+      "r": 10,
+      "size": 162,
+      "zero_collinear_triples": true
+    },
+    "gaussian_grid_L_W2": {
+      "M": 100,
+      "base_cap_size": 18,
+      "grid_points": 324,
+      "zero_isosceles_right_triangles": true
+    }
+  },
+  "contribution": "Contribution #30 / OPP-2026-11-30-39",
+  "exact_dp_and_exponents": {
+    "S10_exp_lb": "14306/10000",
+    "S19_F7_cap_lb": "4358/1000",
+    "S35_cap_lb": "3271/1000",
+    "S35_exp_lb": "14727/10000",
+    "first_zero_eps_beat_3_pow_n": {
+      "beats_3_pow_n": true,
+      "d": 33,
+      "n_dim": 66,
+      "r": 99
+    },
+    "korsky_exp_ub": "13653/10000",
+    "zero_eps_d100": {
+      "d": 100,
+      "n_dim": 200,
+      "r": 300,
+      "zero_eps_exp_lb": "1404/1000 = 1.404"
+    },
+    "zero_eps_d40": {
+      "d": 40,
+      "n_dim": 80,
+      "r": 120,
+      "zero_eps_exp_lb": "5501/4000 = 1.37525"
+    }
+  },
+  "target_papers": [
+    "S. Korsky (arXiv:2611.35008, Nov 2026)",
+    "C. Elsholtz & P. P. Pach (Designs, Codes and Cryptography 88, 2020)"
+  ]
+}
