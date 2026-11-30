@@ -422,7 +422,7 @@
       "priority": "HIGH",
       "readiness": "CROSS_DOMAIN_BRIDGE",
       "title": "Derandomized Sunflowers (arXiv:2611.23109) + OpenAI Family 379 Exponential Sunflowers -> Sharp Base & Radical Circuit Lower Bounds",
-      "summary": "UPDATED 2026-11-30: kolinhuang0427/open-math-results resolved Question 3 of Cavalar et al. (arXiv:2611.23109v1) via Margulis-Gabber-Galil expanders + xc(Newt(P)) duality (DO NOT DUPLICATE Q3!). PIVOT DIRECTLY TO: (1) Open Question 1 — sharp O((1/q)*log(w/delta))^w bound for t-wise independent robust sunflowers with t = O~(w + log(1/delta)), bridging lluiseriksson/sunflower-base-certificates & OpenAI Family 379; (2) Slashing Kolin Huang Theorem 2 massive constant-degree threshold d_0 = 25,690,112 via extension-complexity-nonadditivity-certificates & Contribution #8 (jukna-counting-schnorr-resolution).",
+      "summary": "UPDATED 2026-11-30 (Sweep #22 -> OPP-2026-11-30-36, Contribution #28): kolinhuang0427/open-math-results resolved Question 3 of Cavalar et al. (arXiv:2611.23109v1) via Margulis-Gabber-Galil expanders + xc(Newt(P)) duality (DO NOT DUPLICATE Q3!). Contribution #28 (OPP-36) now proves: (1) Exact Method-of-Moments Impossibility Barrier on K_{r,...,r}^{(w)} (r > (1-q)/(q*(2^{1/w}-1)) even at t = infty!), ruling out any moment-method route to Q1; (2) Forensic Multinomial-Cayley repair of Cavalar et al.'s Stirling-drop bug (writeup.tex L1090/L1128, c_1 >= 2m - p); (3) Explicit Dual-BCH / Dual-Golay t-wise lower bounds (r >= (w/delta)^{1/floor(t/2)} - 1 => t = Omega(log(w/delta)/log log(w/delta))) & pure-Q Krawtchouk dual-LP exact tightness. Remaining open frontier: positive derandomized encoding/peeling argument (bridging sunflower-base-certificates) to close t between Omega(log(w/delta)/log log(w/delta)) and O(w log(1/delta)), plus slashing Kolin Theorem 2's d_0 = 25,690,112.",
       "linked_lluis_repos": [
         "lluiseriksson/sunflower-base-certificates",
         "lluiseriksson/openai-erdos-rado-sunflower-certificates",
@@ -549,6 +549,19 @@
       "verifier_path": "contributions/2026-11-30_sun-conjecture-general-shift-counterexample-and-collapse/src/verify_sun_general_shift.py",
       "sha256_digest": "5b056a41f91e8697",
       "summary": "Disproves naive q > 7 for general nonzero shifts a_0 in F_q^* via forced-C_4 counterexample G(F_11, 2) (N(2)=N(9)={3,8}, Lean 4.36.0 [propext]-only); extends double-squeeze to primitive shifts proving Hamiltonicity unconditionally for ALL q >= 8,100 (0-axiom Lean) and collapsing Luo-She 18,888,871 -> 4,621 (47 exceptions E_47 = E_44 U {73,691,1321}); introduces pure-integer conjugate-pair Tr(B^4)/2 bound killing q = 4,621 directly; verifies 961 orbit cycles proving (11,2) is the sole counterexample across all 7 < q <= 169 and all a_0 in F_q^*. Lean 4.36.0 7/7 (0 sorry, 0 Classical.choice) + Python SHA-256 5b056a41f91e8697."
+    },
+    {
+      "id": "OPP-2026-11-30-36",
+      "recommended_node": "MSI",
+      "priority": "HIGH",
+      "readiness": "PRE_ARCHIVE_COMPLETE_READY_FOR_PAPER_PACKAGING",
+      "title": "Method-of-Moments Impossibility Barrier (Even at t = infty), Forensic Stirling-Drop Multinomial-Cayley Repair, Dual-BCH/Golay t-Wise Lower Bounds, & Pure-Q Krawtchouk Tightness for Derandomized Sunflowers (arXiv:2611.23109v1, Q1)",
+      "source": "arXiv:2611.23109v1 (Cavalar-Fabris-Mukhopadhyay-Srinivasan-Yehudayoff) + kolinhuang0427/open-math-results/targets/cavalar-2611.23109-derand-sunflowers (Contribution #28, Radar Sweep #22; advances OPP-2026-11-29-07 Q1)",
+      "contribution_path": "contributions/2026-11-30_derand-sunflower-moments-barrier-and-bch/NOTE.md",
+      "lean_path": "contributions/2026-11-30_derand-sunflower-moments-barrier-and-bch/lean/DerandSunflowerBarriers.lean",
+      "verifier_path": "contributions/2026-11-30_derand-sunflower-moments-barrier-and-bch/src/verify_derand_sunflower_barriers.py",
+      "sha256_digest": "d7bdf21a3feeb516",
+      "summary": "Establishes four exact results on Cavalar et al. (arXiv:2611.23109v1) Sec. 3 & Question 1 without duplicating Kolin Huang's Q3: (1) Exact Method-of-Moments Impossibility Barrier on K_{r,...,r}^{(w)} proving Var(Y)/mu^2 = (1+(1-q)/(qr))^w - 1 and E[(Y-mu)^p]/mu^p >= ((1+(1-q)/(qr))^w - 1)^{p/2} for all even p >= 2, ruling out any moment bound on Y below r = ((1-q)/(q ln 2))*w even at t = infty; (2) Forensic audit of writeup.tex L1090/L1128 silent Stirling partition-count drop ((p-1)!! = 105 missing at p=8,m=4,c1=0) + clean Multinomial-Cayley cancellation repair (a^a <= 4^a*a!, p! <= m!*p^{p-m}, sharp c_1 >= 2m - p); (3) Explicit Dual-BCH / Dual-Golay t-wise lower bounds forcing r >= (w/delta)^{1/floor(t/2)} - 1 and t = Omega(log(w/delta)/log log(w/delta)); (4) Pure-Q Krawtchouk dual-LP upper bound (sum_{j=0}^k C(r,j)(q/(1-q))^j)^{-1} with exact equality on Hadamard (all m) and Dual Perfect Binary Golay [23,11,8] (t=6, Pr[0^{23}] = 1/2048). Lean 4.36.0 8/8 (0 sorry, 0 Classical.choice) + Python SHA-256 d7bdf21a3feeb516."
     }
   ]
 }

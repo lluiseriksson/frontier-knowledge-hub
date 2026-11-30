@@ -1248,6 +1248,38 @@
       ],
       "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice, 0-axiom tables) + AST-pure Python Q SHA-256 5b056a41f91e8697",
       "verified_date": "2026-11-30"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-DERAND-SUNFLOWER-MOMENTS-BARRIER-AND-REPAIR",
+      "domain": "extremal-combinatorics-pseudorandomness-sunflowers",
+      "title": "Exact Method-of-Moments Impossibility Barrier on K_{r,...,r}^{(w)} (Even at t = infty) & Forensic Multinomial-Cayley Repair of Cavalar et al. Theorem 3.1 (arXiv:2611.23109v1)",
+      "statement": "On the canonical exact r-spread w-DNF K_{r,...,r}^{(w)} (N = r^w terms, empty core), Var(Y)/mu^2 = (1 + (1-q)/(qr))^w - 1 exactly and E[(Y-mu)^p]/mu^p >= ((1+(1-q)/(qr))^w - 1)^{p/2} for every even p >= 2; thus no refinement of Cavalar et al.'s moment method on Y gives a nontrivial (< 1) bound unless r > (1-q)/(q*(2^{1/w}-1)) >= ((1-q)/q)*w (even at t = infty), proving Question 1's ALWZ spreadness O((1/q)*log(w/delta)) cannot be reached via moments of Y. Forensically identifies Cavalar et al.'s silent omission of the set-partition count S_{c_1}(p,m) in writeup.tex L1128 after L1090's a_j <= p (missing (p-1)!! = 105 at p=8,m=4,c_1=0) and repairs Theorem 3.1 cleanly via exact Multinomial-Cayley cancellation (a^a <= 4^a*a!, p! <= m!*p^{p-m}, sharp 2x-tighter singleton floor c_1 >= 2m - p).",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-11-30_derand-sunflower-moments-barrier-and-bch/lean/DerandSunflowerBarriers.lean",
+      "lean_decls": [
+        "DerandSunflowerBarriers.nat_bernoulli_lower",
+        "DerandSunflowerBarriers.method_of_moments_variance_barrier",
+        "DerandSunflowerBarriers.exact_singleton_floor_sharp",
+        "DerandSunflowerBarriers.fact_le_fact_mul_pow",
+        "DerandSunflowerBarriers.binom_fact_identity",
+        "DerandSunflowerBarriers.cayley_factorial_absorption"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + AST-pure Python Q SHA-256 d7bdf21a3feeb516 (4,360 partitions p=2..8 + brute-force K_{r,...,r}^{(w)})",
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-DERAND-SUNFLOWER-BCH-GOLAY-KRAWTCHOUK",
+      "domain": "extremal-combinatorics-coding-theory-pseudorandomness",
+      "title": "Explicit Dual-BCH / Dual-Golay t-Wise Independence Lower Bounds (r >= (w/delta)^{1/floor(t/2)} - 1) & Pure-Q Krawtchouk Dual-LP Exact Tightness for Robust Sunflowers",
+      "statement": "Under w independent copies of a binary 2k-wise independent linear code C of length r (q = 1/2), Pr[K_{r,...,r}^{(w)} = 0] = 1 - (1 - |C|^{-1})^w; primitive dual-BCH codes (|C| <= (r+1)^k) force r >= (w/delta)^{1/floor(t/2)} - 1 and hence t = Omega(log(w/delta)/log log(w/delta)) to reach ALWZ spreadness O(log(w/delta)). Matching pure-Q Krawtchouk polynomial P_k(x) = sum_{|S|<=k} prod_{i in S} (q - x_i)/(1-q) proves Pr[x = 0^r] <= (sum_{j=0}^k C(r,j)*(q/(1-q))^j)^{-1} for every 2k-wise independent distribution, attained with exact equality by Hadamard codes (k=1, r=2^m-1, all m) and the Dual Perfect Binary Golay [23,11,8] code (k=3, t=6, r=23, Pr[0^{23}] = 1/2048 = (1+23+253+1771)^{-1}).",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-11-30_derand-sunflower-moments-barrier-and-bch/lean/DerandSunflowerBarriers.lean",
+      "lean_decls": [
+        "DerandSunflowerBarriers.bch_barrier_monotone_base",
+        "DerandSunflowerBarriers.hadamard_krawtchouk_tightness"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + AST-pure Python Q SHA-256 d7bdf21a3feeb516 (Hadamard r=3,7,15 + Dual-BCH [15,8] all 1,365 4-tuples + Dual-Golay [23,11,8] primal d=7)",
+      "verified_date": "2026-11-30"
     }
   ]
 }
