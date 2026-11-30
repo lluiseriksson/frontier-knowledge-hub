@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-11-30T22:29:00Z",
+  "updated_utc": "2026-11-30T22:43:00Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -698,6 +698,19 @@
       "verifier_path": "contributions/2026-11-30_clique-isolation-extremal-orders/src/verify_clique_isolation_extremal.py",
       "sha256_digest": "809d057be9c497c9",
       "summary": "Resolves the extremal order problem for Borg-Farrugia's clique isolation sequences (arXiv:2611.37864v1) with three original theorems: (1) Universal sum bound sum_{k>=1} iota(G,k) <= |V(G)| with equality iff G is a cluster graph, proving n_min(a) = sum a_i is attained uniquely by B_a; (2) Strong domination-clique-isolation inequality iota(G,1) + k*iota(G,k) <= n for ALL k >= 3 and connected G != K_k, strictly strengthening Borg-Fenech-Kaemawichanurat (2020) (k+1)*iota(G,k) <= n; (3) Unified connected construction G_a^{opt} cutting BF's connectivity overhead from a_1 to max(a_2, a_1-a_2) (up to 2x reduction) and pinning down exact n_min^c(a) across five infinite families (including plateau-tail (a_1, a_k,...,a_k) hitting exact Theorem 2 equality a_1 + k*a_k with zero gap), plus exact n_min^c(3,2)=7 and n_min^c(2,2,1)=6. Lean 4.36.0 24/24 (0 sorry, 0 warnings, 0 Classical.choice) + AST-pure Python verifier PASS (SHA-256 809d057be9c497c9)."
+    },
+    {
+      "id": "OPP-2026-11-30-46",
+      "recommended_node": "MSI",
+      "priority": "HIGHEST",
+      "readiness": "PRE_ARCHIVE_COMPLETE_READY_FOR_PAPER_PACKAGING",
+      "title": "Complete Characteristic-2 Theory for Central Coefficients of Self-Reciprocal Irreducible Polynomials: Exact Linear L-Function Hyper-Kloosterman Identity, Zero-Exception Existence (n >= 2), Square-Root Equidistribution (n >= 3), & Mod-2^{k+1}/2p Congruence Towers (Completing Wu-Zhu arXiv:2611.37758v1)",
+      "source": "arXiv:2611.37758v1 (Hongfeng Wu & Li Zhu, 27 Nov 2026 — Central coefficients of self-reciprocal irreducible polynomials over finite fields of odd order) (Contribution #38, Radar Sweep #31)",
+      "contribution_path": "contributions/2026-11-30_char2-self-reciprocal-central-kloosterman/NOTE.md",
+      "lean_path": "contributions/2026-11-30_char2-self-reciprocal-central-kloosterman/lean/Char2SelfReciprocalKloosterman.lean",
+      "verifier_path": "contributions/2026-11-30_char2-self-reciprocal-central-kloosterman/src/verify_char2_self_reciprocal.py",
+      "sha256_digest": "4fa1703c94288828",
+      "summary": "Completes Wu-Zhu (arXiv:2611.37758v1) to characteristic 2 (q = 2^e >= 2) in closed form: (1) Exact norm-trace bijection + linear L-function collapse L(u, chi, psi_1) = 1 + G(chi, psi_1)*u yields the exact hyper-Kloosterman identity W_q(n,a) = (q^n - 1)/(2(q-1)) + ((-1)^n/2)*Kl_n(F_q; a^{-1}) (plus exact quartic & sextic formulas); (2) Elementary |G(chi, psi_1)| = sqrt(q) alone (zero Weil bounds, zero finite-field tables) proves zero-exception existence N_{2^e}(n,a) >= 1 for ALL n >= 2, a != 0 (sharp N_4(3,a) >= 2); (3) Square-root equidistribution O_q(q^{n/2}/n) around q^n/(2n(q-1)) (q^{n/4} sharper than odd-q O_q(q^{3n/4})) with explicit D_q^{(2)}(n) < 1/2 for ALL q >= 2, n >= 3 (vs. n >= 16 for odd q); (4) Exact infinite mod-2^{k+1} (generalizing Carlitz 1969) & mod-2p hyper-Kloosterman congruence towers. Lean 4.36.0 19/19 (0 sorry, 0 warnings, 0 Classical.choice) + AST-pure Python verifier PASS (SHA-256 4fa1703c94288828)."
     }
   ]
 }
