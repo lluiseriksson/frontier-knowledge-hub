@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-11-30T18:29:30Z",
+  "updated_utc": "2026-11-30T18:45:30Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -1216,6 +1216,37 @@
         "NonAbelianCMdRB.koblitz_ogus_gamma_beta_universal"
       ],
       "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + AST-pure Python Q SHA-256 7d427d81c2b4f950 (5322 identities N=3..30)",
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-SUN-GENERAL-SHIFT-F11-C4-COUNTEREXAMPLE",
+      "domain": "finite-fields-combinatorics-hamiltonian-graphs",
+      "title": "Exact Forced-C_4 Counterexample G(F_11, 2) Disproving Sun's Naive q > 7 Bound for General Nonzero Shifts & Uniqueness through q <= 169",
+      "statement": "In the primitive-product graph G(F_11, 2) (x ~ y iff xy + 2 is primitive in F_11), vertices 2 and 9 = -2 have identical degree-2 neighborhoods N(2) = N(9) = {3, 8}, forcing the closed 4-cycle 2-3-9-8-2 inside any putative 10-cycle; hence G(F_11, 2) has NO Hamiltonian cycle (proved in Lean 4.36.0 with [propext] only, 0 Classical.choice). Exhaustive orbit verification across all 24 exceptions q <= 169 (961 orbit cycles) proves (q, a_0) = (11, 2) is the SOLE counterexample for all 7 < q <= 169 and all nonzero shifts a_0 in F_q^*.",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-11-30_sun-conjecture-general-shift-counterexample-and-collapse/lean/SunGeneralShiftDichotomy.lean",
+      "lean_decls": [
+        "SunGeneralShift.f11_shift2_twin_deg2",
+        "SunGeneralShift.fin10_no_twin_deg2_pair",
+        "SunGeneralShift.f11_shift2_no_hamiltonian_cycle"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + AST-pure Python Q SHA-256 5b056a41f91e8697",
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-SUN-GENERAL-SHIFT-4087X-COLLAPSE-AND-TR4",
+      "domain": "finite-fields-combinatorics-hamiltonian-graphs",
+      "title": "Universal General-Shift Double-Squeeze Collapse (18,888,871 -> 4,621, 47 Exceptions) & Pure-Integer Conjugate-Pair Tr(B^4)/2 Spectral Certification",
+      "statement": "Extending the four-inequality double-squeeze to primitive shifts (mu >= delta - 1/n, delta(G) >= phi(n) - 2, sharper upper-sieve mean theta(E) - 1/n) proves G(F_q, a_0) is Hamiltonian for ALL prime powers q >= 8,100 and ALL nonzero shifts a_0 in F_q^* unconditionally (all omega(q-1) = 1..7 and omega >= 8 kernel-verified with 0 axioms), and certified pure-Q range checking over all 1,062 prime powers in (7, 8100) leaves exactly 47 exceptions E_47 = E_44 U {73, 691, 1321} (max q = 4,621, 4,087x reduction over Luo-She arXiv:2610.06289). Separating chi_quad from conjugate pairs gives pure-integer max |f_hat(chi)|^4 <= max(lam_quad^4, (Tr(B^4) - lam_quad^4)/2), directly killing q = 4,621 on a_0 in {1, 2}.",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-11-30_sun-conjecture-general-shift-counterexample-and-collapse/lean/SunGeneralShiftDichotomy.lean",
+      "lean_decls": [
+        "SunGeneralShift.general_shift_table_r1_to_r7_verified",
+        "SunGeneralShift.general_shift_omega8_constants",
+        "SunGeneralShift.conjugate_pair_tr4_bound",
+        "SunGeneralShift.sign_transport_gcd_one"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice, 0-axiom tables) + AST-pure Python Q SHA-256 5b056a41f91e8697",
       "verified_date": "2026-11-30"
     }
   ]

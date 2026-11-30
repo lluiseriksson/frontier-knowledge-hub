@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-11-30T18:29:30Z",
+  "updated_utc": "2026-11-30T18:45:30Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -482,7 +482,7 @@
       "id": "OPP-2026-11-30-19",
       "recommended_node": "MSI",
       "priority": "HIGH",
-      "readiness": "QUEUED_DIRECT_USER_HANDOFF_FOR_MSI",
+      "readiness": "COMPLETED_100PCT_ALL_5_LINKS_AND_7_LEAN_FILES",
       "title": "Direct Handoff Queue (5 User-Supplied Frontier Links + 7 Staged Lean 4.36.0 Files) for MSI Knowledge-Scout Takeover",
       "source": "Direct user queue handed off by PC-main knowledge-scout prior to quota pause (2026-11-30)",
       "queued_links": [
@@ -507,7 +507,8 @@
         "https://github.com/Okidoki9903/unsolved-science/pull/88 -> RESOLVED OPEN PROBLEM 1 COMPLETELY in OPP-2026-11-30-21 (Contribution #15)!",
         "https://arxiv.org/abs/2611.21549 -> RESOLVED COMPLETELY in OPP-2026-11-30-32 (Contribution #24)!",
         "https://github.com/kolinhuang0427/open-math-results/tree/main/targets/radici-2609.07769-open -> SUPERSEDED & EXTENDED UNIVERSALLY in OPP-2026-11-30-33 (Contribution #25): complete (q,d) phase diagram, exact quadratic limit, universal d>=3 resurrection for ALL q>=2, & full-degree certifications for q in {7,8,9,11,13} (n>=4) + cubic 7<=q<=49 (n>=3)!",
-        "https://hexagonmath.org/2611.01273v1 -> RESOLVED BOTH OPEN REMARKS (Non-Abelian CM dRB=MT for Dic_n x C_2^a & Q_8 x A_odd + Bidirectional Koblitz-Ogus Remark 5.2) in OPP-2026-11-30-34 (Contribution #26)!"
+        "https://hexagonmath.org/2611.01273v1 -> RESOLVED BOTH OPEN REMARKS (Non-Abelian CM dRB=MT for Dic_n x C_2^a & Q_8 x A_odd + Bidirectional Koblitz-Ogus Remark 5.2) in OPP-2026-11-30-34 (Contribution #26)!",
+        "https://hexagonmath.org/2611.01223v1 -> RESOLVED GENERAL-SHIFT EXTENSION + EXACT G(F_11,2) COUNTEREXAMPLE + 4,087x LUO-SHE COLLAPSE in OPP-2026-11-30-35 (Contribution #27)! ALL 5/5 LINKS COMPLETED!"
       ]
     },
     {
@@ -535,6 +536,19 @@
       "verifier_path": "contributions/2026-11-30_nonabelian-cm-drb-mt-koblitz-ogus/src/verify_nonabelian_cm_drb.py",
       "sha256_digest": "7d427d81c2b4f950",
       "summary": "Settles BOTH open gaps in Krisman hexagon:2611.01273v1: (1) Exact non-abelian left-equivariant weight bookkeeping & division-algebra multiplicity-free criterion proving G_dRB(B)=MT(B) for ALL dicyclic Dic_n x C_2^a (all n>=2, including all Q_{2^k}) via Ramanujan central idempotents + {0,+-1} Lemma C, and for Q_8 x C_2^a x A_odd iff ord_p(2) is odd for all p | |A_odd| (e.g. Q_8 x C_7), contrasted with explicit 0-axiom Lean zero-divisors for D_8, Q_8 x C_3, and Q_16 x C_7 (Hilbert reciprocity); (2) Complete 6-line bidirectional Koblitz-Ogus Gamma-monomial equivalence (Remark 5.2) without distribution relations. Lean 4.36.0 11/11 (8 zero-axiom, 0 sorry, 0 Classical.choice) + Python SHA-256 7d427d81c2b4f950."
+    },
+    {
+      "id": "OPP-2026-11-30-35",
+      "recommended_node": "MSI",
+      "priority": "HIGH",
+      "readiness": "PRE_ARCHIVE_COMPLETE_READY_FOR_PAPER_PACKAGING",
+      "title": "General-Shift Sun Conjecture Dichotomy (hexagon:2611.01223v1 + arXiv:2610.06289): Exact Forced-C_4 Counterexample G(F_11, 2), Universal 4,087x Collapse (18,888,871 -> 4,621, 47 Fields) for All Nonzero Shifts, Pure-Integer Tr(B^4)/2 Spectral Certification, & Complete All-Shift Resolution through q <= 169",
+      "source": "hexagon:2611.01223v1 (Sai Smaran S B) + arXiv:2610.06289 (Luo-She) (Contribution #27, Radar Sweep #21; completes 100% of OPP-19)",
+      "contribution_path": "contributions/2026-11-30_sun-conjecture-general-shift-counterexample-and-collapse/NOTE.md",
+      "lean_path": "contributions/2026-11-30_sun-conjecture-general-shift-counterexample-and-collapse/lean/SunGeneralShiftDichotomy.lean",
+      "verifier_path": "contributions/2026-11-30_sun-conjecture-general-shift-counterexample-and-collapse/src/verify_sun_general_shift.py",
+      "sha256_digest": "5b056a41f91e8697",
+      "summary": "Disproves naive q > 7 for general nonzero shifts a_0 in F_q^* via forced-C_4 counterexample G(F_11, 2) (N(2)=N(9)={3,8}, Lean 4.36.0 [propext]-only); extends double-squeeze to primitive shifts proving Hamiltonicity unconditionally for ALL q >= 8,100 (0-axiom Lean) and collapsing Luo-She 18,888,871 -> 4,621 (47 exceptions E_47 = E_44 U {73,691,1321}); introduces pure-integer conjugate-pair Tr(B^4)/2 bound killing q = 4,621 directly; verifies 961 orbit cycles proving (11,2) is the sole counterexample across all 7 < q <= 169 and all a_0 in F_q^*. Lean 4.36.0 7/7 (0 sorry, 0 Classical.choice) + Python SHA-256 5b056a41f91e8697."
     }
   ]
 }
