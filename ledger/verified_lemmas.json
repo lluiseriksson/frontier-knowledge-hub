@@ -1583,6 +1583,40 @@
       ],
       "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + AST-pure exact-Z verifier SHA-256 8e5a37d7e5aab059",
       "verified_date": "2026-11-30"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-SCNP-ATZ-IF-DIRECTION-ALL-N",
+      "domain": "algebraic-combinatorics-bruhat-order-newton-polytopes",
+      "title": "Unconditional All-n Resolution of the An-Tung-Zhang 'If' Direction (4231 & 1324) & Universal Frozen-Background / Gap-Splitting Pattern Inheritance for Postnikov-Stanley SCNP (arXiv:2611.37903v1 Open Problem 1)",
+      "statement": "For EVERY n >= 4 and EVERY permutation w in S_n containing 4231 (and dually by value-reversal v -> w_0*v every u in S_n containing 1324), there exists an explicit u <= w such that the Postnikov-Stanley polynomial D_u^w does NOT have a single-chain Newton polytope (SCNP): (1) Universal Cap Lemma: the longest transposition t_{1,r} occurs at most once in any saturated Bruhat chain of S_r; (2) Universal Frozen-Background & Gap-Splitting Reduction: for any bounding-box-closed subset B = {k_1<...<k_r} of w (in particular any exterior/boundary insertions into any bad pair), keeping u(j)=w(j) outside B yields an exact poset isomorphism [u,w] ~= [u_0,w_0] and D_u^w(x) = D_{u_0}^{w_0}(y) under y_m = sum_{c=k_m}^{k_{m+1}-1} x_c, so badness is inherited unconditionally; (3) Consecutive-Value Ascent + Closed-Form Two-Phase Chains C_L, C_R: on any standardized bounding box w_tilde = (r, mid, 1) with interior ascent, pick b with 2 <= i_2 = w_tilde^{-1}(b) < w_tilde^{-1}(b+1) = i_3 <= r-1 and set u_tilde = w_tilde * t_{1,r} * t_{i_2,i_3} (exact length 2r-4); explicit chains C_L (r-1 steps touching 1) and C_R (r-1 steps touching r) force any dominant chain to contain t_{1,r} at least twice by inclusion-exclusion, contradicting the Universal Cap Lemma.",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-11-30_scnp-pattern-inheritance-and-slides-resolution/lean/ScnpPatternSlides.lean",
+      "lean_decls": [
+        "ScnpPatternSlides.count_t0last_le_one",
+        "ScnpPatternSlides.no_dominant_chain_all_r",
+        "ScnpPatternSlides.exists_consecutive_ascent",
+        "ScnpPatternSlides.explicit_CL_CR_all_r",
+        "ScnpPatternSlides.atz_if_direction_all_r",
+        "ScnpPatternSlides.gap_splitting_preserves_non_scnp"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + AST-pure exact-Z verifier SHA-256 074ad8117d116307",
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-SCNP-SHAH-SLIDES-REFUTATION",
+      "domain": "algebraic-combinatorics-bruhat-order-newton-polytopes",
+      "title": "Complete Negative Resolution of Shah's Open Problem 3 (open:slides) at n = 5 & on Shah's Counterexample (214365 <= 541632) + Length-4 Stretched-Slide Zero-1-Shift Refutation",
+      "statement": "Refuting Shah's Open Problem 3 (arXiv:2611.37903v1): competing chains of a bad Bruhat interval do NOT in general admit a slide (moving the first step to the end). Exhaustively in S_5 (77 bad pairs): 14 bad pairs have 0 competing exact slides (A = 0), and 8 bad pairs (starting at length 6: 21435 <= 45231, 14235 <= 52431, 13425 <= 53241, 13254 <= 53412; each 648 chains, 2 minimal window vectors, 12 competing chains) satisfy A = B = C = 0 (first and last value-swap sets across competing chains of distinct minimal vectors are completely disjoint). On Shah's own headline counterexample 214365 <= 541632 in S_6 (2,688 chains, 81 monomials, max 73, 6 minimal vectors, 22 competing chains): A = B = D = 0 (not even arbitrary-position single-value-swap reinsertion connects distinct competing vectors). Furthermore, 24 bad pairs in S_5 (starting at the length-4 Boolean cube 13254 <= 42351, 24 chains, 4 competing chains) have 0 competing +-1-shifts due to gap-splitting stretching t_{13} <-> t_{24} into t_{13} <-> t_{25}.",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-11-30_scnp-pattern-inheritance-and-slides-resolution/lean/ScnpPatternSlides.lean",
+      "lean_decls": [
+        "ScnpPatternSlides.cert_1324_4231_baseline",
+        "ScnpPatternSlides.cert_refute_open_problem_3_s5",
+        "ScnpPatternSlides.cert_refute_pm1_shift_length4",
+        "ScnpPatternSlides.cert_shah_thm1_witnesses"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice, [propext]-only decide) + AST-pure exact-Z verifier SHA-256 074ad8117d116307",
+      "verified_date": "2026-11-30"
     }
   ]
 }
