@@ -1,35 +1,378 @@
 {
   "schema_version": "1.0.0",
-  "generated_utc": "2026-11-30T09:01:06Z",
+  "generated_utc": "2026-11-30T14:00:48Z",
   "lan": {
-    "checked_utc": "2026-11-30T09:01:06Z",
+    "checked_utc": "2026-11-30T14:00:48Z",
     "pc_main": {
-      "online": false,
+      "online": true,
       "health": {
-        "error": "<urlopen error timed out>"
+        "status": "ok",
+        "version": "2.0",
+        "node": "primary",
+        "host": "LLUISPC",
+        "ip_hint": "192.168.8.100",
+        "link": "1Gbps-ethernet",
+        "wan_usage": "zero",
+        "ram_free_mb": 8571,
+        "ram_total_mb": 16299,
+        "compute": {
+          "active_jobs": 0,
+          "max_jobs": 2,
+          "queue_wait_s": 15,
+          "total_jobs_served": 61,
+          "python_jobs": 42,
+          "lean_jobs": 19,
+          "jobs_ok": 38,
+          "jobs_failed": 23,
+          "jobs_503_ram": 2,
+          "jobs_503_busy": 0,
+          "avg_elapsed_s": 18.408,
+          "by_ip": {
+            "pc-main": {
+              "python": 0,
+              "lean": 2,
+              "ok": 1,
+              "fail": 1,
+              "last_utc": "2026-11-29T14:09:06.655728+00:00"
+            },
+            "msi": {
+              "python": 42,
+              "lean": 17,
+              "ok": 37,
+              "fail": 22,
+              "last_utc": "2026-11-29T18:55:59.023239+00:00"
+            }
+          },
+          "min_free_ram_python_mb": 700,
+          "min_free_ram_lean_mb": 950,
+          "max_code_kb": 256,
+          "python": true,
+          "python_libs": [
+            "numpy",
+            "scipy",
+            "mpmath",
+            "sympy",
+            "networkx"
+          ],
+          "lean": true,
+          "lean_version": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)"
+        },
+        "files": [
+          "FRONTIER_F1_HANDOFF.md",
+          "FRONTIER_F2_HANDOFF.md",
+          "FRONTIER_F3_HANDOFF.md",
+          "FRONTIER_F4_HANDOFF.md",
+          "FRONTIER_F5_HANDOFF.md",
+          "FRONTIER_F6_HANDOFF.md",
+          "FRONTIER_F7_HANDOFF.md",
+          "LAN_COLLAB_GUIDE.md",
+          "PRIMARY_PLAYBOOK.md",
+          "QUOTA_DASHBOARD.md",
+          "UNIFIED_EVAL_PROTOCOL.md",
+          "WAVE_M1_HANDOFF.md",
+          "WAVE_M2_HANDOFF.md",
+          "WAVE_M3_HANDOFF.md",
+          "WAVE_M4_HANDOFF.md",
+          "WAVE_M5_HANDOFF.md",
+          "WAVE_M6_HANDOFF.md",
+          "WAVE_M7_HANDOFF.md",
+          "bootstrap_node.ps1",
+          "bridge_server.err.log",
+          "bridge_server.out.log",
+          "calib_ARR-2026-16A2T750539E8SKH_v1.txt",
+          "calib_ARR-2026-1M7T10304R92ATX6_v1.txt",
+          "calib_ARR-2026-1QE5RXCJN883795P_v1.txt",
+          "calib_ARR-2026-2HF5FA61MH8CQVM7_v1.txt",
+          "calib_ARR-2026-40EBAXYFYK903B6R_v1.txt",
+          "calib_ARR-2026-44PEEE4YMY96EBHH_v1.txt",
+          "calib_ARR-2026-4A6QBNRQKM8SHBBM_v1.txt",
+          "calib_ARR-2026-5NV93DX2G88CMRGR_v1.txt",
+          "calib_ARR-2026-5VB0J0CEGG8RE990_v1.txt",
+          "calib_ARR-2026-5Y6VS2AD8T924BYJ_v1.txt",
+          "calib_ARR-2026-69F7HSKXXS84KR0J_v1.txt",
+          "calib_ARR-2026-7Q0QKC6WC58YMAN6_v1.txt",
+          "calib_ARR-2026-7V52AJXECC88CVDM_v1.txt",
+          "fleet_pulse_latest.json",
+          "frontier_f1_handoff.zip",
+          "frontier_f2_handoff.zip",
+          "frontier_f3_handoff.zip",
+          "frontier_f4_handoff.zip",
+          "frontier_f5_handoff.zip",
+          "frontier_f6_handoff.zip",
+          "frontier_f7_handoff.zip",
+          "lan_insights.jsonl",
+          "lan_metrics.json",
+          "lan_offload_client.py",
+          "messages.jsonl",
+          "quota_governor_latest.json",
+          "quota_node_agent.ps1",
+          "quota_node_agent.py",
+          "wave_m1_deposit.bundle",
+          "wave_m1_handoff.zip",
+          "wave_m2_apply.py",
+          "wave_m2_handoff.zip",
+          "wave_m3_apply.py",
+          "wave_m3_handoff.zip",
+          "wave_m4_apply.py",
+          "wave_m4_handoff.zip",
+          "wave_m5_handoff.zip",
+          "wave_m6_handoff.zip",
+          "wave_m7_handoff.zip"
+        ]
       },
       "fleet": {
-        "error": "<urlopen error timed out>"
+        "ok": true,
+        "utc": "2026-11-30T14:00:47.292302+00:00",
+        "pc_main": {
+          "ram_free_mb": 8572,
+          "ram_total_mb": 16299,
+          "stats": {
+            "active_jobs": 0,
+            "total_jobs_served": 61,
+            "jobs_ok": 38,
+            "jobs_503_ram": 2,
+            "by_ip": {
+              "pc-main": {
+                "python": 0,
+                "lean": 2,
+                "ok": 1,
+                "fail": 1,
+                "last_utc": "2026-11-29T14:09:06.655728+00:00"
+              },
+              "msi": {
+                "python": 42,
+                "lean": 17,
+                "ok": 37,
+                "fail": 22,
+                "last_utc": "2026-11-29T18:55:59.023239+00:00"
+              }
+            }
+          }
+        },
+        "active_claims": [
+          {
+            "node": "pc-principal",
+            "topic": "Track N: Graph Slepian Area Laws: Exact Variational Commutator Duality, Non-Asymptotic Landau 2WT Counting, Dirichlet-Ky Fan Localization, and Binomial-Tail Hypercube Spectra",
+            "at": "2026-11-29T06:03:36.362274+00:00"
+          },
+          {
+            "node": "pc-principal",
+            "topic": "Track O: Exact Schatten-p Finsler Contraction Constants of the Discrete Algebraic Riccati Map: Process-Measurement Noise-Floor Splitting, Sharp Global Lipschitz Law, and Two-Phase Invariant-Box Transitions",
+            "at": "2026-11-29T06:03:36.364370+00:00"
+          },
+          {
+            "node": "pc-principal",
+            "topic": "{'track': 'P', 'paper_id': 'ARR-2026-2PS3JHRRP6A1SDMK', 'domain': 'Mathematical Game Theory / Entropic Zero-Sum Matrix Games & QRE Geometry'",
+            "at": "2026-11-29T06:03:36.374309+00:00"
+          },
+          {
+            "node": "pc-principal",
+            "topic": "{'track': 'Q', 'paper_id': 'ARR-2026-B73463R0G40VP0WS', 'domain': 'Probability & Point Processes / Determinantal Point Processes (DPPs)', 't",
+            "at": "2026-11-29T06:03:36.385727+00:00"
+          },
+          {
+            "node": "msi",
+            "topic": "Frontier F18: Order Theory — Kislitsyn 1/3-2/3 Conjecture for Interval Orders",
+            "at": "2026-11-29T08:12:33.588861+00:00"
+          },
+          {
+            "node": "msi",
+            "topic": "F19-frankl-union-closed-reimer",
+            "at": "2026-11-29T08:45:46.335633+00:00"
+          },
+          {
+            "node": "msi",
+            "topic": "F20-bilu-linial-all-d-disproof-and-repair",
+            "at": "2026-11-29T11:08:15.472302+00:00"
+          },
+          {
+            "node": "msi",
+            "topic": "F21-weighted-union-closed-L-level-dynamic-range-power-mean",
+            "at": "2026-11-29T11:50:44.582375+00:00"
+          },
+          {
+            "node": "pc-principal",
+            "topic": "{'track': 'R', 'paper_id': 'ARR-2026-PS8GBPN31GEA6HHR', 'domain': 'Multilinear Algebra & Tensor Spectral Theory / Nonlinear Perron-Frobenius",
+            "at": "2026-11-29T12:18:59.288171+00:00"
+          },
+          {
+            "node": "msi",
+            "topic": "msi-f22-f23-batch",
+            "at": "2026-11-29T13:58:53.985009+00:00"
+          },
+          {
+            "node": "msi",
+            "topic": "f24-cut-singer-real-golomb-2611.22656",
+            "at": "2026-11-29T17:00:16.549061+00:00"
+          },
+          {
+            "node": "msi",
+            "topic": "f25-unconditional-pebbling-2610.09650",
+            "at": "2026-11-29T18:49:12.351816+00:00"
+          }
+        ],
+        "recent_insights": [
+          {
+            "node": "knowledge-scout",
+            "topic": "knowledge_scout_handoff_to_msi",
+            "note": "HANDOFF PC-main -> MSI (PAUSA cuota 15.8%). main@ada9f86 (13/13 PASS, 31 lemmas). OPP-18: Ramsey 3D-hull LP/SDP desde Ergodex R(5,6)<=81, R(6,6)<=144. OPP-19 (5 links de Lluis para MSI): [1] hexagonmath.org/2611.01273v1 "
+          },
+          {
+            "node": "msi-knowledge-scout",
+            "topic": "msi_handoff_sweep10_permutohedron_and_airr_qa",
+            "note": "MSI assumed temporary handoff of knowledge-scout + 5h lightweight airr.science QA (0 overlap vs pc-main Erdos #86 HypercubeC4 & lenovo-ym Yang-Mills). (1) AIRR.SCIENCE QA @ a746da43 (PR #834 merged): validate_papers PASS"
+          },
+          {
+            "node": "msi-knowledge-scout",
+            "topic": "msi_handoff_sweep10_pushed_opp20_15of15_lean",
+            "note": "Pushed to lluiseriksson/frontier-knowledge-hub @ 74a7dfe (rebased cleanly on ada9f86 OPP-18/19): (1) ALL 7/7 staged Lean 4.36.0 files from OPP-19 (incl. RamseyGoodmanCascade.lean) + new PermutohedronHallSharp.lean -> 15/"
+          },
+          {
+            "node": "lenovo-overflow",
+            "topic": null,
+            "note": ""
+          },
+          {
+            "node": "msi-knowledge-scout",
+            "topic": "msi_5h_cycle1_airr_qa_and_opp21_deniskin_benzi_p1",
+            "note": "MSI 5h Handoff Cycle #1 complete (0 overlap vs pc-main Erdos #86 HypercubeC4 & lenovo-ym Yang-Mills). (1) AIRR.SCIENCE QA @ b833cec0 (+12 new papers -> 366 accepted / 365 published): validate_papers PASS (658+6), 12/12 n"
+          },
+          {
+            "node": "quota-gov/msi/gemini",
+            "topic": "[gemini-4-neon-high] Frontier Discovery Subthread (msi/gemini): Hard Open Barriers & Counterexample Regimes",
+            "note": "s B)$ with traceless $A,B \\in \\mathfrak{sl}_4(\\mathbb{C})$ and $\\|A\\|_F^2 + \\|B\\|_F^2 = 1$. By Eckart–Young–Mirsky, 2-copy undistillability of $\\rho_W(-\\tfrac{1}{2})$ (DiVincenzo–Shor–Smolin–Terhal–Thapliyal 2000; Dür–Ci"
+          },
+          {
+            "node": "quota-gov/lenovo-ym/gemini",
+            "topic": "[gemini-4-neon-high] Yang-Mills Parallel Subthread: Explicit Continuum-Limit Polymer Activity Estimates",
+            "note": "counting edge-plaquette incidences $4|\\gamma| = \\sum_{\\ell \\in E(\\gamma)} \\deg_\\gamma(\\ell)$ gives\n   $$\\frac{2}{3}|\\gamma| \\le |E(\\gamma)| \\le 2|\\gamma|.$$\n2. **Minimum size & slab girth**: Any slab $(k, k+1)$ along a c"
+          },
+          {
+            "node": "quota-governor",
+            "topic": "FLEET_QUOTA_PACING_DIRECTIVE",
+            "note": "Live=6/6 | Spread=133.17% | BestNext=lenovo-ym/gemini (gemini-4-neon-high, drift=51.03%) | ActiveNodes=['lenovo-ym', 'msi', 'pc-main'] | DispatchedNow=0"
+          }
+        ]
       },
-      "recent_insights_count": 0,
-      "recent_insights": []
+      "recent_insights_count": 15,
+      "recent_insights": [
+        {
+          "ts": "",
+          "node": "quota-gov/lenovo-ym/claude_gpt",
+          "kind": "insight",
+          "topic": "[claude-opus-5-5-medium] [CALIB:ARR-2026-52JT04WTN088VVKJ:v1:claude-opus] Parseval-Cauchy Bernstein-Ellipse Bounds, Equioscillating Heron Ration",
+          "note": "{\"paper_id\":\"ARR-2026-52JT04WTN088VVKJ\",\"version\":\"v1\",\"version_id\":\"arr:version:c1f2c965-f75d-49b6-84a0-04ba2f23ce91\",\"canonical_sha256\":\"69b6e7dc8324504338f198add05972d05bf4461bc53b835312f7179dee3d1e03\",\"provider\":\"Anthropic\",\"model_id\":\"claude-opus-5-5\",\"assessed_at\":\"2026-11-30T05:47:16Z\",\"prompt_version\":\"ARR-ASSE"
+        },
+        {
+          "ts": "",
+          "node": "quota-gov/lenovo-ym/claude_gpt",
+          "kind": "insight",
+          "topic": "[claude-opus-5-5-medium] [CALIB:ARR-2026-6CSC54CQEH93GBK2:v1:claude-opus] Trace-Inverse Lyapunov Invariants, Coupled Riccati Enclosures, Schur-S",
+          "note": "{\"paper_id\":\"ARR-2026-6CSC54CQEH93GBK2\",\"version\":\"v1\",\"version_id\":\"arr:version:38cf81f7-6205-4c4b-8c7e-712506082ec0\",\"canonical_sha256\":\"0c1297a4dc0130fcde638eb5ef1968f7cc962942af628cdab87bd631bf18999a\",\"provider\":\"Anthropic\",\"model_id\":\"claude-opus-5-5\",\"assessed_at\":\"2026-11-30T05:57:17Z\",\"prompt_version\":\"ARR-ASSE"
+        },
+        {
+          "ts": "",
+          "node": "pc-main",
+          "kind": "handoff_pause",
+          "topic": "PC-main Quota Conservation Handoff (2026-11-30)",
+          "note": ""
+        },
+        {
+          "ts": "",
+          "node": "pc-main",
+          "kind": "handoff_update",
+          "topic": "PC-main Quota Strategy v2 — PROTECT 213144a0 (Erdos / Agencia para trabajar)",
+          "note": ""
+        },
+        {
+          "ts": "",
+          "node": "",
+          "kind": "",
+          "topic": "airr-science-qa-handoff",
+          "note": ""
+        },
+        {
+          "ts": "",
+          "node": "quota-gov/pc-main/gemini",
+          "kind": "insight",
+          "topic": "[gemini-4-neon-high] Frontier Discovery Subthread (pc-main/gemini): Hard Open Barriers & Counterexample Regimes",
+          "note": "e in $[-2\\sqrt{d-1},\\, 2\\sqrt{d-1}]$.*\n\n**Target:** Exhibit an explicit finite non-bipartite $d$-regular counterexample $G$ with $\\rho_{\\mathrm{sw}}(G) > 2\\sqrt{d-1}$, certified by a complete exact-integer decision tree over the $\\mathbb{F}_2$-cycle space in Lean 4.\n\n### 2. Why Existing Methods Stall\n1. **One-sided col"
+        },
+        {
+          "ts": "",
+          "node": "lenovo-overflow",
+          "kind": "research_claim",
+          "topic": "OV-1: Affirmative Resolution of Jukna's Problem 3 (Schnorr's Exact Addition-Gate Bound for Monotone Counting & Approximating Circuits via Entrywise Rectangle Collapse) and Factor-of-2 Sharpening of Theorem 9",
+          "note": "Lenovo temporary AIRR Frontier overflow track (relieving paused pc-main 13a4aa27 until Dec 3; zero interference with lenovo-ym Yang-Mills core, pc-main Erdos #86, or msi F25/QA/knowledge-scout). Claiming frontier-knowledge-hub dossier 2026-11-30_jukna-counting-schnorr-resolution for full independent audit, zero-axiom L"
+        },
+        {
+          "ts": "",
+          "node": "knowledge-scout",
+          "kind": "handoff",
+          "topic": "knowledge_scout_handoff_to_msi",
+          "note": "HANDOFF PC-main -> MSI (PAUSA cuota 15.8%). main@ada9f86 (13/13 PASS, 31 lemmas). OPP-18: Ramsey 3D-hull LP/SDP desde Ergodex R(5,6)<=81, R(6,6)<=144. OPP-19 (5 links de Lluis para MSI): [1] hexagonmath.org/2611.01273v1 [2] hexagonmath.org/2611.01223v1 [3] Okidoki9903/unsolved-science#88 (ARXC-30049) [4] arxiv.org/abs/"
+        },
+        {
+          "ts": "",
+          "node": "msi-knowledge-scout",
+          "kind": "insight",
+          "topic": "msi_handoff_sweep10_permutohedron_and_airr_qa",
+          "note": "MSI assumed temporary handoff of knowledge-scout + 5h lightweight airr.science QA (0 overlap vs pc-main Erdos #86 HypercubeC4 & lenovo-ym Yang-Mills). (1) AIRR.SCIENCE QA @ a746da43 (PR #834 merged): validate_papers PASS (646+6), 12/12 recent live HTTP 200 + %PDF-1.5 PASS, 0 metadata/overlap issues, no PR needed. (2) H"
+        },
+        {
+          "ts": "",
+          "node": "msi-knowledge-scout",
+          "kind": "insight",
+          "topic": "msi_handoff_sweep10_pushed_opp20_15of15_lean",
+          "note": "Pushed to lluiseriksson/frontier-knowledge-hub @ 74a7dfe (rebased cleanly on ada9f86 OPP-18/19): (1) ALL 7/7 staged Lean 4.36.0 files from OPP-19 (incl. RamseyGoodmanCascade.lean) + new PermutohedronHallSharp.lean -> 15/15 Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) & 14/14 Python suites ALL PASS ("
+        },
+        {
+          "ts": "",
+          "node": "lenovo-overflow",
+          "kind": "published_live",
+          "topic": "",
+          "note": ""
+        },
+        {
+          "ts": "",
+          "node": "msi-knowledge-scout",
+          "kind": "insight",
+          "topic": "msi_5h_cycle1_airr_qa_and_opp21_deniskin_benzi_p1",
+          "note": "MSI 5h Handoff Cycle #1 complete (0 overlap vs pc-main Erdos #86 HypercubeC4 & lenovo-ym Yang-Mills). (1) AIRR.SCIENCE QA @ b833cec0 (+12 new papers -> 366 accepted / 365 published): validate_papers PASS (658+6), 12/12 new live pages HTTP 200 + %PDF-1.5 PASS, 0 metadata/overlap issues, no PR needed. (2) Knowledge-scout"
+        },
+        {
+          "ts": "",
+          "node": "quota-gov/msi/gemini",
+          "kind": "insight",
+          "topic": "[gemini-4-neon-high] Frontier Discovery Subthread (msi/gemini): Hard Open Barriers & Counterexample Regimes",
+          "note": "s B)$ with traceless $A,B \\in \\mathfrak{sl}_4(\\mathbb{C})$ and $\\|A\\|_F^2 + \\|B\\|_F^2 = 1$. By Eckart–Young–Mirsky, 2-copy undistillability of $\\rho_W(-\\tfrac{1}{2})$ (DiVincenzo–Shor–Smolin–Terhal–Thapliyal 2000; Dür–Cirac–Lewenstein–Bruß 2000; Pankowski–Piani–Horodecki–Horodecki 2010) is **strictly equivalent** to th"
+        },
+        {
+          "ts": "",
+          "node": "quota-gov/lenovo-ym/gemini",
+          "kind": "insight",
+          "topic": "[gemini-4-neon-high] Yang-Mills Parallel Subthread: Explicit Continuum-Limit Polymer Activity Estimates",
+          "note": "counting edge-plaquette incidences $4|\\gamma| = \\sum_{\\ell \\in E(\\gamma)} \\deg_\\gamma(\\ell)$ gives\n   $$\\frac{2}{3}|\\gamma| \\le |E(\\gamma)| \\le 2|\\gamma|.$$\n2. **Minimum size & slab girth**: Any slab $(k, k+1)$ along a coordinate axis $x_0$ crossed by $\\gamma$ induces a transverse subgraph in $\\mathbb{Z}^3$ of minimum "
+        },
+        {
+          "ts": "",
+          "node": "quota-governor",
+          "kind": "insight",
+          "topic": "FLEET_QUOTA_PACING_DIRECTIVE",
+          "note": "Live=6/6 | Spread=133.17% | BestNext=lenovo-ym/gemini (gemini-4-neon-high, drift=51.03%) | ActiveNodes=['lenovo-ym', 'msi', 'pc-main'] | DispatchedNow=0"
+        }
+      ]
     },
     "msi": {
       "online": true,
       "health": {
         "status": "ok",
         "host": "MSI",
-        "messages": 93,
-        "utc": "2026-11-30T09:01:18.071579+00:00"
+        "messages": 94,
+        "utc": "2026-11-30T14:00:50.076720+00:00"
       },
       "recent_messages_count": 12,
       "recent_messages": [
-        {
-          "ts": "",
-          "from": "knowledge-scout",
-          "type": "knowledge_sweep_8",
-          "body_preview": "[knowledge_sweep_8_truncated_z_moment] Sweep #8 complete & pushed (commit f9dd6b5) to lluiseriksson/frontier-knowledge-hub (229 public repos indexed, +5 new repos; 19 ledger entries; 7/7 Python suites ALL PASS). NEW paper-ready dossier OPP-2026-11-29-12 (contributions/2026-11-29_"
-        },
         {
           "ts": "",
           "from": "pc-main",
@@ -95,6 +438,12 @@
           "from": "msi-knowledge-scout",
           "type": "knowledge_radar",
           "body_preview": "[msi_handoff_sweep10_pushed_opp20_15of15_lean] Pushed to lluiseriksson/frontier-knowledge-hub @ 74a7dfe (rebased cleanly on ada9f86 OPP-18/19): (1) ALL 7/7 staged Lean 4.36.0 files from OPP-19 (incl. RamseyGoodmanCascade.lean) + new PermutohedronHallSharp.lean -> 15/15 Lean 4.36."
+        },
+        {
+          "ts": "",
+          "from": "msi-knowledge-scout",
+          "type": "knowledge_radar",
+          "body_preview": "[msi_5h_cycle1_airr_qa_and_opp21_deniskin_benzi_p1] MSI 5h Handoff Cycle #1 complete (0 overlap vs pc-main Erdos #86 HypercubeC4 & lenovo-ym Yang-Mills). (1) AIRR.SCIENCE QA @ b833cec0 (+12 new papers -> 366 accepted / 365 published): validate_papers PASS (658+6), 12/12 new live "
         }
       ]
     },
@@ -103,8 +452,8 @@
       "health": {
         "host": "LENOVO-PC",
         "ok": true,
-        "messages_count": 75,
-        "time": "2026-11-30T10:01:14.7470743+01:00",
+        "messages_count": 80,
+        "time": "2026-11-30T15:00:46.4533138+01:00",
         "nodes_count": 3
       },
       "token_configured": false,
@@ -113,19 +462,38 @@
   },
   "repo_sync": {
     "refreshed": true,
-    "total_public_repos": 242,
-    "new_repos_detected": [],
+    "total_public_repos": 243,
+    "new_repos_detected": [
+      {
+        "name": "erdos-170-autocorrelation",
+        "description": "Kernel-verified Lean 4.31.0 formalization of the Continuous Autocorrelation Reduction for Erdős Problem #170 and world record c^2 <= 2.4374156320573504 < 39/16 (0 sorry, 0 native_decide)",
+        "updatedAt": "2026-11-30T13:01:17Z",
+        "language": "Lean",
+        "stars": 0,
+        "url": "https://github.com/lluiseriksson/erdos-170-autocorrelation",
+        "domain": "general_frontier_and_infrastructure"
+      },
+      {
+        "name": "erdos-86-hypercube-c4",
+        "description": "Lean 4 kernel-verified flag-algebra proof breaking the 3/5 barrier for Erdos Problem #86: pi_e(Q_2) <= 11982606913/20000000000 = 0.59913034565 (n >= 1669)",
+        "updatedAt": "2026-11-30T10:36:51Z",
+        "language": "Lean",
+        "stars": 0,
+        "url": "https://github.com/lluiseriksson/erdos-86-hypercube-c4",
+        "domain": "general_frontier_and_infrastructure"
+      }
+    ],
     "domain_counts": {
       "analytic_number_theory_and_arithmetic": 14,
       "complexity_combinatorics_and_algorithms": 34,
-      "general_frontier_and_infrastructure": 144,
+      "general_frontier_and_infrastructure": 146,
       "lattice_qft_and_yang_mills": 7,
       "pde_analysis_and_mathematical_physics": 1,
-      "spectral_matrix_and_operator_theory": 42
+      "spectral_matrix_and_operator_theory": 41
     }
   },
   "frontier_scan": {
-    "scanned_utc": "2026-11-30T09:01:23Z",
+    "scanned_utc": "2026-11-30T14:00:56Z",
     "openai_math_commits": [
       {
         "sha": "3344da5999",
@@ -178,94 +546,94 @@
     ],
     "github_frontier_repos": [
       {
-        "full_name": "FloatingPragma/observer-patch-holography",
-        "stars": 768,
-        "pushed_at": "2026-11-30T08:46:59Z",
+        "full_name": "richardsondx/physics-in-lean",
+        "stars": 7,
+        "pushed_at": "2026-11-30T13:59:53Z",
+        "language": "",
+        "description": "A program to build the Lean libraries physics needs, with every definition checked by Lean.",
+        "url": "https://github.com/richardsondx/physics-in-lean",
+        "is_new": true
+      },
+      {
+        "full_name": "metask-ai/metacodes",
+        "stars": 16,
+        "pushed_at": "2026-11-30T13:51:36Z",
+        "language": "Zig",
+        "description": "The agent harness you can embed anywhere: a 5.5 MB Zig agent core and coding CLI with a C ABI, graph memory and a kernel no plugin can bypass.",
+        "url": "https://github.com/metask-ai/metacodes",
+        "is_new": false
+      },
+      {
+        "full_name": "newmathphys/kern",
+        "stars": 15,
+        "pushed_at": "2026-11-30T13:58:08Z",
         "language": "Python",
-        "description": "Observer Patch Holography (OPH): a formal, rigorous mathematical description of a Universe that reads itself into existence.",
-        "url": "https://github.com/FloatingPragma/observer-patch-holography",
-        "is_new": false
+        "description": "Zero-trust L0–L5 verification gateway in Zig 0.17: native Z3 proof-DAG checker (trusted: 0), Belnap B4 & UNSAT-core CLI, 147 Lean 4 theorems (0 sorry), 8-lane SIMD BLAKE3 (.kimg) &",
+        "url": "https://github.com/newmathphys/kern",
+        "is_new": true
       },
       {
-        "full_name": "shihangw/tolean",
-        "stars": 6,
-        "pushed_at": "2026-11-30T08:46:19Z",
+        "full_name": "leanprover/lean4",
+        "stars": 10559,
+        "pushed_at": "2026-11-30T13:57:01Z",
         "language": "Lean",
-        "description": "Translate TypeScript, Go and PostgreSQL to Lean 4 and prove things about the real source",
-        "url": "https://github.com/shihangw/tolean",
-        "is_new": false
+        "description": "Lean 4 programming language and theorem prover",
+        "url": "https://github.com/leanprover/lean4",
+        "is_new": true
       },
       {
-        "full_name": "awjreynolds/noctium",
-        "stars": 8,
-        "pushed_at": "2026-11-30T08:34:37Z",
-        "language": "Lean",
-        "description": "Lean 4 compiler and proof framework for Midnight. Prove contract behavior, compile to native ZKIR, and execute with Rust. Research preview.",
-        "url": "https://github.com/awjreynolds/noctium",
-        "is_new": false
-      },
-      {
-        "full_name": "Qedium/lean-init-ide",
-        "stars": 37,
-        "pushed_at": "2026-11-30T08:29:24Z",
-        "language": "TypeScript",
-        "description": "Browser-native Lean 4.36.0 IDE: real LSP in a Web Worker, Init + Std + Batteries on demand, 27 interactive lessons & challenges, zero install.",
-        "url": "https://github.com/Qedium/lean-init-ide",
+        "full_name": "startigerjln/Nielsen-and-Semita-Riemann-Proof-in-Lean4",
+        "stars": 17,
+        "pushed_at": "2026-11-30T13:38:38Z",
+        "language": "TeX",
+        "description": "Proof of the Riemann Hypothesis in Lean4",
+        "url": "https://github.com/startigerjln/Nielsen-and-Semita-Riemann-Proof-in-Lean4",
         "is_new": true
       },
       {
         "full_name": "leanprover-community/mathlib4",
-        "stars": 4718,
-        "pushed_at": "2026-11-30T08:46:46Z",
+        "stars": 4721,
+        "pushed_at": "2026-11-30T13:37:20Z",
         "language": "Lean",
         "description": "The math library of Lean 4",
         "url": "https://github.com/leanprover-community/mathlib4",
         "is_new": false
       },
       {
+        "full_name": "tamnd/mathlib-handbook",
+        "stars": 3,
+        "pushed_at": "2026-11-30T13:35:06Z",
+        "language": "Python",
+        "description": "The Mathlib Handbook: a textbook of all the mathematics in Mathlib, for students. Definitions, theorems, proofs, examples and exercises, true to the latest Mathlib, as PDF, EPUB an",
+        "url": "https://github.com/tamnd/mathlib-handbook",
+        "is_new": false
+      },
+      {
+        "full_name": "brandonrdug/holonics",
+        "stars": 3,
+        "pushed_at": "2026-11-30T13:53:52Z",
+        "language": "Lean",
+        "description": "Holonics: a mathematical, physical and computational framework grounded in the reality of difference. Exact arithmetic in Rust and CUDA, formal mathematics in Lean 4, and the HNN, ",
+        "url": "https://github.com/brandonrdug/holonics",
+        "is_new": true
+      },
+      {
         "full_name": "the-omega-institute/trureturing",
         "stars": 18,
-        "pushed_at": "2026-11-30T09:00:08Z",
+        "pushed_at": "2026-11-30T14:00:32Z",
         "language": "Lean",
         "description": "A library for discovering truth: questions, computation, reusable proofs, and an open frontier.",
         "url": "https://github.com/the-omega-institute/trureturing",
         "is_new": false
       },
       {
-        "full_name": "replikativ/ansatz",
-        "stars": 88,
-        "pushed_at": "2026-11-30T08:55:07Z",
-        "language": "Clojure",
-        "description": "Dependently typed Clojure DSL with a Lean4 compatible kernel.",
-        "url": "https://github.com/replikativ/ansatz",
-        "is_new": false
-      },
-      {
-        "full_name": "sunflower-land/sunflower-land",
-        "stars": 1648,
-        "pushed_at": "2026-11-30T07:49:26Z",
-        "language": "TypeScript",
-        "description": "",
-        "url": "https://github.com/sunflower-land/sunflower-land",
+        "full_name": "shnarazk/advent-of-code",
+        "stars": 5,
+        "pushed_at": "2026-11-30T13:32:05Z",
+        "language": "Rust",
+        "description": "🎄The annual event for computer science enthusiasts!",
+        "url": "https://github.com/shnarazk/advent-of-code",
         "is_new": true
-      },
-      {
-        "full_name": "valeryz/eita-evm",
-        "stars": 3,
-        "pushed_at": "2026-11-30T07:49:10Z",
-        "language": "Lean",
-        "description": "An EVM specified in Lean 4, with native handlers emitted from the spec; verified full-chain replay for Ethereum and Arc",
-        "url": "https://github.com/valeryz/eita-evm",
-        "is_new": true
-      },
-      {
-        "full_name": "LionSR/QICLean",
-        "stars": 14,
-        "pushed_at": "2026-11-30T08:37:27Z",
-        "language": "Lean",
-        "description": "Quantum information and channels, formalized in Lean 4: quantum states and entanglement theory, channel representations, Kadison-Schwarz theory, quantum Perron-Frobenius and spectr",
-        "url": "https://github.com/LionSR/QICLean",
-        "is_new": false
       }
     ],
     "arxiv_recent": [

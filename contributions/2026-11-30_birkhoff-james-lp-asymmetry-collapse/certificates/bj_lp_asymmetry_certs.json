@@ -1,0 +1,34 @@
+{
+  "contribution": "OPP-2026-11-30-22",
+  "sha256": "1d69e1992c89631308727468df0179138874f4d00bff2f92ec0da8122e458652",
+  "target_arxiv": "2611.34716v1",
+  "theorem1_complex_collapse_identities": {
+    "identities": [
+      "u^2 + s_*(u) = (1 - 2*u)/(gamma - 1)",
+      "(u - 1)^2 + s_*(u) = gamma*(1 - 2*u)/(gamma - 1)",
+      "s_*(u) >= 0 and gamma > 1 ==> 1 - 2*u > 0"
+    ],
+    "status": "PASS"
+  },
+  "theorem2a_p4_exact_and_complex_sos": {
+    "R4_bracket": "[1211565/1000000, 1211566/1000000]",
+    "R4_pow4": "1 + 2/sqrt(3) = (3 + 2*sqrt(3))/3",
+    "complex_sos_monomials_verified": 9,
+    "sW4_pow4": "2*sqrt(3) - 3",
+    "status": "PASS"
+  },
+  "theorem2b_p3_exact_closed_form": {
+    "R3_bracket": "[1095731/1000000, 1095732/1000000]",
+    "R3_pow3": "(17 + 7*sqrt(7))/27",
+    "exact_factorization": "27*(C3 - (1-2w^2)(1+2w)) = (6w + 1 - sqrt(7))^2 * (3w + 1/2 + sqrt(7))",
+    "sW3_pow3": "(7*sqrt(7) - 17)/2",
+    "status": "PASS",
+    "w_star": "(sqrt(7) - 1)/6"
+  },
+  "theorem3_p_to_2_catenary_law": {
+    "c2_bracket": "[2744001/12500000, 43928009/200000000]",
+    "exact_entropy_cancellation": "(p-2)/p + (q-2)/q = 0 identically for all 1/p + 1/q = 1",
+    "status": "PASS",
+    "x_star_bracket": "[11996/10000, 11997/10000]"
+  }
+}

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-11-30T09:07:54Z",
+  "updated_utc": "2026-11-30T14:12:00Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -17,13 +17,14 @@
     "radar/2026-11-30_6paper_aqft_magic_nis_ds_cluster.md",
     "radar/2026-11-30_ergodex_ramsey_6_6_le_144.md",
     "radar/2026-11-30_sweep10_permutohedron_hall_and_3_new_repos.md",
-    "radar/2026-11-30_sweep11_opp19_queue_and_subgraph_p1.md"
+    "radar/2026-11-30_sweep11_opp19_queue_and_subgraph_p1.md",
+    "radar/2026-11-30_sweep12_birkhoff_james_lp_and_243_repos.md"
   ],
   "repo_index": "index/lluis_repos_map.json",
-  "repo_index_count": 242,
+  "repo_index_count": 243,
   "active_claims_observed": {
     "pc-principal": [
-      "213144a0 Erdos #86 (HypercubeC4 Lean4) — ACTIVE & PROTECTED on pc-main (DO NOT OVERLAP)",
+      "213144a0 Erdos #86 (HypercubeC4 Lean4, ARR-2026-4WCE218Y8P9ZMTG6) — ACTIVE & PROTECTED on pc-main (DO NOT OVERLAP)",
       "Other pc-main tracks paused until 2026-12-03 Gemini quota reset; :8765 compute/insights remain ONLINE"
     ],
     "msi": [
@@ -32,6 +33,22 @@
     "lenovo-ym": "Exclusive: THE-ERIKSSON-PROGRAMME (4D Yang-Mills / hRpoly) + Opus 5.5 cross-provider calibrations — DO NOT INTERRUPT"
   },
   "opportunities": [
+    {
+      "id": "OPP-2026-11-30-22",
+      "recommended_node": "MSI",
+      "alternate_node": "pc-principal",
+      "priority": "HIGHEST",
+      "readiness": "COMPLETE_MONOGRAPH_READY_FOR_PAPER_DRAFTING",
+      "title": "Universal Dimension & Complex-Scalar Collapse, Exact Q(sqrt(3))/Q(sqrt(7)) Closed Forms & Complex SOS, and Exact Catenary p->2 Law for Birkhoff-James Asymmetry in L^p(mu) (arXiv:2611.34716v1)",
+      "summary": "Upgrades Bracic & Diogo (arXiv:2611.34716v1, Nov 2026) from real 2D l^p_R(2) to all real & complex L^p(mu) spaces of arbitrary dimension: (1) Theorem 1 (6-line Universal Collapse) proves R(L^p_C(mu)) = R(L^p_R(mu)) = R(l^p(n)) = R(l^p(2)) for ALL p in [1, infty] and EVERY measure space with dim L^p(mu) >= 2 via expectation reduction, Caratheodory real 2-point tangent, and exact (1 - 2*u)^(p/2) convexity collapse on the complex-active interval; (2) Theorem 2 derives exact algebraic closed forms R(L^4) = R(L^(4/3)) = (1 + 2/sqrt(3))^(1/4) (s_W = (2*sqrt(3)-3)^(1/4)) and R(L^3) = R(L^(3/2)) = ((17 + 7*sqrt(7))/27)^(1/3) (s_W = ((7*sqrt(7)-17)/2)^(1/3)), plus a single-line 2-variable complex SOS certificate in Q(sqrt(3))[Re z, Im z] proving the L^4_C(mu) bound globally; (3) Theorem 3 proves the exact catenary p -> 2 law lim_{p->2} (R(L^p(mu)) - 1)/(p - 2)^2 = (x_*^2 - 1)/2 (~0.21961442, x_* tanh x_* = 1) with exact conjugate entropy cancellation. Pure-stdlib exact Q(sqrt(3))/Q(sqrt(7)) verifier PASS (SHA-256 1d69e1992c896313) + zero-dep Lean 4.36.0 BirkhoffJamesLpAsymmetry.lean 7/7 theorems (-DwarningAsError=true, 0 sorry, 0 Classical.choice).",
+      "assets_path": "contributions/2026-11-30_birkhoff-james-lp-asymmetry-collapse/",
+      "linked_lluis_repos": [
+        "lluiseriksson/functional-numradius-mercer-banach-lp",
+        "lluiseriksson/harmonic-uncertainty-legendre-toeplitz",
+        "lluiseriksson/coding-discrete-information-geometry"
+      ],
+      "overlap_check": "ZERO overlap with pc-main Erdos #86 (HypercubeC4), MSI F20-F25, or lenovo-ym Yang-Mills."
+    },
     {
       "id": "OPP-2026-11-30-21",
       "recommended_node": "MSI",
