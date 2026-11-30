@@ -998,6 +998,56 @@
       ],
       "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 Classical.choice) + AST-pure exact Q verifier (SHA-256 cda0deead3009144)",
       "confidence": "formal"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-TORUS-POISSON-VARIANCE-CONSERVATION",
+      "title": "Finite-Torus Poisson-Parseval Variance Identity, Coupled-Offset Bias, & Exact White-Noise Conservation Law for Position-Space Distillation Sampling",
+      "domain": "Harmonic Analysis / Lattice Field Theory / Monte Carlo Variance Reduction",
+      "statement": "For any finite abelian lattice G = (Z/Ns Z)^d (|G|=V) and subgroup H <= G of index K = V/M with annihilator H^perp, the randomly shifted sublattice estimator C_hat_H(x', x) = K^2 sum_{h',h in H} f(h'+x', h+x) obeys: (1) Exact alias expansion C_hat_H(x', x) = sum_{q',q in H^perp} f_hat(q', q) chi_{q'}(x') chi_q(x) and exact independent-shift variance Var(C_hat_H) = sum_{(q',q) in (H^perp x H^perp) \\ {(0,0)}} |f_hat(q',q)|^2 (identically ZERO for LapH-bandlimited fields avoiding H^perp \\ {0}); (2) Exact coupled-offset bias E_x[C_hat_H(x,x)] - C = sum_{q in H^perp \\ {0}} f_hat(-q, q); (3) Exact White-Noise Conservation Law: for flat spectral energy |f_hat(q',q)|^2 = sigma^2, Var_shift^white = Var_wor^white = (K^2 - 1)*sigma^2 < Var_iid^white with exact gap M^2*(Var_iid - Var_wor) = (M-1)*(2V + M - 1)*sigma^2 > 0 for all K, M >= 2.",
+      "source": "contributions/2026-11-30_optimal-sublattice-distillation-luscher/NOTE.md",
+      "lean_declarations": [
+        "OptimalSublatticeDistillation.white_noise_variance_conservation",
+        "OptimalSublatticeDistillation.wor_strictly_beats_iid_white_noise"
+      ],
+      "certificates": [
+        "CERT-01-FINITE-TORUS-POISSON-PARSEVAL-CONSERVATION"
+      ],
+      "trust_base": "Zero-dependency Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + pure-stdlib exact Q(i) verifier PASS (SHA-256 db15424e796a0774)",
+      "confidence": "formal"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-BCC-FCC-D4-DISTILLATION-OPTIMALITY",
+      "title": "Optimal BCC/FCC/D4 Non-Cubic Sublattice Distillation Tower (Exact 2x/4x Continuum Speedup, 16x s=2 Discrete Laplacian Speedup, & Breaking the 64x Cost Wall)",
+      "domain": "Lattice Geometry / Sphere Packing / Lattice QCD Distillation",
+      "statement": "For any Ns = 2*s*Q (s >= 2, Q >= 1), inserting the nested subgroup tower H_cub(2s) < H_BCC(2s) < H_FCC(2s) < H_cub(s) inside (Z/Ns Z)^3 (indices 8s^3, 4s^3, 2s^3, s^3) breaks Stump's (arXiv:2611.37496 Sec. 5.4) 64x contraction-cost cliff into three 4x steps (1:4:16:64), satisfies exact finite-torus annihilator dualities H_BCC(2s)^perp = Q*D_3 and H_FCC(2s)^perp = Q*D_3^*, achieves exact 3D figures of merit eta_cub^3 = 1 < eta_FCC^3 = 27/16 < eta_BCC^3 = 2 (exact 2x contraction speedup at equal continuum cutoff; exact 4x in 4D via D_4 checkerboard eta_D4^2 = 2), and on the discrete 3D lattice Laplacian k_hat^2(q) = 4*sum sin^2(pi*q_j/Ns) gives H_BCC(4) exact 16x contraction speedup over H_cub(2) at identical cutoff k_hat_min^2 = 4 and exact 2x higher cutoff k_hat_min^2 = 8*sin^2(pi/(2s)) vs 4*sin^2(pi/(2s)) for all s >= 2.",
+      "source": "contributions/2026-11-30_optimal-sublattice-distillation-luscher/NOTE.md",
+      "lean_declarations": [
+        "OptimalSublatticeDistillation.sublattice_3d_figures_of_merit",
+        "OptimalSublatticeDistillation.sublattice_4d_d4_figure_of_merit",
+        "OptimalSublatticeDistillation.bcc_fcc_annihilator_duality"
+      ],
+      "certificates": [
+        "CERT-02-OPTIMAL-BCC-FCC-D4-SUBLATTICES"
+      ],
+      "trust_base": "Zero-dependency Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + pure-stdlib exact Q(sqrt(2)) verifier PASS (SHA-256 db15424e796a0774)",
+      "confidence": "formal"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-KERNEL-FREE-NONCOMM-LUSCHER",
+      "title": "Zero-Axiom Kernel-Invertibility-Free & Loop-Invertibility-Free Non-Commutative Luscher Resummation Identity",
+      "domain": "Mathematical Physics / Non-Commutative Algebra / Lattice Scattering Theory",
+      "statement": "Over ANY associative unital (possibly non-commutative) ring R, given K, F_inf, F in R with F_L = F_inf + F and two-sided inverses U_inf = (1 + F_inf*K)^{-1}, U_L = (1 + F_L*K)^{-1}, defining M := K*U_inf (no K^{-1}), G_inf := U_inf*F_inf, G_L := U_L*F_L, and Q := (1 + F_inf*K)*U_L proves unconditionally: (1) 1 - F_inf*M = U_inf; (2) (1 + F_L*K)*U_inf = 1 + F*M (exact quantization factorization); (3) Q = (1 + F*M)^{-1}; (4) G_L - G_inf = (1 - F_inf*M)*Q*F*(1 - M*F_inf) = (1 - F_inf*M)*F*(1 + M*F)^{-1}*(1 - M*F_inf). Fixes arXiv:2611.37496 Appendix A01 Eq. (A.19) & (A.24) for singular/zero Bethe-Salpeter kernels K and singular/zero finite-volume shifts F.",
+      "source": "contributions/2026-11-30_optimal-sublattice-distillation-luscher/NOTE.md",
+      "lean_declarations": [
+        "OptimalSublatticeDistillation.URing.luscher_quantization_factorization",
+        "OptimalSublatticeDistillation.URing.luscher_resummation_no_K_inv_no_F_inv",
+        "OptimalSublatticeDistillation.URing.luscher_left_right_resolvent_intertwine"
+      ],
+      "certificates": [
+        "CERT-03-KERNEL-AND-LOOP-FREE-NONCOMM-LUSCHER"
+      ],
+      "trust_base": "Zero-dependency Lean 4.36.0 (0 axioms, 0 sorry, 0 Classical.choice) + exact non-commuting singular-K/singular-F 3x3 Q-matrix verifier PASS (SHA-256 db15424e796a0774)",
+      "confidence": "formal"
     }
   ]
 }

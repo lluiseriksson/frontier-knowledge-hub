@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-11-30T17:15:00Z",
+  "updated_utc": "2026-11-30T17:20:00Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -22,7 +22,8 @@
     "radar/2026-11-30_sweep13_neighbourly_simplices_uniqueness_and_s4_le_23.md",
     "radar/2026-11-30_sweep14_7item_csp_susy_kourovka_sunflowers_bqpp.md",
     "radar/2026-11-30_sweep15_burgisser_ikenmeyer_kronecker_asymptotics.md",
-    "radar/2026-11-30_ym_weak_coupling_rg_piazza_shen_abbd.md"
+    "radar/2026-11-30_ym_weak_coupling_rg_piazza_shen_abbd.md",
+    "radar/2026-11-30_sweep16_lattice_distillation_sublattices_and_luscher.md"
   ],
   "repo_index": "index/lluis_repos_map.json",
   "repo_index_count": 243,
@@ -37,6 +38,22 @@
     "lenovo-ym": "Exclusive: THE-ERIKSSON-PROGRAMME (4D Yang-Mills / hRpoly) + Opus 5.5 cross-provider calibrations — DO NOT INTERRUPT"
   },
   "opportunities": [
+    {
+      "id": "OPP-2026-11-30-30",
+      "recommended_node": "lenovo-overflow",
+      "alternate_node": "pc-principal",
+      "priority": "HIGHEST",
+      "readiness": "COMPLETE_MONOGRAPH_READY_FOR_PAPER_DRAFTING",
+      "title": "Optimal BCC/FCC/D4 Sublattice Position-Space Distillation Sampling, Exact Finite-Torus Poisson-Parseval Variance Conservation, & Zero-Axiom Kernel-Free Non-Commutative Luscher Resummation (Upgrading arXiv:2611.37496)",
+      "summary": "Upgrades Jonas Stump (arXiv:2611.37496v1, Ch. 5 & App. A01) with three exact, zero-float theorems & zero-dependency Lean 4.36.0 proofs: (1) Exact finite-torus Poisson-Parseval alias expansion & variance Var(C_hat_H) = sum_{(q',q) in H^perp x H^perp \\ {(0,0)}} |f_hat(q',q)|^2 (identically ZERO for LapH-bandlimited fields), exact coupled-offset bias sum_{q in H^perp\\{0}} f_hat(-q,q) when x'=x, and exact White-Noise Conservation Law Var_shift^white = Var_wor^white = (K^2-1)*sigma^2 < Var_iid^white; (2) Optimal nested sublattice tower H_cub(2s) < H_BCC(2s) < H_FCC(2s) < H_cub(s) breaking the 64x power-of-2 cost cliff into three 4x steps (1:4:16:64), proving exact 3D figures of merit eta_BCC^3 = 2 > eta_FCC^3 = 27/16 > 1 (exact 2x contraction speedup at equal continuum cutoff; 4x in 4D via D_4 checkerboard eta_D4^2 = 2), exact 16x contraction speedup for H_BCC(4) vs H_cub(2) at identical discrete Laplacian cutoff k_hat_min^2 = 4, and exact 2x Laplacian cutoff boost for H_BCC(2s) vs H_cub(2s) for all s>=2; (3) Zero-axiom 5-line non-commutative URing Luscher resummation G_L - G_inf = (1-F_inf*M)(1+F*M)^{-1}F(1-M*F_inf) fixing App. A01 Eq. A.19 & A.24 without K^{-1} or F^{-1}. Pure-stdlib exact Q(i)/Q(sqrt(2)) verifier PASS (SHA-256 db15424e796a0774) + Lean 4.36.0 OptimalSublatticeDistillation.lean (8/8 theorems, -DwarningAsError=true, 0 sorry, 0 Classical.choice).",
+      "assets_path": "contributions/2026-11-30_optimal-sublattice-distillation-luscher/",
+      "linked_lluis_repos": [
+        "lluiseriksson/lattice-theta-sphere-packing-certificates",
+        "lluiseriksson/harmonic-uncertainty-frame-geometry",
+        "lluiseriksson/quantum-information-channels-geometry"
+      ],
+      "overlap_check": "ZERO overlap with pc-main Erdos #86, lenovo-ym 4D Yang-Mills hRpoly, ym-weak-rg-architect OPP-29, lenovo-overflow OV-2/OV-3/OV-4, or MSI F26-F27."
+    },
     {
       "id": "OPP-2026-11-30-29",
       "recommended_node": "MSI",
