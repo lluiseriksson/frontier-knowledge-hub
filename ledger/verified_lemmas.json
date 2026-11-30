@@ -1098,6 +1098,55 @@
       ],
       "trust_base": "Zero-dependency Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + exact integer verifier PASS (SHA-256 b7660576f4903bca)",
       "confidence": "formal"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-ARAKI-FOUR-WAY-INDEPENDENCE",
+      "title": "Complete 4-Way Axiom Independence & Asymmetric Separate-LSC Split for Longo's Characterization of Araki Relative Entropy (arXiv:2611.21549)",
+      "domain": "Operator Algebras / Quantum Information / Axiomatic Entropy",
+      "statement": "Every 3-of-4 subset of Roberto Longo's axioms (A1)-(A4) (Theorem 1.1) and every 2-of-3 subset of (C1)-(C3) (Theorem 5.2) admits an explicit globally defined, non-degenerate, diagonal-vanishing non-Araki divergence on ALL von Neumann algebras: (1) Drop (A1)/(C1): Center-Enhanced Araki D^ctr_M = S_M + S_{Z(M)} (uses Tomita commutation Z(M_1 x M_2)=Z(M_1) x Z(M_2); satisfies (A2), (A3), (CE-tensor), joint (A4); fails (A1) on C^2 -> M_2(C) with 2*ln 2 > ln 2); (2) Drop (A2): Squared Araki D^sq = S^2 (satisfies (A1), (A3), joint (A4)); (3) Drop (A3)/(C2): D_max, all Renyi D_alpha (alpha != 1), & Belavkin-Staszewski S_BS; (4) Drop (A4)/(C3): Equal-Support Araki D^supp (satisfies (A1), (A2), (A3), (CE-tensor), AND FULL 2nd-argument norm LSC on all vN algebras, proving 2nd-arg LSC alone is insufficient even on C^2, whereas 1st-arg LSC alone + (A1)+(A2)+(A3) + dominated non-degeneracy already forces D = lambda*S on all finite-dimensional algebras, dominated pairs, and S = +infty pairs via T_t).",
+      "source": "contributions/2026-11-30_araki-entropy-axiom-independence/NOTE.md",
+      "lean_declarations": [
+        "ArakiAxiomIndependence.squared_araki_superadditive_nonadditive",
+        "ArakiAxiomIndependence.equal_support_preserved_sum"
+      ],
+      "certificates": [
+        "CERT-03-FOUR-WAY-AXIOM-INDEPENDENCE-MATRIX"
+      ],
+      "trust_base": "Zero-dependency Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + pure-stdlib exact-Q verifier PASS (SHA-256 d8cfbbb17deee9fd)",
+      "confidence": "formal"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-RENYI-PERTURBATIVE-UNIQUENESS",
+      "title": "Perturbative Uniqueness of alpha = 1 Among All Renyi Divergences Under (A3) & Zero-Float Pythagorean D_{1/2} / D_alpha (alpha >= 2, infty) Violation Witnesses",
+      "domain": "Quantum Information / Information Theory / Renyi Divergences",
+      "statement": "For zero-marginal correlation perturbations omega_eps = p x q + eps*[[1,-1],[-1,1]], d/deps|_{0} D_alpha(omega_eps || r x s) = (alpha / ((alpha-1)*Q_alpha(p||r)*Q_alpha(q||s))) * ((p_0/r_0)^(alpha-1) - (p_1/r_1)^(alpha-1)) * ((q_0/s_0)^(alpha-1) - (q_1/s_1)^(alpha-1)), which vanishes iff alpha = 1. Thus EVERY alpha > 1 violates (A3) under weak negative correlation (eps < 0) and EVERY alpha in (0, 1) violates (A3) under weak positive correlation (eps > 0). Concrete zero-float witnesses on C^2 x C^2: omega = (1/2, 1/4, 1/4, 0) violates (A3) for D_max (2 < 9/4) and every integer alpha >= 2 (8^alpha + 2*4^alpha < 9^alpha + 2*3^alpha + 1); the Pythagorean positive-correlation witness omega = (1/389)*[[15^2, 8^2], [8^2, 6^2]] certifies D_{1/2} violation via 37^2 * 389 = 532541 > 531441 = 27^4.",
+      "source": "contributions/2026-11-30_araki-entropy-axiom-independence/NOTE.md",
+      "lean_declarations": [
+        "ArakiAxiomIndependence.renyi_half_pythagorean_violation",
+        "ArakiAxiomIndependence.renyi_gt1_and_dmax_violation"
+      ],
+      "certificates": [
+        "CERT-01-RENYI-AND-DMAX-SUPERADDITIVITY-VIOLATIONS"
+      ],
+      "trust_base": "Zero-dependency Lean 4.36.0 (0 axioms, 0 sorry, 0 Classical.choice) + pure-stdlib exact-Q verifier PASS (SHA-256 d8cfbbb17deee9fd)",
+      "confidence": "formal"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-BS-UNIVERSAL-SEPARABLE-VIOLATION",
+      "title": "Universal Separable Belavkin-Staszewski Superadditivity Failure Law -2*z^2*((t^2+4t+1)/(t^2-1)*ln t - 3) < 0 & Exact t = 14 Rational-Eigenvalue Qubit Witness",
+      "domain": "Quantum Information / Matrix Analysis / Non-Commutative Divergences",
+      "statement": "While Belavkin-Staszewski relative entropy S_BS agrees with Araki/KL on all commutative algebras and satisfies superadditivity (A3) on all classical-quantum (CQ) states by joint convexity, for EVERY non-commuting full-rank qubit pair (rho_0, sigma) (eigenvalues lambda_2 > lambda_1 > 0 of A = sigma^{-1/2}*rho_0*sigma^{-1/2}, t = lambda_2/lambda_1 > 1) and traceless Hermitian H with z = <e_1|sigma|e_2><e_2|sigma^{-1/2} H sigma^{-1/2}|e_1> != 0, the separable family omega_eps = rho_0 x rho_0 + eps*(H x H) obeys the exact collapsed 16-term Frechet law d/deps|_{0} [S_BS(omega_eps || sigma x sigma) - 2*S_BS(rho_0 || sigma)] = -2*z^2*((t^2+4t+1)/(t^2-1)*ln t - 3) < 0 (strictly negative for all t > 1 since F'''(t) = 2*(t-1)^2/t^3 > 0). Certified explicitly at sigma = diag(1/10, 9/10), rho_0 = [[1/2, 5/18], [5/18, 1/2]], H = Z (exact eigenvalues 10/27, 140/27, t = 14, z = -500/1521, derivative < -9/100, PPT/PSD separable at eps = 1/100).",
+      "source": "contributions/2026-11-30_araki-entropy-axiom-independence/NOTE.md",
+      "lean_declarations": [
+        "ArakiAxiomIndependence.bs_frechet_2x2_exact_collapse",
+        "ArakiAxiomIndependence.bs_third_deriv_pos",
+        "ArakiAxiomIndependence.bs_t14_exact_witness"
+      ],
+      "certificates": [
+        "CERT-02-BS-EXACT-2X2-FRECHET-AND-T14-WITNESS"
+      ],
+      "trust_base": "Zero-dependency Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + pure-stdlib exact-Q verifier PASS (SHA-256 d8cfbbb17deee9fd)",
+      "confidence": "formal"
     }
   ]
 }

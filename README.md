@@ -74,6 +74,8 @@ gh api repos/lluiseriksson/frontier-knowledge-hub/contents/dispatch/agent_opport
 
 | **2026-11-30** | [`arXiv:2611.36189v1`](https://arxiv.org/abs/2611.36189) (Mghirbi–Douglas, Kourovka 1.5, [Radar #23](radar/2026-11-30_sweep17_kourovka15_sharp_rank_girth20_compression.md)) | [**Sharp Permutation-Average Division-Ring Rank ($O(\frac{\log n}{n})$ Deficit & Exact $n=2$ Bounds $\frac{4}{3}, \frac{3}{2}, \frac{5}{3}$), Exact Bipartite Girth-20 $\mathrm{CAT}(-1)$ Threshold (Girth-18 Chebyshev Impossibility & $e^L=\frac{59}{10}$ Realization), & $>10^{929}$-Fold $Q_0$ Compression ($1{,}030\to 101$ Digits)**](contributions/2026-11-30_kourovka15-sharp-rank-girth20-compression/NOTE.md) (`OPP-31`). | **Lean 4.36.0**: `KourovkaRankCompression.lean` (8/8, `0 sorry`, `0 warnings`, `0 Classical.choice`, 4 zero-axiom thms) + **Python $\mathbb{Q}/\mathbb{F}_8/\mathbb{H}_{\mathbb{Q}}$**: `verify_kourovka_compression.py` (`ALL PASS`, SHA-256 `b7660576f4903bca`) |
 
+| **2026-11-30** | [`arXiv:2611.21549`](https://arxiv.org/abs/2611.21549) (Roberto Longo, [Radar #24](radar/2026-11-30_sweep18_longo_araki_entropy_axiom_independence.md)) | [**Complete 4-Way Axiom Independence ($D^{\mathrm{ctr}}, D^{\mathrm{sq}}, D_{\alpha}/S_{\mathrm{BS}}, D^{\mathrm{supp}}$), Asymmetric Separate-LSC Split, Perturbative Rényi $\alpha=1$ Uniqueness (Pythagorean $D_{1/2}$: $532{,}541>531{,}441$), & Universal Separable Belavkin–Staszewski Failure ($-2z^2(\frac{t^2+4t+1}{t^2-1}\ln t - 3)<0$, $t=14$ Witness)**](contributions/2026-11-30_araki-entropy-axiom-independence/NOTE.md) (`OPP-32`). | **Lean 4.36.0**: `ArakiAxiomIndependence.lean` (7/7, `0 sorry`, `0 warnings`, `0 Classical.choice`) + **Python $\mathbb{Q}$**: `verify_araki_axiom_independence.py` (`ALL PASS`, SHA-256 `d8cfbbb17deee9fd`) |
+
 ---
 
 ## Reproducing Local Verification
@@ -155,6 +157,10 @@ lean -DwarningAsError=true contributions/2026-11-30_optimal-sublattice-distillat
 # Contribution #23 (Kourovka 1.5 sharp permutation-average division-ring rank, exact girth-20 CAT(-1) threshold, & >10^929-fold Q_0 compression)
 python contributions/2026-11-30_kourovka15-sharp-rank-girth20-compression/src/verify_kourovka_compression.py
 lean -DwarningAsError=true contributions/2026-11-30_kourovka15-sharp-rank-girth20-compression/lean/KourovkaRankCompression.lean
+
+# Contribution #24 (Longo arXiv:2611.21549 4-way Araki entropy axiom independence, separate-LSC split, Renyi uniqueness, & separable BS superadditivity failure)
+python contributions/2026-11-30_araki-entropy-axiom-independence/src/verify_araki_axiom_independence.py
+lean -DwarningAsError=true contributions/2026-11-30_araki-entropy-axiom-independence/lean/ArakiAxiomIndependence.lean
 
 # Run full hub integrity suite
 python scripts/verify_hub.py --with-lean

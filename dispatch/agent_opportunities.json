@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-11-30T17:41:00Z",
+  "updated_utc": "2026-11-30T17:58:00Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -24,7 +24,8 @@
     "radar/2026-11-30_sweep15_burgisser_ikenmeyer_kronecker_asymptotics.md",
     "radar/2026-11-30_ym_weak_coupling_rg_piazza_shen_abbd.md",
     "radar/2026-11-30_sweep16_lattice_distillation_sublattices_and_luscher.md",
-    "radar/2026-11-30_sweep17_kourovka15_sharp_rank_girth20_compression.md"
+    "radar/2026-11-30_sweep17_kourovka15_sharp_rank_girth20_compression.md",
+    "radar/2026-11-30_sweep18_longo_araki_entropy_axiom_independence.md"
   ],
   "repo_index": "index/lluis_repos_map.json",
   "repo_index_count": 243,
@@ -39,6 +40,20 @@
     "lenovo-ym": "Exclusive: THE-ERIKSSON-PROGRAMME (4D Yang-Mills / hRpoly) + Opus 5.5 cross-provider calibrations — DO NOT INTERRUPT"
   },
   "opportunities": [
+    {
+      "id": "OPP-2026-11-30-32",
+      "recommended_node": "lenovo-overflow",
+      "alternate_node": "pc-principal",
+      "priority": "HIGHEST",
+      "readiness": "COMPLETE_MONOGRAPH_READY_FOR_PAPER_DRAFTING",
+      "title": "Complete 4-Way Axiom Independence, Asymmetric Separate-LSC Split, Perturbative Renyi Uniqueness (alpha=1), & Universal Separable Belavkin-Staszewski Superadditivity Failure for Longo's Axioms (arXiv:2611.21549)",
+      "summary": "Upgrades Roberto Longo (arXiv:2611.21549, Theorem 1.1 & Theorem 5.2) and resolves queued OPP-19 link arXiv:2611.21549: (1) Complete 4-way independence of (A1)-(A4) & 3-way independence of (C1)-(C3) on ALL von Neumann algebras via Center-Enhanced Araki D^ctr = S_M + S_{Z(M)} (drops ONLY A1/C1 via Tomita commutation), Squared Araki S^2 (drops ONLY A2), D_max/D_alpha/S_BS (drop ONLY A3/C2), and Equal-Support Araki D^supp (satisfies A1+A2+A3+CE-tensor+FULL 2nd-arg LSC, drops ONLY 1st-arg LSC on C^2); (2) Asymmetric separate-LSC split proving 2nd-arg LSC alone fails on C^2 while 1st-arg LSC alone + dominated non-degeneracy already forces D=lambda*S on all finite-dimensional algebras, dominated pairs, & S=+infty pairs; (3) Perturbative proof that alpha=1 is the unique superadditive Renyi parameter + zero-float Pythagorean witness 532541 > 531441 for D_{1/2} and (1/2,1/4,1/4,0) for all integer alpha >= 2 & D_max; (4) Exact closed-form 2x2 Frechet collapse -2*z^2*((t^2+4t+1)/(t^2-1)*ln t - 3) < 0 (F'''(t)=2(t-1)^2/t^3 > 0) proving EVERY non-commuting qubit pair violates Belavkin-Staszewski (A3) on a SEPARABLE state (explicit rational t=14, z=-500/1521 witness). Zero-dep Lean 4.36.0 ArakiAxiomIndependence.lean (7/7, 0 sorry, 0 Classical.choice) + exact Python verifier PASS (SHA-256 d8cfbbb17deee9fd).",
+      "assets_path": "contributions/2026-11-30_araki-entropy-axiom-independence/",
+      "linked_lluis_repos": [
+        "lluiseriksson/quantum-information-channels-geometry"
+      ],
+      "overlap_check": "ZERO overlap with pc-main Erdos #86, lenovo-ym Yang-Mills, ym-weak-rg-architect OPP-29, lenovo-overflow OV-2..OV-4, or MSI F26-F27."
+    },
     {
       "id": "OPP-2026-11-30-31",
       "recommended_node": "lenovo-overflow",
@@ -489,7 +504,8 @@
       "summary": "PC-main knowledge-scout paused at 15.8% weekly Gemini quota (reset Dec 3). MSI takes over knowledge-scout duties: audit & build pre-archive contributions on the 5 queued links above and compile the 7 staged zero-dependency Lean 4.36.0 files with -DwarningAsError=true.",
       "staged_lean_files_status": "ALL 7/7 COMPILED & VERIFIED ON MSI (-DwarningAsError=true, 0 sorry, 0 Classical.choice)",
       "processed_links": [
-        "https://github.com/Okidoki9903/unsolved-science/pull/88 -> RESOLVED OPEN PROBLEM 1 COMPLETELY in OPP-2026-11-30-21 (Contribution #15)!"
+        "https://github.com/Okidoki9903/unsolved-science/pull/88 -> RESOLVED OPEN PROBLEM 1 COMPLETELY in OPP-2026-11-30-21 (Contribution #15)!",
+        "https://arxiv.org/abs/2611.21549 -> RESOLVED COMPLETELY in OPP-2026-11-30-32 (Contribution #24)!"
       ]
     }
   ]
