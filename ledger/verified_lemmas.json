@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-11-30T19:35:48Z",
+  "updated_utc": "2026-11-30T22:29:00Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -1616,6 +1616,65 @@
         "ScnpPatternSlides.cert_shah_thm1_witnesses"
       ],
       "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice, [propext]-only decide) + AST-pure exact-Z verifier SHA-256 074ad8117d116307",
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-CLIQUE-ISO-SUM-UNIQUENESS",
+      "domain": "extremal-graph-theory-domination-isolation",
+      "title": "Universal Sum-of-Isolations Inequality (sum_{k>=1} iota(G,k) <= |V(G)|) & Unique Cluster-Graph Extremality",
+      "statement": "For every finite simple graph G, sum_{k=1}^{infinity} iota(G,k) <= |V(G)|, with equality iff every connected component of G is a clique (P_3-free cluster graph). Consequently, for every ci-realizable sequence a = (a_1,...,a_h), the minimum order of a realizing graph is n_min(a) = sum a_i, attained uniquely up to isomorphism by Borg-Farrugia's disjoint-clique union B_a. Exhaustively audited on all 1,099 labeled graphs for n=1..5 (exact 75 cluster graphs).",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-11-30_clique-isolation-extremal-orders/lean/CliqueIsolationExtremal.lean",
+      "lean_decls": [
+        "CliqueIsolationExtremal.universal_sum_isolation_bound",
+        "CliqueIsolationExtremal.peeling_equality_rigidity"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + AST-pure exact-Z verifier SHA-256 809d057be9c497c9",
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-STRONG-DOM-CLIQUE-ISO-K3",
+      "domain": "extremal-graph-theory-domination-isolation",
+      "title": "Strong Domination-Clique-Isolation Inequality: iota(G,1) + k*iota(G,k) <= n for ALL k >= 3 and Connected G != K_k",
+      "statement": "For every integer k >= 3 and every connected n-vertex graph G not isomorphic to K_k, iota(G,1) + k*iota(G,k) <= n, strictly strengthening Borg-Fenech-Kaemawichanurat (2020) (k+1)*iota(G,k) <= n whenever iota(G,1) > iota(G,k). Proved by strong induction on n via closed-neighborhood peeling and a sharp pigeonhole obstruction |K' cap H| + |K' cap Q_1| = k > 2 (explaining why k=2 admits the unique small exception C_5). Exhaustively audited on all 27,476 connected labeled graphs for n=1..6 and 449 rooted trees for n=7..9.",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-11-30_clique-isolation-extremal-orders/lean/CliqueIsolationExtremal.lean",
+      "lean_decls": [
+        "CliqueIsolationExtremal.case_iota_eq_1",
+        "CliqueIsolationExtremal.case_3a_no_Kk_components",
+        "CliqueIsolationExtremal.subcase_3b_i_c0",
+        "CliqueIsolationExtremal.subcase_3b_ii_c_ge_2_strict",
+        "CliqueIsolationExtremal.subcase_3b_iii_c1_not_x",
+        "CliqueIsolationExtremal.subcase_3b_iv_pigeonhole",
+        "CliqueIsolationExtremal.subcase_3b_iv_nonKk",
+        "CliqueIsolationExtremal.subcase_3b_iv_Kk",
+        "CliqueIsolationExtremal.theorem2_strictly_stronger_than_BFK"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + AST-pure exact-Z verifier SHA-256 809d057be9c497c9",
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-CLIQUE-ISO-CONNECTED-OPT",
+      "domain": "extremal-graph-theory-domination-isolation",
+      "title": "Unified Connected Order Compression G_a^{opt} & Exact n_min^c(a) Across Five Infinite Families (Zero-Gap Plateau-Tail Equality a_1 + k*a_k)",
+      "statement": "For every ci-realizable sequence a = (a_1,...,a_h) (h >= 2), the unified connected construction G_a^{opt} achieves order h (a_1=1), max(2*a_1, a_1+h) (a_1>=2, a_2=1), and sum(a) + max(a_2, a_1-a_2) (a_2>=2), strictly beating Borg-Farrugia's B_a^c (overhead a_1) on every non-constant sequence with a_2 >= 1 (up to 2x overhead compression at a_1=2*a_2). Determines n_min^c(a) unconditionally across 5 infinite families: unit (h), a_2=1 (max(2*a_1, a_1+h)), constant ((h+1)*a except C_5 at (2,2)), plateau-tail (a_1, a_k,...,a_k) for all k>=3, a_1>=2, a_k<=a_1<=2*a_k (exact a_1+k*a_k matching Theorem 2), and two-term a_1>=2*a_2 (2*a_1), plus exact n_min^c(3,2)=7 and n_min^c(2,2,1)=6 (via K_3+P_4).",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-11-30_clique-isolation-extremal-orders/lean/CliqueIsolationExtremal.lean",
+      "lean_decls": [
+        "CliqueIsolationExtremal.G_opt_beats_BF_overhead",
+        "CliqueIsolationExtremal.G_opt_strictly_beats_BF",
+        "CliqueIsolationExtremal.G_opt_half_overhead_at_2a2",
+        "CliqueIsolationExtremal.G_opt_exact_a2_eq_1",
+        "CliqueIsolationExtremal.G_opt_exact_plateau_optimal",
+        "CliqueIsolationExtremal.cert_C5_seq",
+        "CliqueIsolationExtremal.cert_Gopt_3_1_1",
+        "CliqueIsolationExtremal.cert_min_2_2_1",
+        "CliqueIsolationExtremal.cert_Gopt_3_2",
+        "CliqueIsolationExtremal.cert_Gopt_4_2",
+        "CliqueIsolationExtremal.cert_Gopt_3_2_2",
+        "CliqueIsolationExtremal.cert_Gopt_4_2_2"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice, [propext]-only decide) + AST-pure exact-Z verifier SHA-256 809d057be9c497c9",
       "verified_date": "2026-11-30"
     }
   ]

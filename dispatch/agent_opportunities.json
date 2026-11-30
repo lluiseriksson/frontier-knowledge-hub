@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-11-30T20:01:00Z",
+  "updated_utc": "2026-11-30T22:29:00Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -685,6 +685,19 @@
       "verifier_path": "contributions/2026-11-30_scnp-pattern-inheritance-and-slides-resolution/src/verify_scnp_pattern_slides.py",
       "sha256_digest": "074ad8117d116307",
       "summary": "Unconditionally resolves the 'if' direction of the An-Tung-Zhang SCNP Conjecture (Conjecture 1.1(a)&(b) for ALL n >= 4 — closing the exact 4231/1324 gap highlighted in Shah Open Problem 1) and completely refutes Shah Open Problem 3 (open:slides) with zero-Classical.choice Lean 4.36.0 proofs: (1) Universal Cap Lemma (#{t_{1,r} in C} <= 1) + Consecutive-Value Ascent + explicit closed-form two-phase witness chains C_L, C_R of length 2r-4 (g_{C_L}(W_R)=g_{C_R}(W_L)=r-3) prove every w in S_n containing 4231 (and dually every u containing 1324) is bad for ALL n >= 4; (2) Universal Frozen-Background & Gap-Splitting Reduction ([u,w] ~= [u_0,w_0] with D_u^w(x) = D_{u_0}^{w_0}(y)) proves exterior/boundary pattern inheritance for ALL bad permutations (plus exhaustive 25/25 S_5 & 49/49 S_7 lift census with 0 failures); (3) Complete refutation of Open Problem 3 (open:slides): 14/77 bad pairs in S_5 have 0 competing exact slides, 8/77 (starting at length-6 21435 <= 45231, 648 chains, 12 competing chains) have completely disjoint first/last value-swap sets (A=B=C=0), Shah's own 214365 <= 541632 has A=B=D=0, and length-4 Boolean cube 13254 <= 42351 has 0 competing +-1-shifts. Lean 4.36.0 10/10 (0 sorry, 0 warnings, 0 Classical.choice) + AST-pure Python verifier PASS (SHA-256 074ad8117d116307)."
+    },
+    {
+      "id": "OPP-2026-11-30-45",
+      "recommended_node": "MSI",
+      "priority": "HIGHEST",
+      "readiness": "PRE_ARCHIVE_COMPLETE_READY_FOR_PAPER_PACKAGING",
+      "title": "Extremal Orders for Clique Isolation Sequences: Universal Sum Bound, Strong Domination-Clique-Isolation Inequality (All k >= 3), and Connected Order Compression on arXiv:2611.37864v1",
+      "source": "arXiv:2611.37864v1 (Peter Borg & Alexander Farrugia, 27 Nov 2026 — Solution to a problem on sequences of clique isolation numbers) (Contribution #37, Radar Sweep #30)",
+      "contribution_path": "contributions/2026-11-30_clique-isolation-extremal-orders/NOTE.md",
+      "lean_path": "contributions/2026-11-30_clique-isolation-extremal-orders/lean/CliqueIsolationExtremal.lean",
+      "verifier_path": "contributions/2026-11-30_clique-isolation-extremal-orders/src/verify_clique_isolation_extremal.py",
+      "sha256_digest": "809d057be9c497c9",
+      "summary": "Resolves the extremal order problem for Borg-Farrugia's clique isolation sequences (arXiv:2611.37864v1) with three original theorems: (1) Universal sum bound sum_{k>=1} iota(G,k) <= |V(G)| with equality iff G is a cluster graph, proving n_min(a) = sum a_i is attained uniquely by B_a; (2) Strong domination-clique-isolation inequality iota(G,1) + k*iota(G,k) <= n for ALL k >= 3 and connected G != K_k, strictly strengthening Borg-Fenech-Kaemawichanurat (2020) (k+1)*iota(G,k) <= n; (3) Unified connected construction G_a^{opt} cutting BF's connectivity overhead from a_1 to max(a_2, a_1-a_2) (up to 2x reduction) and pinning down exact n_min^c(a) across five infinite families (including plateau-tail (a_1, a_k,...,a_k) hitting exact Theorem 2 equality a_1 + k*a_k with zero gap), plus exact n_min^c(3,2)=7 and n_min^c(2,2,1)=6. Lean 4.36.0 24/24 (0 sorry, 0 warnings, 0 Classical.choice) + AST-pure Python verifier PASS (SHA-256 809d057be9c497c9)."
     }
   ]
 }
