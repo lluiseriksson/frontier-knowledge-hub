@@ -562,6 +562,19 @@
       "verifier_path": "contributions/2026-11-30_derand-sunflower-moments-barrier-and-bch/src/verify_derand_sunflower_barriers.py",
       "sha256_digest": "d7bdf21a3feeb516",
       "summary": "Establishes four exact results on Cavalar et al. (arXiv:2611.23109v1) Sec. 3 & Question 1 without duplicating Kolin Huang's Q3: (1) Exact Method-of-Moments Impossibility Barrier on K_{r,...,r}^{(w)} proving Var(Y)/mu^2 = (1+(1-q)/(qr))^w - 1 and E[(Y-mu)^p]/mu^p >= ((1+(1-q)/(qr))^w - 1)^{p/2} for all even p >= 2, ruling out any moment bound on Y below r = ((1-q)/(q ln 2))*w even at t = infty; (2) Forensic audit of writeup.tex L1090/L1128 silent Stirling partition-count drop ((p-1)!! = 105 missing at p=8,m=4,c1=0) + clean Multinomial-Cayley cancellation repair (a^a <= 4^a*a!, p! <= m!*p^{p-m}, sharp c_1 >= 2m - p); (3) Explicit Dual-BCH / Dual-Golay t-wise lower bounds forcing r >= (w/delta)^{1/floor(t/2)} - 1 and t = Omega(log(w/delta)/log log(w/delta)); (4) Pure-Q Krawtchouk dual-LP upper bound (sum_{j=0}^k C(r,j)(q/(1-q))^j)^{-1} with exact equality on Hadamard (all m) and Dual Perfect Binary Golay [23,11,8] (t=6, Pr[0^{23}] = 1/2048). Lean 4.36.0 8/8 (0 sorry, 0 Classical.choice) + Python SHA-256 d7bdf21a3feeb516."
+    },
+    {
+      "id": "OPP-2026-11-30-37",
+      "recommended_node": "MSI",
+      "priority": "HIGHEST",
+      "readiness": "PRE_ARCHIVE_COMPLETE_READY_FOR_PAPER_PACKAGING",
+      "title": "Complete All-Field Arithmetic Classification, 325-Monomial Symbolic Z[psi]-Saito Basis, Realization-Space Uniqueness, F_11 POG Resolution, & Deletion-Minimality of Tsujie's F_121 Terao Counterexample (arXiv:2611.35004v1)",
+      "source": "arXiv:2611.35004v1 (Shuhei Tsujie) (Contribution #29, Radar Sweep #23)",
+      "contribution_path": "contributions/2026-11-30_terao-f121-complete-arithmetic-classification/NOTE.md",
+      "lean_path": "contributions/2026-11-30_terao-f121-complete-arithmetic-classification/lean/TeraoF121Classification.lean",
+      "verifier_path": "contributions/2026-11-30_terao-f121-complete-arithmetic-classification/src/verify_terao_f121_classification.py",
+      "sha256_digest": "871a2acea487ee1d",
+      "summary": "Upgrades Shuhei Tsujie (arXiv:2611.35004v1) to a complete, SageMath-free, all-field structural theorem: (1) Constructs explicit primitive Z[psi]-derivations satisfying the exact 325-monomial symbolic polynomial identity det[theta_E,theta_1^clean,theta_2^clean] == 6*(2*psi+1)^2 * Q(A) in Z[psi][x,y,z] (N(c) = 2^3*3^3*11^2, v_{p1}(c) = 2, c mod p_2 = 10+5s != 0) + proves all 2,637 nonzero 3x3 minors have norm +-2^a*3^b, proving A_p is FREE (1,13,13) at EVERY prime ideal p above EVERY prime p >= 5 EXCEPT p_1 = (11, psi-5); (2) Zero-axiom Lean 4.36.0 realization-space uniqueness (alpha^3-alpha^2-1=0 forced from 12 lines, all 27 forced from 5 seeds) & char-2/3 unrealizability (-2*alpha, -3*alpha^2), classifying Terao's conjecture for M(A) over EVERY field K (fails iff char(K)=11 and F_121 subseteq K, establishing unique minimal field F_121, algebraically closed Fbar_11, and all ranks l>=3); (3) Exact F_11 POG resolution 0 -> S(-19) -> S(-11)+S(-17)^2 -> D_0(A_{p1}) -> 0 (Chern 11^2+17^2+17^2-19^2=338=13^2+13^2) & deletion-minimality (|A^H| in {10,11,12} < 14). Lean 4.36.0 9/9 (6 zero-axiom, 0 sorry, 0 Classical.choice) + Python SHA-256 871a2acea487ee1d."
     }
   ]
 }

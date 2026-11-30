@@ -1280,6 +1280,39 @@
       ],
       "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + AST-pure Python Q SHA-256 d7bdf21a3feeb516 (Hadamard r=3,7,15 + Dual-BCH [15,8] all 1,365 4-tuples + Dual-Golay [23,11,8] primal d=7)",
       "verified_date": "2026-11-30"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-TERAO-F121-SYMBOLIC-ZPSI-SAITO-ALL-PRIMES",
+      "domain": "hyperplane-arrangements-commutative-algebra-number-theory",
+      "title": "SageMath-Free 325-Monomial Symbolic Z[psi]-Saito Identity & Universal All-Prime Freeness Classification for Tsujie's Arrangement (arXiv:2611.35004v1)",
+      "statement": "For Tsujie's 27-hyperplane sigma-invariant arrangement A over Z[psi] (psi^3 - psi^2 - 1 = 0), explicit primitive Z[psi]-derivations (theta_E, theta_1^clean, theta_2^clean) satisfy the exact 325-monomial symbolic polynomial identity det[theta_E, theta_1^clean, theta_2^clean] == 6*(2*psi+1)^2 * Q(A) in Z[psi][x,y,z] (N(6*(2*psi+1)^2) = 2^3*3^3*11^2, principal ideal p_1 = (2*psi+1) = (11, psi-5), v_{p1}(c) = 2, c mod p_2 = 10 + 5s != 0), and all 2,637 nonzero 3x3 hyperplane minors have norms +-2^a*3^b. Hence L(A_p) ~= L(A) for EVERY prime ideal p above EVERY prime p >= 5, and A_p is FREE with exponents (1,13,13) for EVERY prime ideal p above EVERY prime p >= 5 EXCEPT the unique prime ideal p_1 = (11, psi-5).",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-11-30_terao-f121-complete-arithmetic-classification/lean/TeraoF121Classification.lean",
+      "lean_decls": [
+        "TeraoF121Classification.cubic_split_mod11",
+        "TeraoF121Classification.quad_irreducible_mod11",
+        "TeraoF121Classification.saito_constant_unit_identity",
+        "TeraoF121Classification.saito_constant_mod_p1_sq_and_p2"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice, 0-axiom ZPsi proofs) + AST-pure Python Z[psi] 325-monomial symbolic verifier SHA-256 871a2acea487ee1d",
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-TERAO-F121-REALIZATION-UNIQUENESS-AND-POG",
+      "domain": "hyperplane-arrangements-matroid-theory-syzygies",
+      "title": "Zero-Axiom Realization-Space Uniqueness (All Fields K), Char-2/3 Unrealizability, F_11 POG Resolution (1,11,17,17; level 19), & Deletion-Minimality of M(A)",
+      "statement": "Over ANY commutative ring R, alpha^2*(beta^2 + beta - alpha - 1) = (alpha - 1)*(alpha^3 - alpha^2 - 1) forces the supergolden cubic alpha^3 - alpha^2 - 1 = 0 uniquely from 12 hyperplanes of Tsujie's matroid M(A) (all 22 remaining hyperplanes uniquely forced from {0,1,2,9,7}), while det(H_0,H_8,H_11) = -2*alpha and det(H_3,H_15,H_16) = -3*alpha^2 prove unrealizability in char 2 and char 3. Thus Terao's conjecture fails for M(A) over a field K iff char(K) = 11 and F_121 subseteq K (unique minimal field F_121; fails over algebraically closed Fbar_11 and every rank l >= 3). At p_1, D_0(A_{p1}) is Plus-One Generated (POG) with exact resolution 0 -> S(-19) -> S(-11) + S(-17)^2 -> D_0(A_{p1}) -> 0 (Chern 11^2+17^2+17^2-19^2 = 338 = 13^2+13^2), and all 27 restriction sizes satisfy |A^H| in {10,11,12} < 14 (deletion-minimal).",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-11-30_terao-f121-complete-arithmetic-classification/lean/TeraoF121Classification.lean",
+      "lean_decls": [
+        "TeraoF121Classification.char2_witness_det",
+        "TeraoF121Classification.char3_witness_det",
+        "TeraoF121Classification.supergolden_realization_forcing",
+        "TeraoF121Classification.pog_chern_conservation_and_hilbert",
+        "TeraoF121Classification.deletion_minimality_gap"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice, 4 zero-axiom CRing/Nat proofs) + AST-pure Python Z[psi] SHA-256 871a2acea487ee1d",
+      "verified_date": "2026-11-30"
     }
   ]
 }
