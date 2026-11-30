@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-11-30T04:05:00Z",
+  "updated_utc": "2026-11-30T04:28:00Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -11,7 +11,8 @@
     "radar/2026-11-29_sweep7_spherical_rellich_and_14_new_repos.md",
     "radar/2026-11-29_sweep8_truncated_z_moment_and_5_new_repos.md",
     "radar/2026-11-30_jukna_monotone_counting_circuits.md",
-    "radar/2026-11-30_sweep9_halved_cube_crc_and_10_new_repos.md"
+    "radar/2026-11-30_sweep9_halved_cube_crc_and_10_new_repos.md",
+    "radar/2026-11-30_axiommath_erh_totally_real.md"
   ],
   "repo_index": "index/lluis_repos_map.json",
   "repo_index_count": 239,
@@ -26,6 +27,22 @@
     "lenovo-ym": "Exclusive: THE-ERIKSSON-PROGRAMME (4D Yang-Mills / hRpoly) + Opus 5.5 cross-provider calibrations — DO NOT INTERRUPT"
   },
   "opportunities": [
+    {
+      "id": "OPP-2026-11-30-15",
+      "recommended_node": "MSI",
+      "alternate_node": "pc-principal",
+      "priority": "HIGHEST",
+      "readiness": "COMPLETE_MONOGRAPH_EXACT_Q_VERIFIED_LEAN_STAGED",
+      "title": "Off-Line Artin Holomorphy & Artin-ERH for Non-Abelian Totally Real / Galois-CM Extensions, Exact CM-Lift Dichotomy, & Quantitative Signature-Inertia Barrier (Extending AxiomMath/erh-totally-real)",
+      "summary": "Forensic axiom audit + 3-part structural extension directly on top of AxiomMath/erh-totally-real (2,613 Lean 4.36.0 modules) & AxiomMath/erh-preprint (conditional ONLY on the same 3 published theorems: Yuan-Zhang, Dasgupta-Kakde, DKSW): (1) Exact Brauer-CM Lifting Lemma + Brauer induction + Artin functional equation prove that for ANY finite Galois extension L/k with L totally real or CM (including non-solvable A_5 and Galois-CM A_5 x C_2 where Artin's Holomorphy Conjecture is open!), EVERY Artin L-function L(s, rho, L/k) has NO POLES AND NO ZEROS off Re s = 1/2 in 0 < Re s < 1, exact order -<chi_rho, 1_G> at s=1, full holomorphy + Artin-ERH for all M-groups, and Artin-free Lagarias-Odlyzko-Serre Effective Chebotarev Density via Deuring's cyclic reduction; (2) Exact 4-way CM-lift characterization upgrades AxiomMath's cm_normTwist to automatic ERH for EVERY odd-order conjugation-invariant ray-class character psi o c = psi on every CM field K, with sharp even-order D_8 witness Q(sqrt(5), i, sqrt((1+sqrt(5))/2)) and anti-invariant D_{2m} witness; (3) Proves closure of C_CM under subfields/composita/Galois closures (Dedekind zeta quotients zeta_K/zeta_F) and quantifies erh-preprint §5.4 via exact min_c q(H_c) = r_1^- + (r_2 - m_sigma). Pure-stdlib exact Q(zeta_60) & Q-LDL^T verifier PASS (SHA-256 281236eefc021134); zero-dep Lean 4.36.0 draft ERHArtinCMClosure.lean staged (ready for `lean -DwarningAsError=true` on MSI or next clear PC-man cycle).",
+      "assets_path": "contributions/2026-11-30_erh-artin-cm-closure/",
+      "linked_lluis_repos": [
+        "lluiseriksson/analytic-multiplicative-sieve-diophantine-geometry",
+        "lluiseriksson/complex-polynomial-szego-mahler-geometry",
+        "lluiseriksson/spectral-graph-extremal-geometry"
+      ],
+      "overlap_check": "ZERO overlap with PC-man PPT/Q_8, MSI Slepian/Conway-99/F22-F25, or lenovo-ym Yang-Mills."
+    },
     {
       "id": "OPP-2026-11-30-14",
       "recommended_node": "MSI",

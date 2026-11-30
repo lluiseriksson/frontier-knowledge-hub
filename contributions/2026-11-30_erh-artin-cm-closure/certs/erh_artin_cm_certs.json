@@ -1,0 +1,241 @@
+{
+  "contribution": "2026-11-30_erh-artin-cm-closure",
+  "target_repo": "AxiomMath/erh-totally-real (and AxiomMath/erh-preprint)",
+  "arithmetic": "pure-stdlib exact Fraction (Q(zeta_60) & Q-LDL^T Sylvester inertia, zero floats)",
+  "checks": {
+    "theorem1_brauer_cm_lifting_and_deuring": {
+      "A5_non_solvable_brauer_certificates": {
+        "1": {
+          "brauer_terms": [
+            [
+              "Ind(A5, 1)",
+              1
+            ]
+          ],
+          "pole_order_at_s_eq_1": -1,
+          "verified_on_all_60_elements": true
+        },
+        "4": {
+          "brauer_terms": [
+            [
+              "Ind(A4, 1)",
+              1
+            ],
+            [
+              "Ind(A5, 1)",
+              -1
+            ]
+          ],
+          "pole_order_at_s_eq_1": 0,
+          "verified_on_all_60_elements": true
+        },
+        "5": {
+          "brauer_terms": [
+            [
+              "Ind(A4, w)",
+              1
+            ]
+          ],
+          "pole_order_at_s_eq_1": 0,
+          "verified_on_all_60_elements": true
+        },
+        "3a": {
+          "brauer_terms": [
+            [
+              "Ind(C5, psi1)",
+              1
+            ],
+            [
+              "Ind(A4, 1)",
+              -1
+            ],
+            [
+              "Ind(A5, 1)",
+              1
+            ],
+            [
+              "Ind(A4, w)",
+              -1
+            ]
+          ],
+          "pole_order_at_s_eq_1": 0,
+          "verified_on_all_60_elements": true
+        },
+        "3b": {
+          "brauer_terms": [
+            [
+              "Ind(C5, psi2)",
+              1
+            ],
+            [
+              "Ind(A4, 1)",
+              -1
+            ],
+            [
+              "Ind(A5, 1)",
+              1
+            ],
+            [
+              "Ind(A4, w)",
+              -1
+            ]
+          ],
+          "pole_order_at_s_eq_1": 0,
+          "verified_on_all_60_elements": true
+        }
+      },
+      "A5xC2_galois_cm_uniform_sign_lifts": {
+        "group_order": 120,
+        "central_involution_verified": true,
+        "brauer_cm_splitting_Ind_C5_to_C5xC2_verified": true,
+        "all_10_irreps_verified": true
+      },
+      "Q8_faithful_2d_monomial_totally_odd": {
+        "group_order": 8,
+        "unique_central_involution": true,
+        "rho2_is_Ind_of_totally_odd_char": true,
+        "norm_squared": 1
+      },
+      "deuring_cyclic_chebotarev_reduction": {
+        "S3": {
+          "order": 6,
+          "conjugacy_classes_verified": 3
+        },
+        "Q8": {
+          "order": 8,
+          "conjugacy_classes_verified": 5
+        },
+        "A4": {
+          "order": 12,
+          "conjugacy_classes_verified": 4
+        },
+        "S4": {
+          "order": 24,
+          "conjugacy_classes_verified": 5
+        },
+        "A5": {
+          "order": 60,
+          "conjugacy_classes_verified": 5
+        },
+        "A5xC2": {
+          "order": 120,
+          "conjugacy_classes_verified": 10
+        }
+      },
+      "status": "PASS"
+    },
+    "theorem2_cm_lift_and_obstructions": {
+      "involution_uniqueness_odd_vs_even_m1_to_100": true,
+      "dihedral_D2m_non_central_m3_to_50": true,
+      "D8_even_order_witness": {
+        "field": "Q(sqrt(5), i, sqrt((1+sqrt(5))/2))",
+        "galois_group": "D_8",
+        "c1_neq_c2_conjugate_non_central": true,
+        "all_6_involutions_min_neg_index_at_least_2": true,
+        "exact_c_eq_1_inertias": {
+          "id": {
+            "inertia_c_eq_1": [
+              4,
+              4,
+              0
+            ]
+          },
+          "s2 (central)": {
+            "inertia_c_eq_1": [
+              4,
+              4,
+              0
+            ]
+          },
+          "c1=s1": {
+            "inertia_c_eq_1": [
+              6,
+              2,
+              0
+            ]
+          },
+          "c2=s1*s2": {
+            "inertia_c_eq_1": [
+              6,
+              2,
+              0
+            ]
+          },
+          "tau": {
+            "inertia_c_eq_1": [
+              4,
+              4,
+              0
+            ]
+          },
+          "s2*tau": {
+            "inertia_c_eq_1": [
+              4,
+              4,
+              0
+            ]
+          }
+        }
+      },
+      "status": "PASS"
+    },
+    "theorem3_signature_inertia_barrier": {
+      "Q_cos_2pi_7_totally_real": {
+        "r1": 3,
+        "r2": 0,
+        "sigma": "id",
+        "expected_min_q": 0,
+        "exact_inertia_c1": [
+          3,
+          0,
+          0
+        ]
+      },
+      "Q_zeta_5_CM": {
+        "r1": 0,
+        "r2": 2,
+        "sigma_id_inertia": [
+          2,
+          2,
+          0
+        ],
+        "sigma_conj_inertia": [
+          4,
+          0,
+          0
+        ],
+        "positive_definite_for_conj": true
+      },
+      "Q_cbrt_2_non_CM": {
+        "r1": 1,
+        "r2": 1,
+        "Aut": "trivial",
+        "expected_min_q": 1,
+        "tested_nonzero_c_count": 124,
+        "observed_inertias": [
+          [
+            1,
+            2,
+            0
+          ],
+          [
+            2,
+            1,
+            0
+          ]
+        ],
+        "zero_positive_definite_forms": true
+      },
+      "Q_sqrt_1_plus_sqrt5_mixed_quartic": {
+        "r1": 2,
+        "r2": 1,
+        "sigma_id_r1swap_0_m_0_min_q": 1,
+        "sigma_neg_r1swap_1_m_1_min_q": 1,
+        "exact_formula_r1swap_plus_r2_minus_m_matched": true
+      },
+      "status": "PASS"
+    }
+  },
+  "overall": "ALL PASS",
+  "sha256": "281236eefc0211349234c7aec6a4df0a02aafcd2cc713139fd3a22498a820bae"
+}

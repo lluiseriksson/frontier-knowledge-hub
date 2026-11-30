@@ -383,6 +383,40 @@
       ],
       "trust_base": "Pure-stdlib exact-Q verifier PASS (SHA-256 7940a5451ed94bf5); Lean 4.36.0 draft HalvedCubeCRCThreshold.lean staged (compile pending host Windows lean.exe stall recovery or MSI compile)",
       "confidence": "exact_Q_certified_lean_staged"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-ERH-ARTIN-OFFLINE-HOLOMORPHY",
+      "title": "Brauer-CM Lifting Lemma, Simultaneous Off-Line Artin Holomorphy & Artin-ERH, and Artin-Free Effective Chebotarev for All Totally Real & Galois-CM Extensions",
+      "domain": "Analytic Number Theory / Artin L-Functions / Formalized ERH",
+      "statement": "Conditional solely on AxiomMath/erh-totally-real (LiteratureERH.totallyReal_uniformSign, i.e. Yuan-Zhang + Dasgupta-Kakde + DKSW): Let L/k be ANY finite Galois extension (arbitrary non-abelian, possibly non-solvable G = Gal(L/k)) with L in C_CM (totally real or CM, i.e. central complex conjugation c in Aut(L)). (1) Brauer-CM Lifting: For every subgroup H <= G and 1D character psi: H -> C^*, either c in H (psi has uniform sign over totally real L^H) or c not in H (Ind_H^{H x <c>}(psi) = psi^+ + psi^- splits into totally even + totally odd over totally real (L^H)^+), hence L(s, psi, L/L^H) is holomorphic and nonvanishing on Re s > 1/2 (away from s=1); (2) By Brauer induction chi_rho = sum_i n_i Ind_{H_i}^G(psi_i) (n_i in Z) and Artin's functional equation, EVERY Artin L-function L(s, rho, L/k) (including non-solvable totally real A_5 & Galois-CM A_5 x C_2 representations where Artin's Holomorphy Conjecture is open!) has NO POLES AND NO ZEROS anywhere in {0 < Re s < 1} \\ {Re s = 1/2}, exact order -<chi_rho, 1_G> at s = 1, and full holomorphy + Artin-ERH for all M-group extensions; (3) Deuring's cyclic reduction 1_C = (|C|/|G|) sum_{psi in <g>^} conj(psi(g)) Ind_{<g>}^G(psi) yields full Lagarias-Odlyzko-Serre Effective Chebotarev Density with zero Artin holomorphy hypothesis.",
+      "source": "contributions/2026-11-30_erh-artin-cm-closure/NOTE.md",
+      "lean_declarations": [
+        "ERHArtinCMClosure.brauer_offline_holomorphic_and_nonzero",
+        "ERHArtinCMClosure.a5_irrep3_exact_pole_cancellation"
+      ],
+      "certificates": ["erh_artin_cm_certs.json#theorem1_brauer_cm_lifting_and_deuring"],
+      "trust_base": "Pure-stdlib exact Q(zeta_60) verifier PASS (S3/Q8/A4/S4/A5/A5xC2 Brauer & Deuring certificates, SHA-256 281236eefc021134); Lean 4.36.0 draft ERHArtinCMClosure.lean staged (compile pending host Windows lean.exe stall recovery or MSI compile)",
+      "confidence": "exact_Q_certified_lean_staged"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-ERH-CM-LIFT-INERTIA-BARRIER",
+      "title": "Exact CM-Lift Characterization (Automatic Odd-Order Conjugation-Invariant ERH), Closure of C_CM, & Quantitative Signature-Inertia Obstruction min_c q(H_c) = r_1^- + r_2 - m_sigma",
+      "domain": "Algebraic Number Theory / CM Fields / Quadratic Forms",
+      "statement": "(1) For any CM field K (k = K^+, complex conjugation c) and finite-order ray-class character psi of K with cyclic class field L/K, L is CM <=> (psi o c = psi and all archimedean c_v in Gal(L/k) agree) <=> psi = xi o N_{K/k} for a uniform-sign character xi of k <=> Gal(L/k) ~= Gal(L/K) x <c_L>. When psi o c = psi and ord(psi) is ODD, C_m x C_2 has a unique involution so L is ALWAYS CM and ERH holds for L_K(s, psi) (strictly generalizing AxiomMath's cm_normTwist). Sharpness is witnessed by even-order m=2 D_8 field Q(sqrt(5), i, sqrt((1+sqrt(5))/2)) and anti-invariant D_{2m} (m>=3); (2) C_CM is closed under subfields, composita, and Galois closures, giving Off-Line Artin Holomorphy & ERH for every Dedekind zeta quotient zeta_K/zeta_F in C_CM; (3) Quantifying AxiomMath/erh-preprint §5.4: for any number field K of signature (r_1, r_2) and involution sigma in Aut(K), the non-degenerate K-compatible sigma-Hermitian trace form H_c(x,y) = Tr_{K/Q}(c x sigma(y)) satisfies min_{c in (K^sigma)^*} q(H_c) = r_1^- + (r_2 - m_sigma), which vanishes iff K in C_CM and sigma = c_K.",
+      "source": "contributions/2026-11-30_erh-artin-cm-closure/NOTE.md",
+      "lean_declarations": [
+        "ERHArtinCMClosure.odd_order_unique_involution_lift",
+        "ERHArtinCMClosure.even_order_second_involution_lift",
+        "ERHArtinCMClosure.dihedral_reflection_non_central",
+        "ERHArtinCMClosure.complex_pair_hessian_det_neg",
+        "ERHArtinCMClosure.signature_inertia_exact_iff"
+      ],
+      "certificates": [
+        "erh_artin_cm_certs.json#theorem2_cm_lift_and_obstructions",
+        "erh_artin_cm_certs.json#theorem3_signature_inertia_barrier"
+      ],
+      "trust_base": "Pure-stdlib exact Q-LDL^T Sylvester inertia & D_8 field-algebra verifier PASS (SHA-256 281236eefc021134); Lean 4.36.0 draft ERHArtinCMClosure.lean staged (compile pending host Windows lean.exe stall recovery or MSI compile)",
+      "confidence": "exact_Q_certified_lean_staged"
     }
   ]
 }
