@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-11-30T04:28:00Z",
+  "updated_utc": "2026-11-30T04:50:00Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -12,7 +12,8 @@
     "radar/2026-11-29_sweep8_truncated_z_moment_and_5_new_repos.md",
     "radar/2026-11-30_jukna_monotone_counting_circuits.md",
     "radar/2026-11-30_sweep9_halved_cube_crc_and_10_new_repos.md",
-    "radar/2026-11-30_axiommath_erh_totally_real.md"
+    "radar/2026-11-30_axiommath_erh_totally_real.md",
+    "radar/2026-11-30_global_1plus2_goldbach_li_shen.md"
   ],
   "repo_index": "index/lluis_repos_map.json",
   "repo_index_count": 239,
@@ -27,6 +28,21 @@
     "lenovo-ym": "Exclusive: THE-ERIKSSON-PROGRAMME (4D Yang-Mills / hRpoly) + Opus 5.5 cross-provider calibrations — DO NOT INTERRUPT"
   },
   "opportunities": [
+    {
+      "id": "OPP-2026-11-30-16",
+      "recommended_node": "MSI",
+      "alternate_node": "pc-principal",
+      "priority": "HIGHEST",
+      "readiness": "COMPLETE_MONOGRAPH_EXACT_Q_VERIFIED_LEAN_STAGED",
+      "title": "Analytic Half-Line Compression (log N >= 4600 -> 1400), 71x Explicit Density Boost (0.0059 -> 0.4219), & 2-Term Rational Poisson-Kernel SOS for the Global 1+2 Goldbach Theorem (Li-Shen, Our Proof Project)",
+      "summary": "Three-part quantitative sharpening of N. Z. Li & Z. Shen (Our Proof Project, Nov 2026; Our-Proof/The-global-1-plus-2-Goldbach-conjecture) using ONLY the exact same GRH hypotheses & cited bounds: (1) Zero-deficit exact prime-product Rosser labeling over all 5,131 primes 5 <= p <= 50,000 (5,129/5,131 have ratio > 1.000088; combined deficit on {5,11} < 0.15) + eq. (3.2) tail slashes Li-Shen's Rosser modulus penalty from (log D + 25)/0.9879 + 15.4 to (log D + 0.15)/0.9970 + 1.10 (32.5x smaller additive loss, 4.0x smaller slope loss); (2) Smooth-ramp GRH character-sum bound (eliminating phi(r) inflation) + dyadic Cauchy-Schwarz Montgomery-Vaughan large sieve on S_n(chi) + geometric block summation triples the switched-sieve decay rate from e^{-aL/6} to e^{-aL/2}; (3) Pure-Q interval arithmetic certifies C(N) > 0.0114 * U_N*N/(log N)^2 for ALL even N with log N >= 1400 (3.29x lower than 4600, eliminating 71.2% of the [106,4600] computer-assisted Section 4 range!) AND C(N) > 0.4219 * U_N*N/(log N)^2 for log N >= 4600 (71.5x over Prop. 3.1's 0.0059!); (4) Exact 1-term Poisson barrier (1/sqrt(15)) + cleared degree-4 SOS identity for 2-term rational Poisson kernel (a1=17/10, a2=5/2) proves B_chi^quad <= (509/2000)*log(D_chi) - 1/20 + (3/5)*delta_chi, breaking the 1-term ceiling! Pure-Q verifier PASS (SHA-256 ff4ec68542800f95); zero-dep Lean 4.36.0 draft GlobalChenSharpenings.lean staged (ready for `lean -DwarningAsError=true` on MSI).",
+      "assets_path": "contributions/2026-11-30_global-chen-threshold-compression/",
+      "linked_lluis_repos": [
+        "lluiseriksson/analytic-multiplicative-sieve-diophantine-geometry",
+        "lluiseriksson/complex-polynomial-szego-mahler-geometry"
+      ],
+      "overlap_check": "ZERO overlap with PC-man PPT/Q_8, MSI Slepian/Conway-99/F22-F25, or lenovo-ym Yang-Mills."
+    },
     {
       "id": "OPP-2026-11-30-15",
       "recommended_node": "MSI",

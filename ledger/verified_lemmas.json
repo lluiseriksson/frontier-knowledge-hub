@@ -417,6 +417,39 @@
       ],
       "trust_base": "Pure-stdlib exact Q-LDL^T Sylvester inertia & D_8 field-algebra verifier PASS (SHA-256 281236eefc021134); Lean 4.36.0 draft ERHArtinCMClosure.lean staged (compile pending host Windows lean.exe stall recovery or MSI compile)",
       "confidence": "exact_Q_certified_lean_staged"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-GLOBAL-CHEN-HALFLINE-1400",
+      "title": "Zero-Deficit Prime-Product Rosser Labeling, 3x-Rate Large-Sieve Switching, Analytic Half-Line Compression (log N >= 4600 -> 1400), & 71x Explicit Density Amplification for Global 1+2 Goldbach",
+      "domain": "Analytic Number Theory / Explicit Linear Sieve / Global Chen Theorem",
+      "statement": "Under the exact same hypotheses as Li & Shen (Our Proof Project, Nov 2026: Dirichlet GRH + their cited prime-counting bounds): (1) Exact rational verification over all 5,131 primes 5 <= p <= 50,000 proves U_1/(log p * prod_{3<=q<p}(1 - 1/(q-1))) > 1.000088 > 1 for 5,129/5,131 primes (combined deficit on {5, 11} < 0.15) and eq. (3.2) tail for p > 50,000 gives slope >= 997/1000, slashing Li-Shen's Rosser modulus penalty from (log D + 25)/0.9879 + 15.4 to (log D + 0.15)/0.9970 + 1.10 (32.5x smaller additive loss, 4.0x smaller slope loss); (2) Smooth-ramp GRH character-sum bound (eliminating phi(r) inflation) + dyadic Cauchy-Schwarz Montgomery-Vaughan large sieve on S_n(chi) + geometric block summation triples the switched-sieve exponential decay rate from e^{-aL/6} to e^{-aL/2}; (3) Pure-Q interval arithmetic certifies C(N) > 0.0114 * U_N * N / (log N)^2 for ALL even N with log N >= 1400 (3.29x lower than Li-Shen's 4600, eliminating 71.2% of the [106, 4600] computer-assisted Section 4 range) AND C(N) > 0.4219 * U_N * N / (log N)^2 for ALL even N with log N >= 4600 (71.5x larger than Li-Shen Prop. 3.1's 0.0059).",
+      "source": "contributions/2026-11-30_global-chen-threshold-compression/NOTE.md",
+      "lean_declarations": [
+        "GlobalChenSharpenings.section3_compression_and_density_checks"
+      ],
+      "certificates": [
+        "global_chen_sharpenings_certs.json#theorem1A_zero_deficit_prime_labels",
+        "global_chen_sharpenings_certs.json#theorem1C_halfline_L_ge_1400",
+        "global_chen_sharpenings_certs.json#theorem1C_density_boost_L_ge_4600"
+      ],
+      "trust_base": "Pure-stdlib zero-float exact-Q interval arithmetic verifier PASS (5,131 primes + both half-line thresholds, SHA-256 ff4ec68542800f95); Lean 4.36.0 draft GlobalChenSharpenings.lean staged (compile pending host Windows lean.exe stall recovery or MSI compile)",
+      "confidence": "exact_Q_certified_lean_staged"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-GLOBAL-CHEN-TWOTERM-POISSON-SOS",
+      "title": "Exact 1-Term Poisson Barrier (1/sqrt(15)) & 2-Term Rational Poisson-Kernel SOS Breaking the Ceiling for B_chi^quad",
+      "domain": "Analytic Number Theory / Explicit Formulas / Sum-of-Squares Certificates",
+      "statement": "For B_chi^quad = sum_rho 1/|(rho+1)(rho+2)| under GRH (rho = 1/2 + i*gamma, x = gamma^2 >= 0): (1) Any single-term Poisson majorant c*alpha/(alpha^2 + x) >= ((x + 9/4)(x + 25/4))^(-1/2) for all x >= 0 obeys c/2 >= 1/sqrt(15) ~ 0.258199 (sharp at alpha = sqrt(15)/2); (2) At (alpha_1, alpha_2) = (17/10, 5/2) with weights (w_1, w_2) = (336/1000, 173/1000), an exact cleared integer degree-4 SOS identity 4*A*L*P(x) = (379580928*x^2 - 1061534464*x - 2277485568)^2 + 130454284723847168*x^2 + 60245558855363543040*x + 3394414079758795776 > 0 proves B_chi^quad <= (509/2000)*log(D_chi) - 1/20 + (3/5)*delta_chi, breaking BOTH Li-Shen's 50/193 ~ 0.259067 AND the 1-term theoretical limit 1/sqrt(15) ~ 0.258199.",
+      "source": "contributions/2026-11-30_global-chen-threshold-compression/NOTE.md",
+      "lean_declarations": [
+        "GlobalChenSharpenings.one_term_poisson_barrier",
+        "GlobalChenSharpenings.two_term_beats_one_term_and_li_shen",
+        "GlobalChenSharpenings.two_term_poisson_sos_coeff_identity",
+        "GlobalChenSharpenings.two_term_poisson_sos_rhs_pos"
+      ],
+      "certificates": ["global_chen_sharpenings_certs.json#theorem2_two_term_poisson_sos"],
+      "trust_base": "Pure-stdlib zero-float exact-Q SOS & Euler-Maclaurin verifier PASS (SHA-256 ff4ec68542800f95); Lean 4.36.0 draft GlobalChenSharpenings.lean staged (compile pending host Windows lean.exe stall recovery or MSI compile)",
+      "confidence": "exact_Q_certified_lean_staged"
     }
   ]
 }
