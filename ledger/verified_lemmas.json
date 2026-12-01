@@ -7141,6 +7141,88 @@
         "Quot.sound"
       ],
       "sha256": "9bb9378373ca2724dd555f6f19469fd9dd546e33f1855ab27adee018667694e5"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-PYTHAGOREAN-SMG-BOSONIZATION-AND-BRAHMAGUPTA-LATTICE",
+      "title": "Universal Primitive Pythagorean (a, b, c, 0) SMG Orthogonal Bosonization, Brahmagupta-Fibonacci Charge Lattice, & (q, p)-Degeneracy (arXiv:2611.37715)",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "mathematical-physics-condensed-matter-bosonization",
+      "statement": "Extends Beenakker's (3,4,5,0) SMG Casimir junction to all primitive Pythagorean triples (p^2-q^2, 2pq, p^2+q^2, 0) via exact O_{p,q}O_{p,q}^T = 2c I_4 (d = cK, K_* = 1/c, v_F/v_0 = 2c/(c^2+1)), proving Q^2 + Q'^2 = c(N_1^2 + N_2^2) on Lambda_c = {aQ + bQ' = 0 mod c}, exact fermion parity match, surjectivity, universal (q,p)-degeneracy of minimal charging energy c, and universal O(2) DD/DN decoupling of the unlike-gapped Majorana junction (-1/12 -> -1/48).",
+      "verification": {
+        "python": "contributions/2026-12-01_pythagorean-smg-chiral-fermion-casimir-lattice-and-zc-twist/src/verify_pythagorean_smg_casimir.py",
+        "python_sha256_16": "15d55e50abfbe853",
+        "lean": "contributions/2026-12-01_pythagorean-smg-chiral-fermion-casimir-lattice-and-zc-twist/lean/PythagoreanSmgCasimir.lean",
+        "lean_theorems": [
+          "orthogonal_bosonization_and_neutrality",
+          "brahmagupta_charge_lattice_and_degeneracy",
+          "fermion_parity_match",
+          "unlike_gapped_dd_dn_decoupling"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-PYTHAGOREAN-SMG-UNIQUE-EVEN-SQRT-M1-ZC-TWIST",
+      "title": "Unique Even sqrt(-1) mod c Mutual Z_c Soliton-String Twist & Exact Integer Local Composite Factorization (arXiv:2611.37715)",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "mathematical-physics-number-theory-conformal-field-theory",
+      "statement": "Proves that for every primitive Pythagorean (p,q) with c = p^2+q^2, the unique even integer k in (-c, c) with kp = q, kq = -p (mod c) satisfies k^2 = -1 (mod c), governs the universal mutual Z_c soliton-string twist J_1 in N_1 + (k/c)N_2 + 2Z, J_2 in N_2 - (k/c)N_1 + 2Z, and yields exact integer 4-species local composite vertex operators with universal Lorentzian conformal spin +-1/2 and odd 2*Delta_free = (c^2 + 1 + k^2)/(2c).",
+      "verification": {
+        "python": "contributions/2026-12-01_pythagorean-smg-chiral-fermion-casimir-lattice-and-zc-twist/src/verify_pythagorean_smg_casimir.py",
+        "python_sha256_16": "15d55e50abfbe853",
+        "lean": "contributions/2026-12-01_pythagorean-smg-chiral-fermion-casimir-lattice-and-zc-twist/lean/PythagoreanSmgCasimir.lean",
+        "lean_theorems": [
+          "universal_zc_mutual_twist",
+          "local_composite_spin_and_dimension_identity",
+          "finite_pythagorean_smg_certificate"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-DTV-DEEP-TAIL-POINTWISE-MGF-DOMINANCE-ZERO-SWITCHING",
+      "title": "Universal Pointwise MGF Dominance & Zero Switching Points for Linear and Cyclic DTV Deep-Tail Sanov Rate Functions (arXiv:2611.41614)",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "probability-large-deviations-combinatorics",
+      "statement": "Resolves Open Problem #6 of Banic-Elezovic (arXiv:2611.41614) by proving exact homogeneous polynomial dominance identities over Z[a,b] for all a > b > 0, establishing that the optimal alternating sign cones strictly dominate every other cone pointwise in M_eps(t) for all t > 0, hence ZERO switching points on (0, max V) for all n >= 2 in both linear and cyclic uniform-null DTV.",
+      "verification": {
+        "python": "contributions/2026-12-01_dtv-deep-tail-sanov-cone-dominance-and-zero-switching/src/verify_dtv_deep_tail_sanov.py",
+        "python_sha256_16": "1cf53913219dc634",
+        "lean": "contributions/2026-12-01_dtv-deep-tail-sanov-cone-dominance-and-zero-switching/lean/DtvDeepTailSanov.lean",
+        "lean_theorems": [
+          "flip_increase_strict_dominance",
+          "odd_linear_strict_dominance",
+          "even_linear_strict_dominance",
+          "cyclic_strict_dominance"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-DTV-DEEP-TAIL-EXACT-MULTIPLICITY-AND-CLOSED-FORMS",
+      "title": "Exact Minimizing Cone Multiplicities (1, 2, 2n), Strict Disjointness of Tying Even Cones, Parity Asymmetry mu_3 = +6/n, & Closed-Form Rate Functions (arXiv:2611.41614)",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "probability-large-deviations-statistics",
+      "statement": "Proves exact minimizing cone multiplicities 1 (odd linear n >= 3), 2 (even linear/cyclic n >= 2, with literally disjoint half-spaces a_- = -a_+ giving zero overlap error), and 2n (odd cyclic n >= 3, pairwise strictly separated saddlepoints), exact parity-breaking third moment mu_3 = +6/n vs -6/n for odd linear n, and exact elementary closed-form rate functions for n = 3 linear, all even cyclic, and all odd cyclic DTV.",
+      "verification": {
+        "python": "contributions/2026-12-01_dtv-deep-tail-sanov-cone-dominance-and-zero-switching/src/verify_dtv_deep_tail_sanov.py",
+        "python_sha256_16": "1cf53913219dc634",
+        "lean": "contributions/2026-12-01_dtv-deep-tail-sanov-cone-dominance-and-zero-switching/lean/DtvDeepTailSanov.lean",
+        "lean_theorems": [
+          "exact_optimal_cone_moments",
+          "even_tying_cones_strictly_disjoint",
+          "finite_dtv_cone_multiplicity_certificate"
+        ],
+        "classical_choice": false
+      }
     }
   ],
   "updated_at": "2026-12-01T18:35:00Z"
