@@ -6156,6 +6156,49 @@
         ],
         "classical_choice": false
       }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-HAT-GUESSING-2BLOCK-HE-IDO-PRZYBOCKI-2140",
+      "title": "5-Line 2-Block Explicit Proof of He-Ido-Przybocki Conjecture HG(K_{n,n}) <= n for All n >= 2140 (arXiv:2611.38352)",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "extremal-combinatorics-graph-games",
+      "statement": "Using two balanced blocks on [m] with q = m + 1, exact difference-of-squares count C(m) <= (2^m - 1)^2 < 2^{2m}, exact density rho > 1/4, and M = 8(m+1)ln(2) (exp(-M/q) = 1/256), proves HG(K_{m,n}) <= m whenever 2n <= exp((m+1)/256), hence HG(K_{n,n}) <= n for all n >= 2140 (0-axiom Lean Taylor-24 cert + induction; refined to n >= 1938), plus extreme-point/multiset sharpening of Theorem 1 from -3 to -1.",
+      "verification": {
+        "python": "contributions/2026-12-01_hat_guessing_bipartite_sharp_threshold_and_reduction/src/verify_hat_guessing_sharp.py",
+        "python_sha256_16": "0f58580a89b8e55e",
+        "lean": "contributions/2026-12-01_hat_guessing_bipartite_sharp_threshold_and_reduction/lean/HatGuessingSharp.lean",
+        "lean_theorems": [
+          "two_block_density_gt_quarter_even",
+          "two_block_density_gt_quarter_odd",
+          "difference_of_squares_le",
+          "exp_256_inductive_step",
+          "extreme_point_swap_strict",
+          "taylor24_base_2140_cert"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-HAT-GUESSING-2X-BLOCKING-RECURSION-AND-FEEDBACK-REDUCTION",
+      "title": "2x Sharp Blocking-Set Pigeonhole Recursion B_q(d) (|S|/q > e^{d/q}/e) & Exact Non-Asymptotic Feedback-Interface Reduction (arXiv:2611.38352)",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "extremal-combinatorics-graph-games",
+      "statement": "Proves every blocking set S in Q^d satisfies |S| >= B_q(d) where B_q(0)=1, B_q(d+1)=floor((q*B_q(d)-1)/(q-1))+1, giving exact B_2(d)=2^d and |S|/q > e^{d/q}/e (literal 2x sharpening of Lemma 12), plus exact non-asymptotic feedback-interface reduction HG(G) <= max_j HG(K_{|A_j|,|B_j|}) upgrading Corollary 11.",
+      "verification": {
+        "python": "contributions/2026-12-01_hat_guessing_bipartite_sharp_threshold_and_reduction/src/verify_hat_guessing_sharp.py",
+        "python_sha256_16": "0f58580a89b8e55e",
+        "lean": "contributions/2026-12-01_hat_guessing_bipartite_sharp_threshold_and_reduction/lean/HatGuessingSharp.lean",
+        "lean_theorems": [
+          "pigeonhole_multiplicative_growth",
+          "B2_eq_pow2",
+          "B3_exact_recursion_cert"
+        ],
+        "classical_choice": false
+      }
     }
   ],
   "updated_at": "2026-12-01T17:10:00Z"
