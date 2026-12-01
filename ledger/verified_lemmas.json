@@ -6483,6 +6483,49 @@
         ],
         "classical_choice": false
       }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-QBIN-PURE-POWER-ARTINIAN-FINITE-FIELD",
+      "title": "Pure-Power Artinian Criterion, Per-Variable Grid Collapse, Tightened Kronecker Base & Finite-Field Realization for q-Binomial Quotients (arXiv:2611.38489)",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "combinatorics-commutative-algebra",
+      "statement": "For any weighted complete intersection semigroup pair (W,V) with degree D=sum(V)-sum(W), surjectivity of multiplication maps only on D_pp={w_i(floor(D/w_i)+1)} (|D_pp|<=r) suffices over every field F of arbitrary characteristic, with per-variable degree bound U_ind(j)=sum_{d in D_pp} min(h_d, h_{d-v_j}), guaranteeing regular sequences over every finite field F_q (q>max_j U_ind(j)), tightening Kronecker Prop B.1 to B_sharp=1+max min(h_d,h_{d-v_j}) and T_sharp=M_pp!+1, achieving 60/60 strict improvements for n<=30 (5.25x side / 4295x vol on (15,6,3) with unimodular det=+-1; 8.88x side / >10^10x vol on (18,7,3)) and unbounded Omega((K/r)(r/(r-1))^(r-1)) asymptotic speedup.",
+      "verification": {
+        "python": "contributions/2026-12-01_qbin_quotient_pure_power_artinian_and_finite_fields/src/verify_qbin_positivity_sharp.py",
+        "python_sha256_16": "edde3544845fa063",
+        "lean": "contributions/2026-12-01_qbin_quotient_pure_power_artinian_and_finite_fields/lean/QBinPositivitySharp.lean",
+        "lean_theorems": [
+          "pure_power_weight_window",
+          "kronecker_base_tightening",
+          "qbin_examples_kernel_cert"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-QBIN-NON-INTERVAL-T2-SEMIGROUP-AND-CORE",
+      "title": "Unconditional Non-Interval t=2 Semigroup Theorem via Sylvester Frobenius Bound & Zero-Choice Formalization of Yang-Zhong Core Combinatorics (arXiv:2611.38489)",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "combinatorics-commutative-algebra",
+      "statement": "Sharpening Yang-Zhong Remark 4.2, proves unconditionally without any ambient interval W that for every 1<=a<M and every interval I=[b,b+r-1] (b>M) containing a multiple of a, a multiple of M, and at least two multiples of gcd(a,M), |I cap <a,M>|>=2 via constructive Bezout/Sylvester Frobenius bound; also formalizes Yang-Zhong Lemmas 3.1, 3.2, 4.1 and Theorem 1.2 final count in zero-Classical.choice Lean 4.36.0.",
+      "verification": {
+        "python": "contributions/2026-12-01_qbin_quotient_pure_power_artinian_and_finite_fields/src/verify_qbin_positivity_sharp.py",
+        "python_sha256_16": "edde3544845fa063",
+        "lean": "contributions/2026-12-01_qbin_quotient_pure_power_artinian_and_finite_fields/lean/QBinPositivitySharp.lean",
+        "lean_theorems": [
+          "lemma_lifting_core",
+          "kneser_growth_dichotomy_core",
+          "lemma_position_core",
+          "final_semigroup_count_step",
+          "sylvester_frobenius_bound",
+          "non_interval_t2_semigroup"
+        ],
+        "classical_choice": false
+      }
     }
   ],
   "updated_at": "2026-12-01T18:05:00Z"
