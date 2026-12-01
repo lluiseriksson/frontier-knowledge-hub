@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-01T06:08:53Z",
+  "updated_utc": "2026-12-01T07:00:51Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -2622,6 +2622,40 @@
       "python_verifier": "contributions/2026-12-01_grassmannian-so3-design-curves-sharp-bounds-and-halving/src/verify_design_curves_gr24_so3.py",
       "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice, 1 literally 0-axiom + 1 [propext]-only cert) + AST-pure zero-float Z/Q (SHA256-16: d6ca60939c16f956)",
       "source_repo": "arXiv:2611.34992v1 (Ehler-Karner-Lopez-Gomez)"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-D4-INDEX4-RG-DIAMAGNETIC-VEXT",
+      "domain": "mathematical-physics-yang-mills-d4-index4-rg-holonomy",
+      "title": "Self-Similar Index-4 D_4 -> 2D_4* Schur RG, All-k Diamagnetic Heavy-Matter V_ext Induction, & Sweep #47 Fricke-Vogt Bridge",
+      "statement": "(1) M=diag([[1,1],[1,-1]],[[1,1],[1,-1]]) gives index-4 D_4 -> 2D_4* with K_4 cell (Tr H_{star}^-1=9/4, lambda_min=1), 16-cell sym link bundle (205/24), p=0 41-mode integer spectrum {4^4,8^26,12^8,16^3} (245/48), O(p^4) SO(4)-isotropic Schur RG sign flip (+1/36), 24-mirror W(F_4) Site<->Link RP swap, and integer-4D b=sqrt(2) MK bracket halving (4->2). (2) All-k diamagnetic positivity Tr(A_0^k)-Tr(A_U^k) = (1/2) sum ||I-W(w)||_HS^2 >= 0 gives a zero-tail-error 1-loop Fredholm lower bound, exact heavy-scalar 24-mirror-RP induction of V_ext(W_triangle), 282/v SO(4)-isotropic 4-cycles (c_4/c_3=24), 4-triangle m_e=1 frustration partition (1/3), and Fricke-Vogt-Heron diamond bridge.",
+      "lean_file": "contributions/2026-12-01_ym-d4-index4-rg-holonomy/lean/YmD4Index4RgHolonomy.lean",
+      "lean_decls": [
+        "YmD4Index4RgHolonomy.d4_index4_matrix_identities",
+        "YmD4Index4RgHolonomy.d4_balaban_inverse_trace_hierarchy",
+        "YmD4Index4RgHolonomy.d4_p0_41mode_fluctuation_spectrum",
+        "YmD4Index4RgHolonomy.all_N_exterior_dynkin_identity",
+        "YmD4Index4RgHolonomy.fricke_vogt_heron_identity"
+      ],
+      "python_verifier": "contributions/2026-12-01_ym-d4-index4-rg-holonomy/src/verify_ym_d4_index4_rg_holonomy.py",
+      "trust_base": "Lean 4.36.0 core (20/20, 0 sorry, 0 Classical.choice) + AST-pure zero-float Z/Q/Q[i] (SHA256-16: 6d42ec945c653885)",
+      "source_repo": "lluiseriksson/ym-d4-index4-rg-holonomy"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-VEXT-ALL-N-MORSE-AND-MULTIBLOCK-CT-CS",
+      "domain": "mathematical-physics-yang-mills-morse-combes-thomas-rg",
+      "title": "All-SU(N) Global Extremum Classification of V_ext (Zero BE Penalty) & Volume-Uniform Multi-Block Combes-Thomas Cayley-Sylvester Infinite Basin",
+      "statement": "(1) Exact pairwise pure-cosine t(1-t) cancellation + spanning-tree analyticity proves for all N>=2 on SU(N) that I_N is the unique local minimum of V_ext, nontrivial center elements are the only local maxima, and every non-center critical point is a true saddle; Dynkin cancellation gives sup ||Hess_{SU(N)^ell} V_ext|| = ell/N (zero penalty vs Wilson; exact 2.00x full-BE vs 2.25x off-diag Dobrushin gain on D_4 vs Z^4). (2) In the volume-uniform Combes-Thomas Banach algebra (B_mu, ||.||_mu), Rosenblum inversion + rational Cayley-Sylvester contracts iff m < 1/sqrt(7) and closes unconditionally for all k>=0 whenever r_0 <= 1/3 (delta_{eff,inf} > 0.74 delta_{eff,0}, sum ||U-I||_mu < 1/2), uniformly in |Lambda| and Lambda_UV.",
+      "lean_file": "contributions/2026-12-01_ym-d4-index4-rg-holonomy/lean/YmD4Index4RgHolonomy.lean",
+      "lean_decls": [
+        "YmD4Index4RgHolonomy.vext_pairwise_t_one_minus_t_factor",
+        "YmD4Index4RgHolonomy.vext_zero_penalty_be_and_dobrushin",
+        "YmD4Index4RgHolonomy.cs_multiblock_strict_contraction_iff",
+        "YmD4Index4RgHolonomy.cs_multiblock_infinite_basin",
+        "YmD4Index4RgHolonomy.cs_multiblock_unitary_sum_lt_half"
+      ],
+      "python_verifier": "contributions/2026-12-01_ym-d4-index4-rg-holonomy/src/verify_ym_d4_index4_rg_holonomy.py",
+      "trust_base": "Lean 4.36.0 core (20/20, 0 sorry, 0 Classical.choice) + AST-pure zero-float Z/Q/Q[i] (SHA256-16: 6d42ec945c653885)",
+      "source_repo": "lluiseriksson/ym-d4-index4-rg-holonomy"
     }
   ]
 }

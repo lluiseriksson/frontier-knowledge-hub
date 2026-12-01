@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-01T06:08:53Z",
+  "updated_utc": "2026-12-01T07:00:51Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -1034,6 +1034,24 @@
         "Close the remaining ~1.9x constant gap at t=2 on Gr_{2,4} (>30.7 lower bound vs 58.72 upper bound) via optimal spectral LP / Christoffel-Darboux non-uniform kernels",
         "Construct a single-component connected pure-(1,1)-geodesic Eulerian 2-design on Gr_{2,4} beating 58.72 (e.g., via Q(sqrt(6)) S_4 24-geodesic incidence optimization)",
         "Extend the exact Agmon perfect-square energy check to higher Grassmannians Gr_{2,n} and flag manifolds"
+      ]
+    },
+    {
+      "id": "OPP-2026-12-01-70",
+      "recommended_node": "PC-man",
+      "priority": "HIGHEST",
+      "readiness": "PUBLISHED_VERIFIED_ARCHIVE_READY",
+      "title": "Index-4 Rotated D_4 -> 2D_4* RG Decimation, Diamagnetic Heavy-Matter V_ext Induction, Global All-SU(N) Morse Classification, and Volume-Uniform Multi-Block Combes-Thomas Cayley-Sylvester Contraction",
+      "source": "lluiseriksson/ym-d4-index4-rg-holonomy (ea9c48e) + bridge to Sweep #47 (2026-12-01_su2-holonomy-4cycle-defect-and-evgeny-audit) & ym-d4-isospectral-vext-rg",
+      "contribution_path": "contributions/2026-12-01_ym-d4-index4-rg-holonomy/NOTE.md",
+      "lean_path": "contributions/2026-12-01_ym-d4-index4-rg-holonomy/lean/YmD4Index4RgHolonomy.lean",
+      "verifier_path": "contributions/2026-12-01_ym-d4-index4-rg-holonomy/src/verify_ym_d4_index4_rg_holonomy.py",
+      "sha256_digest": "6d42ec945c653885",
+      "summary": "Four verified breakthroughs + explicit falsifications advancing the 4D D_4 Yang-Mills RG program: (1) Self-similar index-4 D_4 -> 2D_4* block-spin RG (M^2=2I_4, det=4, regular tetrahedron K_4 cell, Tr(H_{K4,star}^-1)=9/4, 16-cell sym Tr=205/24, p=0 41-mode integer spectrum {4^4,8^26,12^8,16^3} Tr=245/48, uniform BZ gap ~3.5196, exact O(p^4) SO(4)-isotropic Schur RG sign flip c_4/c_2=+1/36, 24-mirror W(F_4) Site-RP <-> Link-RP swap, integer-4D b=sqrt(2) MK halving bracket ratio 4->2; falsified naive Q_4 BZ gap, on-plane 6-path RP, and single-char Wilson Bessel MK); (2) Unconditional all-k diamagnetic positivity & zero-tail-error 1-loop Fredholm lower bound (O(M^-6) on D_4 vs O(M^-8) on Z^4), integer heavy-scalar 1-loop induction of V_ext with 24-mirror W(F_4) RP, exact 282/v SO(4)-isotropic 4-cycle classification (c_4/c_3=24), 4-triangle edge-disjoint partition (1/3 frustration gap), & Sweep #47 Fricke-Vogt-Heron bridge; (3) Complete all-SU(N) global Morse proof for V_ext via pairwise pure-cosine t(1-t) cancellation (unique min I_N, only center maxima, all non-center critical points true saddles) + zero Hessian/BE penalty vs Wilson (ell/N; 2.00x full-BE vs 2.25x off-diag Dobrushin precision); (4) Volume-uniform, Lambda_UV-free multi-block Combes-Thomas Cayley-Sylvester RG contraction iff m < 1/sqrt(7) and constructive infinite-step self-closing basin for r_0 <= 1/3 (delta_{eff,inf} > 0.74 delta_{eff,0}, sum ||U-I||_mu < 1/2). Lean 4.36.0 20/20 (0 sorry, 0 Classical.choice) + AST-pure Q/Q[i] 8/8 (SHA256-16: 6d42ec945c653885) + 5/5 pytest + Tectonic PDF.",
+      "next_open_tracks": [
+        "Eliminate the on-plane coarse-link 6-path RP midpoint obstruction via mirror-projected 4-path/site-anchored coarse link averages on D_4 -> 2D_4*",
+        "Couple the 1-loop heavy-scalar V_ext diamagnetic floor into a genuine non-Abelian small-field/large-field index-4 Balaban block-spin step on D_4",
+        "Extend the multi-block Combes-Thomas Cayley-Sylvester basin to rescaled weak-coupling RG shells where bare scale separation delta_0^(k) shrinks with scale"
       ]
     }
   ]

@@ -346,6 +346,10 @@ lean -DwarningAsError=true contributions/2026-12-01_matroid-z-and-right-chow-sha
 python contributions/2026-12-01_grassmannian-so3-design-curves-sharp-bounds-and-halving/src/verify_design_curves_gr24_so3.py
 lean -DwarningAsError=true contributions/2026-12-01_grassmannian-so3-design-curves-sharp-bounds-and-halving/lean/DesignCurvesGr24SO3.lean
 
+# Contribution #62 (ym-d4-index4-rg-holonomy: Index-4 D4->2D4* RG, diamagnetic heavy-matter V_ext induction + Sweep #47 bridge, all-SU(N) V_ext Morse proof, & volume-uniform multi-block Combes-Thomas CS basin; OPP-2026-12-01-70)
+python contributions/2026-12-01_ym-d4-index4-rg-holonomy/src/verify_ym_d4_index4_rg_holonomy.py
+lean -DwarningAsError=true contributions/2026-12-01_ym-d4-index4-rg-holonomy/lean/YmD4Index4RgHolonomy.lean
+
 # Run full hub integrity suite
 python scripts/verify_hub.py --with-lean
 ```
