@@ -2284,6 +2284,38 @@
       ],
       "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice, 1 rfl-only cert) + AST-pure exact-Z verifier SHA-256 c7bb12305c5cc0d5",
       "verified_date": "2026-12-01"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-BQP0-AM-SBP-SANDWICH-AND-AMPLIFICATION",
+      "domain": "quantum-complexity-structural-complexity-counting-hierarchy",
+      "title": "Exact Relativizing Inclusion AM u coAM u SBP^{coC_=P[1 pos]} <= BQP_0 (Implying BQP_0 = PP => AM <= PP) & Universal All-r Product-Copy Binomial Amplification for BQP_p",
+      "statement": "(1) Under Aaronson's 0^0 = 0 convention (quant-ph/0412187v1 L554), an explicit {H, X, CNOT, Toffoli} circuit combining a 2-pad Hadamard support test, a reversible threshold comparator [i < N_ref], and the CSWAP-Hadamard scaling gadget W_K proves AM u coAM u SBP^{coC_=P[1 pos]} <= BQP_0 relativizingly (single-copy AM acceptance gap >= 224/321 > 2/3 vs <= 1/4 < 1/3; verified by a full 14-qubit exact-integer unitary simulation). Immediate corollaries: independent 1-line proof of BQP_0^O not<= PP^O via Vereshchagin (1992) and unrelativized structural implication BQP_0 = PP => AM <= PP. (2) For every real p >= 0, r disjoint tensor copies + reversible classical MAJ_r obey exact product weights (A+R)^r = sum_{k=0}^r C(r,k) A^k R^{r-k}, certifying r = 7 amplification of SBP factor-2 gaps (1000/1701 -> > 2/3, 5/12 -> < 1/3) and separating poly-gap amplification from the Bebel-Yuen exponential-gap barrier.",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-12-01_bqpp-am-sandwich-explicit-lagrange-and-amplification/lean/BQPpAMSandwich.lean",
+      "lean_decls": [
+        "BQPpAMSandwich.am_bqp0_single_copy_gap",
+        "BQPpAMSandwich.sbp_bqp0_r7_amplification",
+        "BQPpAMSandwich.product_copy_binomial_invariance",
+        "BQPpAMSandwich.cswap_hadamard_w1_zero_axiom_cert"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice, 1 rfl-only cert) + AST-pure exact-Z/Q verifier SHA-256 e24685bfcfdf80d9",
+      "verified_date": "2026-12-01"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-BQPP-EXPLICIT-LAGRANGE-AND-PTTPP-LIFT",
+      "domain": "quantum-complexity-approximation-theory-oracle-separations",
+      "title": "Explicit Zero-Farkas Geometric Lagrange Moment-Matching Measures on G_{2*M^d} (Exact Peak Law M^{2(j-alpha)} & Even-2m Cancellation), Fortnow-Reingold Lift BQP_p^O not<= P_{tt}^{PP^O}, & First Lean 4 Core for aaronson-2005-bqpp-vs-pp",
+      "statement": "(1) On exact squared-grid nodes t_0 = 0, t_j = M^{-2(d+1-j)} in G_{2*M^d}, explicit Lagrange weights w_j = prod_{i!=j}(t_j - t_i)^{-1} satisfy exact moment matching sum_j w_j t_j^r = 0 for all 0 <= r <= d and adjacent-term law |w_j|t_j^alpha / (|w_{j+1}|t_{j+1}^alpha) = M^{2(j-alpha)}(1 + O(M^{-2})), yielding unique peak dominance at j* = ceil(p/2) (certified ratio > 20 at M = 64 for p in {1,3,5}, d in {1..4}) for all non-even p > 0 and exact phase cancellation at even p = 2m. (2) Combining Fortnow-Reingold (1996, P^{PP[O(log n)]^O} = P_{tt}^{PP^O} = PP^O) with aaronson-2005-bqpp-vs-pp Theorem 1 lifts the oracle separation to BQP_p^O not<= P_{tt}^{PP^O} = P^{PP[O(log n)]^O} for every non-even p >= 0. (3) First Lean 4.36.0 formalization of Prop 3.2 gap (300/401 > 2/3 vs 1/4 < 1/3), Case 2 grid contradiction, Gaussian even-2k norm closure, and 5 rfl-certified Lagrange ratio->20 witnesses.",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-12-01_bqpp-am-sandwich-explicit-lagrange-and-amplification/lean/BQPpAMSandwich.lean",
+      "lean_decls": [
+        "BQPpAMSandwich.aaronson_prop32_exact_gap",
+        "BQPpAMSandwich.case2_p0_grid_contradiction",
+        "BQPpAMSandwich.gaussian_norm_even_2k_closure",
+        "BQPpAMSandwich.explicit_lagrange_moment_matching_and_ratio_certs"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice, 1 rfl-only cert) + AST-pure exact-Z/Q verifier SHA-256 e24685bfcfdf80d9",
+      "verified_date": "2026-12-01"
     }
   ]
 }
