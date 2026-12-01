@@ -1,9 +1,9 @@
-# Radar Sweep #108 — `arXiv:2611.38200` (Alipour, Jafari, & Shaebani, Generalized Kneser Hypergraphs and a New Variant of Colorability Defect)
+# Radar Sweep #110 — `arXiv:2611.38200` (Alipour, Jafari, & Shaebani, Generalized Kneser Hypergraphs and a New Variant of Colorability Defect)
 
 - **Date:** `2026-12-01`
 - **Source:** Sharareh Alipour, Amir Jafari, & Saeed Shaebani, *"Generalized Kneser hypergraphs and a new variant of colorability defect"* (`arXiv:2611.38200`, `math.CO`)
-- **Contribution:** **Contribution #121** — [`contributions/2026-12-01_kneser-hypergraphs-q-interpolated-colorability-defect-and-master-bound/NOTE.md`](../contributions/2026-12-01_kneser-hypergraphs-q-interpolated-colorability-defect-and-master-bound/NOTE.md)
-- **Opportunity ID:** `OPP-2026-12-01-130`
+- **Contribution:** **Contribution #123** — [`contributions/2026-12-01_kneser-hypergraphs-q-interpolated-colorability-defect-and-master-bound/NOTE.md`](../contributions/2026-12-01_kneser-hypergraphs-q-interpolated-colorability-defect-and-master-bound/NOTE.md)
+- **Opportunity ID:** `OPP-2026-12-01-132`
 - **Status:** `completed_verified` (`OVERALL: ALL PASS` exact-$\mathbb{Z}$ SHA-256 `287478a4cef05534` + Lean 4.36.0 `8/8` theorems, `1/8` 0-axiom, `0 sorry`, `0 warnings`, **`0 Classical.choice`**)
 
 ## Key Sharpenings & Verified Results
