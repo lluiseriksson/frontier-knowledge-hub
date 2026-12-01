@@ -7487,6 +7487,28 @@
       "python_verifier": "contributions/2026-12-01_specc_nested_golden_ratio_and_2_1_lp_sharp/src/verify_specc_nested_sharp.py",
       "sha256": "61f52447112bb16696f3b569aa9c0e7cb7c2c764012cb396e1eefb4197afb5ba",
       "zero_classical_choice": true
+    },
+    {
+      "id": "LEM-2026-12-01-161A",
+      "contrib": 161,
+      "paper": "arXiv:2611.41763",
+      "theorem": "GridRangeSharp.uncond_mixed_sub_7_4_iff & spatial_block_beta_half_optimal & uznanski_mu_monotone_b",
+      "statement": "Unconditional Assumption-1-free sub-7/4 exponent (8w+1)/(4w+2) < 7/4 iff w < 5/2 (1.73880 < 1.75 at proven w=2.371339); global optimality of y*=x/2 in Lemma 3 and beta*=1/2 in Lemma 1; sharp (U,Q)-adaptive dynamic bound O~(U^{3/2}+Q*U^{1/2}+U^{5/4}*Q^{1/2}).",
+      "lean_file": "contributions/2026-12-01_grid_range_uncond_sub74_and_uq_sharp/lean/GridRangeSharp.lean",
+      "python_verifier": "contributions/2026-12-01_grid_range_uncond_sub74_and_uq_sharp/src/verify_grid_range_sharp.py",
+      "sha256": "83380de1d2eaa6381d94f00b79854ee4c4488385f55624969e071f2d7e250ffa",
+      "zero_classical_choice": true
+    },
+    {
+      "id": "LEM-2026-12-01-161B",
+      "contrib": 161,
+      "paper": "arXiv:2611.41763",
+      "theorem": "GridRangeSharp.max_second_diff_indicator & three_domain_max_partition & affine_max_composition & sharp_2W_set_to_chmax",
+      "statement": "Tightens Theorem 9's -4W shift by 2x to sharp -2W; formalizes max finite-difference indicator, 3-domain Phi partition, and affine-max composition in Lean 4.36.0; verifies weight-tree merge, last-writer chronological join, and static profiles live on 2D grids.",
+      "lean_file": "contributions/2026-12-01_grid_range_uncond_sub74_and_uq_sharp/lean/GridRangeSharp.lean",
+      "python_verifier": "contributions/2026-12-01_grid_range_uncond_sub74_and_uq_sharp/src/verify_grid_range_sharp.py",
+      "sha256": "83380de1d2eaa6381d94f00b79854ee4c4488385f55624969e071f2d7e250ffa",
+      "zero_classical_choice": true
     }
   ],
   "updated_at": "2026-12-01T18:35:00Z"
