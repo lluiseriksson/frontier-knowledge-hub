@@ -5891,6 +5891,39 @@
       "statement": "0-axiom Lean 4 exact integer certificate verifying 32*|G_Riad| = 37^5*|G_min| (>2,166,998x order reduction to 1.11e28) and 4*D_Riad = 37^2*D_min (342.25x degree reduction).",
       "lean_file": "contributions/2026-12-01_conjecture_c_minimal_counterexample_and_family/lean/ConjectureCSharp.lean",
       "axioms": []
+    },
+    {
+      "id": "LEM-2026-12-01-360",
+      "contribution": 133,
+      "source": "arXiv:2611.38060",
+      "name": "anisotropic_lemma2_impossibility / kalinin_barrier_16x_admissible",
+      "statement": "Unconditional 2-neighbor sign-splitting proof sharpening Kalinin Lemma 2 by 8x spectrally (B >= -I/8 -> alpha,gamma>-1/2 & (1,1)B(1,1)>-2) and 16x in barrier curvature (c=1/64 -> c<1/4).",
+      "lean_file": "contributions/2026-12-01_sandpile_sharp_hessian_and_ddim/lean/SandpileSharpHessian.lean",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "LEM-2026-12-01-361",
+      "contribution": 133,
+      "source": "arXiv:2611.38060",
+      "name": "boundary_c_quarter_counterexample_cert",
+      "statement": "0-axiom Lean 4 kernel certificate of the explicit D_4-symmetric integer superharmonic witness g on |z|<=2 at c=1/4, eps=1/8, b=(0,0), proving c<1/4 is literally unimprovable.",
+      "lean_file": "contributions/2026-12-01_sandpile_sharp_hessian_and_ddim/lean/SandpileSharpHessian.lean",
+      "axioms": []
+    },
+    {
+      "id": "LEM-2026-12-01-362",
+      "contribution": 133,
+      "source": "arXiv:2611.38060",
+      "name": "two_mul_tri / d_dim_axial_barrier_laplacian / d_dim_isotropic_half_threshold",
+      "statement": "Exact d-dimensional axial barrier identity Delta_{Z^d} V == 2d - 1 - h and dimension-independent 4x-sharpened isotropic Lemma 2 threshold B > -I/2 for all d >= 2.",
+      "lean_file": "contributions/2026-12-01_sandpile_sharp_hessian_and_ddim/lean/SandpileSharpHessian.lean",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
     }
   ],
   "updated_at": "2026-12-01T16:35:00Z"
