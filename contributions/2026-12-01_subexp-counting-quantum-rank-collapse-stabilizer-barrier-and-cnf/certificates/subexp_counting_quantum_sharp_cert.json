@@ -1,0 +1,320 @@
+{
+  "arithmetic": "exact Z/Q (zero floats)",
+  "overall": "ALL PASS",
+  "sha256": "492e57a7624edc2e661ac9b57ff578059b792918240c1a691c1aca5656e23a3e",
+  "target_paper": "arXiv:2611.41566 (Meichanetzidis-Laakkonen-Yeung-Benedetti-Buhrman: Implications of Sub-Exponential Counting for Quantum Advantage)",
+  "theorem_1_multiplicative_rank_collapse": {
+    "exact_circuit_contraction_check": {
+      "direct_eq_rank1_eq_antipodal": true,
+      "exact_amplitude_Q_zeta8": [
+        "2/5",
+        "-93/250",
+        "0",
+        "0"
+      ],
+      "layers": 6,
+      "max_rank1_buckets": 32,
+      "nonzero_buckets": 7
+    },
+    "query_collapse_table_N100": [
+      {
+        "M": 8,
+        "N": 100,
+        "gate_set": "Clifford+T",
+        "opt_queries": 8,
+        "prop5_queries": 96560646,
+        "rho": 0,
+        "s": 6,
+        "speedup_ratio_floor": 12070080
+      },
+      {
+        "M": 4,
+        "N": 100,
+        "gate_set": "V-basis+Clifford",
+        "opt_queries": 404,
+        "prop5_queries": 352025629371,
+        "rho": 1,
+        "s": 9,
+        "speedup_ratio_floor": 871350567
+      },
+      {
+        "M": 8,
+        "N": 100,
+        "gate_set": "Clifford+T+Ry(theta)",
+        "opt_queries": 808,
+        "prop5_queries": 352025629371,
+        "rho": 1,
+        "s": 9,
+        "speedup_ratio_floor": 435675283
+      },
+      {
+        "M": 8,
+        "N": 100,
+        "gate_set": "Clifford+T+V-basis",
+        "opt_queries": 808,
+        "prop5_queries": 473239787751081,
+        "rho": 1,
+        "s": 12,
+        "speedup_ratio_floor": 585692806622
+      }
+    ],
+    "status": "PASS"
+  },
+  "theorem_2_stabilizer_counting_barrier": {
+    "sparse_3cnf_barrier_samples": [
+      {
+        "c": 1,
+        "t": 10,
+        "v_min_exact": 7
+      },
+      {
+        "c": 1,
+        "t": 20,
+        "v_min_exact": 16
+      },
+      {
+        "c": 1,
+        "t": 50,
+        "v_min_exact": 64
+      },
+      {
+        "c": 1,
+        "t": 100,
+        "v_min_exact": 199
+      },
+      {
+        "c": 2,
+        "t": 10,
+        "v_min_exact": 4
+      },
+      {
+        "c": 2,
+        "t": 20,
+        "v_min_exact": 10
+      },
+      {
+        "c": 2,
+        "t": 50,
+        "v_min_exact": 36
+      },
+      {
+        "c": 2,
+        "t": 100,
+        "v_min_exact": 111
+      },
+      {
+        "c": 5,
+        "t": 10,
+        "v_min_exact": 3
+      },
+      {
+        "c": 5,
+        "t": 20,
+        "v_min_exact": 5
+      },
+      {
+        "c": 5,
+        "t": 50,
+        "v_min_exact": 18
+      },
+      {
+        "c": 5,
+        "t": 100,
+        "v_min_exact": 52
+      }
+    ],
+    "stabilizer_count_checks_t_1_to_40": 40,
+    "stabilizer_samples": [
+      {
+        "bit_length_N_stab": 3,
+        "exponent_lower_bound": 2,
+        "t": 1
+      },
+      {
+        "bit_length_N_stab": 6,
+        "exponent_lower_bound": 5,
+        "t": 2
+      },
+      {
+        "bit_length_N_stab": 11,
+        "exponent_lower_bound": 9,
+        "t": 3
+      },
+      {
+        "bit_length_N_stab": 22,
+        "exponent_lower_bound": 20,
+        "t": 5
+      },
+      {
+        "bit_length_N_stab": 67,
+        "exponent_lower_bound": 65,
+        "t": 10
+      },
+      {
+        "bit_length_N_stab": 232,
+        "exponent_lower_bound": 230,
+        "t": 20
+      },
+      {
+        "bit_length_N_stab": 862,
+        "exponent_lower_bound": 860,
+        "t": 40
+      }
+    ],
+    "status": "PASS"
+  },
+  "theorem_3_crossover_phase_diagram": {
+    "direct_factoring_c_1_3_beta_0_beats_GNFS": true,
+    "phase_diagram_rows": [
+      {
+        "critical_beta_at_c": "-1/2",
+        "critical_c": "1/2",
+        "target": "2^n",
+        "task": "Shor_HvdH_vs_2^n",
+        "v_scaling": "n^(2) (log n)^(1)"
+      },
+      {
+        "critical_beta_at_c": "1/2",
+        "critical_c": "1/6",
+        "target": "GNFS",
+        "task": "Shor_HvdH_vs_GNFS",
+        "v_scaling": "n^(2) (log n)^(1)"
+      },
+      {
+        "critical_beta_at_c": "2/3",
+        "critical_c": "1/9",
+        "target": "GNFS",
+        "task": "Shor_Practical_vs_GNFS",
+        "v_scaling": "n^(3) (log n)^(0)"
+      },
+      {
+        "critical_beta_at_c": "0",
+        "critical_c": "2/3",
+        "target": "2^n",
+        "task": "Regev_vs_2^n",
+        "v_scaling": "n^(3/2) (log n)^(0)"
+      },
+      {
+        "critical_beta_at_c": "2/3",
+        "critical_c": "2/9",
+        "target": "GNFS",
+        "task": "Regev_vs_GNFS",
+        "v_scaling": "n^(3/2) (log n)^(0)"
+      },
+      {
+        "critical_beta_at_c": "1/3",
+        "critical_c": "1/3",
+        "target": "GNFS",
+        "task": "Direct_Factoring_SAT_vs_GNFS",
+        "v_scaling": "n^(1) (log n)^(1)"
+      },
+      {
+        "critical_beta_at_c": "1/2",
+        "critical_c": "1/2",
+        "target": "2^t",
+        "task": "Optimal_T_count_vs_2^t",
+        "v_scaling": "n^(2) (log n)^(-1)"
+      },
+      {
+        "critical_beta_at_c": "-1",
+        "critical_c": "1",
+        "target": "2^n",
+        "task": "1D_Hamiltonian_vs_2^n",
+        "v_scaling": "n^(1) (log n)^(1)"
+      },
+      {
+        "critical_beta_at_c": "0",
+        "critical_c": "3/5",
+        "target": "2^n",
+        "task": "3D_Hamiltonian_vs_2^n",
+        "v_scaling": "n^(5/3) (log n)^(0)"
+      }
+    ],
+    "status": "PASS"
+  },
+  "theorem_4_adder_compressor_and_lemma3_cnf": {
+    "balanced_tree_identities_L_1_to_30": 30,
+    "compressor_checks_N_1_to_128": 128,
+    "compressor_samples": [
+      {
+        "N": 4,
+        "balanced_tree_cells": 4,
+        "compressor_cells": 3,
+        "exact_carries_N_minus_pop": 3,
+        "fa_cells": 1,
+        "ha_cells": 2
+      },
+      {
+        "N": 8,
+        "balanced_tree_cells": 11,
+        "compressor_cells": 7,
+        "exact_carries_N_minus_pop": 7,
+        "fa_cells": 4,
+        "ha_cells": 3
+      },
+      {
+        "N": 16,
+        "balanced_tree_cells": 26,
+        "compressor_cells": 15,
+        "exact_carries_N_minus_pop": 15,
+        "fa_cells": 11,
+        "ha_cells": 4
+      },
+      {
+        "N": 32,
+        "balanced_tree_cells": 57,
+        "compressor_cells": 31,
+        "exact_carries_N_minus_pop": 31,
+        "fa_cells": 26,
+        "ha_cells": 5
+      },
+      {
+        "N": 64,
+        "balanced_tree_cells": 120,
+        "compressor_cells": 63,
+        "exact_carries_N_minus_pop": 63,
+        "fa_cells": 57,
+        "ha_cells": 6
+      },
+      {
+        "N": 128,
+        "balanced_tree_cells": 247,
+        "compressor_cells": 127,
+        "exact_carries_N_minus_pop": 127,
+        "fa_cells": 120,
+        "ha_cells": 7
+      }
+    ],
+    "lemma3_ripple_cnf_exhaustive_checks": [
+      {
+        "compression_ratio_exact": "2",
+        "d": 1,
+        "ripple_3cnf_clauses": 4,
+        "triples_exhaustively_verified": 8,
+        "truth_table_rows_8_to_d": 8
+      },
+      {
+        "compression_ratio_exact": "64/15",
+        "d": 2,
+        "ripple_3cnf_clauses": 15,
+        "triples_exhaustively_verified": 64,
+        "truth_table_rows_8_to_d": 64
+      },
+      {
+        "compression_ratio_exact": "512/29",
+        "d": 3,
+        "ripple_3cnf_clauses": 29,
+        "triples_exhaustively_verified": 512,
+        "truth_table_rows_8_to_d": 512
+      },
+      {
+        "compression_ratio_exact": "4096/43",
+        "d": 4,
+        "ripple_3cnf_clauses": 43,
+        "triples_exhaustively_verified": 4096,
+        "truth_table_rows_8_to_d": 4096
+      }
+    ],
+    "status": "PASS"
+  }
+}
