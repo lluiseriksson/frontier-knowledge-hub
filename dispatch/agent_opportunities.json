@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-01T07:00:51Z",
+  "updated_utc": "2026-12-01T07:20:00Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -29,7 +29,8 @@
     "radar/2026-11-30_sweep24_peelable_f5_caps_isosceles_and_pr869.md",
     "radar/2026-12-01_sweep48_spectral_rank_lambda2_dichotomy_and_turan_bridges.md",
     "radar/2026-12-01_sweep49_welsh_chromatic_golden_threshold_wheels_cliquesums_bipartite.md",
-    "radar/2026-12-01_sweep53_grassmannian_so3_design_curves_sharp_bounds.md"
+    "radar/2026-12-01_sweep53_grassmannian_so3_design_curves_sharp_bounds.md",
+    "radar/2026-12-01_sweep54_dual_chow_coloop_paving_and_rank4_barriers.md"
   ],
   "repo_index": "index/lluis_repos_map.json",
   "repo_index_count": 244,
@@ -1052,6 +1053,24 @@
         "Eliminate the on-plane coarse-link 6-path RP midpoint obstruction via mirror-projected 4-path/site-anchored coarse link averages on D_4 -> 2D_4*",
         "Couple the 1-loop heavy-scalar V_ext diamagnetic floor into a genuine non-Abelian small-field/large-field index-4 Balaban block-spin step on D_4",
         "Extend the multi-block Combes-Thomas Cayley-Sylvester basin to rescaled weak-coupling RG shells where bare scale separation delta_0^(k) shrinks with scale"
+      ]
+    },
+    {
+      "id": "OPP-2026-12-01-71",
+      "recommended_node": "MSI",
+      "priority": "HIGHEST",
+      "readiness": "PRE_ARCHIVE_COMPLETE_READY_FOR_PAPER_PACKAGING",
+      "title": "Dual Chow Polynomials Beyond Paving Matroids: Universal Truncation-Augmentation Equivalence, All-Rank Paving-Plus-Coloop Extensions, Exact r=35 Branch Barrier, Rank-4 1-O(1/q) Sharpness, 0-Axiom Non-Diamond Rigidity, & Co-Paving Closed Forms (arXiv:2611.40956v1)",
+      "source": "arXiv:2611.40956v1 (Y. Liu, L. Wang, & Q. Xiao, Nov 2026 — Real-rootedness of dual Chow polynomials of paving matroids) (Contribution #63, Radar Sweep #54)",
+      "contribution_path": "contributions/2026-12-01_dual-chow-truncation-coloop-paving-and-rank4-barriers/NOTE.md",
+      "lean_path": "contributions/2026-12-01_dual-chow-truncation-coloop-paving-and-rank4-barriers/lean/DualChowExtensions.lean",
+      "verifier_path": "contributions/2026-12-01_dual-chow-truncation-coloop-paving-and-rank4-barriers/src/verify_dual_chow_extensions.py",
+      "sha256_digest": "73f090d5b2e4662c",
+      "summary": "Four exact verified extensions of Liu-Wang-Xiao (arXiv:2611.40956v1) beyond paving matroids: (1) Universal All-Poset Truncation-Augmentation Equivalence tilde_Gamma_P(z) = Gamma_P(z) + z*Gamma_{Tr_{r-1}(P)}(z) and F*_P = (1+x)*H*_P + x*H*_{Tr_{r-1}(P)} (making H*_P <= F*_P equivalent to Gamma_{Tr_{r-1}(P)} <= Gamma_P for ALL matroids/posets); (2) All-Rank Paving-Plus-Coloop M + U_{1,1} Extensions — exact Hoster-Stump dual-deletion & positive (g_i, f_i) expansion proving unconditional all-rank real-rootedness of H*_{M + U_{1,1}} for EVERY paving M, exact 3-term ring identity proving Gamma_{M+e} <= G_0 for ALL paving M, unconditional full interlacing H*_{M+U_{1,1}} <= F*_{M+U_{1,1}} & real-rootedness of F*_{M+U_{1,1}} for EVERY sparse paving M of EVERY rank, and exact rational witness at (r,n,h,j)=(35,700,105,1) (lambda_h = 4/5) exposing the high-rank split-branch W/D barrier; (3) All-q >= 2 Rank-4 Interlacing, Theta(q) failure of beta(1,3)-only bound, and tight 1-O(1/q) saturation across AP_2(q) (1-4/q), Q^+(3,q) (1-4/q), and H(3,q^2) (1-1/q; beta(2,3)-only 1-1/q^2); (4) Smoking-gun 0-axiom non-diamond rigidity pair M_1 = (4^26, 6^5) vs M_2 = (5^19) on n = 134 (identical H*, F* yet Gamma_{M_1+U_{1,1}} - Gamma_{M_2+U_{1,1}} = -2*z^2) plus exact corank-2 nullity-1 co-paving closed form H*_{U_{r,n}} - H*_{Lambda_{r,n;r-2,r-1}} = (n-r+1)*A_r - (n-r)*x*H*_{U_{r-2,r-1}}. Lean 4.36.0 10/10 (2.45s, 0 sorry, 0 warnings, 0 Classical.choice, 1 literally 0-axiom + 1 [propext]-only) + AST 0/0/0 Python exact-Z/Q verifier ALL PASS (SHA256-16: 73f090d5b2e4662c).",
+      "next_open_tracks": [
+        "Close the coupled (G_0 + F_0) interlacing Gamma_{M+e} <= Gamma_{M + U_{1,1}} for arbitrary high-rank non-sparse paving matroids (r >= 35) bypassing the split-branch W/D barrier",
+        "Prove or refute the beta(2,3)-only rank-4 interlacing inequality beta(1,2,3)*beta(2) <= beta(2,3)*beta(1,2) for all rank-4 matroids (which passed all tested families with 1-1/q^2 sharpness on H(3,q^2))",
+        "Extend the corank-2 nullity-1 co-paving closed form to prove real-rootedness of H* for all elementary split / co-paving matroids"
       ]
     }
   ]

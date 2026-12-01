@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-01T07:00:51Z",
+  "updated_utc": "2026-12-01T07:20:00Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -2656,6 +2656,40 @@
       "python_verifier": "contributions/2026-12-01_ym-d4-index4-rg-holonomy/src/verify_ym_d4_index4_rg_holonomy.py",
       "trust_base": "Lean 4.36.0 core (20/20, 0 sorry, 0 Classical.choice) + AST-pure zero-float Z/Q/Q[i] (SHA256-16: 6d42ec945c653885)",
       "source_repo": "lluiseriksson/ym-d4-index4-rg-holonomy"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-DUAL-CHOW-TRUNCATION-COLOOP-PAVING-AND-R35-BARRIER",
+      "domain": "matroid-theory-dual-chow-polynomials-real-rootedness-interlacing",
+      "title": "Universal All-Poset Truncation-Augmentation Equivalence, All-Rank Paving-Plus-Coloop Real-Rootedness & Sparse-Paving Full Interlacing, & Exact r=35 W/D Branch Barrier (arXiv:2611.40956v1)",
+      "statement": "(1) For EVERY finite bounded graded poset P of rank r >= 2, tilde_Gamma_P(z) = Gamma_P(z) + z*Gamma_{Tr_{r-1}(P)}(z) and F*_P(x) = (1+x)*H*_P(x) + x*H*_{Tr_{r-1}(P)}(x), making H*_P <= F*_P strictly equivalent to truncation interlacing Gamma_{Tr_{r-1}(P)} <= Gamma_P (generalizing LWX Lemma 3.3 from paving to all matroids/posets). (2) Exact Hoster-Stump dual-deletion p_{r-1,i}^{1 in}(z) = z*sum_{j<i} p_{r-2,j}^{1 notin}(z) and summation by parts yield an all-positive (g_i, f_i) expansion of Gamma_{M + U_{1,1}}(z) with exact hyperplane-term cancellation, proving H*_{M + U_{1,1}}(x) has ONLY negative real zeros for EVERY paving matroid M of EVERY rank r >= 0. (3) An exact 3-term ring identity for Phi_j*(s_{j+1}*w_j - s_j*w_{j+1}) proves s_j*w_{j+1} <= s_{j+1}*w_j (hence Gamma_{M+e} <= G_0) unconditionally for ALL paving matroids of ALL ranks. (4) For EVERY sparse paving matroid M (where phi_i(r) = 1/r is constant in i, hence Phi_i = C constant), w_j*d_{j+1} <= w_{j+1}*d_j holds unconditionally for ALL ranks r >= 2, proving H*_{M + U_{1,1}} <= F*_{M + U_{1,1}} and real-rootedness of F*_{M + U_{1,1}} for ALL sparse paving matroids; whereas on the general paving simplex, split-branch W/D monotonicity fails starting at (r,n,h,j)=(35,700,105,1) with exact rational witness lambda_h = 4/5.",
+      "lean_file": "contributions/2026-12-01_dual-chow-truncation-coloop-paving-and-rank4-barriers/lean/DualChowExtensions.lean",
+      "lean_decls": [
+        "DualChowExtensions.truncation_augmentation_term_identity",
+        "DualChowExtensions.coloop_paving_positive_cancellation",
+        "DualChowExtensions.coloop_paving_sw_term_identity",
+        "DualChowExtensions.coloop_paving_sw_monotonicity_all_j",
+        "DualChowExtensions.sparse_paving_wd_monotonicity_all_j"
+      ],
+      "python_verifier": "contributions/2026-12-01_dual-chow-truncation-coloop-paving-and-rank4-barriers/src/verify_dual_chow_extensions.py",
+      "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice, 1 [propext]-only theorem) + AST-pure zero-float Z/Q (SHA256-16: 73f090d5b2e4662c)",
+      "source_repo": "arXiv:2611.40956v1 (Liu-Wang-Xiao)"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-DUAL-CHOW-RANK4-SHARPNESS-NON-DIAMOND-AND-COPAVING",
+      "domain": "matroid-theory-dual-chow-polynomials-real-rootedness-interlacing",
+      "title": "Rank-4 Asymptotic 1-O(1/q) Interlacing Sharpness Across AP_2(q)/Q^+(3,q)/H(3,q^2), 0-Axiom Smoking-Gun Non-Diamond Rigidity (n=134), & Exact Corank-2 Nullity-1 Co-Paving Closed Form (arXiv:2611.40956v1)",
+      "statement": "(1) Across three infinite non-paving linear rank-4 families -- AP_2(q), Q^+(3,q), and H(3,q^2) -- both beta(1,2,3)*beta(2) < beta(2,3)*beta(1,2) and full interlacing H*_M <= F*_M hold for ALL q >= 2, while the beta(1,3)-only bound fails by Theta(q) (all q >= 3 on AP_2 & H(3,q^2); all q >= 5 on Q^+(3,q)), and the full interlacing ratio approaches 1^- at rate 1-4/q on AP_2(q)/Q^+(3,q) and 1-1/q on H(3,q^2) (with beta(2,3)-only ratio 1-1/q^2). (2) Smoking-gun 0-axiom disproof of any binary diamond product for dual Chow polynomials: on n = 134, the pairwise-disjoint rank-4 paving pair M_1 = (4^26, 6^5) vs M_2 = (5^19) has IDENTICAL Gamma = 383230 + 1558780*z and tilde_Gamma = 383230 + 1567558*z + 8910*z^2, yet Gamma_{M_1 + U_{1,1}} - Gamma_{M_2 + U_{1,1}} = -2*z^2 (separating W_3 = 391911 vs 391913). (3) Exact affine-interpolation closed form for corank-2 nullity-1 co-paving matroids (all r >= 3, n >= r+1): H*_{U_{r,n}}(x) - H*_{Lambda_{r,n;r-2,r-1}}(x) = (n-r+1)*A_r(x) - (n-r)*x*H*_{U_{r-2,r-1}}(x).",
+      "lean_file": "contributions/2026-12-01_dual-chow-truncation-coloop-paving-and-rank4-barriers/lean/DualChowExtensions.lean",
+      "lean_decls": [
+        "DualChowExtensions.rank4_ap2_interlacing_all_q",
+        "DualChowExtensions.rank4_qplus3_interlacing_all_q",
+        "DualChowExtensions.rank4_hermitian3_interlacing_all_q",
+        "DualChowExtensions.non_diamond_rigidity_rank4_paving_cert",
+        "DualChowExtensions.corank2_nullity1_copaving_affine_interp"
+      ],
+      "python_verifier": "contributions/2026-12-01_dual-chow-truncation-coloop-paving-and-rank4-barriers/src/verify_dual_chow_extensions.py",
+      "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice, 1 literally 0-axiom cert) + AST-pure zero-float Z/Q (SHA256-16: 73f090d5b2e4662c)",
+      "source_repo": "arXiv:2611.40956v1 (Liu-Wang-Xiao)"
     }
   ]
 }
