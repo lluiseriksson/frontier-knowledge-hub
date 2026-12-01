@@ -1,0 +1,76 @@
+{
+  "source": "arXiv:2611.38200",
+  "theorem_1_master_q_interpolated_defect": {
+    "status": "PASS",
+    "tucker_chain_intersection_checks": 1342,
+    "endpoint_dominance_checks": 30
+  },
+  "theorem_2_staircase_and_two_way_separation": {
+    "status": "PASS",
+    "staircase_bruteforce_checks": 3831,
+    "jump_and_two_way_separation_checks": 105
+  },
+  "theorem_3_strict_simultaneous_dominance": {
+    "status": "PASS",
+    "strict_simultaneous_dominance_cases": 500,
+    "featured_comparisons": [
+      {
+        "p": 2,
+        "k": 5,
+        "s": 3,
+        "n": 8,
+        "q_star": 1,
+        "ajs_ccd_bound": 0,
+        "aj_cd_bound": 2,
+        "our_icd_bound": 4
+      },
+      {
+        "p": 2,
+        "k": 6,
+        "s": 4,
+        "n": 10,
+        "q_star": 1,
+        "ajs_ccd_bound": 0,
+        "aj_cd_bound": 4,
+        "our_icd_bound": 6
+      },
+      {
+        "p": 3,
+        "k": 6,
+        "s": 4,
+        "n": 15,
+        "q_star": 1,
+        "ajs_ccd_bound": 0,
+        "aj_cd_bound": 3,
+        "our_icd_bound": 5
+      },
+      {
+        "p": 5,
+        "k": 8,
+        "s": 6,
+        "n": 35,
+        "q_star": 1,
+        "ajs_ccd_bound": 0,
+        "aj_cd_bound": 4,
+        "our_icd_bound": 7
+      }
+    ]
+  },
+  "theorem_4_finite_kneser_graph_audit": {
+    "status": "PASS",
+    "KG2_K6_4_2": {
+      "ccd": 0,
+      "cd_half": 2,
+      "icd_q1": 2,
+      "explicit_clique_size": 3
+    },
+    "KG2_K8_5_3": {
+      "ccd": 0,
+      "cd_half": 2,
+      "icd_q1": 4,
+      "fano_complement_clique_size": 7
+    }
+  },
+  "overall": "ALL PASS",
+  "sha256": "287478a4cef05534b4f17bdf189b8283f52ba9816730752f6eeabe2548520fc4"
+}
