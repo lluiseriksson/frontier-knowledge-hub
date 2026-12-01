@@ -3,7 +3,7 @@
 - **Date:** 2026-12-01
 - **Source:** Mingchang Liu, *"Genus monotonicity for numerical semigroups"* (`arXiv:2611.38230`)
 - **Contribution:** #110 (`contributions/2026-12-01_genus-monotonicity-disjoint-prefix-boost-cutoff-814-and-exponential-excess/`)
-- **Opportunity ID:** `OPP-2026-12-01-118`
+- **Opportunity ID:** `OPP-2026-12-01-119`
 - **Target Public Repos:** `lluiseriksson/frontier-knowledge-hub`, `lluiseriksson/combinatorial-proofs`
 
 ## Key Verified Results
