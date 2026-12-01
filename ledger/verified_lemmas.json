@@ -4903,6 +4903,54 @@
       "statement": "4D D4 Balaban blocking beats Z^4 by 18.6x in internal ghost gap (8.00 vs 0.4304), 4.00x in YM 3rd-derivative nonlinearity (12.98 vs 51.97), and 4.49x-6.04x in certified infinite-volume L^inf Newton-Kantorovich radius (8.4x-11.1x in A_{V,NK}), with live 2^4 coarse SU(2) torus Newton convergence to 1.56e-14 and convexity up to 87.5%-92.0% of max curvature.",
       "verification": "Lean 4.36.0 (YmD4ZeroSeedColor0BalabanNk.lean) + zero-float Q (0451e3a0932c2e0a)",
       "repo": "https://github.com/lluiseriksson/ym-d4-zero-seed-color0-balaban-nk"
+    },
+    {
+      "id": "LEM-2026-12-01-288",
+      "contribution": 110,
+      "source": "arXiv:2611.38230",
+      "name": "early_ge2_prefix_kunz_valid_and_disjoint / early_plus_prefix_kunz_valid_and_disjoint / compensation_no_one_subtraction_margin",
+      "statement": "Two new closed-form disjoint infinite depth-3 prefix families C_{early>=2} and C_{e+} plus D(z)<=A(z)-N(z) (N(1247/2000)>77/100) lift unused-target reserve past 3*F_g (3.00476*F_g) and slash Liu's cutoff 837->831.",
+      "lean_file": "contributions/2026-12-01_genus-monotonicity-disjoint-prefix-boost-cutoff-814-and-exponential-excess/lean/GenusMonotonicitySharp.lean",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "LEM-2026-12-01-289",
+      "contribution": 110,
+      "source": "arXiv:2611.38230",
+      "name": "two_step_fibonacci_induction / rational_golden_enclosures / convergence_at_five_eighths",
+      "statement": "Exhaustive 19,416 extra valid depth-3 prefixes (n<=12) disjoint from C_s U C_e give 10000*T_ext(g)>=6577*F_g (all g>=40), lifting unconditional reserve to 3.51181*F_g (+23.04%) and slashing cutoff 837->814 (-23 genera).",
+      "lean_file": "contributions/2026-12-01_genus-monotonicity-disjoint-prefix-boost-cutoff-814-and-exponential-excess/lean/GenusMonotonicitySharp.lean",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "LEM-2026-12-01-290",
+      "contribution": 110,
+      "source": "arXiv:2611.38230",
+      "name": "all_genus_exponential_excess_gluing",
+      "statement": "Boosted margin at g>=837 (>0.66089*F_g, 193x Liu's 0.00341) glued with Liu's finite comparison upgrades n_{g+1}>=n_g to all-genus exponential excess n_{g+1}-n_g >= (15028705/33489287)*F_g > 0.44876*F_g for all g>=1.",
+      "lean_file": "contributions/2026-12-01_genus-monotonicity-disjoint-prefix-boost-cutoff-814-and-exponential-excess/lean/GenusMonotonicitySharp.lean",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "LEM-2026-12-01-291",
+      "contribution": 110,
+      "source": "arXiv:2611.38230",
+      "name": "mult3_kunz_exact_closed_form / ataei_kachouei_rahmati_complete_refutation / mult3_flat_plateaus",
+      "statement": "Exact multiplicity-3 closed form n_{3,g}=floor(g/3)+1 (g>=2, length-3 plateaus) proves Ataei Kachouei-Rahmati Thm 19 holds ONLY at g in {7,8,9} and fails strictly for ALL g>=10.",
+      "lean_file": "contributions/2026-12-01_genus-monotonicity-disjoint-prefix-boost-cutoff-814-and-exponential-excess/lean/GenusMonotonicitySharp.lean",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
     }
   ],
   "updated_at": "2026-12-01T14:54:44Z"

@@ -1,0 +1,42 @@
+{
+  "source": "arXiv:2611.38230",
+  "theorem_1_closed_form_disjoint_prefixes": {
+    "status": "PASS",
+    "verified_e2_words_up_to_len12": 594,
+    "verified_ep_words_up_to_len12": 2924,
+    "U_e2_at_5_8_lt_half": true,
+    "U_ep_at_5_8_lt_4": true,
+    "N_at_z4_gt_77_100": true,
+    "closed_form_breaks_3_Fib_g": true,
+    "closed_form_new_cutoff": 831,
+    "margin_at_831_gt_0": true
+  },
+  "theorem_2_exhaustive_n12_cutoff_814": {
+    "status": "PASS",
+    "extra_prefixes_n_le_12": 19416,
+    "two_step_fib_bound_6577_10000_ge_40": true,
+    "U_ext_at_5_8_lt_9_2664": true,
+    "new_analytic_cutoff": 814,
+    "genera_slashed": 23,
+    "margin_at_814_gt_0_0207": true
+  },
+  "theorem_3_all_genus_exponential_excess": {
+    "status": "PASS",
+    "boosted_margin_at_837_gt_0_66": true,
+    "global_all_genus_excess_constant": "15028705/33489287",
+    "global_excess_gt_44876_100000": true,
+    "unique_equality_at_g0": true
+  },
+  "theorem_4_exact_n3_and_kr_refutation": {
+    "status": "PASS",
+    "exact_n3_verified_0_to_300": true,
+    "kr_holds_only_at_g_in_7_8_9": [
+      7,
+      8,
+      9
+    ],
+    "kr_fails_all_g_10_to_300": 291
+  },
+  "overall": "ALL PASS",
+  "sha256": "d2beb96f79fcfb43a928076953de1d9ec4039e52d02d35fbd718d47ea652ea10"
+}
