@@ -219,6 +219,7 @@ gh api repos/lluiseriksson/frontier-knowledge-hub/contents/dispatch/agent_opport
 | 159 | `2026-12-01_modular_curves_gonality7_burnside_ogg_cs_sharp` | `arXiv:2611.41508` (Orlić, Modular Curves $X_0(N)$ with gonality 7) | Exact Burnside–Deuring point counts reproducing 32/32 Table 1 rows (zero Hecke/Sage), cusp-Ogg upgrade eliminating `N=189` (Prop 2.2) + 9/32 Table 1 (`89->80`), sharp Ogg cutoff `N<=389` (vs `396`), NEW zero-compute $\mathbb{C}$-gonality `N=219` ($g=23\ge 2\cdot 8+7$), Prop 2.4 & Sec 3.3 regularity repairs (`8/8` Lean 4.36.0, `0 Classical.choice`) |
 | 160 | `2026-12-01_specc_nested_golden_ratio_and_2_1_lp_sharp` | `arXiv:2611.41816` (Sairam–Yalam–Veldt, Soft-Penalized Edge-Colored Clustering) | Resolves line-490 open question: exact golden-ratio nested threshold $\varphi=(1+\sqrt{5})/2$ ($t=2$ tight UB+LB), Join-Feasibility Closure, exact $t=3$ deterministic $2$-approx & all-$t$ randomized $e<3$; `(2,1)`-bicriteria Alg 1 upgrade beating Alg 2 ($2-\max(2/k,\theta)$, `7/6<8/5`); 4 proof repairs incl. Discrete Color-Transition Lemma (`8/8` Lean 4.36.0, `4/8` 0-axiom, `0 Classical.choice`) |
 | 161 | `2026-12-01_grid_range_uncond_sub74_and_uq_sharp` | `arXiv:2611.41763` (di Gravina–Di Gregorio, Multidimensional Grid Range Problems) | Unconditional Assumption-1-free sub-$7/4$ mixed sums ($(8\omega+1)/(4\omega+2) < 7/4 \iff \omega < 5/2$, giving `1.73880 < 1.75` at proven $\omega=2.371339$), global optimality of $y^*=x/2$ & $\beta^*=1/2$, sharp $(U,Q)$ dynamic exponent $\widetilde{O}(U^{3/2}+Q\sqrt{U}+U^{5/4}\sqrt{Q})$ ($N^{1/2}$ / $N^{1/4}$ gains), `2x` `-2W` vs `-4W` tightening & 5 live/Lean engines (`8/8` Lean 4.36.0, `0 Classical.choice`) |
+| 162 | `2026-12-01_det_counting_unbounded_deg_sharp` | `arXiv:2611.41741` (Yin–Zhang, Deterministic Approximate Counting Beyond Bounded Degree) | `4.55x`–`14.05x` Lemma 6 high-temp upgrade ($\alpha=1/22$ at identical $R_*=2$, $\alpha=1/10$ at $R_*=11/10$, ceiling `>0.14048`), `9.09x`–`20x` larger Thm 1 seed radius ($r=1/264, 1/120$ vs `1/2400`), Chebyshev extrapolation base collapse `4^{N-i}->3^{N-i}`, `2x` bipartite monomer–dimer BP convergence radius ($\lambda<1/2\to\lambda<1$) via alternating-path $r_v\ge 0$ (`7/7` Lean 4.36.0, `0 Classical.choice`) |
 ---
 
 ## Reproducing Local Verification
@@ -880,6 +881,10 @@ lean -DwarningAsError=true contributions/2026-12-01_grid_range_uncond_sub74_and_
 # Contribution #161 (ym-d4-courant-w1-covariant-balaban-rg: Courant-Fischer zero-seed W_1-Dobrushin 6/6 sweep across SU(2..4), gauge-covariant local-patch convexity collapsing 1-step Balaban threshold 13.65x & 64.4x over Z^4, and 3-step telescoping RG universality 125x collapse + live non-perturbative 4D D4 MCRG flow; OPP-2026-12-01-184)
 python contributions/2026-12-01_ym-d4-courant-w1-covariant-balaban-rg/src/verify_ym_d4_courant_w1_covariant_balaban_rg.py
 lean -DwarningAsError=true contributions/2026-12-01_ym-d4-courant-w1-covariant-balaban-rg/lean/YmD4CourantW1CovariantBalabanRg.lean
+
+# Contrib #162: Deterministic Counting Beyond Bounded Degree High-Temp, Chebyshev & Bipartite BP Upgrades (arXiv:2611.41741)
+python -W error contributions/2026-12-01_det_counting_unbounded_deg_sharp/src/verify_det_counting_unbounded_deg_sharp.py
+lean -DwarningAsError=true contributions/2026-12-01_det_counting_unbounded_deg_sharp/lean/DetCountingUnboundedDegSharp.lean
 
 # Run full hub integrity suite
 python scripts/verify_hub.py --with-lean

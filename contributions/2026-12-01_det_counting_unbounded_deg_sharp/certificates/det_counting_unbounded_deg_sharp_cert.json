@@ -1,0 +1,53 @@
+{
+  "overall": "ALL PASS",
+  "sha256": "cfa2437d514a5d7fc477dac3b474ad558459f63b778d13de4b811bae94566f2d",
+  "target_paper": "arXiv:2611.41741",
+  "theorem_1_2_high_temp_and_chebyshev": {
+    "chebyshev_base_collapse": "4^{N-i} -> 3^{N-i} for L >= 15 (q_cheb < 79/100)",
+    "lemma6_configs": {
+      "paper_baseline": {
+        "B": "2",
+        "R": "2",
+        "alpha": "1/100",
+        "c": "5",
+        "lemma5_rho_lt_half": true,
+        "r_seed": "1/1200"
+      },
+      "upgraded_R11_10": {
+        "B": "12/5",
+        "R": "11/10",
+        "alpha": "1/10",
+        "c": "4",
+        "lemma5_rho_lt_half": true,
+        "r_seed": "1/120"
+      },
+      "upgraded_same_R2": {
+        "B": "9/5",
+        "R": "2",
+        "alpha": "1/22",
+        "c": "22/5",
+        "lemma5_rho_lt_half": true,
+        "r_seed": "1/264"
+      }
+    },
+    "seed_gain_R11_10": "20/1 (20.00x)",
+    "seed_gain_R2": "100/11 (9.09x)",
+    "status": "PASS",
+    "universal_alpha_ceiling_gt": "0.14048"
+  },
+  "theorem_3_bipartite_md_and_compress": {
+    "bipartite_graphs_verified": 40,
+    "c3_lam2_rv_counterexample": "-8/21",
+    "edge_positivity_checks": 645,
+    "greedy_compress_M": 16,
+    "greedy_compress_bound": "1/16",
+    "greedy_compress_l2_sq": "2027/1382400",
+    "max_delta_by_lambda": {
+      "1/2": "1231/10000",
+      "3/4": "1870/10000",
+      "9/10": "2213/10000"
+    },
+    "status": "PASS"
+  },
+  "title": "Deterministic Approximate Counting Beyond Bounded Degree"
+}
