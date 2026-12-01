@@ -1947,6 +1947,55 @@
       ],
       "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 warnings, 0 Classical.choice) + exact-Z/Q verifier SHA-256 3eb0ba94e771b9db",
       "verified_date": "2026-12-01"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-CARROLLIAN-MULTIBAND-CAUCHY-SCHWARZ-BREAKDOWN",
+      "domain": "condensed-matter-quantum-geometry-flat-bands",
+      "title": "Exact Multi-Band Cauchy-Schwarz Commutator Criterion & Rank-2 Counterexamples Proving g^min = 0 Implies Neither Ultra-Locality Nor Carrollian Symmetry for N_b >= 2 (on arXiv:2611.37069v1)",
+      "statement": "For any rank-N_b orthogonal projector P0 on C^M and site projectors E_a = |a><a|, ||[P0 E_a P0, P0 E_b P0]||_F^2 = 2*|(P0)_{ab}|^2*((P0)_{aa}(P0)_{bb} - |(P0)_{ab}|^2) for all a != b. Hence a rank-N_b isolated flat band is ultra-local Carrollian ([n_q, n_{q'}] = 0) iff g^min = 0 AND P0 splits into N_b disjoint-support rank-1 blocks (after site-local unitaries). For N_b = 2, the minimal 3-orbital on-cell projector P0 = I_3 - (1/3)*1*1^T (zero hopping, g^min == 0, tr(F_xy) == 0) strictly violates BOTH single-band implications of arXiv:2611.37069v1: in 1D (delta_a = a/3), ||[Nbar_a, Nbar_b]||_F^2 = 2/27 > 0 (not ultra-local despite g^min = 0 and F = 0); in 2D (deltas (0,0), (1/3,0), (0,1/3)), F_xy = i*[P0 X P0, P0 Y P0] satisfies F_xy^2 = (1/2187)*P0 != 0 (eigenvalues +/- sqrt(3)/81, so [B_x, B_y] != 0: not even Carrollian despite g^min = 0 and tr(F_xy) = 0).",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-12-01_carrollian-flat-bands-multiband-exact-geometry/lean/CarrollianFlatBands.lean",
+      "lean_decls": [
+        "CarrollianFlatBands.cauchy_schwarz_commutator_frob_sq",
+        "CarrollianFlatBands.p0_rank2_idempotent_and_trace",
+        "CarrollianFlatBands.nb2_1d_zero_metric_non_ultralocal",
+        "CarrollianFlatBands.nb2_2d_zero_metric_non_carrollian"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + AST-pure exact-Q verifier SHA-256 cb328494c963ba32",
+      "verified_date": "2026-12-01"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-CROSS-STITCH-EXACT-ALL-TAU-METRIC-AND-GEODESIC",
+      "domain": "condensed-matter-quantum-geometry-flat-bands",
+      "title": "Exact All-tau Embedding Optimality, Closed-Form 1D/2D Cross-Stitch Minimal Quantum Metrics, & Constant-Metric O(q^4) Geodesic-Curvature Obstruction (arXiv:2611.37069v1)",
+      "statement": "(1) For every inversion-even real 2-orbital flat band, the linear orbital-shift cross term in <tr g'(k)> is inversion-odd and integrates to zero for ALL (U, Delta) and ALL tau in R, proving Delta_opt = 0 non-perturbatively; (2) On the 1D extended cross-stitch chain, <g^min>(tau) = (1/2)*(v - (u+v)/(2*s)) with s = sqrt(4*tau^4+1), u = sqrt(s-2*tau^2), v = sqrt(s+2*tau^2), having exact Catalan Taylor series sum_{m>=0} (1/2)*c_{2m}*C_m*tau^{2m+2} = (1/2)tau^2 + tau^4 - (1/4)tau^6 - (5/2)tau^8 + ...; on the 2D triangular cross-stitch lattice, exact Laurent-moment expansion gives (3/2)tau^2 - 3*tau^3 + 15*tau^4 - (45/2)tau^5 - (51/2)tau^6 + 420*tau^7 - (3915/2)tau^8 + (18165/4)tau^9 + (44121/16)tau^10 + O(tau^11); (3) For any constant-metric 1D Carrollian 2-band curve n(k) in S^2 (|n'|^2 = 4*g0 constant, partial_k g == 0), Lagrange's 3D identity yields |Lambda_{k+q,k}|^2 = 1 - g0*q^2 + (1/3)*g0^2*(1 + kappa_g(k)^2)*q^4 + O(q^5), with non-constant kappa_g on theta(k) = pi/2 + beta*sin(k) (kappa_g(0)=0 != kappa_g(pi/2) < 0 via tan(1/2) > 184/337 > 1/2).",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-12-01_carrollian-flat-bands-multiband-exact-geometry/lean/CarrollianFlatBands.lean",
+      "lean_decls": [
+        "CarrollianFlatBands.cross_stitch_1d_radical_reduction",
+        "CarrollianFlatBands.inversion_odd_cross_term_zero_and_shift_nonneg",
+        "CarrollianFlatBands.cert_1d_catalan_moments_m1to6",
+        "CarrollianFlatBands.lagrange_3d_geodesic_identity",
+        "CarrollianFlatBands.tan_half_gt_half_cert"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + AST-pure exact-Q verifier SHA-256 cb328494c963ba32",
+      "verified_date": "2026-12-01"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-CLIFFORD-NILPOTENT-2D-SUPERTRANSLATION-WITNESS",
+      "domain": "condensed-matter-mathematical-physics-flat-bands",
+      "title": "Minimal 4-Orbital 2D Nearest-Neighbor Clifford-Nilpotent Model: [H, Q_f] = 0 Yet [B_x, B_y] != 0, g^min = 0, C = 0, & Uniform Non-Abelian Berry Curvature F_xy(k)^2 = (1/16) P(k) (arXiv:2611.37069v1 SM Sec. I-II)",
+      "statement": "The 2D nearest-neighbor 4-orbital Hamiltonian H(k) = e^{-ik_x} T_x + e^{ik_x} T_x^dag + e^{-ik_y} T_y + e^{ik_y} T_y^dag with T_x = sigma_+ (x) I_2, T_y = sigma_z (x) sigma_+ satisfies: (1) T_x^2 = T_y^2 = {T_x, T_y} = {T_x, T_y^dag} = 0 and H(k)^2 == 2*I_4 (all bands flat at +/- sqrt(2)), whence [H, Q_f] == 0 for EVERY spatial function f; (2) Exact plaquette supertranslation commutator ([Q_f, Q_g])_{x+e_x+e_y, x} = -(1/4)*((f00-f11)(g01-g10) - (g00-g11)(f01-f10))*T_x*T_y, yielding ([B_x, B_y])_{x+e_x+e_y, x} = +(1/2)*T_x*T_y != 0 even for global Carroll boosts; (3) Orbital shift D(k) = diag(1, e^{ik_y}, e^{ik_x}, e^{i(k_x+k_y)}) makes D^dag H(k) D constant (g^min == 0), physical metric tr g(k) == 1/2, Chern number C = 0 (tr F_xy == 0), yet non-Abelian Berry curvature satisfies F_xy(k)^2 == (1/16)*P(k) identically for ALL (k_x, k_y) in T^2 (uniform nonzero eigenvalues +/- 1/4).",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-12-01_carrollian-flat-bands-multiband-exact-geometry/lean/CarrollianFlatBands.lean",
+      "lean_decls": [
+        "CarrollianFlatBands.clifford_nilpotent_2d_exact",
+        "CarrollianFlatBands.plaquette_supertranslation_commutator",
+        "CarrollianFlatBands.plaquette_linear_boosts_nonzero",
+        "CarrollianFlatBands.clifford_2d_fxy_sq_eq_one_sixteenth_p0"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + AST-pure exact-Q(i,sqrt(2)) Laurent-polynomial verifier SHA-256 cb328494c963ba32",
+      "verified_date": "2026-12-01"
     }
   ]
 }
