@@ -1,0 +1,53 @@
+{
+  "source": "arXiv:2611.38251",
+  "theorem_1_dilworth_hajos_width_identity": {
+    "status": "PASS",
+    "exhaustive_upper_triangular_posets_n2_3_4": 49,
+    "rooted_circuits_verified_tail_head_antichain": 409,
+    "unique_max_width_poset_is_empty": {
+      "n=2": 1,
+      "n=3": 1,
+      "n=4": 1
+    }
+  },
+  "theorem_2_sharp_trapezoid_cusp_bound": {
+    "status": "PASS",
+    "cusp_grid_checks": 2316,
+    "leading_constant_improvement_ratios": {
+      "n=2": "8/3",
+      "n=5": "32/3",
+      "n=10": "2048/11",
+      "n=20": "2097152/21"
+    }
+  },
+  "theorem_3_exact_planar_contact_norm": {
+    "status": "PASS",
+    "planar_norm_exact_checks": 19344,
+    "exact_linf_constant": "x*(1-x)",
+    "exact_l1_constant": "x*(1-x)/(1+x)"
+  },
+  "theorem_4_cyclic_overlap_doubled_box_and_threshold": {
+    "status": "PASS",
+    "doubled_box_exact_checks": 9,
+    "exact_breakdown_brackets_2_pow_minus_1_n": {
+      "n=3": [
+        "793/1000",
+        "397/500"
+      ],
+      "n=4": [
+        "21/25",
+        "841/1000"
+      ],
+      "n=5": [
+        "87/100",
+        "871/1000"
+      ],
+      "n=6": [
+        "89/100",
+        "891/1000"
+      ]
+    }
+  },
+  "overall": "ALL PASS",
+  "sha256": "0c2c73581f9c27d86e23564d7112cfa76722ed884d71a68bc2a63d367c745981"
+}

@@ -1733,6 +1733,24 @@
       "contribution": "contributions/2026-12-01_motzkin-fredkin-zero-ancilla-fanout-depth-and-polymorphic-stack/NOTE.md",
       "radar": "radar/2026-12-01_sweep99_motzkin_fredkin_zero_ancilla_fanout_depth_and_polymorphic_stack.md",
       "summary": "Proves idle unprepared site qubits always suffice to fanout-parallelize the 3-reversal color stack to O(c*N*log N) depth with zero extra ancillas, giving an 8c/3x Fredkin depth speedup (2c*N^2 -> 0.75*N^2) and eliminating the k >= 3 color-stack takeover in colored Motzkin; formalizes polymorphic 3-reversal PUSH/POP, exact Eq. 18, and Eq. 1 == Eq. 16 in Lean 4, and derives exact mirror-symmetric prefix recurrences."
+    },
+    {
+      "id": "OPP-2026-12-01-122",
+      "created": "2026-12-01",
+      "sweep": 100,
+      "contribution": 113,
+      "source": "arXiv:2611.38251",
+      "title": "Quantitative Hajos theory: Dilworth-width contact exponent c(P)=w(P) & uniqueness of Z^n, exponentially sharper cusp bound 2/((n+1)s)-1, exact planar contact norm x(1-x), and 2^n-volume cyclic overlap extension",
+      "target_repos": [
+        "lluiseriksson/frontier-knowledge-hub",
+        "lluiseriksson/universal-spectral-bounds"
+      ],
+      "status": "completed_verified",
+      "path": "contributions/2026-12-01_quantitative-hajos-dilworth-width-sharp-cusp-planar-norm-and-cyclic-radius/",
+      "lean_file": "contributions/2026-12-01_quantitative-hajos-dilworth-width-sharp-cusp-planar-norm-and-cyclic-radius/lean/QuantitativeHajosSharp.lean",
+      "verifier": "contributions/2026-12-01_quantitative-hajos-dilworth-width-sharp-cusp-planar-norm-and-cyclic-radius/src/verify_quantitative_hajos_sharp.py",
+      "sha256": "0c2c73581f9c27d86e23564d7112cfa76722ed884d71a68bc2a63d367c745981",
+      "lean_axioms": "0 Classical.choice (10/10 theorems, 3 literally 0-axiom + 1 [propext]-only)"
     }
   ],
   "updated_at": "2026-12-01T14:50:00Z"

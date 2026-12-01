@@ -5032,6 +5032,51 @@
         ],
         "classical_choice": false
       }
+    },
+    {
+      "id": "LEM-2026-12-01-296",
+      "contribution": 113,
+      "source": "arXiv:2611.38251",
+      "name": "rooted_circuit_tail_shortcut_antichain / antichain_no_directed_P_path / unique_max_width_poset_empty",
+      "statement": "Dilworth-Hajos identity c(P_Lambda)=w(P_Lambda) via tail/head antichain property (O(n^{2.5}) computable vs #P-complete |LinExt(P)|), proving Z^n is the unique 1/n singularity in T_n.",
+      "lean_file": "contributions/2026-12-01_quantitative-hajos-dilworth-width-sharp-cusp-planar-norm-and-cyclic-radius/lean/QuantitativeHajosSharp.lean",
+      "axioms": []
+    },
+    {
+      "id": "LEM-2026-12-01-297",
+      "contribution": 113,
+      "source": "arXiv:2611.38251",
+      "name": "trapezoid_convexity_power_bound / cusp_exponential_improvement",
+      "statement": "Asymptotically exact trapezoid cusp bound E_n(Lambda)>=2/((n+1)*lambda_inf)-1 for all n>=1, improving Frijio's 2^{1-n} bound by exponential factor 2^{n+1}/(n+1) (>99,864x at n=20).",
+      "lean_file": "contributions/2026-12-01_quantitative-hajos-dilworth-width-sharp-cusp-planar-norm-and-cyclic-radius/lean/QuantitativeHajosSharp.lean",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "LEM-2026-12-01-298",
+      "contribution": 113,
+      "source": "arXiv:2611.38251",
+      "name": "planar_contact_norm_exact_bounds / planar_contact_norm_exact_attainment",
+      "statement": "Exact closed-form planar contact norm constants on a1+a2+x*c=0: min_{L_inf=1} Phi_x = x(1-x) and min_{L_1=1} Phi_x = x(1-x)/(1+x) for all x in (0,1), attained sharply at (0,-+x,+-1).",
+      "lean_file": "contributions/2026-12-01_quantitative-hajos-dilworth-width-sharp-cusp-planar-norm-and-cyclic-radius/lean/QuantitativeHajosSharp.lean",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "LEM-2026-12-01-299",
+      "contribution": 113,
+      "source": "arXiv:2611.38251",
+      "name": "cyclic_overlap_doubled_box_margin / cyclic_overlap_breakdown_witness / cyclic_breakdown_brackets_n3_to_n6",
+      "statement": "2^n-volume domain extension of cyclic overlap identity from max|q_i|<=1/4 to max|q_i|<=1/2 for all n>=2, plus exact sharp breakdown threshold t_*^{(n)}=2^{-1/n} on delta<0 (n>=3) via k=(0,...,0,-1,2).",
+      "lean_file": "contributions/2026-12-01_quantitative-hajos-dilworth-width-sharp-cusp-planar-norm-and-cyclic-radius/lean/QuantitativeHajosSharp.lean",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
     }
   ],
   "updated_at": "2026-12-01T14:50:00Z"
