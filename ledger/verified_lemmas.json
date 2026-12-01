@@ -3131,7 +3131,79 @@
         ],
         "classical_choice": false
       }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-OMEGA94-TRIPOD-RECTANGULAR-SOS",
+      "title": "Two-Line Cauchy-Schwarz Tripod SOS for Rectangular omega(F;x,y,z), Corollary 11.1 Stability, & Exact 1/24 Open Gap vs Corollary 1.3",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "algebraic-complexity-tensor-spectrum",
+      "statement": "Directly from Section 11.3's unconditional Tripod Principle (Eq. 11.6, valid over every field F), an exact 3-square Cauchy-Schwarz SOS identity proves omega(F;x,y,z) <= (xy+yz+zx)^2/(4xyz) in the harmonic-triangle interior z(x+y)>xy with unique equality at Corollary 11.1's a_i=3/8 and exact quadratic stability, while a 2-term PSD quadratic proves omega(F;x,y,z) <= x+y on z(x+y)<=xy (self-contained proof of alpha_F>=1/2 with zero external refs). Against Corollary 1.3's lower bound on (1,beta,1), the open gap is an exact two-piece perfect square Delta(beta)=(2*beta-1)^2/(4*beta) on [1/2,2/3] and (1-beta)^2/(4*beta) on [2/3,1], uniquely maximized at beta=2/3 with Delta(2/3)=49/24-2=1/24.",
+      "verification": {
+        "python": "contributions/2026-12-01_openai-omega94-tripod-rectangular-sos-bilinearization-and-incidence/src/verify_omega94_tripod_and_audit.py",
+        "python_sha256_16": "eb5d750f11ea6ad7",
+        "lean": "contributions/2026-12-01_openai-omega94-tripod-rectangular-sos-bilinearization-and-incidence/lean/Omega94TripodAudit.lean",
+        "lean_theorems": [
+          "tripod_rectangular_sos_and_open_gap"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-OMEGA94-LEMMA24-BILINEARIZATION-CROSSOVERS",
+      "title": "First Zero-Classical.choice Lean 4 Formalization of Unformalized Lemma 2.4 Dual-Number Bilinearization & Exact Finite-n Crossovers",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "algebraic-complexity-formal-verification",
+      "statement": "Formalizes R[u,v]/(u^2,v^2) dual-number bilinearization for both multiplication and division gates (proving rank_F(T_s) <= 2q and q >= ceil(n^(9/4)/2)), certifies exact finite-n crossovers (n=16 first integer beating Landsberg-Michalek 2n^2-ceil(log_2 n)-1; n=40 beating Blaser's (5/2)n^2; n=82 beating 3n^2; n=2^8=256 Sun [54] 2^18 > 2^17), and proves all-n Strassen tight-tensor weight injectivity and zero-sum.",
+      "verification": {
+        "python": "contributions/2026-12-01_openai-omega94-tripod-rectangular-sos-bilinearization-and-incidence/src/verify_omega94_tripod_and_audit.py",
+        "python_sha256_16": "eb5d750f11ea6ad7",
+        "lean": "contributions/2026-12-01_openai-omega94-tripod-rectangular-sos-bilinearization-and-incidence/lean/Omega94TripodAudit.lean",
+        "lean_theorems": [
+          "lemma_2_4_dual_number_bilinearization_and_crossovers"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-OMEGA94-INCIDENCE-BALANCED-OPTIMALITY",
+      "title": "Exact G_{q,s} Incidence Spectrum, Unique Optimality of Balanced theta=1/2 in Corollary 15.2, & Strictly Sharper Projective PG(2,q) Link Gap",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "spectral-graph-theory-metric-geometry",
+      "statement": "Proves M^T M = q*I + (J_s - I_s) x J_q on affine incidence graphs G_{q,s} (exact normalized second singular value s^{-1/2}), proves OpenAI's balanced side-weight theta=1/2 (c=2(1-s^{-1/2})) is the unique global maximizer of c*(theta,s) over all theta in (0,1) via exact polynomial factorization, and proves the strictly sharper projective link bound e_proj >= 2(1 - sqrt(q)/(q+1)) V > 2(1 - 1/sqrt(q+1)) V on PG(2,q) for all q >= 2.",
+      "verification": {
+        "python": "contributions/2026-12-01_openai-omega94-tripod-rectangular-sos-bilinearization-and-incidence/src/verify_omega94_tripod_and_audit.py",
+        "python_sha256_16": "eb5d750f11ea6ad7",
+        "lean": "contributions/2026-12-01_openai-omega94-tripod-rectangular-sos-bilinearization-and-incidence/lean/Omega94TripodAudit.lean",
+        "lean_theorems": [
+          "incidence_link_balanced_optimality_and_projective_gap"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-OMEGA94-PROP92-EXPLICIT-AND-SEC4-AUDIT",
+      "title": "Explicit Constant-Free Quantization of Proposition 9.2 (c_E=1/2, c_z=eta/2) & Section 4.1 / Prop. 2.3 Audits",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "algebraic-complexity-tensor-spectrum",
+      "statement": "Replaces the existential constant c_eta > 0 in OpenAI's Proposition 9.2 (Profile near contact) with exact parameter-free algebraic constants c_E=1/2 and c_z=eta/2 via a 2-term nonnegative polynomial identity, verifies Section 4.1's characteristic-free signed-sum payload factoring (384/384 checks), and proves Proposition 2.3's telescoping contraction for all J in Nat.",
+      "verification": {
+        "python": "contributions/2026-12-01_openai-omega94-tripod-rectangular-sos-bilinearization-and-incidence/src/verify_omega94_tripod_and_audit.py",
+        "python_sha256_16": "eb5d750f11ea6ad7",
+        "lean": "contributions/2026-12-01_openai-omega94-tripod-rectangular-sos-bilinearization-and-incidence/lean/Omega94TripodAudit.lean",
+        "lean_theorems": [
+          "proposition_9_2_explicit_constants_and_sec4_telescoping"
+        ],
+        "classical_choice": false
+      }
     }
   ],
-  "updated_at": "2026-12-01T10:32:00Z"
+  "updated_at": "2026-12-01T10:44:00Z"
 }
