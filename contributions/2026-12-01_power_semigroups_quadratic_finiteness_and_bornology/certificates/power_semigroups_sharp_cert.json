@@ -1,0 +1,134 @@
+{
+  "overall": "ALL PASS",
+  "sha256": "9bb9378373ca2724dd555f6f19469fd9dd546e33f1855ab27adee018667694e5",
+  "target_paper": "arXiv:2611.40845",
+  "theorem_1_deletion_cardinality_and_finiteness": {
+    "heisenberg_noncomm_checks": [
+      {
+        "C_size": 1,
+        "box_size": 5,
+        "case": "singleton_noncomm",
+        "exact_N": 2,
+        "guaranteed_min": 2
+      },
+      {
+        "C_size": 2,
+        "box_size": 10,
+        "case": "pair_noncomm",
+        "exact_N": 4,
+        "guaranteed_min": 3
+      },
+      {
+        "C_size": 3,
+        "box_size": 11,
+        "case": "triple_noncomm",
+        "exact_N": 8,
+        "guaranteed_min": 4
+      }
+    ],
+    "status": "PASS",
+    "tight_c2_exact_N": 3,
+    "z_checks": [
+      {
+        "C_size": 2,
+        "exact_N": 4,
+        "guaranteed_min": 3,
+        "upper_bound": 1023
+      },
+      {
+        "C_size": 3,
+        "exact_N": 7,
+        "guaranteed_min": 4,
+        "upper_bound": 32767
+      },
+      {
+        "C_size": 3,
+        "exact_N": 44,
+        "guaranteed_min": 4,
+        "upper_bound": 32767
+      },
+      {
+        "C_size": 4,
+        "exact_N": 13,
+        "guaranteed_min": 5,
+        "upper_bound": 1048575
+      },
+      {
+        "C_size": 4,
+        "exact_N": 1705,
+        "guaranteed_min": 5,
+        "upper_bound": 1048575
+      }
+    ]
+  },
+  "theorem_2_quadratic_A2_and_dbonacci": {
+    "N_Ad_Ad2_exact": {
+      "d=2": 1,
+      "d=3": 2,
+      "d=4": 4,
+      "d=5": 8,
+      "d=6": 16,
+      "d=7": 32,
+      "d=8": 64
+    },
+    "d_bonacci_counts_n1_to_11": {
+      "d=2": [
+        0,
+        1,
+        1,
+        2,
+        3,
+        5,
+        8,
+        13,
+        21,
+        34,
+        55
+      ],
+      "d=3": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        4,
+        7,
+        13,
+        24,
+        44,
+        81
+      ],
+      "d=4": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        4,
+        8,
+        15,
+        29,
+        56
+      ]
+    },
+    "degree1_impossibility_subsets_checked": 63,
+    "quadratic_optimal_d3": 2,
+    "status": "PASS"
+  },
+  "theorem_3_example2_bornology_and_parabolic_aut": {
+    "gl2_matrices_scanned": 360,
+    "non_bornological_gl2_witnesses": 324,
+    "parabolic_bornological_autos_in_box": 36,
+    "status": "PASS",
+    "subadditivity_pairs_checked": 6561
+  },
+  "theorem_4_minimal_noncancellative_boundary": {
+    "L2_right_canc_only_breaks_kobayashi": true,
+    "R2_left_canc_only_breaks_kobayashi": true,
+    "Z2_commutative_noncanc_breaks_kobayashi": true,
+    "minimal_counterexample_order": 2,
+    "status": "PASS"
+  },
+  "title": "On cancellativity and power semigroups"
+}

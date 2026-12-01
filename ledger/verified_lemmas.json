@@ -7102,6 +7102,45 @@
       "verifier": "contributions/2026-12-01_ordered_list_coloring_fork_tw_o_kqr2_and_abba_sharp/src/verify_ordered_list_coloring_sharp.py",
       "axioms": [],
       "sha256": "ae2eb2ca596f3dad5b85541c4f99f831293590436cccf8264912631c57c35541"
+    },
+    {
+      "id": "LEM-2026-12-01-154-1",
+      "contribution": 154,
+      "paper": "arXiv:2611.40845",
+      "name": "PowerSemigroupsSharp.deletion_solution_family",
+      "statement": "0-axiom cardinality-sharpened Deletion Lemma: for any cancellative semigroup S and hereditary union-closed D, N_D(A,B)>=2 implies N_D(A,BC)>=|C|+1 (finite) / |C| (infinite); combined with 0-axiom non-commutative box N_D(A_3, A_3^2 C) <= 2^(5|C|)-1, proves every isomorphism in thm:singletons preserves P_fin.",
+      "lean_file": "contributions/2026-12-01_power_semigroups_quadratic_finiteness_and_bornology/lean/PowerSemigroupsSharp.lean",
+      "verifier": "contributions/2026-12-01_power_semigroups_quadratic_finiteness_and_bornology/src/verify_power_semigroups_sharp.py",
+      "axioms": [],
+      "sha256": "9bb9378373ca2724dd555f6f19469fd9dd546e33f1855ab27adee018667694e5"
+    },
+    {
+      "id": "LEM-2026-12-01-154-2",
+      "contribution": 154,
+      "paper": "arXiv:2611.40845",
+      "name": "PowerSemigroupsSharp.quadratic_A2_exact_two_solutions",
+      "statement": "Optimal quadratic-degree singleton characterization N_D(A,A^2)=N_D(A,A^2 Y)=2 via A_3={a,a^2,a^3} (N(A_d,A_d^2)=2^(d-2)), slashing cubic A^3, eliminating external preprint [Liu-Tri-2026(a)], proving degree-1 impossibility on (N^+,+), and certifying d-bonacci counts.",
+      "lean_file": "contributions/2026-12-01_power_semigroups_quadratic_finiteness_and_bornology/lean/PowerSemigroupsSharp.lean",
+      "verifier": "contributions/2026-12-01_power_semigroups_quadratic_finiteness_and_bornology/src/verify_power_semigroups_sharp.py",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "sha256": "9bb9378373ca2724dd555f6f19469fd9dd546e33f1855ab27adee018667694e5"
+    },
+    {
+      "id": "LEM-2026-12-01-154-3",
+      "contribution": 154,
+      "paper": "arXiv:2611.40845",
+      "name": "PowerSemigroupsSharp.parabolic_aut_gl2_char",
+      "statement": "Bornology equality & properness classification of Example 2 B_l(S), exact parabolic automorphism subgroup P={[+-1,0;c,+-1]} of B_{|x|}(Z^2) inside GL_2(Z), and 0-axiom order-2 non-cancellative counterexamples (R_2, L_2, Z_2).",
+      "lean_file": "contributions/2026-12-01_power_semigroups_quadratic_finiteness_and_bornology/lean/PowerSemigroupsSharp.lean",
+      "verifier": "contributions/2026-12-01_power_semigroups_quadratic_finiteness_and_bornology/src/verify_power_semigroups_sharp.py",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "sha256": "9bb9378373ca2724dd555f6f19469fd9dd546e33f1855ab27adee018667694e5"
     }
   ],
   "updated_at": "2026-12-01T18:35:00Z"
