@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-01T12:21:28Z",
+  "updated_utc": "2026-12-01T13:35:28Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -167,7 +167,7 @@
         "CERT-1-SHARP-MARGIN-AND-BIGR",
         "CERT-3-PARITY-GAMES-AND-SIGN-ORACLE-EXACT-Q"
       ],
-      "trust_base": "Zero-dependency Lean 4.36.0 (13/13 theorems, 0 sorry, 0 warnings, 0 Classical.choice \u2014 [propext, Quot.sound] only) + exact zero-float Q verifier",
+      "trust_base": "Zero-dependency Lean 4.36.0 (13/13 theorems, 0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact zero-float Q verifier",
       "confidence": "formal"
     },
     {
@@ -185,7 +185,7 @@
       "certificates": [
         "CERT-2-DUAL-EXTREMAL-IMPOSSIBILITY"
       ],
-      "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 warnings, 0 Classical.choice \u2014 [propext, Quot.sound] only) + exact Q Bellman witnesses",
+      "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact Q Bellman witnesses",
       "confidence": "formal"
     },
     {
@@ -203,7 +203,7 @@
       "certificates": [
         "CERT-3-COMPLETE-POSITIVE-SLOPE-ETF-CLASSIFICATION"
       ],
-      "trust_base": "Zero-dependency Lean 4.36.0 (14/14 theorems, 0 sorry, 0 warnings, 0 Classical.choice \u2014 [propext, Quot.sound] only) + exact zero-float verifier",
+      "trust_base": "Zero-dependency Lean 4.36.0 (14/14 theorems, 0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact zero-float verifier",
       "confidence": "formal"
     },
     {
@@ -448,7 +448,7 @@
       "id": "LEM-ERIKSSON-2026-ERH-CM-LIFT-INERTIA-BARRIER",
       "title": "Exact CM-Lift Characterization (Automatic Odd-Order Conjugation-Invariant ERH), Closure of C_CM, & Quantitative Signature-Inertia Obstruction min_c q(H_c) = r_1^- + r_2 - m_sigma",
       "domain": "Algebraic Number Theory / CM Fields / Quadratic Forms",
-      "statement": "(1) For any CM field K (k = K^+, complex conjugation c) and finite-order ray-class character psi of K with cyclic class field L/K, L is CM <=> (psi o c = psi and all archimedean c_v in Gal(L/k) agree) <=> psi = xi o N_{K/k} for a uniform-sign character xi of k <=> Gal(L/k) ~= Gal(L/K) x <c_L>. When psi o c = psi and ord(psi) is ODD, C_m x C_2 has a unique involution so L is ALWAYS CM and ERH holds for L_K(s, psi) (strictly generalizing AxiomMath's cm_normTwist). Sharpness is witnessed by even-order m=2 D_8 field Q(sqrt(5), i, sqrt((1+sqrt(5))/2)) and anti-invariant D_{2m} (m>=3); (2) C_CM is closed under subfields, composita, and Galois closures, giving Off-Line Artin Holomorphy & ERH for every Dedekind zeta quotient zeta_K/zeta_F in C_CM; (3) Quantifying AxiomMath/erh-preprint \u00a75.4: for any number field K of signature (r_1, r_2) and involution sigma in Aut(K), the non-degenerate K-compatible sigma-Hermitian trace form H_c(x,y) = Tr_{K/Q}(c x sigma(y)) satisfies min_{c in (K^sigma)^*} q(H_c) = r_1^- + (r_2 - m_sigma), which vanishes iff K in C_CM and sigma = c_K.",
+      "statement": "(1) For any CM field K (k = K^+, complex conjugation c) and finite-order ray-class character psi of K with cyclic class field L/K, L is CM <=> (psi o c = psi and all archimedean c_v in Gal(L/k) agree) <=> psi = xi o N_{K/k} for a uniform-sign character xi of k <=> Gal(L/k) ~= Gal(L/K) x <c_L>. When psi o c = psi and ord(psi) is ODD, C_m x C_2 has a unique involution so L is ALWAYS CM and ERH holds for L_K(s, psi) (strictly generalizing AxiomMath's cm_normTwist). Sharpness is witnessed by even-order m=2 D_8 field Q(sqrt(5), i, sqrt((1+sqrt(5))/2)) and anti-invariant D_{2m} (m>=3); (2) C_CM is closed under subfields, composita, and Galois closures, giving Off-Line Artin Holomorphy & ERH for every Dedekind zeta quotient zeta_K/zeta_F in C_CM; (3) Quantifying AxiomMath/erh-preprint §5.4: for any number field K of signature (r_1, r_2) and involution sigma in Aut(K), the non-degenerate K-compatible sigma-Hermitian trace form H_c(x,y) = Tr_{K/Q}(c x sigma(y)) satisfies min_{c in (K^sigma)^*} q(H_c) = r_1^- + (r_2 - m_sigma), which vanishes iff K in C_CM and sigma = c_K.",
       "source": "contributions/2026-11-30_erh-artin-cm-closure/NOTE.md",
       "lean_declarations": [
         "ERHArtinCMClosure.odd_order_unique_involution_lift",
@@ -2565,7 +2565,7 @@
       "id": "LEM-ERIKSSON-2026-MATROID-Z-AND-F-SHARP-RANK-THRESHOLDS",
       "domain": "matroid-theory-kazhdan-lusztig-chow-polynomials-log-concavity",
       "title": "Exact Sharp Rank Threshold r_min(F) = 6 for Right Augmented Chow Log-Concavity, Universal Rank<=4 Z-Log-Concavity, & First-Ever Rank-6 Counterexamples to Proudfoot-Xu-Young Conjecture 6.5 (arXiv:2611.37780v1)",
-      "statement": "(1) Universal low-rank strict log-concavity: EVERY rank<=5 loopless matroid has strictly log-concave right augmented Chow polynomial F_M(x) \u2014 proved completely elementarily with ZERO Hodge theory (rank 4 via de Bruijn-Erdos W_1 <= W_2: f_1^2 - f_2 >= W_2^2 + 2*W_2*W_3 + 4*W_3^2 + 4*W_2 + 2*W_3; rank 5 via ONLY trivial incidence bounds a24 <= W_2*(W_4-1), a34 <= W_3*(W_4-1), a23 >= 3*W_3: f_1^2 - f_2 >= W_2^2 + W_3^2 + 4*W_4^2 + 2*W_2*W_3 + W_2*W_4 + 3*W_3*W_4 + 4*W_2 + 3*W_3 + 2*W_4). Matching untruncated rank-6 failure on M_769^pk + U_{2,2} and M_787 + U_{2,2} locks r_min(F) = 6 EXACT. (2) Every rank<=4 loopless matroid has strictly log-concave Z_M(x) (z_1^2 - z_2 >= W_3 + W_2 >= 10, z_2^2 - z_1*z_3 >= 4*W_3 + 4), while at rank 6 (strictly beating Faustini-Nepal's rank-7 counterexample to Proudfoot-Xu-Young Conjecture 6.5!), simple 3-coloop truncations Tr_6(M_241^pk + U_{3,3}) and Tr_6(M_269 + U_{3,3}) \u2014 plus smaller-q sharp-n_min witnesses Tr_6(M_181^pk + U_{3,81}) and Tr_6(M_211 + U_{3,231}) \u2014 violate z_2^2 < z_1*z_3, narrowing r_min(Z) to {5, 6}.",
+      "statement": "(1) Universal low-rank strict log-concavity: EVERY rank<=5 loopless matroid has strictly log-concave right augmented Chow polynomial F_M(x) — proved completely elementarily with ZERO Hodge theory (rank 4 via de Bruijn-Erdos W_1 <= W_2: f_1^2 - f_2 >= W_2^2 + 2*W_2*W_3 + 4*W_3^2 + 4*W_2 + 2*W_3; rank 5 via ONLY trivial incidence bounds a24 <= W_2*(W_4-1), a34 <= W_3*(W_4-1), a23 >= 3*W_3: f_1^2 - f_2 >= W_2^2 + W_3^2 + 4*W_4^2 + 2*W_2*W_3 + W_2*W_4 + 3*W_3*W_4 + 4*W_2 + 3*W_3 + 2*W_4). Matching untruncated rank-6 failure on M_769^pk + U_{2,2} and M_787 + U_{2,2} locks r_min(F) = 6 EXACT. (2) Every rank<=4 loopless matroid has strictly log-concave Z_M(x) (z_1^2 - z_2 >= W_3 + W_2 >= 10, z_2^2 - z_1*z_3 >= 4*W_3 + 4), while at rank 6 (strictly beating Faustini-Nepal's rank-7 counterexample to Proudfoot-Xu-Young Conjecture 6.5!), simple 3-coloop truncations Tr_6(M_241^pk + U_{3,3}) and Tr_6(M_269 + U_{3,3}) — plus smaller-q sharp-n_min witnesses Tr_6(M_181^pk + U_{3,81}) and Tr_6(M_211 + U_{3,231}) — violate z_2^2 < z_1*z_3, narrowing r_min(Z) to {5, 6}.",
       "lean_file": "contributions/2026-12-01_matroid-z-and-right-chow-sharp-rank-thresholds-and-separations/lean/MatroidZFThresholds.lean",
       "lean_decls": [
         "MatroidZFThresholds.rank_le_3_gamma_positive_strict_log_concave",
@@ -4210,7 +4210,7 @@
       "date": "2026-12-01",
       "author": "Lluis Eriksson",
       "domain": "graph-theory-combinatorics",
-      "statement": "Proves the {-1,+1} Leaf-Pinning Lemma and constructs two infinite families of simple bipartite graphs (not odd multi-cacti) \u2014 trees T_t (4t+6 vertices, t>=0) and leaf-pinned even cycles C_{2k}^{pin} (4k-2 vertices, k>=2) \u2014 that admit proper {0,1}- and {1,2}-weightings yet NO proper {-1,+1}-weighting, completing all 4 quadrants of the ({1,2}, {-1,1}, {0,1}) phase diagram.",
+      "statement": "Proves the {-1,+1} Leaf-Pinning Lemma and constructs two infinite families of simple bipartite graphs (not odd multi-cacti) — trees T_t (4t+6 vertices, t>=0) and leaf-pinned even cycles C_{2k}^{pin} (4k-2 vertices, k>=2) — that admit proper {0,1}- and {1,2}-weightings yet NO proper {-1,+1}-weighting, completing all 4 quadrants of the ({1,2}, {-1,1}, {0,1}) phase diagram.",
       "verification": {
         "python": "contributions/2026-12-01_bipartite-edge-weighting-degenerate-ab-phase-diagram/src/verify_bipartite_edge_weighting_phase_diagram.py",
         "python_sha256_16": "526c4fd009c55bdd",
@@ -4251,7 +4251,7 @@
       "date": "2026-12-01",
       "author": "Lluis Eriksson",
       "domain": "graph-theory-domination-extremal",
-      "statement": "Proves gamma_ds(G) <= k + floor((n-k)*floor((k-1)^2/4)/C(k,2)) for every n-vertex graph with gamma_2(G)=k>=2 with exact zero-gap tightness on bipartite and split G_{k,m} via floor(k^2/4)-floor((k-t)^2/4)>=t (k>=4), proves zero gap graphs on n<=5 and exactly 5 isomorphism classes (1080 labeled) on n=6 (C_6, C_6+e, C_6+P_3, K_3\u25a1K_2-e, S_3), and proves gamma_ds(G)-gamma_2(G)<=1 for all connected P_4-sparse graphs.",
+      "statement": "Proves gamma_ds(G) <= k + floor((n-k)*floor((k-1)^2/4)/C(k,2)) for every n-vertex graph with gamma_2(G)=k>=2 with exact zero-gap tightness on bipartite and split G_{k,m} via floor(k^2/4)-floor((k-t)^2/4)>=t (k>=4), proves zero gap graphs on n<=5 and exactly 5 isomorphism classes (1080 labeled) on n=6 (C_6, C_6+e, C_6+P_3, K_3□K_2-e, S_3), and proves gamma_ds(G)-gamma_2(G)<=1 for all connected P_4-sparse graphs.",
       "verification": {
         "python": "contributions/2026-12-01_dual-server-interval-collapse-turan-extremal-and-p4sparse-gap/src/verify_dual_server_interval_turan.py",
         "python_sha256_16": "4ff33b045bed7bd4",
@@ -4266,7 +4266,51 @@
         ],
         "classical_choice": false
       }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-TVERBERG-STAR-DEFICIT-COLLAPSE-AND-EXACT-BETTI",
+      "title": "Universal Star Deficit Collapse (eps_b*(K_{1,k}) <= 1), Giant Star Tverberg Theorem, & Exact Torsion-Free Star Betti Numbers",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "topological-combinatorics-tverberg-graphs",
+      "statement": "For every k>=1, b>=2, and all leaf lists |L_w|>=2, L_{K_{1,k}}(L) is (k-2)-connected (eps_b*(K_{1,k})<=1 universally, slashing arXiv:2611.41670 Table 1's 2k-b to 1 and yielding zero-extra-vertex Giant Stars K_{1,r-2} saving >= 2r-b-5 extra vertices for every composite r>=6). For uniform [b], L_{K_{1,k}}([b]) has torsion-free homology supported solely in degrees {k-1, k} with exact alternating Betti formulas giving beta_{b-2}(b,b-1)=1 (exact sharpness of Proposition 3.2) and beta_{b-1}(b,b)=b!-1.",
+      "verification": {
+        "python": "contributions/2026-12-01_tverberg-star-deficit-collapse-bipartite-and-small-q-paradox/src/verify_tverberg_star_collapse_bipartite.py",
+        "python_sha256_16": "e16d8401017f9f78",
+        "lean": "contributions/2026-12-01_tverberg-star-deficit-collapse-bipartite-and-small-q-paradox/lean/TverbergStarCollapseBipartite.lean",
+        "lean_theorems": [
+          "giant_star_extra_vertices_saved_universal",
+          "star_betti_euler_cancellation_universal",
+          "star_betti_sharp_threshold_cert"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-TVERBERG-BIPARTITE-BOUNDED-DEFICIT-AND-SMALL-Q-PARADOX",
+      "title": "Complete Bipartite Bounded Deficit Outside Class B (eps_b(K_{a,k}) <= a) & Universal Small-Prime-Power Paradox in Tverberg Graphs",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "topological-combinatorics-tverberg-graphs",
+      "statement": "For all a,k>=1 and leaf lists |L_w|>=a+1, L_{K_{a,k}}(L) is (k-2)-connected giving eps_b(K_{a,k})<=a independent of k outside class B (yielding zero-extra-vertex K_{2,k} for k<=floor((r-dq-2)/2) and chi~(L_{K_{2,3}}([3]))=5). Moreover, exact chessboard/rooted-clique deficit biconditionals yield closed forms for Theorem 1.1/1.2 and prove two infinite universal families of the Small-Prime-Power Paradox (q2=q1+1 for q1>=4; q2=q1+2 for odd q1>=3 at r=q1*q2, d=q1-1) where b(r)=q2 is forbidden in Theorem 1.2 while q1<b(r) is allowed and strictly beats Theorem 1.1.",
+      "verification": {
+        "python": "contributions/2026-12-01_tverberg-star-deficit-collapse-bipartite-and-small-q-paradox/src/verify_tverberg_star_collapse_bipartite.py",
+        "python_sha256_16": "e16d8401017f9f78",
+        "lean": "contributions/2026-12-01_tverberg-star-deficit-collapse-bipartite-and-small-q-paradox/lean/TverbergStarCollapseBipartite.lean",
+        "lean_theorems": [
+          "k2k_local_criterion_universal",
+          "chessboard_deficit_iff_le_one",
+          "chessboard_deficit_iff_le_two",
+          "complete_graph_root_deficit_iff_le_one",
+          "small_prime_power_paradox_step1_universal",
+          "small_prime_power_paradox_step2_universal",
+          "table2_r_le_30_audit_cert"
+        ],
+        "classical_choice": false
+      }
     }
   ],
-  "updated_at": "2026-12-01T13:00:00Z"
+  "updated_at": "2026-12-01T13:35:28Z"
 }
