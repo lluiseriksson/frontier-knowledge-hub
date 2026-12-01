@@ -7223,6 +7223,45 @@
         ],
         "classical_choice": false
       }
+    },
+    {
+      "id": "LEM-2026-12-01-155-1",
+      "contribution": 155,
+      "paper": "arXiv:2611.41829",
+      "name": "EFX06477Sharp.pure_rational_convergents_parametric_cert",
+      "statement": "0-axiom certificate that convergents 11/17 (3.56x tighter than 20/31) and 103/159 (g=-1/4019679, 20426x vs 20/31, 765x vs 6477/10000) satisfy all 17 sufficient inequalities of Theorem thm:parametric in pure Q, eliminating Q(r) cubic field arithmetic.",
+      "lean_file": "contributions/2026-12-01_efx_06477_rational_convergents_and_runtime_collapse/lean/EFX06477Sharp.lean",
+      "verifier": "contributions/2026-12-01_efx_06477_rational_convergents_and_runtime_collapse/src/verify_efx_06477_sharp.py",
+      "axioms": [],
+      "sha256": "c4acb2efe2c1f8c8f53528017737e549da05e0a72c8f65793e59c6ed9179d9c3"
+    },
+    {
+      "id": "LEM-2026-12-01-155-2",
+      "contribution": 155,
+      "paper": "arXiv:2611.41829",
+      "name": "EFX06477Sharp.f_strict_monotonicity_sos",
+      "statement": "Calculus-free sum-of-squares monotonicity identity 12*(x^2+xy+y^2-2xd-2yd+2d^2) = 3*(2x+y-2d)^2 + (3y-2d)^2 + 8d^2, bottleneck factorization, and Tribonacci root equivalence.",
+      "lean_file": "contributions/2026-12-01_efx_06477_rational_convergents_and_runtime_collapse/lean/EFX06477Sharp.lean",
+      "verifier": "contributions/2026-12-01_efx_06477_rational_convergents_and_runtime_collapse/src/verify_efx_06477_sharp.py",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "sha256": "c4acb2efe2c1f8c8f53528017737e549da05e0a72c8f65793e59c6ed9179d9c3"
+    },
+    {
+      "id": "LEM-2026-12-01-155-3",
+      "contribution": 155,
+      "paper": "arXiv:2611.41829",
+      "name": "EFX06477Sharp.runtime_collapse_strict_dominance",
+      "statement": "Top-n sparsification + contracted PriceMatching O(nm+n^3) and incremental completion + L-weighted cycle halving O(n^4 m), strictly dominating O(n^2 m^2) and O(n^3 m^2) for every m > n >= 2.",
+      "lean_file": "contributions/2026-12-01_efx_06477_rational_convergents_and_runtime_collapse/lean/EFX06477Sharp.lean",
+      "verifier": "contributions/2026-12-01_efx_06477_rational_convergents_and_runtime_collapse/src/verify_efx_06477_sharp.py",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "sha256": "c4acb2efe2c1f8c8f53528017737e549da05e0a72c8f65793e59c6ed9179d9c3"
     }
   ],
   "updated_at": "2026-12-01T18:35:00Z"

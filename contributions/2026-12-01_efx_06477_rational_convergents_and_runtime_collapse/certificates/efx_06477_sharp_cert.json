@@ -1,0 +1,55 @@
+{
+  "overall": "ALL PASS",
+  "sha256": "c4acb2efe2c1f8c8f53528017737e549da05e0a72c8f65793e59c6ed9179d9c3",
+  "target_paper": "arXiv:2611.41829",
+  "theorem_1_diophantine_convergents_and_pure_Q": {
+    "alpha_bracket_width_lt_1e_25": true,
+    "cert_159_103": {
+      "all_17_parametric_conditions": true,
+      "alpha": "103/159",
+      "b": "10609/8904",
+      "f_r": "1/1092727",
+      "g_alpha": "-1/4019679",
+      "q": "103/56",
+      "r": "159/103"
+    },
+    "cert_17_11": {
+      "all_17_parametric_conditions": true,
+      "alpha": "11/17",
+      "b": "121/102",
+      "f_r": "7/1331",
+      "g_alpha": "-7/4913",
+      "q": "11/6",
+      "r": "17/11"
+    },
+    "gain_103_159_vs_20_31_floor": 20426,
+    "gain_103_159_vs_title_floor": 765,
+    "gain_11_17_vs_20_31_floor": "3.56",
+    "status": "PASS"
+  },
+  "theorem_2_top_n_contracted_price_matching": {
+    "all_eq_prices_invariants_exact": true,
+    "instances_verified_vs_bruteforce": 40,
+    "max_edges_pruned_by_top_n": 24,
+    "status": "PASS"
+  },
+  "theorem_3_runtime_collapse_n4m": {
+    "nm_pairs_checked": 816,
+    "snapshots": {
+      "n10_m100": {
+        "completion_speedup_exact": "10",
+        "matching_speedup_floor": 500
+      },
+      "n10_m1000": {
+        "completion_speedup_exact": "100",
+        "matching_speedup_floor": 9090
+      },
+      "n20_m400": {
+        "completion_speedup_exact": "20",
+        "matching_speedup_floor": 4000
+      }
+    },
+    "status": "PASS"
+  },
+  "title": "Complete 0.6477-EFX Allocations in Strongly Polynomial Time"
+}
