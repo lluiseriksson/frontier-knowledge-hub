@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-01T04:59:00Z",
+  "updated_utc": "2026-12-01T06:08:53Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -2591,6 +2591,37 @@
       "python_verifier": "contributions/2026-12-01_matroid-z-and-right-chow-sharp-rank-thresholds-and-separations/src/verify_matroid_z_f_thresholds.py",
       "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice, [propext]-only rfl certs) + AST-pure zero-float Z (SHA256-16: a0aa2853b63d0061)",
       "source_repo": "arXiv:2611.37780v1 (Faustini-Nepal) + arXiv:2610.17135 (BCEL26)"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-GR24-FROBENIUS-ISOMETRY-AND-PERFECT-SQUARE-AGMON-MIRACLE",
+      "domain": "harmonic-analysis-grassmannian-so3-design-curves-spectral-geometry",
+      "title": "Universal Ring-Level Frobenius Isometry on Gr_{2,4}, All-k Perfect-Square Energy Miracle 4*S_1(k)=(k+1)^2*S_0(k) Yielding Rational t^3 Lower Bound L(Gamma_{2k})>=2*S_0(k)/(k+1)>(2k)^3/8, & Exact SO(3) Agmon Closed Forms (arXiv:2611.34992v1)",
+      "statement": "(1) Over Z, the double-cover projector P:(S^2 x S^2)/{+-1}->Gr_{2,4} satisfies P(-u,-v)=P(u,v) and ||d(2P)(u,v;du,dv)||_F^2 = 4*R^2*(||du||^2+||dv||^2) identically whenever ||u||^2=||v||^2=R^2 and u.du=v.dv=0 (exact ratio 1). (2) For EVERY k in N, dim Pol_k(Gr_{2,4}) = C((k+1)^2+1, 2), S_0(k) = k(k+2)(k^2+2k+3)/2, and 4*S_1(k) = (k+1)^2*S_0(k); by periodic Agmon and (l,m)<->(m,l) symmetry, every 2k-design curve on Gr_{2,4} satisfies L(Gamma_{2k}) >= 2*S_0(k)/(k+1) = (k+1)^3 + (k+1) - 2/(k+1) > (2k)^3/8 (k=1: 9; k=2: 88/3, boosted by rational resolvent tau=2/15 to >30.7, +4.77%). (3) On SO(3), S_0(k) = k(4k^2+12k+11)/3 and S_1(k) = k(k+1)(k+2)(2k+1)(2k+3)/15 for ALL k in N, proving L(Gamma_{2k}) > 2k^2 and L(Gamma_2)^2 >= 243/2 (L >= 11.023, strictly beating the asymptotic King-Mixon lift ~8.450 by >30%).",
+      "lean_file": "contributions/2026-12-01_grassmannian-so3-design-curves-sharp-bounds-and-halving/lean/DesignCurvesGr24SO3.lean",
+      "lean_decls": [
+        "DesignCurvesGr24SO3.gr24_frobenius_isometry_universal",
+        "DesignCurvesGr24SO3.gr24_harmonic_dim_and_perfect_square_miracle_all_k",
+        "DesignCurvesGr24SO3.so3_harmonic_sums_and_agmon_beats_km_t2",
+        "DesignCurvesGr24SO3.gr24_resolvent_k2_boost_cert"
+      ],
+      "python_verifier": "contributions/2026-12-01_grassmannian-so3-design-curves-sharp-bounds-and-halving/src/verify_design_curves_gr24_so3.py",
+      "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice, 1 [propext]-only resolvent cert) + AST-pure zero-float Z/Q (SHA256-16: d6ca60939c16f956)",
+      "source_repo": "arXiv:2611.34992v1 (Ehler-Karner-Lopez-Gomez)"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-GR24-SO3-ANTIPODAL-HALVING-AND-EULERIAN-GEODESIC-DESIGNS",
+      "domain": "harmonic-analysis-grassmannian-so3-design-curves-spectral-geometry",
+      "title": "Universal 2x-4x Antipodal-Quotient Halving Across Gr_{2,4}/SO(3)/Gr_{1,d}, Connected 18-Great-Circle Eulerian 3-Design Gamma_3^oct (36*pi), & Exact Q(sqrt(6)) S_4 24-Geodesic System (arXiv:2611.34992v1)",
+      "statement": "(1) Even-parity sector dichotomy (2|(l+m), l+m>0 => both positive OR one zero and the other positive even) + sign-matched <=pi/2 connectivity (for every d in Z, exists s in {+-1} with 0<=s*d and s^2=1) eliminate the antipodal-doubling penalty in Thm thm:optimal-curves-G24 (2x-4x compression; Section 4 2-design cut 8->6 copies, 78.29->58.72), while half-curve projection halves Thm thm:optimal-curves-SO3 (2l->l) and Prop thm:optimal-curves-G1 (sqrt(2)*l->sqrt(2)*l/2). (2) Exact pure-geodesic designs on Gr_{2,4}: single great-circle 1-design (2*pi); connected 18-great-circle 4-regular Eulerian 3-design Gamma_3^oct (36*pi, 9 vertices, exact zero residual on all 136 Pol_3 functions, halving 72*pi); 36 pure-{0,+-1} (1,1)-geodesics (3 Eulerian 6-vertex components, exact zero residual on all 108 Pol_2 monomials); and literally 0-axiom kernel cert of the Q(sqrt(6)) S_4 24-geodesic equation 12x^2+12x-5=0 with positive discriminant B^2-4x^2>0.",
+      "lean_file": "contributions/2026-12-01_grassmannian-so3-design-curves-sharp-bounds-and-halving/lean/DesignCurvesGr24SO3.lean",
+      "lean_decls": [
+        "DesignCurvesGr24SO3.gr24_antipodal_halving_even_parity_and_sign_cycle",
+        "DesignCurvesGr24SO3.gr24_octahedral_18_circle_3design_cert",
+        "DesignCurvesGr24SO3.gr24_s4_qsqrt6_exact_cert"
+      ],
+      "python_verifier": "contributions/2026-12-01_grassmannian-so3-design-curves-sharp-bounds-and-halving/src/verify_design_curves_gr24_so3.py",
+      "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice, 1 literally 0-axiom + 1 [propext]-only cert) + AST-pure zero-float Z/Q (SHA256-16: d6ca60939c16f956)",
+      "source_repo": "arXiv:2611.34992v1 (Ehler-Karner-Lopez-Gomez)"
     }
   ]
 }

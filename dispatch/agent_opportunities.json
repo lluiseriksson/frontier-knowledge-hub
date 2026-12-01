@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-01T04:59:00Z",
+  "updated_utc": "2026-12-01T06:08:53Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -28,7 +28,8 @@
     "radar/2026-11-30_sweep18_longo_araki_entropy_axiom_independence.md",
     "radar/2026-11-30_sweep24_peelable_f5_caps_isosceles_and_pr869.md",
     "radar/2026-12-01_sweep48_spectral_rank_lambda2_dichotomy_and_turan_bridges.md",
-    "radar/2026-12-01_sweep49_welsh_chromatic_golden_threshold_wheels_cliquesums_bipartite.md"
+    "radar/2026-12-01_sweep49_welsh_chromatic_golden_threshold_wheels_cliquesums_bipartite.md",
+    "radar/2026-12-01_sweep53_grassmannian_so3_design_curves_sharp_bounds.md"
   ],
   "repo_index": "index/lluis_repos_map.json",
   "repo_index_count": 244,
@@ -1015,6 +1016,24 @@
         "Settle the unique remaining open rank for Z-polynomial log-concavity (rank 5): prove W_4^2 >= W_3 + a(2,4) - a(2,3) for all rank-5 matroids (locking r_min(Z) = 6 exact) or construct a rank-5 counterexample",
         "Determine whether the 8th Boolean truth-table state (LC_Z=False, LC_H=False, LC_F=True) is realizable by a loopless matroid",
         "Extend exact rank-threshold & pairwise incomparability analysis to the left augmented dual Chow polynomial G*_M(x) (Faustini-Nepal Thm 1.2(2))"
+      ]
+    },
+    {
+      "id": "OPP-2026-12-01-69",
+      "recommended_node": "MSI",
+      "priority": "HIGHEST",
+      "readiness": "PRE_ARCHIVE_COMPLETE_READY_FOR_PAPER_PACKAGING",
+      "title": "Explicit Rational t^3/t^2 Agmon Lower Bounds (Perfect-Square Miracle 4*S_1=(k+1)^2*S_0), Universal 2x-4x Antipodal-Quotient Halving, & Pure-Geodesic Eulerian 3-Design on Gr_{2,4} and SO(3) (arXiv:2611.34992v1)",
+      "source": "arXiv:2611.34992v1 (M. Ehler, C. Karner, & P. R. Lopez-Gomez, Nov 2026 — Asymptotically optimal t-design curves on Gr_{2,4} and SO(3)) (Contribution #61, Radar Sweep #53)",
+      "contribution_path": "contributions/2026-12-01_grassmannian-so3-design-curves-sharp-bounds-and-halving/NOTE.md",
+      "lean_path": "contributions/2026-12-01_grassmannian-so3-design-curves-sharp-bounds-and-halving/lean/DesignCurvesGr24SO3.lean",
+      "verifier_path": "contributions/2026-12-01_grassmannian-so3-design-curves-sharp-bounds-and-halving/src/verify_design_curves_gr24_so3.py",
+      "sha256_digest": "d6ca60939c16f956",
+      "summary": "Four exact verified sharpenings of Ehler-Karner-Lopez-Gomez (arXiv:2611.34992v1): (1) Universal ring-level Frobenius isometry ||d(2P)(u,v;du,dv)||_F^2 = 4*R^2*(||du||^2+||dv||^2) over Z; (2) First explicit closed-form rational t^3 lower bound on Gr_{2,4} via the all-k Perfect-Square Energy Miracle 4*S_1(k)=(k+1)^2*S_0(k), yielding L(Gamma_{2k}) >= 2*S_0(k)/(k+1) = (k+1)^3 + (k+1) - 2/(k+1) > (2k)^3/8 (k=1: 9; k=2: 88/3, boosted via rational resolvent tau=2/15 to >30.7, +4.77%), plus exact all-k SO(3) harmonic sums yielding L(Gamma_{2k}) > 2k^2 and L(Gamma_2)^2 >= 243/2 (>=11.023, beating the asymptotic King-Mixon lift ~8.450 by >30%); (3) Universal 2x-4x antipodal-quotient halving across Gr_{2,4}, SO(3), and Gr_{1,d} eliminating the antipodal-doubling penalty (Section 4 2-design cut 8->6 copies, 78.29->58.72); (4) Exact pure-geodesic designs: single great-circle 1-design (2*pi), connected 18-great-circle 4-regular Eulerian 3-design Gamma_3^oct (36*pi, halving 72*pi, all 136 Pol_3 functions exact), 36 pure-{0,+-1} (1,1)-geodesics (0 residual on 108 Pol_2 monomials), & literally 0-axiom Lean cert of the Q(sqrt(6)) S_4 24-geodesic equation 12x^2+12x-5=0 with B^2-4x^2>0. Lean 4.36.0 7/7 (6.74s, 0 sorry, 0 warnings, 0 Classical.choice) + AST 0/0/0 Python verifier ALL PASS (SHA256-16: d6ca60939c16f956).",
+      "next_open_tracks": [
+        "Close the remaining ~1.9x constant gap at t=2 on Gr_{2,4} (>30.7 lower bound vs 58.72 upper bound) via optimal spectral LP / Christoffel-Darboux non-uniform kernels",
+        "Construct a single-component connected pure-(1,1)-geodesic Eulerian 2-design on Gr_{2,4} beating 58.72 (e.g., via Q(sqrt(6)) S_4 24-geodesic incidence optimization)",
+        "Extend the exact Agmon perfect-square energy check to higher Grassmannians Gr_{2,n} and flag manifolds"
       ]
     }
   ]
