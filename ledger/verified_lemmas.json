@@ -7734,6 +7734,27 @@
         ],
         "classical_choice": false
       }
+    },
+    {
+      "id": "LEM-2026-12-01-167",
+      "contribution": 167,
+      "source": "arXiv:2611.41843",
+      "title": "Exact Minimal Penalty Thresholds for Second Opinion & Rebuttal, Repaired Memoryless Dichotomy, and Zero-Sum Bregman Scaling Guard",
+      "verifier": "contributions/2026-12-01_joint_scoring_attention_sharp/src/verify_joint_scoring_attention_sharp.py",
+      "lean_file": "contributions/2026-12-01_joint_scoring_attention_sharp/lean/JointScoringAttentionSharp.lean",
+      "theorems": [
+        "JointScoringAttentionSharp.second_opinion_sharp_sufficiency",
+        "JointScoringAttentionSharp.second_opinion_open_vs_closed_boundary",
+        "JointScoringAttentionSharp.rebuttal_sharp_sufficiency",
+        "JointScoringAttentionSharp.memoryless_so_repaired_dichotomy",
+        "JointScoringAttentionSharp.memoryless_so_double_change_identity",
+        "JointScoringAttentionSharp.brier_bregman_strict_positivity",
+        "JointScoringAttentionSharp.cognitive_cost_welfare_hierarchy",
+        "JointScoringAttentionSharp.joint_scoring_numeric_certificates"
+      ],
+      "lean_axioms": "0 Classical.choice (1/8 strictly 0-axiom, 7/8 [propext, Quot.sound])",
+      "cert_sha256": "74d0b26d80cc0a97d39674d0e1be6a976a49d20ce9de48dc2aaf981149846878",
+      "status": "VERIFIED"
     }
   ],
   "updated_at": "2026-12-01T21:12:41Z"

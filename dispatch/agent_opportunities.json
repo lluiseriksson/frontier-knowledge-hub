@@ -2694,6 +2694,27 @@
       "target_paper": "arXiv:2611.41741",
       "contribution": "contributions/2026-12-01_yin-zhang-conformal-counting-and-threshold-upgrade/NOTE.md",
       "summary": "Strictly orthogonal follow-up to OPP-185: collapses Lemma 5 to the exact harmonic-measure exponent O(exp(pi(1-r)/(2*delta))) and log(delta/r) in 1/r, certifies alpha=1/8 (12.5x; exact supremum 0.14477 = 14.48x), upgrades Theorem 2 for small lambda with Mobius-Chebyshev factor 1.662 vs exact harmonic barrier pi/2, and sharpens Prop 4 to sqrt((B^2 - ||G||_2^2)/M)."
+    },
+    {
+      "id": "OPP-2026-12-01-192",
+      "date": "2026-12-01",
+      "sweep": 168,
+      "contribution": 167,
+      "source": "arXiv:2611.41843",
+      "title": "Proof Counterexamples, Exact Repairs, and 2x-4x Tighter Minimal Penalty Constants for Joint Scoring Attention Mechanisms (Hudson, Sosis, Petrov)",
+      "domain": "cs.GT / cs.AI / mechanism-design / scoring-rules",
+      "status": "completed_verified",
+      "artifacts": [
+        "contributions/2026-12-01_joint_scoring_attention_sharp/NOTE.md",
+        "contributions/2026-12-01_joint_scoring_attention_sharp/src/verify_joint_scoring_attention_sharp.py",
+        "contributions/2026-12-01_joint_scoring_attention_sharp/lean/JointScoringAttentionSharp.lean",
+        "contributions/2026-12-01_joint_scoring_attention_sharp/certificates/joint_scoring_attention_sharp_cert.json",
+        "radar/2026-12-01_sweep168_joint_scoring_attention_sharp.md"
+      ],
+      "sha256": "74d0b26d80cc0a97d39674d0e1be6a976a49d20ce9de48dc2aaf981149846878",
+      "lean_theorems": 8,
+      "lean_classical_choice": 0,
+      "summary": "Refuted Lines 480 & 488 of Theorem 3.4 via explicit 5-partition counterexample (u2 jump 3/5 > refine 1/20, u1 Pi_A 12/5 > Pi^* 3/10) and proved repaired S(Pi_i)>=S(Pi^*) dichotomy; characterized exact minimal penalty thresholds cutting Second Opinion C=4->2 (2x) and Rebuttal swing 12->3 (4.0x) on (0,1); exhibited and repaired 8/0 division-by-zero tie bug in Theorem 3.7 alpha(P^i,P^j) with sharp M=4."
     }
   ],
   "updated_at": "2026-12-01T21:12:41Z"
