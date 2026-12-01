@@ -3020,7 +3020,118 @@
       "python_verifier": "contributions/2026-12-01_shift-invariant-pcp-conjecture-and-landscapes/src/verify_shift_invariant_pcp.py",
       "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice, [propext, Quot.sound]) + pure-stdlib exact-Z/Q (SHA256-16: f641ef1f494a5d8d)",
       "source_repo": "arXiv:2611.41513v1 (Bjorn Kriepke, Open Problem 3 p. 102)"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-OPENAI-SUNFLOWERS-PLANAR-STRIP-R83",
+      "title": "Optimal 2D-Strip Planar Sunflower Bound O(r^(8/3) log r) & Matching Geometric Lower Bound",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "extremal-combinatorics-metric-geometry",
+      "statement": "Replacing Sec. 3.2 target subsegment T={a_i,a_j} with full unit anchor T=A={0}x[0,1] upgrades satellite-pair semiperimeter gap to quadratic d_ij - 2*s_max^2 on [0,s_max]x[1/4,3/4]; packing r-2 satellites in a Theta(r^(1/3))xTheta(r^(2/3)) grid yields s_max=Theta(r^(-1/3)), rho=Theta(r^(-2/3)) (r^(4/3)x surplus boost), and slashes OpenAI's Part I planar sunflower bound from O(r^5) to sharp O(r^(8/3) log r) (certified >=32x at r=50, >=162x at r=100, >6.3x surplus at r=3), with a matching two-segment disk-packing lower bound proving rho=O(r^(-2/3)) and s_max=O(r^(-1/3)) are asymptotically sharp.",
+      "verification": {
+        "python": "contributions/2026-12-01_openai-sunflowers-optimal-planar-strip-and-majority-engines/src/verify_openai_sunflowers.py",
+        "python_sha256_16": "a0fbe4f7bbc20dab",
+        "lean": "contributions/2026-12-01_openai-sunflowers-optimal-planar-strip-and-majority-engines/lean/OpenAISunflowersSharp.lean",
+        "lean_theorems": [
+          "full_anchor_quadratic_trapezoid_and_planar_r83_strip",
+          "planar_two_segment_disk_packing_lower_bound"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-OPENAI-SUNFLOWERS-MATCHING-2X-BEHREND",
+      "title": "2x Young-Split Sharpening of Sec. 5 Matching Equality Filter & Behrend-Sphere Sharp Modulus",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "additive-combinatorics-tensor-spectrum",
+      "statement": "Optimizing Young splitting halves OpenAI's leading constant in log_2 f_b (Theorem 3.1 / Sec. 5) from C_0^2*ell/(2*g) down to C_0^2*ell/(4*g), paired with exhaustive F_2^b matching cancellation (1,360 pairs + Lean F_2^4) and all-(a,c) Behrend-sphere rigidity + sharp modulus L=(a+c-1)(q-1)+1 (Lemma 4.1).",
+      "verification": {
+        "python": "contributions/2026-12-01_openai-sunflowers-optimal-planar-strip-and-majority-engines/src/verify_openai_sunflowers.py",
+        "python_sha256_16": "a0fbe4f7bbc20dab",
+        "lean": "contributions/2026-12-01_openai-sunflowers-optimal-planar-strip-and-majority-engines/lean/OpenAISunflowersSharp.lean",
+        "lean_theorems": [
+          "young_split_2x_matching_filter_and_behrend_rigidity"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-OPENAI-SUNFLOWERS-PART2-MAJORITY-200X",
+      "title": "200x Threshold Compression & First Lean 4 Certification of Unformalized Part II Majority-Differentiation Engine",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "algebraic-combinatorics-formal-verification",
+      "statement": "Slashes Part II Lemma 8.2's prime-power degree threshold from m >= 100*(n+1)^2 down to sharp m >= 2*a_0^2 ~ n^2/2 (up to 200x smaller, saving >7.6 bits) and delivers the first machine-checked Lean 4 certification of Part II Section 8's Lemma 8.1 local-weight degeneration and char-p Frobenius binomial vanishing (p | C(p^k, j)) powering Eq. (8.3) submodularity.",
+      "verification": {
+        "python": "contributions/2026-12-01_openai-sunflowers-optimal-planar-strip-and-majority-engines/src/verify_openai_sunflowers.py",
+        "python_sha256_16": "a0fbe4f7bbc20dab",
+        "lean": "contributions/2026-12-01_openai-sunflowers-optimal-planar-strip-and-majority-engines/lean/OpenAISunflowersSharp.lean",
+        "lean_theorems": [
+          "part2_majority_differentiation_200x_threshold_and_lemma81",
+          "char_p_frobenius_binomial_vanishing_eq83"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-FAIR-DRAFTS-CONJECTURE-4-4-ALL-N",
+      "title": "Complete All-n >= 3 Resolution of Open Problem 2 (Conjecture 4.4 / conj:2n) for Universal Borda-EFX Drafts on K_n",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "combinatorial-fair-division",
+      "statement": "For every n >= 3, right-to-left strong induction from ABBG Cor. 6.2(a)+(b) proves that every universal Borda-EFX picking order on K_n of length m = 2n satisfies d_k = 2n + 1 - k and u_k <= k + 1 for all k in [n] (exact count n!*2^(n-1)), and at m = 2n - 1 has a singleton at turn 1 plus n - 1 pairs satisfying d_k = 2n - k and unique u_k = k + 1 for all k in [n-1] (exact count n!).",
+      "verification": {
+        "python": "contributions/2026-12-01_fair-drafts-efx-conj2n-efhx-threshold-and-4x-compression/src/verify_fair_drafts_efx.py",
+        "python_sha256_16": "dd65927f7cc38065",
+        "lean": "contributions/2026-12-01_fair-drafts-efx-conj2n-efhx-threshold-and-4x-compression/lean/FairDraftsEFXResolution.lean",
+        "lean_theorems": [
+          "conjecture_4_4_all_n_length_2n_and_2n_minus_1"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-FAIR-DRAFTS-EFHX-EXACT-THETA-SQRT",
+      "title": "Exact Order Resolution of Open Problem 4: Universal EFhX Threshold h_min(G, m) = Theta(sqrt(m/n))",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "combinatorial-fair-division",
+      "statement": "For every graph G of order n >= 3 whose connected components all have order >= 3 and every draft length m >= 2n, the k-fold snake (1..n n..1)^k (m = 2kn) has identical floors k(2kn+1), exact per-block lift 2n - 4, and exact last-2q-turn sum 2q^2*n + q, certifying universal EFhX for h = ceil(sqrt(2m/n)), while generalized EFhX window/cut-charge proves w < (2h+1)*n + (2h+1)^2*t*alpha(G) = O(h^2*n), locking h_min(G, m) = Theta(sqrt(m/n)).",
+      "verification": {
+        "python": "contributions/2026-12-01_fair-drafts-efx-conj2n-efhx-threshold-and-4x-compression/src/verify_fair_drafts_efx.py",
+        "python_sha256_16": "dd65927f7cc38065",
+        "lean": "contributions/2026-12-01_fair-drafts-efx-conj2n-efhx-threshold-and-4x-compression/lean/FairDraftsEFXResolution.lean",
+        "lean_theorems": [
+          "efhx_k_fold_snake_exact_per_block_and_threshold"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-FAIR-DRAFTS-CIRCLE-LAW-UJ-4X-COMPRESSION",
+      "title": "Count-Gap Circle Law, Exact U_j-Cancellation (t=9->2), & Nearly 4x Compression of Theorem 5.4 (170n-153 -> 48n-32 / 45n-30)",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "combinatorial-fair-division",
+      "statement": "The exact Count-Gap Circle Law 2(m-y)^2 - 2y <= m^2 + w^2 + 3w - m + 2 proves 16w > 3m for all m >= 40 (and 5w > m for all m >= 101) with zero square roots; combined with exact U_j-cancellation (Subcase 2A/2B) and a 2-interval concave quadratic proof of Subcase 2C (N_i <= 3, zero exceptions for m = 1..250), this compresses ABBG Theorem 5.4 from 17n + 153*alpha(G) <= 170n - 153 down to 16n + 32*alpha(G) <= 48n - 32 (and 15n + 30*alpha(G) <= 45n - 30), slashing the proved P_3 ceiling from 356 to 104 (111 zero-exception).",
+      "verification": {
+        "python": "contributions/2026-12-01_fair-drafts-efx-conj2n-efhx-threshold-and-4x-compression/src/verify_fair_drafts_efx.py",
+        "python_sha256_16": "dd65927f7cc38065",
+        "lean": "contributions/2026-12-01_fair-drafts-efx-conj2n-efhx-threshold-and-4x-compression/lean/FairDraftsEFXResolution.lean",
+        "lean_theorems": [
+          "count_gap_circle_law_and_16w_gt_3m",
+          "uj_cancellation_t_eq_2_and_4x_linear_compression"
+        ],
+        "classical_choice": false
+      }
     }
   ],
-  "updated_at": "2026-12-01"
+  "updated_at": "2026-12-01T10:32:00Z"
 }
