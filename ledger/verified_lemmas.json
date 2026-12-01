@@ -6942,6 +6942,47 @@
       ],
       "axioms": "0-axiom + 0 Classical.choice",
       "cert_sha256": "0445cf7618513ed38793d43853d11a1a0852111909041fd78fe6db625d697bbb"
+    },
+    {
+      "id": "LEM-2026-12-01-S145-01",
+      "contribution": 152,
+      "source": "arXiv:2611.40912",
+      "name": "Exact 3rd- and 4th-Order ExaLogLog Divergence Law (C_ELL^* = 1.4465510...)",
+      "statement": "Upgrades Theorem 3's +O(1) to exact constant C_ELL^* = (2 + ln(12*zeta(3)/pi^2))/I_0 in [1.4465510, 1.4465510] plus explicit +O(ln ln Lambda / ln Lambda) fourth-order drift.",
+      "lean_theorems": [
+        "CapPCSASharp.ell_third_order_drift_below_paper_cert"
+      ],
+      "axioms": "0-axiom (kernel rfl)",
+      "cert_sha256": "93193b340bc48a8bcdfd0885ddc514f732241f1b46e079825082edcbac81789b"
+    },
+    {
+      "id": "LEM-2026-12-01-S145-02",
+      "contribution": 152,
+      "source": "arXiv:2611.40912",
+      "name": "Universal k-Threshold Singleton-Exchangeability & Exponential Omega(2^B) Non-Linearizable k=2 Top-Collapse Bound",
+      "statement": "Proves m*(c_m - c_{m-1}) <= k*c_m => int lambda*(P_top')^2/P_top <= k and int lambda*(P_i')^2/P_i = zeta(2, 1/p_i) <= p_i*I_0, giving int J_{N,2}(x)dx <= 3 + I_0 < 4.645 for all N and all unequal weights (exponential Omega(2^B) sharpening over Prop 2).",
+      "lean_theorems": [
+        "CapPCSASharp.singleton_exchangeability_k2_algebraic",
+        "CapPCSASharp.telescoping_hurwitz_step",
+        "CapPCSASharp.prop2_exponential_separation_N_ge_3"
+      ],
+      "axioms": "0 Classical.choice",
+      "cert_sha256": "93193b340bc48a8bcdfd0885ddc514f732241f1b46e079825082edcbac81789b"
+    },
+    {
+      "id": "LEM-2026-12-01-S145-03",
+      "contribution": 152,
+      "source": "arXiv:2611.40912",
+      "name": "Zero-Float Lemma 2 Constant Certification & 0-Axiom Remark 1 / 3-Cell Non-Linearizable Kernel Audits",
+      "statement": "Certifies H_upper, C_fixed^merge, C_fixed^rate in pure-stdlib exact Q, plus 0-axiom Lean 4 certs of 0/243 homomorphic Remark 1 FAIL tables and the 3-cell k=2 closure 2-cycle.",
+      "lean_theorems": [
+        "CapPCSASharp.step4_sinh_taylor_lower_bound",
+        "CapPCSASharp.finite_universe_minimal_gen_card",
+        "CapPCSASharp.remark1_nonhomomorphic_fail_kernel_cert",
+        "CapPCSASharp.nonlin_3cell_k2_closure_and_cycle_kernel_cert"
+      ],
+      "axioms": "0-axiom (kernel rfl) + 0 Classical.choice",
+      "cert_sha256": "93193b340bc48a8bcdfd0885ddc514f732241f1b46e079825082edcbac81789b"
     }
   ],
   "updated_at": "2026-12-01T18:35:00Z"
