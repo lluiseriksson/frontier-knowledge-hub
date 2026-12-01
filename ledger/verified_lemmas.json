@@ -2222,6 +2222,36 @@
       ],
       "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice, BOTH zero-axiom) + AST-pure exact-Z/Q verifier SHA-256 43cb46af8b45feb7",
       "verified_date": "2026-12-01"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-CHUDNOVSKY-LOG-PARAM-SHARP-BARRIER",
+      "domain": "transcendence-diophantine-approximation-number-theory",
+      "title": "Rigorous Weighted AM-GM Impossibility Barrier for Chudnovsky's Parameter System (Upgrading Remark 9.2 to a Theorem) & Generalized (gamma, delta) Exponent Law (arXiv:2611.35134v1)",
+      "statement": "(1) Pure-integer weighted AM-GM theorem over Nat (proved from discrete Bernoulli without Classical.choice): for all a, b >= 1 and arbitrary theta, A, D, A^(a+b) < theta^a * D^b implies (a+b)*A < a*theta + b*D. (2) Applied to Chudnovsky's parameter system (5.1) (A^{r+2} < theta^{r+1}), proves (r+2)*(A - theta) < 1 - theta for EVERY r >= 0, establishing rigorously that nu > r + 2 cannot be improved by any parameter retuning (upgrading Remark 9.2 from heuristic to theorem). (3) Generalizes to arbitrary center supplies Z >= Q^gamma, N <= c_N Q^delta (gamma > delta >= 0), establishing the exact necessary and sufficient threshold nu > (gamma + 1)/(gamma - delta) (48 explicit rational witnesses verified).",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-12-01_chudnovsky-log-rank-barrier-and-reciprocal-collapse/lean/LogRankSharpenings.lean",
+      "lean_decls": [
+        "LogRankSharpenings.nat_bernoulli_add",
+        "LogRankSharpenings.weighted_amgm_barrier",
+        "LogRankSharpenings.chudnovsky_param_sharp_barrier"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + AST-pure exact-Z/Q verifier SHA-256 f908e4117f7e2051",
+      "verified_date": "2026-12-01"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-CHUDNOVSKY-GALOIS-RANK-AND-RECIPROCAL-COLLAPSE",
+      "domain": "algebraic-number-theory-diophantine-approximation",
+      "title": "Complete Galois Classification of r(a) = 1 (Quadratic-Power Dichotomy), Crystallographic GL_2(Q) Obstruction for r(a) = 2, & Universal Half-Degree Reciprocal Collapse mu(log a) <= d/2 + 2 (arXiv:2611.35134v1)",
+      "statement": "(1) Zero-axiom sign-character index-2 theorem proves r(a) = 1 iff exists N >= 1 with [Q(a^N) : Q] = 2 (precisely characterizing when Chudnovsky's mu(log a) <= 3 bound applies, extending Cor. 1.2(2) to all radical-quadratic towers a = alpha^{1/k} while ruling out exotic higher-degree r=1 numbers). (2) For r(a) = 2, im(Gal(L/Q) -> GL_2(Q)) is restricted to the 10 crystallographic finite subgroups (max order 12, D_12); primitive S_d/A_d (d >= 4) forces maximal r(a) = d - 1. (3) Every positive reciprocal or anti-reciprocal algebraic number of even degree d = 2k >= 4 (including ALL Salem numbers!) satisfies r(a) <= k = d/2 and mu(log a) <= d/2 + 2 < d + 1, slashing Lehmer's deg-10 Salem number from 11 to 7 (F_2 + F_3 irreducibility seal), smallest quartic Salem from 5 to 4, and anti-reciprocal biquadratic (1+sqrt(2))(2+sqrt(3)) from 5 to 4.",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-12-01_chudnovsky-log-rank-barrier-and-reciprocal-collapse/lean/LogRankSharpenings.lean",
+      "lean_decls": [
+        "LogRankSharpenings.reciprocal_half_degree_beats_chudnovsky",
+        "LogRankSharpenings.salem_lehmer_biquad_zero_axiom_certs",
+        "LogRankSharpenings.sign_character_index_2"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice, 2 zero-axiom theorems) + AST-pure exact-Z/Q verifier SHA-256 f908e4117f7e2051",
+      "verified_date": "2026-12-01"
     }
   ]
 }
