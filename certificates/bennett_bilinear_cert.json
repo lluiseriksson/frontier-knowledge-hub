@@ -1,0 +1,135 @@
+{
+  "target_paper": "arXiv:2611.41426 (Nunez-Alarcon, Pellegrino, Raposo Jr., Serrano-Rodriguez)",
+  "theorem_1_third_5x4_phase": {
+    "status": "PASS",
+    "E1_spectrum": "8, 8, (9+sqrt(17))/2, (9-sqrt(17))/2, 0",
+    "E1_spectral_gap_gt_11_over_8": "272 < 289",
+    "D1_witness": {
+      "x": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "Ax": [
+        4,
+        0,
+        0,
+        0,
+        4
+      ]
+    },
+    "D2_witness": {
+      "x": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "Ax": [
+        2,
+        0,
+        2,
+        2,
+        2
+      ]
+    },
+    "slope_gap_integer_cert": "50 > 49 and 12^7 = 35831808 > 26214400 = 16^5 * 5^2",
+    "slope_gap_rational_box": [
+      "115668386796298475602398",
+      "in (0.083, 0.084)"
+    ]
+  },
+  "theorem_2_quadrant_and_regions": {
+    "status": "PASS",
+    "infinite_quadrant_p_q_ge_12": {
+      "t_threshold": "5/6",
+      "p_q_threshold": 12,
+      "margin_vs_E1_gt": "0.0037",
+      "margin_vs_D1_gt": "0.0089"
+    },
+    "sharpened_cor_Eregion": {
+      "old_threshold": "p, q >= 4 (t >= 1/2)",
+      "new_threshold": "p, q >= 7/2 (t >= 3/7)",
+      "margin_gt": "0.0042"
+    },
+    "prop_regions_row4_compression": {
+      "old_p_min": 400,
+      "new_p_min": 13,
+      "compression_factor": "400/13 = 30.77x",
+      "endpoints_certified": {
+        "3/5": "ALL_5_COMPETITORS_STRICTLY_BELOW",
+        "2/3": "ALL_5_COMPETITORS_STRICTLY_BELOW"
+      }
+    }
+  },
+  "theorem_3_r0_rational_brackets": {
+    "status": "PASS",
+    "certified_points": [
+      {
+        "r": "8/5",
+        "relation": "L(r) < R(r)"
+      },
+      {
+        "r": "50/31",
+        "relation": "L(r) < R(r)"
+      },
+      {
+        "r": "321/199",
+        "relation": "L(r) < R(r)"
+      },
+      {
+        "r": "292/181",
+        "relation": "L(r) > R(r)"
+      },
+      {
+        "r": "21/13",
+        "relation": "L(r) > R(r)"
+      },
+      {
+        "r": "13/8",
+        "relation": "L(r) > R(r)"
+      }
+    ],
+    "tight_r0_bracket": "(321/199, 292/181)",
+    "tight_p0_bracket": "(292/111, 321/122)"
+  },
+  "theorem_4_complex_collapse_and_audit": {
+    "status": "PASS",
+    "complex_vs_real_gap": "C_C(p,q)=1 vs C_R(p,q)>=3*sqrt(3)/5 (27>25)",
+    "D2_SOS_exact": true,
+    "E1_SOS_exact": true,
+    "Q9x9_identity_and_512_signs": {
+      "max_L1": 27,
+      "max_L2sq": 105
+    },
+    "small_matrix_profiles": {
+      "E1": {
+        "max_L1": 11,
+        "max_L2sq": 37
+      },
+      "E2": {
+        "max_L1": 13,
+        "max_L2sq": 37
+      },
+      "D1": {
+        "max_L1": 10,
+        "max_L2sq": 32
+      },
+      "D2": {
+        "max_L1": 10,
+        "max_L2sq": 28
+      },
+      "D3": {
+        "max_L1": 12,
+        "max_L2sq": 32
+      },
+      "B": {
+        "max_L1": 9,
+        "max_L2sq": 21
+      }
+    },
+    "sec10_log_table_entries_verified": 12
+  },
+  "sha256_certificate": "86461b5102f8d2b9c4600330c72183b37d0e3b6f5326439408527dbaf0ae07b8"
+}

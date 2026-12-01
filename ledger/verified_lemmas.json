@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-01T12:08:16Z",
+  "updated_utc": "2026-12-01T12:09:51Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -167,7 +167,7 @@
         "CERT-1-SHARP-MARGIN-AND-BIGR",
         "CERT-3-PARITY-GAMES-AND-SIGN-ORACLE-EXACT-Q"
       ],
-      "trust_base": "Zero-dependency Lean 4.36.0 (13/13 theorems, 0 sorry, 0 warnings, 0 Classical.choice \u2014 [propext, Quot.sound] only) + exact zero-float Q verifier",
+      "trust_base": "Zero-dependency Lean 4.36.0 (13/13 theorems, 0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact zero-float Q verifier",
       "confidence": "formal"
     },
     {
@@ -185,7 +185,7 @@
       "certificates": [
         "CERT-2-DUAL-EXTREMAL-IMPOSSIBILITY"
       ],
-      "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 warnings, 0 Classical.choice \u2014 [propext, Quot.sound] only) + exact Q Bellman witnesses",
+      "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact Q Bellman witnesses",
       "confidence": "formal"
     },
     {
@@ -203,7 +203,7 @@
       "certificates": [
         "CERT-3-COMPLETE-POSITIVE-SLOPE-ETF-CLASSIFICATION"
       ],
-      "trust_base": "Zero-dependency Lean 4.36.0 (14/14 theorems, 0 sorry, 0 warnings, 0 Classical.choice \u2014 [propext, Quot.sound] only) + exact zero-float verifier",
+      "trust_base": "Zero-dependency Lean 4.36.0 (14/14 theorems, 0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact zero-float verifier",
       "confidence": "formal"
     },
     {
@@ -448,7 +448,7 @@
       "id": "LEM-ERIKSSON-2026-ERH-CM-LIFT-INERTIA-BARRIER",
       "title": "Exact CM-Lift Characterization (Automatic Odd-Order Conjugation-Invariant ERH), Closure of C_CM, & Quantitative Signature-Inertia Obstruction min_c q(H_c) = r_1^- + r_2 - m_sigma",
       "domain": "Algebraic Number Theory / CM Fields / Quadratic Forms",
-      "statement": "(1) For any CM field K (k = K^+, complex conjugation c) and finite-order ray-class character psi of K with cyclic class field L/K, L is CM <=> (psi o c = psi and all archimedean c_v in Gal(L/k) agree) <=> psi = xi o N_{K/k} for a uniform-sign character xi of k <=> Gal(L/k) ~= Gal(L/K) x <c_L>. When psi o c = psi and ord(psi) is ODD, C_m x C_2 has a unique involution so L is ALWAYS CM and ERH holds for L_K(s, psi) (strictly generalizing AxiomMath's cm_normTwist). Sharpness is witnessed by even-order m=2 D_8 field Q(sqrt(5), i, sqrt((1+sqrt(5))/2)) and anti-invariant D_{2m} (m>=3); (2) C_CM is closed under subfields, composita, and Galois closures, giving Off-Line Artin Holomorphy & ERH for every Dedekind zeta quotient zeta_K/zeta_F in C_CM; (3) Quantifying AxiomMath/erh-preprint \u00a75.4: for any number field K of signature (r_1, r_2) and involution sigma in Aut(K), the non-degenerate K-compatible sigma-Hermitian trace form H_c(x,y) = Tr_{K/Q}(c x sigma(y)) satisfies min_{c in (K^sigma)^*} q(H_c) = r_1^- + (r_2 - m_sigma), which vanishes iff K in C_CM and sigma = c_K.",
+      "statement": "(1) For any CM field K (k = K^+, complex conjugation c) and finite-order ray-class character psi of K with cyclic class field L/K, L is CM <=> (psi o c = psi and all archimedean c_v in Gal(L/k) agree) <=> psi = xi o N_{K/k} for a uniform-sign character xi of k <=> Gal(L/k) ~= Gal(L/K) x <c_L>. When psi o c = psi and ord(psi) is ODD, C_m x C_2 has a unique involution so L is ALWAYS CM and ERH holds for L_K(s, psi) (strictly generalizing AxiomMath's cm_normTwist). Sharpness is witnessed by even-order m=2 D_8 field Q(sqrt(5), i, sqrt((1+sqrt(5))/2)) and anti-invariant D_{2m} (m>=3); (2) C_CM is closed under subfields, composita, and Galois closures, giving Off-Line Artin Holomorphy & ERH for every Dedekind zeta quotient zeta_K/zeta_F in C_CM; (3) Quantifying AxiomMath/erh-preprint §5.4: for any number field K of signature (r_1, r_2) and involution sigma in Aut(K), the non-degenerate K-compatible sigma-Hermitian trace form H_c(x,y) = Tr_{K/Q}(c x sigma(y)) satisfies min_{c in (K^sigma)^*} q(H_c) = r_1^- + (r_2 - m_sigma), which vanishes iff K in C_CM and sigma = c_K.",
       "source": "contributions/2026-11-30_erh-artin-cm-closure/NOTE.md",
       "lean_declarations": [
         "ERHArtinCMClosure.odd_order_unique_involution_lift",
@@ -2565,7 +2565,7 @@
       "id": "LEM-ERIKSSON-2026-MATROID-Z-AND-F-SHARP-RANK-THRESHOLDS",
       "domain": "matroid-theory-kazhdan-lusztig-chow-polynomials-log-concavity",
       "title": "Exact Sharp Rank Threshold r_min(F) = 6 for Right Augmented Chow Log-Concavity, Universal Rank<=4 Z-Log-Concavity, & First-Ever Rank-6 Counterexamples to Proudfoot-Xu-Young Conjecture 6.5 (arXiv:2611.37780v1)",
-      "statement": "(1) Universal low-rank strict log-concavity: EVERY rank<=5 loopless matroid has strictly log-concave right augmented Chow polynomial F_M(x) \u2014 proved completely elementarily with ZERO Hodge theory (rank 4 via de Bruijn-Erdos W_1 <= W_2: f_1^2 - f_2 >= W_2^2 + 2*W_2*W_3 + 4*W_3^2 + 4*W_2 + 2*W_3; rank 5 via ONLY trivial incidence bounds a24 <= W_2*(W_4-1), a34 <= W_3*(W_4-1), a23 >= 3*W_3: f_1^2 - f_2 >= W_2^2 + W_3^2 + 4*W_4^2 + 2*W_2*W_3 + W_2*W_4 + 3*W_3*W_4 + 4*W_2 + 3*W_3 + 2*W_4). Matching untruncated rank-6 failure on M_769^pk + U_{2,2} and M_787 + U_{2,2} locks r_min(F) = 6 EXACT. (2) Every rank<=4 loopless matroid has strictly log-concave Z_M(x) (z_1^2 - z_2 >= W_3 + W_2 >= 10, z_2^2 - z_1*z_3 >= 4*W_3 + 4), while at rank 6 (strictly beating Faustini-Nepal's rank-7 counterexample to Proudfoot-Xu-Young Conjecture 6.5!), simple 3-coloop truncations Tr_6(M_241^pk + U_{3,3}) and Tr_6(M_269 + U_{3,3}) \u2014 plus smaller-q sharp-n_min witnesses Tr_6(M_181^pk + U_{3,81}) and Tr_6(M_211 + U_{3,231}) \u2014 violate z_2^2 < z_1*z_3, narrowing r_min(Z) to {5, 6}.",
+      "statement": "(1) Universal low-rank strict log-concavity: EVERY rank<=5 loopless matroid has strictly log-concave right augmented Chow polynomial F_M(x) — proved completely elementarily with ZERO Hodge theory (rank 4 via de Bruijn-Erdos W_1 <= W_2: f_1^2 - f_2 >= W_2^2 + 2*W_2*W_3 + 4*W_3^2 + 4*W_2 + 2*W_3; rank 5 via ONLY trivial incidence bounds a24 <= W_2*(W_4-1), a34 <= W_3*(W_4-1), a23 >= 3*W_3: f_1^2 - f_2 >= W_2^2 + W_3^2 + 4*W_4^2 + 2*W_2*W_3 + W_2*W_4 + 3*W_3*W_4 + 4*W_2 + 3*W_3 + 2*W_4). Matching untruncated rank-6 failure on M_769^pk + U_{2,2} and M_787 + U_{2,2} locks r_min(F) = 6 EXACT. (2) Every rank<=4 loopless matroid has strictly log-concave Z_M(x) (z_1^2 - z_2 >= W_3 + W_2 >= 10, z_2^2 - z_1*z_3 >= 4*W_3 + 4), while at rank 6 (strictly beating Faustini-Nepal's rank-7 counterexample to Proudfoot-Xu-Young Conjecture 6.5!), simple 3-coloop truncations Tr_6(M_241^pk + U_{3,3}) and Tr_6(M_269 + U_{3,3}) — plus smaller-q sharp-n_min witnesses Tr_6(M_181^pk + U_{3,81}) and Tr_6(M_211 + U_{3,231}) — violate z_2^2 < z_1*z_3, narrowing r_min(Z) to {5, 6}.",
       "lean_file": "contributions/2026-12-01_matroid-z-and-right-chow-sharp-rank-thresholds-and-separations/lean/MatroidZFThresholds.lean",
       "lean_decls": [
         "MatroidZFThresholds.rank_le_3_gamma_positive_strict_log_concave",
@@ -3779,7 +3779,66 @@
       "statement": "4D D4 heat-kernel K_t(U_tri) has unconditional 24-mirror & chessboard RP, exact K_4 perturbative termination F_2=...=F_inf=0, Kadanoff-Migdal conjugacy gamma_K'(gamma)=(1/2)gamma_M'(2gamma) with 3-loop -(3N^2-2)/(2880 N^2), and 9.13x-9.33x BE expansion over Wilson Z^4 creating an exact SU(5) overlap window (2.369875, 2.430194).",
       "verification": "Lean 4.36.0 (YmD4LyapunovBeta0HeatKernel.lean) + zero-float Q (5ceab26c93b5c894)",
       "repo": "https://github.com/lluiseriksson/ym-d4-lyapunov-beta0-heatkernel"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-BENNETT-THIRD-5X4-PHASE",
+      "domain": "harmonic-analysis-bilinear-inequalities",
+      "title": "Discovery & Spectral-Entropic Proof of the Missing Third (5x4) Phase in Bennett Bilinear Inequality at Diagonal 2^+",
+      "statement": "Along the diagonal p=q=2/(1-2*eps) -> 2^+, both D_1 (x=(1,1,1,1)) and D_2 (x=(1,0,0,1)) satisfy ln F_{D_i}(p,p) >= (1/2)ln(8/5) - eps*ln(5/2), whereas E_1 (spectrum {8,8,(9+-sqrt(17))/2,0}, gap > 11/8) has exact diagonal slope 5*ln(2) - 2*ln(5) - sqrt(2)*ln(1+sqrt(2)), giving strict positive slope gap ln(5/16) + sqrt(2)*ln(1+sqrt(2)) > 0 certified by 50>49 and 12^7=35831808 > 26214400=16^5*5^2. Thus all three dimensions 5x5, 5x4, 5x3 are indispensable in Theorem thm:continuous.",
+      "lean_file": "contributions/2026-12-01_bennett-bilinear-third-phase-quadrant-and-complex-collapse/lean/BennettBilinearSharp.lean",
+      "lean_decls": [
+        "BennettBilinearSharp.third_phase_diagonal_slope_gap_cert",
+        "BennettBilinearSharp.e1_eigenspace_hadamard_identity",
+        "BennettBilinearSharp.d1_d2_lambda8_witnesses_cert"
+      ],
+      "python_verifier": "contributions/2026-12-01_bennett-bilinear-third-phase-quadrant-and-complex-collapse/src/verify_bennett_bilinear.py",
+      "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice, 2 literally 0-axiom) + pure-stdlib exact-Z/Q (SHA256-16: 86461b5102f8d2b9)",
+      "source_repo": "arXiv:2611.41426 (Nunez-Alarcon et al., Theorem thm:continuous)"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-BENNETT-INFINITE-QUADRANT-12-AND-EREGION",
+      "domain": "harmonic-analysis-bilinear-inequalities",
+      "title": "Universal Infinite-Quadrant Dominance C(p,q)=max(F_B,F_Bt) for All p,q>=12, 30.8x Row-4 Compression, & Sharpened cor:Eregion (p,q>=7/2)",
+      "statement": "By strict concavity of 4-corner Riesz-Thorin log-bounds for E_1, D_1, D_1^t (968<1369, 25<28) vs strict convexity of ln R(2/(1+t))^2, C(p,q)=max(F_B(p,q),F_{B^t}(p,q)) for ALL p,q>=12 (t>=5/6); Row 4 of Proposition prop:regions compresses from p>=400 to p>=13 (30.8x); and Corollary cor:Eregion F_{E_1}<F_{E_2} sharpens from p,q>=4 to ALL p,q>=7/2 (t>=3/7).",
+      "lean_file": "contributions/2026-12-01_bennett-bilinear-third-phase-quadrant-and-complex-collapse/lean/BennettBilinearSharp.lean",
+      "lean_decls": [
+        "BennettBilinearSharp.four_corner_concavity_certs",
+        "BennettBilinearSharp.convex_beats_concave_halfline",
+        "BennettBilinearSharp.quadrant_12_and_eregion_7_2_cert"
+      ],
+      "python_verifier": "contributions/2026-12-01_bennett-bilinear-third-phase-quadrant-and-complex-collapse/src/verify_bennett_bilinear.py",
+      "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice, 2 literally 0-axiom) + pure-stdlib exact-Z/Q (SHA256-16: 86461b5102f8d2b9)",
+      "source_repo": "arXiv:2611.41426 (Nunez-Alarcon et al., Proposition prop:regions & Corollary cor:Eregion)"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-BENNETT-R0-PURE-INTEGER-BRACKETS",
+      "domain": "harmonic-analysis-bilinear-inequalities",
+      "title": "Pure-Integer Rational Enclosures for Critical Transition r_0 (321/199 < r_0 < 292/181) and p_0 in (292/111, 321/122)",
+      "statement": "Exact integer-power inequalities certify 8/5 < 50/31 < 321/199 < r_0 < 292/181 < 21/13 < 13/8 for the unique transition root L(r_0)=R(r_0) of Corollary cor:transition, giving p_0 = r_0/(r_0-1) in (292/111, 321/122), with 8/5 < r_0 < 13/8 proved with literally 0 axioms in Lean 4.36.0.",
+      "lean_file": "contributions/2026-12-01_bennett-bilinear-third-phase-quadrant-and-complex-collapse/lean/BennettBilinearSharp.lean",
+      "lean_decls": [
+        "BennettBilinearSharp.critical_transition_r0_integer_bracket"
+      ],
+      "python_verifier": "contributions/2026-12-01_bennett-bilinear-third-phase-quadrant-and-complex-collapse/src/verify_bennett_bilinear.py",
+      "trust_base": "Lean 4.36.0 core (literally 0 axioms) + pure-stdlib exact-Z/Q (SHA256-16: 86461b5102f8d2b9)",
+      "source_repo": "arXiv:2611.41426 (Nunez-Alarcon et al., Corollary cor:transition)"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-BENNETT-COMPLEX-COLLAPSE-AND-SOS-AUDIT",
+      "domain": "harmonic-analysis-bilinear-inequalities",
+      "title": "Exact Complex Bennett Constant C_C(p,q)=1 vs Real Minimum 3*sqrt(3)/5 > 1 & Complete Gram-SOS Audit (E_1, D_2, 9x9 Q)",
+      "statement": "Truncated N x N unitary DFT matrices F_{m,n} (N=max(m,n)) give C_C(p,q)=1 identically for all p,q in [2,inf], strictly separated from C_R(p,q) >= 3*sqrt(3)/5 > 1 (25<27) everywhere. Exact integer SOS proofs certify E_1 spectral bound (||E_1||_2^2=8), D_2 Gram bound (diag(8,20/3,20/3,8)-D_2^T D_2 >= 0), and 9x9 Q coset inequality (eq:gram9).",
+      "lean_file": "contributions/2026-12-01_bennett-bilinear-third-phase-quadrant-and-complex-collapse/lean/BennettBilinearSharp.lean",
+      "lean_decls": [
+        "BennettBilinearSharp.real_vs_complex_bennett_separation",
+        "BennettBilinearSharp.e1_spectral_sos_exact",
+        "BennettBilinearSharp.d2_gram_sos_exact",
+        "BennettBilinearSharp.q9_gram_coset_inequality"
+      ],
+      "python_verifier": "contributions/2026-12-01_bennett-bilinear-third-phase-quadrant-and-complex-collapse/src/verify_bennett_bilinear.py",
+      "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice, 1 literally 0-axiom) + pure-stdlib exact-Z/Q (SHA256-16: 86461b5102f8d2b9)",
+      "source_repo": "arXiv:2611.41426 (Nunez-Alarcon et al., Sections 3, 8, 9, 10)"
     }
   ],
-  "updated_at": "2026-12-01T12:08:16Z"
+  "updated_at": "2026-12-01"
 }
