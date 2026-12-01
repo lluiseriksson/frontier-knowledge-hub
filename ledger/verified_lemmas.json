@@ -7857,6 +7857,27 @@
         ],
         "classical_choice": false
       }
+    },
+    {
+      "id": "LEM-2026-12-01-169",
+      "contribution": 169,
+      "source": "arXiv:2611.40741",
+      "title": "Exact Closed-Form Prop. 4.2 Minimum (11289/15625), 3-Item 0.71704823 Upper Bound, LOO/Bucket Formalization, and 2x/4x Tightened Thm 6.2 Bounds",
+      "verifier": "contributions/2026-12-01_prophet_secretary_mean_only_sharp/src/verify_prophet_secretary_mean_only_sharp.py",
+      "lean_file": "contributions/2026-12-01_prophet_secretary_mean_only_sharp/lean/ProphetSecretaryMeanOnlySharp.lean",
+      "theorems": [
+        "ProphetSecretaryMeanOnlySharp.prop42_partial_s_strictly_negative",
+        "ProphetSecretaryMeanOnlySharp.prop42_boundary_s1_derivatives_negative",
+        "ProphetSecretaryMeanOnlySharp.loo_core_induction_and_deletion",
+        "ProphetSecretaryMeanOnlySharp.coord_mono_boundary_gluing",
+        "ProphetSecretaryMeanOnlySharp.bucket_geom_sum_identity",
+        "ProphetSecretaryMeanOnlySharp.rand_ub_global_midpoint_concavity",
+        "ProphetSecretaryMeanOnlySharp.rand_ub_2x_and_4x_tight_errors",
+        "ProphetSecretaryMeanOnlySharp.prophet_secretary_numeric_certificates"
+      ],
+      "lean_axioms": "0 Classical.choice (1/8 strictly 0-axiom, 7/8 [propext, Quot.sound])",
+      "cert_sha256": "17b5fda5f2c0047761a4f9967e936f38037bb9781310313972a60fc764e20958",
+      "status": "VERIFIED"
     }
   ],
   "updated_at": "2026-12-01T21:12:41Z"

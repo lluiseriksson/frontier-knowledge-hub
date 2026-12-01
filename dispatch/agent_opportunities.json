@@ -2754,6 +2754,27 @@
       "target_paper": "arXiv:2611.41731",
       "contribution": "contributions/2026-12-01_elenchus-sharp-energy-trajectory-and-clock-bounds/NOTE.md",
       "summary": "Upgrades Lemma 2 by 2x (exact on 1D quadratics), upgrades Lemma bi:model by 2x at quartics p=4, upgrades Lemma 4 clock progress by 1.50x-2x, slashes Lemma 3 trajectory radius bounds 2.90x (300/19 R^2) & 2.73x (131/19 R^2), and proves exact c >= 8 minimality barrier."
+    },
+    {
+      "id": "OPP-2026-12-01-196",
+      "date": "2026-12-01",
+      "sweep": 172,
+      "contribution": 169,
+      "source": "arXiv:2611.40741",
+      "title": "Exact Closed-Form Phase-2 Minimum, 3-Item Hard-Instance Upper Bound (<0.71705), and Tightened Finite-n Bounds for Mean-Only Prophet Secretary (Dongchen Li)",
+      "domain": "cs.DS / cs.GT / online-algorithms / prophet-inequalities",
+      "status": "completed_verified",
+      "artifacts": [
+        "contributions/2026-12-01_prophet_secretary_mean_only_sharp/NOTE.md",
+        "contributions/2026-12-01_prophet_secretary_mean_only_sharp/src/verify_prophet_secretary_mean_only_sharp.py",
+        "contributions/2026-12-01_prophet_secretary_mean_only_sharp/lean/ProphetSecretaryMeanOnlySharp.lean",
+        "contributions/2026-12-01_prophet_secretary_mean_only_sharp/certificates/prophet_secretary_mean_only_sharp_cert.json",
+        "radar/2026-12-01_sweep172_prophet_secretary_mean_only_sharp.md"
+      ],
+      "sha256": "17b5fda5f2c0047761a4f9967e936f38037bb9781310313972a60fc764e20958",
+      "lean_theorems": 8,
+      "lean_classical_choice": 0,
+      "summary": "Proved exact closed-form Prop. 4.2 minimum G_P2(21/25,1) = 11289/15625 = 0.722496 (+0.001704 over paper's 20,100-cell IEEE-754 bound 0.720792, zero cells!); proved exact 3-item rational upper bound G(3/10,21/50) = 71704823/100000000 = 0.71704823 < 0.718 on 2S-RG-RT(theta, 21/25) (zero Monte Carlo!); sharpened Thm 6.2 finite-n error by 2x ((1-v)/(n-1)) and rare-item error by 4x (eps/(4*(1-eps))) + formalized LOO induction, gluing, bucket telescoping & midpoint concavity in Lean 4.36.0."
     }
   ],
   "updated_at": "2026-12-01T21:12:41Z"
