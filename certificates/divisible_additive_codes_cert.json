@@ -1,0 +1,471 @@
+{
+  "target_paper": "arXiv:2611.41770v1 (Sascha Kurz, Divisible additive codes)",
+  "theorem_1_mixed_conjecture": {
+    "status": "PASS",
+    "cases_checked": 55,
+    "sample_nonprime_cases": [
+      {
+        "q": 4,
+        "Delta": 2,
+        "a": 1,
+        "b": 1,
+        "max_nonlen": 3,
+        "gen_upper": 2,
+        "proj_space": 5
+      },
+      {
+        "q": 4,
+        "Delta": 8,
+        "a": 2,
+        "b": 1,
+        "max_nonlen": 23,
+        "gen_upper": 10,
+        "proj_space": 21
+      },
+      {
+        "q": 4,
+        "Delta": 32,
+        "a": 3,
+        "b": 1,
+        "max_nonlen": 95,
+        "gen_upper": 42,
+        "proj_space": 85
+      },
+      {
+        "q": 4,
+        "Delta": 128,
+        "a": 4,
+        "b": 1,
+        "max_nonlen": 383,
+        "gen_upper": 170,
+        "proj_space": 341
+      },
+      {
+        "q": 8,
+        "Delta": 2,
+        "a": 1,
+        "b": 2,
+        "max_nonlen": 7,
+        "gen_upper": 2,
+        "proj_space": 9
+      },
+      {
+        "q": 8,
+        "Delta": 4,
+        "a": 1,
+        "b": 1,
+        "max_nonlen": 23,
+        "gen_upper": 4,
+        "proj_space": 9
+      },
+      {
+        "q": 8,
+        "Delta": 16,
+        "a": 2,
+        "b": 2,
+        "max_nonlen": 111,
+        "gen_upper": 18,
+        "proj_space": 73
+      },
+      {
+        "q": 8,
+        "Delta": 32,
+        "a": 2,
+        "b": 1,
+        "max_nonlen": 223,
+        "gen_upper": 36,
+        "proj_space": 73
+      },
+      {
+        "q": 8,
+        "Delta": 128,
+        "a": 3,
+        "b": 2,
+        "max_nonlen": 895,
+        "gen_upper": 146,
+        "proj_space": 585
+      },
+      {
+        "q": 8,
+        "Delta": 256,
+        "a": 3,
+        "b": 1,
+        "max_nonlen": 1791,
+        "gen_upper": 292,
+        "proj_space": 585
+      },
+      {
+        "q": 16,
+        "Delta": 2,
+        "a": 1,
+        "b": 3,
+        "max_nonlen": 15,
+        "gen_upper": 2,
+        "proj_space": 17
+      },
+      {
+        "q": 16,
+        "Delta": 4,
+        "a": 1,
+        "b": 2,
+        "max_nonlen": 47,
+        "gen_upper": 4,
+        "proj_space": 17
+      }
+    ]
+  },
+  "theorem_2_qh2_packing_1297_1299": {
+    "status": "PASS",
+    "h6_open_problem_1": {
+      "h": 6,
+      "Delta": 256,
+      "n_pts": 127,
+      "beta": 65,
+      "max_W_cover": 5,
+      "W_histogram": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          16
+        ],
+        [
+          4,
+          60
+        ],
+        [
+          5,
+          48
+        ]
+      ],
+      "ell_min": 10,
+      "ell_max": 11,
+      "ell_histogram": [
+        [
+          10,
+          15
+        ],
+        [
+          11,
+          112
+        ]
+      ],
+      "total_weight": 1382,
+      "capacity_slack": 15,
+      "proved_lengths": [
+        1297,
+        1299
+      ]
+    },
+    "h7_remark_N_qh3": {
+      "h": 7,
+      "Delta": 512,
+      "n_pts": 255,
+      "beta": 129,
+      "max_W_cover": 5,
+      "W_histogram": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          48
+        ],
+        [
+          4,
+          60
+        ],
+        [
+          5,
+          144
+        ]
+      ],
+      "ell_min": 9,
+      "ell_max": 11,
+      "ell_histogram": [
+        [
+          9,
+          1
+        ],
+        [
+          10,
+          13
+        ],
+        [
+          11,
+          241
+        ]
+      ],
+      "total_weight": 2790,
+      "capacity_slack": 15,
+      "proved_lengths": [
+        2577,
+        2579
+      ]
+    },
+    "h_ge_8_impossibility": {
+      "descent": "[48,9,22] -> [26,8,11] -> [15,7,6] -> [9,6,3]",
+      "hamming_contradiction": "64 * 10 = 640 > 512 = 2^9",
+      "sharp_feasibility_window_q2_b1": "3 <= h <= 7"
+    },
+    "universal_griesmer_barriers": [
+      {
+        "q": 2,
+        "b": 1,
+        "theta": 11,
+        "M": 5,
+        "n_code": 48,
+        "d_min": 22,
+        "griesmer_imp_h_ge": 9,
+        "kurz_imp_h_ge": 12
+      },
+      {
+        "q": 3,
+        "b": 1,
+        "theta": 34,
+        "M": 11,
+        "n_code": 216,
+        "d_min": 129,
+        "griesmer_imp_h_ge": 27,
+        "kurz_imp_h_ge": 24
+      },
+      {
+        "q": 3,
+        "b": 2,
+        "theta": 26,
+        "M": 8,
+        "n_code": 216,
+        "d_min": 138,
+        "griesmer_imp_h_ge": 13,
+        "kurz_imp_h_ge": 18
+      },
+      {
+        "q": 4,
+        "b": 1,
+        "theta": 77,
+        "M": 19,
+        "n_code": 640,
+        "d_min": 436,
+        "griesmer_imp_h_ge": 63,
+        "kurz_imp_h_ge": 40
+      },
+      {
+        "q": 4,
+        "b": 2,
+        "theta": 62,
+        "M": 15,
+        "n_code": 640,
+        "d_min": 452,
+        "griesmer_imp_h_ge": 41,
+        "kurz_imp_h_ge": 32
+      },
+      {
+        "q": 4,
+        "b": 3,
+        "theta": 47,
+        "M": 11,
+        "n_code": 640,
+        "d_min": 468,
+        "griesmer_imp_h_ge": 20,
+        "kurz_imp_h_ge": 24
+      }
+    ]
+  },
+  "theorem_3_nonprime_digit_obstructions": {
+    "status": "PASS",
+    "trace_dual_planes": [
+      {
+        "q": 4,
+        "r": 2,
+        "B_size": 7,
+        "line_hits": [
+          1,
+          3
+        ],
+        "M_size": 14,
+        "M_mults": [
+          0,
+          2
+        ],
+        "M_weights": [
+          8,
+          12
+        ],
+        "c0_qdiv": 2,
+        "c1_qdiv": 1,
+        "divided_by_p": {
+          "div_Delta": 2,
+          "div_size": 7,
+          "div_max_mult": 1,
+          "c0": 1,
+          "c1": 1
+        }
+      },
+      {
+        "q": 8,
+        "r": 2,
+        "B_size": 13,
+        "line_hits": [
+          1,
+          3,
+          5
+        ],
+        "M_size": 44,
+        "M_mults": [
+          0,
+          2,
+          4
+        ],
+        "M_weights": [
+          32,
+          40
+        ],
+        "c0_qdiv": 4,
+        "c1_qdiv": 1,
+        "divided_by_p": {
+          "div_Delta": 4,
+          "div_size": 22,
+          "div_max_mult": 2,
+          "c0": 2,
+          "c1": 1
+        }
+      },
+      {
+        "q": 9,
+        "r": 3,
+        "B_size": 13,
+        "line_hits": [
+          1,
+          4
+        ],
+        "M_size": 39,
+        "M_mults": [
+          0,
+          3
+        ],
+        "M_weights": [
+          27,
+          36
+        ],
+        "c0_qdiv": 3,
+        "c1_qdiv": 1,
+        "divided_by_p": {
+          "div_Delta": 3,
+          "div_size": 13,
+          "div_max_mult": 1,
+          "c0": 1,
+          "c1": 1
+        }
+      },
+      {
+        "q": 16,
+        "r": 4,
+        "B_size": 21,
+        "line_hits": [
+          1,
+          5
+        ],
+        "M_size": 84,
+        "M_mults": [
+          0,
+          4
+        ],
+        "M_weights": [
+          64,
+          80
+        ],
+        "c0_qdiv": 4,
+        "c1_qdiv": 1,
+        "divided_by_p": null
+      },
+      {
+        "q": 16,
+        "r": 2,
+        "B_size": 25,
+        "line_hits": [
+          1,
+          3,
+          9
+        ],
+        "M_size": 152,
+        "M_mults": [
+          0,
+          2,
+          8
+        ],
+        "M_weights": [
+          128,
+          144
+        ],
+        "c0_qdiv": 8,
+        "c1_qdiv": 1,
+        "divided_by_p": {
+          "div_Delta": 8,
+          "div_size": 76,
+          "div_max_mult": 4,
+          "c0": 4,
+          "c1": 1
+        }
+      }
+    ],
+    "pg3_2_in_pg3_8": {
+      "size": 15,
+      "hyperplanes_checked": 585,
+      "intersection_sizes": [
+        1,
+        3,
+        7
+      ],
+      "c0": 1,
+      "c1": 3
+    },
+    "even_q_hyperovals": [
+      {
+        "q": 4,
+        "hyperoval_size": 6,
+        "line_hits": [
+          0,
+          2
+        ],
+        "multiset_size": 12,
+        "c0": 0,
+        "c1": 3,
+        "max_mult": 2
+      },
+      {
+        "q": 8,
+        "hyperoval_size": 10,
+        "line_hits": [
+          0,
+          2
+        ],
+        "multiset_size": 40,
+        "c0": 0,
+        "c1": 5,
+        "max_mult": 4
+      },
+      {
+        "q": 16,
+        "hyperoval_size": 18,
+        "line_hits": [
+          0,
+          2
+        ],
+        "multiset_size": 144,
+        "c0": 0,
+        "c1": 9,
+        "max_mult": 8
+      }
+    ]
+  },
+  "theorem_4_universal_canonicality": {
+    "status": "PASS",
+    "t4a_q_c1_pairs_checked": 271,
+    "t4b_q_v_pairs_checked": 150,
+    "q2_v4_frame_exception_exact_zero": true
+  },
+  "sha256_certificate": "ca99250565c9251cf42bd16ca9533eb98f99ef4d5490484f815835d422bf8f58"
+}

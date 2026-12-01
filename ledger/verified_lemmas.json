@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-01T11:30:32Z",
+  "updated_utc": "2026-12-01T11:54:14Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -167,7 +167,7 @@
         "CERT-1-SHARP-MARGIN-AND-BIGR",
         "CERT-3-PARITY-GAMES-AND-SIGN-ORACLE-EXACT-Q"
       ],
-      "trust_base": "Zero-dependency Lean 4.36.0 (13/13 theorems, 0 sorry, 0 warnings, 0 Classical.choice \u2014 [propext, Quot.sound] only) + exact zero-float Q verifier",
+      "trust_base": "Zero-dependency Lean 4.36.0 (13/13 theorems, 0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact zero-float Q verifier",
       "confidence": "formal"
     },
     {
@@ -185,7 +185,7 @@
       "certificates": [
         "CERT-2-DUAL-EXTREMAL-IMPOSSIBILITY"
       ],
-      "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 warnings, 0 Classical.choice \u2014 [propext, Quot.sound] only) + exact Q Bellman witnesses",
+      "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact Q Bellman witnesses",
       "confidence": "formal"
     },
     {
@@ -203,7 +203,7 @@
       "certificates": [
         "CERT-3-COMPLETE-POSITIVE-SLOPE-ETF-CLASSIFICATION"
       ],
-      "trust_base": "Zero-dependency Lean 4.36.0 (14/14 theorems, 0 sorry, 0 warnings, 0 Classical.choice \u2014 [propext, Quot.sound] only) + exact zero-float verifier",
+      "trust_base": "Zero-dependency Lean 4.36.0 (14/14 theorems, 0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact zero-float verifier",
       "confidence": "formal"
     },
     {
@@ -448,7 +448,7 @@
       "id": "LEM-ERIKSSON-2026-ERH-CM-LIFT-INERTIA-BARRIER",
       "title": "Exact CM-Lift Characterization (Automatic Odd-Order Conjugation-Invariant ERH), Closure of C_CM, & Quantitative Signature-Inertia Obstruction min_c q(H_c) = r_1^- + r_2 - m_sigma",
       "domain": "Algebraic Number Theory / CM Fields / Quadratic Forms",
-      "statement": "(1) For any CM field K (k = K^+, complex conjugation c) and finite-order ray-class character psi of K with cyclic class field L/K, L is CM <=> (psi o c = psi and all archimedean c_v in Gal(L/k) agree) <=> psi = xi o N_{K/k} for a uniform-sign character xi of k <=> Gal(L/k) ~= Gal(L/K) x <c_L>. When psi o c = psi and ord(psi) is ODD, C_m x C_2 has a unique involution so L is ALWAYS CM and ERH holds for L_K(s, psi) (strictly generalizing AxiomMath's cm_normTwist). Sharpness is witnessed by even-order m=2 D_8 field Q(sqrt(5), i, sqrt((1+sqrt(5))/2)) and anti-invariant D_{2m} (m>=3); (2) C_CM is closed under subfields, composita, and Galois closures, giving Off-Line Artin Holomorphy & ERH for every Dedekind zeta quotient zeta_K/zeta_F in C_CM; (3) Quantifying AxiomMath/erh-preprint \u00a75.4: for any number field K of signature (r_1, r_2) and involution sigma in Aut(K), the non-degenerate K-compatible sigma-Hermitian trace form H_c(x,y) = Tr_{K/Q}(c x sigma(y)) satisfies min_{c in (K^sigma)^*} q(H_c) = r_1^- + (r_2 - m_sigma), which vanishes iff K in C_CM and sigma = c_K.",
+      "statement": "(1) For any CM field K (k = K^+, complex conjugation c) and finite-order ray-class character psi of K with cyclic class field L/K, L is CM <=> (psi o c = psi and all archimedean c_v in Gal(L/k) agree) <=> psi = xi o N_{K/k} for a uniform-sign character xi of k <=> Gal(L/k) ~= Gal(L/K) x <c_L>. When psi o c = psi and ord(psi) is ODD, C_m x C_2 has a unique involution so L is ALWAYS CM and ERH holds for L_K(s, psi) (strictly generalizing AxiomMath's cm_normTwist). Sharpness is witnessed by even-order m=2 D_8 field Q(sqrt(5), i, sqrt((1+sqrt(5))/2)) and anti-invariant D_{2m} (m>=3); (2) C_CM is closed under subfields, composita, and Galois closures, giving Off-Line Artin Holomorphy & ERH for every Dedekind zeta quotient zeta_K/zeta_F in C_CM; (3) Quantifying AxiomMath/erh-preprint §5.4: for any number field K of signature (r_1, r_2) and involution sigma in Aut(K), the non-degenerate K-compatible sigma-Hermitian trace form H_c(x,y) = Tr_{K/Q}(c x sigma(y)) satisfies min_{c in (K^sigma)^*} q(H_c) = r_1^- + (r_2 - m_sigma), which vanishes iff K in C_CM and sigma = c_K.",
       "source": "contributions/2026-11-30_erh-artin-cm-closure/NOTE.md",
       "lean_declarations": [
         "ERHArtinCMClosure.odd_order_unique_involution_lift",
@@ -2565,7 +2565,7 @@
       "id": "LEM-ERIKSSON-2026-MATROID-Z-AND-F-SHARP-RANK-THRESHOLDS",
       "domain": "matroid-theory-kazhdan-lusztig-chow-polynomials-log-concavity",
       "title": "Exact Sharp Rank Threshold r_min(F) = 6 for Right Augmented Chow Log-Concavity, Universal Rank<=4 Z-Log-Concavity, & First-Ever Rank-6 Counterexamples to Proudfoot-Xu-Young Conjecture 6.5 (arXiv:2611.37780v1)",
-      "statement": "(1) Universal low-rank strict log-concavity: EVERY rank<=5 loopless matroid has strictly log-concave right augmented Chow polynomial F_M(x) \u2014 proved completely elementarily with ZERO Hodge theory (rank 4 via de Bruijn-Erdos W_1 <= W_2: f_1^2 - f_2 >= W_2^2 + 2*W_2*W_3 + 4*W_3^2 + 4*W_2 + 2*W_3; rank 5 via ONLY trivial incidence bounds a24 <= W_2*(W_4-1), a34 <= W_3*(W_4-1), a23 >= 3*W_3: f_1^2 - f_2 >= W_2^2 + W_3^2 + 4*W_4^2 + 2*W_2*W_3 + W_2*W_4 + 3*W_3*W_4 + 4*W_2 + 3*W_3 + 2*W_4). Matching untruncated rank-6 failure on M_769^pk + U_{2,2} and M_787 + U_{2,2} locks r_min(F) = 6 EXACT. (2) Every rank<=4 loopless matroid has strictly log-concave Z_M(x) (z_1^2 - z_2 >= W_3 + W_2 >= 10, z_2^2 - z_1*z_3 >= 4*W_3 + 4), while at rank 6 (strictly beating Faustini-Nepal's rank-7 counterexample to Proudfoot-Xu-Young Conjecture 6.5!), simple 3-coloop truncations Tr_6(M_241^pk + U_{3,3}) and Tr_6(M_269 + U_{3,3}) \u2014 plus smaller-q sharp-n_min witnesses Tr_6(M_181^pk + U_{3,81}) and Tr_6(M_211 + U_{3,231}) \u2014 violate z_2^2 < z_1*z_3, narrowing r_min(Z) to {5, 6}.",
+      "statement": "(1) Universal low-rank strict log-concavity: EVERY rank<=5 loopless matroid has strictly log-concave right augmented Chow polynomial F_M(x) — proved completely elementarily with ZERO Hodge theory (rank 4 via de Bruijn-Erdos W_1 <= W_2: f_1^2 - f_2 >= W_2^2 + 2*W_2*W_3 + 4*W_3^2 + 4*W_2 + 2*W_3; rank 5 via ONLY trivial incidence bounds a24 <= W_2*(W_4-1), a34 <= W_3*(W_4-1), a23 >= 3*W_3: f_1^2 - f_2 >= W_2^2 + W_3^2 + 4*W_4^2 + 2*W_2*W_3 + W_2*W_4 + 3*W_3*W_4 + 4*W_2 + 3*W_3 + 2*W_4). Matching untruncated rank-6 failure on M_769^pk + U_{2,2} and M_787 + U_{2,2} locks r_min(F) = 6 EXACT. (2) Every rank<=4 loopless matroid has strictly log-concave Z_M(x) (z_1^2 - z_2 >= W_3 + W_2 >= 10, z_2^2 - z_1*z_3 >= 4*W_3 + 4), while at rank 6 (strictly beating Faustini-Nepal's rank-7 counterexample to Proudfoot-Xu-Young Conjecture 6.5!), simple 3-coloop truncations Tr_6(M_241^pk + U_{3,3}) and Tr_6(M_269 + U_{3,3}) — plus smaller-q sharp-n_min witnesses Tr_6(M_181^pk + U_{3,81}) and Tr_6(M_211 + U_{3,231}) — violate z_2^2 < z_1*z_3, narrowing r_min(Z) to {5, 6}.",
       "lean_file": "contributions/2026-12-01_matroid-z-and-right-chow-sharp-rank-thresholds-and-separations/lean/MatroidZFThresholds.lean",
       "lean_decls": [
         "MatroidZFThresholds.rank_le_3_gamma_positive_strict_log_concave",
@@ -3565,7 +3565,67 @@
         ],
         "classical_choice": false
       }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-KURZ-MIXED-CONJECTURE-ALL-PC",
+      "domain": "coding-theory-divisible-additive-codes",
+      "title": "Complete Proof of Kurz Mixed-Dimension Conjecture for All Prime Powers q=p^e and All Characteristic Powers Delta=p^c",
+      "statement": "For every prime power q=p^e, every Delta=p^c=p^{ae-b} (a>=1, 0<=b<=e-1), and every h>=2, a Delta-divisible projective h-system of cardinality n>=1 exists iff Delta|n or n>q*(n mod Delta). The semigroup is generated by [Delta, p^{e-b}[a]_q] union {[a+1]_q}, realized in PG(a,q) by lines & points only via [a-2]_q <= q^{a-2}, with largest non-length (q-1)Delta-1 (a>=2) or q*Delta-q-1 (a=1, b>=1).",
+      "lean_file": "contributions/2026-12-01_divisible-additive-codes-mixed-conjecture-1297-1299-and-digit-rules/lean/DivisibleAdditiveCodes.lean",
+      "lean_decls": [
+        "DivisibleAdditiveCodes.mixed_conjecture_interval_overlap",
+        "DivisibleAdditiveCodes.mixed_conjecture_descent_bounds",
+        "DivisibleAdditiveCodes.mixed_conjecture_large_m_step",
+        "DivisibleAdditiveCodes.mixed_conjecture_a1_max_nonlen"
+      ],
+      "python_verifier": "contributions/2026-12-01_divisible-additive-codes-mixed-conjecture-1297-1299-and-digit-rules/src/verify_divisible_additive_codes.py",
+      "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice) + pure-stdlib exact-Z/Q (SHA256-16: ca99250565c9251c)",
+      "source_repo": "arXiv:2611.41770v1 (Sascha Kurz, Remark rem_mixed_general_Delta)"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-KURZ-OPEN1-1297-1299-AND-H-LE-7",
+      "domain": "coding-theory-finite-geometry-packings",
+      "title": "Resolution of Kurz Open Problem #1 (1297, 1299), h=7 (2577, 2579), & Exact Sharp h>=8 Impossibility for prop_qh2_packing",
+      "statement": "Field reduction of Q^-(3,4)\\{P} plus 65 (resp. 129) explicit punctured Fano planes satisfies Proposition prop_qh2_packing with ell(x)<=11 across all 127 points of PG(6,2) and all 255 points of PG(7,2), proving 1297,1299 in N_2^{256,6} and 2577,2579 in N_2^{512,7}. Conversely, 3-step Griesmer-Residual-Hamming descent [48,9,22]->[26,8,11]->[15,7,6]->[9,6,3] (64*10=640>512) proves prop_qh2_packing at (q,b)=(2,1) is feasible iff 3<=h<=7.",
+      "lean_file": "contributions/2026-12-01_divisible-additive-codes-mixed-conjecture-1297-1299-and-digit-rules/lean/DivisibleAdditiveCodes.lean",
+      "lean_decls": [
+        "DivisibleAdditiveCodes.open_problem_1_h6_packing_1297_1299",
+        "DivisibleAdditiveCodes.open_remark_h7_packing_2577_2579",
+        "DivisibleAdditiveCodes.qh2_packing_h_ge_8_impossibility"
+      ],
+      "python_verifier": "contributions/2026-12-01_divisible-additive-codes-mixed-conjecture-1297-1299-and-digit-rules/src/verify_divisible_additive_codes.py",
+      "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice, 1 literally 0-axiom + 2 [propext]-only kernel proofs) + pure-stdlib exact-Z/Q (SHA256-16: ca99250565c9251c)",
+      "source_repo": "arXiv:2611.41770v1 (Sascha Kurz, Open Problem #1 & Proposition prop_qh2_packing)"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-KURZ-NONPRIME-TRACE-HYPEROVAL-OBSTRUCTIONS",
+      "domain": "finite-geometry-divisible-multisets",
+      "title": "Non-Prime Field Digit-Rule Obstructions: Universal F_r-Trace Redei Dual M_{q,r}, Baer/PG(e,p), & Even-q Hyperoval Collapse",
+      "statement": "For every non-prime field q=p^e (e>=2) and proper subfield F_r (r=p^d, d|e), the F_r-trace Redei blocking set dual multiset M_{q,r} is q-divisible with all multiplicities in {0, r, q/r} < q and cardinality (q/r)(q+1)+q, refuting canonicality whenever c_i >= p^{e-e/lpf(e)}, c_{i+1} >= 1. Dividing by p refutes c_0=1, c_1=1 for all q=p^2, Delta=p via PG(2,p). For every even q=2^e>=4, the (q/2)-fold hyperoval has cardinality (q/2+1)q with max multiplicity q/2 < q.",
+      "lean_file": "contributions/2026-12-01_divisible-additive-codes-mixed-conjecture-1297-1299-and-digit-rules/lean/DivisibleAdditiveCodes.lean",
+      "lean_decls": [
+        "DivisibleAdditiveCodes.trace_dual_plane_cardinality",
+        "DivisibleAdditiveCodes.even_q_hyperoval_c1_collapse"
+      ],
+      "python_verifier": "contributions/2026-12-01_divisible-additive-codes-mixed-conjecture-1297-1299-and-digit-rules/src/verify_divisible_additive_codes.py",
+      "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice) + exact GF(4)/GF(8)/GF(9)/GF(16) Python (SHA256-16: ca99250565c9251c)",
+      "source_repo": "arXiv:2611.41770v1 (Sascha Kurz, Open Problem #2 non-prime digit rule)"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-KURZ-UNIVERSAL-C0-ZERO-AND-2Q1-CANONICALITY",
+      "domain": "finite-geometry-divisible-multisets",
+      "title": "Universal All-Dimension Canonicality for c_0=0 (1<=c_1<=floor((q+1)/2)) & n=2q+1 (All Prime Powers q>=3)",
+      "statement": "(a) For every prime power q>=2 and every v>=2, every q-divisible multiset of size c_1*q with 1<=c_1<=floor((q+1)/2) is canonical (exact zero-gap iff 1<=c_1<=q/2 for all even q=2^e>=4). (b) For every prime power q>=3 and every v>=2, every q-divisible multiset of size 2q+1 is canonical via secant projection elimination and exact pair-incidence defect (q^2-2q-1)[v-2]_q+(q+1)>0 (vanishing uniquely at q=2, v=4).",
+      "lean_file": "contributions/2026-12-01_divisible-additive-codes-mixed-conjecture-1297-1299-and-digit-rules/lean/DivisibleAdditiveCodes.lean",
+      "lean_decls": [
+        "DivisibleAdditiveCodes.c0_zero_universal_canonicality_bounds",
+        "DivisibleAdditiveCodes.two_q_plus_one_all_dim_canonicality_defect",
+        "DivisibleAdditiveCodes.two_q_plus_one_q2_v4_exact_frame_equality"
+      ],
+      "python_verifier": "contributions/2026-12-01_divisible-additive-codes-mixed-conjecture-1297-1299-and-digit-rules/src/verify_divisible_additive_codes.py",
+      "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice, 1 literally 0-axiom) + pure-stdlib exact-Z/Q (SHA256-16: ca99250565c9251c)",
+      "source_repo": "arXiv:2611.41770v1 (Sascha Kurz, Open Problem #2 prime & non-prime digit rules)"
     }
   ],
-  "updated_at": "2026-12-01T11:34:00Z"
+  "updated_at": "2026-12-01"
 }
