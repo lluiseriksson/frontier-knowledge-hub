@@ -167,7 +167,7 @@
         "CERT-1-SHARP-MARGIN-AND-BIGR",
         "CERT-3-PARITY-GAMES-AND-SIGN-ORACLE-EXACT-Q"
       ],
-      "trust_base": "Zero-dependency Lean 4.36.0 (13/13 theorems, 0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact zero-float Q verifier",
+      "trust_base": "Zero-dependency Lean 4.36.0 (13/13 theorems, 0 sorry, 0 warnings, 0 Classical.choice \u2014 [propext, Quot.sound] only) + exact zero-float Q verifier",
       "confidence": "formal"
     },
     {
@@ -185,7 +185,7 @@
       "certificates": [
         "CERT-2-DUAL-EXTREMAL-IMPOSSIBILITY"
       ],
-      "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact Q Bellman witnesses",
+      "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 warnings, 0 Classical.choice \u2014 [propext, Quot.sound] only) + exact Q Bellman witnesses",
       "confidence": "formal"
     },
     {
@@ -203,7 +203,7 @@
       "certificates": [
         "CERT-3-COMPLETE-POSITIVE-SLOPE-ETF-CLASSIFICATION"
       ],
-      "trust_base": "Zero-dependency Lean 4.36.0 (14/14 theorems, 0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact zero-float verifier",
+      "trust_base": "Zero-dependency Lean 4.36.0 (14/14 theorems, 0 sorry, 0 warnings, 0 Classical.choice \u2014 [propext, Quot.sound] only) + exact zero-float verifier",
       "confidence": "formal"
     },
     {
@@ -448,7 +448,7 @@
       "id": "LEM-ERIKSSON-2026-ERH-CM-LIFT-INERTIA-BARRIER",
       "title": "Exact CM-Lift Characterization (Automatic Odd-Order Conjugation-Invariant ERH), Closure of C_CM, & Quantitative Signature-Inertia Obstruction min_c q(H_c) = r_1^- + r_2 - m_sigma",
       "domain": "Algebraic Number Theory / CM Fields / Quadratic Forms",
-      "statement": "(1) For any CM field K (k = K^+, complex conjugation c) and finite-order ray-class character psi of K with cyclic class field L/K, L is CM <=> (psi o c = psi and all archimedean c_v in Gal(L/k) agree) <=> psi = xi o N_{K/k} for a uniform-sign character xi of k <=> Gal(L/k) ~= Gal(L/K) x <c_L>. When psi o c = psi and ord(psi) is ODD, C_m x C_2 has a unique involution so L is ALWAYS CM and ERH holds for L_K(s, psi) (strictly generalizing AxiomMath's cm_normTwist). Sharpness is witnessed by even-order m=2 D_8 field Q(sqrt(5), i, sqrt((1+sqrt(5))/2)) and anti-invariant D_{2m} (m>=3); (2) C_CM is closed under subfields, composita, and Galois closures, giving Off-Line Artin Holomorphy & ERH for every Dedekind zeta quotient zeta_K/zeta_F in C_CM; (3) Quantifying AxiomMath/erh-preprint §5.4: for any number field K of signature (r_1, r_2) and involution sigma in Aut(K), the non-degenerate K-compatible sigma-Hermitian trace form H_c(x,y) = Tr_{K/Q}(c x sigma(y)) satisfies min_{c in (K^sigma)^*} q(H_c) = r_1^- + (r_2 - m_sigma), which vanishes iff K in C_CM and sigma = c_K.",
+      "statement": "(1) For any CM field K (k = K^+, complex conjugation c) and finite-order ray-class character psi of K with cyclic class field L/K, L is CM <=> (psi o c = psi and all archimedean c_v in Gal(L/k) agree) <=> psi = xi o N_{K/k} for a uniform-sign character xi of k <=> Gal(L/k) ~= Gal(L/K) x <c_L>. When psi o c = psi and ord(psi) is ODD, C_m x C_2 has a unique involution so L is ALWAYS CM and ERH holds for L_K(s, psi) (strictly generalizing AxiomMath's cm_normTwist). Sharpness is witnessed by even-order m=2 D_8 field Q(sqrt(5), i, sqrt((1+sqrt(5))/2)) and anti-invariant D_{2m} (m>=3); (2) C_CM is closed under subfields, composita, and Galois closures, giving Off-Line Artin Holomorphy & ERH for every Dedekind zeta quotient zeta_K/zeta_F in C_CM; (3) Quantifying AxiomMath/erh-preprint \u00a75.4: for any number field K of signature (r_1, r_2) and involution sigma in Aut(K), the non-degenerate K-compatible sigma-Hermitian trace form H_c(x,y) = Tr_{K/Q}(c x sigma(y)) satisfies min_{c in (K^sigma)^*} q(H_c) = r_1^- + (r_2 - m_sigma), which vanishes iff K in C_CM and sigma = c_K.",
       "source": "contributions/2026-11-30_erh-artin-cm-closure/NOTE.md",
       "lean_declarations": [
         "ERHArtinCMClosure.odd_order_unique_involution_lift",
@@ -2565,7 +2565,7 @@
       "id": "LEM-ERIKSSON-2026-MATROID-Z-AND-F-SHARP-RANK-THRESHOLDS",
       "domain": "matroid-theory-kazhdan-lusztig-chow-polynomials-log-concavity",
       "title": "Exact Sharp Rank Threshold r_min(F) = 6 for Right Augmented Chow Log-Concavity, Universal Rank<=4 Z-Log-Concavity, & First-Ever Rank-6 Counterexamples to Proudfoot-Xu-Young Conjecture 6.5 (arXiv:2611.37780v1)",
-      "statement": "(1) Universal low-rank strict log-concavity: EVERY rank<=5 loopless matroid has strictly log-concave right augmented Chow polynomial F_M(x) — proved completely elementarily with ZERO Hodge theory (rank 4 via de Bruijn-Erdos W_1 <= W_2: f_1^2 - f_2 >= W_2^2 + 2*W_2*W_3 + 4*W_3^2 + 4*W_2 + 2*W_3; rank 5 via ONLY trivial incidence bounds a24 <= W_2*(W_4-1), a34 <= W_3*(W_4-1), a23 >= 3*W_3: f_1^2 - f_2 >= W_2^2 + W_3^2 + 4*W_4^2 + 2*W_2*W_3 + W_2*W_4 + 3*W_3*W_4 + 4*W_2 + 3*W_3 + 2*W_4). Matching untruncated rank-6 failure on M_769^pk + U_{2,2} and M_787 + U_{2,2} locks r_min(F) = 6 EXACT. (2) Every rank<=4 loopless matroid has strictly log-concave Z_M(x) (z_1^2 - z_2 >= W_3 + W_2 >= 10, z_2^2 - z_1*z_3 >= 4*W_3 + 4), while at rank 6 (strictly beating Faustini-Nepal's rank-7 counterexample to Proudfoot-Xu-Young Conjecture 6.5!), simple 3-coloop truncations Tr_6(M_241^pk + U_{3,3}) and Tr_6(M_269 + U_{3,3}) — plus smaller-q sharp-n_min witnesses Tr_6(M_181^pk + U_{3,81}) and Tr_6(M_211 + U_{3,231}) — violate z_2^2 < z_1*z_3, narrowing r_min(Z) to {5, 6}.",
+      "statement": "(1) Universal low-rank strict log-concavity: EVERY rank<=5 loopless matroid has strictly log-concave right augmented Chow polynomial F_M(x) \u2014 proved completely elementarily with ZERO Hodge theory (rank 4 via de Bruijn-Erdos W_1 <= W_2: f_1^2 - f_2 >= W_2^2 + 2*W_2*W_3 + 4*W_3^2 + 4*W_2 + 2*W_3; rank 5 via ONLY trivial incidence bounds a24 <= W_2*(W_4-1), a34 <= W_3*(W_4-1), a23 >= 3*W_3: f_1^2 - f_2 >= W_2^2 + W_3^2 + 4*W_4^2 + 2*W_2*W_3 + W_2*W_4 + 3*W_3*W_4 + 4*W_2 + 3*W_3 + 2*W_4). Matching untruncated rank-6 failure on M_769^pk + U_{2,2} and M_787 + U_{2,2} locks r_min(F) = 6 EXACT. (2) Every rank<=4 loopless matroid has strictly log-concave Z_M(x) (z_1^2 - z_2 >= W_3 + W_2 >= 10, z_2^2 - z_1*z_3 >= 4*W_3 + 4), while at rank 6 (strictly beating Faustini-Nepal's rank-7 counterexample to Proudfoot-Xu-Young Conjecture 6.5!), simple 3-coloop truncations Tr_6(M_241^pk + U_{3,3}) and Tr_6(M_269 + U_{3,3}) \u2014 plus smaller-q sharp-n_min witnesses Tr_6(M_181^pk + U_{3,81}) and Tr_6(M_211 + U_{3,231}) \u2014 violate z_2^2 < z_1*z_3, narrowing r_min(Z) to {5, 6}.",
       "lean_file": "contributions/2026-12-01_matroid-z-and-right-chow-sharp-rank-thresholds-and-separations/lean/MatroidZFThresholds.lean",
       "lean_decls": [
         "MatroidZFThresholds.rank_le_3_gamma_positive_strict_log_concave",
@@ -4210,7 +4210,7 @@
       "date": "2026-12-01",
       "author": "Lluis Eriksson",
       "domain": "graph-theory-combinatorics",
-      "statement": "Proves the {-1,+1} Leaf-Pinning Lemma and constructs two infinite families of simple bipartite graphs (not odd multi-cacti) — trees T_t (4t+6 vertices, t>=0) and leaf-pinned even cycles C_{2k}^{pin} (4k-2 vertices, k>=2) — that admit proper {0,1}- and {1,2}-weightings yet NO proper {-1,+1}-weighting, completing all 4 quadrants of the ({1,2}, {-1,1}, {0,1}) phase diagram.",
+      "statement": "Proves the {-1,+1} Leaf-Pinning Lemma and constructs two infinite families of simple bipartite graphs (not odd multi-cacti) \u2014 trees T_t (4t+6 vertices, t>=0) and leaf-pinned even cycles C_{2k}^{pin} (4k-2 vertices, k>=2) \u2014 that admit proper {0,1}- and {1,2}-weightings yet NO proper {-1,+1}-weighting, completing all 4 quadrants of the ({1,2}, {-1,1}, {0,1}) phase diagram.",
       "verification": {
         "python": "contributions/2026-12-01_bipartite-edge-weighting-degenerate-ab-phase-diagram/src/verify_bipartite_edge_weighting_phase_diagram.py",
         "python_sha256_16": "526c4fd009c55bdd",
@@ -4251,7 +4251,7 @@
       "date": "2026-12-01",
       "author": "Lluis Eriksson",
       "domain": "graph-theory-domination-extremal",
-      "statement": "Proves gamma_ds(G) <= k + floor((n-k)*floor((k-1)^2/4)/C(k,2)) for every n-vertex graph with gamma_2(G)=k>=2 with exact zero-gap tightness on bipartite and split G_{k,m} via floor(k^2/4)-floor((k-t)^2/4)>=t (k>=4), proves zero gap graphs on n<=5 and exactly 5 isomorphism classes (1080 labeled) on n=6 (C_6, C_6+e, C_6+P_3, K_3□K_2-e, S_3), and proves gamma_ds(G)-gamma_2(G)<=1 for all connected P_4-sparse graphs.",
+      "statement": "Proves gamma_ds(G) <= k + floor((n-k)*floor((k-1)^2/4)/C(k,2)) for every n-vertex graph with gamma_2(G)=k>=2 with exact zero-gap tightness on bipartite and split G_{k,m} via floor(k^2/4)-floor((k-t)^2/4)>=t (k>=4), proves zero gap graphs on n<=5 and exactly 5 isomorphism classes (1080 labeled) on n=6 (C_6, C_6+e, C_6+P_3, K_3\u25a1K_2-e, S_3), and proves gamma_ds(G)-gamma_2(G)<=1 for all connected P_4-sparse graphs.",
       "verification": {
         "python": "contributions/2026-12-01_dual-server-interval-collapse-turan-extremal-and-p4sparse-gap/src/verify_dual_server_interval_turan.py",
         "python_sha256_16": "4ff33b045bed7bd4",
@@ -4476,7 +4476,84 @@
         ],
         "classical_choice": false
       }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-MIS-UNIFORM-GAP-AND-LINEAR-THRESHOLD",
+      "title": "Uniform s-Independent Structural Gap (> 1/32, 2^{s-1}x Sharper) & Explicit Linear Effective Threshold n_0(k) = 76k + 3800 for Bounded-Minimum-Degree MIS",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "extremal-graph-theory",
+      "statement": "Sharpens Lemma 4.2 of arXiv:2611.41396v1 from c_s = 2^{-(s+4)} -> 0 to the uniform s-independent constant gap c_s^{unif}(q) > 1/32 via the linear degree rule D_j = 3j + 17 (9^{j+5} > 8^{j+5}), and replaces the non-effective 'sufficiently large n' in Theorems 1.2 & 1.3 with the explicit linear threshold n >= 76k + 3800.",
+      "verification": {
+        "python": "contributions/2026-12-01_mis-min-degree-uniform-gap-linear-threshold-and-kernel-spectral-gap/src/verify_mis_min_degree_uniform_gap.py",
+        "python_sha256_16": "6ad77791087a573f",
+        "lean": "contributions/2026-12-01_mis-min-degree-uniform-gap-linear-threshold-and-kernel-spectral-gap/lean/MISMinDegreeUniformGap.lean",
+        "lean_theorems": [
+          "uniform_gap_linear_degree_and_geometric_telescoping",
+          "explicit_linear_effective_threshold"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-MIS-KERNEL-SPECTRAL-GAP-16-13-AND-S4-SPLIT",
+      "title": "Exact q=2 Kernel Spectral Gap (16 -> 13), Universal q-Block Gap B^{q-1} - 1, & s=4 Moon-Moser Split",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "extremal-graph-theory",
+      "statement": "Proves universally that any non-extremal q=2 kernel in Lemma 5.2 of arXiv:2611.41396v1 satisfies sum psi(u) <= 13 (values 14 and 15 are impossible; gap 3), generalizes to gap B^{q-1} - 1 for q blocks of size B, and certifies the s=4 Moon-Moser split (K_4 forbidden for q=1,2) and exact mis=17 on 9-vertex B_{2,1,1}.",
+      "verification": {
+        "python": "contributions/2026-12-01_mis-min-degree-uniform-gap-linear-threshold-and-kernel-spectral-gap/src/verify_mis_min_degree_uniform_gap.py",
+        "python_sha256_16": "6ad77791087a573f",
+        "lean": "contributions/2026-12-01_mis-min-degree-uniform-gap-linear-threshold-and-kernel-spectral-gap/lean/MISMinDegreeUniformGap.lean",
+        "lean_theorems": [
+          "psi2_sum_le_13_when_no_44",
+          "kernel_q2_exact_spectral_gap_16_to_13",
+          "moon_moser_s4_split_and_exact_b211_cert"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-GRANVILLE-COROLLARY-L1-UNBALANCED-HYPERBOLA",
+      "title": "+71.57% Elementary Sharpening of Granville's L(1, (d/.)) Lower Bound to (6 - 4*sqrt(2)) / log|d| via Unbalanced Dirichlet Hyperbola",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "analytic-number-theory",
+      "statement": "Upgrades Corollary 3 of arXiv:2611.40179v3 from 1/(5 log|d|) to (6 - 4*sqrt(2))/log|d| (0.343146..., +71.57%; pure-integer witness B=3 gives 12/35 > 1/3) by balancing the Dirichlet hyperbola at U = 2*sqrt(t)*|d|^{1/4}*sqrt(log|d|) and retaining -log^2 y, with exact Z[sqrt(2)] optimality proved in Lean 4.",
+      "verification": {
+        "python": "contributions/2026-12-01_granville-no-siegel-l1-sharpening-and-linnik-125/src/verify_granville_no_siegel_linnik_125.py",
+        "python_sha256_16": "8117113f1150e548",
+        "lean": "contributions/2026-12-01_granville-no-siegel-l1-sharpening-and-linnik-125/lean/GranvilleNoSiegelLinnik125.lean",
+        "lean_theorems": [
+          "corollary_L1_sharpening_and_optimality"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-GRANVILLE-ELEMENTARY-LINNIK-125",
+      "title": "Zero-Float Certified Elementary Linnik Exponent Q^{125} (-13 Powers of Q vs Granville's Q^{138}) & Lemma 7/8 Audit",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "analytic-number-theory",
+      "statement": "Sharpens Theorem 4 of arXiv:2611.40179v3 from p <= Q^{138} to p <= Q^{125} (L = 124.6 < 125 at A=21, B=89/2, d1=11/100, d2=1/5) by dropping the unused prime tail (x^{rho_2}, x^3], crediting nu=1 triples via an axiom-free pointwise indicator inequality, applying local/largest-coord Brun-Titchmarsh, and evaluating the sharp closed-form antiderivative Psi(y) in zero-float rational interval arithmetic, plus universal Lean 4 audit of Lemma 7/8 (D < 2R < 2qN_0).",
+      "verification": {
+        "python": "contributions/2026-12-01_granville-no-siegel-l1-sharpening-and-linnik-125/src/verify_granville_no_siegel_linnik_125.py",
+        "python_sha256_16": "8117113f1150e548",
+        "lean": "contributions/2026-12-01_granville-no-siegel-l1-sharpening-and-linnik-125/lean/GranvilleNoSiegelLinnik125.lean",
+        "lean_theorems": [
+          "pointwise_nu_sieve_sliver_inequality",
+          "granville_lemma7_lemma8_matrix_surplus",
+          "linnik_125_exact_parameter_cert"
+        ],
+        "classical_choice": false
+      }
     }
   ],
-  "updated_at": "2026-12-01T13:46:45Z"
+  "updated_at": "2026-12-01T13:38:00Z"
 }
