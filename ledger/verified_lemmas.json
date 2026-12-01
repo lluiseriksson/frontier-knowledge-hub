@@ -5924,6 +5924,38 @@
         "propext",
         "Quot.sound"
       ]
+    },
+    {
+      "id": "LEM-2026-12-01-363",
+      "contribution": 134,
+      "source": "arXiv:2611.38799",
+      "name": "conjIter_eq_pow / splitting_norm_expand / inner_splitting_forces_exponent",
+      "statement": "[propext]-only Lean 4 proofs of Yang's (gt)^k = (g*alpha(g)*...*alpha^{k-1}(g))*t^k identity and inner-splitting exponent rigidity (inner splitting order q => exp(B) | q, forcing bounded dl(B) via RBP).",
+      "lean_file": "contributions/2026-12-01_splitting_aut_cyclotomic_dvr_sharp/lean/SplittingAutSharp.lean",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "id": "LEM-2026-12-01-364",
+      "contribution": 134,
+      "source": "arXiv:2611.38799",
+      "name": "cyclotomic_dvr_rank_barrier",
+      "statement": "Sharp abelian norm-zero rank barrier over Z_p[zeta_p]: d(A) = sum min(e_i, p-1) <= p-2 forces e_i <= p-2 for all i (pA=0, |A|<=p^{p-2}), proving Yang's d(A)=p-1 sharp for unbounded families.",
+      "lean_file": "contributions/2026-12-01_splitting_aut_cyclotomic_dvr_sharp/lean/SplittingAutSharp.lean",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "LEM-2026-12-01-365",
+      "contribution": 134,
+      "source": "arXiv:2611.38799",
+      "name": "p2_c4_wr_c4_order8_cert / cyclotomic_p5_e3_norm_zero_cert",
+      "statement": "0-axiom Lean 4 kernel certificates for C_4 wr C_4 (exact order-8 splitting aut on 1,024 elements) and compressed cyclotomic DVR module A_3 = Z[zeta_5]/(pi^3) (125 elements, norm-zero, d(B)=4<5).",
+      "lean_file": "contributions/2026-12-01_splitting_aut_cyclotomic_dvr_sharp/lean/SplittingAutSharp.lean",
+      "axioms": []
     }
   ],
   "updated_at": "2026-12-01T16:35:00Z"
