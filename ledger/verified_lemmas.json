@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-01T08:34:00Z",
+  "updated_utc": "2026-12-01T09:53:31Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -2834,6 +2834,41 @@
       "python_verifier": "contributions/2026-12-01_k-sum-free-dilates-log-compression-continuous-rigidity-and-cert-audit/src/verify_ksumfree_dilates_rigidity.py",
       "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice, 0-axiom 64-state cert + [propext]-only 9-LP cert) + AST-pure zero-float Z/Q (SHA256-16: 587a8dfc911763a6)",
       "source_repo": "arXiv:2611.41617v1 (Hegarty-Ognissanti)"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-D4-QOS-RP-LIGHTCONE-AND-K4-ZERO-CUBIC",
+      "domain": "mathematical-physics-yang-mills-d4-os-rp-vext",
+      "title": "Exact Time-Zero OS-RP Index-4 Block-Spin Q^OS (Light-Cone Cancellation), Zero-Cubic K_4 BCH vs Z^4 B_2, & Pure Double-Trace V_ext Anatomy",
+      "statement": "(1) Replacing 6-path averages on spatial coarse links (w_0=0) by 4 equatorial D_3 paths gives Q^OS: D_4->2D_4* with 0 OS-RP violations on Lambda_+, rank 7 at p=0 (38-mode integer spectrum {4^4,8^23,10^3,12^5,16^3}, Tr=1147/240), full generic rank 12, BZ gap 3.4674, and exact Q Schur RG S_eff^{OS,hyd} with exact O(p^2) SO(4), O(p^4) SO(3)xZ_2, and on-shell light-cone cancellation -(36+22)+(50+8)=0. (2) K_4 path tree (2,2,0) is cubic-free for all SU(N) vs Z^4 B_2 obstruction n_3+2n_4=3+n_1>=3; Bernoulli cumulant vanishing annihilates single-trace Tr(Z^4), Tr(Z^6) in V_ext(e^Z), driving C_V sign-flip N^2-4N+1 at N>=4, O(N) center-vortex amplification, D_4 hypercube chessboard RP (32 face-only triangles), and sub-Casimir k-strings.",
+      "lean_file": "contributions/2026-12-01_ym-d4-os-oneill-vext-multiscale/lean/YmD4OsOneillVextMultiscale.lean",
+      "lean_decls": [
+        "YmD4OsOneillVextMultiscale.qos_p0_38mode_spectrum_and_trace",
+        "YmD4OsOneillVextMultiscale.qos_schur_lightcone_cancellation",
+        "YmD4OsOneillVextMultiscale.z4_b2_spanning_tree_cubic_obstruction",
+        "YmD4OsOneillVextMultiscale.vext_bernoulli_single_trace_vanishing",
+        "YmD4OsOneillVextMultiscale.vext_cv_sign_flip_dichotomy",
+        "YmD4OsOneillVextMultiscale.d4_chessboard_and_subcasimir_kstrings"
+      ],
+      "python_verifier": "contributions/2026-12-01_ym-d4-os-oneill-vext-multiscale/src/verify_ym_d4_os_oneill_vext_multiscale.py",
+      "trust_base": "Lean 4.36.0 core (15/15, 0 sorry, 0 Classical.choice) + AST-pure zero-float Z/Q (SHA256-16: 1fc9fb6b76a3bc0e)",
+      "source_repo": "lluiseriksson/ym-d4-os-oneill-vext-multiscale"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-ONEILL-FP-GAUGE-ORBIT-AND-MULTISCALE-CS-RG",
+      "domain": "mathematical-physics-yang-mills-oneill-ricci-multiscale-rg",
+      "title": "Universal O'Neill-Faddeev-Popov Gauge-Orbit Bakry-Emery Curvature (+2||A||^2+||T||^2) & Multiscale Rescaled CS-RG Continuum Convergence",
+      "statement": "(1) On M=P/G of any connected graph and SU(N), Ric_BE^phys = Ric_M - Hess_M((1/2)log det' Delta_U^adj) = Ric_P + 2||A_X||_HS^2 + ||T_(.)X||_HS^2 >= Ric_P unconditionally, overcoming negative FP Hessian (-3/4 on K_4 from diamagnetic positivity), giving beta_c(M)=3*sqrt(3) on 1 plaquette and surviving in 4D infinite volume (1.678 Ric_P on Z^4, 1.196 Ric_P on D_4). (2) Under asymptotic freedom gamma_k >= c_0(k+k_0), cubic (p=3/2), quartic SW (p=2), and weighted sextic CS-RG remainders converge uniformly as K_UV->infty, certifying D_4 MK gap survival > 3/4 via constructive Weierstrass product lower bound.",
+      "lean_file": "contributions/2026-12-01_ym-d4-os-oneill-vext-multiscale/lean/YmD4OsOneillVextMultiscale.lean",
+      "lean_decls": [
+        "YmD4OsOneillVextMultiscale.oneill_faddeev_popov_cancellation",
+        "YmD4OsOneillVextMultiscale.oneill_k4_flat_spectra_and_plaquette_gain",
+        "YmD4OsOneillVextMultiscale.telescoping_cubic_root_certificate",
+        "YmD4OsOneillVextMultiscale.weierstrass_product_lower_bound",
+        "YmD4OsOneillVextMultiscale.d4_mk_continuum_gap_survival_gt_three_quarters"
+      ],
+      "python_verifier": "contributions/2026-12-01_ym-d4-os-oneill-vext-multiscale/src/verify_ym_d4_os_oneill_vext_multiscale.py",
+      "trust_base": "Lean 4.36.0 core (15/15, 0 sorry, 0 Classical.choice) + AST-pure zero-float Z/Q (SHA256-16: 1fc9fb6b76a3bc0e)",
+      "source_repo": "lluiseriksson/ym-d4-os-oneill-vext-multiscale"
     }
   ]
 }

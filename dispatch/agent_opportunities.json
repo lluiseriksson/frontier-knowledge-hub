@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-01T08:34:00Z",
+  "updated_utc": "2026-12-01T09:53:31Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -1146,6 +1146,24 @@
         "Close the remaining O(log s) -> O(1) gap in Remark 5.2 / Conjecture 1.3 (or test/prove universal d_4(A) <= 8 for all finite A <= Z>=0 with 0 in A)",
         "Extend the full-edge-interval measurable rigidity proof of Conjecture 8.6 (conj:D) to arbitrary measurable 3-sum-free A <= [-1, 1] with positive edge-interval deficits g_P, g_N > 0",
         "Check whether the Two-Set Dilate-Subset Theorem |kX - Y| >= k|X| + |Y| - C_k admits sharp small constants C_3 = 4, C_4 = 8 (matching our exhaustive 58,025-pair maxima)"
+      ]
+    },
+    {
+      "id": "OPP-2026-12-01-76",
+      "recommended_node": "PC-man",
+      "priority": "HIGHEST",
+      "readiness": "PUBLISHED_VERIFIED_ARCHIVE_READY",
+      "title": "Time-Zero OS-RP Index-4 D_4 Block-Spin Q^OS, Zero-Cubic K_4 BCH & Pure Double-Trace V_ext Anatomy, Universal O'Neill-Faddeev-Popov Gauge-Orbit Curvature, and Multiscale Rescaled CS-RG Continuum Convergence",
+      "source": "lluiseriksson/ym-d4-os-oneill-vext-multiscale (26d8af2) — 24/7 Continuous Cycle #2 sequel to ym-d4-index4-rg-holonomy",
+      "contribution_path": "contributions/2026-12-01_ym-d4-os-oneill-vext-multiscale/NOTE.md",
+      "lean_path": "contributions/2026-12-01_ym-d4-os-oneill-vext-multiscale/lean/YmD4OsOneillVextMultiscale.lean",
+      "verifier_path": "contributions/2026-12-01_ym-d4-os-oneill-vext-multiscale/src/verify_ym_d4_os_oneill_vext_multiscale.py",
+      "sha256_digest": "1fc9fb6b76a3bc0e",
+      "summary": "Five verified breakthroughs + three honest falsifications: (1) Exact time-zero OS-RP index-4 block-spin Q^OS on D_4->2D_4* (4 equatorial paths on w_0=0 => 0 RP violations on Lambda_+, full generic rank 12, rank 7 at p=0, 38-mode integer spectrum {4^4,8^23,10^3,12^5,16^3} Tr=1147/240, BZ gap 3.4674, exact Q Schur RG with exact O(p^2) SO(4), exact O(p^4) SO(3)xZ_2, and miraculous light-cone cancellation -(36+22)+(50+8)=0); (2) Zero-cubic non-Abelian BCH K_4 path tree (2,2,0) vs Z^4 B_2 spanning-tree obstruction n_3+2n_4>=3 + Bernoulli cumulant vanishing annihilating single-trace Tr(Z^4) and Tr(Z^6) in V_ext(e^Z) for all N>=2; (3) Wall #3 V_ext anatomy: exact 1/beta C_V sign-flip N^2-4N+1 at N>=4 (falsifying 1-plaquette Fisher-zero smoothing; V_ext==S_W on SU(2),SU(3)), O(N) center-vortex amplification V_ext(zeta_N)~4.875/N, unconditional D_4 hypercube chessboard RP (L^4 tiles, 32 face-only triangles/tile), strict character positivity & sub-Casimir k-string binding; (4) Universal O'Neill-Faddeev-Popov gauge-orbit Bakry-Emery identity Ric_BE^phys = Ric_P + 2||A||^2 + ||T||^2 >= Ric_P overcoming negative FP Hessian (-3/4 on K_4 from diamagnetic positivity), beta_c(M)=3*sqrt(3), infinite-volume 4D survival (1.678 Ric_P on Z^4, 1.196 Ric_P on D_4); (5) Multiscale rescaled CS-RG continuum convergence as K_UV->infty (cubic p=3/2, quartic p=2, weighted sextic p=2; D_4 MK survival > 3/4 via constructive Weierstrass bound). Lean 4.36.0 15/15 (0 sorry, 0 Classical.choice) + Q 8/8 (SHA256-16: 1fc9fb6b76a3bc0e) + pytest 5/5.",
+      "next_open_tracks": [
+        "Attack the finite intermediate-coupling window g_* < g < g_BE (~11.5-29.8 b=sqrt(2) steps) via exact 4D D_4 hybrid O'Neill-quotient + center-vortex / chessboard Peierls interpolation",
+        "Design a positive-sign single-trace+exterior hybrid action V_{ext,alpha} eliminating the N>=4 double-trace C_V overshoot while preserving 0 spurious center minima and Link-RP",
+        "Construct the full non-Abelian 1-step small-field/large-field polymer expansion on the cubic-free K_4 cell under Q^OS"
       ]
     }
   ]

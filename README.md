@@ -375,6 +375,10 @@ lean -DwarningAsError=true contributions/2026-12-01_p-energy-srg-krein-threshold
 python contributions/2026-12-01_k-sum-free-dilates-log-compression-continuous-rigidity-and-cert-audit/src/verify_ksumfree_dilates_rigidity.py
 lean -DwarningAsError=true contributions/2026-12-01_k-sum-free-dilates-log-compression-continuous-rigidity-and-cert-audit/lean/KSumFreeDilatesRigidity.lean
 
+# Contribution #68 (ym-d4-os-oneill-vext-multiscale: Time-zero OS-RP Q^OS, zero-cubic K4 BCH & double-trace V_ext, universal O'Neill-FP gauge-orbit curvature, & multiscale rescaled CS-RG continuum convergence; OPP-2026-12-01-76)
+python contributions/2026-12-01_ym-d4-os-oneill-vext-multiscale/src/verify_ym_d4_os_oneill_vext_multiscale.py
+lean -DwarningAsError=true contributions/2026-12-01_ym-d4-os-oneill-vext-multiscale/lean/YmD4OsOneillVextMultiscale.lean
+
 # Run full hub integrity suite
 python scripts/verify_hub.py --with-lean
 ```
