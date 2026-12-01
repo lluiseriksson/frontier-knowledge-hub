@@ -3203,7 +3203,79 @@
         ],
         "classical_choice": false
       }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-SPACETIME-CODES-QUDIT-KOSZUL-LIFT",
+      "title": "Arbitrary-Characteristic Qudit Signed Koszul Lift, Constructive Polynomial-Division Exactness Transfer, & Qudit Order Parameters",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "quantum-error-correction-homological-algebra",
+      "statement": "Unsigned char-2 spacetime differentials violate Box_1 * Box_2 = 0 in every characteristic != 2 (cross-term 2(t-1)d_1 != 0). Introducing alternating Koszul signs (-1)^i yields Box_i * Box_{i+1} = 0, tildeBox_i * tildeBox_{i+1} = 0, and (Box_1^mu)^dag = tildeBox_1^nu over every commutative ring / qudit F_p, with a 3-line constructive polynomial-division proof of temporal exactness transfer and signed qudit order parameter Sigma_(w;r) = ((t+...+t^r)(d_1^mu)^dag w, (t^r - 1)w).",
+      "verification": {
+        "python": "contributions/2026-12-01_spacetime-codes-qudit-koszul-bb-coincidence-and-syzygy-audit/src/verify_spacetime_codes_algebraic.py",
+        "python_sha256_16": "71899b9077a61445",
+        "lean": "contributions/2026-12-01_spacetime-codes-qudit-koszul-bb-coincidence-and-syzygy-audit/lean/SpacetimeCodesAlgebraic.lean",
+        "lean_theorems": [
+          "signed_koszul_spacetime_chain_and_qudit_order_param"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-SPACETIME-CODES-BB-V22-COINCIDENCE-RESONANCE",
+      "title": "Universal Minkowski-Parity Floor & Exact v^22 (u^11) Free-Energy Coincidence + Unique 6-Fold v^24 Resonance of BB(-1,-1,3,3) vs BB(-1,-1,3,-3)",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "quantum-error-correction-statistical-mechanics",
+      "statement": "Because NP(g*) and NP(f_pm*) have 6 pairwise non-parallel edge directions, Minkowski-sum vertex counting + mod-2 parity proves |g* P| + |f_pm* P| >= 10 for all |P| >= 2 and W(S) >= 24 for all |S| >= 6; exhaustive connected-cluster enumeration proves IBM's gross BB(-1,-1,3,3) and two-gross BB(-1,-1,3,-3) have 100% identical quenched free-energy series Phi_p(u) through all 11 leading orders u^1..u^11 (order v^22) for every p, separating only at v^24 (u^12) via +6 accidental mixed 4-cycles (81 vs 75, all 6 permutations of (0,1)+(1,0)+(2,-3)=(3,-2); 1049 vs 1073 weight-26 clusters).",
+      "verification": {
+        "python": "contributions/2026-12-01_spacetime-codes-qudit-koszul-bb-coincidence-and-syzygy-audit/src/verify_spacetime_codes_algebraic.py",
+        "python_sha256_16": "71899b9077a61445",
+        "lean": "contributions/2026-12-01_spacetime-codes-qudit-koszul-bb-coincidence-and-syzygy-audit/lean/SpacetimeCodesAlgebraic.lean",
+        "lean_theorems": [
+          "bb_minkowski_parity_floor_and_resonance_separation"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-SPACETIME-CODES-SIX-CODE-AUDIT-3D-COLOR-SYZYGY",
+      "title": "Complete 6-Code Exact Laurent-Ring Audit & 4-Coloring Derivation of 3D Color Code Rank-2 Syzygy Obstruction",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "quantum-error-correction-homological-algebra",
+      "statement": "Independently verifies A^dag B = 0 over F_2[x^+-1, y^+-1, z^+-1] and exact check weights across all 6 Table-1 codes (Haah, Checkerboard, X-cube, 3D Color, BB(+3), BB(-3)), proves 3D Color is the unique code among the 6 with nontrivial adjoint cohomology obstruction rank 7 - 5 = 2, and derives its exact syzygy basis partial_2^Z = [v_13 (wt 8), v_23 (wt 10)] from 4-coloring vertex-star partitions.",
+      "verification": {
+        "python": "contributions/2026-12-01_spacetime-codes-qudit-koszul-bb-coincidence-and-syzygy-audit/src/verify_spacetime_codes_algebraic.py",
+        "python_sha256_16": "71899b9077a61445",
+        "lean": "contributions/2026-12-01_spacetime-codes-qudit-koszul-bb-coincidence-and-syzygy-audit/lean/SpacetimeCodesAlgebraic.lean",
+        "lean_theorems": [
+          "six_codes_commutativity_and_3d_color_syzygy_rank"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-SPACETIME-CODES-NISHIMORI-U1-FACTORIZATION",
+      "title": "Exact Nishimori Collapse & Universal Removable (1 - u) Factor of the Specific-Heat Differential Operator",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "statistical-mechanics-qec",
+      "statement": "Proves Nishimori tanh(beta) = 1 - 2p and exact algebraic factorization 2i(2i-1)u^{i-1} - 8i^2 u^i + 2i(2i+1)u^{i+1} = 2i u^{i-1}(1-u)((2i-1)-(2i+1)u), proving the universal u=1 conservation law (sum of coefficients = 0) and exposing a removable trivial factor (1 - u) in every truncated specific-heat Dlog-Pade series.",
+      "verification": {
+        "python": "contributions/2026-12-01_spacetime-codes-qudit-koszul-bb-coincidence-and-syzygy-audit/src/verify_spacetime_codes_algebraic.py",
+        "python_sha256_16": "71899b9077a61445",
+        "lean": "contributions/2026-12-01_spacetime-codes-qudit-koszul-bb-coincidence-and-syzygy-audit/lean/SpacetimeCodesAlgebraic.lean",
+        "lean_theorems": [
+          "nishimori_and_specific_heat_u1_factorization"
+        ],
+        "classical_choice": false
+      }
     }
   ],
-  "updated_at": "2026-12-01T10:44:00Z"
+  "updated_at": "2026-12-01T10:57:30Z"
 }
