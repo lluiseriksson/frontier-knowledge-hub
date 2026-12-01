@@ -7651,6 +7651,89 @@
       "lean_axioms": "0 Classical.choice (1/8 strictly 0-axiom, 1/8 [propext]-only, 6/8 [propext, Quot.sound])",
       "cert_sha256": "902cea1e10337aa761d5995adcc1c500f0a29e4c3f50be0e39b57f02c76e8cc1",
       "status": "VERIFIED"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-ISOTREE-CLOSED-PROFILES-1-OVER-T2-AND-UNIFORM-EXPANSION",
+      "title": "Exact Closed-Form Boundary Profile Psi_partial(t), 1/t^2 Decay & L^1 Conservation Laws, and Exact 1/m + c_2(p)/m^2 Uniform Depth Expansion (arXiv:2611.41656)",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "combinatorial-probability-random-trees",
+      "statement": "Evaluates Psi_partial(t) = e^{-t} Shi(t) - 2 sinh^2(t/2) E_1(t) in closed form, proves exact 1/t^2 decay of both Psi_partial and Psi_int and exact L^1 conservation laws (int Psi_partial = 1, int Psi_int = 2, removing log m from Theorem 3), and proves exact universal p-cancellation at order 1/m yielding mu_m(p) - M_m(p) = 1/m - (1/6 + 1/(2p^2) + 1/(2(1-p)^2))/m^2 + O(m^{-3}) (matching all 6 rows of Table S1 within |z| <= 1.56).",
+      "verification": {
+        "python": "contributions/2026-12-01_isolation-tree-exact-asymptotics-and-profiles/src/verify_isolation_tree_exact.py",
+        "python_sha256_16": "36c5c91f64a2db63",
+        "lean": "contributions/2026-12-01_isolation-tree-exact-asymptotics-and-profiles/lean/IsolationTreeExactSharp.lean",
+        "lean_theorems": [
+          "rho_superquadratic_decay_bounds",
+          "uniform_interior_residual_exact_cancellation",
+          "main_integral_closed_form_step"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-ISOTREE-NONUNIF-ENDPOINT-LOGM-AND-EXACT-VARIANCE",
+      "title": "Exact Nonuniform Endpoint Bias (f'(a)/f(a)^2)*(log m)/m + C_end(f)/m & Exact Telescoping Endpoint Variance 2 - H_k^(2) - 2/(k+1) (arXiv:2611.41656)",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "combinatorial-probability-asymptotic-statistics",
+      "statement": "Proves the exact nonuniform endpoint bias (f'(a)/f(a)^2)*(log m)/m + C_end(f)/m via the Beta-Gamma moment E[E_j^2/(G_j G_m)] = 2/(m(j+1)), evaluating Table S1's f(t)=1/2+t in closed form as (4*ln(m/6)+4*gamma-13/6)/m (exact to 5 digits at m=4096), and proves exact telescoping uniform endpoint variance Var(L_k) = 2 - H_k^(2) - 2/(k+1) -> 2 - pi^2/6 (matching Table S2 within |z|<0.11).",
+      "verification": {
+        "python": "contributions/2026-12-01_isolation-tree-exact-asymptotics-and-profiles/src/verify_isolation_tree_exact.py",
+        "python_sha256_16": "36c5c91f64a2db63",
+        "lean": "contributions/2026-12-01_isolation-tree-exact-asymptotics-and-profiles/lean/IsolationTreeExactSharp.lean",
+        "lean_theorems": [
+          "endpoint_variance_partial_fraction",
+          "nonuniform_endpoint_partial_fractions",
+          "beta_gamma_second_moment_identity",
+          "isolation_tree_finite_certificate"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-YIN-ZHANG-CONFORMAL-CHEBYSHEV-LEMMA5-COLLAPSE",
+      "title": "Conformal-Strip Stadium Inclusion, (k+1)-Free Chebyshev Lebesgue Bound, & Double Asymptotic Collapse of Lemma 5 (arXiv:2611.41741, Follow-Up to OPP-185)",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "approximate-counting-complex-analytic-extrapolation",
+      "statement": "Proves phi^{-1}(D_R) subset B([0,1], delta) for R = tanh(pi(1+delta)/(8*delta)) and the (k+1)-free Chebyshev Lebesgue bound Lambda_k(x) <= T_{k+1}(x/a)/sqrt((x/a)^2-1), collapsing Lemma 5 of Yin-Zhang (arXiv:2611.41741) to the exact harmonic-measure exponent O(exp(pi(1-r)/(2*delta))) (3.80x smaller than OPP-185's base-3 Chebyshev, 4.80x smaller than YZ) and collapsing 1/r from exponential to logarithmic (>10^{1444} -> <=31,198 at r=1/2400, delta=1/5).",
+      "verification": {
+        "python": "contributions/2026-12-01_yin-zhang-conformal-counting-and-threshold-upgrade/src/verify_yin_zhang_sharp.py",
+        "python_sha256_16": "acd7b09b3aca43dd",
+        "lean": "contributions/2026-12-01_yin-zhang-conformal-counting-and-threshold-upgrade/lean/YinZhangCountingSharp.lean",
+        "lean_theorems": [
+          "chebyshev_lebesgue_pointwise_bound",
+          "conformal_stadium_inclusion_core",
+          "lemma5_exponent_collapse_cert"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-YIN-ZHANG-THM3-12-5X-UPGRADE-MATCHING-PROP4",
+      "title": "12.5x/14.48x Theorem 3 High-Temp Threshold Upgrade (alpha = 1/8), Matching Mobius-Chebyshev Near-Optimality & Barrier, and Variance-Sharp Prop 4 (arXiv:2611.41741)",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "approximate-counting-spin-systems-matchings",
+      "statement": "Certifies alpha = 1/8 (12.5x, refining OPP-185's 1/10, axiom-free e^{3/8} < 291/200, zero changes to lem:spin-seed) and brackets exact supremum alpha^* in (0.14476, 0.14477) (14.48x); upgrades Theorem 2 for small lambda to n^{O((1+lambda*L)*L)} with Mobius-Chebyshev precision-per-step 1.662 (within 1.059x of exact harmonic-measure barrier pi/2); sharpens Prop 4 to sqrt((B^2 - ||G||_2^2)/M) with strict zero-atom dominance and exact M=1 tightness.",
+      "verification": {
+        "python": "contributions/2026-12-01_yin-zhang-conformal-counting-and-threshold-upgrade/src/verify_yin_zhang_sharp.py",
+        "python_sha256_16": "acd7b09b3aca43dd",
+        "lean": "contributions/2026-12-01_yin-zhang-conformal-counting-and-threshold-upgrade/lean/YinZhangCountingSharp.lean",
+        "lean_theorems": [
+          "e_three_eighths_rational_upper_bound",
+          "theorem3_high_temp_alpha_eighth_cert",
+          "theorem3_stability_barrier_bound",
+          "mobius_matching_transform_and_radius",
+          "proposition4_pythagorean_and_tightness"
+        ],
+        "classical_choice": false
+      }
     }
   ],
   "updated_at": "2026-12-01T21:12:41Z"
