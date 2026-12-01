@@ -6693,6 +6693,50 @@
         ],
         "classical_choice": false
       }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-FGST-PARALLEL-CEILING-AND-D5-STANDALONE",
+      "title": "Universal Sharp Parallel-Multiplicity Ceiling k <= floor((3D+3)/8) & Zero-Supplement D=5 Refutation for FGST (arXiv:2611.38638)",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "extremal-graph-theory-strong-edge-coloring",
+      "statement": "Every hypothetical FGST counterexample (m >= f(D)+1) with a parallel marked pair of multiplicity k satisfies 8*k <= 3*D + 3 (sharp at D=7), immediately excluding parallel marked pairs at D=3,4; at D=5, complete zero-supplement enumeration of all 21 S_3xS_3xZ_2 orbits (19 simple + 2 parallel-in-A) and exact DP V(c) certifies max = 27 < 30.",
+      "verification": {
+        "python": "contributions/2026-12-01_fgst_strong_clique_critical_degree_and_d5_d7_sharp/src/verify_fgst_strong_clique_sharp.py",
+        "python_sha256_16": "6f6daf647bf34c34",
+        "lean": "contributions/2026-12-01_fgst_strong_clique_critical_degree_and_d5_d7_sharp/lean/FgstStrongCliqueSharp.lean",
+        "lean_theorems": [
+          "fgst_blowup_even_odd",
+          "parallel_multiplicity_ceiling",
+          "parallel_free_d3_d4"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-FGST-CRITICAL-DEGREE-D7-LINEAR-DUAL-W15",
+      "title": "Exact Critical-Degree D=7 Dichotomy & Closed-Form Linear-Dual Bound Phi(G_A,n) >= w - 4*e_A Tightening |W|<=15 on 14/51 D=7 SAT Cases (arXiv:2611.38638)",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "extremal-graph-theory-strong-edge-coloring",
+      "statement": "Proves the universal joining-edge cubic P_D(n)=n(n^2-Dn+2(D-1)) is nonnegative for all n in N iff D<=7 (P_D(floor(D/2))<0 for every D>=8), and establishes the pointwise linear-dual bound [n^2+d*n*(2-n)]+2d >= n for all 0<=n<=6, 0<=d<=6-n, giving Phi(G_A,n) >= w - 4*e_A and w^2 <= 18*w - (D_A - 4*e_A), eliminating w>=17 for all q=9 in one line and tightening |W|<=16 to |W|<=15 unconditionally on all 14 (q=9, p=3) D=7 SAT arrangements.",
+      "verification": {
+        "python": "contributions/2026-12-01_fgst_strong_clique_critical_degree_and_d5_d7_sharp/src/verify_fgst_strong_clique_sharp.py",
+        "python_sha256_16": "6f6daf647bf34c34",
+        "lean": "contributions/2026-12-01_fgst_strong_clique_critical_degree_and_d5_d7_sharp/lean/FgstStrongCliqueSharp.lean",
+        "lean_theorems": [
+          "critical_cubic_nonneg_le7",
+          "critical_cubic_neg_ge8",
+          "odd_D_c5_and_s_thresholds",
+          "d7_q9_w_le_16_direct",
+          "d7_phi_linear_dual_and_w15",
+          "d7_q9_p3_w_le_15",
+          "d11_d13_b_pos_and_m59_cert"
+        ],
+        "classical_choice": false
+      }
     }
   ],
   "updated_at": "2026-12-01T18:35:00Z"
