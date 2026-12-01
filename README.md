@@ -453,6 +453,10 @@ lean -DwarningAsError=true contributions/2026-12-01_durfee-cubes-discrete-stokes
 python contributions/2026-12-01_cosmological-order-polytope-linear-iso-polar-and-full-fpoly/src/verify_cosmological_order_duality.py
 lean -DwarningAsError=true contributions/2026-12-01_cosmological-order-polytope-linear-iso-polar-and-full-fpoly/lean/CosmologicalOrderDuality.lean
 
+# Contribution #84 (ym-d4-lyapunov-beta0-heatkernel: Cut-locus-immune BBCG O(1/beta) Poincare & exact antipodal LSI separation >=1/3 vs Theta(1) CGWW, exact all-N V_ext p-flip Laplacian & surgery, 4D D4 1-loop universal b_0 & Lambda_{D4}/Lambda_{Z4}, and 4D D4 heat-kernel action with exact K_4 termination, MK conjugacy, & 9.3x BE expansion closing SU(5); OPP-2026-12-01-92)
+python contributions/2026-12-01_ym-d4-lyapunov-beta0-heatkernel/src/verify_ym_d4_lyapunov_beta0_heatkernel.py
+lean -DwarningAsError=true contributions/2026-12-01_ym-d4-lyapunov-beta0-heatkernel/lean/YmD4LyapunovBeta0HeatKernel.lean
+
 # Run full hub integrity suite
 python scripts/verify_hub.py --with-lean
 ```

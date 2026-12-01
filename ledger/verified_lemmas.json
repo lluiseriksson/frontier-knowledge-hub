@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-01T11:54:14Z",
+  "updated_utc": "2026-12-01T12:08:16Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -3735,7 +3735,51 @@
         ],
         "classical_choice": false
       }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-YM-BBCG-CGWW-ANTIPODAL-PHASE-SEPARATION",
+      "title": "Cut-Locus-Immune SU(2) BBCG O(1/beta) Poincare & Exact Antipodal Schwinger-Dyson LSI Phase Separation",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "lattice-yang-mills-functional-inequalities",
+      "statement": "Phi(x)+3cb = cb(x+1)(3-(1-c)b(1-x)) gives cut-locus-immune BBCG C_P(SU(2);beta) <= 7/(3 beta) + O(beta^{-3/2}); exact antipodal Schwinger-Dyson gives C_LS(SU(2)) >= 1/3, C_LS(K_4) >= 2/9, C_LS^HS(SU(2k)) >= N/(N^2-1) for all beta>0, matched by uniform Theta(1) CGWW limsup C_LS <= pi^2/3.",
+      "verification": "Lean 4.36.0 (YmD4LyapunovBeta0HeatKernel.lean) + zero-float Q (5ceab26c93b5c894)",
+      "repo": "https://github.com/lluiseriksson/ym-d4-lyapunov-beta0-heatkernel"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-YM-VEXT-PFLIP-LAPLACIAN-BOUNDARY",
+      "title": "Exact All-N V_ext p-Flip Saddle Laplacian & N<=4 vs N>=5 Boundary with Smooth Surgery",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "lattice-yang-mills-functional-inequalities",
+      "statement": "Delta_HS V_ext(U_{p,N-p}) = (N+1)(N-2p-1)/(N(p+1)) for even p>=2: strictly negative for SU(2)(-3/2), SU(3)(-8/9), SU(4)(-5/12), marginal 0 at SU(5), positive for N>=6 (+7/18 at SU(6)), fixed globally on SU(5),SU(6) via smooth saddle surgery.",
+      "verification": "Lean 4.36.0 (YmD4LyapunovBeta0HeatKernel.lean) + zero-float Q (5ceab26c93b5c894)",
+      "repo": "https://github.com/lluiseriksson/ym-d4-lyapunov-beta0-heatkernel"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-YM-D4-1LOOP-UNIVERSAL-BETA0-LAMBDA",
+      "title": "Infinite-Volume 4D D4 1-Loop Tadpole, Equipartition Softening -11/64, Universal b_0, and Lambda_{D4}/Lambda_{Z4}",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "lattice-yang-mills-perturbation-theory",
+      "statement": "p_hat_{D4}^2(k) = (2/3)(6 - sum_{i<j} cos k_i cos k_j) has exact O(k^4) SO(4) isotropy, 14-digit tadpole I_{D4}^vol = 0.19548741211077, optical gap >=9, softening c_soft^{D4} = -11/64 (N^2-1)/N, live 12-link Harper b_0 = 11N/(48 pi^2), and Lambda_{D4}^vol/Lambda_{Z4} in [0.2669, 0.3435].",
+      "verification": "Lean 4.36.0 (YmD4LyapunovBeta0HeatKernel.lean) + zero-float Q (5ceab26c93b5c894)",
+      "repo": "https://github.com/lluiseriksson/ym-d4-lyapunov-beta0-heatkernel"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-YM-D4-HK-TERMINATION-MK-9X-BE-SU5-OVERLAP",
+      "title": "4D D4 Heat-Kernel All-Order K_4 Termination, Kadanoff-Migdal Conjugacy, and 9.3x BE Expansion Closing SU(5)",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "lattice-yang-mills-heat-kernel-rg",
+      "statement": "4D D4 heat-kernel K_t(U_tri) has unconditional 24-mirror & chessboard RP, exact K_4 perturbative termination F_2=...=F_inf=0, Kadanoff-Migdal conjugacy gamma_K'(gamma)=(1/2)gamma_M'(2gamma) with 3-loop -(3N^2-2)/(2880 N^2), and 9.13x-9.33x BE expansion over Wilson Z^4 creating an exact SU(5) overlap window (2.369875, 2.430194).",
+      "verification": "Lean 4.36.0 (YmD4LyapunovBeta0HeatKernel.lean) + zero-float Q (5ceab26c93b5c894)",
+      "repo": "https://github.com/lluiseriksson/ym-d4-lyapunov-beta0-heatkernel"
     }
   ],
-  "updated_at": "2026-12-01T11:44:00Z"
+  "updated_at": "2026-12-01T12:08:16Z"
 }
