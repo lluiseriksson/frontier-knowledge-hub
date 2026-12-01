@@ -1,0 +1,181 @@
+{
+  "overall": "ALL PASS",
+  "sha256": "8b3896241bd728315f4db7328cfa8811ed36e615cf291cff24e797ae905bb191",
+  "target_paper": "arXiv:2611.41508",
+  "theorem_1_burnside_deuring_and_ogg_upgrade": {
+    "fp_calibration_matches": 13,
+    "paper_ogg_bound": 396,
+    "prop22_killed_by_L_exact_no_magma": {
+      "C_F4": 12,
+      "L_exact": 36,
+      "N": 189,
+      "SS": 24,
+      "exact_F4": 36,
+      "p": 2,
+      "threshold": 35
+    },
+    "sharp_ogg_max_survivor": 389,
+    "status": "PASS",
+    "survivors_201_to_396_L_exact": 80,
+    "survivors_201_to_396_std_ogg": 89,
+    "table1_exact_matches": 32,
+    "table1_exact_ss_cusp_tight_levels": [
+      224,
+      225,
+      248,
+      256,
+      261,
+      343
+    ],
+    "table1_killed_by_L_exact_no_sage": 9,
+    "table1_killed_levels": [
+      224,
+      225,
+      234,
+      248,
+      256,
+      261,
+      301,
+      305,
+      343
+    ]
+  },
+  "theorem_2_castelnuovo_severi_and_N219_upgrade": {
+    "new_C_gonality_upgrade": {
+      "N": 219,
+      "cs_bound": "23 >= 2*8 + 7 = 23",
+      "d": 219,
+      "g": 23,
+      "g_plus": 8,
+      "h_minus_219": 4,
+      "h_minus_876": 12,
+      "r_219": 16
+    },
+    "pairs": [
+      {
+        "N": 174,
+        "d": 87,
+        "g": 27,
+        "g_quot": 8,
+        "margin_g_minus_2gp": 11,
+        "r": 24
+      },
+      {
+        "N": 186,
+        "d": 62,
+        "g": 29,
+        "g_quot": 11,
+        "margin_g_minus_2gp": 7,
+        "r": 16
+      },
+      {
+        "N": 204,
+        "d": 68,
+        "g": 31,
+        "g_quot": 12,
+        "margin_g_minus_2gp": 7,
+        "r": 16
+      },
+      {
+        "N": 210,
+        "d": 14,
+        "g": 41,
+        "g_quot": 17,
+        "margin_g_minus_2gp": 7,
+        "r": 16
+      },
+      {
+        "N": 222,
+        "d": 111,
+        "g": 35,
+        "g_quot": 10,
+        "margin_g_minus_2gp": 15,
+        "r": 32
+      },
+      {
+        "N": 240,
+        "d": 80,
+        "g": 37,
+        "g_quot": 15,
+        "margin_g_minus_2gp": 7,
+        "r": 16
+      },
+      {
+        "N": 259,
+        "d": 259,
+        "g": 23,
+        "g_quot": 8,
+        "margin_g_minus_2gp": 7,
+        "r": 16
+      },
+      {
+        "N": 267,
+        "d": 89,
+        "g": 29,
+        "g_quot": 9,
+        "margin_g_minus_2gp": 11,
+        "r": 24
+      },
+      {
+        "N": 275,
+        "d": 275,
+        "g": 25,
+        "g_quot": 9,
+        "margin_g_minus_2gp": 7,
+        "r": 16
+      },
+      {
+        "N": 293,
+        "d": 293,
+        "g": 24,
+        "g_quot": 8,
+        "margin_g_minus_2gp": 8,
+        "r": 18
+      },
+      {
+        "N": 295,
+        "d": 295,
+        "g": 29,
+        "g_quot": 11,
+        "margin_g_minus_2gp": 7,
+        "r": 16
+      },
+      {
+        "N": 219,
+        "d": 219,
+        "g": 23,
+        "g_quot": 8,
+        "margin_g_minus_2gp": 7,
+        "r": 16
+      }
+    ],
+    "prop24_proof_text_repair": "f: X_0(N) -> P^1 and pi: X_0(N) -> X_0(N)/w_d (fixing copy-paste X_0(N)/w_d -> X_0(N)/<w_d,w_d'>)",
+    "status": "PASS",
+    "verified_pairs_count": 12
+  },
+  "theorem_3_sec3_exact_certificates": {
+    "N133": {
+      "cusps": 4,
+      "g": 11,
+      "g_plus": 5,
+      "r": 4
+    },
+    "N145": {
+      "cusps": 4,
+      "g": 13,
+      "g_plus": 5,
+      "g_w29": 4,
+      "r_145": 8,
+      "r_29": 12
+    },
+    "N163": {
+      "cuspidal_torsion": 27,
+      "cusps": 2,
+      "g": 13,
+      "g_plus": 6,
+      "r_163": 4
+    },
+    "status": "PASS"
+  },
+  "title": "Modular Curves X_0(N) with gonality 7"
+}
