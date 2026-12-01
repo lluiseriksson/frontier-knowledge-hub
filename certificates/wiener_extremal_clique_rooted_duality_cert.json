@@ -1,0 +1,179 @@
+{
+  "T1_clique_rooted_asymptotics": {
+    "bfs_identity_checks": 5,
+    "exact_mu_nu_table_r2_to_11": {
+      "10": {
+        "R_opt": "15/2",
+        "b_opt": 51,
+        "cs_exact_equality": false,
+        "m_opt": 2,
+        "mu_r": "765/2",
+        "nu_r": "476"
+      },
+      "11": {
+        "R_opt": "17/2",
+        "b_opt": 61,
+        "cs_exact_equality": false,
+        "m_opt": 2,
+        "mu_r": "1037/2",
+        "nu_r": "2527/4"
+      },
+      "2": {
+        "R_opt": "1",
+        "b_opt": 1,
+        "cs_exact_equality": true,
+        "m_opt": 2,
+        "mu_r": "1",
+        "nu_r": "4"
+      },
+      "3": {
+        "R_opt": "2",
+        "b_opt": 3,
+        "cs_exact_equality": true,
+        "m_opt": 2,
+        "mu_r": "6",
+        "nu_r": "27/2"
+      },
+      "4": {
+        "R_opt": "5/2",
+        "b_opt": 7,
+        "cs_exact_equality": false,
+        "m_opt": 2,
+        "mu_r": "35/2",
+        "nu_r": "63/2"
+      },
+      "5": {
+        "R_opt": "7/2",
+        "b_opt": 11,
+        "cs_exact_equality": false,
+        "m_opt": 2,
+        "mu_r": "77/2",
+        "nu_r": "243/4"
+      },
+      "6": {
+        "R_opt": "9/2",
+        "b_opt": 16,
+        "cs_exact_equality": false,
+        "m_opt": 2,
+        "mu_r": "72",
+        "nu_r": "209/2"
+      },
+      "7": {
+        "R_opt": "5",
+        "b_opt": 24,
+        "cs_exact_equality": false,
+        "m_opt": 2,
+        "mu_r": "120",
+        "nu_r": "165"
+      },
+      "8": {
+        "R_opt": "6",
+        "b_opt": 31,
+        "cs_exact_equality": false,
+        "m_opt": 2,
+        "mu_r": "186",
+        "nu_r": "245"
+      },
+      "9": {
+        "R_opt": "7",
+        "b_opt": 39,
+        "cs_exact_equality": false,
+        "m_opt": 2,
+        "mu_r": "273",
+        "nu_r": "348"
+      }
+    },
+    "status": "PASS"
+  },
+  "T2_mu_r_variational_bounds": {
+    "cambie_mu_r_all_beat_4_9_lb": true,
+    "dyadic_discrete_ratios": {
+      "10": "153/400",
+      "20": "671/1600",
+      "40": "4342/9909",
+      "5": "77/250",
+      "80": "4347/9722"
+    },
+    "dyadic_rational_bound": "715/1568",
+    "status": "PASS"
+  },
+  "T3_cycle_vs_tree_2d": {
+    "algebraic_even_threshold_d": 206,
+    "algebraic_odd_threshold_d": 251,
+    "exact_dp_d3_to_13": {
+      "10": {
+        "W_cycle": 1000,
+        "W_tree": 995,
+        "cycle_beats_tree": true
+      },
+      "11": {
+        "W_cycle": 1331,
+        "W_tree": 1306,
+        "cycle_beats_tree": true
+      },
+      "12": {
+        "W_cycle": 1728,
+        "W_tree": 1709,
+        "cycle_beats_tree": true
+      },
+      "13": {
+        "W_cycle": 2197,
+        "W_tree": 2148,
+        "cycle_beats_tree": true
+      },
+      "3": {
+        "W_cycle": 27,
+        "W_tree": 29,
+        "cycle_beats_tree": false
+      },
+      "4": {
+        "W_cycle": 64,
+        "W_tree": 67,
+        "cycle_beats_tree": false
+      },
+      "5": {
+        "W_cycle": 125,
+        "W_tree": 127,
+        "cycle_beats_tree": false
+      },
+      "6": {
+        "W_cycle": 216,
+        "W_tree": 220,
+        "cycle_beats_tree": false
+      },
+      "7": {
+        "W_cycle": 343,
+        "W_tree": 342,
+        "cycle_beats_tree": true
+      },
+      "8": {
+        "W_cycle": 512,
+        "W_tree": 516,
+        "cycle_beats_tree": false
+      },
+      "9": {
+        "W_cycle": 729,
+        "W_tree": 721,
+        "cycle_beats_tree": true
+      }
+    },
+    "exact_rational_dual_even_count_14_to_204": 96,
+    "exact_rational_dual_odd_count_11_to_249": 120,
+    "four_piece_G1": "809/400",
+    "status": "PASS"
+  },
+  "T4_d5_threshold": {
+    "all_n_ge_21_closed": true,
+    "exact_dp_n6_to_24_tie_at_20": {
+      "W_crt": 644,
+      "W_tree": 644,
+      "diff": 0,
+      "k_opt": 3
+    },
+    "k3_beats_tree_ub_n25_to_200": 176,
+    "status": "PASS"
+  },
+  "overall": "ALL PASS",
+  "paper": "arXiv:2611.41641v1 (Stijn Cambie, math.CO)",
+  "sha256": "e2fd75defb48560316245d10fdad6cb6d978594e73306199b29acc736863909f"
+}

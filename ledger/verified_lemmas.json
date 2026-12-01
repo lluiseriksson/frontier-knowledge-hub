@@ -3275,7 +3275,66 @@
         ],
         "classical_choice": false
       }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-CAMBIE-CLIQUE-ROOTED-ASYMPTOTICS-NU-R",
+      "domain": "extremal-graph-theory-wiener-index",
+      "title": "Exact Clique-Rooted Tree Wiener Identity, Odd-Diameter Asymptotics (r+1/2)n^2 - 2*sqrt(nu_r)*n^(3/2), & Exact nu_2=4, nu_3=27/2 Tie-Breaking",
+      "statement": "For every clique-rooted tree G with branch orders t_i summing to n, 2*W(G) = n^2 + 2*n*sum D_i - sum(t_i^2 + 2*Phi(B_i)). Consequently, max_{CRT, diam=2r+1} W(G) = (r+1/2)n^2 - 2*sqrt(nu_r)*n^(3/2) + O_r(n) with universal Cauchy-Schwarz floor sqrt(nu_r) >= sqrt(mu_r) + sqrt(r/2), exact equality nu_2=4 and nu_3=27/2 at m*=2 double-branches per clique vertex (uniquely selecting (3,2) over (4,3/2) at r=3), and exact Pareto-DP values for r=2..11.",
+      "lean_file": "contributions/2026-12-01_wiener-extremal-clique-rooted-duality-and-thresholds/lean/WienerExtremalDuality.lean",
+      "lean_decls": [
+        "WienerExtremalDuality.crt_wiener_identity_exact",
+        "WienerExtremalDuality.crt_cauchy_schwarz_floor_exact",
+        "WienerExtremalDuality.crt_nu2_exact",
+        "WienerExtremalDuality.crt_nu3_exact_and_tiebreak"
+      ],
+      "python_verifier": "contributions/2026-12-01_wiener-extremal-clique-rooted-duality-and-thresholds/src/verify_wiener_extremal_duality.py",
+      "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice, [propext, Quot.sound]) + pure-stdlib exact-Z/Q (SHA256-16: e2fd75defb485603)",
+      "source_repo": "arXiv:2611.41641v1 (Stijn Cambie, Conj. 1 & Thm. fixed-diameter-asymptotics)"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-CAMBIE-MU-R-VARIATIONAL-SANDWICH",
+      "domain": "extremal-graph-theory-wiener-index",
+      "title": "Universal Level-Wise Cauchy-Schwarz Lower Bound mu_r >= (sum sqrt(k))^2 > (4/9)(r-1)^3 & Explicit Dyadic Binary-Tree Upper Bound",
+      "statement": "For every r>=2 and every r-branch skeleton S of arbitrary degrees, level-wise Cauchy-Schwarz yields R(S) >= sum_{l=1}^{r-1} 1/N(l) and hence mu_r >= (sum_{k=1}^{r-1} sqrt(k))^2 > (4/9)(r-1)^3. Conversely, explicit dyadic binary trees achieve J_dyadic(3/8) = 715/1568 < 46/100 and optimal (7+2*sqrt(7))/27 < 4553/10000.",
+      "lean_file": "contributions/2026-12-01_wiener-extremal-clique-rooted-duality-and-thresholds/lean/WienerExtremalDuality.lean",
+      "lean_decls": [
+        "WienerExtremalDuality.list_cauchy_schwarz",
+        "WienerExtremalDuality.dyadic_upper_bound_exact"
+      ],
+      "python_verifier": "contributions/2026-12-01_wiener-extremal-clique-rooted-duality-and-thresholds/src/verify_wiener_extremal_duality.py",
+      "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice, 1 literally 0-axiom) + pure-stdlib exact-Z/Q (SHA256-16: e2fd75defb485603)",
+      "source_repo": "arXiv:2611.41641v1 (Stijn Cambie, skeleton constant mu_r)"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-CAMBIE-N2D-CYCLE-VS-TREE-CLASSIFICATION",
+      "domain": "extremal-graph-theory-wiener-index",
+      "title": "5-Line Linear-Duality Theorem, 4-Piece Rational Certificate (G(1)=809/400>2), & Complete All-d n=2d Cycle-vs-Tree Classification",
+      "statement": "For every integer d>=3, max_{|V(T)|=2d, diam(T)=d} W(T) < W(C_{2d}) = d^3 iff d=7 or d>=9 (trees win only for d in {3,4,5,6,8}). Proved unconditionally via linear duality M^2/N >= 2*a*M - a^2*N with an explicit 4-piece pure-rational piecewise-linear certificate (G(1)=809/400>2) closing all even d>=206 & all odd d>=251 algebraically, 216 exact rational duals for 11<=d<=249, and exact DP for d<=13.",
+      "lean_file": "contributions/2026-12-01_wiener-extremal-clique-rooted-duality-and-thresholds/lean/WienerExtremalDuality.lean",
+      "lean_decls": [
+        "WienerExtremalDuality.linear_duality_tangent",
+        "WienerExtremalDuality.four_piece_dual_nodes_exact",
+        "WienerExtremalDuality.cycle_beats_tree_all_large_d"
+      ],
+      "python_verifier": "contributions/2026-12-01_wiener-extremal-clique-rooted-duality-and-thresholds/src/verify_wiener_extremal_duality.py",
+      "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice, 1 literally 0-axiom) + pure-stdlib exact-Z/Q (SHA256-16: e2fd75defb485603)",
+      "source_repo": "arXiv:2611.41641v1 (Stijn Cambie, Conclusion remark on C_{2d})"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-CAMBIE-D5-TREE-VS-CRT-CROSSOVER",
+      "domain": "extremal-graph-theory-wiener-index",
+      "title": "Complete All-n Proof of Cambie d=5 Tree-vs-Clique-Rooted-Tree Crossover (Exact Tie 644=644 at n=20; K_3-CRT Strictly Wins for All n>=21)",
+      "statement": "Every tree of diameter 5 and order n>=2 satisfies W(T) <= (9/4)n^2 - 5n + 2 - 2(n-2)sqrt(n-1). Balanced K_3-rooted trees strictly beat this universal tree upper bound for all n>=25, while exact DP certifies Tree > CRT for 6<=n<=19, exact tie 644=644 at n=20, and K_3-CRT > Tree for 21<=n<=24.",
+      "lean_file": "contributions/2026-12-01_wiener-extremal-clique-rooted-duality-and-thresholds/lean/WienerExtremalDuality.lean",
+      "lean_decls": [
+        "WienerExtremalDuality.d5_tree_universal_upper_bound",
+        "WienerExtremalDuality.d5_small_n_exact_dp_cert"
+      ],
+      "python_verifier": "contributions/2026-12-01_wiener-extremal-clique-rooted-duality-and-thresholds/src/verify_wiener_extremal_duality.py",
+      "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice, 1 literally 0-axiom) + pure-stdlib exact-Z/Q (SHA256-16: e2fd75defb485603)",
+      "source_repo": "arXiv:2611.41641v1 (Stijn Cambie, Introduction d=5 threshold conjecture)"
     }
   ],
-  "updated_at": "2026-12-01T10:57:30Z"
+  "updated_at": "2026-12-01"
 }
