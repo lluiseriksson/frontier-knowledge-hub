@@ -5849,6 +5849,48 @@
       "statement": "0-axiom Lean 4 kernel certificate for C_2 x C_3 (n=6): non-atomistic yet F(H)=empty and zero non-join CJ-twins, strictly extending Proposition 4.7.",
       "lean_file": "contributions/2026-12-01_semilattice_power_monoids_codomains_rigidity/lean/SemilatticePowerMonoidsSharp.lean",
       "axioms": []
+    },
+    {
+      "id": "LEM-2026-12-01-356",
+      "contribution": 132,
+      "source": "arXiv:2611.39807",
+      "name": "extraspecial_2_1_4_minus_order5_aut_cert",
+      "statement": "0-axiom Lean 4 exhaustive kernel certificate of E_1 = 2^{1+4}_- (order 32) via exact shift-invariant bilinear cocycle beta on zero-sum hyperplane W_1 subset F_2^5, proving alpha_1(u,s)=(sigma u, s) is an irreducible order-5 automorphism centralizing Z(E_1)=C_2.",
+      "lean_file": "contributions/2026-12-01_conjecture_c_minimal_counterexample_and_family/lean/ConjectureCSharp.lean",
+      "axioms": []
+    },
+    {
+      "id": "LEM-2026-12-01-357",
+      "contribution": 132,
+      "source": "arXiv:2611.39807",
+      "name": "covering_union_bound_min_6_factors / odd_square_minus_one_div_4 / coprime3_square_minus_one_div_3",
+      "statement": "Exact global minimality theorem: every quotient of order <= 4 has ord_e(p) <= 2 (forcing d_j <= 1), so |Q_j| >= 5 for all j, whence covering union bound a + k <= 1 + sum |K_j| with 5*sum|K_j| <= k*a forces k >= 6.",
+      "lean_file": "contributions/2026-12-01_conjecture_c_minimal_counterexample_and_family/lean/ConjectureCSharp.lean",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "LEM-2026-12-01-358",
+      "contribution": 132,
+      "source": "arXiv:2611.39807",
+      "name": "primitivity_p_part_strict / class_size_p_part_strict / cqxq_covering_exact",
+      "statement": "General prime q >= 5 infinite family identities (q^2 + (q+1) = 1 + (q+1)*q, p^d < p^(2d), p < p^d for d >= 2), paired with constructive Sp_6(F_p) verification for all 8 primes at q=7.",
+      "lean_file": "contributions/2026-12-01_conjecture_c_minimal_counterexample_and_family/lean/ConjectureCSharp.lean",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "LEM-2026-12-01-359",
+      "contribution": 132,
+      "source": "arXiv:2611.39807",
+      "name": "exact_order_and_degree_reduction_cert",
+      "statement": "0-axiom Lean 4 exact integer certificate verifying 32*|G_Riad| = 37^5*|G_min| (>2,166,998x order reduction to 1.11e28) and 4*D_Riad = 37^2*D_min (342.25x degree reduction).",
+      "lean_file": "contributions/2026-12-01_conjecture_c_minimal_counterexample_and_family/lean/ConjectureCSharp.lean",
+      "axioms": []
     }
   ],
   "updated_at": "2026-12-01T16:35:00Z"
