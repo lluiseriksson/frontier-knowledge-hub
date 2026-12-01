@@ -4811,6 +4811,54 @@
         ],
         "classical_choice": false
       }
+    },
+    {
+      "id": "LEM-2026-12-01-280",
+      "contribution": 109,
+      "source": "arXiv:2611.38062",
+      "name": "frobenius_two_three_universal / low_degree_flat_set_m2 / extended_congruence_threshold_gain / exceptional_A28_flat_spot_verified",
+      "statement": "Extended congruence mod q^{M(m,N)} + Frobenius {2,3} upgrades strict unimodality of A_{m,N}(q) from k>N down to optimal k=2 (for m=0 or m>=3; exact flat spots {1,2} for m=1, {1,3} for m=2) for N>=1000; exhaustive N<=50 scan finds exactly 20 exceptional pairs (max N=8, largest non-q-binomial A_{2,8} certified 0-axiom in Lean 4).",
+      "lean_file": "contributions/2026-12-01_q-super-catalan-strict-unimodality-log-concavity-and-exact-moments/lean/QSuperCatalanSharp.lean",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "LEM-2026-12-01-281",
+      "contribution": 109,
+      "source": "arXiv:2611.38062",
+      "name": "log_concavity_dichotomy_partition",
+      "statement": "Complete unconditional iff classification: A_{m,n}(q) is log-concave iff {m,n} in {(0,0),(0,1),(1,1),(1,2)}; every other pair fails via a_1^2-a_0*a_2=-1 or a_2^2-a_1*a_3=-1.",
+      "lean_file": "contributions/2026-12-01_q-super-catalan-strict-unimodality-log-concavity-and-exact-moments/lean/QSuperCatalanSharp.lean",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "LEM-2026-12-01-282",
+      "contribution": 109,
+      "source": "arXiv:2611.38062",
+      "name": "exact_variance_closed_form / variance_cubic_sos_and_bracket / fourth_cumulant_strictly_platykurtic",
+      "statement": "Exact variance (2m^3+2n^3-m^2n-mn^2+m^2-mn+n^2)/12 with global SOS lower bound >0.12255 N^3 (sharp minimum (98-7*sqrt(7))/648 at alpha*=(1+sqrt(7))/6) and exact strictly negative 4th cumulant kappa_4(A_{m,n})<0 for all (m,n)!=(0,0).",
+      "lean_file": "contributions/2026-12-01_q-super-catalan-strict-unimodality-log-concavity-and-exact-moments/lean/QSuperCatalanSharp.lean",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "LEM-2026-12-01-283",
+      "contribution": 109,
+      "source": "arXiv:2611.38062",
+      "name": "signed_q_minus_1_valuation_dichotomy / wh1_exact_mean_and_variance_witnesses",
+      "statement": "Exact (1+q)-valuation dichotomy v_{1+q}(A_{m,n})=D mod 2 yielding A_{2a,2b}(-1)=A_{a,b}(1) and 0 otherwise, plus exact W_h(1) hypergeometric-pair mean and variance closed forms.",
+      "lean_file": "contributions/2026-12-01_q-super-catalan-strict-unimodality-log-concavity-and-exact-moments/lean/QSuperCatalanSharp.lean",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
     }
   ],
   "updated_at": "2026-12-01T14:21:00Z"
