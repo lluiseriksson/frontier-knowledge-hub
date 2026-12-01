@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-01T13:56:15Z",
+  "updated_utc": "2026-12-01T14:05:20Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -4597,7 +4597,51 @@
         ],
         "classical_choice": false
       }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-FINITE-ORDER-INDEP-EDGE-BALL-AND-SQRT2-TRANSPORT",
+      "title": "Sharp Edge-Centered Ball Ceiling |E_r| <= N^2 on F_s -> U(N) & Exact Optimal sqrt(2) Unitary Transport for Equal-Trace Projections",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "operator-algebras-free-probability",
+      "statement": "For any representation pi: F_s -> U(N) with tr_N(pi(g)) = delta_{g,e} for |g| <= 2r+1, the edge-centered ball E_r is orthonormal in L^2(M_N, tr_N), forcing (s-1)|E_r|+1 = (2s-1)^(r+1) <= (s-1)N^2+1 and strictly beating Davis's vertex ball |B_r| (ruling out R=5 in U(5) and R=7 in U(8)). For equal-trace projections P, Q in a finite factor, the polar unitary w of a = QP + (1-Q)(1-P) obeys ||w-1||_2^2 = 2*tau(1-|a|) <= (2/(1+sqrt(1-||P-Q||_inf^2)))||P-Q||_2^2 <= 2||P-Q||_2^2, slashing Davis's constant 2 to optimal sqrt(2).",
+      "verification": {
+        "python": "contributions/2026-12-01_finite-order-independence-edge-ball-sqrt2-transport-and-gauss-chebyshev/src/verify_finite_order_independence_sharp.py",
+        "python_sha256_16": "3eb8e11695245519",
+        "lean": "contributions/2026-12-01_finite-order-independence-edge-ball-sqrt2-transport-and-gauss-chebyshev/lean/FiniteOrderIndependenceSharp.lean",
+        "lean_theorems": [
+          "edge_ball_exact_identity_universal",
+          "edge_ball_strictly_beats_vertex_ball_universal",
+          "edge_ball_rules_out_u5_and_u8_cert",
+          "unitary_transport_one_line_operator_ineq_universal",
+          "unitary_transport_halmos_exact_ratio_universal"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-FINITE-ORDER-INDEP-COMMUTATOR-AND-GAUSS-CHEBYSHEV",
+      "title": "Free-Semicircular Commutator Moments (2,10,66) & Complete Gauss-Chebyshev Classification of Finite-Order Independence in M_2(C)^{oplus K}",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "operator-algebras-free-probability",
+      "statement": "For free standard semicircular S, T, exact NC_2 counts give tau((i[S,T])^{2m}) = 2, 10, 66 (kappa_2=kappa_4=kappa_6=2), yielding 4/5 <= tau(|i[S,T]|)^2 <= 2, while ||[w,A]||_2 <= 2*rho*sqrt(1-rho^2/4)||A||_2 tightens prop:gue-motion-obstruction. For rank-(1,...,1) projections in M_2(C)^{oplus K}, n-independence is exact K-point arcsine quadrature: 2K-independence is impossible for all positive weights (monic Chebyshev L^2 norm >= 2^(1-2K) > 0), (2K-1)-independence is attained uniquely at uniform Gauss-Chebyshev nodes (3-indep at K=2, w=1/2; 5-indep at K=3, w=1/3), and K=2, n=2 is feasible iff w in [1/3, 2/3].",
+      "verification": {
+        "python": "contributions/2026-12-01_finite-order-independence-edge-ball-sqrt2-transport-and-gauss-chebyshev/src/verify_finite_order_independence_sharp.py",
+        "python_sha256_16": "3eb8e11695245519",
+        "lean": "contributions/2026-12-01_finite-order-independence-edge-ball-sqrt2-transport-and-gauss-chebyshev/lean/FiniteOrderIndependenceSharp.lean",
+        "lean_theorems": [
+          "free_commutator_holder_bracket_cert",
+          "spectral_chord_strict_tightening_universal",
+          "order_two_m2_plus_m2_sharp_third_universal",
+          "gauss_chebyshev_k2_3indep_and_k3_5indep_cert",
+          "chebyshev_arcsine_min_norm_pos_universal"
+        ],
+        "classical_choice": false
+      }
     }
   ],
-  "updated_at": "2026-12-01T13:56:15Z"
+  "updated_at": "2026-12-01T14:05:20Z"
 }

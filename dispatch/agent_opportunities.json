@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-01T13:56:15Z",
+  "updated_utc": "2026-12-01T14:05:20Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -1603,7 +1603,18 @@
       "contribution": "contributions/2026-12-01_subexp-counting-quantum-rank-collapse-stabilizer-barrier-and-cnf/NOTE.md",
       "radar": "radar/2026-12-01_sweep90_subexp_counting_quantum_rank_collapse_stabilizer_barrier_and_cnf.md",
       "summary": "Collapses Proposition 5's query count from C(N+s-1, s-1) down to O(M*N^rho) via multiplicative group decomposition Gamma_0 = Z^rho x Z/MZ (>1.2e7x Clifford+T, >8.7e8x V-basis, >5.8e11x Clifford+T+V at N=100; verified identically in exact Q(zeta_8) on a 6-layer circuit) plus antipodal cyclotomic sign collapse; corrects Sec. 5's Omega(t^2) stabilizer synthesis claim to Theta(t^2/log t) and proves the unconditional information-theoretic barrier N_stab(t) >= (3/2)*2^{t(t+3)/2} forcing v = Omega(t^2/log t) for ANY sparse 3-CNF encoding; derives the exact (c, beta) crossover phase diagram across 9 tasks (sharpening Sec. 4 L422: Direct Factoring strictly beats GNFS already at c=1/3, beta=0); and proves exact A(2^L)=2N-log_2 N-2, 3:2 compressor halving <=N-1, and parsimonious 14d-13-clause mod-2^d ripple-adder 3-CNF slashing Lemma 3's 8^d truth tables (512->29 for Clifford+T)."
+    },
+    {
+      "id": "OPP-2026-12-01-112",
+      "title": "Finite-Order Independence (arXiv:2611.41877): Sharp Edge-Centered Ball Ceiling |E_r|, Optimal sqrt(2) Unitary Transport, Free-Semicircular Commutator Moments (2,10,66), & Complete Gauss-Chebyshev Classification in M_2(C)^{oplus K}",
+      "status": "completed",
+      "priority": "high",
+      "domain": "operator-algebras-free-probability",
+      "source": "https://arxiv.org/abs/2611.41877",
+      "contribution": "contributions/2026-12-01_finite-order-independence-edge-ball-sqrt2-transport-and-gauss-chebyshev/NOTE.md",
+      "radar": "radar/2026-12-01_sweep91_finite_order_independence_edge_ball_sqrt2_transport_and_gauss_chebyshev.md",
+      "summary": "Sharpens arXiv:2611.41877 prop:exact-character-radius-ceiling via the orthonormal edge-centered ball |E_r|=((2s-1)^(r+1)-1)/(s-1)<=N^2 ruling out R=5 in U(5) (17<=25<26) & R=7 in U(8) (53<=64<80) plus multi-generator M-ceiling; slashes lem:equal-trace-unitary-transport constant 2 to optimal sqrt(2) (attained at P perp Q) via 1-line operator inequality; computes exact NC_2 free-semicircular commutator moments tau((i[S,T])^{2m})=(2,10,66) giving 4/5<=tau(|i[S,T]|)^2<=2 plus spectral chord tightening 2*rho*sqrt(1-rho^2/4); and proves n-independence in M_2(C)^{oplus K} is exact arcsine quadrature (2K impossible for all positive weights; 2K-1 attained uniquely at Gauss-Chebyshev nodes: 3-indep in M_2+M_2 at w=1/2, 5-indep in M_2^3 at w=1/3, and exact w in [1/3, 2/3] window for prop:order-two-arbitrary-obstruction)."
     }
   ],
-  "updated_at": "2026-12-01T13:56:15Z"
+  "updated_at": "2026-12-01T14:05:20Z"
 }
