@@ -167,7 +167,7 @@
         "CERT-1-SHARP-MARGIN-AND-BIGR",
         "CERT-3-PARITY-GAMES-AND-SIGN-ORACLE-EXACT-Q"
       ],
-      "trust_base": "Zero-dependency Lean 4.36.0 (13/13 theorems, 0 sorry, 0 warnings, 0 Classical.choice \u2014 [propext, Quot.sound] only) + exact zero-float Q verifier",
+      "trust_base": "Zero-dependency Lean 4.36.0 (13/13 theorems, 0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact zero-float Q verifier",
       "confidence": "formal"
     },
     {
@@ -185,7 +185,7 @@
       "certificates": [
         "CERT-2-DUAL-EXTREMAL-IMPOSSIBILITY"
       ],
-      "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 warnings, 0 Classical.choice \u2014 [propext, Quot.sound] only) + exact Q Bellman witnesses",
+      "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact Q Bellman witnesses",
       "confidence": "formal"
     },
     {
@@ -203,7 +203,7 @@
       "certificates": [
         "CERT-3-COMPLETE-POSITIVE-SLOPE-ETF-CLASSIFICATION"
       ],
-      "trust_base": "Zero-dependency Lean 4.36.0 (14/14 theorems, 0 sorry, 0 warnings, 0 Classical.choice \u2014 [propext, Quot.sound] only) + exact zero-float verifier",
+      "trust_base": "Zero-dependency Lean 4.36.0 (14/14 theorems, 0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact zero-float verifier",
       "confidence": "formal"
     },
     {
@@ -448,7 +448,7 @@
       "id": "LEM-ERIKSSON-2026-ERH-CM-LIFT-INERTIA-BARRIER",
       "title": "Exact CM-Lift Characterization (Automatic Odd-Order Conjugation-Invariant ERH), Closure of C_CM, & Quantitative Signature-Inertia Obstruction min_c q(H_c) = r_1^- + r_2 - m_sigma",
       "domain": "Algebraic Number Theory / CM Fields / Quadratic Forms",
-      "statement": "(1) For any CM field K (k = K^+, complex conjugation c) and finite-order ray-class character psi of K with cyclic class field L/K, L is CM <=> (psi o c = psi and all archimedean c_v in Gal(L/k) agree) <=> psi = xi o N_{K/k} for a uniform-sign character xi of k <=> Gal(L/k) ~= Gal(L/K) x <c_L>. When psi o c = psi and ord(psi) is ODD, C_m x C_2 has a unique involution so L is ALWAYS CM and ERH holds for L_K(s, psi) (strictly generalizing AxiomMath's cm_normTwist). Sharpness is witnessed by even-order m=2 D_8 field Q(sqrt(5), i, sqrt((1+sqrt(5))/2)) and anti-invariant D_{2m} (m>=3); (2) C_CM is closed under subfields, composita, and Galois closures, giving Off-Line Artin Holomorphy & ERH for every Dedekind zeta quotient zeta_K/zeta_F in C_CM; (3) Quantifying AxiomMath/erh-preprint \u00a75.4: for any number field K of signature (r_1, r_2) and involution sigma in Aut(K), the non-degenerate K-compatible sigma-Hermitian trace form H_c(x,y) = Tr_{K/Q}(c x sigma(y)) satisfies min_{c in (K^sigma)^*} q(H_c) = r_1^- + (r_2 - m_sigma), which vanishes iff K in C_CM and sigma = c_K.",
+      "statement": "(1) For any CM field K (k = K^+, complex conjugation c) and finite-order ray-class character psi of K with cyclic class field L/K, L is CM <=> (psi o c = psi and all archimedean c_v in Gal(L/k) agree) <=> psi = xi o N_{K/k} for a uniform-sign character xi of k <=> Gal(L/k) ~= Gal(L/K) x <c_L>. When psi o c = psi and ord(psi) is ODD, C_m x C_2 has a unique involution so L is ALWAYS CM and ERH holds for L_K(s, psi) (strictly generalizing AxiomMath's cm_normTwist). Sharpness is witnessed by even-order m=2 D_8 field Q(sqrt(5), i, sqrt((1+sqrt(5))/2)) and anti-invariant D_{2m} (m>=3); (2) C_CM is closed under subfields, composita, and Galois closures, giving Off-Line Artin Holomorphy & ERH for every Dedekind zeta quotient zeta_K/zeta_F in C_CM; (3) Quantifying AxiomMath/erh-preprint §5.4: for any number field K of signature (r_1, r_2) and involution sigma in Aut(K), the non-degenerate K-compatible sigma-Hermitian trace form H_c(x,y) = Tr_{K/Q}(c x sigma(y)) satisfies min_{c in (K^sigma)^*} q(H_c) = r_1^- + (r_2 - m_sigma), which vanishes iff K in C_CM and sigma = c_K.",
       "source": "contributions/2026-11-30_erh-artin-cm-closure/NOTE.md",
       "lean_declarations": [
         "ERHArtinCMClosure.odd_order_unique_involution_lift",
@@ -2565,7 +2565,7 @@
       "id": "LEM-ERIKSSON-2026-MATROID-Z-AND-F-SHARP-RANK-THRESHOLDS",
       "domain": "matroid-theory-kazhdan-lusztig-chow-polynomials-log-concavity",
       "title": "Exact Sharp Rank Threshold r_min(F) = 6 for Right Augmented Chow Log-Concavity, Universal Rank<=4 Z-Log-Concavity, & First-Ever Rank-6 Counterexamples to Proudfoot-Xu-Young Conjecture 6.5 (arXiv:2611.37780v1)",
-      "statement": "(1) Universal low-rank strict log-concavity: EVERY rank<=5 loopless matroid has strictly log-concave right augmented Chow polynomial F_M(x) \u2014 proved completely elementarily with ZERO Hodge theory (rank 4 via de Bruijn-Erdos W_1 <= W_2: f_1^2 - f_2 >= W_2^2 + 2*W_2*W_3 + 4*W_3^2 + 4*W_2 + 2*W_3; rank 5 via ONLY trivial incidence bounds a24 <= W_2*(W_4-1), a34 <= W_3*(W_4-1), a23 >= 3*W_3: f_1^2 - f_2 >= W_2^2 + W_3^2 + 4*W_4^2 + 2*W_2*W_3 + W_2*W_4 + 3*W_3*W_4 + 4*W_2 + 3*W_3 + 2*W_4). Matching untruncated rank-6 failure on M_769^pk + U_{2,2} and M_787 + U_{2,2} locks r_min(F) = 6 EXACT. (2) Every rank<=4 loopless matroid has strictly log-concave Z_M(x) (z_1^2 - z_2 >= W_3 + W_2 >= 10, z_2^2 - z_1*z_3 >= 4*W_3 + 4), while at rank 6 (strictly beating Faustini-Nepal's rank-7 counterexample to Proudfoot-Xu-Young Conjecture 6.5!), simple 3-coloop truncations Tr_6(M_241^pk + U_{3,3}) and Tr_6(M_269 + U_{3,3}) \u2014 plus smaller-q sharp-n_min witnesses Tr_6(M_181^pk + U_{3,81}) and Tr_6(M_211 + U_{3,231}) \u2014 violate z_2^2 < z_1*z_3, narrowing r_min(Z) to {5, 6}.",
+      "statement": "(1) Universal low-rank strict log-concavity: EVERY rank<=5 loopless matroid has strictly log-concave right augmented Chow polynomial F_M(x) — proved completely elementarily with ZERO Hodge theory (rank 4 via de Bruijn-Erdos W_1 <= W_2: f_1^2 - f_2 >= W_2^2 + 2*W_2*W_3 + 4*W_3^2 + 4*W_2 + 2*W_3; rank 5 via ONLY trivial incidence bounds a24 <= W_2*(W_4-1), a34 <= W_3*(W_4-1), a23 >= 3*W_3: f_1^2 - f_2 >= W_2^2 + W_3^2 + 4*W_4^2 + 2*W_2*W_3 + W_2*W_4 + 3*W_3*W_4 + 4*W_2 + 3*W_3 + 2*W_4). Matching untruncated rank-6 failure on M_769^pk + U_{2,2} and M_787 + U_{2,2} locks r_min(F) = 6 EXACT. (2) Every rank<=4 loopless matroid has strictly log-concave Z_M(x) (z_1^2 - z_2 >= W_3 + W_2 >= 10, z_2^2 - z_1*z_3 >= 4*W_3 + 4), while at rank 6 (strictly beating Faustini-Nepal's rank-7 counterexample to Proudfoot-Xu-Young Conjecture 6.5!), simple 3-coloop truncations Tr_6(M_241^pk + U_{3,3}) and Tr_6(M_269 + U_{3,3}) — plus smaller-q sharp-n_min witnesses Tr_6(M_181^pk + U_{3,81}) and Tr_6(M_211 + U_{3,231}) — violate z_2^2 < z_1*z_3, narrowing r_min(Z) to {5, 6}.",
       "lean_file": "contributions/2026-12-01_matroid-z-and-right-chow-sharp-rank-thresholds-and-separations/lean/MatroidZFThresholds.lean",
       "lean_decls": [
         "MatroidZFThresholds.rank_le_3_gamma_positive_strict_log_concave",
@@ -4210,7 +4210,7 @@
       "date": "2026-12-01",
       "author": "Lluis Eriksson",
       "domain": "graph-theory-combinatorics",
-      "statement": "Proves the {-1,+1} Leaf-Pinning Lemma and constructs two infinite families of simple bipartite graphs (not odd multi-cacti) \u2014 trees T_t (4t+6 vertices, t>=0) and leaf-pinned even cycles C_{2k}^{pin} (4k-2 vertices, k>=2) \u2014 that admit proper {0,1}- and {1,2}-weightings yet NO proper {-1,+1}-weighting, completing all 4 quadrants of the ({1,2}, {-1,1}, {0,1}) phase diagram.",
+      "statement": "Proves the {-1,+1} Leaf-Pinning Lemma and constructs two infinite families of simple bipartite graphs (not odd multi-cacti) — trees T_t (4t+6 vertices, t>=0) and leaf-pinned even cycles C_{2k}^{pin} (4k-2 vertices, k>=2) — that admit proper {0,1}- and {1,2}-weightings yet NO proper {-1,+1}-weighting, completing all 4 quadrants of the ({1,2}, {-1,1}, {0,1}) phase diagram.",
       "verification": {
         "python": "contributions/2026-12-01_bipartite-edge-weighting-degenerate-ab-phase-diagram/src/verify_bipartite_edge_weighting_phase_diagram.py",
         "python_sha256_16": "526c4fd009c55bdd",
@@ -4251,7 +4251,7 @@
       "date": "2026-12-01",
       "author": "Lluis Eriksson",
       "domain": "graph-theory-domination-extremal",
-      "statement": "Proves gamma_ds(G) <= k + floor((n-k)*floor((k-1)^2/4)/C(k,2)) for every n-vertex graph with gamma_2(G)=k>=2 with exact zero-gap tightness on bipartite and split G_{k,m} via floor(k^2/4)-floor((k-t)^2/4)>=t (k>=4), proves zero gap graphs on n<=5 and exactly 5 isomorphism classes (1080 labeled) on n=6 (C_6, C_6+e, C_6+P_3, K_3\u25a1K_2-e, S_3), and proves gamma_ds(G)-gamma_2(G)<=1 for all connected P_4-sparse graphs.",
+      "statement": "Proves gamma_ds(G) <= k + floor((n-k)*floor((k-1)^2/4)/C(k,2)) for every n-vertex graph with gamma_2(G)=k>=2 with exact zero-gap tightness on bipartite and split G_{k,m} via floor(k^2/4)-floor((k-t)^2/4)>=t (k>=4), proves zero gap graphs on n<=5 and exactly 5 isomorphism classes (1080 labeled) on n=6 (C_6, C_6+e, C_6+P_3, K_3□K_2-e, S_3), and proves gamma_ds(G)-gamma_2(G)<=1 for all connected P_4-sparse graphs.",
       "verification": {
         "python": "contributions/2026-12-01_dual-server-interval-collapse-turan-extremal-and-p4sparse-gap/src/verify_dual_server_interval_turan.py",
         "python_sha256_16": "4ff33b045bed7bd4",
@@ -5218,12 +5218,12 @@
     },
     {
       "id": "LEM-ERIKSSON-2026-ERDOS1052-ONE-LEAF-DIOPHANTINE-AND-CATALAN-SLICE",
-      "title": "Unconditional One-Leaf-Root Classifications for Erd\u0151s #1052 (2^a+1, 3^e+1, 5^e+1, All Odd z>=5 Even e) & Elementary Catalan Slice",
+      "title": "Unconditional One-Leaf-Root Classifications for Erdős #1052 (2^a+1, 3^e+1, 5^e+1, All Odd z>=5 Even e) & Elementary Catalan Slice",
       "status": "verified",
       "date": "2026-12-01",
       "author": "Lluis Eriksson",
       "domain": "number-theory-diophantine",
-      "statement": "Replaces Hargrave's \u00a76 Mihailescu citation with an elementary proof of 2^a+1 = z^v <=> (3,3,2) for all odd z>=3, v>=2; unconditionally resolves Hargrave's unproved \u00a76 one-leaf-root equation 2^a+1=3^v*y, y+1=2^b*3^c (y>=5 prime) <=> a in {2,4,5} for all a>=1; unconditionally classifies twin TZ(3) (3^e+5=2^k via mod 64 -> mod 17) and TZ(5) (5^e+3=2^k via mod 256 -> mod 641); and proves the universal even-exponent one-leaf no-go for all odd z>=5.",
+      "statement": "Replaces Hargrave's §6 Mihailescu citation with an elementary proof of 2^a+1 = z^v <=> (3,3,2) for all odd z>=3, v>=2; unconditionally resolves Hargrave's unproved §6 one-leaf-root equation 2^a+1=3^v*y, y+1=2^b*3^c (y>=5 prime) <=> a in {2,4,5} for all a>=1; unconditionally classifies twin TZ(3) (3^e+5=2^k via mod 64 -> mod 17) and TZ(5) (5^e+3=2^k via mod 256 -> mod 641); and proves the universal even-exponent one-leaf no-go for all odd z>=5.",
       "verification": {
         "python": "contributions/2026-12-01_erdos1052-unconditional-one-leaf-diophantine-and-theorem-f-lean/src/verify_erdos1052_one_leaf_and_thm_f.py",
         "python_sha256_16": "e8ebc488a78d6fe5",
@@ -5262,7 +5262,7 @@
     },
     {
       "id": "LEM-ERIKSSON-2026-PAUN-CONJECTURE-213-EXPONENTIAL-AND-3MAT-REFUTATION",
-      "title": "Complete Refutation of P\u0103un's Conjecture 2.13 (More Extended \u010cern\u00fd Conjecture): All-n>=15 Theta(3^(n/3)) Counter & 3-Matrix CRT Family",
+      "title": "Complete Refutation of Păun's Conjecture 2.13 (More Extended Černý Conjecture): All-n>=15 Theta(3^(n/3)) Counter & 3-Matrix CRT Family",
       "status": "verified",
       "date": "2026-12-01",
       "author": "Lluis Eriksson",
@@ -5285,7 +5285,7 @@
     },
     {
       "id": "LEM-ERIKSSON-2026-PAUN-PROBLEMS-123-124-EXACT-FORMULA",
-      "title": "Exact Closed-Form Resolution of P\u0103un's Problems 1.23\u20131.24 (Row-Allowable & a-Sum-Positive Submatrix Counting)",
+      "title": "Exact Closed-Form Resolution of Păun's Problems 1.23–1.24 (Row-Allowable & a-Sum-Positive Submatrix Counting)",
       "status": "verified",
       "date": "2026-12-01",
       "author": "Lluis Eriksson",
@@ -5995,12 +5995,12 @@
     },
     {
       "id": "LEM-ERIKSSON-2026-TORUS-CS-LAYER-CAP-AND-TRAPPING-OBSTRUCTION",
-      "title": "Universal C_s-Layer Cap Lemma & Infinite Layer-Trapping Obstruction cmob(C_s \u25a1 C_3) <= 5 < 6 = mob (arXiv:2611.41282)",
+      "title": "Universal C_s-Layer Cap Lemma & Infinite Layer-Trapping Obstruction cmob(C_s □ C_3) <= 5 < 6 = mob (arXiv:2611.41282)",
       "status": "verified",
       "date": "2026-12-01",
       "author": "Lluis Eriksson",
       "domain": "graph-theory-general-position",
-      "statement": "For every cycle length s >= 3 and every graph H, no general-position set of size >= 4 in C_s \u25a1 H can place >= 3 vertices in a single C_s-layer; consequently every 6-GP set in C_s \u25a1 C_3 has rigid layer profile (2,2,2) and admits zero inter-layer (y) moves, establishing the infinite strict separation cmob(C_s \u25a1 C_3) <= 5 < 6 = mob(C_s \u25a1 C_3) for all s >= 7.",
+      "statement": "For every cycle length s >= 3 and every graph H, no general-position set of size >= 4 in C_s □ H can place >= 3 vertices in a single C_s-layer; consequently every 6-GP set in C_s □ C_3 has rigid layer profile (2,2,2) and admits zero inter-layer (y) moves, establishing the infinite strict separation cmob(C_s □ C_3) <= 5 < 6 = mob(C_s □ C_3) for all s >= 7.",
       "verification": {
         "python": "contributions/2026-12-01_torus-cmob-layer-trapping-complete-cs-c3-resolution-and-c8-sporadic-walk/src/verify_torus_cmob_layer_trapping.py",
         "python_sha256_16": "2514839319b19232",
@@ -6014,12 +6014,12 @@
     },
     {
       "id": "LEM-ERIKSSON-2026-TORUS-COMPLETE-CS-C3-CLASSIFICATION-AND-C8-WALK",
-      "title": "Complete Classification of cmob(C_s \u25a1 C_3) for All s >= 3 & Sporadic Non-Rigid 18-Step C_8 \u25a1 C_3 Generator Walk (arXiv:2611.41282)",
+      "title": "Complete Classification of cmob(C_s □ C_3) for All s >= 3 & Sporadic Non-Rigid 18-Step C_8 □ C_3 Generator Walk (arXiv:2611.41282)",
       "status": "verified",
       "date": "2026-12-01",
       "author": "Lluis Eriksson",
       "domain": "graph-theory-general-position",
-      "statement": "Completely determines cmob(C_s \u25a1 C_3) = 3 (s=3,4), 4 (s=5,6), 5 (all s >= 7) via Lean-4 parametric rigid 5-robot blocks S_odd(2m+1) (m >= 3) and S_even(2m) (m >= 5), plus an explicit kernel-verified 18-step non-rigid (7,1)-generator walk of order 24 on sporadic C_8 \u25a1 C_3 (k=5, 0 rigid shift pairs), and certifies the sporadic strict gap cmob(C_6 \u25a1 C_4) = 4 < 5 = mob.",
+      "statement": "Completely determines cmob(C_s □ C_3) = 3 (s=3,4), 4 (s=5,6), 5 (all s >= 7) via Lean-4 parametric rigid 5-robot blocks S_odd(2m+1) (m >= 3) and S_even(2m) (m >= 5), plus an explicit kernel-verified 18-step non-rigid (7,1)-generator walk of order 24 on sporadic C_8 □ C_3 (k=5, 0 rigid shift pairs), and certifies the sporadic strict gap cmob(C_6 □ C_4) = 4 < 5 = mob.",
       "verification": {
         "python": "contributions/2026-12-01_torus-cmob-layer-trapping-complete-cs-c3-resolution-and-c8-sporadic-walk/src/verify_torus_cmob_layer_trapping.py",
         "python_sha256_16": "2514839319b19232",
@@ -6786,7 +6786,7 @@
       "date": "2026-12-01",
       "author": "Lluis Eriksson",
       "domain": "commutative-algebra-matrix-ranks",
-      "statement": "Proves that over every Hermite commutative ring R (and any finite direct product of Hermite rings), inner rank satisfies rho(diag(1, S)) = 1 + rho(S), rho(I_n - BC) = rho(I_n - CB), and displacement-rank inversion alpha_+(A) = alpha_-(A^{-1}) holds unconditionally \u2014 extending Craciun-Sarkar beyond Smith rings to all local, semi-local, Artinian, stable-range-1, elementary divisor, and multivariate polynomial rings.",
+      "statement": "Proves that over every Hermite commutative ring R (and any finite direct product of Hermite rings), inner rank satisfies rho(diag(1, S)) = 1 + rho(S), rho(I_n - BC) = rho(I_n - CB), and displacement-rank inversion alpha_+(A) = alpha_-(A^{-1}) holds unconditionally — extending Craciun-Sarkar beyond Smith rings to all local, semi-local, Artinian, stable-range-1, elementary divisor, and multivariate polynomial rings.",
       "verification": {
         "python": "contributions/2026-12-01_displacement-rank-hermite-cancellation-and-quaternionic-obstruction/src/verify_displacement_rank_hermite_rings.py",
         "python_sha256_16": "644d706c106711b0",
@@ -7878,6 +7878,18 @@
       "lean_axioms": "0 Classical.choice (1/8 strictly 0-axiom, 7/8 [propext, Quot.sound])",
       "cert_sha256": "17b5fda5f2c0047761a4f9967e936f38037bb9781310313972a60fc764e20958",
       "status": "VERIFIED"
+    },
+    {
+      "id": "LEM-2026-12-01-170",
+      "date": "2026-12-01",
+      "contribution": 170,
+      "arxiv_id": "2611.40588",
+      "title": "Two-Sided Game of Googol: 2x Sharper Potential H*, v_0=13 Cutoff, Boundary Elimination & Goldilocks beta-Window",
+      "verifier": "contributions/2026-12-01_googol_single_sample_sharp/src/verify_googol_single_sample_sharp.py",
+      "certificate_sha256": "92e0ab929a881adb38e2d2f7a8a2548f3bb3584c961588c1c4f1237f0a7a24c2",
+      "lean_file": "contributions/2026-12-01_googol_single_sample_sharp/lean/GoogolSingleSampleSharp.lean",
+      "lean_theorems": 9,
+      "classical_choice_axioms": 0
     }
   ],
   "updated_at": "2026-12-01T21:12:41Z"

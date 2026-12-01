@@ -1,0 +1,104 @@
+{
+  "alpha_enclosure": [
+    "+1.6087045256e+00",
+    "+1.6087045256e+00"
+  ],
+  "author": "Dongchen Li",
+  "base11_min_lb": "+1.093672e-05",
+  "base11_min_v": 12,
+  "base11_min_width": "+1.153e-23",
+  "base11_table": {
+    "10": {
+      "lb": "+8.208757e-05",
+      "width": "+7.31e-23"
+    },
+    "11": {
+      "lb": "+3.247427e-05",
+      "width": "+3.08e-23"
+    },
+    "12": {
+      "lb": "+1.093672e-05",
+      "width": "+1.15e-23"
+    },
+    "2": {
+      "lb": "+1.545598e-01",
+      "width": "+2.55e-20"
+    },
+    "3": {
+      "lb": "+1.536307e-03",
+      "width": "+1.19e-20"
+    },
+    "4": {
+      "lb": "+8.859560e-03",
+      "width": "+7.44e-21"
+    },
+    "5": {
+      "lb": "+5.259025e-03",
+      "width": "+3.64e-21"
+    },
+    "6": {
+      "lb": "+2.513440e-03",
+      "width": "+1.75e-21"
+    },
+    "7": {
+      "lb": "+1.107674e-03",
+      "width": "+8.07e-22"
+    },
+    "8": {
+      "lb": "+4.718820e-04",
+      "width": "+3.68e-22"
+    },
+    "9": {
+      "lb": "+1.982434e-04",
+      "width": "+1.65e-22"
+    }
+  },
+  "base24_min_lb": "+7.198654e-10",
+  "base24_min_v": 25,
+  "base24_min_width": "+6.954e-28",
+  "checks": {
+    "D_k1_direct_crosscheck": true,
+    "H_sharp_universal_poly": true,
+    "all_11_base_cases_positive": true,
+    "all_24_li_base_cases_positive": true,
+    "alpha_lt_1609_1000": true,
+    "cj_enclosures_tight": true,
+    "goldilocks_beta_window_certified": true,
+    "left_boundary_all_k_ge_4": true,
+    "lem41a_sharpened": true,
+    "lem41d_factor_two_thirds": true,
+    "margin_gain_gt_15000x": true,
+    "prop42_s_ge_2_all_r": true,
+    "right_boundary_all_k_ge_4": true,
+    "step4a_binom_ratio_monotone": true,
+    "step4a_v0_13_three_terms": true
+  },
+  "finite_checks_original": 28,
+  "finite_checks_sharpened": 11,
+  "goldilocks_beta_window": {
+    "B3_lb_at_0_688": "+5.37437e-05",
+    "B3_ub_at_0_687": "-7.01414e-05",
+    "s2_r2_coarse_margin_at_0_74": "-4.31216e-05",
+    "s2_r2_exact_margin_at_0_755": "-8.78734e-04",
+    "tail26_ub": "+2.0862e-07"
+  },
+  "lambda_1_M_sharp_13": [
+    "+7.403158e-06",
+    "+7.403158e-06"
+  ],
+  "lem41d_e_minus_1_ub": "+1.456788e+00",
+  "max_c_width": "+2.439e-20",
+  "min_margin_improvement_factor": "+1.5192e+04",
+  "overall": "ALL PASS",
+  "paper": "arXiv:2611.40588",
+  "sha256": "92e0ab929a881adb38e2d2f7a8a2548f3bb3584c961588c1c4f1237f0a7a24c2",
+  "step4a_margin_at_v13": "+3.487506e-03",
+  "step4a_terms": [
+    1,
+    2,
+    3
+  ],
+  "step4a_v0": 13,
+  "title": "Exact Tightness for Single-Sample Max-Prob Prophet Secretary and the Two-Sided Game of Googol",
+  "zero_float_exact_Q": true
+}
