@@ -3974,6 +3974,56 @@
         ],
         "classical_choice": false
       }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-FABER-ELLIPSE-CONSTANT2-SHARP3-AND-SILVER-RATIO-RIGIDITY",
+      "title": "Faber Ellipse Constant-2 Threshold (delta=3/4), Asymptotic Sharpness of 3, & Silver-Ratio Three-Regime Rigidity",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "operator-theory-functional-calculus",
+      "statement": "For Lahwate's Faber functional calculus on K_delta (arXiv:2611.37648), R-C = 1+delta*(1-s^2)/(1-s*delta) attains S(delta)=1+2*delta/(1+sqrt(1-delta^2))->3^- (proving asymptotic sharpness of Proposition 2.4's constant 3), (2-r)^2-(d^2+c^2)=s^2*(3-4*delta+s^2*delta)/(1-s^2*delta) proves K_1(delta)=2 iff 0<=delta<=3/4 (pure focal breach on (3/4,4/5]), (r-c)-(R-C)<0 everywhere, and P_delta(s) yields Silver-Ratio pure scalar dominance (delta>=sqrt(2)-1, aspect ratio >=1+sqrt(2)) for rho=2 with certified crossovers 97/250<delta_2^*<389/1000 and 104/125<delta_{sf,1}^*<833/1000.",
+      "verification": {
+        "python": "contributions/2026-12-01_faber-ellipse-phase-transitions-drury-and-optimal-shift/src/verify_faber_ellipse_sharp.py",
+        "python_sha256_16": "777def28e70d1e9f",
+        "lean": "contributions/2026-12-01_faber-ellipse-phase-transitions-drury-and-optimal-shift/lean/FaberEllipseSharp.lean",
+        "lean_theorems": [
+          "scalar_collapse_identity",
+          "pythagorean_scalar_optimality",
+          "focal_vs_two_exact_identity",
+          "focal_le_two_for_delta_le_three_quarters",
+          "pure_focal_breach_at_four_fifths",
+          "rho2_c_neg_universal_defeat",
+          "rho2_c_pos_exact_boundary",
+          "silver_ratio_pure_scalar_dominance",
+          "delta_2_star_rational_bracket_cert",
+          "delta_sf1_rational_bracket_cert"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-FABER-ELLIPSE-RHO1-RIGIDITY-OPTIMAL-SHIFT-AND-CROUZEIX-RATIO",
+      "title": "Exact rho=1 Rigidity Curve delta*s*(2+s)=1, Two-Phase Optimal Shift Beating 2, & Exact Canonical Crouzeix Ratio 2/(1+delta)",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "operator-theory-functional-calculus",
+      "statement": "Proves (R-C-r)^2-(d^2+c^2)=(1-delta)^2*(1-s^2)*(delta*s*(2+s)-1)/((1-s*delta)^2*(1-s^2*delta)) (aspect-ratio-2 pure focal lock delta<=1/3 and exact boundary s_{rig,1}=sqrt(1+1/delta)-1), derives the exact two-phase optimal shift min_{t in C} M(t) < 2 everywhere on [0,1)x(0,1) (Phase B collapse M_min=(1+s)(1-s^2*delta)/(2s(1-s*delta)), t_opt=(1-s)(delta*s*(2+s)-1)/(2s(1-s*delta))), and proves ||f_{beta_s}(A_delta)||/||f_{beta_s}||_{inf,K_delta}<=2/(1+delta) via a 30-term nonnegative integer bivariate Bernstein identity on [0,1]^2.",
+      "verification": {
+        "python": "contributions/2026-12-01_faber-ellipse-phase-transitions-drury-and-optimal-shift/src/verify_faber_ellipse_sharp.py",
+        "python_sha256_16": "777def28e70d1e9f",
+        "lean": "contributions/2026-12-01_faber-ellipse-phase-transitions-drury-and-optimal-shift/lean/FaberEllipseSharp.lean",
+        "lean_theorems": [
+          "rho1_rigidity_exact_factorization",
+          "rho1_pure_focal_lock_le_one_third",
+          "optimal_shift_phase_B_identities",
+          "optimal_shift_beats_two_phase_B",
+          "canonical_crouzeix_ratio_factorization",
+          "canonical_crouzeix_ratio_bernstein_positivity"
+        ],
+        "classical_choice": false
+      }
     }
   ],
   "updated_at": "2026-12-01T12:15:00Z"

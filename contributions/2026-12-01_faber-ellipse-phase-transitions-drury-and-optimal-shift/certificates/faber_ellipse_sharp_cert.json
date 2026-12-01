@@ -1,0 +1,145 @@
+{
+  "arithmetic": "exact Z/Q (zero floats)",
+  "overall": "ALL PASS",
+  "sha256": "777def28e70d1e9f1f04367812bd445b1fc96bd54109f7c06b3bf480a34bb99d",
+  "target_paper": "arXiv:2611.37648 (Mohamed Rassan Lahwate, Sharp Faber functional calculus on ellipses)",
+  "theorem_1_constant2_and_asymptotic_3": {
+    "critical_constant2_delta": "3/4",
+    "critical_scalar2_delta": "4/5",
+    "delta_sf1_bracket": [
+      "104/125",
+      "833/1000"
+    ],
+    "grid_checks": 100,
+    "pythagorean_S_delta_samples": [
+      {
+        "S_delta": "5/3",
+        "delta": "3/5",
+        "t": "1/3"
+      },
+      {
+        "S_delta": "2",
+        "delta": "4/5",
+        "t": "1/2"
+      },
+      {
+        "S_delta": "11/5",
+        "delta": "15/17",
+        "t": "3/5"
+      },
+      {
+        "S_delta": "13/5",
+        "delta": "40/41",
+        "t": "4/5"
+      },
+      {
+        "S_delta": "14/5",
+        "delta": "180/181",
+        "t": "9/10"
+      },
+      {
+        "S_delta": "149/50",
+        "delta": "19800/19801",
+        "t": "99/100"
+      }
+    ],
+    "status": "PASS",
+    "taylor_k0_sos_disc_negative": true
+  },
+  "theorem_2_elliptic_drury_and_silver_ratio": {
+    "delta_2_star_bracket": [
+      "97/250",
+      "389/1000"
+    ],
+    "grid_checks": 100,
+    "regime_III_min_delta": "sqrt(2)-1 (aspect ratio 1+sqrt(2), Silver Ratio)",
+    "regime_I_max_delta": "1/3",
+    "status": "PASS",
+    "taylor_s0_sos_disc_negative": true
+  },
+  "theorem_3_rho1_rigidity_curve": {
+    "exact_coincidence_samples": [
+      {
+        "common_value": "2",
+        "delta": "4/5",
+        "s": "1/2"
+      },
+      {
+        "common_value": "3/2",
+        "delta": "9/16",
+        "s": "2/3"
+      },
+      {
+        "common_value": "4/3",
+        "delta": "16/33",
+        "s": "3/4"
+      },
+      {
+        "common_value": "5/4",
+        "delta": "25/56",
+        "s": "4/5"
+      }
+    ],
+    "grid_checks": 100,
+    "pure_focal_lock_delta": "1/3",
+    "status": "PASS"
+  },
+  "theorem_4_two_phase_optimal_shift": {
+    "boundary_continuity_checks": 4,
+    "phase_a_checks": 55,
+    "phase_b_checks": 35,
+    "status": "PASS"
+  },
+  "theorem_5_canonical_crouzeix_ratio_bernstein": {
+    "Q1_bernstein_min": "0",
+    "Q1_bernstein_strictly_positive": 23,
+    "Q1_bernstein_total": 30,
+    "bernstein_matrix_5x4": [
+      [
+        "0",
+        "0",
+        "2/3",
+        "3",
+        "8"
+      ],
+      [
+        "3/5",
+        "13/20",
+        "37/30",
+        "59/20",
+        "28/5"
+      ],
+      [
+        "6/5",
+        "23/20",
+        "22/15",
+        "47/20",
+        "12/5"
+      ],
+      [
+        "9/5",
+        "57/40",
+        "79/60",
+        "3/2",
+        "0"
+      ],
+      [
+        "12/5",
+        "7/5",
+        "4/5",
+        "4/5",
+        "0"
+      ],
+      [
+        "3",
+        "1",
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    "linear_factor_bernstein_min": "0",
+    "polynomial_identity_exact": true,
+    "status": "PASS"
+  }
+}
