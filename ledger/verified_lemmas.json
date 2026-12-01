@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-01T00:19:00Z",
+  "updated_utc": "2026-12-01T03:43:27Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -2347,6 +2347,78 @@
       ],
       "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice, 1 rfl-only cert) + AST-pure exact-Z[sqrt(2),i] verifier SHA-256 b6efd11fc15c593c",
       "verified_date": "2026-12-01"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-D4-24CELL-YM-ISOTROPY-24MIRROR-RP",
+      "domain": "lattice-yang-mills-d4-root-lattice",
+      "title": "4D D_4 Root-Lattice (24-Cell) Triangular-Plaquette SU(N) Yang-Mills: Exact O(a^2) Interacting SO(4) Isotropy, Optical-Mode Schur Miracle, and 24-Mirror W(F_4) OS Reflection Positivity",
+      "statement": "3-link triangular SU(N) YM on D_4 has exact L_1=0 across all 4096 tensor components, exact optical-mode Schur cancellation S_4^mid(p)=-(1/54)|p|^2(|p|^2 I-pp^T) (12.8x-25.6x smaller O(a^4) dispersion than Symanzik, zero doublers), exact 24-mirror W(F_4) OS RP (12 short-root zero-straddle Site-RP + 12 long-root Link-RP), 16-cell Tr(H_T^-1)=257/24, tetrahedral Bianchi 2-star, Delta_tet=9, |Gamma_min|=8, and 2.25x Bakry-Emery range.",
+      "lean_file": "contributions/2026-12-01_ym-d4-isospectral-vext-rg/lean/YMD4IsospectralVextRG.lean",
+      "lean_decls": [
+        "YMD4IsospectralVextRG.d4_simplicial_combinatorics",
+        "YMD4IsospectralVextRG.d4_tetrahedral_bianchi_cs",
+        "YMD4IsospectralVextRG.d4_optical_schur_isotropy_cancellation",
+        "YMD4IsospectralVextRG.d4_beats_z4_structural_constants",
+        "YMD4IsospectralVextRG.d4_16cell_vs_z4_b2_trace",
+        "YMD4IsospectralVextRG.d4_integrated_dim6_coefficients"
+      ],
+      "python_verifier": "contributions/2026-12-01_ym-d4-isospectral-vext-rg/src/verify_ym_d4_isospectral_vext.py",
+      "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice) + AST-pure zero-float Z/Q (CERT-1, CERT-2)",
+      "source_repo": "https://github.com/lluiseriksson/ym-d4-isospectral-vext-rg"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-VEXT-LINK-RP-CENTER-ERADICATION",
+      "domain": "lattice-yang-mills-phase-transitions",
+      "title": "Uniform-Casimir Exterior-Power 1-Step Link-RP Action V_ext, Complete Bhanot-Creutz Global Morse Annihilation, and Super-Hurwitz Fisher-Zero Shift",
+      "statement": "V_ext(U) = sum_{m=1}^{N-1} [1/(m(N-m))](1 - Re chi_{Lambda^m}(U)/C(N,m)) == (1/N) int_0^1 (1 - Re det((1-t)I+tU))/(t(1-t)) dt satisfies unconditional 1-step Link-RP (T>=0) for all beta>0, N>=2, Hess(I_N)=(1/N)I, and Hess(zeta_N^k I_N)=-(1/(N(N-1)))I < 0 for all k!=0; Bhanot-Creutz V_alpha annihilates all non-identity PSD critical points iff alpha in ((1/2)cos(2pi/N), 1/2) but breaks 1-step Link-RP for alpha>0.",
+      "lean_file": "contributions/2026-12-01_ym-d4-isospectral-vext-rg/lean/YMD4IsospectralVextRG.lean",
+      "lean_decls": [
+        "YMD4IsospectralVextRG.vext_uniform_casimir_center_signs",
+        "YMD4IsospectralVextRG.vext_exterior_binomial_cancel",
+        "YMD4IsospectralVextRG.bhanot_creutz_window_signs",
+        "YMD4IsospectralVextRG.bhanot_creutz_su2_link_rp_counterexample",
+        "YMD4IsospectralVextRG.higher_winding_n_ge_8_impossibility",
+        "YMD4IsospectralVextRG.super_hurwitz_subwindow_flip"
+      ],
+      "python_verifier": "contributions/2026-12-01_ym-d4-isospectral-vext-rg/src/verify_ym_d4_isospectral_vext.py",
+      "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice) + AST-pure zero-float Z/Q (CERT-3, CERT-4)",
+      "source_repo": "https://github.com/lluiseriksson/ym-d4-isospectral-vext-rg"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-CAYLEY-SYLVESTER-ISOSPECTRAL-RG-ALT-GT",
+      "domain": "lattice-yang-mills-isospectral-rg",
+      "title": "UV-Cutoff-Free Rational Cayley-Sylvester Isospectral RG Step and Sharp All-L Araki-Lieb-Thirring / (beta^4/24) Golden-Thompson Commutator Ceiling",
+      "statement": "Rational Cayley unitary U_S (AS-SC=B) is exactly isospectral, preserves T>=0 and gauge covariance, eliminates Lambda_UV identically with ||B_1|| <= (5/4)(||B||^2/delta_0^2)||B|| and O(g^4) SW remainder; 12 sum k^2(L-k) = L^2(L^2-1) yields sharp all-L ALT bound and globally unimprovable (beta^4/24) Golden-Thompson ceiling + coupling-independent SU(2) KS commutator (N-1)(4N^2+4N+3)/6.",
+      "lean_file": "contributions/2026-12-01_ym-d4-isospectral-vext-rg/lean/YMD4IsospectralVextRG.lean",
+      "lean_decls": [
+        "YMD4IsospectralVextRG.cayley_sylvester_2x2_exact_cubic",
+        "YMD4IsospectralVextRG.wegner_dC_indefinite_paradox_witness",
+        "YMD4IsospectralVextRG.cayley_sylvester_cubic_basin",
+        "YMD4IsospectralVextRG.alt_combinatorial_sum_exact",
+        "YMD4IsospectralVextRG.su2_ks_commutator_and_bmv_obstruction",
+        "YMD4IsospectralVextRG.schur_inertia_nonperturbative_gap_bound"
+      ],
+      "python_verifier": "contributions/2026-12-01_ym-d4-isospectral-vext-rg/src/verify_ym_d4_isospectral_vext.py",
+      "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice) + AST-pure zero-float Z/Q (CERT-5, CERT-6)",
+      "source_repo": "https://github.com/lluiseriksson/ym-d4-isospectral-vext-rg"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-ALL-SUN-MK4D-2LOOP-VANDERMONDE-COLLAR-MI",
+      "domain": "lattice-yang-mills-multiscale-rg",
+      "title": "All-SU(N) 2-Loop 4D Migdal-Kadanoff 't Hooft Planar Universality via CUE/Vandermonde Curvature and Exact Collar-MI-to-Mass-Gap Equivalence",
+      "statement": "CUE-vs-GUE Vandermonde curvature produces exact 2-loop cancellations (L_2(N)=0 and non-planar 1/N^2 GUE cancellation) giving gamma'_W = gamma_W - (b^2-1)/12 - (b^2-1)/(144*gamma_W), b_0=N/24, b_1=b_0^2, driving any SU(N) into gamma<1/48 in 4*beta_0/N^2+O(1) steps; collar MI satisfies lim (-1/(2t) ln I) = Delta(H) with universal K_1=2 on 2D SU(2) Wilson LGT.",
+      "lean_file": "contributions/2026-12-01_ym-d4-isospectral-vext-rg/lean/YMD4IsospectralVextRG.lean",
+      "lean_decls": [
+        "YMD4IsospectralVextRG.su3_killing_vandermonde_exact",
+        "YMD4IsospectralVextRG.su4_killing_vandermonde_exact",
+        "YMD4IsospectralVextRG.mk4d_2loop_thooft_universality",
+        "YMD4IsospectralVextRG.mk4d_thooft_basin_step_budget",
+        "YMD4IsospectralVextRG.collar_mi_2d_su2_universal_k1",
+        "YMD4IsospectralVextRG.gue_quartic_moment_positivity"
+      ],
+      "python_verifier": "contributions/2026-12-01_ym-d4-isospectral-vext-rg/src/verify_ym_d4_isospectral_vext.py",
+      "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice) + AST-pure zero-float Z/Q (CERT-7, CERT-8)",
+      "source_repo": "https://github.com/lluiseriksson/ym-d4-isospectral-vext-rg"
     }
   ]
 }
