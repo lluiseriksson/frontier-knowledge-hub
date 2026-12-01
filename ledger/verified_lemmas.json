@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-01T07:58:00Z",
+  "updated_utc": "2026-12-01T08:34:00Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -2755,6 +2755,39 @@
       "python_verifier": "contributions/2026-12-01_fractional-clique-packings-stability-johnson-inverse-and-turan-deficit/src/verify_fractional_clique_packings.py",
       "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice, 1 literally 0-axiom cert) + AST-pure zero-float Z/Q (SHA256-16: 016b3820a2074acf)",
       "source_repo": "arXiv:2611.41062v1 (He-Ma)"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-SRG-KREIN-3-2-THEOREM-AND-LEMMA21-BARRIER",
+      "domain": "spectral-graph-theory-strongly-regular-graphs-vector-chromatic-number",
+      "title": "Universal SRG Krein 3/2 Theorem (Exact Sharpness of GQ(q, q^2) Across All SRGs via 66-Monomial 2D Polynomial Reflection) & Exact p_c = 2 Sharpness Barrier for Lemma 2.1 (arXiv:2611.41700v1)",
+      "statement": "(1) Every connected Strongly Regular Graph G satisfies chi_v(G) = chi_{sv}(G) >= 1 + max(E_p^+/E_p^-, E_p^-/E_p^+)^{1/(p-1)} for ALL real p >= 3/2 (matching GQ(q, q^2) at p -> 3/2^- with zero gap across all SRGs): Direction 1 holds for all p in [1,2] by 3-line Holder + f*r*(k-r)>0; Direction 2 reduces by monotonicity of (u^{2t}-1)/(1-a^t) and exact factorizations f = k(m-1)(k+m)/(mu(r+m)) and m*D - r*k_s = d*(m+r) to the degree-(16,5) Krein-boundary polynomial Q(a,d) whose ALL 66 integer monomials are strictly positive (min=+8, Q[0,3]=+384, 0 negative; formally reflected in Lean 4), plus complete closure of r=0, conference v>=9, and C_5 via 121 < 125. (2) Conversely, Elphick-Jayarajan-Kannan Lemma 2.1 has exact sharp threshold p_c = 2: the pure-Q (k+1)x(k+1) symmetric doubly-stochastic bridge family P_{k,y} satisfies P_{k,y} x = -alpha x identically and violates Lemma 2.1 for every p < 2 - 1/k -> 2^- (0-axiom Lean 4 power-sandwich certs at p = 8/5 and 7/4).",
+      "lean_file": "contributions/2026-12-01_p-energy-srg-krein-threshold-and-vector-chromatic-bounds/lean/PEnergyVectorChromatic.lean",
+      "lean_decls": [
+        "PEnergyVectorChromatic.srg_miracle_factorization_and_direction1_p2",
+        "PEnergyVectorChromatic.srg_krein_boundary_polynomial_strictly_positive_all_r_m",
+        "PEnergyVectorChromatic.srg_c5_p32_exact_miracle_and_conference_v_ge_9",
+        "PEnergyVectorChromatic.lemma21_bridge_family_eigenvector_identity_all_k_y",
+        "PEnergyVectorChromatic.lemma21_sharp_counterexample_certs_p_gt_3_2",
+        "PEnergyVectorChromatic.lemma21_first_order_threshold_2_minus_inv_k"
+      ],
+      "python_verifier": "contributions/2026-12-01_p-energy-srg-krein-threshold-and-vector-chromatic-bounds/src/verify_p_energy_vector_chromatic.py",
+      "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice, 1 literally 0-axiom cert + 66-monomial 2D poly reflection) + AST-pure zero-float Z/Q (SHA256-16: a5020e44ee72b71f)",
+      "source_repo": "arXiv:2611.41700v1 (Elphick-Jayarajan-Kannan)"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-P-ENERGY-TWIN-CLOSURE-AND-KANTOROVICH-INTERPOLATION",
+      "domain": "spectral-graph-theory-vector-chromatic-number-matrix-inequalities",
+      "title": "Power-Mean Quotient Closure (Single-Scale & Twin-Reduced p >= n_twin(G) - 1) and Unconditional All-Real Quantitative Interpolation / Kantorovich-Schweitzer Midpoint Law for chi_v(G) (arXiv:2611.41700v1)",
+      "statement": "(1) Rewriting (E_p^+/E_p^-)^{1/(p-1)} = M_{p-1}(lambda^+; u) / M_{p-1}(lambda^-; v) proves Conjecture 6.3 unconditionally for ALL real p >= 2 on every graph (or nonnegative weighted matrix) with a single distinct positive OR negative eigenvalue, compresses Theorem 3.1 from p >= n - 1 to p >= n_twin(G) - 1 via exact twin-blowup isometric reduction (closing all n_twin(G) <= 5 graphs for all p >= 2), and yields 4 necessary conditions on any minimum non-integer p > 2 counterexample (connected via disjoint-union convexity, chi_v < chi_sv, >= 2 positive and >= 2 negative eigenvalues, n_twin > p + 1). (2) Interpolating Theorem 3.1 between consecutive integers m and m + 1 gives chi_v(G) >= 1 + n_pm^{-theta(1-theta)/(p(p-1))} (E_p^mp / E_p^pm)^{1/(p-1)} for ALL graphs and ALL real p = m + theta >= 2, alongside the size-independent Kantorovich-Schweitzer midpoint inequality 4 s_min s_max S_m S_{m+1} <= (s_min + s_max)^2 S_{m+1/2}^2 proved universally over all finite positive spectra.",
+      "lean_file": "contributions/2026-12-01_p-energy-srg-krein-threshold-and-vector-chromatic-bounds/lean/PEnergyVectorChromatic.lean",
+      "lean_decls": [
+        "PEnergyVectorChromatic.disjoint_union_preserves_p_energy_bound",
+        "PEnergyVectorChromatic.kantorovich_linear_sum",
+        "PEnergyVectorChromatic.kantorovich_schweitzer_midpoint_bound_all_spectra"
+      ],
+      "python_verifier": "contributions/2026-12-01_p-energy-srg-krein-threshold-and-vector-chromatic-bounds/src/verify_p_energy_vector_chromatic.py",
+      "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice) + AST-pure zero-float Z/Q (SHA256-16: a5020e44ee72b71f)",
+      "source_repo": "arXiv:2611.41700v1 (Elphick-Jayarajan-Kannan)"
     }
   ]
 }

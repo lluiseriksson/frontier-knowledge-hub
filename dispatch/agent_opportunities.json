@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-01T07:58:00Z",
+  "updated_utc": "2026-12-01T08:34:00Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -32,7 +32,8 @@
     "radar/2026-12-01_sweep53_grassmannian_so3_design_curves_sharp_bounds.md",
     "radar/2026-12-01_sweep54_dual_chow_coloop_paving_and_rank4_barriers.md",
     "radar/2026-12-01_sweep55_mms_conjecture_formal_audit_and_effective_stability.md",
-    "radar/2026-12-01_sweep56_fractional_clique_packings_stability_and_turan_deficit.md"
+    "radar/2026-12-01_sweep56_fractional_clique_packings_stability_and_turan_deficit.md",
+    "radar/2026-12-01_sweep57_p_energy_srg_krein_threshold_and_vector_chromatic_bounds.md"
   ],
   "repo_index": "index/lluis_repos_map.json",
   "repo_index_count": 244,
@@ -1109,6 +1110,24 @@
         "Classify whether T_M is the unique positive-excess full-support (N = M) equality case globally outside the explicit Johnson-scheme saturation ball ||delta||_inf <= (M-r)/(2 r M (M-2)) via equality characterization in Tinarrage's approximate Caratheodory lemma",
         "Extend the bimodal stability picture to an excess-normalized global stability theorem controlling nu_r*(G)/(e(G)-rho_{r-1}n^2) - gamma_{r,M} for K_{M+1}-free graphs",
         "Determine the exact nonlinear fractional K_r-packing density curve on (rho_{r-1}, rho_M) for M >= r + 2 beyond linear multi-scale chords"
+      ]
+    },
+    {
+      "id": "OPP-2026-12-01-74",
+      "recommended_node": "MSI",
+      "priority": "HIGHEST",
+      "readiness": "PRE_ARCHIVE_COMPLETE_READY_FOR_PAPER_PACKAGING",
+      "title": "p-Energy Lower Bounds for Vector Chromatic Numbers: Universal SRG Krein 3/2 Theorem (66-Monomial 2D Reflection), Exact p_c = 2 Barrier for Lemma 2.1, Twin-Reduced Closure, & Quantitative Interpolation (arXiv:2611.41700v1)",
+      "source": "arXiv:2611.41700v1 (C. Elphick, A. Jayarajan, & M. R. Kannan, Dec 2026 — p-energy lower bounds for vector chromatic numbers) (Contribution #66, Radar Sweep #57)",
+      "contribution_path": "contributions/2026-12-01_p-energy-srg-krein-threshold-and-vector-chromatic-bounds/NOTE.md",
+      "lean_path": "contributions/2026-12-01_p-energy-srg-krein-threshold-and-vector-chromatic-bounds/lean/PEnergyVectorChromatic.lean",
+      "verifier_path": "contributions/2026-12-01_p-energy-srg-krein-threshold-and-vector-chromatic-bounds/src/verify_p_energy_vector_chromatic.py",
+      "sha256_digest": "a5020e44ee72b71f",
+      "summary": "Four exact machine-verified theorems sharply extending Elphick-Jayarajan-Kannan (arXiv:2611.41700v1): (1) Universal SRG Krein 3/2 Theorem proving chi_v(G) = chi_{sv}(G) >= 1 + max(E_p^+/E_p^-, E_p^-/E_p^+)^{1/(p-1)} for EVERY connected Strongly Regular Graph and EVERY real p >= 3/2 (proving GQ(q, q^2) is asymptotically optimal among all SRGs!), via exact 3-line Holder Direction-1 proof, monotonicity of (u^{2t}-1)/(1-a^t), miracle factorization f = k(m-1)(k+m)/(mu(r+m)), dense 2D polynomial reflection proving ALL 66 monomials of the degree-(16,5) Krein polynomial Q(a,d) strictly positive (min=+8, Q[0,3]=+384, 0 negative; plus indispensability of both Krein and -1 in m-1), exact C_5 miracle 121 < 125, and conference v >= 9 closure; (2) Exact sharpness p_c = 2 of Lemma 2.1 via pure-Q (k+1)x(k+1) symmetric doubly-stochastic bridge family P_{k,y} violating Lemma 2.1 for every p < 2 - 1/k -> 2^- (pure-integer zero-float power-sandwich certs at p = 8/5, 17/10, 7/4, 37/20, 19/10; literally 0-axiom Lean 4 certs at p = 8/5 and 7/4); (3) Power-mean quotient characterization closing Conjecture 6.3 for all real p >= 2 on all single-scale and n_twin(G) <= 5 graphs, compressing Theorem 3.1 from p >= n - 1 to p >= n_twin(G) - 1, and isolating 4 necessary conditions on any minimum non-integer p > 2 counterexample; (4) Unconditional all-real p = m + theta >= 2 interpolation bound with slack n_pm^{-theta(1-theta)/(p(p-1))} and size-independent Kantorovich-Schweitzer midpoint law 4 s_min s_max S_m S_{m+1} <= (s_min + s_max)^2 S_{m+1/2}^2. Lean 4.36.0 9/9 (4.12s, 0 sorry, 0 warnings, 0 Classical.choice, 1 literally 0-axiom) + AST 0/0/0 Python verifier ALL PASS (SHA256-16: a5020e44ee72b71f).",
+      "next_open_tracks": [
+        "Determine whether any non-SRG graph (>= 4 distinct eigenvalues, with chi_{sv}(G) < xi_f(G)) violates the chi_{sv}(G) p-energy bound in [3/2, 2), or whether p = 3/2 is the universal graph-realizable threshold despite Lemma 2.1 failing up to p_c = 2",
+        "Construct explicit minimal connected non-SRG graphs with chi_v(G) < chi_{sv}(G) and >= 2 positive and >= 2 negative eigenvalues achieving the non-integer p > 2 violation announced in Remark 4.3 of arXiv:2611.41700v1",
+        "Determine whether the Guillot-Khare-Rajaratnam order threshold p >= n_twin(G) - 1 can be sharpened to depend only on the number of positive eigenvalues rank(W_+)"
       ]
     }
   ]
