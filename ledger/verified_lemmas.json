@@ -6361,6 +6361,46 @@
         ],
         "classical_choice": false
       }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-DAISY-TURAN-ZERO-SUBTRACTED-FOURIER-AND-ASYM",
+      "title": "Zero-Subtracted Fourier Bound |A|^4 <= (q-|A|)^3 (q>=12) & Asymmetric Two-Level C_6-Free Optimality (arXiv:2611.38695)",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "extremal-hypergraphs-additive-combinatorics",
+      "statement": "Subtracting a=0 and t=0 in Lemma 4.2 yields |A|^4 <= (q-|A|)^3 (and M^2 <= (q-max(|A_1|,|A_2|))^3 for asymmetric filters), proving |A|/q < 19/50 for all q >= 12, exact |A| <= 5 at q = 16 via H_5 < F_16^*, and eliminating both Cauchy-Davenport and Kneser from Theorem 1.4 and Proposition 5.1.",
+      "verification": {
+        "python": "contributions/2026-12-01_daisy_turan_sharp_fourier_and_projective/src/verify_daisy_turan_sharp.py",
+        "python_sha256_16": "9a5947ebb5abd093",
+        "lean": "contributions/2026-12-01_daisy_turan_sharp_fourier_and_projective/lean/DaisyTuranSharp.lean",
+        "lean_theorems": [
+          "fourier_threshold_q_ge_12",
+          "fourier_threshold_q_ge_13_three_eighths",
+          "asymmetric_fourier_elimination_q_ge_12",
+          "F16_H5_sharp_sumfree_kernel_cert"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-DAISY-TURAN-EXACT-FINITE-MR-AND-PROJECTIVE-IDENTITY",
+      "title": "Complete Finite-Dimension Classification of M_r (r>=5 => F_5) & Exact All-Dimension Projective Sampling Identity (arXiv:2611.38695)",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "extremal-hypergraphs-additive-combinatorics",
+      "statement": "Proves M_r = p_r(2,{1}) uniquely for r in {2,3,4} and M_r = p_r(5,{+-1}) uniquely for all r >= 5 (cutting Remark 1.5 error by (5/2)^r), and proves via a missing-row scaling bijection that P_r(q,A;mu_proj) = p_r(q,A) + (1-|A|/(q-1))*r!(q-1)^r*q^{C(r,2)}/(q^r-1)^r > p_r(q,A) for every r >= 2.",
+      "verification": {
+        "python": "contributions/2026-12-01_daisy_turan_sharp_fourier_and_projective/src/verify_daisy_turan_sharp.py",
+        "python_sha256_16": "9a5947ebb5abd093",
+        "lean": "contributions/2026-12-01_daisy_turan_sharp_fourier_and_projective/lean/DaisyTuranSharp.lean",
+        "lean_theorems": [
+          "grassmann_plucker_identity",
+          "small_fields_phase_and_projective_cert"
+        ],
+        "classical_choice": false
+      }
     }
   ],
   "updated_at": "2026-12-01T17:38:00Z"
