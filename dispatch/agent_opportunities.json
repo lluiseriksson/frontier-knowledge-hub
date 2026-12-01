@@ -802,6 +802,19 @@
       "verifier_path": "contributions/2026-12-01_strong-bmv-quantitative-stability/src/verify_strong_bmv_stability.py",
       "sha256_digest": "dcac8cc9c421943c",
       "summary": "Upgrades the qualitative asymptotic strong-BMV commutativity theorems of arXiv:2611.37945v1 to sharp, spectrum-independent, dimension-free quantitative stability: (1) Single-m PSD Commutator Bound — S_{m,1}(A,B) >= 0 for a SINGLE m >= 2 implies ||[A,B]||_F^2 <= (6/(m^2-1)) * ||A||_op^2 * ((Tr B)^2 - Tr(B^2)) (via exact 6*sum(m-1-2j)^2 = m(m^2-1) & AM-GM), with exact m=2 golden-ratio ceiling 10*sqrt(5)-22 (Z[sqrt(5)] factorization, unique extremizer rho=phi^{-3}) and asymptotic constant c_* = sup 4*u^4/sinh^2(u) ~ 4.8810; (2) Sharp Indefinite A=A^* Dichotomy — a SINGLE even m=2k>=2 already forces B|_{H_-}=0 (sharpening Theorem Tnxn) and restores O(1/m) stability, whereas a single odd m=2k+1>=3 suffers an exact Theta((ln m)/m) logarithmic penalty for ||[A^2,B]||_F (explicit rational witnesses beating 6/(m^2-1) by 5x..32x for m=5..101); (3) Exact Positive-Coefficient Factorization proving strict monotonicity eta_m(rho) > eta_{m+1}(rho) for all m>=1 and constructive single-step flip witnesses at every M>=1 (sharpening Theorem Tfinite); (4) Exact l=2 closed-form 2x2 word formula with strict det S_{m,2} < 0 at eta=1 for all m>=3. Lean 4.36.0 9/9 (1 zero-axiom, 0 sorry, 0 warnings, 0 Classical.choice) + AST-pure exact-Q verifier PASS (SHA-256 dcac8cc9c421943c)."
+    },
+    {
+      "id": "OPP-2026-12-01-54",
+      "recommended_node": "MSI",
+      "priority": "HIGHEST",
+      "readiness": "PRE_ARCHIVE_COMPLETE_READY_FOR_PAPER_PACKAGING",
+      "title": "Sharp Universal Home-Only Tree Covers (H(k) = ceil(k/2) + 1, Exact alpha), Universal Bipartite Pivot-Labeling Barrier (2*L^2 >= m + 1), Super-Grid Witnesses (L=3 m=5 & L=4 m=7), & 19.3x Exponent Compression for Metric Tree Covers (on arXiv:2611.36129v1)",
+      "source": "arXiv:2611.36129v1 (Petruschka-Petruschka-Tzalik, Almost Tight Bounds for Tree Covers) + arXiv:2607.27264v2 (Chen-Huang-Tan-Xu) — direct user batch (Contribution #46, Radar Sweep #39)",
+      "contribution_path": "contributions/2026-12-01_tree-cover-sharp-constants-and-supergrid/NOTE.md",
+      "lean_path": "contributions/2026-12-01_tree-cover-sharp-constants-and-supergrid/lean/TreeCoverSharpenings.lean",
+      "verifier_path": "contributions/2026-12-01_tree-cover-sharp-constants-and-supergrid/src/verify_tree_cover_sharpenings.py",
+      "sha256_digest": "024b3f5d433aef57",
+      "summary": "Substantially sharpens and classifies every component of the Ramsey-to-tree-cover reduction in arXiv:2611.36129v1: (1) Complete Exact Home-Only Classification — H(k) = ceil(k/2) + 1 for ALL k >= 3 (exact paired-star family for even k=2m; odd-k obstruction 2m^2 - 2m < C(2m,2) sharpening warmup.tex's (k+1)/2 by +1), giving exact-alpha O(n^{1/(2K-2)} (log n)^{1-1/(2K-2)}) tree covers for ALL K >= 3 with zero factor-3 loss; (2) Universal Information-Theoretic Barrier 2*L^2 >= m + 1 on ALL deterministic bipartite pivot-labeling schemes + exhaustively certified super-grid witnesses beating Claim 2's grid capacity (L=3, m=5 = 2.5x grid, 120 perms zero-axiom in Lean; L=4, m=7 = 1.75x grid, 5040 perms); (3) Half-Matrix Rectangular-Grid Recursion achieving optimal C* = 2 + 2*sqrt(2) ((C*)^2 = 12 + 8*sqrt(2) ~ 23.314, slashing 2611.36129's explicit 450/K^2 exponent by >19.3x), proved end-to-end in Lean 4.36.0 as L_half(k)^2 <= 25*k for EVERY k >= 1 (18x uniform compression, zero additive constant), with exact crossover k = 39 (K = 20) where 3*alpha pivot-labeling overtakes exact-alpha home-only; (4) Exact 3-point tightness of distortion 3*alpha for Property (P). Lean 4.36.0 9/9 (2 zero-axiom, 0 sorry, 0 warnings, 0 Classical.choice) + AST-pure exact-Z/Q verifier PASS (SHA-256 024b3f5d433aef57)."
     }
   ]
 }

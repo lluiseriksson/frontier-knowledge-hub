@@ -2063,6 +2063,39 @@
       ],
       "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice, zero-axiom cert_indefinite_odd_m_witnesses) + AST-pure exact-Q verifier SHA-256 dcac8cc9c421943c",
       "verified_date": "2026-12-01"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-TREE-COVER-EXACT-HOME-ONLY-AND-BIPARTITE-BARRIER",
+      "domain": "metric-embeddings-combinatorial-optimization-data-structures",
+      "title": "Exact Home-Only Ramsey-to-Tree-Cover Threshold H(k) = ceil(k/2) + 1 (Zero Distortion Loss alpha), Universal Bipartite Pivot-Labeling Barrier 2*L^2 >= m + 1, & Super-Grid Witnesses (L=3, m=5 and L=4, m=7) (arXiv:2611.36129v1)",
+      "statement": "(1) For every k >= 1, the exact minimum number H(k) of home-only labeling functions reducing a k-tree alpha-Ramsey tree cover to an exact alpha-tree cover (zero factor-3 distortion loss) is H(1)=1, H(2)=2, and H(k) = ceil(k/2) + 1 for all k >= 3: achieved for all even k = 2m >= 2 by m explicit 2-star forests plus 1 matching forest, and strictly exceeding warmup.tex's (k+1)/2 lower bound by +1 at every odd k = 2m + 1 >= 3 via the single-center star deletion obstruction 2m^2 - 2m < C(2m, 2); corollary: exact-alpha O(n^{1/(2K-2)} (log n)^{1 - 1/(2K-2)}) tree covers for ALL K >= 3. (2) Every deterministic bipartite pivot-labeling scheme for m home trees using L labelings satisfies 2*L^2 >= m + 1 unconditionally (sorting by max fiber size d(l_j) >= (j+1)/L). (3) Explicit non-grid super-grid witnesses strictly beat Claim 2's floor(L/2)*ceil(L/2) grid capacity: L=3, m=5 (2.5x grid, exhaustively certified over all 5!=120 permutations with zero axioms in Lean) and L=4, m=7 (1.75x grid, 7!=5040 permutations).",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-12-01_tree-cover-sharp-constants-and-supergrid/lean/TreeCoverSharpenings.lean",
+      "lean_decls": [
+        "TreeCoverSharpenings.pairedStar_covers_all",
+        "TreeCoverSharpenings.home_only_odd_obstruction",
+        "TreeCoverSharpenings.bipartite_lower_bound_2Lsq",
+        "TreeCoverSharpenings.supergrid_L3_m5_all_120_perms"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice, zero-axiom supergrid_L3_m5_all_120_perms) + AST-pure exact-Z/Q verifier SHA-256 024b3f5d433aef57",
+      "verified_date": "2026-12-01"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-TREE-COVER-HALF-MATRIX-19X-COMPRESSION",
+      "domain": "metric-embeddings-combinatorial-optimization-data-structures",
+      "title": "Half-Matrix Rectangular-Grid Recursion (C* = 2 + 2*sqrt(2), 19.3x Exponent Compression vs arXiv:2611.36129v1), End-to-End All-k Uniform Bound L_half(k)^2 <= 25*k, & Exact 3*alpha Tightness",
+      "statement": "Restricting the bipartite matrix M in Claim 3 of arXiv:2611.36129v1 to only B's floor(k/2) home trees, using a rectangular p x q grid (perimeter bGrid(m) satisfying (bGrid(m)-1)^2 + 3 <= 4*m for all m >= 1), and eliminating power-of-2 duplication achieves optimal 2-way split constant C* = 2 + 2*sqrt(2) ((C*)^2 = 12 + 8*sqrt(2) in (23.31, 23.32)), slashing arXiv:2611.36129v1's explicit 15*ceil(sqrt(2k)) exponent constant 450/K^2 by >19.3x. Formally proved end-to-end in Lean 4.36.0 for EVERY k >= 1 (0 Classical.choice, pure integer induction for k >= 494 via 177/50 + 1415/1000 + 9/200 = 5 plus kernel decide on 1 <= k <= 500): L_half(k)^2 <= 25*k (uniform 18x exponent reduction to 25/K^2 with zero additive constant), with exact crossover k = 39 (K = 20) where 3*alpha pivot-labeling first overtakes exact-alpha home-only covers, and exact 3-point tightness of the 3*alpha distortion factor for Property (P).",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-12-01_tree-cover-sharp-constants-and-supergrid/lean/TreeCoverSharpenings.lean",
+      "lean_decls": [
+        "TreeCoverSharpenings.bGrid_bound",
+        "TreeCoverSharpenings.half_matrix_inductive_step",
+        "TreeCoverSharpenings.LHalf_le_5sqrt_all_k",
+        "TreeCoverSharpenings.optimal_constant_and_compression",
+        "TreeCoverSharpenings.distortion_3alpha_tight"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice, zero-axiom optimal_constant_and_compression) + AST-pure exact-Z/Q verifier SHA-256 024b3f5d433aef57",
+      "verified_date": "2026-12-01"
     }
   ]
 }
