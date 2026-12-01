@@ -6321,6 +6321,46 @@
         ],
         "classical_choice": false
       }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-STANLEY-WILF-OPTIMAL-ALPHA-AND-CATALAN-CUBIC",
+      "title": "Optimal Cell-Ratio Master Inequality & Universal Catalan Cubic Upgrade of Bona's Theorem 5.2 (arXiv:2611.38547)",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "enumerative-combinatorics-permutation-patterns",
+      "statement": "Optimizing cell ratio alpha^* = s/(z^{-1/2}-s) yields S(1/L) <= (1 - s/sqrt(L))^2 for any skew-indecomposable minima-inflation GF S(z); since every skew-indec sigma with sigma_1 != 1 has 1 + sigma^(1) >= 132, S_sigma(z) >= z*C(z) universally, giving the universal Catalan cubic P_s(x) = 2s*x^3 - (5s^2+1)*x^2 + 4s^3*x - s^4 >= 0 strictly beating Bona's gamma_s for every s >= 1.",
+      "verification": {
+        "python": "contributions/2026-12-01_stanley_wilf_optimal_alpha_and_skew_indec_inflation/src/verify_stanley_wilf_sharp.py",
+        "python_sha256_16": "1165411fcd6c6bc0",
+        "lean": "contributions/2026-12-01_stanley_wilf_optimal_alpha_and_skew_indec_inflation/lean/StanleyWilfSharp.lean",
+        "lean_theorems": [
+          "catalan_quartic_to_cubic_identity",
+          "catalan_dominates_opt_alpha_identity",
+          "catalan_strictly_below_opt_alpha",
+          "both_polynomials_neg_one_at_benchmark"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-STANLEY-WILF-L1324-L14325-SHARP-RECORDS",
+      "title": "Maximal Skew-Indecomposable Av(1+sigma^(1)) Inflation & Sharp Bounds L(1324) >= 9.40399, L(14325) >= 16.30207 (arXiv:2611.38547)",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "enumerative-combinatorics-permutation-patterns",
+      "statement": "Proves Av(1 + sigma^(1)) is the maximal left-to-right minima inflation class preserving (1+sigma)-avoidance, giving exact kernel-certified lower bounds L(1324) > 9.403974 (vs Bona 9.345984), L(14325) > 16.302052 via Av(1432) (vs Bona 16.255984), and L(132546) - L(124356) > 0.172.",
+      "verification": {
+        "python": "contributions/2026-12-01_stanley_wilf_optimal_alpha_and_skew_indec_inflation/src/verify_stanley_wilf_sharp.py",
+        "python_sha256_16": "1165411fcd6c6bc0",
+        "lean": "contributions/2026-12-01_stanley_wilf_optimal_alpha_and_skew_indec_inflation/lean/StanleyWilfSharp.lean",
+        "lean_theorems": [
+          "L1324_catalan_separation_kernel_cert",
+          "L14325_av1432_separation_kernel_cert"
+        ],
+        "classical_choice": false
+      }
     }
   ],
   "updated_at": "2026-12-01T17:38:00Z"
