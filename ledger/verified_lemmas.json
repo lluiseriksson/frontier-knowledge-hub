@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-01T14:05:20Z",
+  "updated_utc": "2026-12-01T14:19:20Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -4641,7 +4641,48 @@
         ],
         "classical_choice": false
       }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-LIU-MDS-SECOND-OPEN-CASE-GRS-NOGO-AND-F9-NON-GRS-CODE",
+      "title": "Universal GRS/TGRS Impossibility for [q-1, (q-1)/2] Self-Dual MDS & Explicit 0-Axiom Non-GRS [8, 4, 5] Self-Dual MDS Code Over F_9",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "coding-theory-finite-geometry-mds",
+      "statement": "For every odd prime power q>=3, no [q-1,(q-1)/2] GRS code (affine or extended) and no single-twist TGRS code on F_q* (q>=5, via universal Z/(2k)Z k-subset-sum covering) is self-orthogonal MDS, closing [4,2] over F_5 unconditionally. At q=9, the explicit symmetric matrix A=A^T in M_4(F_9) with A^2=-I_4 yields a provably NON-GRS self-dual [8,4,5] MDS code G_9=[I_4|A] (all 70/70 4x4 minors 0-axiom kernel-verified in Lean 4; exhaustive count 1,280 systematic codes over F_9).",
+      "verification": {
+        "python": "contributions/2026-12-01_liu-self-orthogonal-mds-f9-non-grs-three-length-and-veronese-duality/src/verify_liu_mds_self_orthogonal_sharp.py",
+        "python_sha256_16": "67103273a5e1bb6c",
+        "lean": "contributions/2026-12-01_liu-self-orthogonal-mds-f9-non-grs-three-length-and-veronese-duality/lean/LiuSelfOrthogonalMdsSharp.lean",
+        "lean_theorems": [
+          "tgrs_subset_sum_covering_universal",
+          "f5_no_4_2_self_dual_mds_cert",
+          "f9_explicit_non_grs_8_4_5_self_dual_mds_cert"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-LIU-MDS-VERONESE-DUALITY-LUNELLI-SCE-AND-TOTIENT",
+      "title": "Veronese Regularity-Nucleus Duality (dim ker V(H) = q - 4), 12-Unit Lunelli-Sce [18, 3, 16] Code, & Universal phi(m) - 2 Admissibility Dichotomy",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "coding-theory-finite-geometry-mds",
+      "statement": "Every hyperoval H in PG(2, 2^m) (q>=4) has rank(V(H))=6 and dim ker V(H)=q-4 (0 at q=4; for q>=8, forced zero coordinate iff regular nucleus). On the unique non-regular Lunelli-Sce hyperoval over F_16, our explicit 12-unit scaling yields a self-orthogonal [18,3,16] MDS code (816/816 minors verified in Lean 4). Universally, an admissible translation exponent i in [2..m-2] with gcd(i,m)=1 exists iff m=5 or m>=7, and our 3-parameter family expands Theorem 1.2 by (q-1)^2 >= 225x.",
+      "verification": {
+        "python": "contributions/2026-12-01_liu-self-orthogonal-mds-f9-non-grs-three-length-and-veronese-duality/src/verify_liu_mds_self_orthogonal_sharp.py",
+        "python_sha256_16": "67103273a5e1bb6c",
+        "lean": "contributions/2026-12-01_liu-self-orthogonal-mds-f9-non-grs-three-length-and-veronese-duality/lean/LiuSelfOrthogonalMdsSharp.lean",
+        "lean_theorems": [
+          "veronese_kernel_dim_universal",
+          "f16_lunelli_sce_self_orth_mds_cert",
+          "admissible_exponent_exists_iff_universal",
+          "multiparam_family_size_universal"
+        ],
+        "classical_choice": false
+      }
     }
   ],
-  "updated_at": "2026-12-01T14:05:20Z"
+  "updated_at": "2026-12-01T14:19:20Z"
 }

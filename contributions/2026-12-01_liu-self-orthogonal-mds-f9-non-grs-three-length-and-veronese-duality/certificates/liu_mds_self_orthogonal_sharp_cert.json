@@ -1,0 +1,84 @@
+{
+  "arithmetic": "exact F_p / F_9 / GF(2^m) (zero floats)",
+  "overall": "ALL PASS",
+  "sha256": "67103273a5e1bb6cb92ebf1b88458eabde8292515b6362f5007b1323cbca88f7",
+  "target_paper": "arXiv:2611.38114 (Vadim Genkin: Two conjectures of Liu on self-orthogonal MDS codes)",
+  "theorem_1_three_length_grs_and_tgrs_impossibility": {
+    "F9_grs_impossibility": true,
+    "odd_primes_verified": [
+      3,
+      5,
+      7,
+      11,
+      13,
+      17,
+      19,
+      23
+    ],
+    "status": "PASS",
+    "tgrs_subset_sum_covering_k_2_to_20": 19
+  },
+  "theorem_2_explicit_non_grs_F9_8_4_5_self_dual_mds": {
+    "F5_4_2_self_dual_mds_count": 0,
+    "F9_explicit_symmetric_A_minors_verified": 70,
+    "F9_total_systematic_8_4_5_self_dual_mds": 1280,
+    "status": "PASS"
+  },
+  "theorem_3_veronese_regularity_duality_and_lunelli_sce": {
+    "status": "PASS",
+    "veronese_duality": {
+      "F16_Lunelli_Sce": {
+        "explicit_self_orth_minors_verified": 816,
+        "forced_zero_coords": [],
+        "ker_dim": 12,
+        "rank": 6
+      },
+      "F16_reg": {
+        "forced_zero_coords": [
+          16
+        ],
+        "ker_dim": 12,
+        "rank": 6
+      },
+      "F4_reg": {
+        "forced_zero_coords": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "ker_dim": 0,
+        "rank": 6
+      },
+      "F8_reg": {
+        "forced_zero_coords": [
+          8
+        ],
+        "ker_dim": 4,
+        "rank": 6
+      }
+    }
+  },
+  "theorem_4_totient_dichotomy_and_multiparam_family": {
+    "multi_parameter_family_checks": [
+      {
+        "i": 2,
+        "m": 5,
+        "multi_param_codes_verified": 27,
+        "q": 32,
+        "total_family_size": 15376
+      },
+      {
+        "i": 2,
+        "m": 7,
+        "multi_param_codes_verified": 27,
+        "q": 128,
+        "total_family_size": 1032256
+      }
+    ],
+    "status": "PASS",
+    "totient_dichotomy_m_3_to_60": 58
+  }
+}

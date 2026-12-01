@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-01T14:05:20Z",
+  "updated_utc": "2026-12-01T14:19:20Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -1614,7 +1614,18 @@
       "contribution": "contributions/2026-12-01_finite-order-independence-edge-ball-sqrt2-transport-and-gauss-chebyshev/NOTE.md",
       "radar": "radar/2026-12-01_sweep91_finite_order_independence_edge_ball_sqrt2_transport_and_gauss_chebyshev.md",
       "summary": "Sharpens arXiv:2611.41877 prop:exact-character-radius-ceiling via the orthonormal edge-centered ball |E_r|=((2s-1)^(r+1)-1)/(s-1)<=N^2 ruling out R=5 in U(5) (17<=25<26) & R=7 in U(8) (53<=64<80) plus multi-generator M-ceiling; slashes lem:equal-trace-unitary-transport constant 2 to optimal sqrt(2) (attained at P perp Q) via 1-line operator inequality; computes exact NC_2 free-semicircular commutator moments tau((i[S,T])^{2m})=(2,10,66) giving 4/5<=tau(|i[S,T]|)^2<=2 plus spectral chord tightening 2*rho*sqrt(1-rho^2/4); and proves n-independence in M_2(C)^{oplus K} is exact arcsine quadrature (2K impossible for all positive weights; 2K-1 attained uniquely at Gauss-Chebyshev nodes: 3-indep in M_2+M_2 at w=1/2, 5-indep in M_2^3 at w=1/3, and exact w in [1/3, 2/3] window for prop:order-two-arbitrary-obstruction)."
+    },
+    {
+      "id": "OPP-2026-12-01-113",
+      "title": "Two Conjectures of Liu on Self-Orthogonal MDS Codes (arXiv:2611.38114): Resolution of Liu's Untreated Second Open Case [q-1, (q-1)/2] (Universal GRS/TGRS Impossibility + Explicit 0-Axiom Non-GRS [8,4,5] Self-Dual MDS Code Over F_9), Veronese Regularity-Nucleus Duality, & Exact phi(m)-2 Admissibility",
+      "status": "completed",
+      "priority": "high",
+      "domain": "coding-theory-finite-geometry-mds",
+      "source": "https://arxiv.org/abs/2611.38114",
+      "contribution": "contributions/2026-12-01_liu-self-orthogonal-mds-f9-non-grs-three-length-and-veronese-duality/NOTE.md",
+      "radar": "radar/2026-12-01_sweep92_liu_self_orthogonal_mds_f9_non_grs_three_length_and_veronese_duality.md",
+      "summary": "Resolves Liu's untreated second open case [q-1,(q-1)/2] (q=1 mod 4, left open on L79 of arXiv:2611.38114): proves NO [q-1,(q-1)/2] GRS (affine or extended) or single-twist TGRS code is self-orthogonal for any odd q>=3 (closing F_5 [4,2] unconditionally and completing the 3-length q+1,q,q-1 GRS dichotomy), and solves q=9 affirmatively via an explicit symmetric A=A^T, A^2=-I_4 producing a provably NON-GRS self-dual [8,4,5] MDS code G_9=[I_4|A] (all 70/70 4x4 minors 0-axiom kernel-verified in Lean 4; exhaustive count 1,280 vs 0 over F_5); proves exact Veronese kernel dim q-4 & regularity-nucleus duality + 12-unit Lunelli-Sce [18,3,16] code (816/816 minors in Lean 4); and establishes the universal phi(m)-2 admissibility dichotomy + (q-1)^2-fold multi-parameter upgrade of Theorem 1.2."
     }
   ],
-  "updated_at": "2026-12-01T14:05:20Z"
+  "updated_at": "2026-12-01T14:19:20Z"
 }
