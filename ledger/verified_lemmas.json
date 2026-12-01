@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-11-30T23:55:00Z",
+  "updated_utc": "2026-12-01T00:19:00Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -167,7 +167,7 @@
         "CERT-1-SHARP-MARGIN-AND-BIGR",
         "CERT-3-PARITY-GAMES-AND-SIGN-ORACLE-EXACT-Q"
       ],
-      "trust_base": "Zero-dependency Lean 4.36.0 (13/13 theorems, 0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact zero-float Q verifier",
+      "trust_base": "Zero-dependency Lean 4.36.0 (13/13 theorems, 0 sorry, 0 warnings, 0 Classical.choice \u2014 [propext, Quot.sound] only) + exact zero-float Q verifier",
       "confidence": "formal"
     },
     {
@@ -185,7 +185,7 @@
       "certificates": [
         "CERT-2-DUAL-EXTREMAL-IMPOSSIBILITY"
       ],
-      "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact Q Bellman witnesses",
+      "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 warnings, 0 Classical.choice \u2014 [propext, Quot.sound] only) + exact Q Bellman witnesses",
       "confidence": "formal"
     },
     {
@@ -203,7 +203,7 @@
       "certificates": [
         "CERT-3-COMPLETE-POSITIVE-SLOPE-ETF-CLASSIFICATION"
       ],
-      "trust_base": "Zero-dependency Lean 4.36.0 (14/14 theorems, 0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact zero-float verifier",
+      "trust_base": "Zero-dependency Lean 4.36.0 (14/14 theorems, 0 sorry, 0 warnings, 0 Classical.choice \u2014 [propext, Quot.sound] only) + exact zero-float verifier",
       "confidence": "formal"
     },
     {
@@ -448,7 +448,7 @@
       "id": "LEM-ERIKSSON-2026-ERH-CM-LIFT-INERTIA-BARRIER",
       "title": "Exact CM-Lift Characterization (Automatic Odd-Order Conjugation-Invariant ERH), Closure of C_CM, & Quantitative Signature-Inertia Obstruction min_c q(H_c) = r_1^- + r_2 - m_sigma",
       "domain": "Algebraic Number Theory / CM Fields / Quadratic Forms",
-      "statement": "(1) For any CM field K (k = K^+, complex conjugation c) and finite-order ray-class character psi of K with cyclic class field L/K, L is CM <=> (psi o c = psi and all archimedean c_v in Gal(L/k) agree) <=> psi = xi o N_{K/k} for a uniform-sign character xi of k <=> Gal(L/k) ~= Gal(L/K) x <c_L>. When psi o c = psi and ord(psi) is ODD, C_m x C_2 has a unique involution so L is ALWAYS CM and ERH holds for L_K(s, psi) (strictly generalizing AxiomMath's cm_normTwist). Sharpness is witnessed by even-order m=2 D_8 field Q(sqrt(5), i, sqrt((1+sqrt(5))/2)) and anti-invariant D_{2m} (m>=3); (2) C_CM is closed under subfields, composita, and Galois closures, giving Off-Line Artin Holomorphy & ERH for every Dedekind zeta quotient zeta_K/zeta_F in C_CM; (3) Quantifying AxiomMath/erh-preprint §5.4: for any number field K of signature (r_1, r_2) and involution sigma in Aut(K), the non-degenerate K-compatible sigma-Hermitian trace form H_c(x,y) = Tr_{K/Q}(c x sigma(y)) satisfies min_{c in (K^sigma)^*} q(H_c) = r_1^- + (r_2 - m_sigma), which vanishes iff K in C_CM and sigma = c_K.",
+      "statement": "(1) For any CM field K (k = K^+, complex conjugation c) and finite-order ray-class character psi of K with cyclic class field L/K, L is CM <=> (psi o c = psi and all archimedean c_v in Gal(L/k) agree) <=> psi = xi o N_{K/k} for a uniform-sign character xi of k <=> Gal(L/k) ~= Gal(L/K) x <c_L>. When psi o c = psi and ord(psi) is ODD, C_m x C_2 has a unique involution so L is ALWAYS CM and ERH holds for L_K(s, psi) (strictly generalizing AxiomMath's cm_normTwist). Sharpness is witnessed by even-order m=2 D_8 field Q(sqrt(5), i, sqrt((1+sqrt(5))/2)) and anti-invariant D_{2m} (m>=3); (2) C_CM is closed under subfields, composita, and Galois closures, giving Off-Line Artin Holomorphy & ERH for every Dedekind zeta quotient zeta_K/zeta_F in C_CM; (3) Quantifying AxiomMath/erh-preprint \u00a75.4: for any number field K of signature (r_1, r_2) and involution sigma in Aut(K), the non-degenerate K-compatible sigma-Hermitian trace form H_c(x,y) = Tr_{K/Q}(c x sigma(y)) satisfies min_{c in (K^sigma)^*} q(H_c) = r_1^- + (r_2 - m_sigma), which vanishes iff K in C_CM and sigma = c_K.",
       "source": "contributions/2026-11-30_erh-artin-cm-closure/NOTE.md",
       "lean_declarations": [
         "ERHArtinCMClosure.odd_order_unique_involution_lift",
@@ -1893,6 +1893,59 @@
         "MetricGraphVertexZeta.dipole_d2_reduces_to_cycle"
       ],
       "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + AST-pure exact-Q matrix-inversion verifier SHA-256 350af1a06b634a54",
+      "verified_date": "2026-12-01"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-WEAKLY-IU-SC-ANTICHAIN-LYM",
+      "domain": "extremal-set-theory-combinatorics",
+      "title": "Self-Complementary Weakly IU = Nontrivial Sperner Antichain, Odd-n Katona-Circle Intersecting LYM Ceiling, & Exact Gronau-Touching Classification (arXiv:2611.35252)",
+      "statement": "A self-complementary family F = F^c subset 2^[n] (n >= 2) avoiding empty and [n] is weakly IU iff F is a Sperner antichain. Consequently, every weakly IU family F satisfies 2*c(F) <= M_sc(n), where M_sc(2m) = C(2m, m) (uniquely C([2m], m)) and M_sc(2m+1) = 2*C(2m, m-1) (uniquely the 2m+1 star-complement families S_x via Katona-circle weighted LYM sum_{A in A} 1/C(2m, |A|-1) <= 1). M_sc(n) attains the Gronau ceiling max(C(n, n/2), 2^(n-2)) iff n in {2, 3, 4, 5, 6, 8}; strictly M_sc(n) < 2^(n-2) for every odd n >= 7 and every even n >= 10.",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-12-01_weakly-iu-stability-rank-collapse/lean/WeaklyIUStability.lean",
+      "lean_decls": [
+        "WeaklyIUStability.sc_weakly_iu_iff_antichain",
+        "WeaklyIUStability.odd_sc_strict_gap",
+        "WeaklyIUStability.even_sc_strict_gap",
+        "WeaklyIUStability.gronau_touching_small_exact"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 warnings, 0 Classical.choice) + exact-Z/Q verifier SHA-256 3eb0ba94e771b9db",
+      "verified_date": "2026-12-01"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-WEAKLY-IU-HYPERPLANE-RANK-STABILITY",
+      "domain": "extremal-set-theory-combinatorics",
+      "title": "Hypercube-Hyperplane Rank Bound (m <= 2^(r-1)), Zero-Gap n=8 Complement-Free Collapse (68->64), Uniqueness, & Exact Hilton-Milner Stability for n in {4, 6, 8} (arXiv:2611.35252)",
+      "statement": "Every {0,1}-matrix with m distinct rows and constant row sum c >= 1 over a field of char not dividing c satisfies m <= 2^(rank - 1) (sharp for all r >= 1 via disjoint-pair transversals). Hence every complement-free Z subset C([6], 3) satisfies rank_Q W_1(Z) >= |Z|/2, sharpening Sec. 5.1 of arXiv:2611.35252 from 68 to 64 = 2^(8-2). Consequently, C([n], n/2) is the unique extremal weakly IU family for n in {2, 4, 6, 8}, and every non-middle-layer weakly IU family on [n] (n in {4, 6, 8}) satisfies the sharp bound |F| <= C(n, n/2) - n/2 in {4, 17, 66} (attained by F_n^*), while singletons (all n >= 4) and 2-/6-sets (n = 8) collapse to <= 2^(n-2).",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-12-01_weakly-iu-stability-rank-collapse/lean/WeaklyIUStability.lean",
+      "lean_decls": [
+        "WeaklyIUStability.hyperplane_bool_injective",
+        "WeaklyIUStability.n8_compfree_collapse",
+        "WeaklyIUStability.singleton_with_comp_forces_two",
+        "WeaklyIUStability.singleton_without_comp_forces_iu",
+        "WeaklyIUStability.stability_witnesses_n4_n6_n8_cert",
+        "WeaklyIUStability.uniqueness_and_stability_arithmetic"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 warnings, 0 Classical.choice) + exact-Z/Q verifier SHA-256 3eb0ba94e771b9db",
+      "verified_date": "2026-12-01"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-WEAKLY-IU-SWAP-PRODUCT-PBIASED",
+      "domain": "extremal-set-theory-combinatorics",
+      "title": "All-n >= 4 Zero-Loss Non-IU Gronau Extremals F_swap(n), Direct-Product Closure, & Exact n=4 p-Biased Three-Regime Phase Transition (arXiv:2611.35252)",
+      "statement": "For every n >= 4, F_swap(n) = {{1,2}, [n]\\{1,2}} U {S U {1} : empty != S != {3..n}} is a genuinely non-IU (c=1) weakly IU family attaining the exact Gronau ceiling 2^(n-2). Direct products F1 x F2 preserve the weakly IU property with exact complementary-pair law c(F1 x F2) = 2*c(F1)*c(F2), and any c-pair weakly IU family has IU core |F_0| <= floor((2^(n-1)-c)^2 / 2^n). On [4], max mu_p(F) over all weakly IU families exhibits a sharp three-regime phase transition at p = 1/4, 3/4 (tie measure 27/128), strictly dominating the IU dictator measure p(1-p) on (0,1).",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-12-01_weakly-iu-stability-rank-collapse/lean/WeaklyIUStability.lean",
+      "lean_decls": [
+        "WeaklyIUStability.fswap_weakly_iu",
+        "WeaklyIUStability.direct_product_weakly_iu",
+        "WeaklyIUStability.p_biased_n4_low_dominates_mid",
+        "WeaklyIUStability.p_biased_n4_mid_dominates_low",
+        "WeaklyIUStability.p_biased_n4_mid_dominates_dict",
+        "WeaklyIUStability.p_biased_n4_low_dominates_dict",
+        "WeaklyIUStability.p_biased_n4_transition_tie"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 warnings, 0 Classical.choice) + exact-Z/Q verifier SHA-256 3eb0ba94e771b9db",
       "verified_date": "2026-12-01"
     }
   ]

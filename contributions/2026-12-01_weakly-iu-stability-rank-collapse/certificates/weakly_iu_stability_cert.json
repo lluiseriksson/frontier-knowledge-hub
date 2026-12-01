@@ -1,0 +1,199 @@
+{
+  "contribution": "2026-12-01_weakly-iu-stability-rank-collapse",
+  "opportunity_id": "OPP-2026-12-01-50",
+  "overall": "ALL PASS",
+  "sha256": "3eb0ba94e771b9dbec33c9ecbf19920fdc78fe8322829facc5f11507121b35ff",
+  "sha256_short": "3eb0ba94e771b9db",
+  "target_paper": "arXiv:2611.35252 (Huang, Kupavskii, Tian \u2014 Weakly intersecting-union families)",
+  "theorem_1_self_complementary_lym": {
+    "exhaustive_equiv_n2_n4": {
+      "2": {
+        "M_sc": 2,
+        "num_extremals": 1,
+        "total_sc_families": 2
+      },
+      "3": {
+        "M_sc": 2,
+        "num_extremals": 3,
+        "total_sc_families": 8
+      },
+      "4": {
+        "M_sc": 6,
+        "num_extremals": 1,
+        "total_sc_families": 128
+      }
+    },
+    "gronau_touching_n_le_40": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8
+    ],
+    "n5_sc_extremal_count": 5,
+    "n5_sc_max": 8,
+    "nonunif_n7_lym": "5/6",
+    "odd_star_comp_sizes": {
+      "3": 2,
+      "5": 8,
+      "7": 30,
+      "9": 112
+    },
+    "status": "PASS"
+  },
+  "theorem_2_hyperplane_rank_collapse": {
+    "c6_3_dim3_subspaces": 735,
+    "c6_3_dim4_subspaces": 1005,
+    "c6_3_max_cf_in_dim3": 4,
+    "c6_3_max_cf_in_dim4": 6,
+    "c6_3_max_in_dim3": 4,
+    "c6_3_max_in_dim4": 8,
+    "status": "PASS",
+    "transversal_sharpness_r1_r6": {
+      "1": {
+        "m": 1,
+        "rank_Q": 1,
+        "row_sum": 1,
+        "v": 1
+      },
+      "2": {
+        "m": 2,
+        "rank_Q": 2,
+        "row_sum": 1,
+        "v": 2
+      },
+      "3": {
+        "m": 4,
+        "rank_Q": 3,
+        "row_sum": 2,
+        "v": 4
+      },
+      "4": {
+        "m": 8,
+        "rank_Q": 4,
+        "row_sum": 3,
+        "v": 6
+      },
+      "5": {
+        "m": 16,
+        "rank_Q": 5,
+        "row_sum": 4,
+        "v": 8
+      },
+      "6": {
+        "m": 32,
+        "rank_Q": 6,
+        "row_sum": 5,
+        "v": 10
+      }
+    }
+  },
+  "theorem_3_uniqueness_and_stability": {
+    "n4_max_nonmid": 4,
+    "n4_total_maximal": 25,
+    "n4_unique_middle": true,
+    "n6_max_nonmid_shifted": 17,
+    "n6_shifted_size17_count": 2,
+    "n6_total_maximal_shifted": 2153,
+    "n6_unique_middle_shifted": true,
+    "n8_caseB_bound": 66,
+    "status": "PASS",
+    "witnesses": {
+      "4": {
+        "comp_pairs": 0,
+        "gap_below_middle": 2,
+        "gronau_max": 6,
+        "iu_max": 4,
+        "size": 4
+      },
+      "6": {
+        "comp_pairs": 6,
+        "gap_below_middle": 3,
+        "gronau_max": 20,
+        "iu_max": 16,
+        "size": 17
+      },
+      "8": {
+        "comp_pairs": 30,
+        "gap_below_middle": 4,
+        "gronau_max": 70,
+        "iu_max": 64,
+        "size": 66
+      }
+    }
+  },
+  "theorem_4_non_iu_swap_and_p_biased": {
+    "direct_product_mid4_x_mid4": {
+      "comp_pairs": 18,
+      "size": 36
+    },
+    "direct_product_swap4_x_swap4": {
+      "comp_pairs": 2,
+      "size": 16
+    },
+    "n4_maximal_profiles": [
+      [
+        0,
+        3,
+        1
+      ],
+      [
+        0,
+        6,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        2,
+        1
+      ],
+      [
+        1,
+        3,
+        0
+      ]
+    ],
+    "n4_phase_transition_measure": "27/128",
+    "n4_phase_transition_p_values": [
+      "1/4",
+      "3/4"
+    ],
+    "status": "PASS",
+    "swap_families_n4_n10": {
+      "4": {
+        "comp_pairs": 1,
+        "size": 4
+      },
+      "5": {
+        "comp_pairs": 1,
+        "size": 8
+      },
+      "6": {
+        "comp_pairs": 1,
+        "size": 16
+      },
+      "7": {
+        "comp_pairs": 1,
+        "size": 32
+      },
+      "8": {
+        "comp_pairs": 1,
+        "size": 64
+      },
+      "9": {
+        "comp_pairs": 1,
+        "size": 128
+      },
+      "10": {
+        "comp_pairs": 1,
+        "size": 256
+      }
+    }
+  }
+}

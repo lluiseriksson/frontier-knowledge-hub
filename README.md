@@ -247,6 +247,10 @@ lean -DwarningAsError=true contributions/2026-11-30_universal-chromatic-galois-r
 python contributions/2026-12-01_metric-graph-vertex-spectral-zeta/src/verify_metric_graph_vertex_zeta.py
 lean -DwarningAsError=true contributions/2026-12-01_metric-graph-vertex-spectral-zeta/lean/MetricGraphVertexZeta.lean
 
+# Contribution #42 (arXiv:2611.35252 Weakly IU families: self-complementary = antichain & odd-n Katona-circle LYM, hyperplane rank bound m <= 2^(r-1) tightening n=8 complement-free 68->64, uniqueness & exact stability 4/17/66 for n=4,6,8, all-n non-IU F_swap(n), & n=4 p-biased phase transition)
+python contributions/2026-12-01_weakly-iu-stability-rank-collapse/src/verify_weakly_iu_stability.py
+lean -DwarningAsError=true contributions/2026-12-01_weakly-iu-stability-rank-collapse/lean/WeaklyIUStability.lean
+
 # Run full hub integrity suite
 python scripts/verify_hub.py --with-lean
 ```
