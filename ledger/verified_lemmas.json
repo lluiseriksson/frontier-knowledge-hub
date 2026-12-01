@@ -167,7 +167,7 @@
         "CERT-1-SHARP-MARGIN-AND-BIGR",
         "CERT-3-PARITY-GAMES-AND-SIGN-ORACLE-EXACT-Q"
       ],
-      "trust_base": "Zero-dependency Lean 4.36.0 (13/13 theorems, 0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact zero-float Q verifier",
+      "trust_base": "Zero-dependency Lean 4.36.0 (13/13 theorems, 0 sorry, 0 warnings, 0 Classical.choice \u2014 [propext, Quot.sound] only) + exact zero-float Q verifier",
       "confidence": "formal"
     },
     {
@@ -185,7 +185,7 @@
       "certificates": [
         "CERT-2-DUAL-EXTREMAL-IMPOSSIBILITY"
       ],
-      "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact Q Bellman witnesses",
+      "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 warnings, 0 Classical.choice \u2014 [propext, Quot.sound] only) + exact Q Bellman witnesses",
       "confidence": "formal"
     },
     {
@@ -203,7 +203,7 @@
       "certificates": [
         "CERT-3-COMPLETE-POSITIVE-SLOPE-ETF-CLASSIFICATION"
       ],
-      "trust_base": "Zero-dependency Lean 4.36.0 (14/14 theorems, 0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact zero-float verifier",
+      "trust_base": "Zero-dependency Lean 4.36.0 (14/14 theorems, 0 sorry, 0 warnings, 0 Classical.choice \u2014 [propext, Quot.sound] only) + exact zero-float verifier",
       "confidence": "formal"
     },
     {
@@ -448,7 +448,7 @@
       "id": "LEM-ERIKSSON-2026-ERH-CM-LIFT-INERTIA-BARRIER",
       "title": "Exact CM-Lift Characterization (Automatic Odd-Order Conjugation-Invariant ERH), Closure of C_CM, & Quantitative Signature-Inertia Obstruction min_c q(H_c) = r_1^- + r_2 - m_sigma",
       "domain": "Algebraic Number Theory / CM Fields / Quadratic Forms",
-      "statement": "(1) For any CM field K (k = K^+, complex conjugation c) and finite-order ray-class character psi of K with cyclic class field L/K, L is CM <=> (psi o c = psi and all archimedean c_v in Gal(L/k) agree) <=> psi = xi o N_{K/k} for a uniform-sign character xi of k <=> Gal(L/k) ~= Gal(L/K) x <c_L>. When psi o c = psi and ord(psi) is ODD, C_m x C_2 has a unique involution so L is ALWAYS CM and ERH holds for L_K(s, psi) (strictly generalizing AxiomMath's cm_normTwist). Sharpness is witnessed by even-order m=2 D_8 field Q(sqrt(5), i, sqrt((1+sqrt(5))/2)) and anti-invariant D_{2m} (m>=3); (2) C_CM is closed under subfields, composita, and Galois closures, giving Off-Line Artin Holomorphy & ERH for every Dedekind zeta quotient zeta_K/zeta_F in C_CM; (3) Quantifying AxiomMath/erh-preprint §5.4: for any number field K of signature (r_1, r_2) and involution sigma in Aut(K), the non-degenerate K-compatible sigma-Hermitian trace form H_c(x,y) = Tr_{K/Q}(c x sigma(y)) satisfies min_{c in (K^sigma)^*} q(H_c) = r_1^- + (r_2 - m_sigma), which vanishes iff K in C_CM and sigma = c_K.",
+      "statement": "(1) For any CM field K (k = K^+, complex conjugation c) and finite-order ray-class character psi of K with cyclic class field L/K, L is CM <=> (psi o c = psi and all archimedean c_v in Gal(L/k) agree) <=> psi = xi o N_{K/k} for a uniform-sign character xi of k <=> Gal(L/k) ~= Gal(L/K) x <c_L>. When psi o c = psi and ord(psi) is ODD, C_m x C_2 has a unique involution so L is ALWAYS CM and ERH holds for L_K(s, psi) (strictly generalizing AxiomMath's cm_normTwist). Sharpness is witnessed by even-order m=2 D_8 field Q(sqrt(5), i, sqrt((1+sqrt(5))/2)) and anti-invariant D_{2m} (m>=3); (2) C_CM is closed under subfields, composita, and Galois closures, giving Off-Line Artin Holomorphy & ERH for every Dedekind zeta quotient zeta_K/zeta_F in C_CM; (3) Quantifying AxiomMath/erh-preprint \u00a75.4: for any number field K of signature (r_1, r_2) and involution sigma in Aut(K), the non-degenerate K-compatible sigma-Hermitian trace form H_c(x,y) = Tr_{K/Q}(c x sigma(y)) satisfies min_{c in (K^sigma)^*} q(H_c) = r_1^- + (r_2 - m_sigma), which vanishes iff K in C_CM and sigma = c_K.",
       "source": "contributions/2026-11-30_erh-artin-cm-closure/NOTE.md",
       "lean_declarations": [
         "ERHArtinCMClosure.odd_order_unique_involution_lift",
@@ -2565,7 +2565,7 @@
       "id": "LEM-ERIKSSON-2026-MATROID-Z-AND-F-SHARP-RANK-THRESHOLDS",
       "domain": "matroid-theory-kazhdan-lusztig-chow-polynomials-log-concavity",
       "title": "Exact Sharp Rank Threshold r_min(F) = 6 for Right Augmented Chow Log-Concavity, Universal Rank<=4 Z-Log-Concavity, & First-Ever Rank-6 Counterexamples to Proudfoot-Xu-Young Conjecture 6.5 (arXiv:2611.37780v1)",
-      "statement": "(1) Universal low-rank strict log-concavity: EVERY rank<=5 loopless matroid has strictly log-concave right augmented Chow polynomial F_M(x) — proved completely elementarily with ZERO Hodge theory (rank 4 via de Bruijn-Erdos W_1 <= W_2: f_1^2 - f_2 >= W_2^2 + 2*W_2*W_3 + 4*W_3^2 + 4*W_2 + 2*W_3; rank 5 via ONLY trivial incidence bounds a24 <= W_2*(W_4-1), a34 <= W_3*(W_4-1), a23 >= 3*W_3: f_1^2 - f_2 >= W_2^2 + W_3^2 + 4*W_4^2 + 2*W_2*W_3 + W_2*W_4 + 3*W_3*W_4 + 4*W_2 + 3*W_3 + 2*W_4). Matching untruncated rank-6 failure on M_769^pk + U_{2,2} and M_787 + U_{2,2} locks r_min(F) = 6 EXACT. (2) Every rank<=4 loopless matroid has strictly log-concave Z_M(x) (z_1^2 - z_2 >= W_3 + W_2 >= 10, z_2^2 - z_1*z_3 >= 4*W_3 + 4), while at rank 6 (strictly beating Faustini-Nepal's rank-7 counterexample to Proudfoot-Xu-Young Conjecture 6.5!), simple 3-coloop truncations Tr_6(M_241^pk + U_{3,3}) and Tr_6(M_269 + U_{3,3}) — plus smaller-q sharp-n_min witnesses Tr_6(M_181^pk + U_{3,81}) and Tr_6(M_211 + U_{3,231}) — violate z_2^2 < z_1*z_3, narrowing r_min(Z) to {5, 6}.",
+      "statement": "(1) Universal low-rank strict log-concavity: EVERY rank<=5 loopless matroid has strictly log-concave right augmented Chow polynomial F_M(x) \u2014 proved completely elementarily with ZERO Hodge theory (rank 4 via de Bruijn-Erdos W_1 <= W_2: f_1^2 - f_2 >= W_2^2 + 2*W_2*W_3 + 4*W_3^2 + 4*W_2 + 2*W_3; rank 5 via ONLY trivial incidence bounds a24 <= W_2*(W_4-1), a34 <= W_3*(W_4-1), a23 >= 3*W_3: f_1^2 - f_2 >= W_2^2 + W_3^2 + 4*W_4^2 + 2*W_2*W_3 + W_2*W_4 + 3*W_3*W_4 + 4*W_2 + 3*W_3 + 2*W_4). Matching untruncated rank-6 failure on M_769^pk + U_{2,2} and M_787 + U_{2,2} locks r_min(F) = 6 EXACT. (2) Every rank<=4 loopless matroid has strictly log-concave Z_M(x) (z_1^2 - z_2 >= W_3 + W_2 >= 10, z_2^2 - z_1*z_3 >= 4*W_3 + 4), while at rank 6 (strictly beating Faustini-Nepal's rank-7 counterexample to Proudfoot-Xu-Young Conjecture 6.5!), simple 3-coloop truncations Tr_6(M_241^pk + U_{3,3}) and Tr_6(M_269 + U_{3,3}) \u2014 plus smaller-q sharp-n_min witnesses Tr_6(M_181^pk + U_{3,81}) and Tr_6(M_211 + U_{3,231}) \u2014 violate z_2^2 < z_1*z_3, narrowing r_min(Z) to {5, 6}.",
       "lean_file": "contributions/2026-12-01_matroid-z-and-right-chow-sharp-rank-thresholds-and-separations/lean/MatroidZFThresholds.lean",
       "lean_decls": [
         "MatroidZFThresholds.rank_le_3_gamma_positive_strict_log_concave",
@@ -3421,7 +3421,151 @@
       "python_verifier": "contributions/2026-12-01_coset-graph-coding-bounds-krawtchouk-cone-and-sharpenings/src/verify_coset_graph_coding_bounds.py",
       "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice) + pure-stdlib exact-Z/Q (SHA256-16: 89b71b676ba08b38)",
       "source_repo": "arXiv:2611.41378v1 (Zicheng Ye, Theorem cor:cheeger-dual)"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-NNFT-GAUGE-OS-RP-NOGO-AND-PAULI-VILLARS",
+      "title": "Sharp-Ball OS Reflection-Positivity No-Go, Universal L^1 Kallen-Lehmann Obstruction, & 3-Term Pauli-Villars Repair",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "mathematical-physics-qft-neural-networks",
+      "statement": "Proves via exact rational alternating-series brackets that the infinite-width sharp-ball B_Lambda gauge-invariant correlator satisfies C_F(17/(2*Lambda)) < 0 (destroying Osterwalder-Schrader reflection positivity), establishes a universal L^1(R^d) Kallen-Lehmann positivity obstruction, and constructs an explicit 3-term positive L^1(R^4) Pauli-Villars radial density restoring integrability with controlled spectral cancellation.",
+      "verification": {
+        "python": "contributions/2026-12-01_nnft-gauge-fields-os-rp-nogo-all-d-cumulants-wilson-and-spin2/src/verify_nnft_gauge_fields.py",
+        "python_sha256_16": "0c7d070d62da6b11",
+        "lean": "contributions/2026-12-01_nnft-gauge-fields-os-rp-nogo-all-d-cumulants-wilson-and-spin2/lean/NNFTGaugeFields.lean",
+        "lean_theorems": [
+          "three_term_pauli_villars_positivity_and_os_rp_identity"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-NNFT-GAUGE-ALL-D-KURTOSIS-D6-MINIMUM",
+      "title": "Exact All-Dimension Kurtosis Formula, Unique Global Minimum 147/(32N) at d = 6, & d = 4 Sixth Cumulant 60/N^2",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "mathematical-physics-qft-neural-networks",
+      "statement": "Derives the exact all-d>=3 normalized excess kurtosis gamma_2^(d)[F_01] = 3*(2d^3 - 2d^2 + 4d + 8) / (N*(d-2)*(d+2)^2) recovering 5/N at d=4, proves d=6 is the unique integer global minimizer (147/(32N)) via the exact double-root polynomial identity 288d^3 - 243(d-2)(d+2)^2 = 9(d-6)^2(5d+6) >= 0, and computes the exact d=4 sixth cumulant gamma_4^(4) = 60/N^2 and all-m single-neuron moment ratio.",
+      "verification": {
+        "python": "contributions/2026-12-01_nnft-gauge-fields-os-rp-nogo-all-d-cumulants-wilson-and-spin2/src/verify_nnft_gauge_fields.py",
+        "python_sha256_16": "0c7d070d62da6b11",
+        "lean": "contributions/2026-12-01_nnft-gauge-fields-os-rp-nogo-all-d-cumulants-wilson-and-spin2/lean/NNFTGaugeFields.lean",
+        "lean_theorems": [
+          "all_d_kurtosis_double_root_min_at_d6_and_d4_cumulants"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-NNFT-GAUGE-WILSON-LOOP-STRICT-MONOTONICITY",
+      "title": "Universal Strict Finite-N Wilson-Loop Monotonicity & Positive O(1/N) Bias",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "mathematical-physics-qft-neural-networks",
+      "statement": "Proves via Holder inequality that for every non-constant loop functional H and charge q != 0, the finite-width NNFT Wilson-loop expectation is strictly decreasing in width N (<W_q>_1 > <W_q>_2 > ... > <W_q>_{Maxwell,Lambda}) with exact strictly positive O(1/N) bias (q^4/(64N))*(E[H^2] + 2*Var(H)) > 0.",
+      "verification": {
+        "python": "contributions/2026-12-01_nnft-gauge-fields-os-rp-nogo-all-d-cumulants-wilson-and-spin2/src/verify_nnft_gauge_fields.py",
+        "python_sha256_16": "0c7d070d62da6b11",
+        "lean": "contributions/2026-12-01_nnft-gauge-fields-os-rp-nogo-all-d-cumulants-wilson-and-spin2/lean/NNFTGaugeFields.lean",
+        "lean_theorems": [
+          "wilson_loop_positive_bias_and_cauchy_schwarz_monotonicity"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-NNFT-SPIN2-CONFORMAL-NOGO-AND-TT-PROJECTOR",
+      "title": "4D Spin-2 de Donder Conformal-Factor (9,1) No-Go, Rank-5 PSD TT Graviton Projector, & Non-Abelian Mode-Mixing Obstruction",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "mathematical-physics-qft-neural-networks",
+      "statement": "Proves the 4D Euclidean de Donder spin-2 kernel has signature (9,1) with eigenvalue -1 on the conformal trace mode I_4 (ruling out any real Gaussian NNFT weight realization), constructs an explicit rank-5 symmetric PSD idempotent transverse-traceless graviton projector Pi_TT(w) annihilating all linearized diffeomorphisms w*xi^T + xi*w^T, and identifies the non-Abelian N -> N + N^2 mode-mixing obstruction.",
+      "verification": {
+        "python": "contributions/2026-12-01_nnft-gauge-fields-os-rp-nogo-all-d-cumulants-wilson-and-spin2/src/verify_nnft_gauge_fields.py",
+        "python_sha256_16": "0c7d070d62da6b11",
+        "lean": "contributions/2026-12-01_nnft-gauge-fields-os-rp-nogo-all-d-cumulants-wilson-and-spin2/lean/NNFTGaugeFields.lean",
+        "lean_theorems": [
+          "spin2_de_donder_conformal_nogo_and_tt_projector"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-REFLEXIVE-POLAR-SIMPLEX-VARIANCE-147-OPTIMALITY",
+      "title": "Universal Polar-Simplex Variance Closed Form & Exhaustive 147-Simplex 4D Uniqueness of P_max(4)",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "combinatorial-algebraic-geometry-ehrhart",
+      "statement": "Proves the exact universal closed form r_{Delta*(q)} = (1/12)*(1 - sum(q_j^2)/M^2 + (2/M^2)*sum_{a<b} q_a*q_b*(g_{ab}^2 - 1)) for every reduced reflexive polar simplex Delta*(q), matches all 18 rows of Douai Table 3 and Propositions 3.9/3.12, and exhaustively enumerates all 147 reduced reflexive 4-simplices to certify P_max(4) = Delta*(1,1,12,28,42) (r = 13/252) as the unique global minimizer.",
+      "verification": {
+        "python": "contributions/2026-12-01_reflexive-polytope-variance-polar-closed-form-sylvester-and-cubes/src/verify_reflexive_polytope_variance.py",
+        "python_sha256_16": "45e952bf68f285c3",
+        "lean": "contributions/2026-12-01_reflexive-polytope-variance-polar-closed-form-sylvester-and-cubes/lean/ReflexivePolytopeVariance.lean",
+        "lean_theorems": [
+          "polar_simplex_variance_exact_small_cases_and_positivity"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-REFLEXIVE-SYLVESTER-PMAX-TELESCOPING-LIMIT",
+      "title": "Exact All-n >= 4 Sylvester P_max(n) Variance Closed Form, Telescoping Descent, & Certified Limit r_infty > 0.051494965 > 1/20",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "combinatorial-algebraic-geometry-ehrhart",
+      "statement": "Derives the exact all-n>=4 formula r_{P_max}(n) = (1/12)*(1 - sum_{k=1}^{n-1} s_k^{-2} + (s_n - 1)^{-2}) and exact telescoping Sylvester descent r_{P_max}(n) - r_{P_max}(n+1) = 1/(6*s_n*(s_n - 1)) > 0, locking the infinite-dimension limit strictly inside (0.051494965, 0.051494966) > 1/20 and confirming Douai Remark 3.11 along the extremal family P_max(n).",
+      "verification": {
+        "python": "contributions/2026-12-01_reflexive-polytope-variance-polar-closed-form-sylvester-and-cubes/src/verify_reflexive_polytope_variance.py",
+        "python_sha256_16": "45e952bf68f285c3",
+        "lean": "contributions/2026-12-01_reflexive-polytope-variance-polar-closed-form-sylvester-and-cubes/lean/ReflexivePolytopeVariance.lean",
+        "lean_theorems": [
+          "sylvester_pmax_exact_telescoping_and_strict_descent"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-REFLEXIVE-CUBE-ALL-N-EHRHART-RECIPROCITY",
+      "title": "Two-Line All-n >= 2 Cube Variance Proof r_{[-1,1]^n} = 1/12 via Ehrhart Reciprocity & Cartesian Product Law",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "combinatorial-algebraic-geometry-ehrhart",
+      "statement": "Proves Douai Example 3.7 (r_{[-1,1]^n} = 1/12 for every n >= 2) in two algebraic lines via the centered u = k + 1/2 Ehrhart-reciprocity expansion (2u)^n = sum_j c_j u^{n-2j}, and establishes the exact additive Cartesian-product variance law for reflexive polytopes.",
+      "verification": {
+        "python": "contributions/2026-12-01_reflexive-polytope-variance-polar-closed-form-sylvester-and-cubes/src/verify_reflexive_polytope_variance.py",
+        "python_sha256_16": "45e952bf68f285c3",
+        "lean": "contributions/2026-12-01_reflexive-polytope-variance-polar-closed-form-sylvester-and-cubes/lean/ReflexivePolytopeVariance.lean",
+        "lean_theorems": [
+          "ehrhart_reciprocity_cube_all_n_and_cartesian_product_law"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-REFLEXIVE-HHK-PARABOLA-EXCLUSION-N4-N5",
+      "title": "Exact HHK Parabola Exclusion Certification in n = 4 (2448*(h_1 + 4)) & Critical Slope Threshold r_5 >= 1/30 in n = 5",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "combinatorial-algebraic-geometry-ehrhart",
+      "statement": "Certifies the exact n=4 HHK parabola exclusion polynomial identity with unique intersection witness and residual 2448*(h_1 + 4) > 0, and proves the exact n=5 critical slope threshold r_5 >= 1/30.",
+      "verification": {
+        "python": "contributions/2026-12-01_reflexive-polytope-variance-polar-closed-form-sylvester-and-cubes/src/verify_reflexive_polytope_variance.py",
+        "python_sha256_16": "45e952bf68f285c3",
+        "lean": "contributions/2026-12-01_reflexive-polytope-variance-polar-closed-form-sylvester-and-cubes/lean/ReflexivePolytopeVariance.lean",
+        "lean_theorems": [
+          "hhk_parabola_n4_unique_intersection_and_n5_slope_threshold"
+        ],
+        "classical_choice": false
+      }
     }
   ],
-  "updated_at": "2026-12-01"
+  "updated_at": "2026-12-01T11:34:00Z"
 }
