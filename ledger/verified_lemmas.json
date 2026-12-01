@@ -6401,7 +6401,89 @@
         ],
         "classical_choice": false
       }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-DTV-LATTICE-STEP-DIMENSION-FREE-C3",
+      "title": "Affirmative Resolution of Open Problem 1: Dimension-Free Threshold c = 3 for Exact Discrete Total Variation Null Lattice Step (arXiv:2611.41657)",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "probability-statistics-combinatorics",
+      "statement": "Proves universally for every n >= 3, every primitive positive profile q, and every sample size N satisfying N * min_i r_i >= 3 (improving Theorem thm:lattice(c)'s linear-in-n threshold 4n - 2 to the dimension-free constant c = 3) that the exact lattice step of V = L * d_r equals H = s, using an explicit n+2-point telescoping witness.",
+      "verification": {
+        "python": "contributions/2026-12-01_dtv-lattice-step-dimension-free-c3-and-n3-threshold/src/verify_dtv_lattice_step_c3.py",
+        "python_sha256_16": "ef92af5603754be4",
+        "lean": "contributions/2026-12-01_dtv-lattice-step-dimension-free-c3-and-n3-threshold/lean/DtvLatticeStepC3.lean",
+        "lean_theorems": [
+          "telescoping_sign_pattern_lower_margin",
+          "telescoping_step_gcd_divides_s",
+          "plus_L_witness_lower_margin_and_step",
+          "dtv_open_problem_1_dimension_free_c3"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-DTV-N3-ONE-THIRD-THRESHOLD",
+      "title": "Exact 1/3 Symmetric n = 3 Lattice-Step Threshold & Extended L <= 35 Exception-Free Sweep (arXiv:2611.41657)",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "probability-statistics-combinatorics",
+      "statement": "Proves universally in Lean 4 that m < t < 2t < m + 1 forces m = 0 (yielding the sharp N * r_1 < 1/3 boundary for symmetric n = 3 profiles) and verifies 0 lattice-step exceptions across all 17,744 primitive n = 3 pairs with L <= 35 (extending the paper's L <= 16 sweep).",
+      "verification": {
+        "python": "contributions/2026-12-01_dtv-lattice-step-dimension-free-c3-and-n3-threshold/src/verify_dtv_lattice_step_c3.py",
+        "python_sha256_16": "ef92af5603754be4",
+        "lean": "contributions/2026-12-01_dtv-lattice-step-dimension-free-c3-and-n3-threshold/lean/DtvLatticeStepC3.lean",
+        "lean_theorems": [
+          "symmetric_n3_interval_trap_forces_m_zero",
+          "symmetric_n3_one_third_threshold"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-GLN-FQ-WHOLE-GROUP-EXACT-COPRIME-AND-CRT",
+      "title": "Exact Whole-Group Conjugation Diameter Delta(GL_n(F_q)) = floor((q-1)/2) + n for All gcd(n, q-1) = 1 & Universal CRT Lower Bound (arXiv:2611.41032)",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "group-theory-linear-groups",
+      "statement": "Establishes the constructive involution-counting cyclic Cayley bound diam(Cay(Z/mZ, D U -D)) <= floor(m/2), yielding Delta(GL_n(F_q)) <= floor((q-1)/2) + n + [gcd(n,q-1)>1] for all n >= 3, q >= 2; proves exact equality Delta(GL_n(F_q)) = floor((q-1)/2) + n for all gcd(n,q-1)=1 via {zeta*I, T} and the universal companion matrix C(x^n - (-1)^n u x + (-1)^n u); and proves the CRT coprime-part lower bound floor(m_perp/2) + n + [2|m_par and 2|n] for gcd(n,q-1) > 1.",
+      "verification": {
+        "python": "contributions/2026-12-01_gln-fq-whole-group-conjugation-diameter-crt-splitting-and-single-seed-gap/src/verify_gln_fq_conjugation_diameters.py",
+        "python_sha256_16": "a7ddc6c749d332e0",
+        "lean": "contributions/2026-12-01_gln-fq-whole-group-conjugation-diameter-crt-splitting-and-single-seed-gap/lean/GlnFqConjugationDiameters.lean",
+        "lean_theorems": [
+          "cyclic_involution_unique",
+          "cyclic_cayley_shell_cardinality_bound",
+          "gln_whole_group_exact_coprime",
+          "gln_crt_coprime_part_lower_bound",
+          "gl3_f3_companion_witness_cert"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-GLN-FQ-SINGLE-SEED-EXACT-AND-DELTA-GAP",
+      "title": "Exact Large-Field Single-Seed Diameter Delta_1(GL_n(F_q)) = floor((q-1)/2), Exact Gap Delta - Delta_1 = n, & Odd-q Jump Delta_1 >= n + 2 (arXiv:2611.41032)",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "group-theory-linear-groups",
+      "statement": "Proves floor((q-1)/2) <= Delta_1(GL_n(F_q)) <= max(floor((q-1)/2), 2k) unconditionally for all n >= 3, q >= 3, yielding exact Delta_1 = floor((q-1)/2) whenever floor((q-1)/2) >= 2k and exact arbitrarily large multi-seed/single-seed separation Delta - Delta_1 = n for all coprime pairs with q >= 4n + 2 (first at (3,17): 11 - 8 = 3), plus the small-field parity+scalar-boundary lower bound Delta_1 >= n + 2 for odd q.",
+      "verification": {
+        "python": "contributions/2026-12-01_gln-fq-whole-group-conjugation-diameter-crt-splitting-and-single-seed-gap/src/verify_gln_fq_conjugation_diameters.py",
+        "python_sha256_16": "a7ddc6c749d332e0",
+        "lean": "contributions/2026-12-01_gln-fq-whole-group-conjugation-diameter-crt-splitting-and-single-seed-gap/lean/GlnFqConjugationDiameters.lean",
+        "lean_theorems": [
+          "gln_single_seed_word_length_bound",
+          "gln_multi_minus_single_exact_gap",
+          "gln_rank1_scalar_parity_jump"
+        ],
+        "classical_choice": false
+      }
     }
   ],
-  "updated_at": "2026-12-01T17:38:00Z"
+  "updated_at": "2026-12-01T18:05:00Z"
 }
