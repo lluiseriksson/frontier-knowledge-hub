@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-01T03:43:27Z",
+  "updated_utc": "2026-12-01T03:56:00Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -167,7 +167,7 @@
         "CERT-1-SHARP-MARGIN-AND-BIGR",
         "CERT-3-PARITY-GAMES-AND-SIGN-ORACLE-EXACT-Q"
       ],
-      "trust_base": "Zero-dependency Lean 4.36.0 (13/13 theorems, 0 sorry, 0 warnings, 0 Classical.choice \u2014 [propext, Quot.sound] only) + exact zero-float Q verifier",
+      "trust_base": "Zero-dependency Lean 4.36.0 (13/13 theorems, 0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact zero-float Q verifier",
       "confidence": "formal"
     },
     {
@@ -185,7 +185,7 @@
       "certificates": [
         "CERT-2-DUAL-EXTREMAL-IMPOSSIBILITY"
       ],
-      "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 warnings, 0 Classical.choice \u2014 [propext, Quot.sound] only) + exact Q Bellman witnesses",
+      "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact Q Bellman witnesses",
       "confidence": "formal"
     },
     {
@@ -203,7 +203,7 @@
       "certificates": [
         "CERT-3-COMPLETE-POSITIVE-SLOPE-ETF-CLASSIFICATION"
       ],
-      "trust_base": "Zero-dependency Lean 4.36.0 (14/14 theorems, 0 sorry, 0 warnings, 0 Classical.choice \u2014 [propext, Quot.sound] only) + exact zero-float verifier",
+      "trust_base": "Zero-dependency Lean 4.36.0 (14/14 theorems, 0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact zero-float verifier",
       "confidence": "formal"
     },
     {
@@ -448,7 +448,7 @@
       "id": "LEM-ERIKSSON-2026-ERH-CM-LIFT-INERTIA-BARRIER",
       "title": "Exact CM-Lift Characterization (Automatic Odd-Order Conjugation-Invariant ERH), Closure of C_CM, & Quantitative Signature-Inertia Obstruction min_c q(H_c) = r_1^- + r_2 - m_sigma",
       "domain": "Algebraic Number Theory / CM Fields / Quadratic Forms",
-      "statement": "(1) For any CM field K (k = K^+, complex conjugation c) and finite-order ray-class character psi of K with cyclic class field L/K, L is CM <=> (psi o c = psi and all archimedean c_v in Gal(L/k) agree) <=> psi = xi o N_{K/k} for a uniform-sign character xi of k <=> Gal(L/k) ~= Gal(L/K) x <c_L>. When psi o c = psi and ord(psi) is ODD, C_m x C_2 has a unique involution so L is ALWAYS CM and ERH holds for L_K(s, psi) (strictly generalizing AxiomMath's cm_normTwist). Sharpness is witnessed by even-order m=2 D_8 field Q(sqrt(5), i, sqrt((1+sqrt(5))/2)) and anti-invariant D_{2m} (m>=3); (2) C_CM is closed under subfields, composita, and Galois closures, giving Off-Line Artin Holomorphy & ERH for every Dedekind zeta quotient zeta_K/zeta_F in C_CM; (3) Quantifying AxiomMath/erh-preprint \u00a75.4: for any number field K of signature (r_1, r_2) and involution sigma in Aut(K), the non-degenerate K-compatible sigma-Hermitian trace form H_c(x,y) = Tr_{K/Q}(c x sigma(y)) satisfies min_{c in (K^sigma)^*} q(H_c) = r_1^- + (r_2 - m_sigma), which vanishes iff K in C_CM and sigma = c_K.",
+      "statement": "(1) For any CM field K (k = K^+, complex conjugation c) and finite-order ray-class character psi of K with cyclic class field L/K, L is CM <=> (psi o c = psi and all archimedean c_v in Gal(L/k) agree) <=> psi = xi o N_{K/k} for a uniform-sign character xi of k <=> Gal(L/k) ~= Gal(L/K) x <c_L>. When psi o c = psi and ord(psi) is ODD, C_m x C_2 has a unique involution so L is ALWAYS CM and ERH holds for L_K(s, psi) (strictly generalizing AxiomMath's cm_normTwist). Sharpness is witnessed by even-order m=2 D_8 field Q(sqrt(5), i, sqrt((1+sqrt(5))/2)) and anti-invariant D_{2m} (m>=3); (2) C_CM is closed under subfields, composita, and Galois closures, giving Off-Line Artin Holomorphy & ERH for every Dedekind zeta quotient zeta_K/zeta_F in C_CM; (3) Quantifying AxiomMath/erh-preprint §5.4: for any number field K of signature (r_1, r_2) and involution sigma in Aut(K), the non-degenerate K-compatible sigma-Hermitian trace form H_c(x,y) = Tr_{K/Q}(c x sigma(y)) satisfies min_{c in (K^sigma)^*} q(H_c) = r_1^- + (r_2 - m_sigma), which vanishes iff K in C_CM and sigma = c_K.",
       "source": "contributions/2026-11-30_erh-artin-cm-closure/NOTE.md",
       "lean_declarations": [
         "ERHArtinCMClosure.odd_order_unique_involution_lift",
@@ -2419,6 +2419,37 @@
       "python_verifier": "contributions/2026-12-01_ym-d4-isospectral-vext-rg/src/verify_ym_d4_isospectral_vext.py",
       "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice) + AST-pure zero-float Z/Q (CERT-7, CERT-8)",
       "source_repo": "https://github.com/lluiseriksson/ym-d4-isospectral-vext-rg"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-SPECTRAL-RANK-LAMBDA2-DICHOTOMY-TURAN",
+      "domain": "spectral-graph-theory-extremal-combinatorics-linear-algebra",
+      "title": "Exact Rank-vs-lambda_2 Spectral Dichotomy (r <= 3 => lambda_2 <= 0 vs Unbounded Linear lambda_2 for All r >= 4) & Schur-Zero Bridged Turan Families",
+      "statement": "(1) Every connected simple graph G of adjacency rank r <= 3 satisfies lambda_2(G) <= 0 unconditionally (twin-free reduced graphs are K_1, K_2, and K_3, and for any K_3-blowup lambda_1+lambda_2+lambda_3=0 with lambda_1*lambda_2*lambda_3 = 2*w0*w1*w2 > 0 forces lambda_2 < 0). (2) For EVERY rank r >= 4, lambda_2(G) is unbounded (linear in n), refuting ALL bounds lambda_2 <= f(r): explicit Schur-zero bridged Turan graphs achieve exact rank r = 2k with exact lambda_2 = (r-2)/(2r)*(n-1) (null vector e_{k-1}+e_{2k-1}-e_b) and exact odd rank r = 2k+1 with exact lambda_2 = k*(k-1)/(2k^2-1)*(n-1) (null vector e_{k-1}+e_{2k}-e_b), zero-axiom verified in Lean 4 across r = 4..10 and exact Q-rank verified across r = 4..14.",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-12-01_spectral-rank-lambda2-dichotomy-and-turan-bridges/lean/SpectralRankLambda2.lean",
+      "lean_decls": [
+        "SpectralRankLambda2.rank_le_3_k3_inertia_obstruction",
+        "SpectralRankLambda2.schur_zero_turan_even_odd_all_k",
+        "SpectralRankLambda2.schur_zero_turan_explicit_matrix_certs"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice, 1 literally 0-axiom theorem) + AST-pure exact-Z/Q verifier SHA-256 f3e227360efd7584",
+      "verified_date": "2026-12-01"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-BIPARTITE-RANK4-SHARP-P4-P5-AND-MIN-N66",
+      "domain": "spectral-graph-theory-extremal-graph-theory",
+      "title": "Complete Bipartite Rank-4 Classification (P_4 & P_5 Only), Sharp Bounds lambda_2(P_4[w]) <= n/6 & lambda_2(P_5[w]) <= (n-w_2)/4, & Minimum-Order n = 66 Counterexample to Duhamel-Cazenave 631/642",
+      "statement": "(1) Every twin-free connected bipartite graph of rank 4 is isomorphic to P_4 or P_5 (verified exhaustively over all twin-free zero-free {0,1} matrices up to 4x4). (2) Pure-integer SOS proves lambda_2(P_4[w]) <= n/6 (unique equality P_4[2b,b,b,2b], certifying LuminaBench's n=102 is uniquely P_4-optimal), while the exact root-sandwich negative-square identity f_{P_5}(w1*w3*(w0+w4)/(w1+w3)) = -w1*w3*(w0*w1-w3*w4)^2/(w1+w3)^2 <= 0 + AM-GM proves lambda_2(P_5[w]) <= (n-w2)/4 <= (n-1)/4 (unique equality P_5[a,a,1,a,a]). (3) Hence EVERY connected bipartite rank-4 graph on n <= 65 has lambda_2 <= 16, while P_5[17,16,1,16,16] on n = 66 (35.3% smaller than 102, full 66x66 Q-rank 4 certified) satisfies lambda_2 > 16 (f(256)=+256>0, S=560>512), and P_5[17,17,1,17,17] on n = 69 is uniquely minimal for integer lambda_2 >= 17.",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-12-01_spectral-rank-lambda2-dichotomy-and-turan-bridges/lean/SpectralRankLambda2.lean",
+      "lean_decls": [
+        "SpectralRankLambda2.p5_root_sandwich_negative_square_identity",
+        "SpectralRankLambda2.p5_amgm_quarter_bound_all_w",
+        "SpectralRankLambda2.p4_six_amgm_bound_all_w",
+        "SpectralRankLambda2.min_order_n66_sharp_and_n69_counterexamples"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + AST-pure exact-Z/Q verifier SHA-256 f3e227360efd7584",
+      "verified_date": "2026-12-01"
     }
   ]
 }
