@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-01T12:09:51Z",
+  "updated_utc": "2026-12-01T12:21:28Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -3838,6 +3838,66 @@
       "python_verifier": "contributions/2026-12-01_bennett-bilinear-third-phase-quadrant-and-complex-collapse/src/verify_bennett_bilinear.py",
       "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice, 1 literally 0-axiom) + pure-stdlib exact-Z/Q (SHA256-16: 86461b5102f8d2b9)",
       "source_repo": "arXiv:2611.41426 (Nunez-Alarcon et al., Sections 3, 8, 9, 10)"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-EULERIAN-LS-INTERTWINING-AND-TYPEB-ZHANG",
+      "domain": "combinatorics-eulerian-real-rootedness",
+      "title": "Universal L_s Intertwining Identity & Complete All-s>0 / Type-B Zhang Real-Rootedness Theorem",
+      "statement": "For every s and every formal polynomial h, L_{s-2}((z^2-1)h) = (z^2-1)L_s(h) and L_s((z^2-1)h) = (z^2-1)L_s(h) + 2z(z^2-1)h. Consequently Q_n^(s)(x) - c*x*Q_{n-2}^(s)(x) has only simple real zeros iff c < 4*E_{2r}^(s)/E_{2r-2}^(s) or c > 4(s+n-1)(s+n-2) (r=ceil(n/2)). At s=1 (Type B), B_n(x) - c*x*B_{n-2}(x) has only simple real zeros iff c < 4*E_{2r}/E_{2r-2} (secant ratio) or c > 4n(n-1).",
+      "lean_file": "contributions/2026-12-01_eulerian-ls-universal-typeb-springer-hurwitz-and-2d-stack/lean/EulerianLsUniversal.lean",
+      "lean_decls": [
+        "EulerianLsUniversal.ls_const_term_shift",
+        "EulerianLsUniversal.ls_intertwining_z2_sub_1",
+        "EulerianLsUniversal.ls_shift_two_z_identity",
+        "EulerianLsUniversal.type_b_secant_and_springer_cert"
+      ],
+      "python_verifier": "contributions/2026-12-01_eulerian-ls-universal-typeb-springer-hurwitz-and-2d-stack/src/verify_eulerian_ls_universal.py",
+      "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice, 1 literally 0-axiom + 1 [propext]-only) + pure-stdlib exact-Z/Q Sturm (SHA256-16: 2ee16a2782fb788a)",
+      "source_repo": "arXiv:2611.37621 (Conjecture conj-01 & Theorem thm:param-interlace)"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-EULERIAN-TYPEB-SPRINGER-HURWITZ",
+      "domain": "combinatorics-eulerian-real-rootedness",
+      "title": "Universal All-s>0 Hurwitz Stability Theorem & Complete Type-B Springer-Number Resolution",
+      "statement": "For every real s>0 and n>=2, (1+x)Q_n^(s)(x) + k*x*Q_{n-1}^(s)(x) is Hurwitz stable iff k > -2*S_n^(s)/S_{n-1}^(s) where S_n^(s)=|P_n^(s)(i)|. At s=1 (Type B), S_n^(1)=S_n (Springer numbers 1,1,3,11,57,361,2763,24611) gives exact Type-B Hurwitz threshold k > -2*S_n/S_{n-1}; at s=2, S_n^(2)=2^n*E_{n+1} recovers Yang-Zhang Conjecture.",
+      "lean_file": "contributions/2026-12-01_eulerian-ls-universal-typeb-springer-hurwitz-and-2d-stack/lean/EulerianLsUniversal.lean",
+      "lean_decls": [
+        "EulerianLsUniversal.type_b_secant_and_springer_cert",
+        "EulerianLsUniversal.type_a_tangent_and_zigzag_cert"
+      ],
+      "python_verifier": "contributions/2026-12-01_eulerian-ls-universal-typeb-springer-hurwitz-and-2d-stack/src/verify_eulerian_ls_universal.py",
+      "trust_base": "Lean 4.36.0 core ([propext]-only, 0 Classical.choice) + 30 exact-Q Routh-Hurwitz certs (SHA256-16: 2ee16a2782fb788a)",
+      "source_repo": "arXiv:2611.37621 (Conjecture conj-02 Yang-Zhang Hurwitz stability)"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-EULERIAN-2D-STACK-SORTABLE-BOUNDARY",
+      "domain": "combinatorics-eulerian-real-rootedness",
+      "title": "Exact Sharp 2D Real-Rootedness Boundary of Generalized Stack-Sortable Polynomials H_{n,s}(alpha, beta; x)",
+      "statement": "For every s>0, n>=4, and beta < 8*E_{2r'}^(s)/E_{2r'-2}^(s) (r'=ceil((n-1)/2)), H_{n,s}(alpha,beta;x)=Q_n^(s)-alpha*x*Q_{n-2}^(s)-beta*x(1+x)Q_{n-3}^(s) has n simple negative zeros iff alpha < 4*E_{2r}^(s)/E_{2r-2}^(s) (even n=2r, independent of beta) or alpha*E_{2r-2}^(s)+beta*E_{2r-4}^(s) < 4*E_{2r}^(s) (odd n=2r-1).",
+      "lean_file": "contributions/2026-12-01_eulerian-ls-universal-typeb-springer-hurwitz-and-2d-stack/lean/EulerianLsUniversal.lean",
+      "lean_decls": [
+        "EulerianLsUniversal.ls_intertwining_z2_sub_1",
+        "EulerianLsUniversal.ls_shift_two_z_identity"
+      ],
+      "python_verifier": "contributions/2026-12-01_eulerian-ls-universal-typeb-springer-hurwitz-and-2d-stack/src/verify_eulerian_ls_universal.py",
+      "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice) + pure-stdlib exact-Q Sturm (SHA256-16: 2ee16a2782fb788a)",
+      "source_repo": "arXiv:2611.37621 (Theorem thm:stack-n-3)"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-EULERIAN-C3-C4-CROSSOVER-TABLE1",
+      "domain": "combinatorics-eulerian-real-rootedness",
+      "title": "Universal Closed Forms c_3^(s), c_4^(s) & Exact Degree-3-vs-4 Crossover s_* in (156/100, 157/100)",
+      "statement": "For all s>0, c_3^(s) = 8(s+1)(sqrt(s+1)-1)^2/s and c_4^(s) = 4(3s+2)(s+2)/s^3 * (sqrt((s+1)(s+2)) - sqrt(3s+2))^2, unifying Table 1 Rows 1 & 2 (12-6*sqrt(3) at s=2; 60*(sqrt(6)-sqrt(5))^2 at s=1 via B_4 === -960x^2 mod 1+22x+x^2), with unique degree-3-vs-4 crossover s_* in (156/100, 157/100) certified at s=1 (2*2448^2 < 3463^2) and s=2 (353^2 < 3*204^2).",
+      "lean_file": "contributions/2026-12-01_eulerian-ls-universal-typeb-springer-hurwitz-and-2d-stack/lean/EulerianLsUniversal.lean",
+      "lean_decls": [
+        "EulerianLsUniversal.c3_algebraic_collapse",
+        "EulerianLsUniversal.c4_conjugate_identity",
+        "EulerianLsUniversal.type_b_b4_mod_b3_identity",
+        "EulerianLsUniversal.type_b_deg4_vs_type_a_deg3_phase_switch"
+      ],
+      "python_verifier": "contributions/2026-12-01_eulerian-ls-universal-typeb-springer-hurwitz-and-2d-stack/src/verify_eulerian_ls_universal.py",
+      "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice, 1 literally 0-axiom) + pure-stdlib exact-Z/Q (SHA256-16: 2ee16a2782fb788a)",
+      "source_repo": "arXiv:2611.37621 (Table tab:main-bounds)"
     }
   ],
   "updated_at": "2026-12-01"

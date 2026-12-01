@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-01T12:09:51Z",
+  "updated_utc": "2026-12-01T12:21:28Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -1399,6 +1399,23 @@
       "next_open_tracks": [
         "Determine whether F_{E1}(p,q) <= F_{E2}(p,q) holds globally across all of [2, inf]^2 (closing the remaining thin band min(p,q) in (2, 7/2))",
         "Extend the exact 3-phase boundary mapping (5x5 vs 5x4 vs 5x3) to trilinear Kahane-Salem-Zygmund / Bohnenblust-Hille optimal constants"
+      ]
+    },
+    {
+      "id": "OPP-2026-12-01-94",
+      "recommended_node": "MSI",
+      "priority": "HIGHEST",
+      "readiness": "PRE_ARCHIVE_COMPLETE_READY_FOR_PAPER_PACKAGING",
+      "title": "Universal All-s>0 Derivative-Polynomial Theory for Eulerian-Type Combinations: Type-B Secant & Springer-Number Hurwitz Theorems, Exact 2D Stack-Sortable Boundary, & Degree-3-vs-4 Crossover (arXiv:2611.37621)",
+      "source": "arXiv:2611.37621 (math.CO, Nov 2026; Contribution #86, Radar Sweep #74)",
+      "contribution_path": "contributions/2026-12-01_eulerian-ls-universal-typeb-springer-hurwitz-and-2d-stack/NOTE.md",
+      "lean_path": "contributions/2026-12-01_eulerian-ls-universal-typeb-springer-hurwitz-and-2d-stack/lean/EulerianLsUniversal.lean",
+      "verifier_path": "contributions/2026-12-01_eulerian-ls-universal-typeb-springer-hurwitz-and-2d-stack/src/verify_eulerian_ls_universal.py",
+      "sha256_digest": "2ee16a2782fb788a",
+      "summary": "Four unconditional theorems generalizing arXiv:2611.37621 to all s>0 (s=1 Type B, s=2 Type A): (1) Universal Zhang theorem & Type-B resolution (B_n - c*x*B_{n-2} simple-real-rooted iff c < 4*E_{2r}/E_{2r-2} or c > 4n(n-1)); (2) Universal Hurwitz stability theorem & Type-B Springer-number resolution ((1+x)B_n + k*x*B_{n-1} Hurwitz stable iff k > -2*S_n/S_{n-1}, OEIS A001586); (3) Exact sharp 2D real-rootedness boundary of generalized stack-sortable Q_n^(s) - alpha*x*Q_{n-2}^(s) - beta*x(1+x)Q_{n-3}^(s) via L_{s-2}((z^2-1)h)=(z^2-1)L_s(h); (4) Exact closed forms c_3^(s), c_4^(s) unifying Table 1 Rows 1-2 with degree-3-vs-4 crossover s_* in (156/100, 157/100). Verified: exact-Z/Q Python ALL PASS (SHA-256 2ee16a2782fb788a) + Lean 4.36.0 (9/9 zero Classical.choice, 2 literally 0-axiom + 2 [propext]-only, 2.03s).",
+      "next_open_tracks": [
+        "Extend the universal two-endpoint operator L_{a,b} to asymmetric (p, q)-colored Eulerian polynomials A_n(x; q) and affine Weyl group Eulerian polynomials",
+        "Determine whether the exact 3D stack-sortable family for (n-4)-stack-sortable permutations W_{n, n-4} admits a similar L_{s-2} intertwining proof"
       ]
     }
   ],
