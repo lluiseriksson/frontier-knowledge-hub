@@ -2192,6 +2192,36 @@
       ],
       "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice, zero-axiom k4_list_uncolourability_all_t) + AST-pure exact-Z verifier SHA-256 d31b2d833c6a157c",
       "verified_date": "2026-12-01"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-MEANDER-QLOOP-CUMULANTS-AND-ALPHA-THERMOMETER",
+      "domain": "enumerative-combinatorics-statistical-mechanics-meanders",
+      "title": "Universal Component-Resolved q-Loop Meander Substitution, Order-3 Closed-Form Joint Cumulants (Corr = -3/(mu-1), kappa_{2,1} = -3(mu-4)/mu^3), & O(1) Critical-Exponent Thermometer (arXiv:2611.35290v1)",
+      "statement": "(1) Run contraction preserves exact loop count c(pi_1, pi_2), lifting arXiv:2611.35290v1's substitution to EVERY component count c >= 1 and Temperley-Lieb fugacity q (verified exhaustively across all 1,990 arch pairs for n=1..5, c=1..n), with exact q=1 analytic benchmark M_n(1)=C_n^2, mu(1)=16, mu_{0,0}(1)=(15+sqrt(161))/2. (2) Exact order-3 bivariate series inversion of f(rho; e^s, e^t) = 1/mu proves kappa_{1,0}=1/mu, kappa_{2,0}=(mu-1)/mu^2, kappa_{1,1}=-3/mu^2, universal repulsion correlation Corr(X^+,X^-)=-3/(mu-1), Var(X^++X^-)/n=2(mu-4)/mu^2 (positivity barrier mu > 4), kappa_{3,0}=(mu-1)(mu-2)/mu^3, kappa_{2,1}=-3(mu-4)/mu^3, & kappa_3(X^++X^-)=2(mu^2-12mu+38)/mu^3 > 0. (3) Exact finite-n factorial moments (deficit (n-1)^2-(n-2)(n-3) = 3n-5) and alpha^2-cancellation prove Var(X_n^+) = ((mu-1)/mu^2)*(n + (alpha-1)) + O(1/n) and Cov(X_n^+, X_n^-) = -(3/mu^2)*(n + (5/3)*(alpha-1)) + O(1/n), directly extracting the power-law critical exponent alpha from O(1) shifts.",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-12-01_meander-q-loop-cumulants-delannoy-and-barriers/lean/MeanderExtensions.lean",
+      "lean_decls": [
+        "MeanderExtensions.cumulant_order2_sum_diff",
+        "MeanderExtensions.cumulant_order3_total_sum",
+        "MeanderExtensions.finite_n_repulsion_deficit",
+        "MeanderExtensions.alpha_thermometer_exact_cancellation"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + AST-pure exact-Z/Q verifier SHA-256 43cb46af8b45feb7",
+      "verified_date": "2026-12-01"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-MEANDER-DELANNOY-INVERSION-AND-BARRIER",
+      "domain": "enumerative-combinatorics-analytic-combinatorics",
+      "title": "Exact Delannoy-Kernel Diagonal Expansion, Alternating Inversion, & Zero-Axiom Z[sqrt(2)] Universal 3+2*sqrt(2) Growth-Constant Barrier for Closed Meanders (arXiv:2611.35290v1)",
+      "statement": "(1) Along u = v = t, f_{t,t}(z) = z*(1+(t-1)z)/(1-(t-1)z) yields the exact Delannoy-kernel expansion Z_n(t,t) = sum_{k=1}^n M_k * D(k, n-k) * (t-1)^{n-k} (D(k,m) = sum_j C(k,j)C(k+m-j-1,k-1)) and alternating Delannoy inversion A_n = Z_n(0,0) = sum (-1)^{n-k} D(k,n-k) M_k (zero-axiom Lean certificates for OEIS A005315 n=1..8 and C_n^2 n=1..6). (2) Zero-axiom Z[sqrt(2)] square identity (1+z)(3-2*sqrt(2)) - z(1-z) = (z - (sqrt(2)-1))^2 >= 0 proves max_{z>=0} f_{0,0}(z) = 3 - 2*sqrt(2), forcing the universal barrier mu >= 3 + 2*sqrt(2) and monotone lifting mu_{0,0} >= beta > 1 => mu >= beta*(beta+1)/(beta-1).",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-12-01_meander-q-loop-cumulants-delannoy-and-barriers/lean/MeanderExtensions.lean",
+      "lean_decls": [
+        "MeanderExtensions.f00_max_square_identity_Zsqrt2",
+        "MeanderExtensions.delannoy_alternating_inversion_certs"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice, BOTH zero-axiom) + AST-pure exact-Z/Q verifier SHA-256 43cb46af8b45feb7",
+      "verified_date": "2026-12-01"
     }
   ]
 }
