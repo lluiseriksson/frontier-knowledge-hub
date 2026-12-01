@@ -4024,7 +4024,83 @@
         ],
         "classical_choice": false
       }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-ROWMOTION-SYT-UNIVERSAL-ZERO-HOMOMESY",
+      "title": "Universal Semidistributive Path-Indicator & (asc - hdes) 0-Homomesy on SYT Rowmotion",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "dynamical-algebraic-combinatorics",
+      "statement": "Proves abstractly for any map kappa with label statistics L, U satisfying U(kappa(x))=L(x) that L - U is universally 0-homomesic on every finite orbit (specializing to 1_{P in La(T)} - 1_{P in Ch(T)} and asc(T) - hdes(T) on SYT(lambda/mu) for every skew shape lambda/mu in arXiv:2611.41758v1), alongside core-stripping invariance and exact homomesy audits of (4,3,2,1), (4,4,4), and (4,2,1,1).",
+      "verification": {
+        "python": "contributions/2026-12-01_rowmotion-syt-universal-homomesy-and-infinite-converse-families/src/verify_rowmotion_syt_homomesy_converse.py",
+        "python_sha256_16": "58560becc9951003",
+        "lean": "contributions/2026-12-01_rowmotion-syt-universal-homomesy-and-infinite-converse-families/lean/RowmotionSYTHomomesyConverse.lean",
+        "lean_theorems": [
+          "universal_semidistributive_orbit_zero_homomesy"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-ROWMOTION-SYT-INFINITE-CONVERSE-FAMILIES",
+      "title": "Two Proven All-n Infinite Non-Distributive SYT Converse Families (C_n Parity Dichotomy & H_n Single-Cycle) & Exhaustive Atlas",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "dynamical-algebraic-combinatorics",
+      "statement": "Directly resolves Section 5.1's converse question for Corollary cor:match in arXiv:2611.41758v1 by proving (1) C_n = C_1 + C_{n-2} + C_1 (n>=3) has invariant (a+b) mod (n-1) and matches promotion iff n is even, (2) H_n = Hook(2,1^{n-3}) + C_1 (n>=4) has a pure (n-2)-cycle first-return map on slice a=1 summing to n(n-2) so both rho and promotion are single cycles for all n>=4, plus an exhaustive n=3..6 skew atlas and connected matching family K_k.",
+      "verification": {
+        "python": "contributions/2026-12-01_rowmotion-syt-universal-homomesy-and-infinite-converse-families/src/verify_rowmotion_syt_homomesy_converse.py",
+        "python_sha256_16": "58560becc9951003",
+        "lean": "contributions/2026-12-01_rowmotion-syt-universal-homomesy-and-infinite-converse-families/lean/RowmotionSYTHomomesyConverse.lean",
+        "lean_theorems": [
+          "family2_invariant_bijection_and_parity_dichotomy",
+          "family1_hook_plus_cell_first_return_single_cycle",
+          "finite_converse_and_connected_family_cert"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-MINH-INDUCED-ODD-CYCLE-PACKING-MINMAX",
+      "title": "Bipartite Odd-Component Flow, Induced Odd-Cycle Packing Upgrade of Chen-Hu Lemma 3.7, & Exact Min-Max Identity max(2*tau_f - 2*nu) = ioc(G)",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "commutative-algebra-combinatorial-optimization",
+      "statement": "Upgrades arXiv:2611.41902v1 Lemma 3.7 via bipartite odd-component fractional flow and replica shortest-odd-cycle twin-collision prohibition to extract max(1, delta) pairwise vertex-disjoint, mutually non-adjacent induced odd cycles in G[B(a)], proving the exact min-max identity max_{a in N^V}(2*tau_f(a) - 2*nu(a)) = ioc(G) and a 5-line proof of SVV normality (I_bar^s = I^s for all s iff ioc(G) <= 1).",
+      "verification": {
+        "python": "contributions/2026-12-01_minh-conjecture-odd-cycle-packing-minmax-and-betti-rigidity/src/verify_minh_conjecture_odd_cycle_packing.py",
+        "python_sha256_16": "1bb7df2f6ab11736",
+        "lean": "contributions/2026-12-01_minh-conjecture-odd-cycle-packing-minmax-and-betti-rigidity/lean/MinhConjectureOddCyclePacking.lean",
+        "lean_theorems": [
+          "bipartite_odd_component_flow_and_nonbipartite_bound",
+          "replica_shortest_odd_cycle_no_twin_collision"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-MINH-ODD-GIRTH-STRICT-GAP-BETTI-RIGIDITY",
+      "title": "Sharp Odd-Girth Strict Regularity Gap floor(g_odd/3) - 1 & Top-Strand Betti Rigidity for Edge Ideals (g_odd >= 7)",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "commutative-algebra-combinatorial-optimization",
+      "statement": "Upgrades arXiv:2611.41902v1 Theorem 3.8 using floor(g_odd(G)/3) induced edges per mutually non-adjacent induced odd cycle to prove reg(I^{(s)}/I^s) <= reg(S/I^{(s)}) - (floor(g_odd(G)/3) - 1), sharp on every odd cycle C_{2r+1} at s = r+1, and forcing exact equality of all top-strand Castelnuovo-Mumford Betti numbers across S/I^s, S/I_bar^s, and S/I^{(s)} for every graph of odd girth g_odd(G) >= 7.",
+      "verification": {
+        "python": "contributions/2026-12-01_minh-conjecture-odd-cycle-packing-minmax-and-betti-rigidity/src/verify_minh_conjecture_odd_cycle_packing.py",
+        "python_sha256_16": "1bb7df2f6ab11736",
+        "lean": "contributions/2026-12-01_minh-conjecture-odd-cycle-packing-minmax-and-betti-rigidity/lean/MinhConjectureOddCyclePacking.lean",
+        "lean_theorems": [
+          "odd_girth_strict_regularity_gap_and_betti_rigidity",
+          "exact_odd_cycle_im_and_example39_cert"
+        ],
+        "classical_choice": false
+      }
     }
   ],
-  "updated_at": "2026-12-01T12:15:00Z"
+  "updated_at": "2026-12-01T12:42:00Z"
 }
