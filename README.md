@@ -327,6 +327,10 @@ lean -DwarningAsError=true contributions/2026-12-01_spectral-rank-lambda2-dichot
 python contributions/2026-12-01_welsh-chromatic-golden-threshold-wheels-cliquesums-and-bipartite/src/verify_welsh_chromatic_extensions.py
 lean -DwarningAsError=true contributions/2026-12-01_welsh-chromatic-golden-threshold-wheels-cliquesums-and-bipartite/lean/WelshChromaticExtensions.lean
 
+# Contribution #58 (arXiv:2611.37603 Snellman Young lattice multichains Q1 & Q2: k x k Kreweras-LGV determinant & factorial-free binomial-Laplace B_k^(m), universal staircase-shift reciprocity F_{k,m}(1/x)=(-1)^(mk)x^(k(2m+k-1)/2)F_{k,m}(x), exact second-order beta_k^(m), & universal k=2 parity-pole cancellation + exact A_{2,n}^(2))
+python contributions/2026-12-01_young-multichain-determinant-reciprocity/src/verify_young_multichain_reciprocity.py
+lean -DwarningAsError=true contributions/2026-12-01_young-multichain-determinant-reciprocity/lean/YoungMultichainReciprocity.lean
+
 # Run full hub integrity suite
 python scripts/verify_hub.py --with-lean
 ```

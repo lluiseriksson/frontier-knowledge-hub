@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-01T04:30:00Z",
+  "updated_utc": "2026-12-01T04:59:00Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -167,7 +167,7 @@
         "CERT-1-SHARP-MARGIN-AND-BIGR",
         "CERT-3-PARITY-GAMES-AND-SIGN-ORACLE-EXACT-Q"
       ],
-      "trust_base": "Zero-dependency Lean 4.36.0 (13/13 theorems, 0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact zero-float Q verifier",
+      "trust_base": "Zero-dependency Lean 4.36.0 (13/13 theorems, 0 sorry, 0 warnings, 0 Classical.choice \u2014 [propext, Quot.sound] only) + exact zero-float Q verifier",
       "confidence": "formal"
     },
     {
@@ -185,7 +185,7 @@
       "certificates": [
         "CERT-2-DUAL-EXTREMAL-IMPOSSIBILITY"
       ],
-      "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact Q Bellman witnesses",
+      "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 warnings, 0 Classical.choice \u2014 [propext, Quot.sound] only) + exact Q Bellman witnesses",
       "confidence": "formal"
     },
     {
@@ -203,7 +203,7 @@
       "certificates": [
         "CERT-3-COMPLETE-POSITIVE-SLOPE-ETF-CLASSIFICATION"
       ],
-      "trust_base": "Zero-dependency Lean 4.36.0 (14/14 theorems, 0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact zero-float verifier",
+      "trust_base": "Zero-dependency Lean 4.36.0 (14/14 theorems, 0 sorry, 0 warnings, 0 Classical.choice \u2014 [propext, Quot.sound] only) + exact zero-float verifier",
       "confidence": "formal"
     },
     {
@@ -448,7 +448,7 @@
       "id": "LEM-ERIKSSON-2026-ERH-CM-LIFT-INERTIA-BARRIER",
       "title": "Exact CM-Lift Characterization (Automatic Odd-Order Conjugation-Invariant ERH), Closure of C_CM, & Quantitative Signature-Inertia Obstruction min_c q(H_c) = r_1^- + r_2 - m_sigma",
       "domain": "Algebraic Number Theory / CM Fields / Quadratic Forms",
-      "statement": "(1) For any CM field K (k = K^+, complex conjugation c) and finite-order ray-class character psi of K with cyclic class field L/K, L is CM <=> (psi o c = psi and all archimedean c_v in Gal(L/k) agree) <=> psi = xi o N_{K/k} for a uniform-sign character xi of k <=> Gal(L/k) ~= Gal(L/K) x <c_L>. When psi o c = psi and ord(psi) is ODD, C_m x C_2 has a unique involution so L is ALWAYS CM and ERH holds for L_K(s, psi) (strictly generalizing AxiomMath's cm_normTwist). Sharpness is witnessed by even-order m=2 D_8 field Q(sqrt(5), i, sqrt((1+sqrt(5))/2)) and anti-invariant D_{2m} (m>=3); (2) C_CM is closed under subfields, composita, and Galois closures, giving Off-Line Artin Holomorphy & ERH for every Dedekind zeta quotient zeta_K/zeta_F in C_CM; (3) Quantifying AxiomMath/erh-preprint §5.4: for any number field K of signature (r_1, r_2) and involution sigma in Aut(K), the non-degenerate K-compatible sigma-Hermitian trace form H_c(x,y) = Tr_{K/Q}(c x sigma(y)) satisfies min_{c in (K^sigma)^*} q(H_c) = r_1^- + (r_2 - m_sigma), which vanishes iff K in C_CM and sigma = c_K.",
+      "statement": "(1) For any CM field K (k = K^+, complex conjugation c) and finite-order ray-class character psi of K with cyclic class field L/K, L is CM <=> (psi o c = psi and all archimedean c_v in Gal(L/k) agree) <=> psi = xi o N_{K/k} for a uniform-sign character xi of k <=> Gal(L/k) ~= Gal(L/K) x <c_L>. When psi o c = psi and ord(psi) is ODD, C_m x C_2 has a unique involution so L is ALWAYS CM and ERH holds for L_K(s, psi) (strictly generalizing AxiomMath's cm_normTwist). Sharpness is witnessed by even-order m=2 D_8 field Q(sqrt(5), i, sqrt((1+sqrt(5))/2)) and anti-invariant D_{2m} (m>=3); (2) C_CM is closed under subfields, composita, and Galois closures, giving Off-Line Artin Holomorphy & ERH for every Dedekind zeta quotient zeta_K/zeta_F in C_CM; (3) Quantifying AxiomMath/erh-preprint \u00a75.4: for any number field K of signature (r_1, r_2) and involution sigma in Aut(K), the non-degenerate K-compatible sigma-Hermitian trace form H_c(x,y) = Tr_{K/Q}(c x sigma(y)) satisfies min_{c in (K^sigma)^*} q(H_c) = r_1^- + (r_2 - m_sigma), which vanishes iff K in C_CM and sigma = c_K.",
       "source": "contributions/2026-11-30_erh-artin-cm-closure/NOTE.md",
       "lean_declarations": [
         "ERHArtinCMClosure.odd_order_unique_involution_lift",
@@ -2482,6 +2482,53 @@
       "python_verifier": "contributions/2026-12-01_welsh-chromatic-golden-threshold-wheels-cliquesums-and-bipartite/src/verify_welsh_chromatic_extensions.py",
       "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice) + AST-pure zero-float Z/Q (SHA256-16: 10df11435c005e58)",
       "source_repo": "arXiv:2611.32465v1 (Zhang-Dong Problem 6) + LuminaBench/chromatic-cycle-clique-bound"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-YOUNG-MULTICHAIN-KREWERAS-LAPLACE",
+      "domain": "algebraic-combinatorics-partitions-asymptotics",
+      "title": "Exact k x k Kreweras-LGV Multichain Determinant, Factorial-Free Binomial-Laplace Formula for B_k^(m), & 3-Line Proof of Snellman Prop. 4 (arXiv:2611.37603 Q1)",
+      "statement": "For all k >= 1, m >= 2, and partitions lambda = (lambda_1 >= ... >= lambda_k >= 0), #{lambda >= mu^1 >= ... >= mu^(m-1)} = det_{1<=r,s<=k}[C(lambda_r + m - 1, m - 1 + r - s)]. In the scaling limit, B_k^(m) = int_{x_1>=...>=x_k>=0} e^(-sum x_r) det[x_r^(m-1+r-s)/(m-1+r-s)!] dx, integrating sequentially to a k!-term factorial-free nested binomial sum of complexity O(k! m^(k-1)). For k = 2, the half-binomial sum identity sum_{j=0}^{m-1} C(m-1+j, j) 2^(m-1-j) = 4^(m-1) gives a 3-line proof of B_2^(m) = C(2m, m)/4^m; for k = 3, the 6-term integer-scaled sum reproduces Snellman Table 1 (m=2,3,4) and m=5..8 exactly.",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-12-01_young-multichain-determinant-reciprocity/lean/YoungMultichainReciprocity.lean",
+      "lean_decls": [
+        "YoungMultichainReciprocity.choose_2m_m_eq_two_choose_2m1_m",
+        "YoungMultichainReciprocity.halfBinomSum_eq_pow4",
+        "YoungMultichainReciprocity.laplace_B2_closed_form",
+        "YoungMultichainReciprocity.B3_table1_and_m5_exact_cert"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 warnings, 0 Classical.choice, zero-axiom Table-1 cert) + exact-Z/Q verifier SHA-256 cb7fccf016ddd507",
+      "verified_date": "2026-12-01"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-YOUNG-MULTICHAIN-STAIRCASE-RECIPROCITY",
+      "domain": "algebraic-combinatorics-partitions-asymptotics",
+      "title": "Universal Staircase-Shift Reciprocity Law F_{k,m}(1/x) = (-1)^(mk) x^(k(2m+k-1)/2) F_{k,m}(x) & Exact Second-Order Asymptotics beta_k^(m) (arXiv:2611.37603 Q2)",
+      "statement": "Shifting weak plane partitions on [m] x [k] by phi(i,j) = (m - 1 - i) + (k - 1 - j) + 1 maps them bijectively onto strict positive plane partitions with first-row shift sum D(k, m) = k(2m + k - 1)/2, yielding the universal reciprocity law F_{k,m}(1/x) = (-1)^(mk) x^(D(k,m)) F_{k,m}(x) for all k, m >= 1. Consequently, all dependence on B_k^(m) cancels from the subleading Laurent coefficient at x = 1, proving A_{k,n}^(m) = G_k^(m) n^((m-1)k)(1 + beta_k^(m)/n + O(1/n^2)) with beta_k^(m) = (k/4)[(mk - 1)(2m + k - 1) - (k - 1)(k - 3)] for all k >= 1, m >= 2.",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-12-01_young-multichain-determinant-reciprocity/lean/YoungMultichainReciprocity.lean",
+      "lean_decls": [
+        "YoungMultichainReciprocity.staircase_shift_strict_iff_weak",
+        "YoungMultichainReciprocity.staircase_first_row_sum_eq",
+        "YoungMultichainReciprocity.fourBeta_specializations"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 warnings, 0 Classical.choice) + exact-Z/Q verifier SHA-256 cb7fccf016ddd507",
+      "verified_date": "2026-12-01"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-YOUNG-MULTICHAIN-K2-PARITY-CANCELLATION",
+      "domain": "algebraic-combinatorics-partitions-asymptotics",
+      "title": "Universal k=2 Parity-Pole Cancellation Law (Zero 1/n Oscillation for All m >= 2) & Exact All-n Quasipolynomial for A_{2,n}^(2) (arXiv:2611.37603 Q2)",
+      "statement": "For k = 2 and every m >= 2, the order-(2m-1) pole at x = -1 in F_{2,m}(x) comes solely from the C_{m-1} tableaux in SYT(2^m) with first row (1,2), all of which have even e(T), giving residue C_{m-1}/4^m. The all-m identity 2(2m-1)C(2m-2, m-1) = m C(2m, m) forces the relative (-1)^n/n oscillation in C_{2,n}^(m) to equal +1/2 identically, cancelling the +(-1)^n/(2n) oscillation of c_{2,n} = floor(n/2) so that A_{2,n}^(m) has zero 1/n parity jump and pure integer beta_2^(m) = 2m^2. At m = 2, A_{2,n}^(2) = (n^2 + 8n + 4)/8 (even n) and (n^2 + 8n + 7)/8 (odd n) for all n >= 2.",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-12-01_young-multichain-determinant-reciprocity/lean/YoungMultichainReciprocity.lean",
+      "lean_decls": [
+        "YoungMultichainReciprocity.k2_parity_pole_universal_cancellation",
+        "YoungMultichainReciprocity.twoC2m2_exact_sum",
+        "YoungMultichainReciprocity.exact_A2_m2_even",
+        "YoungMultichainReciprocity.exact_A2_m2_odd"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 warnings, 0 Classical.choice) + exact-Z/Q verifier SHA-256 cb7fccf016ddd507",
+      "verified_date": "2026-12-01"
     }
   ]
 }
