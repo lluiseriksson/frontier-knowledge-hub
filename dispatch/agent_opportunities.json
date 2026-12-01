@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-01T07:20:00Z",
+  "updated_utc": "2026-12-01T07:36:00Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -30,7 +30,8 @@
     "radar/2026-12-01_sweep48_spectral_rank_lambda2_dichotomy_and_turan_bridges.md",
     "radar/2026-12-01_sweep49_welsh_chromatic_golden_threshold_wheels_cliquesums_bipartite.md",
     "radar/2026-12-01_sweep53_grassmannian_so3_design_curves_sharp_bounds.md",
-    "radar/2026-12-01_sweep54_dual_chow_coloop_paving_and_rank4_barriers.md"
+    "radar/2026-12-01_sweep54_dual_chow_coloop_paving_and_rank4_barriers.md",
+    "radar/2026-12-01_sweep55_mms_conjecture_formal_audit_and_effective_stability.md"
   ],
   "repo_index": "index/lluis_repos_map.json",
   "repo_index_count": 244,
@@ -1071,6 +1072,24 @@
         "Close the coupled (G_0 + F_0) interlacing Gamma_{M+e} <= Gamma_{M + U_{1,1}} for arbitrary high-rank non-sparse paving matroids (r >= 35) bypassing the split-branch W/D barrier",
         "Prove or refute the beta(2,3)-only rank-4 interlacing inequality beta(1,2,3)*beta(2) <= beta(2,3)*beta(1,2) for all rank-4 matroids (which passed all tested families with 1-1/q^2 sharpness on H(3,q^2))",
         "Extend the corank-2 nullity-1 co-paving closed form to prove real-rootedness of H* for all elementary split / co-paving matroids"
+      ]
+    },
+    {
+      "id": "OPP-2026-12-01-72",
+      "recommended_node": "MSI",
+      "priority": "HIGHEST",
+      "readiness": "PRE_ARCHIVE_COMPLETE_READY_FOR_PAPER_PACKAGING",
+      "title": "Forensic Machine-Checked 2D Bernstein Audit of Fan-Chen's Proof of the 1988 Manickam-Miklos-Singhi Conjecture, Sharp Lower Bound C_opt >= 209/34, & First Explicit Effective Stability Constants (C_Bern = 201, C_eff(k>=7) = 1201) (arXiv:2611.41040v1)",
+      "source": "arXiv:2611.41040v1 (L. Fan & Y. Chen, Nov 2026 — A proof of the Manickam-Miklos-Singhi conjecture) (Contribution #64, Radar Sweep #55)",
+      "contribution_path": "contributions/2026-12-01_mms-conjecture-formal-audit-and-effective-stability/NOTE.md",
+      "lean_path": "contributions/2026-12-01_mms-conjecture-formal-audit-and-effective-stability/lean/MMSAuditStability.lean",
+      "verifier_path": "contributions/2026-12-01_mms-conjecture-formal-audit-and-effective-stability/src/verify_mms_audit_and_stability.py",
+      "sha256_digest": "daf11707000b2ba6",
+      "summary": "Complete forensic formalization & effective stability upgrade of Fan-Chen's proof of the 1988 MMS conjecture (arXiv:2611.41040v1): (1) First zero-dependency Lean 4.36.0 machine-checked proof of ALL uncertified computer/algebraic claims in 2611.41040v1 — 2-subrectangle 2D barycentric proof of Lemma A.1 (deg=(18,7), miracle cancellation 7(9-16a-9va)=(3/11)(119-9u)(1-w), closing the razor-thin +0.0006076 gap), all-k>=8 proof of Prop 2.3 (4/4 polynomials), literally 0-axiom proof of all 12 small-k equality inequalities for (17,4),(21,5),(25,6), and Lemmas 2.2/2.4/H0; (2) Sharp exact lower bound C_opt >= 209/34 (~6.1471) via all-k>=4 closed form C_4(k) = (418k^4-735k^3+320k^2+15k-18)/((4k-3)(k-1)(17k^2+11k-6)) on (4^{4k-3}, -(4k-3)^4) at n=4k+1 and Bernoulli(1/4); (3) First explicit effective stability constant C_Bern = 201 (eps=1/100, kap=87/50, 2-interval barycentric proof) for weighted Bernoulli sums / Milojevic-Sudakov (Cor 4.2, all 0 < p <= 1/4); (4) First uniform explicit MMS stability constant C_eff(k>=7) = 1201 (eps=1/600, 4-rectangle 2D Bernstein), plus C = 41 for all k >= 2, n >= max(5k, 35) and elementary C_2 <= 7 for k = 2, n >= 8 (eliminating Fan-Chen's non-constructive compactness proof). Lean 4.36.0 8/8 (9.37s, 0 sorry, 0 warnings, 0 Classical.choice, 1 literally 0-axiom) + AST 0/0/0 Python verifier ALL PASS (SHA256-16: daf11707000b2ba6).",
+      "next_open_tracks": [
+        "Tighten the gap between C_opt >= 209/34 (~6.15) and C_Bern <= 201 by retaining the -d_+^3 term in E Y^4 / lambda <= K d^2 - d_+^3 and the unlinearized Prop 2.1 spectral bound",
+        "Determine whether a sharper lower bound on g(N, k) for 2k < N < 3k pushes Milojevic-Sudakov strictly past p = 1/4 (beyond T = 4)",
+        "Replace the finite-pocket ceiling on 3 <= k <= 6, 4k <= n <= 34 with a direct LP/exact bound <= 1201"
       ]
     }
   ]
