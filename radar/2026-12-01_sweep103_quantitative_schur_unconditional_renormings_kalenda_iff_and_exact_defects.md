@@ -1,0 +1,14 @@
+# Radar Sweep #103 — `arXiv:2611.38260` (Núñez-Alarcón, Pellegrino, & Serrano-Rodríguez, Sharp Constants in the Quantitative Schur Property)
+
+- **Date:** `2026-12-01`
+- **Source:** Daniel Núñez-Alarcón, Daniel Pellegrino, & Diana Marcela Serrano-Rodríguez, *"Sharp constants in the quantitative Schur property"* (`arXiv:2611.38260`, `math.FA`)
+- **Contribution:** **Contribution #116** — [`contributions/2026-12-01_quantitative-schur-unconditional-renormings-kalenda-iff-and-exact-defects/NOTE.md`](../contributions/2026-12-01_quantitative-schur-unconditional-renormings-kalenda-iff-and-exact-defects/NOTE.md)
+- **Opportunity ID:** `OPP-2026-12-01-125`
+- **Status:** `completed_verified` (`OVERALL: ALL PASS` exact-$\mathbb{Z}/\mathbb{Q}/\mathbb{Q}(\sqrt{2})$ SHA-256 `a422b8256a834353` + Lean 4.36.0 `10/10` theorems, `1/10` 0-axiom, `0 sorry`, `0 warnings`, **`0 Classical.choice`**)
+
+## Key Sharpenings & Verified Results
+
+1. **1-Symmetric & 1-Unconditional Realization of the Entire Admissible Schur Region $1 \le a \le b \le 2a + 1$:** Proves that the **1-symmetric** Ky-Fan-2 norm $\|u\|_{a,b}^{\mathrm{sym}} = \max(\|u\|_1, a\|u\|_{(2)}, b\|u\|_\infty)$ realizes all $(a, b)$ with $1 \le a \le b \le 2a$ (with $d(X, \ell_1) = b$), and the **1-unconditional** norm $\|(\beta, u)\|_{a,b}^{\mathrm{unc}} = \max(|\beta|, \|u\|_1, (b-2a)|\beta| + 2a\|u\|_\infty)$ on $\mathbb{K} \oplus \ell_1(\mathbb{K})$ realizes all $(a, b)$ with $2a \le b \le 2a + 1$ — with optimal diagonal scaling $\theta^* = 1/(2a)$ yielding exact $d(X, \ell_1) = 2a + 1$ along the entire Cúth–Kalenda boundary $b = 2a + 1$. By contrast, `eq:norm` fails 1-unconditionality at every $(a, b) \ne (1,1), (1,2)$.
+2. **Exact Iff Classification of Kalenda's Condition (`eq:add`) on ALL Absolute Normalized Direct Sums $\mathbb{K} \oplus_N \ell_1(\mathbb{K})$:** Extends `Proposition 3` from $1 < p < \infty$ to $p = \infty$ and all non-$\ell_p$ absolute norms: $X_N$ satisfies (`eq:add`) iff $N \equiv \|\cdot\|_1$, via the uniform shifted witness $z_n = (1 + s_*, e_n)$ where $s_* = \max\{s \ge 0 : N(s, 1) = 1\}$. Shows that at $p = \infty$, the authors' witness $z_n = (1, e_n)$ actually satisfies (`eq:add`) identically with $x = (0, 0)$.
+3. **Exact Sharp Quantitative Defect $D_\infty(x) \ge 1/2$ (Over $\mathbb{R}$ AND $\mathbb{C}$):** On $\mathbb{K} \oplus_\infty \ell_1(\mathbb{K})$ with $z_n = (2, e_n)$, proves $\max(d_1, d_2, d_3) \ge 1/2$ via the exact complex parallelogram-law identity $(\frac{3}{2} + d_2)^2 - [2(1 + d_2 - \frac{d_1}{2})^2 + 2(1 + \frac{d_1}{2})^2 - 4] = \frac{9}{4} - d_2 - (d_2 - d_1)^2 \ge \frac{3}{2}$, attained sharply at $(\alpha, \|u\|_1) = (\frac{3}{4}, \frac{1}{4})$.
+4. **Exact Quantitative Hilbertian Defect $D_2(x) \ge (10 - 6\sqrt{2})/7$:** Proves $D_2(x) \ge \frac{10 - 6\sqrt{2}}{7} \in (\frac{216}{1000}, \frac{217}{1000})$ on $\mathbb{K} \oplus_2 \ell_1(\mathbb{K})$ without calculus, with **0-axiom** Lean 4 kernel certification.

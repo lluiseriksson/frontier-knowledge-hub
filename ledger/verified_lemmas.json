@@ -5170,6 +5170,51 @@
         "propext",
         "Quot.sound"
       ]
+    },
+    {
+      "id": "LEM-2026-12-01-308",
+      "contribution": 116,
+      "source": "arXiv:2611.38260",
+      "name": "sym_renorming_two_sided_equivalence / unc_renorming_two_sided_equivalence / optimal_diagonal_scaling_exact_2a_plus_1 / minimax_scaling_theta_star_optimal",
+      "statement": "1-symmetric Ky-Fan-2 renorming on 1<=a<=b<=2a and 1-unconditional renorming on 2a<=b<=2a+1 realize the entire admissible Schur region with optimal diagonal scaling theta*=1/(2a) giving exact Banach-Mazur distance d(X, l_1) = 2a+1 on the Cuth-Kalenda boundary.",
+      "lean_file": "contributions/2026-12-01_quantitative-schur-unconditional-renormings-kalenda-iff-and-exact-defects/lean/QuantitativeSchurSharp.lean",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "LEM-2026-12-01-309",
+      "contribution": 116,
+      "source": "arXiv:2611.38260",
+      "name": "absolute_norm_l1_rigidity / p_infty_authors_witness_satisfies_add",
+      "statement": "For every absolute normalized norm N on R^2, N(1,1)=2 iff N == ||.||_1 identically; K (+)_N l_1 satisfies Kalenda's condition (eq:add) iff N == ||.||_1 (via z_n=(1+s_*, e_n)), while z_n=(1,e_n) satisfies (eq:add) identically at p=infty with x=(0,0).",
+      "lean_file": "contributions/2026-12-01_quantitative-schur-unconditional-renormings-kalenda-iff-and-exact-defects/lean/QuantitativeSchurSharp.lean",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "LEM-2026-12-01-310",
+      "contribution": 116,
+      "source": "arXiv:2611.38260",
+      "name": "complex_parallelogram_defect_identity / complex_parallelogram_defect_positive / d_infty_case1_sharp_half",
+      "statement": "Exact sharp quantitative Kalenda defect D_infty(x) >= 1/2 over both R and C on K (+) _infty l_1 with z_n=(2, e_n), proved via the exact parallelogram-law identity (3/2+d2)^2 - [2(1+d2-d1/2)^2 + 2(1+d1/2)^2 - 4] = 9/4 - d2 - (d2-d1)^2 >= 3/2 and attained at (3/4, 1/4).",
+      "lean_file": "contributions/2026-12-01_quantitative-schur-unconditional-renormings-kalenda-iff-and-exact-defects/lean/QuantitativeSchurSharp.lean",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "LEM-2026-12-01-311",
+      "contribution": 116,
+      "source": "arXiv:2611.38260",
+      "name": "hilbertian_defect_exact_qsqrt2_cert",
+      "statement": "Zero-axiom Lean 4 Q(sqrt(2)) certification of the exact Hilbertian Kalenda defect D_2(x) >= (10 - 6*sqrt(2))/7 in (216/1000, 217/1000) on K (+)_2 l_1.",
+      "lean_file": "contributions/2026-12-01_quantitative-schur-unconditional-renormings-kalenda-iff-and-exact-defects/lean/QuantitativeSchurSharp.lean",
+      "axioms": []
     }
   ],
   "updated_at": "2026-12-01T14:50:00Z"
