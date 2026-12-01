@@ -5956,6 +5956,42 @@
       "statement": "0-axiom Lean 4 kernel certificates for C_4 wr C_4 (exact order-8 splitting aut on 1,024 elements) and compressed cyclotomic DVR module A_3 = Z[zeta_5]/(pi^3) (125 elements, norm-zero, d(B)=4<5).",
       "lean_file": "contributions/2026-12-01_splitting_aut_cyclotomic_dvr_sharp/lean/SplittingAutSharp.lean",
       "axioms": []
+    },
+    {
+      "id": "LEM-2026-12-01-366",
+      "contribution": 135,
+      "source": "arXiv:2611.40101",
+      "name": "sharp_lemma1_interval_geometry / fine_wilf_step / sharp_two_end_surviving_length / lemma1_sharpness_witness_cert",
+      "statement": "Sharp 2-letter Fine-Wilf strengthening of Judin-Rocca Lemma 1 (x+y <= d+rho-3, surviving length >= (q-61)d+3) via sharp Cayley-cycle threshold d+g-gcd(d,g) <= d-2+u+v, with 0-axiom tightness cert for a = 0^{d-2}10.",
+      "lean_file": "contributions/2026-12-01_burnside_491_sharp_fine_wilf_and_bottleneck/lean/Burnside491Sharp.lean",
+      "axioms": [
+        "propext",
+        "Quot.sound (0 axioms for sharpness witness cert)"
+      ]
+    },
+    {
+      "id": "LEM-2026-12-01-367",
+      "contribution": 135,
+      "source": "arXiv:2611.40101",
+      "name": "burnside_parametric_491_wall / burnside_491_five_way_zero_slack_cert",
+      "statement": "Exact iff parametric bottleneck law h >= 16*tau + 5 <=> n >= 32*tau + 11, with 0-axiom certificate of all 5 simultaneous zero-slack equalities at tau=15, n=491.",
+      "lean_file": "contributions/2026-12-01_burnside_491_sharp_fine_wilf_and_bottleneck/lean/Burnside491Sharp.lean",
+      "axioms": [
+        "propext",
+        "Quot.sound (0 axioms for 491 zero-slack cert)"
+      ]
+    },
+    {
+      "id": "LEM-2026-12-01-368",
+      "contribution": 135,
+      "source": "arXiv:2611.40101",
+      "name": "ordered_turns_at_most_one_visited_neighbor / overlap_free_k2_cert",
+      "statement": "Formalization of Lemma 2 (lem:ordered-turns) interval-visit neighbor uniqueness and 0-axiom kernel cert of overlap-free k=2 length-5 strings 0x0y0.",
+      "lean_file": "contributions/2026-12-01_burnside_491_sharp_fine_wilf_and_bottleneck/lean/Burnside491Sharp.lean",
+      "axioms": [
+        "propext",
+        "Quot.sound (0 axioms for overlap_free_k2_cert)"
+      ]
     }
   ],
   "updated_at": "2026-12-01T16:35:00Z"
