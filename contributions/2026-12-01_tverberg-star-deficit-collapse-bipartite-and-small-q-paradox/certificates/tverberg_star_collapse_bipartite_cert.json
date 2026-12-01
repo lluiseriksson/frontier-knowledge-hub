@@ -1,0 +1,288 @@
+{
+  "arithmetic": "exact Z/Q (zero floats)",
+  "overall": "ALL PASS",
+  "sha256": "e16d8401017f9f78821381e984ea3f35d6a981204438cd7844f9e9568a374e73",
+  "target_paper": "arXiv:2611.41670 (Tverberg graphs beyond prime powers)",
+  "theorem_1_star_deficit_collapse_and_giant_stars": {
+    "composite_r_le_60_all_strictly_improved": true,
+    "double_giant_star_samples": [
+      {
+        "d": 1,
+        "each_star_leaves": 7,
+        "q": 3,
+        "r": 12
+      },
+      {
+        "d": 2,
+        "each_star_leaves": 7,
+        "q": 3,
+        "r": 15
+      },
+      {
+        "d": 3,
+        "each_star_leaves": 6,
+        "q": 4,
+        "r": 20
+      },
+      {
+        "d": 5,
+        "each_star_leaves": 13,
+        "q": 3,
+        "r": 30
+      },
+      {
+        "d": 4,
+        "each_star_leaves": 8,
+        "q": 5,
+        "r": 30
+      }
+    ],
+    "key_gains": [
+      {
+        "b_r": 3,
+        "new_max_leaves": 4,
+        "paper_extra_vertices_saved": 4,
+        "paper_max_leaves": 1,
+        "r": 6
+      },
+      {
+        "b_r": 5,
+        "new_max_leaves": 8,
+        "paper_extra_vertices_saved": 10,
+        "paper_max_leaves": 3,
+        "r": 10
+      },
+      {
+        "b_r": 4,
+        "new_max_leaves": 10,
+        "paper_extra_vertices_saved": 15,
+        "paper_max_leaves": 2,
+        "r": 12
+      },
+      {
+        "b_r": 7,
+        "new_max_leaves": 12,
+        "paper_extra_vertices_saved": 16,
+        "paper_max_leaves": 5,
+        "r": 14
+      },
+      {
+        "b_r": 5,
+        "new_max_leaves": 13,
+        "paper_extra_vertices_saved": 20,
+        "paper_max_leaves": 3,
+        "r": 15
+      },
+      {
+        "b_r": 9,
+        "new_max_leaves": 16,
+        "paper_extra_vertices_saved": 22,
+        "paper_max_leaves": 7,
+        "r": 18
+      },
+      {
+        "b_r": 5,
+        "new_max_leaves": 18,
+        "paper_extra_vertices_saved": 30,
+        "paper_max_leaves": 3,
+        "r": 20
+      },
+      {
+        "b_r": 7,
+        "new_max_leaves": 19,
+        "paper_extra_vertices_saved": 30,
+        "paper_max_leaves": 5,
+        "r": 21
+      },
+      {
+        "b_r": 11,
+        "new_max_leaves": 20,
+        "paper_extra_vertices_saved": 28,
+        "paper_max_leaves": 9,
+        "r": 22
+      },
+      {
+        "b_r": 8,
+        "new_max_leaves": 22,
+        "paper_extra_vertices_saved": 35,
+        "paper_max_leaves": 6,
+        "r": 24
+      },
+      {
+        "b_r": 13,
+        "new_max_leaves": 24,
+        "paper_extra_vertices_saved": 34,
+        "paper_max_leaves": 11,
+        "r": 26
+      },
+      {
+        "b_r": 7,
+        "new_max_leaves": 26,
+        "paper_extra_vertices_saved": 44,
+        "paper_max_leaves": 5,
+        "r": 28
+      },
+      {
+        "b_r": 5,
+        "new_max_leaves": 28,
+        "paper_extra_vertices_saved": 50,
+        "paper_max_leaves": 3,
+        "r": 30
+      },
+      {
+        "b_r": 7,
+        "new_max_leaves": 40,
+        "paper_extra_vertices_saved": 72,
+        "paper_max_leaves": 5,
+        "r": 42
+      },
+      {
+        "b_r": 5,
+        "new_max_leaves": 58,
+        "paper_extra_vertices_saved": 110,
+        "paper_max_leaves": 3,
+        "r": 60
+      }
+    ],
+    "status": "PASS"
+  },
+  "theorem_2_exact_star_betti_and_sharpness": {
+    "boundary_identities_b_2_to_15": 14,
+    "exact_rank_checks_F2_F3_Fbig": 60,
+    "status": "PASS"
+  },
+  "theorem_3_complete_bipartite_bounded_deficit": {
+    "K23_b3_chi_tilde": 5,
+    "K2k_zero_extra_vertex_samples": [
+      {
+        "K_{2,k}_max_k_zero_extra": 3,
+        "d": 1,
+        "q": 3,
+        "r": 12
+      },
+      {
+        "K_{2,k}_max_k_zero_extra": 3,
+        "d": 2,
+        "q": 3,
+        "r": 15
+      },
+      {
+        "K_{2,k}_max_k_zero_extra": 3,
+        "d": 3,
+        "q": 4,
+        "r": 20
+      },
+      {
+        "K_{2,k}_max_k_zero_extra": 6,
+        "d": 5,
+        "q": 3,
+        "r": 30
+      }
+    ],
+    "status": "PASS"
+  },
+  "theorem_4_closed_form_table2_and_small_q_paradox": {
+    "main_closed_form_checks": 34,
+    "small_prime_power_paradox_samples": [
+      {
+        "d": 2,
+        "lmax_main": 4,
+        "lmax_small_q1": 5,
+        "q1": 3,
+        "q2": 5,
+        "r": 15
+      },
+      {
+        "d": 3,
+        "lmax_main": 4,
+        "lmax_small_q1": 5,
+        "q1": 4,
+        "q2": 5,
+        "r": 20
+      },
+      {
+        "d": 4,
+        "lmax_main": 5,
+        "lmax_small_q1": 6,
+        "q1": 5,
+        "q2": 7,
+        "r": 35
+      },
+      {
+        "d": 6,
+        "lmax_main": 6,
+        "lmax_small_q1": 7,
+        "q1": 7,
+        "q2": 8,
+        "r": 56
+      },
+      {
+        "d": 6,
+        "lmax_main": 6,
+        "lmax_small_q1": 7,
+        "q1": 7,
+        "q2": 9,
+        "r": 63
+      },
+      {
+        "d": 7,
+        "lmax_main": 6,
+        "lmax_small_q1": 7,
+        "q1": 8,
+        "q2": 9,
+        "r": 72
+      },
+      {
+        "d": 10,
+        "lmax_main": 8,
+        "lmax_small_q1": 9,
+        "q1": 11,
+        "q2": 13,
+        "r": 143
+      },
+      {
+        "d": 15,
+        "lmax_main": 10,
+        "lmax_small_q1": 11,
+        "q1": 16,
+        "q2": 17,
+        "r": 272
+      },
+      {
+        "d": 16,
+        "lmax_main": 11,
+        "lmax_small_q1": 12,
+        "q1": 17,
+        "q2": 19,
+        "r": 323
+      },
+      {
+        "d": 24,
+        "lmax_main": 15,
+        "lmax_small_q1": 16,
+        "q1": 25,
+        "q2": 27,
+        "r": 675
+      },
+      {
+        "d": 30,
+        "lmax_main": 18,
+        "lmax_small_q1": 19,
+        "q1": 31,
+        "q2": 32,
+        "r": 992
+      }
+    ],
+    "small_q_closed_form_checks": 732,
+    "status": "PASS",
+    "table2_improved_r_le_30": [
+      12,
+      15,
+      20,
+      21,
+      24,
+      28,
+      30
+    ]
+  }
+}
