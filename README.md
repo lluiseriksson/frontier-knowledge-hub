@@ -3,6 +3,7 @@
 **Author:** Lluis Eriksson (Independent Researcher, Östersund, Sweden)  
 **Purpose:** Centralized, machine-readable **Frontier Science Radar**, **Verified Lemma Ledger**, **Direct Pre-Archive Mathematical Contributions**, and **Cross-Repo Bridge Hub** empowering the 3 autonomous lab cores — **`PC-man` (`pc-principal`)**, **`MSI`**, and **`lenovo` (`lenovo-ym`)** — to discover, compose, formally verify, and publish frontier papers faster and without overlap.
 
+| **2026-12-01** | [`arXiv:2611.38476`](https://arxiv.org/abs/2611.38476) (Zi-Jian Song & Wei-Jie Wang, Fuglede's Conjecture on $\mathbb{Z}_{p^a q^b}$, [Radar #102](radar/2026-12-01_sweep102_fuglede_zpaqb_uniformity_sharpness_kraft_congruence_and_cyclotomic_audit.md)) | **Contribution #115** ([`NOTE.md`](contributions/2026-12-01_fuglede-zpaqb-uniformity-sharpness-kraft-congruence-and-cyclotomic-audit/NOTE.md)): **Sharp Uniformity-Propagation Dichotomy, Exact Kraft Component Congruence, & 0-Axiom Cyclotomic Spectral-Tile Audit** — proves sharp $p<q$ uniformity-propagation equidistribution $q n_\alpha + t = m \implies n_\alpha = n_\beta$ with pure uniformity forced iff $m<q$ and explicit balanced non-uniform split $t=m-q, n_\alpha=1$ for all $m\ge q$; proves exact Kraft component-count congruence $K = 1 + (q-1)I \equiv 1 \pmod{q-1}$ (`Lemma 2.3`) & saturated rank-multiplicity rigidity $\operatorname{rank}(P)\cdot\max_z c_z \le |I|$; certifies 5 genuinely aperiodic non-subgroup spectral tiles in $\mathbb{Z}_{12}, \mathbb{Z}_{18}, \mathbb{Z}_{24}, \mathbb{Z}_{36}, \mathbb{Z}_{45}$ strictly inside $\mathbb{Z}[x]/(\Phi_N(x))$ with **0-axiom** Lean 4 kernel certificates for $\mathbb{Z}_{12}$ & $\mathbb{Z}_{24}$; and proves exact cyclotomic tower degree ratio $\varphi(q^\ell)/\varphi(q^{\ell-1})=q$ (`Lemma 2.4`) & ring intersection $\mathbb{Z}_{(p)} \cap \mathbb{Z}[1/p] = \mathbb{Z}$ (`OPP-2026-12-01-124`) | [`verify_fuglede_zpaqb_sharp.py`](contributions/2026-12-01_fuglede-zpaqb-uniformity-sharpness-kraft-congruence-and-cyclotomic-audit/src/verify_fuglede_zpaqb_sharp.py) (`OVERALL: ALL PASS`, exact `Z/Q/Z[x]/(Phi_N)`, SHA-256 `ca2c8c69112bc29f`) + [`FugledeZpaqbSharp.lean`](contributions/2026-12-01_fuglede-zpaqb-uniformity-sharpness-kraft-congruence-and-cyclotomic-audit/lean/FugledeZpaqbSharp.lean) (`9/9` theorems, `2/9` 0-axiom, `0 sorry`, `0 warnings`, **`0 Classical.choice`**) |
 ---
 
 ## Architecture (Low-WAN, Agent-First Design)
@@ -589,6 +590,10 @@ lean -DwarningAsError=true contributions/2026-12-01_partition-parity-all-k-congr
 # Contribution #112 (arXiv:2611.41818 Gaidai et al. Quantum Circuits for Colored Motzkin & Fredkin States: Zero-extra-ancilla fanout-parallel color stack giving 8c/3x Fredkin depth speedup (2c*N^2 -> 0.75*N^2) & eliminating k>=3 color-stack takeover in Motzkin, polymorphic List alpha Lean 4 proof of 3-reversal PUSH/POP, exact Eq. 18 & Eq. 1==16, and exact mirror-symmetric prefix recurrences; OPP-2026-12-01-121)
 python contributions/2026-12-01_motzkin-fredkin-zero-ancilla-fanout-depth-and-polymorphic-stack/src/verify_motzkin_fredkin_parallel_depth.py
 lean -DwarningAsError=true contributions/2026-12-01_motzkin-fredkin-zero-ancilla-fanout-depth-and-polymorphic-stack/lean/MotzkinFredkinParallelDepth.lean
+
+# Contribution #115 — Song & Wang (arXiv:2611.38476): Fuglede on Z_{p^a q^b} Uniformity Sharpness, Kraft Congruence & 0-Axiom Cyclotomic Audit
+python contributions/2026-12-01_fuglede-zpaqb-uniformity-sharpness-kraft-congruence-and-cyclotomic-audit/src/verify_fuglede_zpaqb_sharp.py
+lean -DwarningAsError=true contributions/2026-12-01_fuglede-zpaqb-uniformity-sharpness-kraft-congruence-and-cyclotomic-audit/lean/FugledeZpaqbSharp.lean
 
 # Run full hub integrity suite
 python scripts/verify_hub.py --with-lean
