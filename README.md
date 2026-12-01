@@ -573,6 +573,10 @@ lean -DwarningAsError=true contributions/2026-12-01_resonance-betti-exponential-
 python contributions/2026-12-01_golden-spacings-log12-exceptional-set-binet-injectivity-and-metallic-means/src/verify_golden_spacings_log12_and_metallic.py
 lean -DwarningAsError=true contributions/2026-12-01_golden-spacings-log12-exceptional-set-binet-injectivity-and-metallic-means/lean/GoldenSpacingsLog12Metallic.lean
 
+# Contribution #110 (ym-d4-zero-seed-color0-balaban-nk: 100% zero-seed certified Color-0 decimation breaking 1/pi^2 & single-scale action barriers, unconditional SU(6) center closure N_*=6, exact G_1 2-step decimation, IR-attractive xi-tuned Q^OS counterterm, and nonlinear 4D D4 vs Z^4 Balaban Newton-Kantorovich stability; OPP-2026-12-01-118)
+python contributions/2026-12-01_ym-d4-zero-seed-color0-balaban-nk/src/verify_ym_d4_zero_seed_color0_balaban_nk.py
+lean -DwarningAsError=true contributions/2026-12-01_ym-d4-zero-seed-color0-balaban-nk/lean/YmD4ZeroSeedColor0BalabanNk.lean
+
 # Run full hub integrity suite
 python scripts/verify_hub.py --with-lean
 ```

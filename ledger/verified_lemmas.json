@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-01T14:19:20Z",
+  "updated_utc": "2026-12-01T14:54:44Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -4859,7 +4859,51 @@
         "propext",
         "Quot.sound"
       ]
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-YM-ZERO-SEED-WILSON-AND-HK-COLOR0-BREAKS-DK",
+      "title": "100% Zero-Seed Certified 4D D4 Color-0 Decimation Breaking Douglas-Kazakov 1/pi^2 & Single-Scale Action Barrier",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "lattice-yang-mills-functional-inequalities",
+      "statement": "Exact 10-line zero-seed proof gives Hess_16 H_eff^{Wilson,SU(2)} >= -2 beta^2 I_48 globally (beta<1/4, gamma<1/16, Delta V = 0.500 = 1.216x single-scale ceiling); 100% zero-seed mpmath.iv HK Color-0 beats 1/pi^2 across SU(2..5) (0.129012, 0.116367, 0.108413, 0.104638) with SU(2) Delta V = 0.4427 = 1.076x ceiling.",
+      "verification": "Lean 4.36.0 (YmD4ZeroSeedColor0BalabanNk.lean) + zero-float Q (0451e3a0932c2e0a)",
+      "repo": "https://github.com/lluiseriksson/ym-d4-zero-seed-color0-balaban-nk"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-YM-SU6-CENTER-CLOSURE-AND-G1-2STEP",
+      "title": "Unconditional SU(6) Center-Minimum Closure (N_*^{Color0}=6) & Exact G_1 2-Step Recursive Decimation",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "lattice-yang-mills-functional-inequalities",
+      "statement": "Color-0 closes SU(6) center minima unconditionally (8 m_star/Ric = 0.443 < 1 at t_center=0.64767), raising crossing from N_*=5 to 6; G_1 is 72-regular on Y (32-regular on I_1) with chi(G_1)=16, alpha(G_1)=|E|/24 (disjoint 9-link clusters = 3/8 of D4), improving Wilson SU(2) to beta=0.26243 and HK to gamma=0.13703.",
+      "verification": "Lean 4.36.0 (YmD4ZeroSeedColor0BalabanNk.lean) + zero-float Q (0451e3a0932c2e0a)",
+      "repo": "https://github.com/lluiseriksson/ym-d4-zero-seed-color0-balaban-nk"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-YM-ANISOTROPIC-D4-IR-ATTRACTIVE-LORENTZ",
+      "title": "Exact 8+24 Anisotropic D4 OS-RP Action & 1-Loop IR-Attractive Lorentz Restoration under Q^OS RG",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "lattice-yang-mills-rg-perturbation-theory",
+      "statement": "32 triangles/site of 4D D4 split into 8 spatial (3D FCC) + 24 temporal, preserving x_0=0 OS-RP for all xi_s,xi_t>0 with exact c_tree^2=(xi_s+xi_t)/(2 xi_t) and kappa-independent c_Bc=(xi_s-xi_t)(xi_s+xi_t)/(3(2 xi_s+xi_t)); 1-loop Q^OS RG gives IR-attractive lambda_c(kappa) in [-0.0238,-0.0331]<0 and 42.8x closed-loop tuning suppression.",
+      "verification": "Lean 4.36.0 (YmD4ZeroSeedColor0BalabanNk.lean) + zero-float Q (0451e3a0932c2e0a)",
+      "repo": "https://github.com/lluiseriksson/ym-d4-zero-seed-color0-balaban-nk"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-YM-D4-BALABAN-NEWTON-KANTOROVICH-STABILITY",
+      "title": "Nonlinear 1-Step 4D D4 vs Z^4 Balaban Small-Field Newton-Kantorovich Contraction & 92% Curvature Convexity",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "lattice-yang-mills-constructive-rg",
+      "statement": "4D D4 Balaban blocking beats Z^4 by 18.6x in internal ghost gap (8.00 vs 0.4304), 4.00x in YM 3rd-derivative nonlinearity (12.98 vs 51.97), and 4.49x-6.04x in certified infinite-volume L^inf Newton-Kantorovich radius (8.4x-11.1x in A_{V,NK}), with live 2^4 coarse SU(2) torus Newton convergence to 1.56e-14 and convexity up to 87.5%-92.0% of max curvature.",
+      "verification": "Lean 4.36.0 (YmD4ZeroSeedColor0BalabanNk.lean) + zero-float Q (0451e3a0932c2e0a)",
+      "repo": "https://github.com/lluiseriksson/ym-d4-zero-seed-color0-balaban-nk"
     }
   ],
-  "updated_at": "2026-12-01T14:21:00Z"
+  "updated_at": "2026-12-01T14:54:44Z"
 }
