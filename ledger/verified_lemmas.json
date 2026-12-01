@@ -4730,7 +4730,88 @@
         "propext",
         "Quot.sound"
       ]
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-RESONANCE-BETTI-EXPONENTIAL-GAP-AND-C3-SIGN-TRANSITION",
+      "title": "Universal Exponential Spectral Gap (5*2^(m-3))^n & Exact All-m Third-Order Coefficient C_3(m) = (57 + 17m - 2m^2)/(144*(m-3)!) with m=11->12 Sign Reversal for Resonance Arrangement Betti Numbers",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "combinatorics-hyperplane-arrangements",
+      "statement": "Sharpens Theorem 5.6 of arXiv:2611.41486v1 from O((3*2^(m-2)-1)^n) to exact third-order asymptotic C_3(m)*(5*2^(m-3))^n + O((5*2^(m-3)-1)^n) for all m >= 3: all 2^(m-3)-1 intermediate exponential bases vanish identically, C_3(m) = (57+17m-2m^2)/(144*(m-3)!) arises from five pairwise-disjoint families (P3 cap P3, P3 cap P4, P4 cap P4, P5, P6), and C_3(m) reverses sign sharply between m=11 (+2) and m=12 (-27). Exhaustively verified at m=4 ([12^n]=-3/8, [11^n]=0, [10^n]=+31/48) and m=5.",
+      "verification": {
+        "python": "contributions/2026-12-01_resonance-betti-exponential-gap-third-order-and-b3-exact/src/verify_resonance_betti_third_order.py",
+        "python_sha256_16": "205c2d178472f917",
+        "lean": "contributions/2026-12-01_resonance-betti-exponential-gap-third-order-and-b3-exact/lean/ResonanceBettiThirdOrder.lean",
+        "lean_theorems": [
+          "sperner_row_bound_all_c",
+          "aut_orders_and_m4_overlap_ceiling",
+          "third_order_numerator_identity",
+          "third_order_sign_transition_positive",
+          "third_order_sign_transition_negative",
+          "m4_exponential_gap_and_third_order_exact"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-RESONANCE-BETTI-EXACT-B3-AND-LEMMA51-REPAIR",
+      "title": "Exact All-n Closed Form for b_3(A_n) & Refutation/Repair of Zuev-Bludov Lemma 5.1 Literal Equality",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "combinatorics-hyperplane-arrangements",
+      "statement": "Determines exact b_3(A_n) = 8^n/6 - 5*6^n/8 + 5*5^n/8 - 7*4^n/12 + 3*3^n/4 - 7*2^n/24 - 1/24 for all n >= 1 via complete (3,k)-prototype Stirling census cross-checked against brute-force NBC on E_n for n=1..5, and proves universally in Lean 4 that Lemma 5.1's literal '=' fails at m=2 by S(n,2) = 2^(n-1)-1 > 0 for every n >= 2.",
+      "verification": {
+        "python": "contributions/2026-12-01_resonance-betti-exponential-gap-third-order-and-b3-exact/src/verify_resonance_betti_third_order.py",
+        "python_sha256_16": "205c2d178472f917",
+        "lean": "contributions/2026-12-01_resonance-betti-exponential-gap-third-order-and-b3-exact/lean/ResonanceBettiThirdOrder.lean",
+        "lean_theorems": [
+          "b2_closed_form_and_lemma51_gap"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-GOLDEN-SPACINGS-LOG12-EXCEPTIONAL-SET",
+      "title": "Unconditional Omega((log X)^12) Lower Bound on Exceptional Denominators m(p) <= C_g p^2 log p via Exact Q(sqrt(5)) Binet Continuant Injectivity (Open Problem 4)",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "number-theory-diophantine-approximation",
+      "statement": "Upgrades the proved lower bound on #{2 <= p <= X : m(p) <= C_g p^2 log p} in arXiv:2611.40197 (Open Problem 4 / Remark 7.3) from Omega(log X) to Omega((log X)^12) by proving global continuant injectivity on the 12-dimensional separated even cone C_11(28, 4) via exact Z[phi] Binet transfer matrix sqrt(5)*U^{-1} M_2 U (>8x margin), deriving the exact isolated-digit-2 defect delta_2 = 2*sum_{k>=1}(Gamma(tau,y_k)-tau^2/10) + C_g*log(sqrt(5)/2), and certifying c_F + 11*delta_2 + E_decoup(28) < -0.0003 < 0 in zero-float rational interval arithmetic.",
+      "verification": {
+        "python": "contributions/2026-12-01_golden-spacings-log12-exceptional-set-binet-injectivity-and-metallic-means/src/verify_golden_spacings_log12_and_metallic.py",
+        "python_sha256_16": "3baf31f20fd4fb86",
+        "lean": "contributions/2026-12-01_golden-spacings-log12-exceptional-set-binet-injectivity-and-metallic-means/lean/GoldenSpacingsLog12Metallic.lean",
+        "lean_theorems": [
+          "binet_M2_tilde_exact_ZPhi",
+          "separated_cone_c11_base_sum",
+          "separated_cone_box_weight_bound"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-GOLDEN-SPACINGS-METALLIC-MEANS-AND-COR48",
+      "title": "Exact All-a Metallic-Mean Spacing Constants C_a & Delta_a -> 1/4 Narrowing Theorem 5.2 to [1/4, 121/288], & Lean 4 Formalization of P(n,s,c) and Corollary 4.8",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "number-theory-diophantine-approximation",
+      "statement": "Derives exact metallic-mean limits C_a = (2a^3+3a^2+7a+6a*tau_a^{-1})/(12*(a^2+4)*log(tau_a)) and Delta_a = (3a^2-a+6a*tau_a^{-1})/(12*(a^2+4)) < 1/4 approaching 1/4 (narrowing Theorem 5.2 / Remark 5.3 from [0.1409, 121/288] to [1/4, 121/288]), certifies the clustered defect dichotomy delta(2) < delta(2,2) < 2*delta(2) < delta(2,1,2), and formalizes P(n,s,c) and Corollary 4.8 Cauchy-Schwarz in zero-Classical.choice Lean 4.",
+      "verification": {
+        "python": "contributions/2026-12-01_golden-spacings-log12-exceptional-set-binet-injectivity-and-metallic-means/src/verify_golden_spacings_log12_and_metallic.py",
+        "python_sha256_16": "3baf31f20fd4fb86",
+        "lean": "contributions/2026-12-01_golden-spacings-log12-exceptional-set-binet-injectivity-and-metallic-means/lean/GoldenSpacingsLog12Metallic.lean",
+        "lean_theorems": [
+          "polyP12_eq_sumBinom12",
+          "corollary48_cauchy_schwarz",
+          "metallic_mean_cancellation_and_quarter_ceiling"
+        ],
+        "classical_choice": false
+      }
     }
   ],
-  "updated_at": "2026-12-01T14:19:20Z"
+  "updated_at": "2026-12-01T14:21:00Z"
 }
