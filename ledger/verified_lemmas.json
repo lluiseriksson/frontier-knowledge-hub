@@ -2560,6 +2560,37 @@
       "python_verifier": "contributions/2026-12-01_sumset-undershoot-boundary-collision-and-noncm-families/src/verify_sumset_undershoot_noncm.py",
       "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice, 1 literally 0-axiom cert) + AST-pure zero-float Z (SHA256-16: 84712108fd911075)",
       "source_repo": "arXiv:2611.33046v1 (Chaudhary-Khandelwal, Section 8 Open Problem 3)"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-MATROID-Z-AND-F-SHARP-RANK-THRESHOLDS",
+      "domain": "matroid-theory-kazhdan-lusztig-chow-polynomials-log-concavity",
+      "title": "Exact Sharp Rank Threshold r_min(F) = 6 for Right Augmented Chow Log-Concavity, Universal Rank<=4 Z-Log-Concavity, & First-Ever Rank-6 Counterexamples to Proudfoot-Xu-Young Conjecture 6.5 (arXiv:2611.37780v1)",
+      "statement": "(1) Universal low-rank strict log-concavity: EVERY rank<=5 loopless matroid has strictly log-concave right augmented Chow polynomial F_M(x) — proved completely elementarily with ZERO Hodge theory (rank 4 via de Bruijn-Erdos W_1 <= W_2: f_1^2 - f_2 >= W_2^2 + 2*W_2*W_3 + 4*W_3^2 + 4*W_2 + 2*W_3; rank 5 via ONLY trivial incidence bounds a24 <= W_2*(W_4-1), a34 <= W_3*(W_4-1), a23 >= 3*W_3: f_1^2 - f_2 >= W_2^2 + W_3^2 + 4*W_4^2 + 2*W_2*W_3 + W_2*W_4 + 3*W_3*W_4 + 4*W_2 + 3*W_3 + 2*W_4). Matching untruncated rank-6 failure on M_769^pk + U_{2,2} and M_787 + U_{2,2} locks r_min(F) = 6 EXACT. (2) Every rank<=4 loopless matroid has strictly log-concave Z_M(x) (z_1^2 - z_2 >= W_3 + W_2 >= 10, z_2^2 - z_1*z_3 >= 4*W_3 + 4), while at rank 6 (strictly beating Faustini-Nepal's rank-7 counterexample to Proudfoot-Xu-Young Conjecture 6.5!), simple 3-coloop truncations Tr_6(M_241^pk + U_{3,3}) and Tr_6(M_269 + U_{3,3}) — plus smaller-q sharp-n_min witnesses Tr_6(M_181^pk + U_{3,81}) and Tr_6(M_211 + U_{3,231}) — violate z_2^2 < z_1*z_3, narrowing r_min(Z) to {5, 6}.",
+      "lean_file": "contributions/2026-12-01_matroid-z-and-right-chow-sharp-rank-thresholds-and-separations/lean/MatroidZFThresholds.lean",
+      "lean_decls": [
+        "MatroidZFThresholds.rank_le_3_gamma_positive_strict_log_concave",
+        "MatroidZFThresholds.rank4_Z_strict_log_concave_all_matroids",
+        "MatroidZFThresholds.rank4_F_strict_log_concave_all_matroids",
+        "MatroidZFThresholds.rank5_F_strict_log_concave_all_matroids",
+        "MatroidZFThresholds.rank6_Z_and_F_counterexample_certs"
+      ],
+      "python_verifier": "contributions/2026-12-01_matroid-z-and-right-chow-sharp-rank-thresholds-and-separations/src/verify_matroid_z_f_thresholds.py",
+      "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice) + AST-pure zero-float Z (SHA256-16: a0aa2853b63d0061)",
+      "source_repo": "arXiv:2611.37780v1 (Faustini-Nepal) + arXiv:2610.17135 (BCEL26)"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-MATROID-Z-H-F-PAIRWISE-INCOMPARABILITY-AND-N2",
+      "domain": "matroid-theory-kazhdan-lusztig-chow-polynomials-log-concavity",
+      "title": "166.4x Rank-7 Z-Counterexample Compression, Exact n_0 = 2 Resolution of F_{M_97^{oplus n}}, & Complete 7-of-8 Pairwise Logical Incomparability of (Z, H, F) Log-Concavity (arXiv:2611.37780v1)",
+      "statement": "(1) At rank 7, Tr_7(M_27^pk + M_27^pk) (1,064,396 elts, >166x smaller than Faustini-Nepal's Tr_7(M_97^2) on 177,067,972 elts) and Tr_7(M_31 + M_31) (1,848,004 elts, >95x smaller) already break Z-polynomial log-concavity; exact reproduction of 9*z_2^2 < z_1*z_3 on Tr_7(M_97^2) is kernel-certified. (2) Replaces Faustini-Nepal Thm 4.2 ('sufficiently large n') with exact minimum n_0 = 2: M_97 + M_97 (rank 8) already fails F-log-concavity while M_97 (n=1, rank 4) is strictly log-concave. (3) Complete pairwise logical incomparability of all three pairs (Z, H), (Z, F), and (H, F) for log-concavity, realizing 7 of 8 Boolean states (LC_Z, LC_H, LC_F): (T,T,T) Tr_7(M_25^pk^2); (F,T,T) Tr_7(M_27^pk^2); (F,T,F) Tr_7(M_67^pk^2) & Tr_7(M_79^2) [H LC while F fails]; (F,F,F) Tr_7(M_81^pk^2) & Tr_7(M_97^2); (T,F,F) M_97^2; (T,F,T) M_89^pk^2 [F LC while H fails]; (T,T,F) M_769^pk + U_{2,2} & M_787 + U_{2,2}.",
+      "lean_file": "contributions/2026-12-01_matroid-z-and-right-chow-sharp-rank-thresholds-and-separations/lean/MatroidZFThresholds.lean",
+      "lean_decls": [
+        "MatroidZFThresholds.rank7_compressed_and_rank8_n2_certs",
+        "MatroidZFThresholds.pairwise_incomparability_Z_H_F"
+      ],
+      "python_verifier": "contributions/2026-12-01_matroid-z-and-right-chow-sharp-rank-thresholds-and-separations/src/verify_matroid_z_f_thresholds.py",
+      "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice, [propext]-only rfl certs) + AST-pure zero-float Z (SHA256-16: a0aa2853b63d0061)",
+      "source_repo": "arXiv:2611.37780v1 (Faustini-Nepal) + arXiv:2610.17135 (BCEL26)"
     }
   ]
 }
