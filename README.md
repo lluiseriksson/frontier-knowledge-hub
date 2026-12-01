@@ -419,6 +419,10 @@ lean -DwarningAsError=true contributions/2026-12-01_spacetime-codes-qudit-koszul
 python contributions/2026-12-01_wiener-extremal-clique-rooted-duality-and-thresholds/src/verify_wiener_extremal_duality.py
 lean -DwarningAsError=true contributions/2026-12-01_wiener-extremal-clique-rooted-duality-and-thresholds/lean/WienerExtremalDuality.lean
 
+# Contribution #77 (ym-d4-farkas-k4-polchinski-barriers: Universal Farkas N>=5 no-go & heat-kernel escape, K4 2-loop sunset absorption & g^-1 Balaban upgrade, O'Neill center invariance, & Polchinski-BBD cut-locus Burgers-shock obstruction; OPP-2026-12-01-85)
+python contributions/2026-12-01_ym-d4-farkas-k4-polchinski-barriers/src/verify_ym_d4_farkas_k4_polchinski.py
+lean -DwarningAsError=true contributions/2026-12-01_ym-d4-farkas-k4-polchinski-barriers/lean/YmD4FarkasK4Polchinski.lean
+
 # Run full hub integrity suite
 python scripts/verify_hub.py --with-lean
 ```

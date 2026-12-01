@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-01T10:01:00Z",
+  "updated_utc": "2026-12-01T11:26:53Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -3334,6 +3334,37 @@
       "python_verifier": "contributions/2026-12-01_wiener-extremal-clique-rooted-duality-and-thresholds/src/verify_wiener_extremal_duality.py",
       "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice, 1 literally 0-axiom) + pure-stdlib exact-Z/Q (SHA256-16: e2fd75defb485603)",
       "source_repo": "arXiv:2611.41641v1 (Stijn Cambie, Introduction d=5 threshold conjecture)"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-FARKAS-CHARPOS-N5-AND-K4-SUNSET-BALABAN",
+      "domain": "mathematical-physics-yang-mills-farkas-balaban-k4",
+      "title": "Universal Farkas No-Go for Character-Positive Linear SU(N>=5) Actions & K_4 2-Loop Sunset Absorption + g^-1 Balaban Exponent Upgrade",
+      "statement": "(1) Second-lowest Casimir C_2(Lambda^2)=2(N-2)(N+1)/N > N gives universal Farkas certificate N*Hess S(zeta_N I) + (1/2)*gamma_1(S) >= (sqrt(5)-2)/4 > 1/20 > 0 for all N>=5 and all character-positive linear actions (escaped by Boltzmann-level heat kernel K_t(U)). (2) Exact all-N K_4 2-loop free energy F_2(V_ext)=(N^2-1)(3N^2-8N+3)/128, F_2(S_W)=(N^2-1)(2N^2-9)/(64N) with algebraic sunset absorption T_path===T_star and global SU(N)^3 coercivity SOS Q>=(7/12)sum||x_i||^2 upgrading large-field suppression from exp(-c/g^{2/3}) (Z^4 B_2) to exp(-c/g) (K_4 T_path, 16,200x-78,300x larger g_small).",
+      "lean_file": "contributions/2026-12-01_ym-d4-farkas-k4-polchinski-barriers/lean/YmD4FarkasK4Polchinski.lean",
+      "lean_decls": [
+        "YmD4FarkasK4Polchinski.second_lowest_casimir_gamma1_pos",
+        "YmD4FarkasK4Polchinski.universal_farkas_impossibility_all_N_ge_5",
+        "YmD4FarkasK4Polchinski.k4_sunset_absorption_and_f2_values",
+        "YmD4FarkasK4Polchinski.k4_global_coercivity_sos_max",
+        "YmD4FarkasK4Polchinski.k4_global_coercivity_ldl_7_over_12"
+      ],
+      "python_verifier": "contributions/2026-12-01_ym-d4-farkas-k4-polchinski-barriers/src/verify_ym_d4_farkas_k4_polchinski.py",
+      "trust_base": "Lean 4.36.0 core (9/9, 0 sorry, 0 Classical.choice) + AST-pure zero-float Z/Q (SHA256-16: b90f74689ab456ad)",
+      "source_repo": "lluiseriksson/ym-d4-farkas-k4-polchinski-barriers"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-ONEILL-CENTER-INV-AND-POLCHINSKI-CUT-LOCUS-SHOCK",
+      "domain": "mathematical-physics-yang-mills-oneill-polchinski-obstruction",
+      "title": "Center-Vortex Invariance of O'Neill Curvature, Non-Flat K_4 Spectra, & Antipodal Cut-Locus Burgers-Shock Obstruction of Polchinski-BBD Flow",
+      "statement": "(1) Ad_{z_e U_e}===Ad_{U_e} implies Ric_BE^phys(z*U)===Ric_BE^phys(U) for all center flips z in Z(SU(N))^{|E|}, with exact non-flat K_4 rational minima 41/20 (M_root) and 7/3 (M_full, beta_c=1.8744). (2) Riemannian Polchinski-BBD heat flow beats HS by 400x-2000x at intermediate SU(3) (beta=6-10) but hits an antipodal cut-locus Burgers shock (t_*=pi/(4 beta), m_worst~-beta^2/3), forcing log C_BBD/beta -> 8/3 > 2 (SU(2)), 16/9 > 3/2 (SU(3)), and >= (8/3)n_p on coupled lattices, alongside a 3-wall 4D Z_2|SO(3) deconfinement no-go.",
+      "lean_file": "contributions/2026-12-01_ym-d4-farkas-k4-polchinski-barriers/lean/YmD4FarkasK4Polchinski.lean",
+      "lean_decls": [
+        "YmD4FarkasK4Polchinski.oneill_k4_nonflat_exact_bounds",
+        "YmD4FarkasK4Polchinski.polchinski_cut_locus_obstruction_and_so3_cusp"
+      ],
+      "python_verifier": "contributions/2026-12-01_ym-d4-farkas-k4-polchinski-barriers/src/verify_ym_d4_farkas_k4_polchinski.py",
+      "trust_base": "Lean 4.36.0 core (9/9, 0 sorry, 0 Classical.choice) + AST-pure zero-float Z/Q (SHA256-16: b90f74689ab456ad)",
+      "source_repo": "lluiseriksson/ym-d4-farkas-k4-polchinski-barriers"
     }
   ],
   "updated_at": "2026-12-01"

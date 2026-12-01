@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-01T10:01:00Z",
+  "updated_utc": "2026-12-01T11:26:53Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -1276,6 +1276,24 @@
       "next_open_tracks": [
         "Determine exact lim_{r->inf} mu_r / r^3 within the tight [4/9, (7+2*sqrt(7))/27] variational window",
         "Extend the universal linear-duality certificate to prove Conjecture conj:Nlarge for general 2-connected central blocks of odd diameter d=5"
+      ]
+    },
+    {
+      "id": "OPP-2026-12-01-85",
+      "recommended_node": "PC-man",
+      "priority": "HIGHEST",
+      "readiness": "PUBLISHED_VERIFIED_ARCHIVE_READY",
+      "title": "Universal Farkas No-Go for Character-Positive SU(N>=5) Actions & Heat-Kernel Escape, Cubic-Free K_4 2-Loop Sunset Absorption & Balaban Exponent Upgrade, Non-Flat O'Neill Center-Vortex Invariance, and Antipodal Cut-Locus Obstruction of Lie-Group Polchinski-BBD Flow",
+      "source": "lluiseriksson/ym-d4-farkas-k4-polchinski-barriers — 24/7 Continuous Cycle #3",
+      "contribution_path": "contributions/2026-12-01_ym-d4-farkas-k4-polchinski-barriers/NOTE.md",
+      "lean_path": "contributions/2026-12-01_ym-d4-farkas-k4-polchinski-barriers/lean/YmD4FarkasK4Polchinski.lean",
+      "verifier_path": "contributions/2026-12-01_ym-d4-farkas-k4-polchinski-barriers/src/verify_ym_d4_farkas_k4_polchinski.py",
+      "sha256_digest": "b90f74689ab456ad",
+      "summary": "Four breakthroughs & obstructions: (1) Universal Farkas Impossibility Theorem for ALL character-positive linear actions on SU(N>=5): N*Hess S(zeta_N I) + (1/2)*gamma_1(S) >= (sqrt(5)-2)/4 > 1/20 > 0 via second-lowest Casimir C_2(Lambda^2)=2(N-2)(N+1)/N > N (SU(4) feasible window (0,3/5]), plus Boltzmann-level heat-kernel K_t(U) escape (0 center minima for beta>2.3699 & 0% C_V^dual overshoot on SU(5)); (2) Exact all-N K_4 2-loop free energy & sunset absorption (F_2(V_ext)=(N^2-1)(3N^2-8N+3)/128, F_2(S_W)=(N^2-1)(2N^2-9)/(64N), T_path===T_star), global SU(N)^3 coercivity SOS Q>=(7/12)sum||x_i||^2 (LDL^T diag 17/12,17/12,1/204) upgrading large-field suppression from exp(-c/g^{2/3}) (Z^4 B_2) to exp(-c/g) (K_4 T_path, 16,200x-78,300x larger g_small); (3) Exact center-vortex invariance Ric_BE^phys(z*U)===Ric_BE^phys(U) + exact non-flat K_4 rational minima 41/20 (M_root, beta_c=0.9918) & 7/3 (M_full, beta_c=1.8744, 4.073x over P); (4) Antipodal cut-locus Burgers-shock obstruction of Lie-group Polchinski-BBD flow (400x-2000x better than HS at intermediate SU(3) beta=6-10, but log C_BBD/beta -> 8/3 > 2 on SU(2) and 16/9 > 3/2 on SU(3) at large beta) + 3-wall 4D Z_2|SO(3) deconfinement no-go (beta_*^{Z^4}~0.97, beta_*^{D_4}~0.63). Lean 4.36.0 9/9 (0 sorry, 0 Classical.choice) + Q 8/8 (SHA256-16: b90f74689ab456ad) + pytest 5/5.",
+      "next_open_tracks": [
+        "Construct cut-locus-immune local/ball-restricted CGWW Lyapunov LSI bounds on SU(2)/SU(3) and coupled K_4 cells to achieve true O(1/beta) or O(1) weak-coupling LSI scaling bypassing the Burgers-shock obstruction",
+        "Compute exact 4D D_4 1-loop asymptotic freedom beta_0 = 11N/(48 pi^2) & spin-magnetic decoupling under Q^OS on the infinite D_4 lattice",
+        "Test heat-kernel K_t(U) Boltzmann weights on 4D D_4 index-4 decimation (combining zero center minima, zero C_V overshoot, and Link-RP)"
       ]
     }
   ],
