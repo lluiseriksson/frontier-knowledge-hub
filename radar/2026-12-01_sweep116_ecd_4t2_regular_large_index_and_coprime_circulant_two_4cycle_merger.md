@@ -1,0 +1,9 @@
+# Radar Sweep #116 — Diko–Mazák Even Cycle Decompositions: `(4t+2)`-Regular Index `3t+1` & Two-4-Cycle Circulant Merger (`arXiv:2611.41240`)
+
+- **Date:** 2026-12-01
+- **Target:** Alex Diko & Ján Mazák, *Even cycle decompositions of small regular graphs* (`arXiv:2611.41240`)
+- **Contribution:** [`contributions/2026-12-01_ecd-4t2-regular-large-index-and-coprime-circulant-two-4cycle-merger/NOTE.md`](../contributions/2026-12-01_ecd-4t2-regular-large-index-and-coprime-circulant-two-4cycle-merger/NOTE.md)
+- **Key Breakthroughs:**
+  1. **Complete `(4t+2)`-Regular Large-Index Extension (`ecd = 3t + 1 = (3/4)Δ - 1/2`):** Constructs the 6-vertex 2-connected $(4t+2)$-regular twin-triangle multigraph $H_t$ (`m=(2t,2t+1,2t+1)` + proper 2-edge cut), proves universally in Lean 4 that $\mathrm{ecd}(H_t) = 3t + 1$ (Shannon-density lower bound $2k \ge 6t + 2$ + explicit $(3t+1)$-ecd), and via `Lemma lem:regular-edge-replacement` obtains simple 2-connected $(4t+2)$-regular graphs $H_t^*$ of order $96t^2+96t+30$ with unbounded gap $t \to \infty$ above $\Delta/2$ for all $t \ge 2$ (`10`-reg: index `7`, `14`-reg: index `10`, ...), leaving only $\Delta \in \{4, 6\}$ open in `Question qu:simple-index-above-k-plus-one`.
+  2. **Two-Disjoint-4-Cycle `3`-ECD Merger for Coprime `4`-Regular Circulants:** Breaks the `s == t (mod 2)` parity barrier of `Theorem thm:circulant-two-hamiltonian-cycles` via color $0 = Q_1 \cup Q_2$, proves the Case A parity criterion `(k + u) % 2 = 1` universally in Lean 4, and certifies $\mathrm{ecd}(C_n(1, s)) = 3$ for 100% of odd-order coprime circulants $7 \le n \le 161$ (`1155` odd-parity cases + explicit axiom-free 3-ECD for the unique exception $C_{17}(1, 4)$).
+- **Verification:** Python `SHA256-16: 8bf67955bfcd66e9` (`0.25s`, `AST 0/0/0`), Lean 4.36.0 `ECDRegularCirculants.lean` (6/6 theorems, `5.64s`, `0 Classical.choice`).
