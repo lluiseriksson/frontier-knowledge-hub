@@ -570,3 +570,4 @@ python scripts/verify_hub.py --with-lean
 - Code, verifiers, JSON ledgers, and Lean 4 formalizations: **MIT License** ([LICENSE](LICENSE)).
 - Research notes and radar syntheses: **CC-BY-4.0**.
 - Transparent AI assistance disclosure: Synthesized, verified, and organized with Google Antigravity under Lluis Eriksson's Frontier Research Lab protocol.
+| **106** | `2026-12-01` | **Power Moduli: Weighted $(p,t)$-Optimality, Explosive $p=1$ Transition, Cubic Crossover $s^3-s-2=0$, & Schatten-$p$ Identity** (`arXiv:2611.39002`) | [NOTE](contributions/2026-12-01_power-moduli-weighted-pt-p1-transition-and-cubic-crossover/NOTE.md) · [Lean 4](contributions/2026-12-01_power-moduli-weighted-pt-p1-transition-and-cubic-crossover/lean/PowerModuliHybridSharp.lean) (`10/10`, `0 Classical.choice`) · [Verifier](contributions/2026-12-01_power-moduli-weighted-pt-p1-transition-and-cubic-crossover/src/verify_power_moduli_hybrid_sharp.py) | `OPP-2026-12-01-114` |

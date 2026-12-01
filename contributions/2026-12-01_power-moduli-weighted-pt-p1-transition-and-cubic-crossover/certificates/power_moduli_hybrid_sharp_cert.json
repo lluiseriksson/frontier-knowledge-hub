@@ -1,0 +1,78 @@
+{
+  "arithmetic": "exact Z/Q (zero floats)",
+  "overall": "ALL PASS",
+  "sha256": "b3a297e32c4032422c2b82c8a13fb0e7af24d8ac7f1c0fc699f60249fd645caa",
+  "target_paper": "arXiv:2611.39002 (Mohammad Alakhrass: Power Moduli and Sharp Hybrid Matrix Triangle Inequalities)",
+  "theorem_1_weighted_pt_power_modulus": {
+    "amgm_and_E12_sharpness_checks": 276,
+    "status": "PASS"
+  },
+  "theorem_2_p_eq_1_explosive_phase_transition": {
+    "divergence_samples": [
+      {
+        "Phi_p_floor": 50,
+        "c": "99/100",
+        "p": "1/2"
+      },
+      {
+        "Phi_p_floor": 5000,
+        "c": "99/100",
+        "p": "1/3"
+      },
+      {
+        "Phi_p_floor": 500000,
+        "c": "99/100",
+        "p": "1/4"
+      },
+      {
+        "Phi_p_floor": 50000000,
+        "c": "99/100",
+        "p": "1/5"
+      }
+    ],
+    "exact_half_formula_verified": "Phi_{1/2}(c) = 1 / (1 - c^2)",
+    "phi_gt_1_checks": 684,
+    "status": "PASS"
+  },
+  "theorem_3_optimal_p_star_and_cubic_crossover": {
+    "crossover_c_24_star_bracket": [
+      "9875/10000",
+      "9876/10000"
+    ],
+    "cubic_root_s_star_bracket": [
+      "15213/10000",
+      "7607/5000"
+    ],
+    "even_taylor_coeffs_first_5": [
+      [
+        2,
+        "0"
+      ],
+      [
+        4,
+        "1/24"
+      ],
+      [
+        6,
+        "31/960"
+      ],
+      [
+        8,
+        "2689/107520"
+      ],
+      [
+        10,
+        "51719/2580480"
+      ]
+    ],
+    "pure_integer_c_999_1000_g4_lt_g2": true,
+    "pure_integer_c_99_100_g4_lt_g2": true,
+    "pure_integer_c_half_g2_lt_g4": true,
+    "status": "PASS"
+  },
+  "theorem_4_schatten_p_identity_and_pq_chain": {
+    "schatten_exact_trace_checks": 9,
+    "sharp_pq_chain_checks": 45,
+    "status": "PASS"
+  }
+}
