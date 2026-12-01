@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-01T11:26:53Z",
+  "updated_utc": "2026-12-01T11:30:32Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -3365,6 +3365,62 @@
       "python_verifier": "contributions/2026-12-01_ym-d4-farkas-k4-polchinski-barriers/src/verify_ym_d4_farkas_k4_polchinski.py",
       "trust_base": "Lean 4.36.0 core (9/9, 0 sorry, 0 Classical.choice) + AST-pure zero-float Z/Q (SHA256-16: b90f74689ab456ad)",
       "source_repo": "lluiseriksson/ym-d4-farkas-k4-polchinski-barriers"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-COSET-KRAWTCHOUK-CONE-DOMINANCE",
+      "domain": "coding-theory-delsarte-lp-krawtchouk",
+      "title": "Universal Krawtchouk-Cone Dominance of Coset-Graph Moment, Non-Backtracking, & Exponential LPs + Strict +50% Gap at (n=5, d=3)",
+      "statement": "Every Ye Moment LP inequality (thm:LP), Non-Backtracking LP inequality (thm:nonbacktracking), and Exponential Kernel inequality (Sec. 3.2, lifted to all q>=2 via Krawtchouk GF) lies in the nonnegative cone of Delsarte dual-weight constraints A_t(C^perp)>=0. At (n=5, d=3), A_0=1, A_3=5 (size 6) satisfies both Ye LPs while Delsarte LP = 4 (A_5^perp = -4 < 0).",
+      "lean_file": "contributions/2026-12-01_coset-graph-coding-bounds-krawtchouk-cone-and-sharpenings/lean/CosetGraphCodingBounds.lean",
+      "lean_decls": [
+        "CosetGraphCodingBounds.krawtchouk_cone_dominance",
+        "CosetGraphCodingBounds.ye_lp_and_nb_strict_gap_n5_d3"
+      ],
+      "python_verifier": "contributions/2026-12-01_coset-graph-coding-bounds-krawtchouk-cone-and-sharpenings/src/verify_coset_graph_coding_bounds.py",
+      "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice, 1 literally 0-axiom) + pure-stdlib exact-Z/Q (SHA256-16: 89b71b676ba08b38)",
+      "source_repo": "arXiv:2611.41378v1 (Zicheng Ye, Theorems thm:LP, thm:nonbacktracking, Sec. 3.2)"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-COSET-QUADRATIC-SUPPORT-L2",
+      "domain": "coding-theory-markov-mixing-covering-radius",
+      "title": "Universal Quadratic Cauchy-Schwarz Support-L^2 Sharpening of Theorem thm:specvol",
+      "statement": "For any q-ary linear code C and walk step t >= 0, 1 - |B_{C^perp}(0,t)|/q^k <= chi^2(t)/(1 + chi^2(t)) (equivalently |B_{C^perp}(0,t)| >= q^k/(1 + chi^2(t))), strictly dominating Ye Theorem thm:specvol (1/2)sqrt(chi^2(t)) for every chi^2(t) != 1 via (1/2)s - s^2/(1+s^2) = s(s-1)^2/(2(1+s^2)) >= 0 and exact at t=0.",
+      "lean_file": "contributions/2026-12-01_coset-graph-coding-bounds-krawtchouk-cone-and-sharpenings/lean/CosetGraphCodingBounds.lean",
+      "lean_decls": [
+        "CosetGraphCodingBounds.support_l2_universal_dominance",
+        "CosetGraphCodingBounds.support_cauchy_schwarz_exact"
+      ],
+      "python_verifier": "contributions/2026-12-01_coset-graph-coding-bounds-krawtchouk-cone-and-sharpenings/src/verify_coset_graph_coding_bounds.py",
+      "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice, [propext]-only CS) + pure-stdlib exact-Z/Q (SHA256-16: 89b71b676ba08b38)",
+      "source_repo": "arXiv:2611.41378v1 (Zicheng Ye, Theorem thm:specvol)"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-COSET-POR3-REFUTATION-REPAIR",
+      "domain": "coding-theory-coset-graph-spectral-bounds",
+      "title": "Infinite [2m+1, 2, m+1] Counterexample Family to Proposition por3 Proof Step & Exact delta_1(C) Repaired Odd-Moment Bound",
+      "statement": "For every m >= 2, the binary [2m+1, 2, m+1] code C_m = span{1^(2m)0, 0^m 1^(m+1)} has d(C_m^perp)=2>1 and 1 notin C_m yet w_max(C_m) = 2m = n-1 > n - ceil(d/2), refuting Ye proof step in Proposition por3. Replacing d(C) by delta_1(C) := min(d(C), d(1, C)) = d(C union (1+C)) yields the valid sharp bound 1 - 2*delta_1(C)/n >= (2^k - 1)^(-1/ell) for all positive odd ell < d(C^perp).",
+      "lean_file": "contributions/2026-12-01_coset-graph-coding-bounds-krawtchouk-cone-and-sharpenings/lean/CosetGraphCodingBounds.lean",
+      "lean_decls": [
+        "CosetGraphCodingBounds.por3_proof_refutation_all_m",
+        "CosetGraphCodingBounds.por3_repaired_weight_sandwich"
+      ],
+      "python_verifier": "contributions/2026-12-01_coset-graph-coding-bounds-krawtchouk-cone-and-sharpenings/src/verify_coset_graph_coding_bounds.py",
+      "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice) + pure-stdlib exact-Z/Q (SHA256-16: 89b71b676ba08b38)",
+      "source_repo": "arXiv:2611.41378v1 (Zicheng Ye, Proposition por3)"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-COSET-RADIAL-CHEEGER-SHARPENING",
+      "domain": "coding-theory-spectral-rayleigh-ritz",
+      "title": "Theta(sqrt(n)) Radial Rayleigh-Ritz Sharpening of Cheeger-Ball Distance Bound (Theorem cor:cheeger-dual)",
+      "statement": "On an injective radius-1 Hamming ball (d(C^perp)>=3, N=2^k>n+1), the radial test vector f(0)=c, f(wt 1)=1, f(outside)=0 gives d(C) <= N*n*((c-1)^2+n-1)/(2*(N*(c^2+n)-(c+n)^2)). Setting c=2 strictly beats Ye cor:cheeger-dual (c=1) for all n>=4 and N>=2(n+1); setting c=1+sqrt(n) amplifies the deficit below n/2 from Ye O(1) to (1/2)sqrt(n)-O(1).",
+      "lean_file": "contributions/2026-12-01_coset-graph-coding-bounds-krawtchouk-cone-and-sharpenings/lean/CosetGraphCodingBounds.lean",
+      "lean_decls": [
+        "CosetGraphCodingBounds.radial_c2_strictly_beats_ye_cheeger",
+        "CosetGraphCodingBounds.radial_sqrt_n_deficit_amplification"
+      ],
+      "python_verifier": "contributions/2026-12-01_coset-graph-coding-bounds-krawtchouk-cone-and-sharpenings/src/verify_coset_graph_coding_bounds.py",
+      "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice) + pure-stdlib exact-Z/Q (SHA256-16: 89b71b676ba08b38)",
+      "source_repo": "arXiv:2611.41378v1 (Zicheng Ye, Theorem cor:cheeger-dual)"
     }
   ],
   "updated_at": "2026-12-01"

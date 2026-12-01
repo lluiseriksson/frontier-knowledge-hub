@@ -1,0 +1,96 @@
+{
+  "T1_krawtchouk_cone_and_gap": {
+    "moment_krawtchouk_checks_n3_to_8": 39,
+    "nonbacktracking_krawtchouk_checks_n3_to_8": 39,
+    "qary_exp_kernel_gf_checks": 108,
+    "status": "PASS",
+    "strict_gap_n5_d3": {
+      "delsarte_dual_b": [
+        "1",
+        "1/2",
+        "0",
+        "0",
+        "0",
+        "1/2"
+      ],
+      "delsarte_lp_exact": 4,
+      "ye_moment_and_nb_feasible_size": 6,
+      "ye_witness": "A_0=1, A_3=5, A_4=A_5=0 (A_5^perp = -4 < 0)"
+    }
+  },
+  "T2_support_l2_sharpening": {
+    "hamming_7_4_3_exact_check": {
+      "0": {
+        "actual_ball_size": 1,
+        "chi2": "15",
+        "our_ball_lb": "1",
+        "ye_vacuous": true
+      },
+      "1": {
+        "actual_ball_size": 8,
+        "chi2": "25/7",
+        "our_ball_lb": "7/2",
+        "ye_vacuous": false
+      },
+      "2": {
+        "actual_ball_size": 15,
+        "chi2": "337/343",
+        "our_ball_lb": "686/85",
+        "ye_vacuous": false
+      },
+      "3": {
+        "actual_ball_size": 16,
+        "chi2": "4825/16807",
+        "our_ball_lb": "16807/1352",
+        "ye_vacuous": false
+      }
+    },
+    "rational_dominance_checks": 98,
+    "status": "PASS"
+  },
+  "T3_por3_counterexample_and_repair": {
+    "counterexample_family_m2_to_8_checks": 7,
+    "minimal_counterexample": "[5,2,3] & [7,2,4]: d^perp=2>1, 1 not in C, w_max=n-1 > n-ceil(d/2)",
+    "repaired_golay_23_11_8_l5_pass": true,
+    "status": "PASS"
+  },
+  "T4_radial_cheeger_sharpening": {
+    "c2_strict_dominance_checks": 266,
+    "perfect_square_sqrt_n_boost": {
+      "100": {
+        "boost_ratio_approx": "186/37",
+        "our_deficit": "1100/221",
+        "ye_deficit": "100/101"
+      },
+      "16": {
+        "boost_ratio_approx": "85/41",
+        "our_deficit": "80/41",
+        "ye_deficit": "16/17"
+      },
+      "196": {
+        "boost_ratio_approx": "372/53",
+        "our_deficit": "2940/421",
+        "ye_deficit": "196/197"
+      },
+      "25": {
+        "boost_ratio_approx": "156/61",
+        "our_deficit": "150/61",
+        "ye_deficit": "25/26"
+      },
+      "49": {
+        "boost_ratio_approx": "223/63",
+        "our_deficit": "392/113",
+        "ye_deficit": "49/50"
+      },
+      "9": {
+        "boost_ratio_approx": "8/5",
+        "our_deficit": "36/25",
+        "ye_deficit": "9/10"
+      }
+    },
+    "status": "PASS"
+  },
+  "overall": "ALL PASS",
+  "paper": "arXiv:2611.41378v1 (Zicheng Ye, cs.IT / math.CO)",
+  "sha256": "89b71b676ba08b380318e5eaeb0a1cabf5be6430c41e64716882239750294762"
+}

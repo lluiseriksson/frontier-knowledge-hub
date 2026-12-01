@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-01T11:26:53Z",
+  "updated_utc": "2026-12-01T11:30:32Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -1294,6 +1294,23 @@
         "Construct cut-locus-immune local/ball-restricted CGWW Lyapunov LSI bounds on SU(2)/SU(3) and coupled K_4 cells to achieve true O(1/beta) or O(1) weak-coupling LSI scaling bypassing the Burgers-shock obstruction",
         "Compute exact 4D D_4 1-loop asymptotic freedom beta_0 = 11N/(48 pi^2) & spin-magnetic decoupling under Q^OS on the infinite D_4 lattice",
         "Test heat-kernel K_t(U) Boltzmann weights on 4D D_4 index-4 decimation (combining zero center minima, zero C_V overshoot, and Link-RP)"
+      ]
+    },
+    {
+      "id": "OPP-2026-12-01-86",
+      "recommended_node": "MSI",
+      "priority": "HIGHEST",
+      "readiness": "PRE_ARCHIVE_COMPLETE_READY_FOR_PAPER_PACKAGING",
+      "title": "Universal Krawtchouk-Cone Dominance, Quadratic Support-L^2 Sharpening, Forensic Repair of Proposition 3, & Theta(sqrt(n)) Radial Cheeger-Ball Sharpening for Coset-Graph Coding Bounds (arXiv:2611.41378v1)",
+      "source": "arXiv:2611.41378v1 (Zicheng Ye, cs.IT/math.CO, Nov 2026; Contribution #78, Radar Sweep #67)",
+      "contribution_path": "contributions/2026-12-01_coset-graph-coding-bounds-krawtchouk-cone-and-sharpenings/NOTE.md",
+      "lean_path": "contributions/2026-12-01_coset-graph-coding-bounds-krawtchouk-cone-and-sharpenings/lean/CosetGraphCodingBounds.lean",
+      "verifier_path": "contributions/2026-12-01_coset-graph-coding-bounds-krawtchouk-cone-and-sharpenings/src/verify_coset_graph_coding_bounds.py",
+      "sha256_digest": "89b71b676ba08b38",
+      "summary": "Four unconditional theorems auditing & sharpening arXiv:2611.41378v1: (1) Universal Krawtchouk-cone dominance of Moment LP, Non-Backtracking LP, & Exponential Kernel (+ all-q lift) over Delsarte with strict +50% gap at (n=5,d=3) (6 vs 4); (2) Exact Cauchy-Schwarz support-L^2 bound chi^2/(1+chi^2) strictly dominating Ye (1/2)sqrt(chi^2) for all chi^2 != 1; (3) Infinite [2m+1,2,m+1] counterexample family refuting Prop. por3 proof step + exact delta_1(C)=min(d(C),d(1,C)) repair; (4) Theta(sqrt(n)) radial Rayleigh-Ritz sharpening of cor:cheeger-dual (c=2 strictly dominates for all n>=4, 2^k>=2(n+1); c=1+sqrt(n) boosts deficit below n/2 from O(1) to (1/2)sqrt(n)-O(1)). Verified: exact-Z/Q Python ALL PASS (SHA-256 89b71b676ba08b38) + Lean 4.36.0 (8/8 zero Classical.choice, 1 literally 0-axiom).",
+      "next_open_tracks": [
+        "Optimize radial multi-shell Rayleigh-Ritz profiles on radius-r Hamming balls (d(C^perp)>=2r+1) to approach the MRRW first linear programming bound via pure coset-graph spectral tests",
+        "Extend Krawtchouk-cone non-backtracking walk analysis to q-ary non-binary coset graphs and rank-metric q-Krawtchouk schemes"
       ]
     }
   ],
