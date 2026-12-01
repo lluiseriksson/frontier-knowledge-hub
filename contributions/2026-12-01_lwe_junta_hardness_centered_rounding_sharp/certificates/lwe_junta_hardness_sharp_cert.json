@@ -1,0 +1,100 @@
+{
+  "overall": "ALL PASS",
+  "sha256": "2d14c20f4aa7f543492b8feaac2385d5c7b068d07558cd83d63bde2dd5d7cfde",
+  "target_paper": "arXiv:2611.41514",
+  "theorem_1_junta_and_block_gains": {
+    "snapshots": [
+      {
+        "J_new": 16,
+        "J_paper": 32,
+        "K_new": 136,
+        "K_paper": 363,
+        "K_reduction_floor_hundredths": "2.66x",
+        "ell": 12,
+        "log2_N": 64,
+        "n": 64,
+        "r_new": 8,
+        "r_paper": 11,
+        "t_new": 4,
+        "t_paper": 2
+      },
+      {
+        "J_new": 22,
+        "J_paper": 43,
+        "K_new": 184,
+        "K_paper": 528,
+        "K_reduction_floor_hundredths": "2.86x",
+        "ell": 14,
+        "log2_N": 96,
+        "n": 128,
+        "r_new": 8,
+        "r_paper": 12,
+        "t_new": 6,
+        "t_paper": 3
+      },
+      {
+        "J_new": 29,
+        "J_paper": 52,
+        "K_new": 240,
+        "K_paper": 636,
+        "K_reduction_floor_hundredths": "2.65x",
+        "ell": 16,
+        "log2_N": 160,
+        "n": 256,
+        "r_new": 8,
+        "r_paper": 12,
+        "t_new": 9,
+        "t_paper": 5
+      },
+      {
+        "J_new": 40,
+        "J_paper": 74,
+        "K_new": 369,
+        "K_paper": 975,
+        "K_reduction_floor_hundredths": "2.64x",
+        "ell": 18,
+        "log2_N": 256,
+        "n": 512,
+        "r_new": 9,
+        "r_paper": 13,
+        "t_new": 13,
+        "t_paper": 7
+      },
+      {
+        "J_new": 41,
+        "J_paper": 86,
+        "K_new": 378,
+        "K_paper": 1131,
+        "K_reduction_floor_hundredths": "2.99x",
+        "ell": 20,
+        "log2_N": 512,
+        "n": 1024,
+        "r_new": 9,
+        "r_paper": 13,
+        "t_new": 25,
+        "t_paper": 12
+      }
+    ],
+    "status": "PASS"
+  },
+  "theorem_2_chernoff_and_lhl": {
+    "E_new_elem_lower": "813717/80000",
+    "E_new_poisson_lower": "831493/80000",
+    "E_paper_upper": "489691/100000",
+    "exponent_gain_gt": "2.12x",
+    "status": "PASS"
+  },
+  "theorem_3_live_regev_junta": {
+    "B_exact_threshold": 40,
+    "B_paper": 256,
+    "B_pow2": 64,
+    "J": 4,
+    "M": 120,
+    "ciphertexts_decrypted_exact": 2000,
+    "max_centered_err_fraction": "4688/103680",
+    "n": 36,
+    "q": 1296,
+    "status": "PASS"
+  },
+  "title": "Hardness of Learning Juntas and Decision Trees from Subexponential LWE"
+}

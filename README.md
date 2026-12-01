@@ -221,6 +221,7 @@ gh api repos/lluiseriksson/frontier-knowledge-hub/contents/dispatch/agent_opport
 | 161 | `2026-12-01_grid_range_uncond_sub74_and_uq_sharp` | `arXiv:2611.41763` (di Gravina–Di Gregorio, Multidimensional Grid Range Problems) | Unconditional Assumption-1-free sub-$7/4$ mixed sums ($(8\omega+1)/(4\omega+2) < 7/4 \iff \omega < 5/2$, giving `1.73880 < 1.75` at proven $\omega=2.371339$), global optimality of $y^*=x/2$ & $\beta^*=1/2$, sharp $(U,Q)$ dynamic exponent $\widetilde{O}(U^{3/2}+Q\sqrt{U}+U^{5/4}\sqrt{Q})$ ($N^{1/2}$ / $N^{1/4}$ gains), `2x` `-2W` vs `-4W` tightening & 5 live/Lean engines (`8/8` Lean 4.36.0, `0 Classical.choice`) |
 | 162 | `2026-12-01_det_counting_unbounded_deg_sharp` | `arXiv:2611.41741` (Yin–Zhang, Deterministic Approximate Counting Beyond Bounded Degree) | `4.55x`–`14.05x` Lemma 6 high-temp upgrade ($\alpha=1/22$ at identical $R_*=2$, $\alpha=1/10$ at $R_*=11/10$, ceiling `>0.14048`), `9.09x`–`20x` larger Thm 1 seed radius ($r=1/264, 1/120$ vs `1/2400`), Chebyshev extrapolation base collapse `4^{N-i}->3^{N-i}`, `2x` bipartite monomer–dimer BP convergence radius ($\lambda<1/2\to\lambda<1$) via alternating-path $r_v\ge 0$ (`7/7` Lean 4.36.0, `0 Classical.choice`) |
 | 163 | `2026-12-01_penny_arrangements_open_problem_and_radius_sharp` | `arXiv:2611.41704` (Bachmann–Meijer–Miltzow–Paul–Terziadis–Vazquez Alferez, Penny-Arrangements) | Sharp dichotomy for lines 567–571 Open Problem (fixed-center circularizability): complete collinear centers reduce in $u_i=r_i^2$ to strict convex QCQP (in P), while non-collinear fails convexity in BOTH $r$- & $u$-space + disconnects slices already at minimal $n=3$ (5–5–6 triangle, 0-axiom Lean cert); explicit Sec 3.3 finite radius $r>4R_B^2/(3\delta)$ + live 8-circle 48-crossing exact realization (`6/6` Lean 4.36.0, `0 Classical.choice`) |
+| 164 | `2026-12-01_lwe_junta_hardness_centered_rounding_sharp` | `arXiv:2611.41514` (Hardness of Learning Juntas & Decision Trees from Subexponential LWE) | Centered floor-rounding shift $-\frac{J-1}{2B}$ halves Lemma A.2 error at zero bit cost, cutting alphabet $B$ `8x` ($64J\to 8(J+1)$, `3` bits saved/block); doubled block length $t^*$ cuts junta size $K$ **`2.99x`** (`1131->378` at $n=1024$); optimal Chernoff $\lambda=15/16$ boosts Lemma A.1 exponent `>2.12x`; live 2,000-ciphertext Regev cert (`5/5` Lean 4.36.0, `0 Classical.choice`) |
 ---
 
 ## Reproducing Local Verification
@@ -890,6 +891,10 @@ lean -DwarningAsError=true contributions/2026-12-01_det_counting_unbounded_deg_s
 # Contrib #163: Penny-Arrangements Fixed-Center Open Problem Dichotomy & Explicit Finite-Radius 8-Circle Cert (arXiv:2611.41704)
 python -W error contributions/2026-12-01_penny_arrangements_open_problem_and_radius_sharp/src/verify_penny_arrangements_sharp.py
 lean -DwarningAsError=true contributions/2026-12-01_penny_arrangements_open_problem_and_radius_sharp/lean/PennyArrangementsSharp.lean
+
+# Contrib #164: LWE Junta Hardness Centered Rounding, 2.99x Junta Drop & >2.12x Chernoff (arXiv:2611.41514)
+python -W error contributions/2026-12-01_lwe_junta_hardness_centered_rounding_sharp/src/verify_lwe_junta_hardness_sharp.py
+lean -DwarningAsError=true contributions/2026-12-01_lwe_junta_hardness_centered_rounding_sharp/lean/LWEJuntaHardnessSharp.lean
 
 # Run full hub integrity suite
 python scripts/verify_hub.py --with-lean

@@ -7586,6 +7586,28 @@
       "python_verifier": "contributions/2026-12-01_penny_arrangements_open_problem_and_radius_sharp/src/verify_penny_arrangements_sharp.py",
       "sha256": "cb48efbb915db5bfd4dda24bfac673f9599c314c7b92ae55de2057398aae2314",
       "zero_classical_choice": true
+    },
+    {
+      "id": "LEM-2026-12-01-164A",
+      "contrib": 164,
+      "paper": "arXiv:2611.41514",
+      "theorem": "LWEJuntaHardnessSharp.centered_rounding_halves_error & centered_decryption_margin_8x_smaller_B & doubled_block_length_fits_N",
+      "statement": "Deterministic -(J-1)/(2B) threshold shift halves Lemma A.2 floor-rounding error at zero bit cost, slashing alphabet B 8x (64J -> 8(J+1), 3 bits saved/block); doubling block length t* slashes total junta size K by 2.99x (1131 -> 378 at n=1024, log2 N=512).",
+      "lean_file": "contributions/2026-12-01_lwe_junta_hardness_centered_rounding_sharp/lean/LWEJuntaHardnessSharp.lean",
+      "python_verifier": "contributions/2026-12-01_lwe_junta_hardness_centered_rounding_sharp/src/verify_lwe_junta_hardness_sharp.py",
+      "sha256": "2d14c20f4aa7f543492b8feaac2385d5c7b068d07558cd83d63bde2dd5d7cfde",
+      "zero_classical_choice": true
+    },
+    {
+      "id": "LEM-2026-12-01-164B",
+      "contrib": 164,
+      "paper": "arXiv:2611.41514",
+      "theorem": "LWEJuntaHardnessSharp.lhl_exponent_bound & chernoff_and_junta_gain_certificates",
+      "statement": "Optimal Chernoff lambda=15/16 boosts Lemma A.1 good-key failure exponent >2.12x (4.897 -> >10.39); formalizes LHL exponent q^{n+1}*2^{2n} <= 2^{(n+1)ell+2n}; verified live across 2,000 Regev ciphertexts.",
+      "lean_file": "contributions/2026-12-01_lwe_junta_hardness_centered_rounding_sharp/lean/LWEJuntaHardnessSharp.lean",
+      "python_verifier": "contributions/2026-12-01_lwe_junta_hardness_centered_rounding_sharp/src/verify_lwe_junta_hardness_sharp.py",
+      "sha256": "2d14c20f4aa7f543492b8feaac2385d5c7b068d07558cd83d63bde2dd5d7cfde",
+      "zero_classical_choice": true
     }
   ],
   "updated_at": "2026-12-01T21:12:41Z"
