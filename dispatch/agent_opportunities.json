@@ -1711,7 +1711,29 @@
       "verifier": "contributions/2026-12-01_genus-monotonicity-disjoint-prefix-boost-cutoff-814-and-exponential-excess/src/verify_genus_monotonicity_sharp.py",
       "sha256": "d2beb96f79fcfb43a928076953de1d9ec4039e52d02d35fbd718d47ea652ea10",
       "lean_axioms": "0 Classical.choice (10/10 theorems, 3 literally 0-axiom)"
+    },
+    {
+      "id": "OPP-2026-12-01-120",
+      "title": "Du-Singh Partition Parity Biases (arXiv:2611.40580): Universal All-k Mod-2 Congruences & Overpartition Evenness, Odd-vs-Even Phase Flip, & k=2 Ordering Inversion",
+      "status": "completed",
+      "priority": "high",
+      "domain": "combinatorics-partitions",
+      "source": "https://arxiv.org/abs/2611.40580",
+      "contribution": "contributions/2026-12-01_partition-parity-all-k-congruences-phase-flip-and-k2-inversion/NOTE.md",
+      "radar": "radar/2026-12-01_sweep98_partition_parity_all_k_congruences_phase_flip_and_k2_inversion.md",
+      "summary": "Answers the present-part & congruence halves of Section 6 of arXiv:2611.40580 for all k >= 1: proves universal M_e(k,n) == P_e(k,n) (mod 2) & brand-new oM_o(k,n) == oM_e(k,n) == 0 (mod 2), classifies exact zero sets & odd-vs-even phase flip in overpartitions, proves zero threshold at k=2 & complete Theorem 1.3 ordering inversion (33 <= n <= 250), and formalizes eq7.14/eq7.11 in zero-Classical.choice Lean 4."
+    },
+    {
+      "id": "OPP-2026-12-01-121",
+      "title": "Colored Motzkin & Fredkin Quantum Circuits (arXiv:2611.41818): Zero-Ancilla Fanout-Parallel 8c/3x Depth Compression, Polymorphic Stack Formalization, & Symmetric Prefix Recurrences",
+      "status": "completed",
+      "priority": "high",
+      "domain": "quantum-circuits-many-body",
+      "source": "https://arxiv.org/abs/2611.41818",
+      "contribution": "contributions/2026-12-01_motzkin-fredkin-zero-ancilla-fanout-depth-and-polymorphic-stack/NOTE.md",
+      "radar": "radar/2026-12-01_sweep99_motzkin_fredkin_zero_ancilla_fanout_depth_and_polymorphic_stack.md",
+      "summary": "Proves idle unprepared site qubits always suffice to fanout-parallelize the 3-reversal color stack to O(c*N*log N) depth with zero extra ancillas, giving an 8c/3x Fredkin depth speedup (2c*N^2 -> 0.75*N^2) and eliminating the k >= 3 color-stack takeover in colored Motzkin; formalizes polymorphic 3-reversal PUSH/POP, exact Eq. 18, and Eq. 1 == Eq. 16 in Lean 4, and derives exact mirror-symmetric prefix recurrences."
     }
   ],
-  "updated_at": "2026-12-01T14:54:44Z"
+  "updated_at": "2026-12-01T14:50:00Z"
 }
