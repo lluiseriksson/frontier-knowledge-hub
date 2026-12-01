@@ -1,0 +1,117 @@
+{
+  "source": "arXiv:2611.38576",
+  "theorem_1_witt_crt_and_milgram_Z_zeta24": {
+    "status": "PASS",
+    "residues_certified_in_Z_zeta24": [
+      1,
+      5,
+      7,
+      11,
+      13,
+      17,
+      19,
+      23
+    ],
+    "crt_splitting_checks": 96,
+    "exact_milgram_signatures_mod8": {
+      "1": 1,
+      "5": 1,
+      "7": 3,
+      "11": 3,
+      "13": 5,
+      "17": 5,
+      "19": 7,
+      "23": 7
+    }
+  },
+  "theorem_2_unique_1d_subrep_metaplectic_and_thm12": {
+    "status": "PASS",
+    "exact_metaplectic_systems_verified": 8,
+    "exact_Z_zeta24_psi_eq_rho_entries": 128,
+    "unconditional_nonunit_vanishing_checks": 64
+  },
+  "theorem_3_prime_power_iff_eps_multiplicativity": {
+    "status": "PASS",
+    "prime_power_multiplicativity_checks": 8100,
+    "composites_omega_ge_2_refuted_up_to_2000": 349,
+    "featured_counterexamples": [
+      {
+        "r": 35,
+        "u": 5,
+        "v": 7,
+        "d": 54,
+        "eps_u_v": [
+          0,
+          0
+        ],
+        "eps_r_d": [
+          0,
+          -1
+        ]
+      },
+      {
+        "r": 55,
+        "u": 5,
+        "v": 11,
+        "d": 126,
+        "eps_u_v": [
+          0,
+          0
+        ],
+        "eps_r_d": [
+          0,
+          1
+        ]
+      },
+      {
+        "r": 65,
+        "u": 5,
+        "v": 13,
+        "d": 174,
+        "eps_u_v": [
+          0,
+          0
+        ],
+        "eps_r_d": [
+          1,
+          0
+        ]
+      },
+      {
+        "r": 77,
+        "u": 7,
+        "v": 11,
+        "d": 128,
+        "eps_u_v": [
+          0,
+          0
+        ],
+        "eps_r_d": [
+          -1,
+          0
+        ]
+      },
+      {
+        "r": 1225,
+        "u": 25,
+        "v": 49,
+        "d": 2426,
+        "eps_u_v": [
+          0,
+          0
+        ],
+        "eps_r_d": [
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "theorem_4_prop215_and_cor29_congruence_audit": {
+    "status": "PASS",
+    "prop215_sharpened_48c1c2_congruence_checks": 3024,
+    "cor29_shift_cancellation_checks": 264
+  },
+  "overall": "ALL PASS",
+  "sha256": "bc5cbc6057ca809ca0fd5ea234095fb15bb5dde52f76966f54d43838920684d2"
+}
