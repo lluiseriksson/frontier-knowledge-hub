@@ -1843,6 +1843,57 @@
       ],
       "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + AST-pure exact-Z verifier SHA-256 7c4a382e31066dc1",
       "verified_date": "2026-11-30"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-METRIC-GRAPH-VERTEX-ZETA-BIRMAN-KREIN",
+      "domain": "spectral-geometry-quantum-graphs-scattering-theory",
+      "title": "Exact Birman-Krein Vertex Spectral Zeta Function c_d(s) for Infinite d-Stars, Bound State lambda_*(d) = d^2/(d-1) > 4, & First-Principles Poisson-Jensen Derivation of JKS Theorem 2(5)",
+      "statement": "Decomposing the combinatorial Laplacian on the infinite d-star S_d^infty into (d-1) Dirichlet half-lines plus one radial symmetric half-line yields a unique discrete bound state above [0,4] for every d >= 3 at lambda_*(d) = d^2/(d-1) > 4 (f(0)=1, f(ray,n)=(-1)^n(d-1)^{-n}, exact l^2 norm squared (d-1)/(d-2)) and global meromorphic vertex spectral zeta c_d(s) = 1_{d>=3}*(d^2/(d-1))^{-s} - (d/4)*4^{-s} + ((2-d)/(2d))*zeta_Z(s)*_2F_1(1, 1/2-s; 1-s; 4(d-1)/d^2) for d != 2 (c_2(s) = 0). Special values hold unconditionally for all d >= 1: c_d(0) = (2-d)/4, c_d(-1) = 0, -c_d'(0) = log(d) - (d/2)*log(2) (summing to sum_v log d_v - E_0*log(2), recovering JKS Theorem 2(5) of arXiv:2611.37890v1), Res_{s=1/2} c_d(s) = (d-2)/(4*pi*d), and c_d(1) = (d-1)/(2*d^2) - d/16 = (8(d-1) - d^3)/(16*d^2) (zero iff d=2, strictly negative for all d != 2).",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-12-01_metric-graph-vertex-spectral-zeta/lean/MetricGraphVertexZeta.lean",
+      "lean_decls": [
+        "MetricGraphVertexZeta.hypergeom_arg_perfect_square",
+        "MetricGraphVertexZeta.bound_state_above_continuum",
+        "MetricGraphVertexZeta.bound_state_hub_and_ray_eigenvalue",
+        "MetricGraphVertexZeta.bound_state_l2_norm_sq",
+        "MetricGraphVertexZeta.poisson_jensen_log_cancellation",
+        "MetricGraphVertexZeta.cd1_sign_classification"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + AST-pure exact-Q verifier SHA-256 350af1a06b634a54",
+      "verified_date": "2026-12-01"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-METRIC-GRAPH-CATALAN-POSITIVE-POLYNOMIALS",
+      "domain": "spectral-geometry-algebraic-combinatorics",
+      "title": "Exact Catalan-Algebraic Generating Function G_d(t(1-t)) & Monic Positive Integer Polynomials c_d(-m) = d(d-2)Q_m(d) with Zero-Error Finite-Mesh Trace",
+      "statement": "For every compact metric graph Gamma with integer subdivision n_{j,k}+1 = k*l_j and every m >= 1 with k*min_j(l_j) > m, tr(Delta_{G_k}^m) = k*L*C(2m,m) + sum_v c_{d_v}(-m) holds with zero O(k^{-1}) error. Under the Catalan substitution z = t(1-t), the spurious pole (d*t - (d-1)) cancels identically, collapsing G_d(t(1-t)) = (2-d)/4 + d(d-2)*t^2*(1-t)/((1-d*t)*(1-2*t)^2). Lagrange inversion yields c_d(-m) = d(d-2)*Q_m(d) (m >= 2) with [d^k]Q_m(d) = sum_{j=0}^{m-k-2} 2^j * C(2m-k-3-j, m-1) >= 1, monic leading coefficient 1, subleading slope m+2 (m >= 3), leaf identity 4*Q_m(1) + 2*C(2m,m) = 4^m, and universal sign trichotomy c_1(-m) < 0 = c_2(-m) < c_d(-m) (d >= 3). Certified across 28 finite subdivided graphs (7 topologies incl. K_4 & Naphthalene) with zero discrepancy.",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-12-01_metric-graph-vertex-spectral-zeta/lean/MetricGraphVertexZeta.lean",
+      "lean_decls": [
+        "MetricGraphVertexZeta.catalan_denominator_factorization",
+        "MetricGraphVertexZeta.catalan_numerator_cancellation",
+        "MetricGraphVertexZeta.catalan_gf_master_identity",
+        "MetricGraphVertexZeta.coeffQm_pos",
+        "MetricGraphVertexZeta.coeffQm_monic",
+        "MetricGraphVertexZeta.coeffQm_subleading",
+        "MetricGraphVertexZeta.cert_bk_lagrange_all_d3to6_m2to7"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice, zero-axiom cert_bk_lagrange_all_d3to6_m2to7) + AST-pure exact-Q verifier SHA-256 350af1a06b634a54",
+      "verified_date": "2026-12-01"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-DIPOLE-KIRCHHOFF-ZETA1-EXACT-LAURENT",
+      "domain": "spectral-geometry-graph-theory",
+      "title": "Exact All-d, All-k Dipole Kirchhoff Spectral Zeta(1) Laurent Expansion & Identification of Omitted Euler-Characteristic Volume O(k) and -1/12 Dispersion Terms in JKS p. 8",
+      "statement": "For every d >= 2 and k >= 1, the subdivided d-dipole D_{d,k} (V_k = dk - (d-2), chi = 2-d) satisfies the exact closed-form Kirchhoff spectral zeta identity zeta_{D_{d,k}}(1) = (d^3 k^3 - d(d^2-4)k^2 - (d^3-3d^2+6d-6)k + d(d-1)(d-2)) / (6*d*(dk - (d-2))) = (d/6)*k^2 - ((d-2)/(3d))*k - (d-1)(d^2-2)/(6d^2) + (d-1)(d-2)/(3*d^2*(dk - (d-2))), alongside zeta_{C_k}(1) = (k^2 - 1)/12 and zeta_{P_{k+1}}(1) = k^2/6 + k/3. Proves that the heuristic page-8 expansion of arXiv:2611.37890v1 at Re(s) > 0 omits both the macroscopic chi-volume shift O(k^{2s-1}) (non-vanishing whenever chi != 0) and the discrete-Laplacian dispersion correction +(s/12)*zeta_Gamma(s-1)*k^{2s-2} (exact -1/12 on cycles).",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-12-01_metric-graph-vertex-spectral-zeta/lean/MetricGraphVertexZeta.lean",
+      "lean_decls": [
+        "MetricGraphVertexZeta.dipole_laurent_identity_all_d_k",
+        "MetricGraphVertexZeta.dipole_d2_reduces_to_cycle"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + AST-pure exact-Q matrix-inversion verifier SHA-256 350af1a06b634a54",
+      "verified_date": "2026-12-01"
     }
   ]
 }
