@@ -167,7 +167,7 @@
         "CERT-1-SHARP-MARGIN-AND-BIGR",
         "CERT-3-PARITY-GAMES-AND-SIGN-ORACLE-EXACT-Q"
       ],
-      "trust_base": "Zero-dependency Lean 4.36.0 (13/13 theorems, 0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact zero-float Q verifier",
+      "trust_base": "Zero-dependency Lean 4.36.0 (13/13 theorems, 0 sorry, 0 warnings, 0 Classical.choice \u2014 [propext, Quot.sound] only) + exact zero-float Q verifier",
       "confidence": "formal"
     },
     {
@@ -185,7 +185,7 @@
       "certificates": [
         "CERT-2-DUAL-EXTREMAL-IMPOSSIBILITY"
       ],
-      "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact Q Bellman witnesses",
+      "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 warnings, 0 Classical.choice \u2014 [propext, Quot.sound] only) + exact Q Bellman witnesses",
       "confidence": "formal"
     },
     {
@@ -203,7 +203,7 @@
       "certificates": [
         "CERT-3-COMPLETE-POSITIVE-SLOPE-ETF-CLASSIFICATION"
       ],
-      "trust_base": "Zero-dependency Lean 4.36.0 (14/14 theorems, 0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact zero-float verifier",
+      "trust_base": "Zero-dependency Lean 4.36.0 (14/14 theorems, 0 sorry, 0 warnings, 0 Classical.choice \u2014 [propext, Quot.sound] only) + exact zero-float verifier",
       "confidence": "formal"
     },
     {
@@ -448,7 +448,7 @@
       "id": "LEM-ERIKSSON-2026-ERH-CM-LIFT-INERTIA-BARRIER",
       "title": "Exact CM-Lift Characterization (Automatic Odd-Order Conjugation-Invariant ERH), Closure of C_CM, & Quantitative Signature-Inertia Obstruction min_c q(H_c) = r_1^- + r_2 - m_sigma",
       "domain": "Algebraic Number Theory / CM Fields / Quadratic Forms",
-      "statement": "(1) For any CM field K (k = K^+, complex conjugation c) and finite-order ray-class character psi of K with cyclic class field L/K, L is CM <=> (psi o c = psi and all archimedean c_v in Gal(L/k) agree) <=> psi = xi o N_{K/k} for a uniform-sign character xi of k <=> Gal(L/k) ~= Gal(L/K) x <c_L>. When psi o c = psi and ord(psi) is ODD, C_m x C_2 has a unique involution so L is ALWAYS CM and ERH holds for L_K(s, psi) (strictly generalizing AxiomMath's cm_normTwist). Sharpness is witnessed by even-order m=2 D_8 field Q(sqrt(5), i, sqrt((1+sqrt(5))/2)) and anti-invariant D_{2m} (m>=3); (2) C_CM is closed under subfields, composita, and Galois closures, giving Off-Line Artin Holomorphy & ERH for every Dedekind zeta quotient zeta_K/zeta_F in C_CM; (3) Quantifying AxiomMath/erh-preprint §5.4: for any number field K of signature (r_1, r_2) and involution sigma in Aut(K), the non-degenerate K-compatible sigma-Hermitian trace form H_c(x,y) = Tr_{K/Q}(c x sigma(y)) satisfies min_{c in (K^sigma)^*} q(H_c) = r_1^- + (r_2 - m_sigma), which vanishes iff K in C_CM and sigma = c_K.",
+      "statement": "(1) For any CM field K (k = K^+, complex conjugation c) and finite-order ray-class character psi of K with cyclic class field L/K, L is CM <=> (psi o c = psi and all archimedean c_v in Gal(L/k) agree) <=> psi = xi o N_{K/k} for a uniform-sign character xi of k <=> Gal(L/k) ~= Gal(L/K) x <c_L>. When psi o c = psi and ord(psi) is ODD, C_m x C_2 has a unique involution so L is ALWAYS CM and ERH holds for L_K(s, psi) (strictly generalizing AxiomMath's cm_normTwist). Sharpness is witnessed by even-order m=2 D_8 field Q(sqrt(5), i, sqrt((1+sqrt(5))/2)) and anti-invariant D_{2m} (m>=3); (2) C_CM is closed under subfields, composita, and Galois closures, giving Off-Line Artin Holomorphy & ERH for every Dedekind zeta quotient zeta_K/zeta_F in C_CM; (3) Quantifying AxiomMath/erh-preprint \u00a75.4: for any number field K of signature (r_1, r_2) and involution sigma in Aut(K), the non-degenerate K-compatible sigma-Hermitian trace form H_c(x,y) = Tr_{K/Q}(c x sigma(y)) satisfies min_{c in (K^sigma)^*} q(H_c) = r_1^- + (r_2 - m_sigma), which vanishes iff K in C_CM and sigma = c_K.",
       "source": "contributions/2026-11-30_erh-artin-cm-closure/NOTE.md",
       "lean_declarations": [
         "ERHArtinCMClosure.odd_order_unique_involution_lift",
@@ -2565,7 +2565,7 @@
       "id": "LEM-ERIKSSON-2026-MATROID-Z-AND-F-SHARP-RANK-THRESHOLDS",
       "domain": "matroid-theory-kazhdan-lusztig-chow-polynomials-log-concavity",
       "title": "Exact Sharp Rank Threshold r_min(F) = 6 for Right Augmented Chow Log-Concavity, Universal Rank<=4 Z-Log-Concavity, & First-Ever Rank-6 Counterexamples to Proudfoot-Xu-Young Conjecture 6.5 (arXiv:2611.37780v1)",
-      "statement": "(1) Universal low-rank strict log-concavity: EVERY rank<=5 loopless matroid has strictly log-concave right augmented Chow polynomial F_M(x) — proved completely elementarily with ZERO Hodge theory (rank 4 via de Bruijn-Erdos W_1 <= W_2: f_1^2 - f_2 >= W_2^2 + 2*W_2*W_3 + 4*W_3^2 + 4*W_2 + 2*W_3; rank 5 via ONLY trivial incidence bounds a24 <= W_2*(W_4-1), a34 <= W_3*(W_4-1), a23 >= 3*W_3: f_1^2 - f_2 >= W_2^2 + W_3^2 + 4*W_4^2 + 2*W_2*W_3 + W_2*W_4 + 3*W_3*W_4 + 4*W_2 + 3*W_3 + 2*W_4). Matching untruncated rank-6 failure on M_769^pk + U_{2,2} and M_787 + U_{2,2} locks r_min(F) = 6 EXACT. (2) Every rank<=4 loopless matroid has strictly log-concave Z_M(x) (z_1^2 - z_2 >= W_3 + W_2 >= 10, z_2^2 - z_1*z_3 >= 4*W_3 + 4), while at rank 6 (strictly beating Faustini-Nepal's rank-7 counterexample to Proudfoot-Xu-Young Conjecture 6.5!), simple 3-coloop truncations Tr_6(M_241^pk + U_{3,3}) and Tr_6(M_269 + U_{3,3}) — plus smaller-q sharp-n_min witnesses Tr_6(M_181^pk + U_{3,81}) and Tr_6(M_211 + U_{3,231}) — violate z_2^2 < z_1*z_3, narrowing r_min(Z) to {5, 6}.",
+      "statement": "(1) Universal low-rank strict log-concavity: EVERY rank<=5 loopless matroid has strictly log-concave right augmented Chow polynomial F_M(x) \u2014 proved completely elementarily with ZERO Hodge theory (rank 4 via de Bruijn-Erdos W_1 <= W_2: f_1^2 - f_2 >= W_2^2 + 2*W_2*W_3 + 4*W_3^2 + 4*W_2 + 2*W_3; rank 5 via ONLY trivial incidence bounds a24 <= W_2*(W_4-1), a34 <= W_3*(W_4-1), a23 >= 3*W_3: f_1^2 - f_2 >= W_2^2 + W_3^2 + 4*W_4^2 + 2*W_2*W_3 + W_2*W_4 + 3*W_3*W_4 + 4*W_2 + 3*W_3 + 2*W_4). Matching untruncated rank-6 failure on M_769^pk + U_{2,2} and M_787 + U_{2,2} locks r_min(F) = 6 EXACT. (2) Every rank<=4 loopless matroid has strictly log-concave Z_M(x) (z_1^2 - z_2 >= W_3 + W_2 >= 10, z_2^2 - z_1*z_3 >= 4*W_3 + 4), while at rank 6 (strictly beating Faustini-Nepal's rank-7 counterexample to Proudfoot-Xu-Young Conjecture 6.5!), simple 3-coloop truncations Tr_6(M_241^pk + U_{3,3}) and Tr_6(M_269 + U_{3,3}) \u2014 plus smaller-q sharp-n_min witnesses Tr_6(M_181^pk + U_{3,81}) and Tr_6(M_211 + U_{3,231}) \u2014 violate z_2^2 < z_1*z_3, narrowing r_min(Z) to {5, 6}.",
       "lean_file": "contributions/2026-12-01_matroid-z-and-right-chow-sharp-rank-thresholds-and-separations/lean/MatroidZFThresholds.lean",
       "lean_decls": [
         "MatroidZFThresholds.rank_le_3_gamma_positive_strict_log_concave",
@@ -3898,7 +3898,83 @@
       "python_verifier": "contributions/2026-12-01_eulerian-ls-universal-typeb-springer-hurwitz-and-2d-stack/src/verify_eulerian_ls_universal.py",
       "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice, 1 literally 0-axiom) + pure-stdlib exact-Z/Q (SHA256-16: 2ee16a2782fb788a)",
       "source_repo": "arXiv:2611.37621 (Table tab:main-bounds)"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-SIDON-RAMSEY-0FREE-SINGER-AND-GMINUS2-SYZYGY",
+      "title": "Universal 0-Free Singer Window Sharpening & g=-2 Ruzsa Triple-Collision Syzygy",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "additive-combinatorics-ramsey-theory",
+      "statement": "Proves (1) the exact 0-free Singer Sidon-Ramsey window bound (q-1)m(m-1) < 2(q^2+q+1) <=> m(m-1) <= 2q + 4 + floor(5/(q-1)) (strictly improving arXiv:2611.41715v1 Thm 1.2 on 12/27 prime powers q<=64) and (2) the universal g=-2 algebraic triple-collision syzygy f(x)=f(x+1)=f(x+3) in Ruzsa Sidon sets, saving 2(m-3) bad shifts and sharpening Ruzsa's bound to m^2 - 5m + 12 < 2(p-1).",
+      "verification": {
+        "python": "contributions/2026-12-01_sidon-ramsey-singer-ruzsa-orbit-collapse-g-minus-2-syzygy-and-z27/src/verify_sidon_ramsey_syzygies.py",
+        "python_sha256_16": "c96617372279a79c",
+        "lean": "contributions/2026-12-01_sidon-ramsey-singer-ruzsa-orbit-collapse-g-minus-2-syzygy-and-z27/lean/SidonRamseySyzygies.lean",
+        "lean_theorems": [
+          "zero_free_singer_window_sharpening",
+          "ruzsa_g_minus_2_triple_collision_syzygy"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-SIDON-RAMSEY-RUZSA-ORBIT-COLLAPSE-AND-Z27-OBSTRUCTION",
+      "title": "Exact Order-p(p-1) Ruzsa Orbit Collapse (17 New Optimal Windows 71<=p<=151) & Infinite Z_27 Mod-3 Obstruction Family",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "additive-combinatorics-ramsey-theory",
+      "statement": "Proves that affine scaling and translation collapse the Ruzsa Sidon-Ramsey search space by exact factor p(p-1) into (p-1)*phi(p-1) canonical orbits f_{g,s}(x) = x - g^{x+s} mod p (reproducing all 18 Table-6 entries for p=3..67 and computing 17 new exact optimal windows for 71<=p<=151), and proves the infinite Z_27 mod-3 cover obstruction family (27t+17, 8t+5) alongside the sharp Z_21 failure witness {0,1,3,7,8,10}.",
+      "verification": {
+        "python": "contributions/2026-12-01_sidon-ramsey-singer-ruzsa-orbit-collapse-g-minus-2-syzygy-and-z27/src/verify_sidon_ramsey_syzygies.py",
+        "python_sha256_16": "c96617372279a79c",
+        "lean": "contributions/2026-12-01_sidon-ramsey-singer-ruzsa-orbit-collapse-g-minus-2-syzygy-and-z27/lean/SidonRamseySyzygies.lean",
+        "lean_theorems": [
+          "ruzsa_affine_orbit_invariance",
+          "z27_infinite_mod3_obstruction_and_z21_boundary"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-FPFIF-FIVE-LEVEL-LOW-SPECTRUM-AND-DUAL-GAPS",
+      "title": "All-n>=9 Exact Five-Level FPFIF Low-Spectrum Classification & Dual Macroscopic Spectral Gaps",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "combinatorial-probability-symmetric-group",
+      "statement": "Proves unconditionally for every n>=9 that every acme cycle-count profile in S_{2n} with fixed-point-free involution factorization count X_n <= 3n-12 belongs to exactly five cycle types (n-1, n, 2n-6, 2n-4, 3n-12), establishing two linear-width forbidden spectral gaps P(n < X_n < 2n-6)=0 (all n>=7) and P(2n-4 < X_n < 3n-12)=0 (all n>=9).",
+      "verification": {
+        "python": "contributions/2026-12-01_fpfif-spectral-gaps-peeled-density-and-reentrant-quartiles/src/verify_fpfif_spectral_gaps_density_quartiles.py",
+        "python_sha256_16": "1f2d00ea8d86d8bb",
+        "lean": "contributions/2026-12-01_fpfif-spectral-gaps-peeled-density-and-reentrant-quartiles/lean/FPFIFSpectralGapsQuartiles.lean",
+        "lean_theorems": [
+          "all_n_five_level_low_spectrum_and_gaps"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-FPFIF-PEELED-MAJORANT-DENSITY-AND-REENTRANT-QUARTILES",
+      "title": "Peeled-Majorant Global Density Bounds a_n < 5/(4n^2), a_n < 9/(8n^2) & Complete All-n Mode / Q1 / Q3 / IQR With Re-Entrant Island",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "combinatorial-probability-symmetric-group",
+      "statement": "Peels cosh(sqrt(z)) from F(z) to sharpen arXiv:2611.41850v1 Lemma global-density to a_n < 5/(4n^2) (all n>=1) and a_n < 9/(8n^2) (all n>=64, sharp at n=63), and pairs this with giant-cycle lower bounds (K=18 for Q1, K=34 term-cancellation for Q3) to classify Mode (n iff n!=3), Q1 (n for n>=11), Q3=2n-4 & IQR=n-4 (all n>=30) while discovering the non-monotone 11-degree re-entrant island 19<=n<=29 where Q3 jumps to 3n-12.",
+      "verification": {
+        "python": "contributions/2026-12-01_fpfif-spectral-gaps-peeled-density-and-reentrant-quartiles/src/verify_fpfif_spectral_gaps_density_quartiles.py",
+        "python_sha256_16": "1f2d00ea8d86d8bb",
+        "lean": "contributions/2026-12-01_fpfif-spectral-gaps-peeled-density-and-reentrant-quartiles/lean/FPFIFSpectralGapsQuartiles.lean",
+        "lean_theorems": [
+          "peeled_majorant_mode_and_q3_upper_reductions",
+          "giant_cycle_q1_and_q3_term_cancellation",
+          "exact_boundary_anomalies_and_reentrant_island_cert"
+        ],
+        "classical_choice": false
+      }
     }
   ],
-  "updated_at": "2026-12-01"
+  "updated_at": "2026-12-01T12:15:00Z"
 }
