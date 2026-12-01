@@ -4100,6 +4100,51 @@
         ],
         "classical_choice": false
       }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-ALLADI-ALAMOUDI-LEMMA22-AUDIT-REPAIR-AND-SHARP5",
+      "title": "Audit & 3-Line Elementary Repair of arXiv:2611.41891 Lemma 2.2(ii,iv) & Exact Sharp Constant c_* = 5",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "analytic-number-theory-sieve-dickman",
+      "statement": "Using alpha*m_omega(alpha)=int_0^{alpha-2} rho(u)/(alpha-1-u) du - rho(alpha-1), refutes Alamoudi-Alladi Lemma 2.2(iv)'s claimed lower bound >2 (true value at alpha=3 is (3*log 2-2)/3 in (264/10000,265/10000)) and gives the first rigorous proof for all alpha>1+e^(2/3) via certified rational bounds e_hi^2<8, e_lo^3>16 (strict monotonicity on [3,4]), and Gamma(alpha-1)>=2 (alpha>=4); sharpens Lemma 2.2(i) by 2x to exact infimum c_*=5 and proves m_omega'(alpha)<0 for all alpha>=4.",
+      "verification": {
+        "python": "contributions/2026-12-01_alladi-alamoudi-dickman-kernel-audit-sharp5-moments-and-all-lambda/src/verify_alladi_alamoudi_dickman.py",
+        "python_sha256_16": "07cbc38196179225",
+        "lean": "contributions/2026-12-01_alladi-alamoudi-dickman-kernel-audit-sharp5-moments-and-all-lambda/lean/AlladiAlamoudiDickman.lean",
+        "lean_theorems": [
+          "e_and_log2_rational_certificates",
+          "fact_ge_two_of_ge_two",
+          "sharp_constant_5_on_two_to_three",
+          "sharp_constant_5_on_three_to_four"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-DICKMAN-MOMENTS-ALL-LAMBDA-AND-ALL-R-BUCHSTAB-PASCAL",
+      "title": "All-Order Rational Dickman Moment Collapse, All-lambda Breakpoint lambda_*, & All-r Buchstab-Pascal Laplace Ladder",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "analytic-number-theory-sieve-dickman",
+      "statement": "Proves universally sum_{k=0}^m C(m,k)*M_k = (m+1)*M_m for the rational Dickman moments k*M_k = sum_{j=1}^k C(k,j)*M_{k-j} (yielding m_omega(alpha) ~ e^gamma * sum (m+1)*M_m*alpha^{-(m+2)}), classifies A^{(lambda)}(x) across all real lambda with certified breakpoint 25889/100000 < lambda_* = (3*log 2-2)/(1-log 2) < 25890/100000 (breaking at lambda=1), and establishes the all-r C(omega(n),r)*mu(n) discrete Buchstab-Pascal identity, universal Mobius-binomial orthogonality, and exact Laplace ladder ((-1)^r/r!)*e^{-E_1(s)}*E_1(s)^r.",
+      "verification": {
+        "python": "contributions/2026-12-01_alladi-alamoudi-dickman-kernel-audit-sharp5-moments-and-all-lambda/src/verify_alladi_alamoudi_dickman.py",
+        "python_sha256_16": "07cbc38196179225",
+        "lean": "contributions/2026-12-01_alladi-alamoudi-dickman-kernel-audit-sharp5-moments-and-all-lambda/lean/AlladiAlamoudiDickman.lean",
+        "lean_theorems": [
+          "dickman_moment_collapse_universal",
+          "dickman_moments_exact_cert",
+          "pascal_all_r_buchstab_step",
+          "alternating_choose_sum_eq_zero",
+          "choose_mul_choose_eq",
+          "binomial_mobius_orthogonality",
+          "discrete_buchstab_pascal_cert"
+        ],
+        "classical_choice": false
+      }
     }
   ],
   "updated_at": "2026-12-01T12:42:00Z"
