@@ -2159,6 +2159,39 @@
       ],
       "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice, zero-axiom record_c6_exact_certificate) + AST-pure exact-Z/Q verifier SHA-256 81bd6d353cfc900a",
       "verified_date": "2026-12-01"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-LTCC-LINEAR-ORDER-BLOWUPS-AND-GADGET-UNIQUENESS",
+      "domain": "graph-colouring-combinatorics",
+      "title": "Quadratic-to-Linear Order Compression for Simple t-Regular (8t-4) & Bipartite (12t-6) LTCC Counterexamples, Explicit Brooks-Free Total (t+1)-Colourings, & Unique <=5-Vertex K_{2,3} Gadget (arXiv:2611.37707v1)",
+      "statement": "(1) Blowing up the 4-vertex t-regular multigraph M_t^(4) = K_4 + (t-3)M_2 and 6-vertex bipartite t-regular multigraph B_t^(6) = K_{3,3} + (t-3)M_3 yields SIMPLE, 3-connected, t-regular LTCC counterexamples (chi'' = t+1, chi''_l = t+2) of linear orders 8t - 4 (general, < (2t-1)(t+1) for all t >= 4) and 12t - 6 (bipartite, < 2t(2t-1) for all t >= 4) for EVERY t >= 3, with explicit Brooks-free total (t+1)-colourings verified for all t >= 3 in Lean 4. (2) Exhaustive backtracking over all 41 connected simple cubic-compatible 3-terminal graphs on <= 5 vertices proves K_{2,3} is the UNIQUE private-colour gadget on <= 5 vertices (K_3 admits an explicit proper total 4-colouring leaving missing colours (2,2,3), verified with zero axioms in Lean 4), plus necessary partial-replacement connected-component collision condition.",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-12-01_ltcc-linear-blowups-gadget-uniqueness-and-barriers/lean/LTCCSharpenings.lean",
+      "lean_decls": [
+        "LTCCSharpenings.linear_order_strictly_smaller",
+        "LTCCSharpenings.M4_connectors_proper_all_t",
+        "LTCCSharpenings.B6_connectors_proper_all_t",
+        "LTCCSharpenings.k3_fails_as_private_gadget"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice, zero-axiom k3_fails_as_private_gadget) + AST-pure exact-Z verifier SHA-256 d31b2d833c6a157c",
+      "verified_date": "2026-12-01"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-LTCC-SELF-CONTAINED-ORIENTATION-AND-GAP1-BARRIER",
+      "domain": "graph-colouring-combinatorics",
+      "title": "Self-Contained All-t Clique-Transitive rho-Orientation of L(K_{t-1,t}), Zero-Axiom K_4 List Contradiction, & Unconditional Bipartite / Type-1-LECC Gap-<=1 Barriers (arXiv:2611.37707v1)",
+      "statement": "(1) Explicit closed-form row/column out-degree assignment (rowDeg, colDeg) on L(K_{t-1,t}) satisfies exact target degrees rho(e_{i,j}) - 1, row injectivity, column injectivity, and level-induction uniqueness for EVERY t >= 3 (formalized in Lean 4 without Classical.choice, eliminating the external citation to Janssen 1993 Lemma 2.4). (2) Zero-axiom Lean 4 formalization of Proposition 2's K_4 list-uncolourability contradiction for every t >= 3. (3) Unconditional 2-line Galvin proof that every bipartite multigraph satisfies chi''_l(G) <= Delta(G) + 2, hence chi''_l(G) - chi''(G) <= 1 (no bipartite graph can achieve gap >= 2), and every Type-1 graph with gap >= 2 must either be Class 2 or simultaneously disprove the List Edge-Colouring Conjecture (LECC).",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-12-01_ltcc-linear-blowups-gadget-uniqueness-and-barriers/lean/LTCCSharpenings.lean",
+      "lean_decls": [
+        "LTCCSharpenings.rho_orientation_exact_all_t",
+        "LTCCSharpenings.rho_orientation_row_inj",
+        "LTCCSharpenings.rho_orientation_col_inj",
+        "LTCCSharpenings.k4_list_uncolourability_all_t",
+        "LTCCSharpenings.partial_replacement_and_gap1_barrier"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice, zero-axiom k4_list_uncolourability_all_t) + AST-pure exact-Z verifier SHA-256 d31b2d833c6a157c",
+      "verified_date": "2026-12-01"
     }
   ]
 }
