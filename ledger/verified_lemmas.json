@@ -2252,6 +2252,38 @@
       ],
       "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice, 2 zero-axiom theorems) + AST-pure exact-Z/Q verifier SHA-256 f908e4117f7e2051",
       "verified_date": "2026-12-01"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-PSEUDOLINEAR-PARAMETRIC-CAPACITY-AND-K7-UNIQUENESS",
+      "domain": "combinatorial-geometry-graph-theory-pseudolines",
+      "title": "Exact Parametric Double-Gadget Capacity Law k <= mu(U) + min(mu(U), 2D) + 6 + 1_{D>=1}, Uniqueness of k_surv = 7 at D_surv = 1, & Minimal 12-Vertex Bipartite Tree Witness (arXiv:2611.37919v1)",
+      "statement": "(1) Strictly sharpens Bakaev's Capacity Bound (arXiv:2611.37919v1 Lemma 5, k <= 2*mu(U)+7): since pure bases are pairwise vertex-disjoint by Lemma 4, every degree-2 vertex in the selected U-bases belongs to a double gadget (|V_2| <= 2D), so deleting one endpoint per non-tree edge removes at most mu(U) + min(mu(U), 2D) gadgets, while surviving forest inclusion-exclusion k_surv = k_P + k_Q - D_surv satisfies k_surv <= 6 for BOTH D_surv = 0 AND D_surv >= 2, and k_surv = 7 iff (D_surv = 1 and k_P = k_Q = 4). (2) Sharpness of k_surv = 7 is certified by an explicit minimal 12-vertex bipartite tree witness (rfl-verified in Lean 4, zero Classical.choice); sharpness of k_surv = 6 at D_surv = 0 by a 12-vertex two-tree forest. (3) Pure intuitionistic (0-axiom) constructive proof of the pairwise-incident Star-or-Triangle dichotomy.",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-12-01_pseudolinear-polygon-intersections-extremal-classification/lean/PseudolinearIntersections.lean",
+      "lean_decls": [
+        "PseudolinearIntersections.parametric_double_gadget_capacity",
+        "PseudolinearIntersections.pairwise_incident_star_or_triangle",
+        "PseudolinearIntersections.forest_k7_tree_witness_zero_axiom"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice, 1 zero-axiom + 1 rfl-only) + AST-pure exact-Z verifier SHA-256 c7bb12305c5cc0d5",
+      "verified_date": "2026-12-01"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-PSEUDOLINEAR-EXTREMAL-CLASSIFICATION-AND-EXACT-Z",
+      "domain": "combinatorial-geometry-extremal-polygons",
+      "title": "Complete Extremal Transition-Graph Classification at X = (m-1)(n-1)+2 (c - mu = 3), Section 3 Formalization, & Explicit Exact-Z Strict-General-Position Realizations Across All Parity Classes (arXiv:2611.37919v1)",
+      "statement": "(1) Machine-checked Section 3 counting core: X = mn - m - n + c - mu, parity of c - mu, and all 4 transition-graph cases yield c <= mu + 3 and X <= (m-1)(n-1)+2 with equality iff c = mu + 3. (2) Complete extremal classification at c = mu + 3: star+triangle (s=1) forces c <= 6 (gap >= 2 for c >= 7); two stars (s=2) forces c <= 7 (gap >= 2 for c >= 8); pure-gadget common star (D=0) forces c <= 5 (hence EVERY D=0 extremal pair has c <= 7); large extremal stars (c >= 8) satisfy leaf-cycle rigidity sum_{V!=U} mu(V) <= 1 AND double-gadget lower bound D >= ceil((c-6)/2). (3) Explicit closed-form exact-Z strict-general-position realizations across all 3 parity classes (25/25 odd-odd (m,n) in {3..11}^2 with G = K_{m-2,1} + K_{1,n-2} + K_2, H = K_3, and 3 double gadgets; 9/9 even-even X = mn; 9/9 even-odd X = m(n-1); multi-triangle k=3 (18) & k=4 (36)), with 5 headline instances rfl-certified in Lean 4.",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-12-01_pseudolinear-polygon-intersections-extremal-classification/lean/PseudolinearIntersections.lean",
+      "lean_decls": [
+        "PseudolinearIntersections.crossing_euler_parity_bound",
+        "PseudolinearIntersections.bakaev_upper_bound_all_cases",
+        "PseudolinearIntersections.extremal_transition_classification",
+        "PseudolinearIntersections.multi_polygon_uniform_sum_bound",
+        "PseudolinearIntersections.exact_polygon_extremal_zero_axiom_certs"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice, 1 rfl-only cert) + AST-pure exact-Z verifier SHA-256 c7bb12305c5cc0d5",
+      "verified_date": "2026-12-01"
     }
   ]
 }
