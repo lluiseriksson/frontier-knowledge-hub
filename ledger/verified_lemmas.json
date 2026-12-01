@@ -7465,6 +7465,28 @@
       "python_verifier": "contributions/2026-12-01_modular_curves_gonality7_burnside_ogg_cs_sharp/src/verify_modular_curves_gon7_sharp.py",
       "sha256": "8b3896241bd728315f4db7328cfa8811ed36e615cf291cff24e797ae905bb191",
       "zero_classical_choice": true
+    },
+    {
+      "id": "LEM-2026-12-01-160A",
+      "contrib": 160,
+      "paper": "arXiv:2611.41816",
+      "theorem": "SPECCNestedSharp.join_feasibility_closure & nested_t2_golden_ratio_upper & nested_t2_golden_ratio_lower_dichotomy & nested_t3_exact_2_approx",
+      "statement": "Resolves line-490 open question on nested approximability: unconditional golden-ratio LB phi=(1+sqrt(5))/2 on a 2-vertex 3-edge 2-color gadget (even with unlimited compute), Join-Feasibility Closure ((E1 U E2, V1 cap V2) feasible) yielding tight matching t=2 nested phi-approx, exact t=3 deterministic 2-approx, and randomized-shift e<3 for all t.",
+      "lean_file": "contributions/2026-12-01_specc_nested_golden_ratio_and_2_1_lp_sharp/lean/SPECCNestedSharp.lean",
+      "python_verifier": "contributions/2026-12-01_specc_nested_golden_ratio_and_2_1_lp_sharp/src/verify_specc_nested_sharp.py",
+      "sha256": "61f52447112bb16696f3b569aa9c0e7cb7c2c764012cb396e1eefb4197afb5ba",
+      "zero_classical_choice": true
+    },
+    {
+      "id": "LEM-2026-12-01-160B",
+      "contrib": 160,
+      "paper": "arXiv:2611.41816",
+      "theorem": "SPECCNestedSharp.upgraded_alg1_2_1_feasibility & discrete_color_transition & cover_nested_blue_monotone_repaired",
+      "statement": "Retaining +y_v in Obs 2(a) upgrades Alg 1 to (2,1)-bicriteria (2*LP_E + 1*LP_V = (2-theta)*OPT_LP), hybrid 2-max(2/k,theta) strictly beating Alg 2 whenever theta>2/k (7/6 vs 8/5 at k=5, theta=5/6); repairs Obs 1 via Discrete Color-Transition Lemma, Thm 3 line 310, Thm 2 x_v/y_v, and Thm 6 line 584.",
+      "lean_file": "contributions/2026-12-01_specc_nested_golden_ratio_and_2_1_lp_sharp/lean/SPECCNestedSharp.lean",
+      "python_verifier": "contributions/2026-12-01_specc_nested_golden_ratio_and_2_1_lp_sharp/src/verify_specc_nested_sharp.py",
+      "sha256": "61f52447112bb16696f3b569aa9c0e7cb7c2c764012cb396e1eefb4197afb5ba",
+      "zero_classical_choice": true
     }
   ],
   "updated_at": "2026-12-01T18:35:00Z"

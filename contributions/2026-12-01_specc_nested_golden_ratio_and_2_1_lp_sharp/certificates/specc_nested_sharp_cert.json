@@ -1,0 +1,66 @@
+{
+  "overall": "ALL PASS",
+  "sha256": "61f52447112bb16696f3b569aa9c0e7cb7c2c764012cb396e1eefb4197afb5ba",
+  "target_paper": "arXiv:2611.41816",
+  "theorem_1_nested_threshold": {
+    "all_t_randomized_prefix_join_ub": "e = 2.71828... < 3",
+    "status": "PASS",
+    "t2_exact_threshold": "phi = (1 + sqrt(5))/2",
+    "t2_fibonacci_lb_witnesses": [
+      {
+        "A": 2,
+        "B": 1,
+        "exact_lb": "3/2",
+        "exceeds_16180": false
+      },
+      {
+        "A": 13,
+        "B": 8,
+        "exact_lb": "21/13",
+        "exceeds_16180": false
+      },
+      {
+        "A": 89,
+        "B": 55,
+        "exact_lb": "144/89",
+        "exceeds_16180": false
+      },
+      {
+        "A": 2584,
+        "B": 1597,
+        "exact_lb": "25840000000/15970000001",
+        "exceeds_16180": true
+      }
+    ],
+    "t3_exact_deterministic_ub": "2",
+    "t3_grid_points_verified": 8520,
+    "t3_tight_instance": "(1, 2, 3)"
+  },
+  "theorem_2_bicriteria_2_1_and_hybrid": {
+    "alg1_sharp_beats_alg2": true,
+    "alg1_sharp_exact_ratio": "7/6",
+    "alg2_worst_case_bound": "8/5",
+    "k": 5,
+    "lp_E": "8/5",
+    "lp_V": "8",
+    "status": "PASS",
+    "theta": "5/6"
+  },
+  "theorem_3_alg4_live_and_repairs": {
+    "live_max_ratio": "5/3",
+    "live_thresholds_verified": 6,
+    "repairs_documented": [
+      "Obs 1 line 233: length-6+ simple path counterexample + Discrete Color-Transition Lemma",
+      "Thm 3 line 310: removed spurious +1/2 term breaking contradiction",
+      "Thm 2 lines 264/276: fixed x_v/y_v variable mismatch",
+      "Thm 6 line 584: restored w_b factor s_b < gamma_i*w_b <= gamma_j*w_b"
+    ],
+    "status": "PASS",
+    "tight_ratio_3_witness": {
+      "cost": 3,
+      "dual": "1",
+      "opt": 1
+    }
+  },
+  "title": "Edge-Colored Clustering with Soft-Penalized Node Deletions"
+}
