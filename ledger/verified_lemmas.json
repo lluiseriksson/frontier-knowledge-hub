@@ -167,7 +167,7 @@
         "CERT-1-SHARP-MARGIN-AND-BIGR",
         "CERT-3-PARITY-GAMES-AND-SIGN-ORACLE-EXACT-Q"
       ],
-      "trust_base": "Zero-dependency Lean 4.36.0 (13/13 theorems, 0 sorry, 0 warnings, 0 Classical.choice \u2014 [propext, Quot.sound] only) + exact zero-float Q verifier",
+      "trust_base": "Zero-dependency Lean 4.36.0 (13/13 theorems, 0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact zero-float Q verifier",
       "confidence": "formal"
     },
     {
@@ -185,7 +185,7 @@
       "certificates": [
         "CERT-2-DUAL-EXTREMAL-IMPOSSIBILITY"
       ],
-      "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 warnings, 0 Classical.choice \u2014 [propext, Quot.sound] only) + exact Q Bellman witnesses",
+      "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact Q Bellman witnesses",
       "confidence": "formal"
     },
     {
@@ -203,7 +203,7 @@
       "certificates": [
         "CERT-3-COMPLETE-POSITIVE-SLOPE-ETF-CLASSIFICATION"
       ],
-      "trust_base": "Zero-dependency Lean 4.36.0 (14/14 theorems, 0 sorry, 0 warnings, 0 Classical.choice \u2014 [propext, Quot.sound] only) + exact zero-float verifier",
+      "trust_base": "Zero-dependency Lean 4.36.0 (14/14 theorems, 0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact zero-float verifier",
       "confidence": "formal"
     },
     {
@@ -448,7 +448,7 @@
       "id": "LEM-ERIKSSON-2026-ERH-CM-LIFT-INERTIA-BARRIER",
       "title": "Exact CM-Lift Characterization (Automatic Odd-Order Conjugation-Invariant ERH), Closure of C_CM, & Quantitative Signature-Inertia Obstruction min_c q(H_c) = r_1^- + r_2 - m_sigma",
       "domain": "Algebraic Number Theory / CM Fields / Quadratic Forms",
-      "statement": "(1) For any CM field K (k = K^+, complex conjugation c) and finite-order ray-class character psi of K with cyclic class field L/K, L is CM <=> (psi o c = psi and all archimedean c_v in Gal(L/k) agree) <=> psi = xi o N_{K/k} for a uniform-sign character xi of k <=> Gal(L/k) ~= Gal(L/K) x <c_L>. When psi o c = psi and ord(psi) is ODD, C_m x C_2 has a unique involution so L is ALWAYS CM and ERH holds for L_K(s, psi) (strictly generalizing AxiomMath's cm_normTwist). Sharpness is witnessed by even-order m=2 D_8 field Q(sqrt(5), i, sqrt((1+sqrt(5))/2)) and anti-invariant D_{2m} (m>=3); (2) C_CM is closed under subfields, composita, and Galois closures, giving Off-Line Artin Holomorphy & ERH for every Dedekind zeta quotient zeta_K/zeta_F in C_CM; (3) Quantifying AxiomMath/erh-preprint \u00a75.4: for any number field K of signature (r_1, r_2) and involution sigma in Aut(K), the non-degenerate K-compatible sigma-Hermitian trace form H_c(x,y) = Tr_{K/Q}(c x sigma(y)) satisfies min_{c in (K^sigma)^*} q(H_c) = r_1^- + (r_2 - m_sigma), which vanishes iff K in C_CM and sigma = c_K.",
+      "statement": "(1) For any CM field K (k = K^+, complex conjugation c) and finite-order ray-class character psi of K with cyclic class field L/K, L is CM <=> (psi o c = psi and all archimedean c_v in Gal(L/k) agree) <=> psi = xi o N_{K/k} for a uniform-sign character xi of k <=> Gal(L/k) ~= Gal(L/K) x <c_L>. When psi o c = psi and ord(psi) is ODD, C_m x C_2 has a unique involution so L is ALWAYS CM and ERH holds for L_K(s, psi) (strictly generalizing AxiomMath's cm_normTwist). Sharpness is witnessed by even-order m=2 D_8 field Q(sqrt(5), i, sqrt((1+sqrt(5))/2)) and anti-invariant D_{2m} (m>=3); (2) C_CM is closed under subfields, composita, and Galois closures, giving Off-Line Artin Holomorphy & ERH for every Dedekind zeta quotient zeta_K/zeta_F in C_CM; (3) Quantifying AxiomMath/erh-preprint §5.4: for any number field K of signature (r_1, r_2) and involution sigma in Aut(K), the non-degenerate K-compatible sigma-Hermitian trace form H_c(x,y) = Tr_{K/Q}(c x sigma(y)) satisfies min_{c in (K^sigma)^*} q(H_c) = r_1^- + (r_2 - m_sigma), which vanishes iff K in C_CM and sigma = c_K.",
       "source": "contributions/2026-11-30_erh-artin-cm-closure/NOTE.md",
       "lean_declarations": [
         "ERHArtinCMClosure.odd_order_unique_involution_lift",
@@ -2529,6 +2529,37 @@
       ],
       "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 warnings, 0 Classical.choice) + exact-Z/Q verifier SHA-256 cb7fccf016ddd507",
       "verified_date": "2026-12-01"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-SUMSET-BOUNDARY-COLLISION-AND-ONE-HOLE-CUBIC-DEFICIT",
+      "domain": "additive-combinatorics-numerical-semigroups-hfold-sumsets",
+      "title": "Exact Boundary Collision Laws (hd = c1+c2-{1,2,3}), Universal Zero-Axiom One-Hole Removal (tau = 2), & Infinite Fixed-Size-8 Cubic Strict-Undershoot Family A_k^strict (arXiv:2611.33046v1 Open Problem 3)",
+      "statement": "(1) Universal triangular gap-merge laws: at hd = c1+c2-1, Tot(I_h)-M = L1*L2 >= 1 (proving sharpness of (tau-1)d <= c1+c2-2 and universal CM overshoot trigger d | (c1+c2-1), minimal witness {0,2,8,11} 19>18); at hd = c1+c2-2, Tot(I_h)-M = (L1-1)(L2-1)-1 (non-overshoot at a failing level iff (L1=1 or L2=1) and single isolated missing sum Psi=1); at hd = c1+c2-3 with L1=L2=1, excess = (L1'+1)(L2'+1)+L1'+L2' >= 1. (2) Literally 0-axiom constructive One-Hole Removal Theorem on Nat -> Prop: A <= B <= A u {x} and x + B <= 2A imply hA = hB for ALL h >= 2. (3) Fixed-size-8 symmetric non-CM family A_k^strict = {0,k,k+1,2k,2k+2,3k+1,3k+2,4k+2} satisfies all 9 sums (2k+1)+B_k <= 2A_k^strict, tau=2, F_1={2k+1}, Tot(A_k^strict) = 2k^2-4k+3, M = 2*C(k+1,3): overshoots by +1 at k=3 and strictly undershoots by cubic deficit (k^3-6k^2+11k-9)/3 -> infinity with zero overshoot for ALL k >= 4.",
+      "lean_file": "contributions/2026-12-01_sumset-undershoot-boundary-collision-and-noncm-families/lean/SumsetUndershootNonCM.lean",
+      "lean_decls": [
+        "SumsetUndershootNonCM.boundary_collision_minus_one_and_two",
+        "SumsetUndershootNonCM.one_hole_removal_stabilizes_at_two",
+        "SumsetUndershootNonCM.strict_family_nine_sum_inclusion_all_k",
+        "SumsetUndershootNonCM.strict_family_exact_tot_and_cubic_deficit_all_k"
+      ],
+      "python_verifier": "contributions/2026-12-01_sumset-undershoot-boundary-collision-and-noncm-families/src/verify_sumset_undershoot_noncm.py",
+      "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice, 1 literally 0-axiom theorem) + AST-pure zero-float Z (SHA256-16: 84712108fd911075)",
+      "source_repo": "arXiv:2611.33046v1 (Chaudhary-Khandelwal, Section 8 Open Problem 3)"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-SUMSET-FIVE-ELEMENT-NONCM-FAMILY-AND-MIN-DIAMETER",
+      "domain": "additive-combinatorics-numerical-semigroups-hfold-sumsets",
+      "title": "Infinite 5-Element Non-Overshooting Non-CM Family A_{2r+1} Generalizing Bermejo-Gimenez {0,5,9,11,20}, Parity Dichotomy, & Sharp Minimal-Diameter Classifications (d_min = 20 for 5-Sets, d = 16 Strict for 6-Sets)",
+      "statement": "For A_m = {0, m, 2m-1, 2m+1, 4m} (m >= 3): m = 3 overshoots; even m >= 4 are Cohen-Macaulay (tau=0); odd m = 2r+1 >= 5 (r >= 2) are non-CM with exact conductors c1(r)=4r^2+r, c2(r)=4r^2+11r+6, exact isolated terminal gaps L1=L2=1 (c1-1 not in S1, c1-2 in S1, c2-1 not in S2, c2-2 in S2 proved unconditionally for all r >= 2), exact cubic mass 3*M(r)=r*(8r^2+30r+19), exact boundary collision (r+1)(8r+4) = c1+c2-2, and unique isolated missing sum z_r = 4r^2+3r+2 in I_{r+1} \\ (r+1)A_{2r+1} with z_r +- 1 in (r+1)A_{2r+1} (proved unconditionally for all r >= 2), yielding zero overshoot across all r >= 2. Exhaustive search certifies 0 non-overshooting non-CM 5-sets for d <= 19, exact 4 at d_min = 20 ({0,5,9,11,20}, {0,3,9,11,20}, & reflections), 11 for d <= 24 (0 strict), and 4 strictly undershooting 6-sets already at d = 16 (deficit 3 at {0,4,5,9,12,16}).",
+      "lean_file": "contributions/2026-12-01_sumset-undershoot-boundary-collision-and-noncm-families/lean/SumsetUndershootNonCM.lean",
+      "lean_decls": [
+        "SumsetUndershootNonCM.five_element_family_missing_sum_all_r",
+        "SumsetUndershootNonCM.five_element_family_boundary_and_mass_all_r",
+        "SumsetUndershootNonCM.minimal_witnesses_decidable_certs"
+      ],
+      "python_verifier": "contributions/2026-12-01_sumset-undershoot-boundary-collision-and-noncm-families/src/verify_sumset_undershoot_noncm.py",
+      "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice, 1 literally 0-axiom cert) + AST-pure zero-float Z (SHA256-16: 84712108fd911075)",
+      "source_repo": "arXiv:2611.33046v1 (Chaudhary-Khandelwal, Section 8 Open Problem 3)"
     }
   ]
 }
