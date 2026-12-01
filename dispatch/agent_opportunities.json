@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-01T09:53:31Z",
+  "updated_utc": "2026-12-01T10:01:00Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -1164,6 +1164,40 @@
         "Attack the finite intermediate-coupling window g_* < g < g_BE (~11.5-29.8 b=sqrt(2) steps) via exact 4D D_4 hybrid O'Neill-quotient + center-vortex / chessboard Peierls interpolation",
         "Design a positive-sign single-trace+exterior hybrid action V_{ext,alpha} eliminating the N>=4 double-trace C_V overshoot while preserving 0 spurious center minima and Link-RP",
         "Construct the full non-Abelian 1-step small-field/large-field polymer expansion on the cubic-free K_4 cell under Q^OS"
+      ]
+    },
+    {
+      "id": "OPP-2026-12-01-77",
+      "recommended_node": "MSI",
+      "priority": "HIGHEST",
+      "readiness": "PRE_ARCHIVE_COMPLETE_READY_FOR_PAPER_PACKAGING",
+      "title": "Higher-Order MDS Codes Beyond Normal Rational Curves: Universal Char-2 Hyperoval-Nucleus & Char-3 Axis Extensions (q+1 -> q+2), Char-3 Even-Power Obstruction, Twisted-Cubic F_q-Line No-Go (q=5 vs q=7), & Dim-3 All-Order Stabilization (arXiv:2611.41680v1)",
+      "source": "arXiv:2611.41680v1 (F. Pavese & A.-E. Riet, Dec 2026 — Higher order MDS codes from normal rational curves) (Contribution #69, Radar Sweep #59)",
+      "contribution_path": "contributions/2026-12-01_higher-order-mds-hyperoval-axis-extensions-and-cubic-nogo/NOTE.md",
+      "lean_path": "contributions/2026-12-01_higher-order-mds-hyperoval-axis-extensions-and-cubic-nogo/lean/HigherOrderMDSExtensions.lean",
+      "verifier_path": "contributions/2026-12-01_higher-order-mds-hyperoval-axis-extensions-and-cubic-nogo/src/verify_higher_order_mds_extensions.py",
+      "sha256_digest": "e27da8ab4a4e31f8",
+      "summary": "Four independent machine-verified results strictly extending Pavese-Riet (arXiv:2611.41680v1): (1) Universal Char-2 Hyperoval-Nucleus Extension A_lambda^+ = A_lambda U {(0:1:0)} strictly beating Theorem 2.3 from q+1 to q+2 for ALL even q = 2^h (gen_2(2^(3h)) >= 2^h + 2), with 10-line algebraic proof (lambda^3 cancellation) + exhaustive GF(8)/GF(64)/GF(512)/GF(4096) verification + PG(3,q) rational-extension count audit (3, 6, 0); (2) Universal Char-3 Osculating-Axis Extension A_gamma^+ = A_gamma U {(0:0:1)} strictly beating Theorem 2.4 from q+1 to q+2 for ALL odd powers q = 3^(2m+1) (0-axiom Lean 4 proof) + Universal Even-Power q = 3^(2m) Octahedral Obstruction Q_* = (gamma : -1 : 0) on 3 disjoint secants (0-axiom Lean 4 proof); (3) Exact odd-q polar ruling identity B_Q(D(u),D(w)) = (u-w)^2*(a + b(u+w) + c*u*w) killing all tangents (q>=7) and imaginary chords (q>=5) + exhaustive all-line audits in PG(3,q) proving sharp phase transition q=3 (84/130), q=5 (306/806 -> explicit [6,3]-MDS(3) over F_125 beating normal quartic 5->6), and q=7 (0/2850 complete no-go) + odd-q R(inf) classification (valid q=3,5; fails q=7,11,13); (4) 0-axiom Dimension-3 All-Order MDS(l) Stabilization (every [n,3]-MDS(3) is [n,3]-MDS(l) for ALL l>=2, checked on all 1,365 line 4-tuples at q=4, n=6). Lean 4.36.0 8/8 (3.95s, 0 sorry, 0 warnings, 0 Classical.choice, 3 literally 0-axiom + 4 [propext]-only) + AST 0/0/0 Python verifier ALL PASS (SHA256-16: e27da8ab4a4e31f8).",
+      "next_open_tracks": [
+        "Determine maximality of A_lambda^+ (char 2) and A_gamma^+ (char 3) in PG(2, q^3) for q >= 8, or find an F_{q^3}-point off the ruling quadric yielding q+3",
+        "Classify all odd-q >= 7 obstructions on projections of normal rational quartics C_4(F_q) and test genus-1 elliptic curves over F_q for higher-order MDS bounds beyond Q^(1/3) + 2"
+      ]
+    },
+    {
+      "id": "OPP-2026-12-01-78",
+      "recommended_node": "MSI",
+      "priority": "HIGHEST",
+      "readiness": "PRE_ARCHIVE_COMPLETE_READY_FOR_PAPER_PACKAGING",
+      "title": "Sharpness, Zero CAT(0)-vs-Euclidean Gap, Complete 2D Crossing-Rank Pareto Frontier, 6x Lazy-Walk Amplification, & Forensic Audit of OpenAI's Euclidean Geometry in the Asymptotic Spectrum of Tensors (Nov 24, 2026)",
+      "source": "openai/math preprint (Nov 24, 2026, 86 pp. — Euclidean geometry in the asymptotic spectrum of tensors; direct user intake, Contribution #70, Radar Sweep #60)",
+      "contribution_path": "contributions/2026-12-01_euclidean-asymptotic-spectrum-sharp-motif-crossing-and-audit/NOTE.md",
+      "lean_path": "contributions/2026-12-01_euclidean-asymptotic-spectrum-sharp-motif-crossing-and-audit/lean/EuclideanTensorSpectrum.lean",
+      "verifier_path": "contributions/2026-12-01_euclidean-asymptotic-spectrum-sharp-motif-crossing-and-audit/src/verify_euclidean_tensor_spectrum.py",
+      "sha256_digest": "1a62cfee15f37c1d",
+      "summary": "Four independent machine-verified results & forensic audits advancing OpenAI's 86-page foundational preprint (Nov 24, 2026): (1) Exact Sharpness & Zero CAT(0)-vs-R^1 Gap of Lemma 12.2 Six-Party Compression Motif: exact closed form H_CAT0^*(r) = H_R1^*(r) = 1 + sqrt(1+r+r^2)/(1+r) < 2 for ALL r > 0 (constructive 2-square CAT(0) identity + 2-config R^1 dual polynomial factorization + exact 6x6 LDL^T PSD), beating OpenAI's 31/16 at r=1/3 down to 135/71 (+57.7% saving boost: 1/32 -> 7/142, exact limit 1+sqrt(13)/4) and proving unique global minimum H^*(1) = 1 + sqrt(3)/2 at r=1 (rational s=1/4 -> H = 28/15, more than doubling OpenAI's saving to 1/15 = 6.667%); (2) Complete 2D Crossing-Rank Pareto Frontier Over Every Field (generalizing Corollary 6.2 from 1 point to the full (rho_+, rho_-)-plane via general-angle placement <x,y>=cos(phi) in (-1,1), exposing the sharp discontinuous jump at rho_+- = t+u from |t-u| to -inf whenever t != u); (3) Independent Exact-Z/F_2 & Lean 4 Forensic Audit of unformalized Part I/III engines: 2,016/2,016 matrix entries + m=1,2,3 unimodular blocks of Theorem 4.1 Eq. (4.1), 8x8 Pascal-Vandermonde + 16-state CAR + all-r Proposition 5.2 local-weight quadratic degenerations, and 6x sharpening of Section 11.1.3 port-graph lazy-walk amplification from max(12, 48*gam/t) (even t>=2) to 4t/sum k/(k+gam) < 16/3 + 8*gam/(t+1) for ALL t >= 1; (4) Exact polytope mean-width benchmarks (W([0,1]^D)=D vs MST 2^D-1, zonotope T+(-T)=e1+e2+e3, equilateral W^2/Steiner^2 = 3/4) + honest section-by-section architectural verdict. Lean 4.36.0 6/6 (7.42s, 0 sorry, 0 warnings, 0 Classical.choice) + AST 0/0/0 Python verifier ALL PASS (SHA256-16: 1a62cfee15f37c1d).",
+      "next_open_tracks": [
+        "Audit OpenAI's two headline companion preprints built on Theorem 1.1: The-matrix-multiplication-exponent-is-nine-fourths (omega = 9/4) and An-exponential-bound-for-sunflowers (bridging Sweep #22)",
+        "Forensically audit Sections 9-10 (adaptive probing & local flattening) and Section 16 (trace distribution & external-wire diagonalization) of Euclidean geometry in the asymptotic spectrum of tensors"
       ]
     }
   ]

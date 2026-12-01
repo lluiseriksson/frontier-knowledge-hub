@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-01T09:53:31Z",
+  "updated_utc": "2026-12-01T10:01:00Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -2869,6 +2869,92 @@
       "python_verifier": "contributions/2026-12-01_ym-d4-os-oneill-vext-multiscale/src/verify_ym_d4_os_oneill_vext_multiscale.py",
       "trust_base": "Lean 4.36.0 core (15/15, 0 sorry, 0 Classical.choice) + AST-pure zero-float Z/Q (SHA256-16: 1fc9fb6b76a3bc0e)",
       "source_repo": "lluiseriksson/ym-d4-os-oneill-vext-multiscale"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-MDS3-CHAR2-HYPEROVAL-NUCLEUS-Q-PLUS-2",
+      "domain": "coding-theory-finite-geometry-higher-order-mds",
+      "title": "Universal Characteristic-2 Hyperoval-Nucleus Extension A_lambda^+ (Strictly Beating Pavese-Riet Theorem 2.3: q+1 -> q+2 for ALL Even q = 2^h)",
+      "statement": "For EVERY even prime power q = 2^h (h >= 1) and EVERY lambda in F_{q^3} \\ F_q, adjoining the external hyperoval nucleus (0:1:0) = phi_lambda(1:0:lambda:0) to Pavese-Riet's arc A_lambda yields an explicit [q+2, 3]-MDS(3) code A_lambda^+ over F_{q^3} (improving gen_2(Q) >= Q^(1/3) + 2 for every binary cube Q = 2^(3h)). Proved algebraically over arbitrary char-2 domains for all subcases (Z=0, X=cZ + P_inf, X=0 finite pairs with lambda^3 cancellation) and exhaustively verified for q = 2, 4, 8, 16 (sizes 4, 6, 10, 18) with exact PG(3, q) rational-extension count audit (3, 6, 0).",
+      "lean_file": "contributions/2026-12-01_higher-order-mds-hyperoval-axis-extensions-and-cubic-nogo/lean/HigherOrderMDSExtensions.lean",
+      "lean_decls": [
+        "HigherOrderMDSExtensions.char2_nucleus_subcase1_Z0_rigidity",
+        "HigherOrderMDSExtensions.char2_nucleus_subcase2a_and_2b_rigidity",
+        "HigherOrderMDSExtensions.char2_q4_n6_and_char3_q3_n5_mds3_certs"
+      ],
+      "python_verifier": "contributions/2026-12-01_higher-order-mds-hyperoval-axis-extensions-and-cubic-nogo/src/verify_higher_order_mds_extensions.py",
+      "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice, [propext]-only) + AST-pure zero-float F_q (SHA256-16: e27da8ab4a4e31f8)",
+      "source_repo": "arXiv:2611.41680v1 (Pavese-Riet)"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-MDS3-CHAR3-AXIS-EXTENSION-AND-EVEN-POWER-OBSTRUCTION",
+      "domain": "coding-theory-finite-geometry-higher-order-mds",
+      "title": "Universal Characteristic-3 Osculating-Axis Extension A_gamma^+ (Beating Theorem 2.4: q+1 -> q+2 for ALL Odd Powers q = 3^(2m+1)) & Universal Even-Power q = 3^(2m) Octahedral Collision",
+      "statement": "For EVERY odd power q = 3^(2m+1) and EVERY gamma in F_{q^3} \\ F_q, adjoining the osculating-axis projection (0:0:1) = phi_gamma(ell \\ {O_gamma}) yields an explicit [q+2, 3]-MDS(3) code A_gamma^+ over F_{q^3} (improving gen_2(3^(3(2m+1))) >= 3^(2m+1) + 2), proved with 0 axioms in Lean 4. Conversely, for EVERY even power q = 3^(2m) (i^2 = -1 in F_q), Q_* = (gamma : -1 : 0) lies on all three disjoint secants <P(0),(0:1:0)>, <P(1),P(-1)>, <P(i),P(-i)>, giving a 0-axiom universal obstruction to Theorem 2.4 for all even powers of 3.",
+      "lean_file": "contributions/2026-12-01_higher-order-mds-hyperoval-axis-extensions-and-cubic-nogo/lean/HigherOrderMDSExtensions.lean",
+      "lean_decls": [
+        "HigherOrderMDSExtensions.char3_axis_extension_all_subcases_rigidity",
+        "HigherOrderMDSExtensions.char3_even_power_universal_octahedral_collision"
+      ],
+      "python_verifier": "contributions/2026-12-01_higher-order-mds-hyperoval-axis-extensions-and-cubic-nogo/src/verify_higher_order_mds_extensions.py",
+      "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice, literally 0 axioms!) + AST-pure zero-float F_q (SHA256-16: e27da8ab4a4e31f8)",
+      "source_repo": "arXiv:2611.41680v1 (Pavese-Riet)"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-MDS3-TWISTED-CUBIC-NOGO-AND-DIM3-ALL-ORDER-STABILIZATION",
+      "domain": "coding-theory-finite-geometry-higher-order-mds",
+      "title": "Twisted-Cubic Polar Ruling Identity, Sharp q=5 (306/806, [6,3] over F_125) vs q=7 (0/2850) F_q-Line No-Go, & 0-Axiom Dimension-3 All-Order MDS(l) Stabilization",
+      "statement": "Proves the exact odd-characteristic polar ruling identity B_Q(D(u),D(w)) = (u-w)^2*(a + b*(u+w) + c*u*w) killing all tangent lines (q >= 7) and imaginary chords (q >= 5); exhaustively classifies all (q^2+1)(q^2+q+1) F_q-lines in PG(3, q) (84/130 at q=3, 306/806 at q=5 yielding an explicit [6,3]-MDS(3) code over F_125 beating the normal-quartic size 5->6, and 0/2850 complete no-go at q=7) alongside odd-q R(inf) failure at q=7,11,13; and proves with 0 axioms that every [n,3]-MDS(3) code is automatically [n,3]-MDS(l) for ALL l >= 2.",
+      "lean_file": "contributions/2026-12-01_higher-order-mds-hyperoval-axis-extensions-and-cubic-nogo/lean/HigherOrderMDSExtensions.lean",
+      "lean_decls": [
+        "HigherOrderMDSExtensions.odd_twisted_cubic_polar_ruling_identity",
+        "HigherOrderMDSExtensions.dim3_mds3_implies_all_order_mds",
+        "HigherOrderMDSExtensions.odd_q5_twisted_cubic_n6_mds3_cert"
+      ],
+      "python_verifier": "contributions/2026-12-01_higher-order-mds-hyperoval-axis-extensions-and-cubic-nogo/src/verify_higher_order_mds_extensions.py",
+      "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice, 0-axiom stabilization + [propext]-only F_125 cert) + AST-pure zero-float F_q (SHA256-16: e27da8ab4a4e31f8)",
+      "source_repo": "arXiv:2611.41680v1 (Pavese-Riet)"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-OPENAI-SPEC-SIX-PARTY-CAT0-EXACT-SHARPNESS",
+      "domain": "asymptotic-spectrum-tensors-cat0-geometry",
+      "title": "Exact Sharpness, Zero CAT(0)-vs-R^1 Gap, & Complete r-Phase Diagram of OpenAI Lemma 12.2 Six-Party Compression Motif",
+      "statement": "Proves the exact closed-form optimum H_CAT0^*(r) = H_R1^*(r) = 1 + sqrt(1 + r + r^2)/(1 + r) < 2 for ALL r > 0 with ZERO CAT(0)-vs-Euclidean gap, via a constructive 2-square CAT(0) identity and a 2-configuration R^1 dual polynomial factorization (1-u^2)(1-s)^2 + (1-s^2)(1-u)^2 - (1-s^2*u^2) = (1-s*u)*(1 - 2*(s+u) + s*u). Strictly beats OpenAI Lemma 12.2 at r=1/3 from 31/16 down to 135/71 (+57.7% saving boost: 1/32 -> 7/142, exact limit 1 + sqrt(13)/4), and proves unique global minimum H^*(1) = 1 + sqrt(3)/2 at r=1 (rational s=1/4 gives H = 28/15, more than doubling the saving to 1/15 = 6.667%).",
+      "lean_file": "contributions/2026-12-01_euclidean-asymptotic-spectrum-sharp-motif-crossing-and-audit/lean/EuclideanTensorSpectrum.lean",
+      "lean_decls": [
+        "EuclideanTensorSpectrum.six_party_cat0_sharp_upper_bound",
+        "EuclideanTensorSpectrum.six_party_1d_euclidean_dual_lower_bound"
+      ],
+      "python_verifier": "contributions/2026-12-01_euclidean-asymptotic-spectrum-sharp-motif-crossing-and-audit/src/verify_euclidean_tensor_spectrum.py",
+      "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice, [propext, Quot.sound]) + AST-pure zero-float Z/Q (SHA256-16: 1a62cfee15f37c1d)",
+      "source_repo": "openai/math (Euclidean geometry in the asymptotic spectrum of tensors, Nov 24, 2026)"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-OPENAI-SPEC-2D-CROSSING-PARETO-FRONTIER",
+      "domain": "asymptotic-spectrum-tensors-algebraic-complexity",
+      "title": "Complete 2D Crossing-Rank Pareto Frontier Over Every Field (Extending OpenAI Corollary 6.2 to the Full (rho_+, rho_-)-Plane)",
+      "statement": "Strictly generalizes OpenAI Corollary 6.2 (p. 29) from the single diagonal point rho_+ = rho_- = sqrt(t^2+u^2) to the exact complete 2D Pareto frontier R(t, u) = {rho_+ >= t+u OR rho_- >= t+u OR (rho_+ >= |t-u| AND rho_- >= |t-u| AND rho_+^2 + rho_-^2 >= 2*(t^2+u^2))} over EVERY field (including Zariski closures over k-bar), via general-angle wire placement <x, y> = cos(phi) in (-1, 1) exposing the sharp discontinuous jump at rho_+- = t+u from |t-u| down to -inf whenever t != u.",
+      "lean_file": "contributions/2026-12-01_euclidean-asymptotic-spectrum-sharp-motif-crossing-and-audit/lean/EuclideanTensorSpectrum.lean",
+      "lean_decls": [
+        "EuclideanTensorSpectrum.crossing_2d_pareto_frontier_separation"
+      ],
+      "python_verifier": "contributions/2026-12-01_euclidean-asymptotic-spectrum-sharp-motif-crossing-and-audit/src/verify_euclidean_tensor_spectrum.py",
+      "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice, [propext, Quot.sound]) + AST-pure zero-float Z/Q (SHA256-16: 1a62cfee15f37c1d)",
+      "source_repo": "openai/math (Euclidean geometry in the asymptotic spectrum of tensors, Nov 24, 2026)"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-OPENAI-SPEC-EQ41-PROP52-AND-SEC11-6X-AUDIT",
+      "domain": "asymptotic-spectrum-tensors-formal-verification",
+      "title": "Independent Exact-Z/F_2 & Lean 4 Audit of Theorem 4.1 Eq. (4.1), Proposition 5.2 Degenerations, & 6x Sharpening of Section 11.1.3 Port-Graph Lazy-Walk Amplification",
+      "statement": "Independently audits 2,016/2,016 exact-Z and F_2 matrix entries + unimodular m=1,2,3 blocks of Theorem 4.1 Eq. (4.1), machine-certifies shifted intermediate energy bounds, 8x8 Pascal-Vandermonde P*P^T = [C(i+j,i)], 16-state CAR anticommutation, and all-r Proposition 5.2 local-weight quadratic degenerations over List Int; and slashes Section 11.1.3 port-graph lazy-walk amplification from max(12, 48*gam/t) (even t>=2) to 4t / sum_{k=1}^t k/(k+gam) < 16/3 + 8*gam/(t+1) for ALL t >= 1 (6x sharper in gam/t, 2.25x in floor).",
+      "lean_file": "contributions/2026-12-01_euclidean-asymptotic-spectrum-sharp-motif-crossing-and-audit/lean/EuclideanTensorSpectrum.lean",
+      "lean_decls": [
+        "EuclideanTensorSpectrum.free_fermion_shifted_crossing_energy_and_pascal_identities",
+        "EuclideanTensorSpectrum.common_label_copying_local_weight_degenerations",
+        "EuclideanTensorSpectrum.port_graph_lazy_walk_6x_sharpening"
+      ],
+      "python_verifier": "contributions/2026-12-01_euclidean-asymptotic-spectrum-sharp-motif-crossing-and-audit/src/verify_euclidean_tensor_spectrum.py",
+      "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice, [propext, Quot.sound]) + AST-pure zero-float Z/Q (SHA256-16: 1a62cfee15f37c1d)",
+      "source_repo": "openai/math (Euclidean geometry in the asymptotic spectrum of tensors, Nov 24, 2026)"
     }
   ]
 }
