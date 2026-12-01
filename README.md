@@ -877,6 +877,10 @@ lean -DwarningAsError=true contributions/2026-12-01_specc_nested_golden_ratio_an
 python -W error contributions/2026-12-01_grid_range_uncond_sub74_and_uq_sharp/src/verify_grid_range_sharp.py
 lean -DwarningAsError=true contributions/2026-12-01_grid_range_uncond_sub74_and_uq_sharp/lean/GridRangeSharp.lean
 
+# Contribution #161 (ym-d4-courant-w1-covariant-balaban-rg: Courant-Fischer zero-seed W_1-Dobrushin 6/6 sweep across SU(2..4), gauge-covariant local-patch convexity collapsing 1-step Balaban threshold 13.65x & 64.4x over Z^4, and 3-step telescoping RG universality 125x collapse + live non-perturbative 4D D4 MCRG flow; OPP-2026-12-01-184)
+python contributions/2026-12-01_ym-d4-courant-w1-covariant-balaban-rg/src/verify_ym_d4_courant_w1_covariant_balaban_rg.py
+lean -DwarningAsError=true contributions/2026-12-01_ym-d4-courant-w1-covariant-balaban-rg/lean/YmD4CourantW1CovariantBalabanRg.lean
+
 # Run full hub integrity suite
 python scripts/verify_hub.py --with-lean
 ```
