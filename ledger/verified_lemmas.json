@@ -5688,6 +5688,51 @@
         "propext",
         "Quot.sound"
       ]
+    },
+    {
+      "id": "LEM-2026-12-01-344",
+      "contribution": 128,
+      "source": "arXiv:2611.38084",
+      "name": "perturbation_incidence_weight_bound / binary_constant_perturbation_sharp / perturbation_d2_d3_sharpness_cert",
+      "statement": "Incidence-weight bound |F_beta(E)\\F_alpha(E)| <= floor((d|E|+(q-1)|E|p_alpha(E))/2), cutting binary Prop 3 in half to floor((d+1)|E|/2) with 0-axiom Lean 4 tightness cert at d=2,3.",
+      "lean_file": "contributions/2026-12-01_grid_complexity_pascal_rotation_sharp/lean/GridComplexitySharp.lean",
+      "axioms": [
+        "propext",
+        "Quot.sound (0 axioms for sharpness cert)"
+      ]
+    },
+    {
+      "id": "LEM-2026-12-01-345",
+      "contribution": 128,
+      "source": "arXiv:2611.38084",
+      "name": "pascal_mod_p_gadgets_cert",
+      "statement": "0-axiom Lean 4 kernel certificate of explicit K=p-1 (p=2..13) and compressed primitive-root K=floor(log2(p-2))+2 (p=5,7,11) Lucas carry gadgets proving G_{P_p}(m,n) = p^{mn} for every prime p>=2 by horizontal translations alone.",
+      "lean_file": "contributions/2026-12-01_grid_complexity_pascal_rotation_sharp/lean/GridComplexitySharp.lean",
+      "axioms": []
+    },
+    {
+      "id": "LEM-2026-12-01-346",
+      "contribution": 128,
+      "source": "arXiv:2611.38084",
+      "name": "mixed_rotation_subcritical_identity / mixed_rotation_strict_drop / resonant_endpoint_collapse_bound",
+      "statement": "Complete classification of mixed rational/irrational rotation words (a irrational, b=p/q): generic phase transition at m*min(lambda,1-lambda)=1/q between 2mr and (2m-1)r+1, and resonant lambda=c/q endpoint collapse to exact G=mq (n>=q).",
+      "lean_file": "contributions/2026-12-01_grid_complexity_pascal_rotation_sharp/lean/GridComplexitySharp.lean",
+      "axioms": [
+        "propext",
+        "Quot.sound (0 axioms for resonant_endpoint_collapse_bound)"
+      ]
+    },
+    {
+      "id": "LEM-2026-12-01-347",
+      "contribution": 128,
+      "source": "arXiv:2611.38084",
+      "name": "dss_extension_ineq / dss_pascal_recurrence / kst_explicit_integer_bound / zarankiewicz_3x3_c4_free_cert",
+      "statement": "Unconditional DSS extension inequality t <= (d-1)+C(t,d), exact Pascal recurrence, explicit integer KST bound (e-(r-1)k)^r <= (r-1)k^{2r-1}, and 0-axiom Lean 4 exhaustive cert z(3,3;2,2)<=6<7=F_DSS(2,1) over all 512 subgraphs of K_{3,3}.",
+      "lean_file": "contributions/2026-12-01_grid_complexity_pascal_rotation_sharp/lean/GridComplexitySharp.lean",
+      "axioms": [
+        "propext",
+        "Quot.sound (0 axioms for zarankiewicz_3x3_c4_free_cert)"
+      ]
     }
   ],
   "updated_at": "2026-12-01T16:10:00Z"

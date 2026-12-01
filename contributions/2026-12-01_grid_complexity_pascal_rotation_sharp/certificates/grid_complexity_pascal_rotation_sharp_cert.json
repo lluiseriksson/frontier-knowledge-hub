@@ -1,0 +1,212 @@
+{
+  "results": {
+    "paper": "arXiv:2611.38084 (Zeng, Zeng, Xue - Grid complexity for two-dimensional words)",
+    "theorem1_perturbation": {
+      "exhaustive_checks": 205,
+      "qary_checks": 941,
+      "rect_and_strip_tight_checks": 43,
+      "sharp_witnesses": [
+        {
+          "N": 4,
+          "best_D": [
+            0
+          ],
+          "d": 1,
+          "exact_max": 4,
+          "paper_bound": 4
+        },
+        {
+          "N": 4,
+          "best_D": [
+            0,
+            2
+          ],
+          "d": 2,
+          "exact_max": 6,
+          "paper_bound": 8
+        },
+        {
+          "N": 4,
+          "best_D": [
+            0,
+            1,
+            4
+          ],
+          "d": 3,
+          "exact_max": 8,
+          "paper_bound": 12
+        },
+        {
+          "N": 5,
+          "best_D": [
+            0
+          ],
+          "d": 1,
+          "exact_max": 5,
+          "paper_bound": 5
+        },
+        {
+          "N": 5,
+          "best_D": [
+            0,
+            2
+          ],
+          "d": 2,
+          "exact_max": 7,
+          "paper_bound": 10
+        },
+        {
+          "N": 5,
+          "best_D": [
+            0,
+            1,
+            5
+          ],
+          "d": 3,
+          "exact_max": 10,
+          "paper_bound": 15
+        },
+        {
+          "N": 6,
+          "best_D": [
+            0
+          ],
+          "d": 1,
+          "exact_max": 6,
+          "paper_bound": 6
+        },
+        {
+          "N": 6,
+          "best_D": [
+            0,
+            3
+          ],
+          "d": 2,
+          "exact_max": 9,
+          "paper_bound": 12
+        },
+        {
+          "N": 6,
+          "best_D": [
+            0,
+            1,
+            6
+          ],
+          "d": 3,
+          "exact_max": 12,
+          "paper_bound": 18
+        }
+      ]
+    },
+    "theorem2_pascal_mod_p": {
+      "explicit_constructions": [
+        {
+          "K": 1,
+          "m": 2,
+          "n": 2,
+          "p": 2,
+          "verified_matrices": 16
+        },
+        {
+          "K": 1,
+          "m": 2,
+          "n": 3,
+          "p": 2,
+          "verified_matrices": 64
+        },
+        {
+          "K": 2,
+          "m": 2,
+          "n": 2,
+          "p": 3,
+          "verified_matrices": 81
+        },
+        {
+          "K": 2,
+          "m": 2,
+          "n": 3,
+          "p": 3,
+          "verified_matrices": 729
+        },
+        {
+          "K": 4,
+          "m": 2,
+          "n": 2,
+          "p": 5,
+          "verified_matrices": 625
+        }
+      ],
+      "primitive_root_constructions": [
+        {
+          "K_compressed": 2,
+          "K_explicit": 2,
+          "p": 3,
+          "primitive_root": 2,
+          "verified_matrices": 81
+        },
+        {
+          "K_compressed": 3,
+          "K_explicit": 4,
+          "p": 5,
+          "primitive_root": 2,
+          "verified_matrices": 625
+        },
+        {
+          "K_compressed": 4,
+          "K_explicit": 6,
+          "p": 7,
+          "primitive_root": 3,
+          "verified_matrices": 52
+        },
+        {
+          "K_compressed": 5,
+          "K_explicit": 10,
+          "p": 11,
+          "primitive_root": 2,
+          "verified_matrices": 124
+        },
+        {
+          "K_compressed": 5,
+          "K_explicit": 12,
+          "p": 13,
+          "primitive_root": 2,
+          "verified_matrices": 172
+        }
+      ]
+    },
+    "theorem3_mixed_rotations": {
+      "critical_boundary_checks": 12,
+      "generic_phase_transition_checks": 252,
+      "resonant_collapse_checks": 2004
+    },
+    "theorem4_dss_kst_zarankiewicz": {
+      "dss_extension_checks": 160,
+      "dss_recurrence_checks": 2640,
+      "kst_integer_checks": 1179,
+      "zarankiewicz_audit": [
+        {
+          "d": 2,
+          "dss_F_2_1": 3,
+          "exact_z_qq_22": 3,
+          "overshoot": 0,
+          "q": 2
+        },
+        {
+          "d": 2,
+          "dss_F_2_1": 7,
+          "exact_z_qq_22": 6,
+          "overshoot": 1,
+          "q": 3
+        },
+        {
+          "d": 2,
+          "dss_F_2_1": 13,
+          "exact_z_qq_22": 9,
+          "overshoot": 4,
+          "q": 4
+        }
+      ]
+    }
+  },
+  "sha256": "8eb5099f7b266fa55fcc1b1d3f649989fa59e00dea61c196fe8eafff2f5ce4b5"
+}
