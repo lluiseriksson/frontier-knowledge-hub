@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-01T03:56:00Z",
+  "updated_utc": "2026-12-01T04:30:00Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -27,7 +27,8 @@
     "radar/2026-11-30_sweep17_kourovka15_sharp_rank_girth20_compression.md",
     "radar/2026-11-30_sweep18_longo_araki_entropy_axiom_independence.md",
     "radar/2026-11-30_sweep24_peelable_f5_caps_isosceles_and_pr869.md",
-    "radar/2026-12-01_sweep48_spectral_rank_lambda2_dichotomy_and_turan_bridges.md"
+    "radar/2026-12-01_sweep48_spectral_rank_lambda2_dichotomy_and_turan_bridges.md",
+    "radar/2026-12-01_sweep49_welsh_chromatic_golden_threshold_wheels_cliquesums_bipartite.md"
   ],
   "repo_index": "index/lluis_repos_map.json",
   "repo_index_count": 244,
@@ -949,6 +950,23 @@
       "verifier_path": "contributions/2026-12-01_spectral-rank-lambda2-dichotomy-and-turan-bridges/src/verify_spectral_rank_lambda2.py",
       "sha256_digest": "f3e227360efd7584",
       "summary": "Complete global spectral theory sharply extending LuminaBench's single n = 102 counterexample to Duhamel-Cazenave Entries 631 & 642: (1) Exact Rank Dichotomy — every connected simple graph of rank r <= 3 has lambda_2 <= 0 unconditionally (Lean rank_le_3_k3_inertia_obstruction), whereas for EVERY rank r >= 4, lambda_2 = Theta(n) is unbounded, refuting all bounds lambda_2 <= f(r); (2) Explicit Schur-Zero Bridged Turan Families achieving exact rank r = 2k with exact lambda_2 = (r-2)/(2r)*(n-1) and exact odd rank r = 2k+1 with exact lambda_2 = k(k-1)/(2k^2-1)*(n-1) via explicit {0,+-1} null vector e_{k-1}+e_{r-1}-e_b (literally 0-axiom Lean cert across r=4..10; exact Q-rank across r=4..14); (3) Complete Twin-Free Connected Bipartite Rank-4 Classification (P_4 & P_5 ONLY) + pure-integer SOS lambda_2(P_4[w]) <= n/6 (certifying Lumina's n=102 is uniquely P_4-optimal) and 2-line root-sandwich negative-square identity f_{P_5}(t*) = -w1*w3*(w0*w1-w3*w4)^2/(w1+w3)^2 <= 0 => lambda_2(P_5[w]) <= (n-w2)/4 <= (n-1)/4; (4) Exact Sharp Minimum-Order Counterexample P_5[17,16,1,16,16] on n = 66 vertices (35.3% smaller than 102; n <= 65 => lambda_2 <= 16 sharp; full 66x66 Q-rank 4 certified) and minimal integer lambda_2 = 17 at n = 69. Lean 4.36.0 7/7 (1 zero-axiom, 0 sorry, 0 warnings, 0 Classical.choice) + AST-pure exact-Z/Q verifier PASS (SHA-256 f3e227360efd7584)."
+    },
+    {
+      "id": "OPP-2026-12-01-65",
+      "priority": "HIGHEST",
+      "readiness": "PRE_ARCHIVE_COMPLETE_READY_FOR_PAPER_PACKAGING",
+      "title": "Exact Golden-Ratio Uniform Cycle Threshold phi^2, Complete Generalized-Wheel Classification (C_6+K_8 Phase Transition), Universal Apex-Join & 2-Sum Closure, C_4-Book Breakdown at B_3(4), & Complete Bipartite K_{2,m}/K_{3,m}/K_{4,m} Parity Dichotomy (Zhang-Dong Problem 6, arXiv:2611.32465v1)",
+      "source": "arXiv:2611.32465v1 (Meiqiao Zhang & Fengming Dong, Nov 2026) + LuminaBench/chromatic-cycle-clique-bound (Contribution #57, Radar Sweep #49)",
+      "contribution_path": "contributions/2026-12-01_welsh-chromatic-golden-threshold-wheels-cliquesums-and-bipartite/NOTE.md",
+      "lean_path": "contributions/2026-12-01_welsh-chromatic-golden-threshold-wheels-cliquesums-and-bipartite/lean/WelshChromaticExtensions.lean",
+      "verifier_path": "contributions/2026-12-01_welsh-chromatic-golden-threshold-wheels-cliquesums-and-bipartite/src/verify_welsh_chromatic_extensions.py",
+      "sha256_digest": "10df11435c005e58",
+      "summary": "Massive extension beyond LuminaBench simple-cycle classification for Zhang-Dong Problem 6: (1) sharp uniform cycle threshold phi^2=(3+sqrt(5))/2 via exact quintic factorization t^5-(t-1)(t+1)^3=(t^2-t-1)(t^3-t-1) & 3-line recurrence; (2) exact universal apex-join identity Delta_{G+K_1}(x)=(x^2-1)Delta_G(x-1)+P_G(x-1)^2 and complete generalized-wheel W_n^(m)=C_n+K_m classification with sharp C_6+K_8 healing transition (m<=7 fail at m+11/5; m=8 4-interval Bernstein cert; even n>=8 fail at m+17/8 for all m>=0); (3) universal unit-disk factor bound + all-k 2-reduced odd-cycle & K_{2,2k+1} positivity generating huge non-chordal 0-/1-/2-sum + join class W_2^+ + exact C_4-book classification B_m(4) iff m in {1,2} (B_3(4) minimal 8-vertex 2-sum refutation at 9/4); (4) complete K_{2,m} classification (m odd or m in {2,4}), all-odd K_{3,2k+1} failure at 12/5 vs K_{3,4} global positivity, & K_{4,m} dual-window collapse. Lean 4.36.0 8/8 theorems (0 sorry, 0 warnings, 0 Classical.choice); AST 0/0/0 Python exact-Z/Q verifier ALL PASS.",
+      "next_open_tracks": [
+        "Prove Delta_{K_{3,2k}}(x) >= 0 for all even 2k >= 4 and all real x >= 2 (completing the full K_{a,b} classification)",
+        "Exact apex-join healing threshold m_0(G) for generalized theta graphs Theta_{a,b,c} and even-cycle books B_m(2r)",
+        "Zhang-Dong Problem 7: determine minimum vertex order n_min >= 8 of an integer counterexample P_G(k)^2 < P_G(k-1)P_G(k+1)"
+      ]
     }
   ]
 }
