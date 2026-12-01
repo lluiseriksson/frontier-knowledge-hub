@@ -1,0 +1,11 @@
+# Radar Sweep #170 — Exact Closed-Form $\kappa_4, \kappa_5$, Mixed-Gap & Two-Time Overtaking Asymptotics, & Universal Pitman–Stanley Domination for Two-Species PushASEP (`arXiv:2611.41824`)
+
+- **Date:** 2026-12-01
+- **Target:** Alikhan Aliaidar, Yuncherl Choi, Eunghyun Lee, & Tamirlan Mukazhanov, *Persistence of a first-class particle in the two-species PushASEP* (`arXiv:2611.41824`)
+- **Contribution:** [`contributions/2026-12-01_pushasep-exact-kappa-mixed-gaps-and-domination/NOTE.md`](../contributions/2026-12-01_pushasep-exact-kappa-mixed-gaps-and-domination/NOTE.md)
+- **Key Breakthroughs:**
+  1. **Exact Closed Forms for $\kappa_4$ and $\kappa_5$ (Upgrading `Remark 2.5`):** Proves via determinant expansion, IBP recurrence, and Sheppard's bivariate orthant formula ($\rho_4 = 1/3$, $\rho_5 = 1/4$) that $\kappa_4 = \frac{23\sqrt{2}}{16\pi^{3/2}} - \frac{1}{64\sqrt{\pi}} - \frac{\arcsin(1/3)}{32\pi^{3/2}} \in (0.354365, 0.354366)$ and $\kappa_5 = \frac{235\sqrt{5}}{144\pi^2} - \frac{5\sqrt{3}}{108\pi} - \frac{5\sqrt{3}\arcsin(1/4)}{54\pi^2} \in (0.340104, 0.340105)$.
+  2. **Resolution of `Section 7` Open Question #1 (Mixed $O(\sqrt{t})$ + $o(\sqrt{t})$ Gaps):** Proves the exact persistence exponent drops from $(N-1)/2$ to $(k-1)/2$ for a rightmost microscopic cluster of size $k$, and derives the exact elementary closed form $\kappa_{3,2}(c) = \frac{1}{\sqrt{\pi}}\Phi(c\sqrt{2/3}) - \frac{c^2+4}{4\sqrt{\pi}}e^{-c^2/4}\Phi(-c/\sqrt{6}) + \frac{\sqrt{3}}{4\pi}c e^{-c^2/3}$ (interpolating $c\kappa_3$ at $c\to 0$ and $\kappa_2$ at $c\to\infty$).
+  3. **Resolution of `Section 7` Open Question #2 (Two-Time Overtaking Asymptotics):** Proves $\mathbb{P}(\tau_m > \theta t, \tau_j > t) = \Theta(t^{-m/2})$ with explicit strictly positive limiting conditional survival probability for all $m > j \ge 1$, $\theta \in (0, 1)$.
+  4. **Universal Pitman–Stanley Domination for ALL $N \ge 2$ (Extending `Remark 2.7`):** Proves constructively by induction in Lean 4 that $\gamma_N(Y) \ge \frac{\Delta_N(Y)}{(N-1)!\Delta_{N-1}(Y_-)}$ for ALL $N \ge 2$ and ALL ordered $Y$, with equality iff $Y_-$ is packed.
+- **Verification:** Python `SHA256-16: e6987b30654466bc` (`AST 0/0/0`), Lean 4.36.0 `PushAsepExactSharp.lean` (7/7 theorems incl. universal `universal_domination_all_M`, 1 axiom-free, `1.87s`, `0 Classical.choice`).

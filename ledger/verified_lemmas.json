@@ -7776,6 +7776,87 @@
       "lean_axioms": "0 Classical.choice (1/8 strictly 0-axiom, 7/8 [propext, Quot.sound])",
       "cert_sha256": "456664b6323a4fb92eca324a7d7519deffb73b337e98ecccefe419619611c979",
       "status": "VERIFIED"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-PUSHASEP-EXACT-KAPPA4-KAPPA5-AND-MIXED-GAPS",
+      "title": "Exact Closed-Form PushASEP Persistence Constants kappa_4, kappa_5 & Resolution of Section 7 Open Questions #1-#2 (arXiv:2611.41824)",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "interacting-particle-systems-integrable-probability",
+      "statement": "Derives exact closed forms for kappa_4 and kappa_5 via symbolic determinant expansion, IBP recurrence, and Sheppard's bivariate normal orthant formula (rho_4 = 1/3, rho_5 = 1/4), resolves Section 7 Open Question #1 (mixed O(sqrt(t))+o(sqrt(t)) gaps: exact persistence exponent (k-1)/2 and exact closed form kappa_{3,2}(c)), and resolves Open Question #2 (two-time overtaking probability P(tau_m > theta*t, tau_j > t) = Theta(t^{-m/2})).",
+      "verification": {
+        "python": "contributions/2026-12-01_pushasep-exact-kappa-mixed-gaps-and-domination/src/verify_pushasep_exact_sharp.py",
+        "python_sha256_16": "e6987b30654466bc",
+        "lean": "contributions/2026-12-01_pushasep-exact-kappa-mixed-gaps-and-domination/lean/PushAsepExactSharp.lean",
+        "lean_theorems": [
+          "mixed_gap_persistence_exponent",
+          "kappa32_stein_and_antiderivative_identities",
+          "pushasep_finite_certificate"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-PUSHASEP-UNIVERSAL-PITMAN-STANLEY-DOMINATION",
+      "title": "Universal Physical-Over-Auxiliary Pitman-Stanley Domination gamma_N(Y) >= Delta_N(Y)/((N-1)! Delta_{N-1}(Y_-)) for All N >= 2 (arXiv:2611.41824)",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "algebraic-combinatorics-pitman-stanley-polytopes",
+      "statement": "Extends Remark 2.7 of arXiv:2611.41824 from N = 3 to all N >= 2 by constructive induction in Lean 4 (zero Classical.choice): proves the universal falling-product Hockey-Stick identity at packed starts and strict unit-increment monotonicity of P_M(a_1, ..., a_M), establishing gamma_N(Y) >= Delta_N(Y)/((N-1)! Delta_{N-1}(Y_-)) for every ordered configuration Y with equality iff Y_- is packed.",
+      "verification": {
+        "python": "contributions/2026-12-01_pushasep-exact-kappa-mixed-gaps-and-domination/src/verify_pushasep_exact_sharp.py",
+        "python_sha256_16": "e6987b30654466bc",
+        "lean": "contributions/2026-12-01_pushasep-exact-kappa-mixed-gaps-and-domination/lean/PushAsepExactSharp.lean",
+        "lean_theorems": [
+          "hockey_stick_falling_product",
+          "packed_exact_equality_all_M",
+          "head_increment_domination_step",
+          "universal_domination_all_M"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-ELENCHUS-OPTIMAL-YOUNG-2X-AND-QUARTIC-AMGM",
+      "title": "Exact 2x Optimal-Young Energy-Certificate Upgrade (1D Quadratic Tight) & Exact 2x Quartic AM-GM Upgrade for ELENCHUS (arXiv:2611.41731)",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "convex-optimization-accelerated-first-order-methods",
+      "statement": "Replaces Lemma 2's 2*s*(1+a) with the exact optimal-Young constant C*(a, s) = (1 + s*(1+a) + sqrt((s*(1+a)-1)^2 + 4*s*a))/2 < s*(1+a) + 1 (2x sharper as a -> inf, exact on 1D quadratics), and upgrades Lemma bi:model by p/2 * (2/(p-2))^{1-2/p} via weighted AM-GM (exact 2x at quartics p = 4, 1.89x at p = 3, 6).",
+      "verification": {
+        "python": "contributions/2026-12-01_elenchus-sharp-energy-trajectory-and-clock-bounds/src/verify_elenchus_sharp.py",
+        "python_sha256_16": "db878643697de806",
+        "lean": "contributions/2026-12-01_elenchus-sharp-energy-trajectory-and-clock-bounds/lean/ElenchusSharpBounds.lean",
+        "lean_theorems": [
+          "energy_cert_optimal_young_tightness",
+          "quartic_amgm_exact_twofold_upgrade"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-ELENCHUS-SHARP-TRAJECTORY-CLOCK-AND-C8-BARRIER",
+      "title": "2.90x/2.73x Sharper Trajectory Radius Bounds (300/19 & 131/19), Uniform 3/(4*sqrt(Q)) Clock Progress, & Exact c >= 8 Barrier for ELENCHUS (arXiv:2611.41731)",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "convex-optimization-lyapunov-analysis",
+      "statement": "Improves Lemma 4's clock progress from 1/(2*sqrt(Q)) to > 3/(4*sqrt(Q)) uniformly for all Q >= 4 (2x asymptotically), tightens Lemma 3's trajectory bounds from D_n <= (320/7)R^2 and T_n <= (132/7)R^2 to D_n <= (300/19)R^2 (2.90x) and T_n <= (131/19)R^2 (2.73x) via T_n <= 2*R^2 + S_n and 100*S_n <= 31*D_n, and proves c >= 8 is exact minimal in Appendix B.2 Step 3.",
+      "verification": {
+        "python": "contributions/2026-12-01_elenchus-sharp-energy-trajectory-and-clock-bounds/src/verify_elenchus_sharp.py",
+        "python_sha256_16": "db878643697de806",
+        "lean": "contributions/2026-12-01_elenchus-sharp-energy-trajectory-and-clock-bounds/lean/ElenchusSharpBounds.lean",
+        "lean_theorems": [
+          "clock_progress_three_quarters_upgrade",
+          "trajectory_sharp_radius_closure",
+          "forecast_minimal_eight_barrier",
+          "elenchus_finite_certificate"
+        ],
+        "classical_choice": false
+      }
     }
   ],
   "updated_at": "2026-12-01T21:12:41Z"
