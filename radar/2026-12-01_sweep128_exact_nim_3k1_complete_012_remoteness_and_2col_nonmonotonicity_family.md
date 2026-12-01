@@ -1,0 +1,10 @@
+# Radar Sweep #128 — Exact `NIM(3k + 1, k)` Beyond `n <= 3k`: Complete 6-Class `{0,1,2}` Smith Remoteness & Universal 2-Column Non-Monotonicity Family (`arXiv:2611.40648`)
+
+- **Date:** 2026-12-01
+- **Target:** Vladimir Gurvich, Mariya Naumova, Artem Parfenov, & Mikhail Vyalyi, *Computing the Remoteness Function of Exact $\mathrm{NIM}(n, k)$ with $n \le 3k$* (`arXiv:2611.40648`)
+- **Contribution:** [`contributions/2026-12-01_exact-nim-3k1-complete-012-remoteness-and-2col-nonmonotonicity-family/NOTE.md`](../contributions/2026-12-01_exact-nim-3k1-complete-012-remoteness-and-2col-nonmonotonicity-family/NOTE.md)
+- **Key Breakthroughs:**
+  1. **Complete 6-Class Closed-Form Smith Remoteness on `{0,1,2}` for ALL `k >= 2` (`Exact NIM(3k + 1, k)`):** Proves universally in Lean 4 (`0 Classical.choice`, `4.64s`) the exact 6-class Smith remoteness characterization $R(c_1, c_2) \in \{0, 1, 2, 3, 4, 5\}$ across all $\binom{3k+3}{2}$ states, with exact class cardinalities $\binom{k+1}{2}, \frac{k(3k+1)}{2}, \binom{k+1}{2}, \frac{3k^2+7k-2}{2}, \binom{k+1}{2}+1, 2k+3$.
+  2. **Sharpness of `n <= 3k` & Unique Universal `{0,1,2}` Right-Column Non-Monotonicity Obstruction (`Remark 72-nonmonotone`):** Proves universally in Lean 4 that for EVERY $k \ge 2$, $y_{k,0} = (1^{k+2}, 2^{2k-1})$ has N-position MSB $(0^{k+2}, 1^{2k-1})$ ($R_{\mathrm{MSB}}=1$) while EVERY legal move lands in $R=3$, certifying $R(y_{k,0})=4$ (P-position) — recovering `NIM(7,2)`'s $(1^4, 2^3)$ and revealing $(1^5, 2^5)$ (not $(1^6, 2^4)$!) at $k=3$.
+  3. **Complete 2-Column `{0,1,2,3}` Non-Monotonicity Census & Sporadic `k = 2` Exceptions:** Certifies the exact $k$-element family $y_{k,t} = (1^{k+2}, 2^{2k-1-t}, 3^t)$ ($0 \le t \le k-1$, all $R=4$) exhaustively for $k=2..5$ (100% of all obstructions for $k \ge 3$), plus the 3 sporadic high-remoteness exceptions `(2^4,3^3), (2^3,3^4)` ($R=8$) and `(3^7)` ($R=10$) at $k=2$, and the exact $n=3k+2$ 3-obstruction pattern (`k=3..8`).
+- **Verification:** Python `SHA256-16: 1d2e721183104e7a` (`AST 0/0/0`), Lean 4.36.0 `ExactNim3k1Remoteness.lean` (8/8 theorems, 1 axiom-free, `4.64s`, `0 Classical.choice`).

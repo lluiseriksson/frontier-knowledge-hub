@@ -6199,7 +6199,87 @@
         ],
         "classical_choice": false
       }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-EXACT-NIM-3K1-COMPLETE-012-REMOTENESS",
+      "title": "Complete 6-Class Exact Smith Remoteness of Exact NIM(3k+1, k) on {0, 1, 2} for All k >= 2 (arXiv:2611.40648)",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "combinatorial-game-theory",
+      "statement": "Completely determines the exact normal-play Smith remoteness function R(c_1, c_2) in {0,1,2,3,4,5} across all (3k+2)(3k+3)/2 {0,1,2}-positions of Exact NIM(3k+1, k) for every k >= 2, proving all 6 game-transition theorems and the exact class-cardinality partition universally in Lean 4 without Classical.choice.",
+      "verification": {
+        "python": "contributions/2026-12-01_exact-nim-3k1-complete-012-remoteness-and-2col-nonmonotonicity-family/src/verify_exact_nim_3k1_remoteness.py",
+        "python_sha256_16": "1d2e721183104e7a",
+        "lean": "contributions/2026-12-01_exact-nim-3k1-complete-012-remoteness-and-2col-nonmonotonicity-family/lean/ExactNim3k1Remoteness.lean",
+        "lean_theorems": [
+          "r0_terminal_no_move",
+          "r1_wins_in_one",
+          "r2_all_moves_to_r1",
+          "r3_no_move_to_r0_and_explicit_move_to_r2",
+          "r4_standard_all_moves_odd_and_r5_to_r4",
+          "nim_3k1_class_cardinality_sum"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-EXACT-NIM-3K1-NONMONOTONICITY-FAMILY",
+      "title": "Universal Right-Column Non-Monotonicity Obstruction Family y_{k,t} in Exact NIM(3k+1, k) & Sporadic k=2 Exceptions (arXiv:2611.40648)",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "combinatorial-game-theory",
+      "statement": "Proves universally for all k >= 2 that y_{k,0} = (1^{k+2}, 2^{2k-1}) is the unique {0,1,2} right-column non-monotonicity obstruction in Exact NIM(3k+1, k) (MSB R=1, every move lands in R=3, hence R=4), generalizes to the exact k-element 2-column family y_{k,t} = (1^{k+2}, 2^{2k-1-t}, 3^t) (0 <= t <= k-1, exhaustive for k=3..5), and identifies the 3 sporadic k=2 high-remoteness exceptions (2^4,3^3), (2^3,3^4) [R=8] and (3^7) [R=10].",
+      "verification": {
+        "python": "contributions/2026-12-01_exact-nim-3k1-complete-012-remoteness-and-2col-nonmonotonicity-family/src/verify_exact_nim_3k1_remoteness.py",
+        "python_sha256_16": "1d2e721183104e7a",
+        "lean": "contributions/2026-12-01_exact-nim-3k1-complete-012-remoteness-and-2col-nonmonotonicity-family/lean/ExactNim3k1Remoteness.lean",
+        "lean_theorems": [
+          "r4_anomaly_all_moves_to_r3_and_nonmonotone",
+          "nim72_012_bellman_exact_and_anomaly_verified"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-COMPAT-PERMS-ISOTROPIC-CYCLE-OBSTRUCTION",
+      "title": "Universal Isotropic-Subspace Cycle-Count Rank Obstruction & Exact S_14 Order-9 Resolution (arXiv:2611.40762)",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "algebraic-combinatorics-boolean-functions",
+      "statement": "Proves universally rank_{F_2}(A_G + A_{tau(G)}) <= 2(n - #cycles(tau)) and the n = 2 (mod 4) even-order involution parity no-go theorem, classifying all 134 non-identity cycle types of S_14 (129 obstructed incl. all 7 order-divisible-by-9 types, resolving why Theorem 18's order-9 matching fails uniquely at n=14 while n=12,16 sit tightly on the boundary f+c=n/2).",
+      "verification": {
+        "python": "contributions/2026-12-01_compatible-permutations-isotropic-obstruction-s14-order9-and-mb14-16-record/src/verify_compatible_perms_obstructions.py",
+        "python_sha256_16": "2305bf71b863a184",
+        "lean": "contributions/2026-12-01_compatible-permutations-isotropic-obstruction-s14-order9-and-mb14-16-record/lean/CompatiblePermsObstructions.lean",
+        "lean_theorems": [
+          "isotropic_cycle_rank_obstruction",
+          "involution_mod4_parity_obstruction",
+          "s14_order9_obstructed_and_boundary_tight"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-COMPAT-PERMS-MB14-16-AND-MB5-EXACT",
+      "title": "Strict Improvement Mb(14) >= 16 & Mb(15) >= 16, Exact Mb(5) = 12, and S_8 Maximality (arXiv:2611.40762)",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "algebraic-combinatorics-boolean-functions",
+      "statement": "Constructs and Lean-4 kernel-verifies an explicit 16-element pairwise compatible permutation set in S_14 (120/120 GF(2) rank-14 pairs), strictly improving Theorem 18 and Corollary cor:uniform15 from 15 to 16 in BOTH n=14 and (via one-vertex lift) n=15, certifies exact Mb(5) = 12 over all 60 paths, and proves exhaustive maximality of Table tab:self_ext_8 among all 20,160 undirected paths of S_8.",
+      "verification": {
+        "python": "contributions/2026-12-01_compatible-permutations-isotropic-obstruction-s14-order9-and-mb14-16-record/src/verify_compatible_perms_obstructions.py",
+        "python_sha256_16": "2305bf71b863a184",
+        "lean": "contributions/2026-12-01_compatible-permutations-isotropic-obstruction-s14-order9-and-mb14-16-record/lean/CompatiblePermsObstructions.lean",
+        "lean_theorems": [
+          "s14_size16_and_s5_size12_verified"
+        ],
+        "classical_choice": false
+      }
     }
   ],
-  "updated_at": "2026-12-01T17:10:00Z"
+  "updated_at": "2026-12-01T17:38:00Z"
 }

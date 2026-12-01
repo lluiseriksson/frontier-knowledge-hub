@@ -2146,7 +2146,29 @@
       "contribution": "contributions/2026-12-01_hat_guessing_bipartite_sharp_threshold_and_reduction/NOTE.md",
       "radar": "radar/2026-12-01_sweep127_hat_guessing_bipartite_sharp_threshold_and_reduction.md",
       "summary": "Proves He-Ido-Przybocki conjecture HG(K_{n,n})<=n for all n>=2140 (refined n>=1938) via a 5-line 2-block construction with miracle cancellation exp(-M/q)=1/256 (9.9M-fold reduction vs Prop 6's 19.24B), sharpens Lemma 3/4 & Theorem 1 (-3 -> -1) via extreme-point concavity and injective multiset bounds, proves a 2x sharper blocking-set recursion B_q(d) (exact B_2(d)=2^d, |S|/q > e^{d/q}/e), and upgrades Corollary 11 to an exact non-asymptotic reduction HG(G) <= max_j HG(K_{|A_j|,|B_j|}) (9/9 zero-Classical.choice Lean 4.36.0 theorems)."
+    },
+    {
+      "id": "OPP-2026-12-01-150",
+      "title": "Gurvich-Naumova-Parfenov-Vyalyi (arXiv:2611.40648): Complete {0,1,2} Smith Remoteness of Exact NIM(3k+1, k) & Universal 2-Column Non-Monotonicity Family",
+      "status": "completed",
+      "priority": "high",
+      "domain": "combinatorial-game-theory",
+      "source": "https://arxiv.org/abs/2611.40648",
+      "contribution": "contributions/2026-12-01_exact-nim-3k1-complete-012-remoteness-and-2col-nonmonotonicity-family/NOTE.md",
+      "radar": "radar/2026-12-01_sweep128_exact_nim_3k1_complete_012_remoteness_and_2col_nonmonotonicity_family.md",
+      "summary": "Proves universally in Lean 4 the complete 6-class closed-form Smith remoteness on {0,1,2} for Exact NIM(3k+1, k) (all k >= 2), establishes y_{k,0}=(1^{k+2},2^{2k-1}) as the unique {0,1,2} non-monotonicity obstruction (R=4 vs MSB R=1), classifies the exact 2-column family y_{k,t} for k=2..5, and isolates the 3 sporadic k=2 high-remoteness exceptions."
+    },
+    {
+      "id": "OPP-2026-12-01-151",
+      "title": "Compatible Permutations & MUBs (arXiv:2611.40762): Isotropic-Subspace Obstruction, S_14 Order-9 Resolution, Strict Mb(14),Mb(15) >= 16 Record, & Exact Mb(5) = 12",
+      "status": "completed",
+      "priority": "high",
+      "domain": "algebraic-combinatorics-boolean-functions",
+      "source": "https://arxiv.org/abs/2611.40762",
+      "contribution": "contributions/2026-12-01_compatible-permutations-isotropic-obstruction-s14-order9-and-mb14-16-record/NOTE.md",
+      "radar": "radar/2026-12-01_sweep129_compatible_permutations_isotropic_obstruction_s14_order9_and_mb14_16_record.md",
+      "summary": "Proves the universal isotropic-subspace cycle-count rank obstruction and n=2 mod 4 involution no-go theorem (resolving why all 7 order-divisible-by-9 cycle types fail in S_14 while n=12,16 sit on the boundary), constructs a Lean-4 kernel-verified 16-element compatible set in S_14 beating 15 in both n=14 and n=15, and certifies exact Mb(5)=12 and S_8 maximality."
     }
   ],
-  "updated_at": "2026-12-01T17:10:00Z"
+  "updated_at": "2026-12-01T17:38:00Z"
 }
