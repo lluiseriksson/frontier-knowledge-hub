@@ -6279,6 +6279,48 @@
         ],
         "classical_choice": false
       }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-L1-PARITY-BALANCING-PER-COORD-AND-MU-INTERPOLATION",
+      "title": "Per-Coordinate Parity Obstruction Theorem & Sharp Quantitative mu-Interpolation for l_1 Balancing (arXiv:2611.38749)",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "combinatorial-discrepancy-convex-geometry",
+      "statement": "For any n>=1 unit vectors in l_1^d (d>=2), ||V eps||_1 > d-1 for all eps forces every v_i to have a dominant coord and every dominant class S_r to have odd cardinality m_r (via per-coord invariance P_r(x')=P_r(x)), extending deterministic balancing to n=d mod 2; moreover min_eps ||V eps||_1 <= max(d-1, d-2+2*min_i ||v_i||_inf) sharply for all n>=1, d>=2.",
+      "verification": {
+        "python": "contributions/2026-12-01_l1_parity_balancing_per_coord_and_quantitative/src/verify_parity_balancing_sharp.py",
+        "python_sha256_16": "a80eb50ad0edce6e",
+        "lean": "contributions/2026-12-01_l1_parity_balancing_per_coord_and_quantitative/lean/ParityBalancingSharp.lean",
+        "lean_theorems": [
+          "per_coord_parity_forces_odd",
+          "per_coord_even_class_impossible",
+          "sumOddList_eq_two_mul_add_length",
+          "abs_add_add_abs_sub_ge_two_abs",
+          "quantitative_cone_dominant_lower",
+          "sharpness_and_tightness_kernel_cert"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-L1-PARITY-BALANCING-HOMOTOPY-FREE-LEMMA41",
+      "title": "3-Line Homotopy-Free Algebraic Proof & Quantitative Lower Bound b_j >= 2*u_j - 1 > 0 for Lemma 4.1 (arXiv:2611.38749)",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "combinatorial-discrepancy-convex-geometry",
+      "statement": "For A b = u with unit columns a_i in C_{i,+1} and unit u in C_{j,+1}, sign pairing <s, Ab> = <s, u> with s_j=-1 and s_i=sgn(b_i) proves over any ordered field without homotopy or Cramer's rule that b_j >= 2*u_j - 1 > 0 (attained with exact equality).",
+      "verification": {
+        "python": "contributions/2026-12-01_l1_parity_balancing_per_coord_and_quantitative/src/verify_parity_balancing_sharp.py",
+        "python_sha256_16": "a80eb50ad0edce6e",
+        "lean": "contributions/2026-12-01_l1_parity_balancing_per_coord_and_quantitative/lean/ParityBalancingSharp.lean",
+        "lean_theorems": [
+          "homotopy_free_bj_positive",
+          "homotopy_free_bj_quantitative"
+        ],
+        "classical_choice": false
+      }
     }
   ],
   "updated_at": "2026-12-01T17:38:00Z"
