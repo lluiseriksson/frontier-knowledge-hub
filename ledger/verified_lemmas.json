@@ -6069,6 +6069,49 @@
         ],
         "classical_choice": false
       }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-LONELY-RUNNER-SHARP-L2-L3-SIEVE",
+      "title": "559,240x Sharp L^2 Sieve F(Delta)^2 <= 30*Delta and Sublinear L^3 Sieve 3*F(Delta)^3 <= 4900*Delta (arXiv:2611.38398)",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "number-theory-combinatorics-diophantine-approximation",
+      "statement": "For F(Delta) = 2^{omega(Delta)} * Delta / phi(Delta), proves universally F(Delta)^2 <= 30*Delta (unique equality Delta=30) and 3*F(Delta)^3 <= 4900*Delta (equality Delta=210), cutting Lemma 2.6 threshold from n > 4,194,304*C to n >= 15*C/2 and n >= 15*sqrt(C).",
+      "verification": {
+        "python": "contributions/2026-12-01_lonely_runner_spectra_sharp_sieve_and_codim2/src/verify_lonely_runner_spectra_sharp.py",
+        "python_sha256_16": "5f9b0d46327fb54a",
+        "lean": "contributions/2026-12-01_lonely_runner_spectra_sharp_sieve_and_codim2/lean/LonelyRunnerSpectraSharp.lean",
+        "lean_theorems": [
+          "sieve_L2_prime_contraction",
+          "sieve_L3_prime_contraction",
+          "sieve_sharp_30_and_210_cert"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-LONELY-RUNNER-HOLDER-DUAL-AND-CODIM2-T4",
+      "title": "Holder-Dual l_1/l_inf Refinement of Lemma 2.3 and Explicit Codimension-2 Spectra in S_2(T^4) (arXiv:2611.38398)",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "number-theory-combinatorics-diophantine-approximation",
+      "statement": "Sharpens Lemma 2.3 from alpha_2/(2*||lambda||_2) to alpha_inf/(2*||lambda||_1) (1,258/1,265 strict improvements) and computes codimension-2 relative spectra S_2(H_{(1,1,1,0)}) and S_2(H_{(2,1,0,0)}) in (1/6, 1/2): 100% inside Kravitz progression 1/6+1/(9s+3), infinite connected families for all s >= 1, and disconnected Delta=5 trap yielding D=3/10.",
+      "verification": {
+        "python": "contributions/2026-12-01_lonely_runner_spectra_sharp_sieve_and_codim2/src/verify_lonely_runner_spectra_sharp.py",
+        "python_sha256_16": "5f9b0d46327fb54a",
+        "lean": "contributions/2026-12-01_lonely_runner_spectra_sharp_sieve_and_codim2/lean/LonelyRunnerSpectraSharp.lean",
+        "lean_theorems": [
+          "minor_divisibility_lemma",
+          "l2_sq_le_l1_sq_4",
+          "l2_sq_lt_l1_sq_when_two_nonzero",
+          "kravitz_progression_identity",
+          "family_H1110_connected_minor_bezout",
+          "disconnected_trap_minor_cert"
+        ],
+        "classical_choice": false
+      }
     }
   ],
   "updated_at": "2026-12-01T17:10:00Z"
