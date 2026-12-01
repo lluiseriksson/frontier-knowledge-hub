@@ -1,0 +1,94 @@
+{
+  "sha256": "daed75450aee001ec072d22bade9fe6da96ac75084b129e42a7dfbca282c8a99",
+  "status": "ALL PASS",
+  "target": "arXiv:2611.38356 (Luis Manuel Rivera, On the parity of kth roots of permutations)",
+  "theorem1_and_2_exact_valuations_and_parity_split": {
+    "exact_valuation_checks": 4870,
+    "odd_prime_parity_split_checks": 3734,
+    "prime2_parity_split_checks": 1136
+  },
+  "theorem1_artin_hasse_factorization": {
+    "ah_coeff_checks": 116,
+    "factorization_checks": 10
+  },
+  "theorem3_235_smooth_complete_zero_classification": {
+    "divisor_classes_checked": 90,
+    "stormer_pairs": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      16,
+      25,
+      81
+    ],
+    "thresholds_k": {
+      "10": 90,
+      "16": 720,
+      "2": 2,
+      "25": null,
+      "3": 6,
+      "4": 12,
+      "5": 20,
+      "6": 30,
+      "81": null,
+      "9": 72
+    },
+    "zeros_count_by_c": {
+      "2": 90,
+      "3": 72,
+      "4": 60,
+      "5": 50,
+      "6": 48,
+      "9": 36,
+      "10": 36,
+      "16": 18,
+      "25": 0,
+      "81": 0
+    }
+  },
+  "theorem4_universal_non_monotonicity_pA_m": {
+    "even_prime_powers": {
+      "2": {
+        "jump_1": "1/12",
+        "jump_2": "-1/30",
+        "window_verified_up_to_k": 1
+      },
+      "4": {
+        "jump_1": "1/576",
+        "jump_2": "-1/1440",
+        "window_verified_up_to_k": 3
+      },
+      "8": {
+        "jump_1": "1/15482880",
+        "jump_2": "-1/38707200",
+        "window_verified_up_to_k": 7
+      }
+    },
+    "odd_prime_powers": {
+      "3^1": {
+        "exact_binom_verified_1_to": 2,
+        "first_exp_m_shift_at_m": "1/162",
+        "kappa_1": "-1/3"
+      },
+      "3^2": {
+        "exact_binom_verified_1_to": 8,
+        "first_exp_m_shift_at_m": "1/7142567040",
+        "kappa_1": "-1/3"
+      },
+      "5^1": {
+        "exact_binom_verified_1_to": 4,
+        "first_exp_m_shift_at_m": "1/375000",
+        "kappa_1": "-1/5"
+      },
+      "7^1": {
+        "exact_binom_verified_1_to": 6,
+        "first_exp_m_shift_at_m": "1/4150656720",
+        "kappa_1": "-1/7"
+      }
+    }
+  }
+}

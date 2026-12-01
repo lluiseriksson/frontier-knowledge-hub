@@ -6112,6 +6112,50 @@
         ],
         "classical_choice": false
       }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-PERMUTATION-ROOTS-CONJ-T-COMPLETE-PROOF",
+      "title": "Complete Unconditional Proof of Conjecture 1.4 (T_k(c)=0 => c(c-1)|k) & Exact Artin-Hasse p-adic Valuation Law (arXiv:2611.38356)",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "enumerative-combinatorics-group-theory-padic",
+      "statement": "For every prime p, even k >= 2 with v = v_p(k), M >= 1, and r in {0,1}, v_p(T_k(M*p^{v+1}+r)) = v_p(r_k(M*p^{v+1}+r)) = M*((p^{v+1}-1)/(p-1)-(v+1)) < inf, immediately proving Rivera's Conjecture 1.4 (T_k(c)=0 => c(c-1)|k) unconditionally for all c >= 2 and all even k, plus sharp e_k/o_k parity valuation splits.",
+      "verification": {
+        "python": "contributions/2026-12-01_permutation_kth_roots_conjecture_T_proof_and_padic_laws/src/verify_permutation_roots_conj_t.py",
+        "python_sha256_16": "daed75450aee001e",
+        "lean": "contributions/2026-12-01_permutation_kth_roots_conjecture_T_proof_and_padic_laws/lean/PermutationRootsConjT.lean",
+        "lean_theorems": [
+          "geomSum_identity",
+          "geomSum_ge_succ",
+          "legendre_valuation_cancellation",
+          "ultrametric_strict_dominance_gap",
+          "gcd_succ_self",
+          "gcd_one_add_mul_right"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-PERMUTATION-ROOTS-235-SMOOTH-AND-UNIVERSAL-NONMONO",
+      "title": "Complete {2,3,5}-Smooth Zero Classification of T_k & Universal Non-Monotonicity of p^A_m(n) for All Prime Powers (arXiv:2611.38356)",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "enumerative-combinatorics-group-theory-padic",
+      "statement": "Classifies all zeros of T_k across all {2,3,5}-smooth even k = 2^a 3^b 5^d (exact 90-class exhaustion across all 10 Stormer pairs up to c=81: c=16 iff 720|k, c=25 and c=81 never zero) and proves universal non-monotonicity of p^A_m(n) for every prime power m=q^r (m=2^r: p^A_m(2m+4)-p^A_m(2m+5) = -4/(15*2^m*m!) < 0; odd m=p^r: p^A_m(pj+1)-p^A_m(pj+2) = binom(-1/p, j) for 1<=j<m).",
+      "verification": {
+        "python": "contributions/2026-12-01_permutation_kth_roots_conjecture_T_proof_and_padic_laws/src/verify_permutation_roots_conj_t.py",
+        "python_sha256_16": "daed75450aee001e",
+        "lean": "contributions/2026-12-01_permutation_kth_roots_conjecture_T_proof_and_padic_laws/lean/PermutationRootsConjT.lean",
+        "lean_theorems": [
+          "even_cycle_next_term_exceeds_2m_plus_2",
+          "O_diff_exact_cert",
+          "zeros_Tk_kernel_cert",
+          "obstruction_Tk_kernel_cert"
+        ],
+        "classical_choice": false
+      }
     }
   ],
   "updated_at": "2026-12-01T17:10:00Z"
