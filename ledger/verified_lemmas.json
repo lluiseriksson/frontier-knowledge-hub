@@ -7630,6 +7630,27 @@
       "lean_axioms": "0 Classical.choice (1/9 strictly 0-axiom, 8/9 [propext, Quot.sound])",
       "cert_sha256": "64340f8bdb8dc8a3a79e00c65a3357e8f033eb3765749c34bf2e188ca3081f7e",
       "status": "VERIFIED"
+    },
+    {
+      "id": "LEM-2026-12-01-166",
+      "contribution": 166,
+      "source": "arXiv:2611.41712",
+      "title": "Interlacing Entropy Sandwich (Open Problem 1), Degree-k Renyi Asymptotics (Open Problem 2), and Shapley Conditioning Asymmetry (Open Problem 3)",
+      "verifier": "contributions/2026-12-01_cut_rank_harsanyi_open_problems/src/verify_cut_rank_harsanyi_open_problems.py",
+      "lean_file": "contributions/2026-12-01_cut_rank_harsanyi_open_problems/lean/CutRankHarsanyiOpenProblems.lean",
+      "theorems": [
+        "CutRankHarsanyiOpenProblems.interlacing_lower_convex_decomp",
+        "CutRankHarsanyiOpenProblems.interlacing_upper_tail_decomp",
+        "CutRankHarsanyiOpenProblems.spectral_p1_upper_and_quad_bound",
+        "CutRankHarsanyiOpenProblems.interlacing_sumSq_superadd",
+        "CutRankHarsanyiOpenProblems.degree_k_uniform_ln3_ceiling",
+        "CutRankHarsanyiOpenProblems.shapley_Mx_det_and_trace_bound",
+        "CutRankHarsanyiOpenProblems.shapley_forward_exponential_ratio",
+        "CutRankHarsanyiOpenProblems.open_problems_exact_certificates"
+      ],
+      "lean_axioms": "0 Classical.choice (1/8 strictly 0-axiom, 1/8 [propext]-only, 6/8 [propext, Quot.sound])",
+      "cert_sha256": "902cea1e10337aa761d5995adcc1c500f0a29e4c3f50be0e39b57f02c76e8cc1",
+      "status": "VERIFIED"
     }
   ],
   "updated_at": "2026-12-01T21:12:41Z"

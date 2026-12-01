@@ -223,6 +223,7 @@ gh api repos/lluiseriksson/frontier-knowledge-hub/contents/dispatch/agent_opport
 | 163 | `2026-12-01_penny_arrangements_open_problem_and_radius_sharp` | `arXiv:2611.41704` (Bachmann–Meijer–Miltzow–Paul–Terziadis–Vazquez Alferez, Penny-Arrangements) | Sharp dichotomy for lines 567–571 Open Problem (fixed-center circularizability): complete collinear centers reduce in $u_i=r_i^2$ to strict convex QCQP (in P), while non-collinear fails convexity in BOTH $r$- & $u$-space + disconnects slices already at minimal $n=3$ (5–5–6 triangle, 0-axiom Lean cert); explicit Sec 3.3 finite radius $r>4R_B^2/(3\delta)$ + live 8-circle 48-crossing exact realization (`6/6` Lean 4.36.0, `0 Classical.choice`) |
 | 164 | `2026-12-01_lwe_junta_hardness_centered_rounding_sharp` | `arXiv:2611.41514` (Hardness of Learning Juntas & Decision Trees from Subexponential LWE) | Centered floor-rounding shift $-\frac{J-1}{2B}$ halves Lemma A.2 error at zero bit cost, cutting alphabet $B$ `8x` ($64J\to 8(J+1)$, `3` bits saved/block); doubled block length $t^*$ cuts junta size $K$ **`2.99x`** (`1131->378` at $n=1024$); optimal Chernoff $\lambda=15/16$ boosts Lemma A.1 exponent `>2.12x`; live 2,000-ciphertext Regev cert (`5/5` Lean 4.36.0, `0 Classical.choice`) |
 | **165** | `arXiv:2611.41740` (Babaioff & Frosh — Truthful MMS Impossibility) | **Global $q$-Replica Constant $\Omega(1)$ Slack ($\Theta(n)$ Upgrade)** + **Constructive Finite-$\tau$ Public Strict Ranking (0 Compactness)** + **Tightened $n \in \{2,3\}$ Quadratic Slack (`1.35×–1.50×` / `1.10×`)** + **Farkas `9/10` Optimality** | `contributions/2026-12-01_tie_mms_constant_slack_sharp/` (`verify_tie_mms_constant_slack_sharp.py` `ALL PASS`, `TIEMMSConstantSlackSharp.lean` `9/9` thms, `0 Classical.choice`, `1/9` 0-axiom) |
+| **166** | `arXiv:2611.41712` (Katar — Cut Rank & Harsanyi Interactions) | **Resolves Open Problems 1, 2 & 3**: proves $0 \le S^{(1)} - \gamma S^{(1)}(C^F) \le \min(h(\gamma)+(1-\gamma)\ln 2, \ln 3)$ + two-sided $\alpha>1$ spectral bounds; uniform degree-$k$ $\Phi_\alpha^{(k)} - \ln\rho_k \to \frac{\alpha}{1-\alpha}\ln\gamma$; Shapley conditioning asymmetry (forward $[2^{N/2}, \varphi^N]$ vs inverse **super-exponential** $|B_N| > 2N!/(2\pi)^N$) | `contributions/2026-12-01_cut_rank_harsanyi_open_problems/` (`verify_cut_rank_harsanyi_open_problems.py` `ALL PASS`, `CutRankHarsanyiOpenProblems.lean` `8/8` thms, `0 Classical.choice`, `1/8` 0-axiom) |
 ---
 
 ## Reproducing Local Verification
@@ -900,6 +901,10 @@ lean -DwarningAsError=true contributions/2026-12-01_lwe_junta_hardness_centered_
 # Contribution #165: Truthful MMS constant-slack q-replica & constructive public-ranking sharpenings (arXiv:2611.41740)
 python -W error contributions/2026-12-01_tie_mms_constant_slack_sharp/src/verify_tie_mms_constant_slack_sharp.py
 lean -DwarningAsError=true contributions/2026-12-01_tie_mms_constant_slack_sharp/lean/TIEMMSConstantSlackSharp.lean
+
+# Contribution #166: Cut rank & Harsanyi interactions — Open Problems 1, 2, 3 resolved (arXiv:2611.41712)
+python -W error contributions/2026-12-01_cut_rank_harsanyi_open_problems/src/verify_cut_rank_harsanyi_open_problems.py
+lean -DwarningAsError=true contributions/2026-12-01_cut_rank_harsanyi_open_problems/lean/CutRankHarsanyiOpenProblems.lean
 
 # Run full hub integrity suite
 python scripts/verify_hub.py --with-lean

@@ -2655,6 +2655,27 @@
       "lean_theorems": 9,
       "lean_classical_choice": 0,
       "summary": "Upgraded general-n approximate-TIE slack for alpha > 9/10 from O(1/n) to constant Omega(1) via Global q-Replica Core Obstruction (floor(n/3)x gain, m<=8n/3); eliminated Bolzano-Weierstrass compactness with explicit finite tau_0; tightened n=2 (1.3546x-1.5000x) and n=3 (1.1008x) quadratic slack bounds; proved Farkas (6,1,3) minimax optimality of 9/10 on 8-good core."
+    },
+    {
+      "id": "OPP-2026-12-01-189",
+      "date": "2026-12-01",
+      "sweep": 165,
+      "contribution": 166,
+      "source": "arXiv:2611.41712",
+      "title": "Complete Unconditional Resolution of Open Problems 1, 2, and 3 on Cut Rank, Cross-Cut Entropy, and Shapley Interaction Conditioning (Oguzhan Katar)",
+      "domain": "cs.LG / cs.GT / tensor-networks / cooperative-games",
+      "status": "completed_verified",
+      "artifacts": [
+        "contributions/2026-12-01_cut_rank_harsanyi_open_problems/NOTE.md",
+        "contributions/2026-12-01_cut_rank_harsanyi_open_problems/src/verify_cut_rank_harsanyi_open_problems.py",
+        "contributions/2026-12-01_cut_rank_harsanyi_open_problems/lean/CutRankHarsanyiOpenProblems.lean",
+        "contributions/2026-12-01_cut_rank_harsanyi_open_problems/certificates/cut_rank_harsanyi_open_problems_cert.json",
+        "radar/2026-12-01_sweep165_cut_rank_harsanyi_open_problems.md"
+      ],
+      "sha256": "902cea1e10337aa761d5995adcc1c500f0a29e4c3f50be0e39b57f02c76e8cc1",
+      "lean_theorems": 8,
+      "lean_classical_choice": 0,
+      "summary": "Unconditionally resolved Open Problems 1, 2, and 3 of arXiv:2611.41712: proved both halves of 0 <= S^(1) - gamma*S^(1)(C^F) <= min(h(gamma)+(1-gamma)ln 2, ln 3) plus two-sided alpha>1 spectral sandwiches; proved uniform boundedness and exact limit (alpha/(1-alpha))*ln(gamma) of Phi_alpha^(k)(gamma;a,b) - ln rho_k(a,b); established sharp conditioning asymmetry for Shapley interaction index vs value tensor (forward exponential [2^(N/2), phi^N], inverse super-exponential |B_N| > 2*N!/(2pi)^N)."
     }
   ],
   "updated_at": "2026-12-01T21:12:41Z"
