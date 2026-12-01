@@ -1,0 +1,443 @@
+{
+  "arithmetic": "exact Z/Q (zero floats)",
+  "overall": "ALL PASS",
+  "sha256": "4aea957073854ad64976165263ab2a5002ff3d386df53584a821b4e0df19e7ae",
+  "target_paper": "arXiv:2611.41764 (Basu-Mulrenin-Reiher-Rodl-Sales-Schacht: Ramsey sets which are not canonically Ramsey)",
+  "theorem_1_multipart_palette_threshold": {
+    "bucket_collapse_checks": 84,
+    "exhaustive_pigeonhole": [
+      {
+        "base_copies_C_cstar_m": 3,
+        "c_star": 3,
+        "m": 2,
+        "maps_checked": 8,
+        "r": 2
+      },
+      {
+        "base_copies_C_cstar_m": 10,
+        "c_star": 5,
+        "m": 3,
+        "maps_checked": 32,
+        "r": 2
+      },
+      {
+        "base_copies_C_cstar_m": 35,
+        "c_star": 7,
+        "m": 4,
+        "maps_checked": 128,
+        "r": 2
+      },
+      {
+        "base_copies_C_cstar_m": 6,
+        "c_star": 4,
+        "m": 2,
+        "maps_checked": 81,
+        "r": 3
+      },
+      {
+        "base_copies_C_cstar_m": 35,
+        "c_star": 7,
+        "m": 3,
+        "maps_checked": 2187,
+        "r": 3
+      },
+      {
+        "base_copies_C_cstar_m": 10,
+        "c_star": 5,
+        "m": 2,
+        "maps_checked": 1024,
+        "r": 4
+      }
+    ],
+    "hypergraph_witnesses": [
+      {
+        "c_star_rainbow_exact": true,
+        "edges": 10,
+        "m": 3,
+        "r": 2,
+        "r_ramsey": true,
+        "vertices": 5
+      },
+      {
+        "c_star_rainbow_exact": true,
+        "edges": 35,
+        "m": 3,
+        "r": 3,
+        "r_ramsey": true,
+        "vertices": 7
+      },
+      {
+        "c_star_rainbow_exact": true,
+        "edges": 35,
+        "m": 4,
+        "r": 2,
+        "r_ramsey": true,
+        "vertices": 7
+      }
+    ],
+    "status": "PASS"
+  },
+  "theorem_2_sharp_base_2k_minus_1": {
+    "exact_geom_bound_checks": 322,
+    "exhaustive_cube_checks": [
+      {
+        "T": 5,
+        "k": 3,
+        "mode": "sharp_2k_minus_1",
+        "n": 2,
+        "non_quasiline_APs": 0,
+        "total_k_APs": 8
+      },
+      {
+        "T": 4,
+        "k": 3,
+        "mode": "fail_2k_minus_2",
+        "n": 2,
+        "non_quasiline_APs": 4,
+        "total_k_APs": 12
+      },
+      {
+        "T": 5,
+        "k": 3,
+        "mode": "sharp_2k_minus_1",
+        "n": 3,
+        "non_quasiline_APs": 0,
+        "total_k_APs": 49
+      },
+      {
+        "T": 4,
+        "k": 3,
+        "mode": "fail_2k_minus_2",
+        "n": 3,
+        "non_quasiline_APs": 48,
+        "total_k_APs": 97
+      },
+      {
+        "T": 5,
+        "k": 3,
+        "mode": "sharp_2k_minus_1",
+        "n": 4,
+        "non_quasiline_APs": 0,
+        "total_k_APs": 272
+      },
+      {
+        "T": 4,
+        "k": 3,
+        "mode": "fail_2k_minus_2",
+        "n": 4,
+        "non_quasiline_APs": 428,
+        "total_k_APs": 700
+      },
+      {
+        "T": 7,
+        "k": 4,
+        "mode": "sharp_2k_minus_1",
+        "n": 2,
+        "non_quasiline_APs": 0,
+        "total_k_APs": 10
+      },
+      {
+        "T": 6,
+        "k": 4,
+        "mode": "fail_2k_minus_2",
+        "n": 2,
+        "non_quasiline_APs": 5,
+        "total_k_APs": 15
+      },
+      {
+        "T": 7,
+        "k": 4,
+        "mode": "sharp_2k_minus_1",
+        "n": 3,
+        "non_quasiline_APs": 0,
+        "total_k_APs": 76
+      },
+      {
+        "T": 6,
+        "k": 4,
+        "mode": "fail_2k_minus_2",
+        "n": 3,
+        "non_quasiline_APs": 65,
+        "total_k_APs": 141
+      },
+      {
+        "T": 9,
+        "k": 5,
+        "mode": "sharp_2k_minus_1",
+        "n": 2,
+        "non_quasiline_APs": 0,
+        "total_k_APs": 12
+      },
+      {
+        "T": 8,
+        "k": 5,
+        "mode": "fail_2k_minus_2",
+        "n": 2,
+        "non_quasiline_APs": 6,
+        "total_k_APs": 18
+      }
+    ],
+    "sample_counterexamples": [
+      {
+        "T_fail": 4,
+        "common_diff": 2,
+        "k": 3,
+        "values": [
+          5,
+          7,
+          9
+        ],
+        "words": [
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "T_fail": 6,
+        "common_diff": 3,
+        "k": 4,
+        "values": [
+          7,
+          10,
+          13,
+          16
+        ],
+        "words": [
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ]
+      },
+      {
+        "T_fail": 8,
+        "common_diff": 4,
+        "k": 5,
+        "values": [
+          9,
+          13,
+          17,
+          21,
+          25
+        ],
+        "words": [
+          [
+            1,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ]
+      },
+      {
+        "T_fail": 10,
+        "common_diff": 5,
+        "k": 6,
+        "values": [
+          11,
+          16,
+          21,
+          26,
+          31,
+          36
+        ],
+        "words": [
+          [
+            1,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            6,
+            3
+          ]
+        ]
+      }
+    ],
+    "status": "PASS",
+    "universal_counterexample_checks": 140
+  },
+  "theorem_3_ordered_graph_2part_canonicality_and_ev_inseparability": {
+    "diamond_forest_parasitic_3color_witness": {
+      "graph": "K_4 - e",
+      "parasitic_colors": [
+        1,
+        2,
+        3
+      ],
+      "parasitic_edge_count": 5,
+      "parasitic_vertices": [
+        0,
+        2,
+        3,
+        5
+      ]
+    },
+    "exact_Ncan_eq_2_graphs": [
+      {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "n": 3
+      },
+      {
+        "edges": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "n": 4
+      }
+    ],
+    "exhaustive_ordered_2conn_stats": {
+      "n=3": {
+        "max_canonical_2_partitions": 2,
+        "min_noncanonical_2_partitions_ev_insep": 1,
+        "ordered_2_connected": 1,
+        "ordered_ev_inseparable": 1
+      },
+      "n=4": {
+        "max_canonical_2_partitions": 2,
+        "min_noncanonical_2_partitions_ev_insep": 5,
+        "ordered_2_connected": 10,
+        "ordered_ev_inseparable": 4
+      },
+      "n=5": {
+        "max_canonical_2_partitions": 1,
+        "min_noncanonical_2_partitions_ev_insep": 15,
+        "ordered_2_connected": 238,
+        "ordered_ev_inseparable": 78
+      }
+    },
+    "status": "PASS"
+  },
+  "theorem_4_dgpv_affine_dependence_dichotomy_and_hypercube": {
+    "affinely_independent_all_canonical": {
+      "2D_corner": {
+        "dgpv_canonical_partitions": 5,
+        "noncanonical_partitions": 0,
+        "size": 3,
+        "total_partitions_bell": 5
+      },
+      "3D_simplex": {
+        "dgpv_canonical_partitions": 15,
+        "noncanonical_partitions": 0,
+        "size": 4,
+        "total_partitions_bell": 15
+      },
+      "4D_simplex": {
+        "dgpv_canonical_partitions": 52,
+        "noncanonical_partitions": 0,
+        "size": 5,
+        "total_partitions_bell": 52
+      }
+    },
+    "circuit_singleton_noncanonical_checks": 20,
+    "hypercube_exact_2partition_counts": [
+      {
+        "canonical_2_partitions": 1,
+        "d": 1,
+        "noncanonical_2_partitions": 0,
+        "total_2_partitions": 1,
+        "vertices": 2
+      },
+      {
+        "canonical_2_partitions": 2,
+        "d": 2,
+        "noncanonical_2_partitions": 5,
+        "total_2_partitions": 7,
+        "vertices": 4
+      },
+      {
+        "canonical_2_partitions": 3,
+        "d": 3,
+        "noncanonical_2_partitions": 124,
+        "total_2_partitions": 127,
+        "vertices": 8
+      },
+      {
+        "canonical_2_partitions": 4,
+        "d": 4,
+        "noncanonical_2_partitions": 32763,
+        "total_2_partitions": 32767,
+        "vertices": 16
+      }
+    ],
+    "status": "PASS"
+  }
+}
