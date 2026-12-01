@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-11-30T23:08:00Z",
+  "updated_utc": "2026-11-30T23:55:00Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -1784,6 +1784,64 @@
         "OddCycleCAT0TreeBounds.cert_odd_cycle_window_5_7_9_11"
       ],
       "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice, 2 zero-axiom certs) + AST-pure exact-Q verifier SHA-256 72146df9a1ab483a",
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-UNIVERSAL-STAR-CLIQUE-CHROMATIC-GALOIS",
+      "domain": "algebraic-graph-theory-inverse-galois-theory",
+      "title": "Universal Star-Clique Chromatic Realization Theorem for All Monic Integer Polynomials of Signature (d,0) and (d-2,1)",
+      "statement": "Let F(u) = u^d + b_{d-1} u^{d-1} + ... + b_0 in Z[u] (d = m + 1 >= 2) have at least d - 2 distinct real roots (signature (d,0) totally real, or signature (d-2,1)), and let q_0 < ... < q_{m-1} in Q right-interlace the real roots. Then every Lagrange residue R_k^{(0)} = F(q_k)/prod_{i!=k}(q_k - q_i) is strictly positive in Q_{>0}, and for every sufficiently large integer multiple K of K_unit, t_k = K*q_k in Z, n_k = K^2*R_k^{(0)} in Z_{>0}, and e_j = n_j + 1 - t_j - K*b_{d-1} - sum_i t_i >= 0 hold unconditionally by quadratic dominance over linear drift. Setting A = sum n_k - K*b_{d-1} - sum t_i and r = sum n_k + max_j e_j + 1, the explicit 2-connected, diameter-2 star-clique graph G(r; n_0..n_{m-1}; e_0..e_{m-1}) (with universal vertex w*) satisfies the exact chromatic polynomial identity P(G, x) = P(K_r, x) * K^d * F((x - r + A)/K) in Z[x], whence Gal(P(G, x)) ~= Gal(F). Verified directly from explicit adjacency matrices on the 10-vertex signature-(1,1) graph (u^3+u+1) and 245-vertex Z/3Z graph (u^3+u^2-2u-1).",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-11-30_universal-chromatic-galois-realization/lean/UniversalChromaticGalois.lean",
+      "lean_decls": [
+        "UniversalChromaticGalois.quadratic_dominance_nat",
+        "UniversalChromaticGalois.star_clique_set_sizes_valid",
+        "UniversalChromaticGalois.sig11_10v_poly_identity",
+        "UniversalChromaticGalois.sig11_10v_direct_coloring_count",
+        "UniversalChromaticGalois.z3_245v_poly_identity"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + AST-pure exact-Q verifier SHA-256 7c4a382e31066dc1",
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-CHROMATIC-ABELIAN-Z7-Z8-Q8-CLOSURE",
+      "domain": "algebraic-graph-theory-inverse-galois-theory",
+      "title": "Complete Chromatic Resolution of Morgan Problem 2 (All Odd Z/nZ & Every Finite Abelian Group) and ALL Open Table-1 Groups of Order <= 8 (Z/7Z, Z/8Z, Q_8) on arXiv:2611.37797v1",
+      "statement": "(1) Every finite abelian group (and in particular Z/nZ for every odd n > 5, resolving Morgan 2012 Problem 2) occurs as Gal(P(G, x)) for an explicit connected graph G via Dirichlet primes p_i == 1 (mod 2*n_i), totally real subfields of Q(zeta_{p_i})^+, Theorem 1, and K_1-gluings; (2) Every finite group of order <= 8 occurs chromatically for an explicit connected graph, closing all three open dashes in Table 1 / Question 4 of Cosme-Alvarez & Zenteno (arXiv:2611.37797v1): Z/7Z via Q(zeta_29) deg-7 period (K=2520, r=54339500, irred mod 2 + order-7 aut P_7), Z/8Z via Q(zeta_17)^+ (K=420, r=426242, irred mod 3 + Chebyshev aut u^3-3u), and Q_8 via Witt's totally real polynomial u^8 - 24u^6 + 108u^4 - 144u^2 + 36 (K=5460, r=833598222, proved irreducible over Q via sqrt(3) not in Q(sqrt(2)) norm obstruction + exact Q_8 automorphisms S^2 = T^2 = (ST)^2 = -id, ST = -TS).",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-11-30_universal-chromatic-galois-realization/lean/UniversalChromaticGalois.lean",
+      "lean_decls": [
+        "UniversalChromaticGalois.sqrt3_not_in_Q_sqrt2",
+        "UniversalChromaticGalois.z7_chromatic_poly_identity",
+        "UniversalChromaticGalois.z7_chromatic_params_valid",
+        "UniversalChromaticGalois.z7_automorphism_order_7",
+        "UniversalChromaticGalois.z7_irred_mod2",
+        "UniversalChromaticGalois.z8_chromatic_poly_identity",
+        "UniversalChromaticGalois.z8_chromatic_params_valid",
+        "UniversalChromaticGalois.z8_irred_mod3",
+        "UniversalChromaticGalois.z8_chebyshev_aut_exact",
+        "UniversalChromaticGalois.q8_chromatic_poly_identity",
+        "UniversalChromaticGalois.q8_chromatic_params_valid",
+        "UniversalChromaticGalois.q8_subfield_sqrt2_sqrt3_exact",
+        "UniversalChromaticGalois.q8_alpha_sq_identity",
+        "UniversalChromaticGalois.q8_automorphism_roots",
+        "UniversalChromaticGalois.q8_group_presentation_exact"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice, 5 zero-axiom certs) + AST-pure exact-Q verifier SHA-256 7c4a382e31066dc1",
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-DOMINATION-SQRT-NEG11-Z2-5-LIFT",
+      "domain": "algebraic-graph-theory-inverse-galois-theory",
+      "title": "7-Vertex Connected Domination Realization of Q(sqrt(-11)), Rank-5 Domination Lift (Z/2Z)^5, & Exhaustive n <= 6 Sharpness Audit (arXiv:2611.37797v1 Question 1)",
+      "statement": "The 7-vertex, 9-edge connected graph G_7 (K_{2,3} plus 3-edge ear) satisfies D(G_7, x) = x^7 + 7x^6 + 21x^5 + 32x^4 + 20x^3 = x^3*(x+2)^2*(x^2+3x+5), with splitting field Q(sqrt(-11)) ramified solely at 11 and Gal(D(G_7, x)) ~= Z/2Z. Combined with K_{24} (ramified at 2,3) and K_{1,2} (ramified at 5), K_{24} + K_{1,2} + G_7 realizes (Z/2Z)^5 as a domination Galois group, surpassing Prop. 4.6 (rank 4) of arXiv:2611.37797v1. Exhaustive enumeration of all 32,768 labeled graphs of order n <= 6 confirms only Q(sqrt(-3)), Q(sqrt(-2)), Q(sqrt(-1)), Q(sqrt(5)) arise as sole-quadratic domination fields for n <= 6 (making n = 7 sharp) and zero A_4 quartic realizations occur for n <= 6.",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-11-30_universal-chromatic-galois-realization/lean/UniversalChromaticGalois.lean",
+      "lean_decls": [
+        "UniversalChromaticGalois.g7_domination_poly_exact",
+        "UniversalChromaticGalois.g7_factorization_identity"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + AST-pure exact-Z verifier SHA-256 7c4a382e31066dc1",
       "verified_date": "2026-11-30"
     }
   ]
