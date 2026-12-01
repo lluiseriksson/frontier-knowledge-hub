@@ -6901,6 +6901,47 @@
       ],
       "axioms": "0 Classical.choice",
       "cert_sha256": "575af2470b0cc00a901c952b99d9a02174146c0b962754a9db009764620c4efc"
+    },
+    {
+      "id": "LEM-2026-12-01-S144-01",
+      "contribution": 151,
+      "source": "arXiv:2611.40106",
+      "name": "Exact Joint Polytope Bound h(G) + dl(G) <= 10 (Impossibility of (5, 6))",
+      "statement": "Every finite solvable group G with square-free gcd(chi(1), cod(chi)) satisfies h(G) + dl(G) <= 10; (5, 6) is eliminated by Goursat subdirect product obstructions in Way A (prime 3) and Way B (prime 2).",
+      "lean_theorems": [
+        "SolvableGcdPolytope.goursat_way_b_prime2_obstruction",
+        "SolvableGcdPolytope.goursat_way_a_prime3_obstruction",
+        "SolvableGcdPolytope.polytope_5_6_unique_eliminated"
+      ],
+      "axioms": "0 Classical.choice",
+      "cert_sha256": "0445cf7618513ed38793d43853d11a1a0852111909041fd78fe6db625d697bbb"
+    },
+    {
+      "id": "LEM-2026-12-01-S144-02",
+      "contribution": 151,
+      "source": "arXiv:2611.40106",
+      "name": "56,019,488,366x Minimal-Order Collapse for dl(G)=6 via Explicit SL_3(F_7) Generators",
+      "statement": "Constructs explicit SL_3(F_7) generators X,Y,A,B for H = 3^{1+2}_+ rtimes Q_8 (ord 216), slashing Prop 4.2 order from 433^6*216 to minimal 7^6*216 = 25,412,184 (p=7 exact minimum).",
+      "lean_theorems": [
+        "SolvableGcdPolytope.minimal_prime_p7_for_order3_scalar",
+        "SolvableGcdPolytope.order_collapse_56_billion_cert",
+        "SolvableGcdPolytope.explicit_sl3_gf7_H216_kernel_cert"
+      ],
+      "axioms": "0-axiom (kernel rfl) + 0 Classical.choice",
+      "cert_sha256": "0445cf7618513ed38793d43853d11a1a0852111909041fd78fe6db625d697bbb"
+    },
+    {
+      "id": "LEM-2026-12-01-S144-03",
+      "contribution": 151,
+      "source": "arXiv:2611.40106",
+      "name": "Extreme Corner (4, 6) Realization & Prop 4.1 q=3 Obstruction",
+      "statement": "Realizes (h, dl) = (4, 6) via explicit SL_5(F_11) generators of 5^{1+2}_+ rtimes SL_2(3) (|G|=483,153,000) completing all 13 feasible pairs, and certifies q=3 failure in Prop 4.1 (9 | gcd(36, 43218)).",
+      "lean_theorems": [
+        "SolvableGcdPolytope.sf_prime_cube_sufficient",
+        "SolvableGcdPolytope.naive_c3_s4_counterexample_cert"
+      ],
+      "axioms": "0-axiom + 0 Classical.choice",
+      "cert_sha256": "0445cf7618513ed38793d43853d11a1a0852111909041fd78fe6db625d697bbb"
     }
   ],
   "updated_at": "2026-12-01T18:35:00Z"
