@@ -1,0 +1,54 @@
+{
+  "overall": "ALL PASS",
+  "sha256": "a03abadf85ae81bf223e0f9f360b9816ffc3533e84f78c7769bc23aa33351bea",
+  "target_paper": "arXiv:2611.41602",
+  "theorem_1_3_16_and_q1_global_optimum": {
+    "copies_per_bit_bracket": [
+      "7.0413",
+      "7.0414"
+    ],
+    "high_prob_forests_gain_gt": "4.54x",
+    "high_prob_small_cut_gain_gt": "11.36x",
+    "min_isolation_prob_at_1024": "1539/8192",
+    "rand_upper_small_cut_gain_gt": "17.04x",
+    "s_values_verified_gt_3_16": 1024,
+    "status": "PASS"
+  },
+  "theorem_2_deterministic_lb_2x_4x": {
+    "dense_snapshots": {
+      "n=101": {
+        "bits_new": 2342,
+        "bits_orig": 625,
+        "gain_floor_hundredths": "3.74x"
+      },
+      "n=201": {
+        "bits_new": 9634,
+        "bits_orig": 2500,
+        "gain_floor_hundredths": "3.85x"
+      },
+      "n=41": {
+        "bits_new": 349,
+        "bits_orig": 100,
+        "gain_floor_hundredths": "3.49x"
+      }
+    },
+    "sparse_n1001_k4": {
+      "bits_new": 24991,
+      "bits_orig": 13119,
+      "gain_floor_hundredths": "1.90x"
+    },
+    "status": "PASS"
+  },
+  "theorem_3_4_backbone_cert_and_fp_decoder": {
+    "cert_stored_edges": 73,
+    "connected_backbone_tight_active": 7,
+    "deletions_executed": 6,
+    "disconnected_backbone_tight_active": 12,
+    "exact_component_match": true,
+    "fp_singletons_decoded_exact": 72,
+    "reinsertions_executed": 4,
+    "status": "PASS",
+    "stream_final_edges": 72
+  },
+  "title": "Space-Optimal Spanning Tree Algorithms in Bounded-Deletion Streams"
+}
