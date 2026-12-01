@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-01T07:36:00Z",
+  "updated_utc": "2026-12-01T07:58:00Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -31,7 +31,8 @@
     "radar/2026-12-01_sweep49_welsh_chromatic_golden_threshold_wheels_cliquesums_bipartite.md",
     "radar/2026-12-01_sweep53_grassmannian_so3_design_curves_sharp_bounds.md",
     "radar/2026-12-01_sweep54_dual_chow_coloop_paving_and_rank4_barriers.md",
-    "radar/2026-12-01_sweep55_mms_conjecture_formal_audit_and_effective_stability.md"
+    "radar/2026-12-01_sweep55_mms_conjecture_formal_audit_and_effective_stability.md",
+    "radar/2026-12-01_sweep56_fractional_clique_packings_stability_and_turan_deficit.md"
   ],
   "repo_index": "index/lluis_repos_map.json",
   "repo_index_count": 244,
@@ -1090,6 +1091,24 @@
         "Tighten the gap between C_opt >= 209/34 (~6.15) and C_Bern <= 201 by retaining the -d_+^3 term in E Y^4 / lambda <= K d^2 - d_+^3 and the unlinearized Prop 2.1 spectral bound",
         "Determine whether a sharper lower bound on g(N, k) for 2k < N < 3k pushes Milojevic-Sudakov strictly past p = 1/4 (beyond T = 4)",
         "Replace the finite-pocket ceiling on 3 <= k <= 6, 4k <= n <= 34 with a direct LP/exact bound <= 1201"
+      ]
+    },
+    {
+      "id": "OPP-2026-12-01-73",
+      "recommended_node": "MSI",
+      "priority": "HIGHEST",
+      "readiness": "PRE_ARCHIVE_COMPLETE_READY_FOR_PAPER_PACKAGING",
+      "title": "Sharp Fractional Clique Packings: Complete Equality Classification (M = r, r+1), Universal Johnson-Scheme Saturation & Exact Local L^2 Stability (M >= r+2), Exact Finite-Turan Deficit Law, & Gram/Multi-Scale Chord Barriers (arXiv:2611.41062v1)",
+      "source": "arXiv:2611.41062v1 (J. He & F. Ma, Nov 2026 — Sharp fractional clique packings in clique-free graphs) (Contribution #65, Radar Sweep #56)",
+      "contribution_path": "contributions/2026-12-01_fractional-clique-packings-stability-johnson-inverse-and-turan-deficit/NOTE.md",
+      "lean_path": "contributions/2026-12-01_fractional-clique-packings-stability-johnson-inverse-and-turan-deficit/lean/FractionalCliquePackings.lean",
+      "verifier_path": "contributions/2026-12-01_fractional-clique-packings-stability-johnson-inverse-and-turan-deficit/src/verify_fractional_clique_packings.py",
+      "sha256_digest": "016b3820a2074acf",
+      "summary": "Four exact machine-verified theorems resolving open questions from He-Ma Section 4 (arXiv:2611.41062v1): (1) Complete equality classification & exact global L^2 stability identity nu_r*(K_a) - (e(K_a) - rho_{r-1}) = (1/2)[sum_{i=1}^{r-2}(a_i - 1/(r-1))^2 + (a_{r-1}+a_r - 1/(r-1))^2] for M = r, plus a complete primal/dual-certified 2D extremal simplex continuum a_1=...=a_{r-2}=1/(r-1), a_{r-1}+a_r+a_{r+1}=1/(r-1) for M = r + 1 (coexisting with T_{r+1}); (2) Universal closed-form Johnson-scheme fractional K_r-decomposition x_I = C(M-4, r-2)^{-1}[W(I) - ((r-2)/(M-3))D(I) + ((r-2)(r-1)/((M-2)(M-3)))W_tot] saturating every edge for ALL r >= 3, M >= r + 2, strictly positive on the explicit universal ball ||delta||_inf <= (M-r)/(2 r M (M-2)) (proved universally via 4r(M-2)(M-r-1) > M(M-r)), yielding exact local quadratic stability nu_r*(K_a) - gamma_{r,M}(e - rho_{r-1}) = ((r-2)M/(r(r-1)(M-r+1))) sum delta_i^2 (cross-checked via exact-Fraction Bland simplex LPs) plus a bimodal global stability barrier near T_{r-1}; (3) Exact universal finite-Turan deficit law nu_r*(G) >= gamma_{r,M}(e(G) - t_{r-1}(n)) - gamma_{r,M} q(r-1-q)/(2(r-1)) (q = n mod (r-1)) attained with zero gap by T_M(n) whenever M | n, unifying He-Ma's K_5 counterexamples (r=4 -> 1/3, r=3 -> 2/9); (4) Exact Gram support-drop gain (r-2)(M-N)/((N-1)(M-r+1)) > 0 proving full support rigidity N = M at every positive-excess equality case for M >= r + 2, unweighted unit-vector average identity, and multi-scale K_s-chord dominance barrier l_r(d) > l_s(d) on [rho_{r-1}, rho_M). Lean 4.36.0 9/9 (4.80s, 0 sorry, 0 warnings, 0 Classical.choice, 1 literally 0-axiom + 1 [propext]-only) + AST 0/0/0 Python verifier ALL PASS (6,915 checks, SHA256-16: 016b3820a2074acf).",
+      "next_open_tracks": [
+        "Classify whether T_M is the unique positive-excess full-support (N = M) equality case globally outside the explicit Johnson-scheme saturation ball ||delta||_inf <= (M-r)/(2 r M (M-2)) via equality characterization in Tinarrage's approximate Caratheodory lemma",
+        "Extend the bimodal stability picture to an excess-normalized global stability theorem controlling nu_r*(G)/(e(G)-rho_{r-1}n^2) - gamma_{r,M} for K_{M+1}-free graphs",
+        "Determine the exact nonlinear fractional K_r-packing density curve on (rho_{r-1}, rho_M) for M >= r + 2 beyond linear multi-scale chords"
       ]
     }
   ]

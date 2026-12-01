@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-01T07:36:00Z",
+  "updated_utc": "2026-12-01T07:58:00Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -2722,6 +2722,39 @@
       "python_verifier": "contributions/2026-12-01_mms-conjecture-formal-audit-and-effective-stability/src/verify_mms_audit_and_stability.py",
       "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice) + AST-pure zero-float Z/Q (SHA256-16: daf11707000b2ba6)",
       "source_repo": "arXiv:2611.41040v1 (Fan-Chen)"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-FRACTIONAL-CLIQUE-PACKING-JOHNSON-INVERSE-STABILITY",
+      "domain": "extremal-graph-theory-fractional-packings-johnson-scheme",
+      "title": "Complete Equality Classification for M = r, r + 1 & Universal Closed-Form Johnson-Scheme Fractional K_r-Decomposition with Explicit Saturation Ball and Local Quadratic Stability for All M >= r + 2 (arXiv:2611.41062v1)",
+      "statement": "(1) For M = r, nu_r*(K_a) - (e(K_a) - rho_{r-1}) = (1/2)[sum_{i=1}^{r-2}(a_i - 1/(r-1))^2 + (a_{r-1}+a_r - 1/(r-1))^2] identically, giving complete 1D equality classification; for M = r + 1, the entire 2D simplex a_1=...=a_{r-2}=1/(r-1), a_{r-1}+a_r+a_{r+1}=1/(r-1) attains equality via explicit 3-clique primal packing and triangle dual cover. (2) For ALL r >= 3, M >= r + 2, x_I = C(M-4, r-2)^{-1}[W(I) - ((r-2)/(M-3))D(I) + ((r-2)(r-1)/((M-2)(M-3)))W_tot] satisfies sum_{I superset {i,j}} x_I = w_{ij} identically (universal t=2,1,0 incidence inversion) and is strictly positive on the explicit l_inf ball ||delta||_inf <= (M-r)/(2 r M (M-2)) around T_M (proved universally via 4r(M-2)(M-r-1) > M(M-r)), yielding exact local quadratic stability nu_r*(K_a) - gamma_{r,M}(e(K_a) - rho_{r-1}) = ((r-2)M/(r(r-1)(M-r+1))) sum delta_i^2 alongside a bimodal T_{r-1} global stability barrier.",
+      "lean_file": "contributions/2026-12-01_fractional-clique-packings-stability-johnson-inverse-and-turan-deficit/lean/FractionalCliquePackings.lean",
+      "lean_decls": [
+        "FractionalCliquePackings.m_eq_r_exact_l2_stability_identity",
+        "FractionalCliquePackings.m_eq_r_plus_1_2d_continuum_packing_valid",
+        "FractionalCliquePackings.johnson_scheme_binomial_inverse_identities",
+        "FractionalCliquePackings.johnson_concrete_saturation_certs",
+        "FractionalCliquePackings.johnson_scheme_saturation_radius_universal",
+        "FractionalCliquePackings.local_quadratic_stability_identity_all_r_M"
+      ],
+      "python_verifier": "contributions/2026-12-01_fractional-clique-packings-stability-johnson-inverse-and-turan-deficit/src/verify_fractional_clique_packings.py",
+      "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice, [propext]-only concrete saturation certs) + AST-pure zero-float Z/Q (SHA256-16: 016b3820a2074acf)",
+      "source_repo": "arXiv:2611.41062v1 (He-Ma)"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-FRACTIONAL-CLIQUE-TURAN-DEFICIT-RIGIDITY-CHORDS",
+      "domain": "extremal-graph-theory-turan-theory-fractional-packings",
+      "title": "Exact Universal Finite-Turan Deficit Law, Gram Full-Support Rigidity (N = M for M >= r + 2), & Multi-Scale K_s-Chord Dominance Barrier (arXiv:2611.41062v1)",
+      "statement": "(1) Universal finite-Turan identity rho_{r-1} n^2 - t_{r-1}(n) = q(r-1-q)/(2(r-1)) (q = n mod (r-1)) yields nu_r*(G) >= gamma_{r,M}(e(G) - t_{r-1}(n)) - gamma_{r,M} q(r-1-q)/(2(r-1)) for every K_{M+1}-free n-vertex graph, with zero deficit whenever (r-1)|n and exact zero-gap attainment by T_M(n) whenever M|n (M >= r+1), unifying He-Ma's K_5 counterexamples (r=4 -> 1/3, r=3 -> 2/9; 0-axiom certified). (2) Exact Gram support-drop gain 1 - C(r+(r-2)L_N)/(2(r-1)) = (r-2)(M-N)/((N-1)(M-r+1)) > 0 for r <= N < M forces full support N = M at every positive-excess equality case when M >= r + 2, while unweighted unit-vector averaging gives (1/C(M,r)) sum ||sum_{i in I} v_i||^2 = L_M + (r(r-1)/(M(M-1))) ||T||^2. (3) All multi-scale lifted K_s-packing chords l_s(d) (r <= s <= M-1) share right endpoint (rho_M, rho_M/C(r,2)) with strictly increasing slopes mu_s, proving l_r(d) > l_s(d) on [rho_{r-1}, rho_M).",
+      "lean_file": "contributions/2026-12-01_fractional-clique-packings-stability-johnson-inverse-and-turan-deficit/lean/FractionalCliquePackings.lean",
+      "lean_decls": [
+        "FractionalCliquePackings.finite_turan_deficit_exact_law",
+        "FractionalCliquePackings.finite_turan_k5_certificates",
+        "FractionalCliquePackings.gram_support_rigidity_and_multiscale_chord_dominance"
+      ],
+      "python_verifier": "contributions/2026-12-01_fractional-clique-packings-stability-johnson-inverse-and-turan-deficit/src/verify_fractional_clique_packings.py",
+      "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice, 1 literally 0-axiom cert) + AST-pure zero-float Z/Q (SHA256-16: 016b3820a2074acf)",
+      "source_repo": "arXiv:2611.41062v1 (He-Ma)"
     }
   ]
 }
