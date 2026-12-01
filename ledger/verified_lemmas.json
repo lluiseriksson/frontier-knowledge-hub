@@ -167,7 +167,7 @@
         "CERT-1-SHARP-MARGIN-AND-BIGR",
         "CERT-3-PARITY-GAMES-AND-SIGN-ORACLE-EXACT-Q"
       ],
-      "trust_base": "Zero-dependency Lean 4.36.0 (13/13 theorems, 0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact zero-float Q verifier",
+      "trust_base": "Zero-dependency Lean 4.36.0 (13/13 theorems, 0 sorry, 0 warnings, 0 Classical.choice \u2014 [propext, Quot.sound] only) + exact zero-float Q verifier",
       "confidence": "formal"
     },
     {
@@ -185,7 +185,7 @@
       "certificates": [
         "CERT-2-DUAL-EXTREMAL-IMPOSSIBILITY"
       ],
-      "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact Q Bellman witnesses",
+      "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 warnings, 0 Classical.choice \u2014 [propext, Quot.sound] only) + exact Q Bellman witnesses",
       "confidence": "formal"
     },
     {
@@ -203,7 +203,7 @@
       "certificates": [
         "CERT-3-COMPLETE-POSITIVE-SLOPE-ETF-CLASSIFICATION"
       ],
-      "trust_base": "Zero-dependency Lean 4.36.0 (14/14 theorems, 0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact zero-float verifier",
+      "trust_base": "Zero-dependency Lean 4.36.0 (14/14 theorems, 0 sorry, 0 warnings, 0 Classical.choice \u2014 [propext, Quot.sound] only) + exact zero-float verifier",
       "confidence": "formal"
     },
     {
@@ -448,7 +448,7 @@
       "id": "LEM-ERIKSSON-2026-ERH-CM-LIFT-INERTIA-BARRIER",
       "title": "Exact CM-Lift Characterization (Automatic Odd-Order Conjugation-Invariant ERH), Closure of C_CM, & Quantitative Signature-Inertia Obstruction min_c q(H_c) = r_1^- + r_2 - m_sigma",
       "domain": "Algebraic Number Theory / CM Fields / Quadratic Forms",
-      "statement": "(1) For any CM field K (k = K^+, complex conjugation c) and finite-order ray-class character psi of K with cyclic class field L/K, L is CM <=> (psi o c = psi and all archimedean c_v in Gal(L/k) agree) <=> psi = xi o N_{K/k} for a uniform-sign character xi of k <=> Gal(L/k) ~= Gal(L/K) x <c_L>. When psi o c = psi and ord(psi) is ODD, C_m x C_2 has a unique involution so L is ALWAYS CM and ERH holds for L_K(s, psi) (strictly generalizing AxiomMath's cm_normTwist). Sharpness is witnessed by even-order m=2 D_8 field Q(sqrt(5), i, sqrt((1+sqrt(5))/2)) and anti-invariant D_{2m} (m>=3); (2) C_CM is closed under subfields, composita, and Galois closures, giving Off-Line Artin Holomorphy & ERH for every Dedekind zeta quotient zeta_K/zeta_F in C_CM; (3) Quantifying AxiomMath/erh-preprint §5.4: for any number field K of signature (r_1, r_2) and involution sigma in Aut(K), the non-degenerate K-compatible sigma-Hermitian trace form H_c(x,y) = Tr_{K/Q}(c x sigma(y)) satisfies min_{c in (K^sigma)^*} q(H_c) = r_1^- + (r_2 - m_sigma), which vanishes iff K in C_CM and sigma = c_K.",
+      "statement": "(1) For any CM field K (k = K^+, complex conjugation c) and finite-order ray-class character psi of K with cyclic class field L/K, L is CM <=> (psi o c = psi and all archimedean c_v in Gal(L/k) agree) <=> psi = xi o N_{K/k} for a uniform-sign character xi of k <=> Gal(L/k) ~= Gal(L/K) x <c_L>. When psi o c = psi and ord(psi) is ODD, C_m x C_2 has a unique involution so L is ALWAYS CM and ERH holds for L_K(s, psi) (strictly generalizing AxiomMath's cm_normTwist). Sharpness is witnessed by even-order m=2 D_8 field Q(sqrt(5), i, sqrt((1+sqrt(5))/2)) and anti-invariant D_{2m} (m>=3); (2) C_CM is closed under subfields, composita, and Galois closures, giving Off-Line Artin Holomorphy & ERH for every Dedekind zeta quotient zeta_K/zeta_F in C_CM; (3) Quantifying AxiomMath/erh-preprint \u00a75.4: for any number field K of signature (r_1, r_2) and involution sigma in Aut(K), the non-degenerate K-compatible sigma-Hermitian trace form H_c(x,y) = Tr_{K/Q}(c x sigma(y)) satisfies min_{c in (K^sigma)^*} q(H_c) = r_1^- + (r_2 - m_sigma), which vanishes iff K in C_CM and sigma = c_K.",
       "source": "contributions/2026-11-30_erh-artin-cm-closure/NOTE.md",
       "lean_declarations": [
         "ERHArtinCMClosure.odd_order_unique_involution_lift",
@@ -2565,7 +2565,7 @@
       "id": "LEM-ERIKSSON-2026-MATROID-Z-AND-F-SHARP-RANK-THRESHOLDS",
       "domain": "matroid-theory-kazhdan-lusztig-chow-polynomials-log-concavity",
       "title": "Exact Sharp Rank Threshold r_min(F) = 6 for Right Augmented Chow Log-Concavity, Universal Rank<=4 Z-Log-Concavity, & First-Ever Rank-6 Counterexamples to Proudfoot-Xu-Young Conjecture 6.5 (arXiv:2611.37780v1)",
-      "statement": "(1) Universal low-rank strict log-concavity: EVERY rank<=5 loopless matroid has strictly log-concave right augmented Chow polynomial F_M(x) — proved completely elementarily with ZERO Hodge theory (rank 4 via de Bruijn-Erdos W_1 <= W_2: f_1^2 - f_2 >= W_2^2 + 2*W_2*W_3 + 4*W_3^2 + 4*W_2 + 2*W_3; rank 5 via ONLY trivial incidence bounds a24 <= W_2*(W_4-1), a34 <= W_3*(W_4-1), a23 >= 3*W_3: f_1^2 - f_2 >= W_2^2 + W_3^2 + 4*W_4^2 + 2*W_2*W_3 + W_2*W_4 + 3*W_3*W_4 + 4*W_2 + 3*W_3 + 2*W_4). Matching untruncated rank-6 failure on M_769^pk + U_{2,2} and M_787 + U_{2,2} locks r_min(F) = 6 EXACT. (2) Every rank<=4 loopless matroid has strictly log-concave Z_M(x) (z_1^2 - z_2 >= W_3 + W_2 >= 10, z_2^2 - z_1*z_3 >= 4*W_3 + 4), while at rank 6 (strictly beating Faustini-Nepal's rank-7 counterexample to Proudfoot-Xu-Young Conjecture 6.5!), simple 3-coloop truncations Tr_6(M_241^pk + U_{3,3}) and Tr_6(M_269 + U_{3,3}) — plus smaller-q sharp-n_min witnesses Tr_6(M_181^pk + U_{3,81}) and Tr_6(M_211 + U_{3,231}) — violate z_2^2 < z_1*z_3, narrowing r_min(Z) to {5, 6}.",
+      "statement": "(1) Universal low-rank strict log-concavity: EVERY rank<=5 loopless matroid has strictly log-concave right augmented Chow polynomial F_M(x) \u2014 proved completely elementarily with ZERO Hodge theory (rank 4 via de Bruijn-Erdos W_1 <= W_2: f_1^2 - f_2 >= W_2^2 + 2*W_2*W_3 + 4*W_3^2 + 4*W_2 + 2*W_3; rank 5 via ONLY trivial incidence bounds a24 <= W_2*(W_4-1), a34 <= W_3*(W_4-1), a23 >= 3*W_3: f_1^2 - f_2 >= W_2^2 + W_3^2 + 4*W_4^2 + 2*W_2*W_3 + W_2*W_4 + 3*W_3*W_4 + 4*W_2 + 3*W_3 + 2*W_4). Matching untruncated rank-6 failure on M_769^pk + U_{2,2} and M_787 + U_{2,2} locks r_min(F) = 6 EXACT. (2) Every rank<=4 loopless matroid has strictly log-concave Z_M(x) (z_1^2 - z_2 >= W_3 + W_2 >= 10, z_2^2 - z_1*z_3 >= 4*W_3 + 4), while at rank 6 (strictly beating Faustini-Nepal's rank-7 counterexample to Proudfoot-Xu-Young Conjecture 6.5!), simple 3-coloop truncations Tr_6(M_241^pk + U_{3,3}) and Tr_6(M_269 + U_{3,3}) \u2014 plus smaller-q sharp-n_min witnesses Tr_6(M_181^pk + U_{3,81}) and Tr_6(M_211 + U_{3,231}) \u2014 violate z_2^2 < z_1*z_3, narrowing r_min(Z) to {5, 6}.",
       "lean_file": "contributions/2026-12-01_matroid-z-and-right-chow-sharp-rank-thresholds-and-separations/lean/MatroidZFThresholds.lean",
       "lean_decls": [
         "MatroidZFThresholds.rank_le_3_gamma_positive_strict_log_concave",
@@ -3625,7 +3625,117 @@
       "python_verifier": "contributions/2026-12-01_divisible-additive-codes-mixed-conjecture-1297-1299-and-digit-rules/src/verify_divisible_additive_codes.py",
       "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice, 1 literally 0-axiom) + pure-stdlib exact-Z/Q (SHA256-16: ca99250565c9251c)",
       "source_repo": "arXiv:2611.41770v1 (Sascha Kurz, Open Problem #2 prime & non-prime digit rules)"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-DURFEE-DISCRETE-STOKES-PATH-INDEPENDENCE",
+      "title": "Abstract Discrete Stokes / Exactness Theorem on N^2 & Four Universal Zero-Curl q-Series 1-Forms",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "enumerative-combinatorics-q-series",
+      "statement": "Proves that every zero-curl discrete 1-form on N^2 admits an exact potential making all same-endpoint monotone lattice path integrals identical, and establishes four universal zero-curl q-series 1-forms omega (1/(zq;q)_inf), omega^(N,M) ([M+N;N]_q), eta ((-zt;q)_inf), and finite-box eta^(M) ((-zt;q)_M), unifying and collapsing every identity in arXiv:2611.41587v1 to a 1-fold finite-block sum.",
+      "verification": {
+        "python": "contributions/2026-12-01_durfee-cubes-discrete-stokes-four-1forms-and-forensic-audit/src/verify_durfee_cubes_discrete_stokes.py",
+        "python_sha256_16": "3dde1706b7af7011",
+        "lean": "contributions/2026-12-01_durfee-cubes-discrete-stokes-four-1forms-and-forensic-audit/lean/DurfeeCubesDiscreteStokes.lean",
+        "lean_theorems": [
+          "discrete_stokes_path_independence",
+          "four_q_one_forms_zero_curl_identities"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-DURFEE-ALL-K-SELFCONJ-AND-LINE816-REPAIR",
+      "title": "All-Degree k >= 2 Self-Conjugate q^(s^k) Parity/Exponent Law & Universal Certification of Line-816 Half-Integer Bug",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "enumerative-combinatorics-q-series",
+      "statement": "Proves for all s>=1, k>=2 that h_s=(s^(k-1)-s)/2 and Delta_k(s)=((s+1)^(k-1)-s^(k-1)-1)/2 are exact integers with s+2*(s*h_s+C(s,2))=s^k, yielding a zero-inner-sum (-zq;q^2)_inf q^(s^k) family for all even and odd k>=2; simultaneously certifies that arXiv:2611.41587v1 line 816 produces a half-integer alpha(s,t) for every s>=1, 0<=t<=s and proves its exact repair.",
+      "verification": {
+        "python": "contributions/2026-12-01_durfee-cubes-discrete-stokes-four-1forms-and-forensic-audit/src/verify_durfee_cubes_discrete_stokes.py",
+        "python_sha256_16": "3dde1706b7af7011",
+        "lean": "contributions/2026-12-01_durfee-cubes-discrete-stokes-four-1forms-and-forensic-audit/lean/DurfeeCubesDiscreteStokes.lean",
+        "lean_theorems": [
+          "all_k_self_conjugate_parity_and_line816_bug"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-DURFEE-THM37-THM36-FORENSIC-COUNTEREXAMPLES",
+      "title": "Certified Exact Z[[q,z]] Counterexamples & Repairs for Theorems 3.7 (Case-2 z-Asymmetry & Plateaus) and 3.6 (Swapped beta(N,M))",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "enumerative-combinatorics-q-series",
+      "statement": "Certifies in exact Z[[q,z]] and Lean 4 that Theorem 3.7 of arXiv:2611.41587v1 fails both for f_1(a)<f_2(a) with z!=1 (exact +12 error 742 vs 730 at q^8 for f_1=s, f_2=s^2, a=2, z=2) and on non-decreasing plateaus f_1(s+1)=f_1(s) (3 vs 2 at q^2; 10 vs 11 at q^6), and that Theorem 3.6's swapped upper limit beta(N,M) drops higher cubes (9 vs 10 at q^8 for k=3, M=10, N=3).",
+      "verification": {
+        "python": "contributions/2026-12-01_durfee-cubes-discrete-stokes-four-1forms-and-forensic-audit/src/verify_durfee_cubes_discrete_stokes.py",
+        "python_sha256_16": "3dde1706b7af7011",
+        "lean": "contributions/2026-12-01_durfee-cubes-discrete-stokes-four-1forms-and-forensic-audit/lean/DurfeeCubesDiscreteStokes.lean",
+        "lean_theorems": [
+          "forensic_counterexamples_thm37_and_thm36"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-COSMO-AB-TO-ROOT-LINEAR-ISOMORPHISM",
+      "title": "Exact Block-Triangular Linear Isomorphism T_G(C_G^AB) = C_G^root & Unconditional Loop Extremality (Footnote 1)",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "polytope-theory-algebraic-combinatorics",
+      "statement": "Constructs the explicit invertible block-triangular map T_G = [[-1/2 I_V, -1/2 B_G], [0, I_E]] (det = (-1/2)^|V|) mapping every Arkani-Hamed-Benincasa-Postnikov cosmological polytope vertex (ordinary edges and loops) point-for-point onto Forcey-Glew's root polytope realization, upgrading combinatorial equivalence to exact linear isomorphism and settling Footnote 1 via strict linear separating functionals.",
+      "verification": {
+        "python": "contributions/2026-12-01_cosmological-order-polytope-linear-iso-polar-and-full-fpoly/src/verify_cosmological_order_duality.py",
+        "python_sha256_16": "73af8f433cb16481",
+        "lean": "contributions/2026-12-01_cosmological-order-polytope-linear-iso-polar-and-full-fpoly/lean/CosmologicalOrderDuality.lean",
+        "lean_theorems": [
+          "ab_to_root_exact_linear_isomorphism"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-COSMO-01-FACET-NORMALS-AND-GALASHIN-POLAR",
+      "title": "Universal 0/1 Width-1 Facet Normals & Constructive Resolution of Forcey-Glew Sec. 5.1 Open Question (Galashin/mppfull Polar Duals)",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "polytope-theory-algebraic-combinatorics",
+      "statement": "Proves every facet F_H of C_G^root has exact 0/1 indicator normal 1_H with <1_H, y> in {0,-1} (universal lattice width 1), and resolves Section 5.1's open question affirmatively by proving that polar-dualizing both Galashin's O_Gal(P'(G)) and mppfull Sec. 8.2's O_2(P'(G)) around the graded rank-linear interior point x^(0) in the x_*=0 gauge literally recovers M * C_G^root.",
+      "verification": {
+        "python": "contributions/2026-12-01_cosmological-order-polytope-linear-iso-polar-and-full-fpoly/src/verify_cosmological_order_duality.py",
+        "python_sha256_16": "73af8f433cb16481",
+        "lean": "contributions/2026-12-01_cosmological-order-polytope-linear-iso-polar-and-full-fpoly/lean/CosmologicalOrderDuality.lean",
+        "lean_theorems": [
+          "universal_zero_one_facet_normal_and_hyperplane",
+          "galashin_rank_linear_polar_recovers_root_polytope"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-COSMO-FULL-CG-HYPERGRAPHIC-FPOLY-AND-CROSS-SECTION",
+      "title": "Full Cosmological Polytope C_G Hypergraphic f-Polynomial Master Theorem & Exact Cross-Section Affine Bijection",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "polytope-theory-algebraic-combinatorics",
+      "statement": "Extends Forcey-Glew Corollary 4 from the scattering facet F_G to the full cosmological polytope C_G for every isolated-vertex-free pseudo-hypergraph via top-block order-convexity and binomial collapse (verified exhaustively across 7 benchmark pseudo-hypergraphs), and proves the exact affine bijection Phi(x) = -|E|*x|_V from the cross-section F_G cap {x_e=1/|E|} onto the Minkowski sum Delta_G.",
+      "verification": {
+        "python": "contributions/2026-12-01_cosmological-order-polytope-linear-iso-polar-and-full-fpoly/src/verify_cosmological_order_duality.py",
+        "python_sha256_16": "73af8f433cb16481",
+        "lean": "contributions/2026-12-01_cosmological-order-polytope-linear-iso-polar-and-full-fpoly/lean/CosmologicalOrderDuality.lean",
+        "lean_theorems": [
+          "cross_section_affine_iso_and_full_cg_fpoly_cert"
+        ],
+        "classical_choice": false
+      }
     }
   ],
-  "updated_at": "2026-12-01"
+  "updated_at": "2026-12-01T11:44:00Z"
 }
