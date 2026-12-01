@@ -1,0 +1,275 @@
+{
+  "arithmetic": "exact Z/Q (zero floats)",
+  "overall": "ALL PASS",
+  "sha256": "4ff33b045bed7bd40e735d9e7f5bc81c38ea2c4f057482e4ff2d2fd4a3d8bdda",
+  "target_paper": "arXiv:2611.41548 (Complexity and algorithms for dual-server domination in graphs)",
+  "theorem_1_universal_interval_collapse": {
+    "all_bichromatic": true,
+    "exhaustive_interval_families_checked": 379,
+    "query_intervals_verified": 13341,
+    "status": "PASS"
+  },
+  "theorem_2_mantel_turan_extremal_bound": {
+    "mantel_turan_cancellation_checks": 817,
+    "probability_monotonicity_checks": 276,
+    "status": "PASS",
+    "tight_family_samples": [
+      {
+        "exact_ub": 4,
+        "gamma_2": 3,
+        "gamma_ds": 4,
+        "k": 3,
+        "m": 1,
+        "n": 6,
+        "type": "bipartite"
+      },
+      {
+        "exact_ub": 4,
+        "gamma_2": 3,
+        "gamma_ds": 4,
+        "k": 3,
+        "m": 1,
+        "n": 6,
+        "type": "split"
+      },
+      {
+        "exact_ub": 5,
+        "gamma_2": 3,
+        "gamma_ds": 5,
+        "k": 3,
+        "m": 2,
+        "n": 9,
+        "type": "bipartite"
+      },
+      {
+        "exact_ub": 5,
+        "gamma_2": 3,
+        "gamma_ds": 5,
+        "k": 3,
+        "m": 2,
+        "n": 9,
+        "type": "split"
+      },
+      {
+        "exact_ub": 6,
+        "gamma_2": 3,
+        "gamma_ds": 6,
+        "k": 3,
+        "m": 3,
+        "n": 12,
+        "type": "bipartite"
+      },
+      {
+        "exact_ub": 6,
+        "gamma_2": 3,
+        "gamma_ds": 6,
+        "k": 3,
+        "m": 3,
+        "n": 12,
+        "type": "split"
+      },
+      {
+        "exact_ub": 6,
+        "gamma_2": 4,
+        "gamma_ds": 6,
+        "k": 4,
+        "m": 1,
+        "n": 10,
+        "type": "bipartite"
+      },
+      {
+        "exact_ub": 6,
+        "gamma_2": 4,
+        "gamma_ds": 6,
+        "k": 4,
+        "m": 1,
+        "n": 10,
+        "type": "split"
+      }
+    ]
+  },
+  "theorem_3_exhaustive_n6_classification": {
+    "n_eq_6_iso_classes": [
+      [
+        6,
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      ],
+      [
+        7,
+        [
+          2,
+          2,
+          2,
+          2,
+          3,
+          3
+        ]
+      ],
+      [
+        8,
+        [
+          2,
+          2,
+          2,
+          3,
+          3,
+          4
+        ]
+      ],
+      [
+        8,
+        [
+          2,
+          2,
+          3,
+          3,
+          3,
+          3
+        ]
+      ],
+      [
+        9,
+        [
+          2,
+          2,
+          2,
+          4,
+          4,
+          4
+        ]
+      ]
+    ],
+    "n_eq_6_labeled_gap_graphs": 1080,
+    "n_le_5_gap_graphs": 0,
+    "status": "PASS"
+  },
+  "theorem_4_p4sparse_gap1_rigidity": {
+    "max_gap_observed": 1,
+    "p4sparse_cases_checked": 17,
+    "samples": [
+      {
+        "g2": 3,
+        "gds": 3,
+        "k": 2,
+        "kind": "thin_spider",
+        "q": 0
+      },
+      {
+        "g2": 3,
+        "gds": 3,
+        "k": 2,
+        "kind": "thin_spider",
+        "q": 1
+      },
+      {
+        "g2": 4,
+        "gds": 4,
+        "k": 2,
+        "kind": "thin_spider",
+        "q": 2
+      },
+      {
+        "g2": 4,
+        "gds": 4,
+        "k": 3,
+        "kind": "thin_spider",
+        "q": 0
+      },
+      {
+        "g2": 4,
+        "gds": 4,
+        "k": 3,
+        "kind": "thin_spider",
+        "q": 1
+      },
+      {
+        "g2": 5,
+        "gds": 5,
+        "k": 3,
+        "kind": "thin_spider",
+        "q": 2
+      },
+      {
+        "g2": 5,
+        "gds": 5,
+        "k": 4,
+        "kind": "thin_spider",
+        "q": 0
+      },
+      {
+        "g2": 5,
+        "gds": 5,
+        "k": 4,
+        "kind": "thin_spider",
+        "q": 1
+      },
+      {
+        "g2": 6,
+        "gds": 6,
+        "k": 4,
+        "kind": "thin_spider",
+        "q": 2
+      },
+      {
+        "g2": 3,
+        "gds": 4,
+        "k": 3,
+        "kind": "thick_spider",
+        "q": 0
+      },
+      {
+        "g2": 3,
+        "gds": 4,
+        "k": 3,
+        "kind": "thick_spider",
+        "q": 1
+      },
+      {
+        "g2": 3,
+        "gds": 4,
+        "k": 3,
+        "kind": "thick_spider",
+        "q": 2
+      },
+      {
+        "g2": 3,
+        "gds": 4,
+        "k": 4,
+        "kind": "thick_spider",
+        "q": 0
+      },
+      {
+        "g2": 3,
+        "gds": 4,
+        "k": 4,
+        "kind": "thick_spider",
+        "q": 1
+      },
+      {
+        "g2": 3,
+        "gds": 4,
+        "k": 4,
+        "kind": "thick_spider",
+        "q": 2
+      },
+      {
+        "g2": 3,
+        "gds": 4,
+        "kind": "2K2+2K2"
+      },
+      {
+        "g2": 3,
+        "gds": 3,
+        "kind": "K1+S3"
+      }
+    ],
+    "status": "PASS"
+  }
+}

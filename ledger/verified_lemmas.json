@@ -4222,6 +4222,50 @@
         ],
         "classical_choice": false
       }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-DUAL-SERVER-UNIVERSAL-INTERVAL-GRAPH-COLLAPSE",
+      "title": "Universal Interval-Graph Dual-Server Collapse (gamma_ds(G) = gamma_2(G) for ALL Interval Graphs)",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "graph-theory-domination-extremal",
+      "statement": "Strictly generalizes arXiv:2611.41548 Theorem thm:pig from proper interval graphs to ALL interval graphs: for any finite family D of closed intervals (arbitrary nesting and duplicates), the Top-Level Alternating + Unique-Parent Inversion 2-coloring bichromatically hits every query interval intersecting >=2 members of D, proving every 2-dominating set of every interval graph is a dual-server dominating set (gamma_ds=gamma_2, DualServer in P on all interval graphs), sharp at proper circular-arc C_6 and split/undirected-path S_3.",
+      "verification": {
+        "python": "contributions/2026-12-01_dual-server-interval-collapse-turan-extremal-and-p4sparse-gap/src/verify_dual_server_interval_turan.py",
+        "python_sha256_16": "4ff33b045bed7bd4",
+        "lean": "contributions/2026-12-01_dual-server-interval-collapse-turan-extremal-and-p4sparse-gap/lean/DualServerIntervalTuran.lean",
+        "lean_theorems": [
+          "Iv.hits_of_sub",
+          "interval_contiguity_next",
+          "altColor_succ_ne",
+          "interval_top_level_alternating_theorem"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-DUAL-SERVER-MANTEL-TURAN-EXTREMAL-N6-AND-P4SPARSE",
+      "title": "Exact Zero-Gap Mantel-Turan Bound on gamma_ds vs (gamma_2, n), 5-Class n=6 Classification, & Connected P_4-Sparse Gap-1 Rigidity",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "graph-theory-domination-extremal",
+      "statement": "Proves gamma_ds(G) <= k + floor((n-k)*floor((k-1)^2/4)/C(k,2)) for every n-vertex graph with gamma_2(G)=k>=2 with exact zero-gap tightness on bipartite and split G_{k,m} via floor(k^2/4)-floor((k-t)^2/4)>=t (k>=4), proves zero gap graphs on n<=5 and exactly 5 isomorphism classes (1080 labeled) on n=6 (C_6, C_6+e, C_6+P_3, K_3\u25a1K_2-e, S_3), and proves gamma_ds(G)-gamma_2(G)<=1 for all connected P_4-sparse graphs.",
+      "verification": {
+        "python": "contributions/2026-12-01_dual-server-interval-collapse-turan-extremal-and-p4sparse-gap/src/verify_dual_server_interval_turan.py",
+        "python_sha256_16": "4ff33b045bed7bd4",
+        "lean": "contributions/2026-12-01_dual-server-interval-collapse-turan-extremal-and-p4sparse-gap/lean/DualServerIntervalTuran.lean",
+        "lean_theorems": [
+          "mantel_turan_identity",
+          "mantel_turan_lower_bound_ge_four",
+          "n_le_five_zero_gap_universal",
+          "minimal_six_vertex_gap_graphs_cert",
+          "k1_plus_h_gap_le_one",
+          "general_join_gap_le_one"
+        ],
+        "classical_choice": false
+      }
     }
   ],
   "updated_at": "2026-12-01T13:00:00Z"
