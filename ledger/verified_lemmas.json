@@ -2788,6 +2788,52 @@
       "python_verifier": "contributions/2026-12-01_p-energy-srg-krein-threshold-and-vector-chromatic-bounds/src/verify_p_energy_vector_chromatic.py",
       "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice) + AST-pure zero-float Z/Q (SHA256-16: a5020e44ee72b71f)",
       "source_repo": "arXiv:2611.41700v1 (Elphick-Jayarajan-Kannan)"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-TWO-SET-DILATE-SUBSET-AND-LOG-COMPRESSION",
+      "domain": "additive-combinatorics-sum-of-dilates-k-sum-free-sets",
+      "title": "Universal Two-Set Dilate-Subset Theorem (|kX - Y| >= k|X| + |Y| - C_k) & Exponential O_k(log s) Compression of One-Sided Dilates and 4-Sum-Free Stability (arXiv:2611.41617v1)",
+      "statement": "(1) For every integer k >= 2 and every finite nonempty X <= Y <= Z, |kX - Y| >= k|X| + |Y| - C_k with explicit self-contained constant C_2 = 2 (sharp) and C_k = k(k-1) * 2^((k-2)(k+1)-1) for k >= 3 (C_3 = 48, C_4 = 6144), proved by adapting Shakan's modular-distribution bootstrap to the asymmetric pair X <= Y (necessity of X <= Y witnessed by Y = kX giving |kX - Y| = 2|X| - 1). (2) Combining this with the exact residue decomposition P_k(A) = |(kA - A) cap (0, inf)| = sum_{r=0}^{k-1} |(A - B_r) cap [1, inf)| inside the k-window pigeonhole contraction proves d_k(A) = k|A| - P_k(A) <= k + (C_k - 1)(1 + log_{k/(k-1)} s) = O_k(log s) for all k >= 2, exponentially compressing Hegarty-Ognissanti Theorem 5.1 from O(s^(4/5)) to O(log s) (over 11,000x tighter at s = 10^10 - 1) and upgrading F_4(n) = (33/32)n + O(log n) and stability |S Delta (+- S_{4,n})| = O(log n), alongside a constructive Lean 4 proof of sharp d_2(A) <= 2.",
+      "lean_file": "contributions/2026-12-01_k-sum-free-dilates-log-compression-continuous-rigidity-and-cert-audit/lean/KSumFreeDilatesRigidity.lean",
+      "lean_decls": [
+        "KSumFreeDilatesRigidity.two_set_dilate_bootstrap_step_alg",
+        "KSumFreeDilatesRigidity.two_set_dilate_constants_cert",
+        "KSumFreeDilatesRigidity.one_sided_k_window_contraction",
+        "KSumFreeDilatesRigidity.one_sided_k2_exact_bound"
+      ],
+      "python_verifier": "contributions/2026-12-01_k-sum-free-dilates-log-compression-continuous-rigidity-and-cert-audit/src/verify_ksumfree_dilates_rigidity.py",
+      "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice, 1 literally 0-axiom cert) + AST-pure zero-float Z/Q (SHA256-16: 587a8dfc911763a6)",
+      "source_repo": "arXiv:2611.41617v1 (Hegarty-Ognissanti)"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-CONJD-FULL-EDGE-MEASURABLE-RIGIDITY",
+      "domain": "additive-combinatorics-continuous-sum-free-sets-measure-theory",
+      "title": "Full-Edge-Interval Measurable Resolution & Exact Uniqueness (B_1, B_2) of Hegarty-Ognissanti Conjecture 8.6 (Continuous 3x = y + z in [-1, 1], arXiv:2611.41617v1)",
+      "statement": "For EVERY Lebesgue-measurable 3-sum-free subset A <= [-1, 1] containing +-(2/3, 1) up to a null set (with no symmetry A = -A and no finite-interval-union assumption), mu(A) <= 7/9, with equality iff mu(A Delta B_1) = 0 or mu(A Delta B_2) = 0, where B_1 = +-(2/3, 1) U +-(1/4, 11/36) and B_2 = +-(2/3, 1) U +-(1/9, 1/6). Proved via exact containment P, N <= [1/9, 4/9], the length-1/3 essential-endpoint covering lemma (2/3, 1) - N >= (2/3 - b_N, 1 - a_N), Brunn-Minkowski one-sided strict gap (5*mu(P) <= 3*b_P - 2*a_P <= 5/9 with equality contradiction 2/9 < 7/27), exact Case A/B uniqueness, and explicit Case C/D strict margins (<= 20/27 and <= 169/243).",
+      "lean_file": "contributions/2026-12-01_k-sum-free-dilates-log-compression-continuous-rigidity-and-cert-audit/lean/KSumFreeDilatesRigidity.lean",
+      "lean_decls": [
+        "KSumFreeDilatesRigidity.conjD_caseA_bound_and_uniqueness",
+        "KSumFreeDilatesRigidity.conjD_caseB_bound_and_uniqueness",
+        "KSumFreeDilatesRigidity.conjD_case0_caseC_caseD_strict_gaps",
+        "KSumFreeDilatesRigidity.conjD_B1_B2_3sumfree_and_mix_incompat_cert"
+      ],
+      "python_verifier": "contributions/2026-12-01_k-sum-free-dilates-log-compression-continuous-rigidity-and-cert-audit/src/verify_ksumfree_dilates_rigidity.py",
+      "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice, [propext]-only interval cert) + AST-pure zero-float Z/Q (SHA256-16: 587a8dfc911763a6)",
+      "source_repo": "arXiv:2611.41617v1 (Hegarty-Ognissanti)"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-HEGARTY-9-LP-CERTS-AND-64-STATES-AUDIT",
+      "domain": "additive-combinatorics-formal-verification-linear-programming",
+      "title": "Complete Zero-Axiom Machine Certification of Hegarty-Ognissanti's 9 AI-Generated LP Certificates (S1)-(S7), (S1)'-(S2)' & 64/64 State Coverage (arXiv:2611.41617v1)",
+      "statement": "Independently derives every row of Hegarty-Ognissanti's 7 Case-4 LP certificates (S1)-(S7) (14 variables over pentagon R) and 2 Case-2 LP certificates (S1)'-(S2)' (10 variables, a >= n/8) from Tables 1-2 in exact Q, verifies all LHS sums >= 1, confirms all 35 printed pentagon-R vertex fractions with global Case-4 maximum 67551/65536 (gap 1/65536 below 2111/2048 = 33/32 - 1/2048) and Case-2 maxima 525/512 and 263/256, and machine-certifies complete 64/64 (256/256) state coverage of (S1)-(S7) plus mirrors with 0 axioms in Lean 4.36.0.",
+      "lean_file": "contributions/2026-12-01_k-sum-free-dilates-log-compression-continuous-rigidity-and-cert-audit/lean/KSumFreeDilatesRigidity.lean",
+      "lean_decls": [
+        "KSumFreeDilatesRigidity.hegarty_64_states_coverage_cert",
+        "KSumFreeDilatesRigidity.hegarty_all_9_lp_certificates_cert"
+      ],
+      "python_verifier": "contributions/2026-12-01_k-sum-free-dilates-log-compression-continuous-rigidity-and-cert-audit/src/verify_ksumfree_dilates_rigidity.py",
+      "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice, 0-axiom 64-state cert + [propext]-only 9-LP cert) + AST-pure zero-float Z/Q (SHA256-16: 587a8dfc911763a6)",
+      "source_repo": "arXiv:2611.41617v1 (Hegarty-Ognissanti)"
     }
   ]
 }
