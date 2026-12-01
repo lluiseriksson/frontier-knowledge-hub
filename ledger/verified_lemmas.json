@@ -7755,6 +7755,27 @@
       "lean_axioms": "0 Classical.choice (1/8 strictly 0-axiom, 7/8 [propext, Quot.sound])",
       "cert_sha256": "74d0b26d80cc0a97d39674d0e1be6a976a49d20ce9de48dc2aaf981149846878",
       "status": "VERIFIED"
+    },
+    {
+      "id": "LEM-2026-12-01-168",
+      "contribution": 168,
+      "source": "arXiv:2611.41559",
+      "title": "Stirling-Optimal Rank-Weighted Dual Density, Parametric Gaussian Covering, Abstract Bilinear Parallelogram, and 2x Certified-Hash Modulus Halving",
+      "verifier": "contributions/2026-12-01_quantum_ilp_flatness_hash_sharp/src/verify_quantum_ilp_flatness_hash_sharp.py",
+      "lean_file": "contributions/2026-12-01_quantum_ilp_flatness_hash_sharp/lean/QuantumILPFlatnessHashSharp.lean",
+      "theorems": [
+        "QuantumILPFlatnessHashSharp.subfactorial_pow_ge_factorial",
+        "QuantumILPFlatnessHashSharp.gaussian_covering_parametric_eta",
+        "QuantumILPFlatnessHashSharp.harmonic_stage_termwise_domination",
+        "QuantumILPFlatnessHashSharp.abstract_parallelogram_identity",
+        "QuantumILPFlatnessHashSharp.parity_enlargement_cardinality",
+        "QuantumILPFlatnessHashSharp.certified_hash_2x_modulus_halving",
+        "QuantumILPFlatnessHashSharp.shifted_ellipsoid_EM_exact",
+        "QuantumILPFlatnessHashSharp.quantum_ilp_numeric_certificates"
+      ],
+      "lean_axioms": "0 Classical.choice (1/8 strictly 0-axiom, 7/8 [propext, Quot.sound])",
+      "cert_sha256": "456664b6323a4fb92eca324a7d7519deffb73b337e98ecccefe419619611c979",
+      "status": "VERIFIED"
     }
   ],
   "updated_at": "2026-12-01T21:12:41Z"

@@ -1,0 +1,78 @@
+{
+  "bucket_basis_and_hash": {
+    "bucket_basis_tests_passed": 3,
+    "modulus_halving_cases_passed": 12,
+    "shifted_ellipsoid_EM_tested": 10
+  },
+  "harmonic_stage_compositions": {
+    "all_strict_unless_all_ones": true,
+    "compositions_verified": 4095,
+    "max_k": 12
+  },
+  "lemma31_parametric_covering": [
+    {
+      "covering_const": "8",
+      "eta": "1/2",
+      "gain_vs_8": "1",
+      "rho_cap": "3/2"
+    },
+    {
+      "covering_const": "16/3",
+      "eta": "1/4",
+      "gain_vs_8": "3/2",
+      "rho_cap": "5/4"
+    },
+    {
+      "covering_const": "32/7",
+      "eta": "1/8",
+      "gain_vs_8": "7/4",
+      "rho_cap": "9/8"
+    },
+    {
+      "covering_const": "64/15",
+      "eta": "1/16",
+      "gain_vs_8": "15/8",
+      "rho_cap": "17/16"
+    },
+    {
+      "covering_const": "256/63",
+      "eta": "1/64",
+      "gain_vs_8": "63/32",
+      "rho_cap": "65/64"
+    }
+  ],
+  "lemma32_dual_density": {
+    "highlights": [
+      {
+        "gain_over_3_milli": 3000,
+        "m": 1
+      },
+      {
+        "gain_over_3_milli": 2121,
+        "m": 2
+      },
+      {
+        "gain_over_3_milli": 1563,
+        "m": 5
+      },
+      {
+        "gain_over_3_milli": 1358,
+        "m": 10
+      },
+      {
+        "gain_over_3_milli": 1245,
+        "m": 20
+      },
+      {
+        "gain_over_3_milli": 1168,
+        "m": 50
+      }
+    ],
+    "m_tested_max": 60,
+    "universal_gain_lb": "1.1036x (3/e)"
+  },
+  "sha256": "456664b6323a4fb92eca324a7d7519deffb73b337e98ecccefe419619611c979",
+  "target_paper": "arXiv:2611.41559",
+  "title": "Quantum Speedups for Integer Linear Programming (Augustino & Chakrabarti)",
+  "zero_float": true
+}

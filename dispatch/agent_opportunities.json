@@ -2715,6 +2715,27 @@
       "lean_theorems": 8,
       "lean_classical_choice": 0,
       "summary": "Refuted Lines 480 & 488 of Theorem 3.4 via explicit 5-partition counterexample (u2 jump 3/5 > refine 1/20, u1 Pi_A 12/5 > Pi^* 3/10) and proved repaired S(Pi_i)>=S(Pi^*) dichotomy; characterized exact minimal penalty thresholds cutting Second Opinion C=4->2 (2x) and Rebuttal swing 12->3 (4.0x) on (0,1); exhibited and repaired 8/0 division-by-zero tie bug in Theorem 3.7 alpha(P^i,P^j) with sharp M=4."
+    },
+    {
+      "id": "OPP-2026-12-01-193",
+      "date": "2026-12-01",
+      "sweep": 169,
+      "contribution": 168,
+      "source": "arXiv:2611.41559",
+      "title": "Sharp Rank-Weighted Flatness Constants, Exact Harmonic Stage Bounds, and 2x Certified-Hash Modulus Halving for Quantum ILP (Augustino & Chakrabarti)",
+      "domain": "quant-ph / cs.DS / math.OC / lattice-geometry",
+      "status": "completed_verified",
+      "artifacts": [
+        "contributions/2026-12-01_quantum_ilp_flatness_hash_sharp/NOTE.md",
+        "contributions/2026-12-01_quantum_ilp_flatness_hash_sharp/src/verify_quantum_ilp_flatness_hash_sharp.py",
+        "contributions/2026-12-01_quantum_ilp_flatness_hash_sharp/lean/QuantumILPFlatnessHashSharp.lean",
+        "contributions/2026-12-01_quantum_ilp_flatness_hash_sharp/certificates/quantum_ilp_flatness_hash_sharp_cert.json",
+        "radar/2026-12-01_sweep169_quantum_ilp_flatness_hash_sharp.md"
+      ],
+      "sha256": "456664b6323a4fb92eca324a7d7519deffb73b337e98ecccefe419619611c979",
+      "lean_theorems": 8,
+      "lean_classical_choice": 0,
+      "summary": "Upgraded Lemma 3.2 dual-density scale from 3g/m to exact g/(m!)^{1/m} (3.00x at m=1, >3/e=1.1036x for all m>=1); parameterized Lemma 3.1 covering constant to 4/(1-eta) (64/15 vs 8 at paper's eta=1/16, 1.875x tighter, combined >2.069x); proved exact harmonic ceiling H_k (4,095 compositions); halved Prop. 4.4 certified-hash modulus p > 2^{d+1}*nu (2x smaller address tables) + formalized abstract bilinear parallelogram & shifted ellipsoid E_M."
     }
   ],
   "updated_at": "2026-12-01T21:12:41Z"
