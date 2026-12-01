@@ -1,0 +1,143 @@
+{
+  "authors": "Jiajun He and Guochuan Zhang",
+  "checks": {
+    "eulerian_2ec_mst_bound_500_instances": true,
+    "exact_k_dependent_bounds_k1_to_12": true,
+    "k1_exact_preemption_equivalence_2000_tours": true,
+    "k3_finite_n_preemption_gap_lt_3": true,
+    "lemma4_metric_global_tightness_h2_to_10": true,
+    "odd_k_threshold_obstruction": true
+  },
+  "exact_k_dependent_table": {
+    "1": {
+      "approx_christofides": "5/2",
+      "preemption_gap": "1"
+    },
+    "10": {
+      "approx_christofides": "77/20",
+      "preemption_gap": "29/10"
+    },
+    "11": {
+      "approx_christofides": "79/20",
+      "preemption_gap": "3"
+    },
+    "12": {
+      "approx_christofides": "31/8",
+      "preemption_gap": "35/12"
+    },
+    "2": {
+      "approx_christofides": "13/4",
+      "preemption_gap": "5/2"
+    },
+    "3": {
+      "approx_christofides": "15/4",
+      "preemption_gap": "3"
+    },
+    "4": {
+      "approx_christofides": "29/8",
+      "preemption_gap": "11/4"
+    },
+    "5": {
+      "approx_christofides": "31/8",
+      "preemption_gap": "3"
+    },
+    "6": {
+      "approx_christofides": "15/4",
+      "preemption_gap": "17/6"
+    },
+    "7": {
+      "approx_christofides": "47/12",
+      "preemption_gap": "3"
+    },
+    "8": {
+      "approx_christofides": "61/16",
+      "preemption_gap": "23/8"
+    },
+    "9": {
+      "approx_christofides": "63/16",
+      "preemption_gap": "3"
+    }
+  },
+  "h1_eulerian_sharpening": {
+    "k2_approx": "13/4 - 3/(2n)",
+    "k2_preemption_gap": "5/2 - 1/n",
+    "k3_approx": "15/4 - 3/(2n)",
+    "k3_preemption_gap": "3 - 1/n"
+  },
+  "k1_preemption_equivalence": {
+    "exact_preemption_gap": "1",
+    "max_drops_in_single_tour": 12,
+    "tours_verified": 2000,
+    "tours_with_intermediate_drops": 1382
+  },
+  "lemma4_cycle_metric_tightness": [
+    {
+      "A_all_equal": 1,
+      "N": 8,
+      "T": 2,
+      "h": 2,
+      "sum_A": 2
+    },
+    {
+      "A_all_equal": 3,
+      "N": 18,
+      "T": 3,
+      "h": 3,
+      "sum_A": 9
+    },
+    {
+      "A_all_equal": 6,
+      "N": 32,
+      "T": 4,
+      "h": 4,
+      "sum_A": 24
+    },
+    {
+      "A_all_equal": 10,
+      "N": 50,
+      "T": 5,
+      "h": 5,
+      "sum_A": 50
+    },
+    {
+      "A_all_equal": 15,
+      "N": 72,
+      "T": 6,
+      "h": 6,
+      "sum_A": 90
+    },
+    {
+      "A_all_equal": 21,
+      "N": 98,
+      "T": 7,
+      "h": 7,
+      "sum_A": 147
+    },
+    {
+      "A_all_equal": 28,
+      "N": 128,
+      "T": 8,
+      "h": 8,
+      "sum_A": 224
+    },
+    {
+      "A_all_equal": 36,
+      "N": 162,
+      "T": 9,
+      "h": 9,
+      "sum_A": 324
+    },
+    {
+      "A_all_equal": 45,
+      "N": 200,
+      "T": 10,
+      "h": 10,
+      "sum_A": 450
+    }
+  ],
+  "overall": "ALL PASS",
+  "paper": "arXiv:2611.40818",
+  "sha256": "ccc0b5bfb6939cf5976a15bb8d16ddaa0d3969e3185a07005024d1c8f3697723",
+  "title": "A Better Approximation Algorithm for k-Delivery Traveling Salesman Problem",
+  "zero_float_exact_Q": true
+}
