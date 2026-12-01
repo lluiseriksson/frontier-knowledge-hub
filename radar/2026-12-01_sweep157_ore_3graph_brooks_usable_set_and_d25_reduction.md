@@ -1,0 +1,11 @@
+# Radar Sweep #157 — Ore-Type Theorem for $[3]$-Graphs: Sharp Brooks Usable-Set Theorem ($|U_u| \ge \lceil d_{\mathcal{C}}(u)/3 \rceil$), Unified Bridge Set $Z = (U_u \cap B') \sqcup X'$, Claim 12 Repair, & $2.6\times$ Threshold Reduction ($d_0 = 65 \to 25$) (`arXiv:2505.12035`)
+
+- **Date:** 2026-12-01
+- **Target:** Yupei Li, Linyuan Lu, and Ruth Luo, *An Ore-type theorem for $[3]$-graphs* (`arXiv:2505.12035`)
+- **Contribution:** [`contributions/2026-12-01_ore-3graph-brooks-usable-set-and-d25-reduction/NOTE.md`](../contributions/2026-12-01_ore-3graph-brooks-usable-set-and-d25-reduction/NOTE.md)
+- **Key Breakthroughs:**
+  1. **Sharp Brooks $K_4$-Free Usable-Set Theorem (`Lemma 7`: $d_{\mathcal{C}}(u)/6 \to \lceil d_{\mathcal{C}}(u)/3 \rceil$, Exact $2\times$ & Tight):** Proves bad-pair immunity of $U' = \{v_{r-1} : v_r \text{ bad}\}$ and applies Brooks' theorem to the $K_4$-free $\Delta \le 3$ conflict graph on $N'$ (for all $|\mathcal{C}| \ge 5$), doubling `Lemma 7` to $|U_u| \ge \lceil d_{\mathcal{C}}(u)/3 \rceil$ (tight on $C_{3m}$).
+  2. **Coupled-Deficit Partition & Claim-8 Non-Adjacency Density Bonus (`Lemma 10(c)–(d)`):** Uses $S(\mathcal{C}) = \{v : d_{\mathcal{C}}(v) < (n+d_0)/2 - t\}$ ($t = n - |V(\mathcal{C})| \in \{1,2,3\}$) plus Claim 8's $\le m$ adjacent-pair bound inside $U_u \cap B$ to lift the bridge lower bound from $d_0 - 9$ to $d_0 - t - 2 \ge d_0 - 5$ on $\ge \binom{m}{2} - m$ non-adjacent pairs.
+  3. **Unified High-Degree Bridge Set $Z = (U_u \cap B') \sqcup X'$, Mixed-Pair Bridge Claim, & Claim 12 Edge-Reuse Repair:** Eliminates `Lemma 10(e)` completely ($|Z| \ge |U_u| - 4$), proves the Mixed-Pair Bridge Claim across both arcs, repairs `Claim 12`'s $i-1 \equiv j+2 \pmod \ell$ micro-gap via pseudo-bridge-first checking, and slashes `Theorem 5` by **$2.6\times$** from $d_0 = 65$ to **$d_0 = 25$** (with $\alpha = 3/10, \gamma_1 = 10, \gamma_2 = 6$) for all $n \ge 6$.
+  4. **Exact $d_0 = 24$ Method Barrier:** Proves $d_0 = 25$ is Pareto optimal within the pairwise bridge-union framework ($d_0 = 24$ forces $\alpha \le 3/10$ in Sec. 3 vs. $\alpha \ge 6/19$ in Lemma 10(d)).
+- **Verification:** Python `SHA256-16: 527e94703dbc6af8` (`AST 0/0/0`, 334 $C_\ell+M$ graphs, 755 configs, 800 arc-cycle topologies), Lean 4.36.0 `Ore3GraphSharpD25.lean` (7/7 theorems, 1 axiom-free, `1.42s`, `0 Classical.choice`).
