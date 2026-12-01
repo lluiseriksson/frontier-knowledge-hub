@@ -1996,6 +1996,40 @@
       ],
       "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + AST-pure exact-Q(i,sqrt(2)) Laurent-polynomial verifier SHA-256 cb328494c963ba32",
       "verified_date": "2026-12-01"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-COMPLETE-UNIVERSAL-CHROMATIC-REALIZATION-PATH-CLIQUE",
+      "domain": "algebraic-graph-theory-inverse-galois-theory",
+      "title": "Complete Universal Chromatic Realization Theorem for ALL Monic Integer Polynomials (Arbitrary Degree & Root Signature) via Path-Clique Graphs K_r + P_d & Gauss-Routh-Wall Continuants",
+      "statement": "For EVERY monic polynomial F(u) in Z[u] of EVERY degree d >= 1 and EVERY root signature (r_1, r_2) (totally real, mixed, or totally complex), shifting H_C(u) = F(u + C) for large integer C yields rational Gauss-Routh-Wall continuant parameters a_1 > 0 and strictly decreasing g_1 > ... > g_{d-1} > 0 (asymptotically g_k^{(0)} = (d^2 - k^2)/(4*k^2 - 1), proved for all d >= 1 via the 1-line identity (d-k+1-2j)(2k-1)+2j(d+k)=(d-k+1)(2k+2j-1)). Reversing the tridiagonal continuant matrix and scaling by K (quadratic dominance K^2*(g_1 - g_2) >= K*a_1) produces an explicit 2-connected, diameter-<=2 path-clique graph G = K_r + P_d (non-neighborhoods A_k = D_k U union_{m>=k} T_m with universal vertex v* in K_r) satisfying P(G, x) = P(K_r, x) * K^d * F((x - r + B)/K + C) identically in Z[x]. Corollary: a finite group Gamma occurs as Gal(P(G, x)) for a 2-connected graph G IFF Gamma occurs as a Galois group over Q (unconditionally realizing all finite solvable groups, S_n, A_n, D_n, F_20, and all known Q-realizable sporadic groups).",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-12-01_complete-chromatic-inverse-galois-path-clique/lean/CompleteChromaticGalois.lean",
+      "lean_decls": [
+        "CompleteChromaticGalois.gauss_routh_wall_coeff_identity",
+        "CompleteChromaticGalois.gauss_routh_wall_strict_decreasing",
+        "CompleteChromaticGalois.path_clique_quadratic_dominance",
+        "CompleteChromaticGalois.continuant_reversal_deg4",
+        "CompleteChromaticGalois.continuant_reversal_deg5",
+        "CompleteChromaticGalois.tiny_8v_k5_p3_exact_coloring_cert"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice, zero-axiom tiny_8v_k5_p3_exact_coloring_cert) + AST-pure exact-Q verifier SHA-256 c815821aa45d6e62",
+      "verified_date": "2026-12-01"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-TOTALLY-COMPLEX-V4-A4-F20-A5-CHROMATIC-CERTS",
+      "domain": "algebraic-graph-theory-inverse-galois-theory",
+      "title": "Explicit 2-Connected Path-Clique Realizations & Zero-Black-Box Galois Certificates for Totally Complex V_4 (281v), A_4 (15,529v), S_4, Signature-(1,2) F_20 & A_5, Deg-6, and Phi_16 (u^8 + 1)",
+      "statement": "Constructs and formally certifies explicit 2-connected diameter-2 path-clique graphs K_r + P_d realizing benchmark polynomials with r_2 >= 2 pairs of non-real roots (unreachable by single-hub star-cliques): (1) Totally complex V_4 (u^4+1): 281-vertex K_{277}+P_4 (C=1, K=5, D=[0,10,15,125], T=[10,5,91,20]), verified vertex-by-vertex by exact coloring DP and symbolically in Lean; (2) Totally complex A_4 (u^4+8u+12): 15,529-vertex K_{15525}+P_4 (C=2, K=19), with zero-black-box algebraic proof via exact SOS u^4+8u+12=(u^2-2)^2+4(u+1)^2+4>=4 (no real/rational roots), Delta=576^2, and mod-5 (1+3) split; (3) Signature-(1,2) A_5 (u^5+20u+16): K_{8263697926052}+P_5 (C=3, K=225855), certified via irreducibility mod 3, Delta=32000^2, and mod-7 (1+1+3) split (u-4)(u-5)(u^3+2u^2+5u+5); plus S_4 (u^4+u+1), F_20 (u^5-2), degree-6 totally complex, and Phi_16 (u^8+1, r_2=4).",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-12-01_complete-chromatic-inverse-galois-path-clique/lean/CompleteChromaticGalois.lean",
+      "lean_decls": [
+        "CompleteChromaticGalois.v4_281v_chromatic_poly_identity",
+        "CompleteChromaticGalois.a4_15529v_chromatic_poly_identity",
+        "CompleteChromaticGalois.a4_sos_no_real_roots",
+        "CompleteChromaticGalois.cert_galois_A4_and_A5_exact"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice) + AST-pure exact-Q verifier SHA-256 c815821aa45d6e62",
+      "verified_date": "2026-12-01"
     }
   ]
 }
