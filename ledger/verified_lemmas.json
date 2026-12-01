@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-01T13:35:28Z",
+  "updated_utc": "2026-12-01T13:36:37Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -4388,7 +4388,51 @@
         ],
         "classical_choice": false
       }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-YM-D4-CHI3-COLOR0-DECIMATION-BREAKS-DK",
+      "title": "Exact chi(G_tri(D4))=3 Tripartite Link Coloring & Unconditional Color-0 Menz-Otto LSI Breaking 1/pi^2",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "lattice-yang-mills-functional-inequalities",
+      "statement": "12 positive D4 roots partition into 3 orthogonal D2xD2 quadruples I_0,I_1,I_2 so every triangle hits all 3 colors. Integrating out I_0 + Menz-Otto 2-step conditional LSI gives volume-uniform 4D mass gap for Wilson SU(2) gamma<1/16 (6x Z4), HK SU(2) gamma<0.134538 (+32.8% above 1/pi^2), and SU(inf) 1/(9 ln 2)=0.160299.",
+      "verification": "Lean 4.36.0 (YmD4Color0DkBalabanRg.lean) + zero-float Q (c9c44b8ff3306417)",
+      "repo": "https://github.com/lluiseriksson/ym-d4-color0-dk-balaban-rg"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-YM-EQUATORIAL-S2-OTTO-REZNIKOFF-OBSTRUCTION",
+      "title": "Equatorial S^2(sqrt(2)) Localization Obstruction of Weak-Coupling LSI & Poincare Otto-Reznikoff",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "lattice-yang-mills-functional-inequalities",
+      "statement": "On any k>=2 plaquettes/link gauge lattice (even after maximal-tree gauge fixing), LSI OR fails for beta>=3/16 on D4, and antipodal staples S1=+I, S2=-I flatten Wilson to Haar (gap 3/2) and localize HK K_t(U)K_t(-U) on equatorial S^2(sqrt(2)) with transverse gap lim lambda_1 = 1, forcing C_P*kappa_mix = Theta(beta) -> inf.",
+      "verification": "Lean 4.36.0 (YmD4Color0DkBalabanRg.lean) + zero-float Q (c9c44b8ff3306417)",
+      "repo": "https://github.com/lluiseriksson/ym-d4-color0-dk-balaban-rg"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-YM-DK-ELLIPTIC-LIMIT-AND-ACTION-BARRIER",
+      "title": "Exact Douglas-Kazakov Large-N HK-BE Limit, Zero-Gap SU(2)/SU(3) Proofs, & Universal Action-Barrier Theorem",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "lattice-yang-mills-heat-kernel-rg",
+      "statement": "SU(5) is the unique center-overlap N_*=5 (gamma_center ~ N/(4 pi^2)); gamma_BE^{HK,D4}(inf)=0.0963432456 from exact DK elliptic root G'_DK(0)=48/11 (4.913% below 1/pi^2); zero-gap mpmath.iv global 3-link BE proofs for SU(2) & SU(3); and every smooth 1-link BE class action obeys Delta V <= pi^2 N/48 = 2.4674 Delta V_Wilson.",
+      "verification": "Lean 4.36.0 (YmD4Color0DkBalabanRg.lean) + zero-float Q (c9c44b8ff3306417)",
+      "repo": "https://github.com/lluiseriksson/ym-d4-color0-dk-balaban-rg"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-YM-D4-BALABAN-1STEP-QOS-RG-FACTORIZATION",
+      "title": "Exact 4D D4 1-Step b=sqrt(2) Non-Abelian Q^OS Balaban RG Factorization, O(k_c^4) Tensors, & Speed-of-Light Split",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "lattice-yang-mills-rg-perturbation-theory",
+      "statement": "Balaban Gaussian blocking with exact internal-ghost fixing (M_int spectrum {8,32,32}) resolves hard-delta rank deficiency, satisfies exact pointwise 1-loop factorization to 10^-13, gives exact Q closed-form O(k_c^4) tensors (universal residue -16/(3 kappa), optical pole 5 kappa+216), IR-finite 1-step shift crossing -b_0 ln 2 at kappa*~3.55, 1-loop Q^OS speed-of-light split Delta(1/g_E^2)-Delta(1/g_B^2), and exponential multi-step convergence.",
+      "verification": "Lean 4.36.0 (YmD4Color0DkBalabanRg.lean) + zero-float Q (c9c44b8ff3306417)",
+      "repo": "https://github.com/lluiseriksson/ym-d4-color0-dk-balaban-rg"
     }
   ],
-  "updated_at": "2026-12-01T13:21:00Z"
+  "updated_at": "2026-12-01T13:36:37Z"
 }

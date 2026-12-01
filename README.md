@@ -527,6 +527,10 @@ lean -DwarningAsError=true contributions/2026-12-01_chiral-w-triple-refutation-s
 python contributions/2026-12-01_ewens-cluster-expansion-rough-nonmonotonicity-and-s6/src/verify_ewens_cluster_nonmonotonicity_and_s6.py
 lean -DwarningAsError=true contributions/2026-12-01_ewens-cluster-expansion-rough-nonmonotonicity-and-s6/lean/EwensClusterNonmonotonicity.lean
 
+# Contribution #99 (ym-d4-color0-dk-balaban-rg: Exact chi=3 4D D4 Color-0 decimation breaking 1/pi^2, equatorial S^2(sqrt(2)) Otto-Reznikoff obstruction, Douglas-Kazakov elliptic large-N limit & zero-gap SU(2)/SU(3) proofs, Universal Action-Barrier Theorem, and first exact 4D D4 1-step non-Abelian Q^OS Balaban RG; OPP-2026-12-01-107)
+python contributions/2026-12-01_ym-d4-color0-dk-balaban-rg/src/verify_ym_d4_color0_dk_balaban_rg.py
+lean -DwarningAsError=true contributions/2026-12-01_ym-d4-color0-dk-balaban-rg/lean/YmD4Color0DkBalabanRg.lean
+
 # Run full hub integrity suite
 python scripts/verify_hub.py --with-lean
 ```

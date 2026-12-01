@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-01T13:35:28Z",
+  "updated_utc": "2026-12-01T13:36:37Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -1549,7 +1549,17 @@
       "contribution": "contributions/2026-12-01_ewens-cluster-expansion-rough-nonmonotonicity-and-s6/NOTE.md",
       "radar": "radar/2026-12-01_sweep86_ewens_cluster_expansion_rough_nonmonotonicity_and_s6.md",
       "summary": "Derives the exact 2-term Poisson-chaos cluster expansion c_d(theta)-c_infty(theta) = -theta/(2d) - (H_{d-1}/d)*theta^2 + O(theta^3) for unrestricted Ewens and answers Burnette's Section 7 monotonicity question negatively for all r-rough profiles (r >= 2, including simple 2-regular graphs r = 3): proves strict increase of b_2^{[r]}(d) on 1 <= d < r followed by a discontinuous cliff drop -theta/(2r) at d = r. Also certifies G_{6,2}=0 across all 121 S_6 pairs axiom-free, extends the m=3 exchange example to all m >= 3, and proves the dyadic symmetry involution D(theta_1(k))=D(theta_2(k))."
+    },
+    {
+      "id": "OPP-2026-12-01-107",
+      "title": "Exact chi=3 4D D4 Color-0 Block Decimation Breaking 1/pi^2, Douglas-Kazakov Elliptic Limit & Certified Proofs, Universal Action-Barrier Theorem, and 1-Step 4D D4 Non-Abelian Q^OS Balaban RG",
+      "status": "completed",
+      "priority": "high",
+      "domain": "lattice-yang-mills-rg-functional-inequalities",
+      "source": "https://github.com/lluiseriksson/ym-d4-color0-dk-balaban-rg",
+      "contribution": "contributions/2026-12-01_ym-d4-color0-dk-balaban-rg/NOTE.md",
+      "summary": "Proves exact chi(G_tri(D4))=3 tripartite link coloring & Color-0 Menz-Otto 2-step LSI breaking 1/pi^2 unconditionally (Wilson D4 gamma=1/16, HK SU(2) 0.134538 = 12.92x Wilson Z4, SU(inf) 1/(9 ln 2) = 0.160299); exact S^2(sqrt(2)) equatorial gap=1 obstruction for LSI/Poincare Otto-Reznikoff; unique N_*=5 overlap + Laguerre-Poisson center law + exact Douglas-Kazakov elliptic limit gamma_BE(inf)=0.0963432; zero-gap mpmath.iv SU(2)/SU(3) global BE proofs & Universal Single-Scale Action-Barrier Theorem Delta V <= pi^2 N/48; and first exact 1-step b=sqrt(2) 4D D4 non-Abelian Q^OS/Q^sym Balaban RG step with exact 1-loop factorization (10^-13), closed-form Q O(k_c^4) tensors, zero-transient kappa*~3.55 crossing -b_0 ln 2, 1-loop Q^OS speed-of-light renormalization, and exponential multi-step convergence (n=0..5). Lean 7/7 (0 sorry, 0 Classical.choice), zero-float Q 8/8 (SHA256-16: c9c44b8ff3306417), pytest 6/6."
     }
   ],
-  "updated_at": "2026-12-01T13:21:00Z"
+  "updated_at": "2026-12-01T13:36:37Z"
 }
