@@ -1,0 +1,10 @@
+# Radar Sweep #178 — Subcubic Stability Gap $\frac{2}{15}|P|$, Complete Equality Classification, & Universal $\Theta(\sqrt{\Delta})$ Scaling for Saturation Number vs. Harmonic Index (`arXiv:2611.37533`)
+
+- **Date:** 2026-12-01
+- **Target:** Jakub Zabrzeski, *The saturation number is at most the harmonic index in subquartic graphs* (`arXiv:2611.37533`)
+- **Contribution:** [`contributions/2026-12-01_harmonic-saturation-subcubic-stability-and-sqrt-delta-scaling/NOTE.md`](../contributions/2026-12-01_harmonic-saturation-subcubic-stability-and-sqrt-delta-scaling/NOTE.md)
+- **Key Breakthroughs:**
+  1. **Subcubic ($\Delta \le 3$) Quantitative Stability Gap & Complete Equality Classification:** With specialized weights $f^{(3)}(d,s)$ and constant $g^{(3)}(3,R) \equiv u^{(3)}_3 = 1/6$ (eliminating all packet pairing!), proves $H(G) - \mu^*(G) \ge \frac{2}{15}|P|$ for every subcubic graph, establishing $H(G) = \mu^*(G) \iff$ every component is in $\{K_1, K_2, C_4, K_4, K_{3,3}\}$ (while non-regular $S_4^*$ achieves equality at $\Delta = 4$).
+  2. **Unbounded $\Omega(\sqrt{\Delta})$ Growth via Bipartite Coronas $G_{\Delta, r} = K_{r, \Delta}^+$:** Shatters $S_\Delta^*$'s $3/2$ ceiling with $\mu^*(G_{\Delta, r})/H(G_{\Delta, r}) = (\frac{2r}{\Delta+r+1} + \frac{2}{r+2})^{-1}$: exact phase transition beating $S_\Delta^*$ at $\Delta = 8$ ($22/19 > 15/13$), surpassing $3/2$ at $\Delta = 20$ ($20/13 > 3/2$), and attaining $> \frac{1}{4}\sqrt{\Delta}$ along $\Delta = t^2, r = t$.
+  3. **Matching Universal $\Theta(\sqrt{\Delta})$ Upper Bounds for ALL Graphs & ALL Matchings ($\mu^*(G) \le \nu(G)$):** Proves both equal-split $\mu^*(G) \le \nu(G) \le \frac{\sqrt{(\Delta+1)/2}+1}{2} H(G)$ and sharp asymmetric charging $\mu^*(G) \le \nu(G) \le (\frac{\sqrt{\Delta}}{2+\sqrt{2}} + \frac{3}{2}) H(G)$ (asymptotic constant $0.29289$, within `1.1716x` of `1/4`!), pinning the universal extremal growth rate to exact order $\Theta(\sqrt{\Delta})$.
+- **Verification:** Python `SHA256-16: 24dda2787ebcdd36` (`AST 0/0/0`), Lean 4.36.0 `HarmonicSaturationSharp.lean` (7/7 theorems, 2 axiom-free, `1.54s`, `0 Classical.choice`).
