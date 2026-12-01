@@ -2127,6 +2127,38 @@
       ],
       "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice, BOTH zero-axiom) + AST-pure exact-Z/Q verifier SHA-256 0c7f89bc88b11485",
       "verified_date": "2026-12-01"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-RAMSEY-K6-NONABELIAN-K33-HOMOTOPY-AND-CYCLE-RIGIDITY",
+      "domain": "extremal-combinatorics-ramsey-multiplicity-algebraic-topology",
+      "title": "Active-Red Cycle-Space Rigidity (F_2-Rank = 1921 = beta_1), Universal Non-Abelian K_{3,3} Homotopy Locking, & 16-to-1 U(d)/O(d) Quantitative Stability for ramsey-multiplicity-k6",
+      "statement": "(1) On each 128-vertex component of Cay(F_2^10, F) (2048 edges, beta_1 = 1921), the 86,016 active Red_64 4-cycles ALONE span the entire 1921-dimensional F_2-cycle space, proving beta_{K_3} is unique up to vertex switching among all 2^2048 +-1-signings making all active Red C_4's negative, with uniform edge incidences (168 Red_64, 7 Blue_128, 42 Blue_64) and strict Hamming-1 margin > +400,000 on every edge. (2) For ANY non-Abelian group Gamma (O(d), U(d), Q_8, GL_d) and ANY edge assignment g(v,u)=g(u,v)^(-1) on a K_{3,3} subgraph, W1*W2*W3*W4 = g(y0,x0)*Hol(Blue C4)*g(y0,x0)^(-1) (zero-axiom Lean theorem), unconditionally locking Hol(Blue C4) = 1 whenever all Red C4's equal any central order-4 element (+-I_d, +-i*I_d, Q_8). (3) Exhaustively certified exact biregular K_{3,3} incidence designs (192,196) total, (144,24) active-only on Blue_128, and (96,96) active-only on Blue_64 yield universal 16-to-1 U(d)/O(d) stability 1 - rho_Blue <= 16*(1 + rho_{Red,64}) (and 4-to-1 for +-1-signings).",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-12-01_ramsey-k6-rigidity-and-local-optimality/lean/RamseyK6Rigidity.lean",
+      "lean_decls": [
+        "RamseyK6Rigidity.k33_nonabelian_homotopy_identity",
+        "RamseyK6Rigidity.k33_central_order4_lock",
+        "RamseyK6Rigidity.k33_explicit_witness_in_F2_10",
+        "RamseyK6Rigidity.F_card_32_bipartite_anisotropic",
+        "RamseyK6Rigidity.cauchy_schwarz_4",
+        "RamseyK6Rigidity.biregular_k33_and_edge_margin_certs"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice, 3 zero-axiom theorems) + AST-pure exact-Z/Q verifier SHA-256 81bd6d353cfc900a",
+      "verified_date": "2026-12-01"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-RAMSEY-K6-SCHATTEN4-KKT-AND-ZERO-AXIOM-RECORD",
+      "domain": "extremal-combinatorics-ramsey-multiplicity-optimization",
+      "title": "Universal m-Block Schatten-4 Collapse Barrier, Exact G_F-Orbit Strict KKT Local Optimality on [0,1]^1023, & First Zero-Axiom Lean 4 Certification of c_6 < 0.740687763 * 2^(-14)",
+      "statement": "(1) For any regular m-block refinement with zero-row-sum edge matrices U_e in [-1,1]^{m x m}, (1/m^4)|tr(U_{e1}U_{e2}U_{e3}U_{e4})| <= (1/m^4) prod ||U_{ek}||_{S_4} <= (1/m^4) prod ||U_{ek}||_F <= 1 (strictly <= (1 - 1/m)^2 < 1 for odd m), with equality across active Red C_4's iff rank(U_e)=1 and U_e = sigma(e)*u_x*u_y^T collapses to the 2-block beta_{K_3} graphon. (2) Exact rational K_6 directional derivatives on all 12 off-F G_F-orbits certify R - B >= +11,586,344 > 0 on all 8 B_0-orbits (495 edges) and R - B <= -2,373,619 < 0 on all 4 (R_0\\F)-orbits (496 edges), proving strict KKT local optimality of W_{1024}(p) on [0,1]^1023. (3) First-ever zero-axiom Lean 4 formal certification of Phi_{2048}(1129/1575, 446/1575) = 289494370849637042598350378209237 / 6403610278647325900800000000000000000 < 0.740687763 * 2^(-14) < Jacob (Nov 26, 2026), optimum derivative bracket F'(7168/10000) < 0 < F'(7169/10000), & strict delta-boundary optimality.",
+      "source_repo": "lluiseriksson/frontier-knowledge-hub",
+      "source_file": "contributions/2026-12-01_ramsey-k6-rigidity-and-local-optimality/lean/RamseyK6Rigidity.lean",
+      "lean_decls": [
+        "RamseyK6Rigidity.schatten4_le_frobenius_sq",
+        "RamseyK6Rigidity.record_c6_exact_certificate"
+      ],
+      "trust_base": "Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 Classical.choice, zero-axiom record_c6_exact_certificate) + AST-pure exact-Z/Q verifier SHA-256 81bd6d353cfc900a",
+      "verified_date": "2026-12-01"
     }
   ]
 }
