@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-01T14:54:44Z",
+  "updated_utc": "2026-12-01T18:42:47Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -6526,7 +6526,51 @@
         ],
         "classical_choice": false
       }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-YM-W1-DOBRUSHIN-BEATS-COLOR0-BE",
+      "title": "Non-Bakry-Emery Color-0 W_1-Wasserstein Dobrushin Record Beating Color-0 BE & Douglas-Kazakov",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "lattice-yang-mills-functional-inequalities",
+      "statement": "On Color-0 decimated 4D D4 SU(2), zero-assumption Witten-Laplacian + Kantorovich W_1 Dobrushin certifies HK gamma_c=0.130878 (>0.129012 C6 BE, 1.292x DK); exact S^3 W_1 reaches Wilson beta_c=0.2981 (+19.3% over Color-0 BE) and HK gamma_c=0.14380 (+6.8% over exact BE, 1.419x DK).",
+      "verification": "Lean 4.36.0 (YmD4W1DobrushinBianchiCtRg.lean) + zero-float Q (af32eea69af158e5)",
+      "repo": "https://github.com/lluiseriksson/ym-d4-w1-dobrushin-bianchi-ct-rg"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-YM-RP-COLOR0-BIORTHOGONAL-ONE-TWELFTH-DICHOTOMY",
+      "title": "Exact 5-Line 24-Mirror RP Action Dichotomy Inside Color-0: Unbounded Delta V vs Universal <cos psi> < 1/12",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "lattice-yang-mills-functional-inequalities",
+      "statement": "Explicit 24-mirror RP polynomial W_{K,eps} achieves unbounded Delta V=19.11=46.5x pi^2/24 inside Color-0 BE (zero-seed IBP proof), while biorthogonal p_*(theta)=(1/(2 pi))(1-cos theta)^2(2+cos theta)>=0 proves int chi_n'' p_* = (9/8) delta_{n,2}, forcing <cos psi> = c_2 < 1/12 universally for all 24-mirror RP actions.",
+      "verification": "Lean 4.36.0 (YmD4W1DobrushinBianchiCtRg.lean) + zero-float Q (af32eea69af158e5)",
+      "repo": "https://github.com/lluiseriksson/ym-d4-w1-dobrushin-bianchi-ct-rg"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-YM-D4-BIANCHI-32-OVER-11-AND-BALABAN-THRESHOLD",
+      "title": "Exact 4D D4 Bianchi Stiffness 32/11, Nonlinear Super-Stiffening, & First Constructive 1-Step Balaban Threshold",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "lattice-yang-mills-constructive-rg",
+      "statement": "Linearized Bianchi stiffness kappa_Bianchi(D4)=32/11 vs Z^4=2 (+45.45% bare, growing to 1.6145x at delta=2 via super-stiffening); first explicit 1-step constructive Balaban threshold 1/g_0^2(D4)=1.56e5 beats Z^4 by 8.42x-41.63x and collapses >407,000x to 0.383-2.532 at live nonlinear convexity.",
+      "verification": "Lean 4.36.0 (YmD4W1DobrushinBianchiCtRg.lean) + zero-float Q (af32eea69af158e5)",
+      "repo": "https://github.com/lluiseriksson/ym-d4-w1-dobrushin-bianchi-ct-rg"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-YM-D4-CT-ARCCOSH2-LPNK-AND-B2-ARCHITECTURAL-THEOREM",
+      "title": "Combes-Thomas arccosh(2) Saturation, 13.35x LP-NK Amplification, & Equal-Scale b=2 Architectural Theorem",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "lattice-yang-mills-constructive-rg",
+      "statement": "4D D4 UV propagator saturates at exact O(4)-isotropic m_CT=arccosh(2)=ln(2+sqrt(3)) (2.634/coarse link, 2.0x-2.9x over Z^4); exact C_lin + SU(2) block norm amplify D4_QOS LP-NK by 13.35x (7.2x-10.2x over Z^4); bare-A_V Neumann hits (1-x)^2-x^2=1-2x; and 1-shot b=2 D4 loses at kappa>=2, proving sequential b=sqrt(2)xsqrt(2) is essential.",
+      "verification": "Lean 4.36.0 (YmD4W1DobrushinBianchiCtRg.lean) + zero-float Q (af32eea69af158e5)",
+      "repo": "https://github.com/lluiseriksson/ym-d4-w1-dobrushin-bianchi-ct-rg"
     }
   ],
-  "updated_at": "2026-12-01T18:05:00Z"
+  "updated_at": "2026-12-01T18:42:47Z"
 }

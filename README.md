@@ -748,6 +748,10 @@ lean -DwarningAsError=true contributions/2026-12-01_gln-fq-whole-group-conjugati
 python -W error contributions/2026-12-01_qbin_quotient_pure_power_artinian_and_finite_fields/src/verify_qbin_positivity_sharp.py
 lean -DwarningAsError=true contributions/2026-12-01_qbin_quotient_pure_power_artinian_and_finite_fields/lean/QBinPositivitySharp.lean
 
+# Contribution #136 (ym-d4-w1-dobrushin-bianchi-ct-rg: Non-BE W_1-Wasserstein Dobrushin record on 4D D4 Color-0, exact 5-line 1/12 RP Action Dichotomy, exact Bianchi stiffness 32/11 & first constructive 1-step Balaban threshold, Combes-Thomas arccosh(2) saturation, 13.35x LP-NK amplification, & equal-scale b=2 architectural theorem; OPP-2026-12-01-158)
+python contributions/2026-12-01_ym-d4-w1-dobrushin-bianchi-ct-rg/src/verify_ym_d4_w1_dobrushin_bianchi_ct_rg.py
+lean -DwarningAsError=true contributions/2026-12-01_ym-d4-w1-dobrushin-bianchi-ct-rg/lean/YmD4W1DobrushinBianchiCtRg.lean
+
 # Run full hub integrity suite
 python scripts/verify_hub.py --with-lean
 ```
