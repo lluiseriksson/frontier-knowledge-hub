@@ -7262,6 +7262,48 @@
         "Quot.sound"
       ],
       "sha256": "c4acb2efe2c1f8c8f53528017737e549da05e0a72c8f65793e59c6ed9179d9c3"
+    },
+    {
+      "id": "LEM-2026-12-01-156-1",
+      "contribution": 156,
+      "paper": "arXiv:2611.41810",
+      "name": "PrismTablesSharp.second_moment_coverage_204_121",
+      "statement": "Pure-algebraic 4-regime second-moment bound E[X^2]/E[X]^2 <= 1 + (204/121)*N*q for all t <= N/6 (asymp 3/2 vs 2), cutting l by 25% and TM^2 by 64/27 = 2.37x.",
+      "lean_file": "contributions/2026-12-01_prism_tables_sharp_constants_and_variational_optima/lean/PrismTablesSharp.lean",
+      "verifier": "contributions/2026-12-01_prism_tables_sharp_constants_and_variational_optima/src/verify_prism_tables_sharp.py",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "sha256": "569626555b4210a15654152e60ccc64fb5ee5f900d00dc723f291abc9dec8360"
+    },
+    {
+      "id": "LEM-2026-12-01-156-2",
+      "contribution": 156,
+      "paper": "arXiv:2611.41810",
+      "name": "PrismTablesSharp.prism_summed_cost_bound_t_ge_7",
+      "statement": "Summed-guess Lemma lem:prism-time collapse from 7d to 1073/294 d < 3.65 d for all t>=7 (asymp 10/3 d, 2.10x) via 6*sum r*(t-r) = t*(t^2-1); combined 224/45 = 4.98x TM^2 cut.",
+      "lean_file": "contributions/2026-12-01_prism_tables_sharp_constants_and_variational_optima/lean/PrismTablesSharp.lean",
+      "verifier": "contributions/2026-12-01_prism_tables_sharp_constants_and_variational_optima/src/verify_prism_tables_sharp.py",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "sha256": "569626555b4210a15654152e60ccc64fb5ee5f900d00dc723f291abc9dec8360"
+    },
+    {
+      "id": "LEM-2026-12-01-156-3",
+      "contribution": 156,
+      "paper": "arXiv:2611.41810",
+      "name": "PrismTablesSharp.rainbow_heavy_split_opt_1_3",
+      "statement": "Exact variational optima: Rainbow heavy-table split 1/3 beats 1/2 by 32/27; Prism 3-way (1/3,1/3,1/3) & pairwise WC eps*=1/2 globally optimal; basic 50/50 split + Ribbon eps->1- >1.54x vs Sec 5; 0-FN Bloom theorem.",
+      "lean_file": "contributions/2026-12-01_prism_tables_sharp_constants_and_variational_optima/lean/PrismTablesSharp.lean",
+      "verifier": "contributions/2026-12-01_prism_tables_sharp_constants_and_variational_optima/src/verify_prism_tables_sharp.py",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "sha256": "569626555b4210a15654152e60ccc64fb5ee5f900d00dc723f291abc9dec8360"
     }
   ],
   "updated_at": "2026-12-01T18:35:00Z"
