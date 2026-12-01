@@ -2829,6 +2829,24 @@
         "radar/2026-12-01_sweep176_k_delivery_tsp_sharp.md"
       ],
       "summary": "Proved exact preemption gap = 1 for k=1 (even non-metric, 2000/2000 tours verified); Eulerian 2-EC connection graph + non-tree cut-edge deletion sharpening Lemma 1 and breaking the 3-barrier at k=3 (<= 3 - 1/n); metric-valid global tightness of Lemma 4 on C_h (h=2..10); exact k-dependent bounds + 8/8 Lean 4.36.0 theorems (0 Classical.choice)."
+    },
+    {
+      "id": "OPP-2026-12-01-201",
+      "date": "2026-12-01",
+      "sweep": 177,
+      "contribution": 172,
+      "arxiv_id": "2611.40409",
+      "title": "Tight Approximations for Pairwise Fair Clustering via Scalar Repair on Tree Embeddings (Ali Vakilian)",
+      "status": "completed",
+      "owner": "msi-knowledge-scout",
+      "artifacts": [
+        "contributions/2026-12-01_pairwise_fair_clustering_sharp/NOTE.md",
+        "contributions/2026-12-01_pairwise_fair_clustering_sharp/src/verify_pairwise_fair_clustering_sharp.py",
+        "contributions/2026-12-01_pairwise_fair_clustering_sharp/certificates/pairwise_fair_clustering_sharp_cert.json",
+        "contributions/2026-12-01_pairwise_fair_clustering_sharp/lean/PairwiseFairClusteringSharp.lean",
+        "radar/2026-12-01_sweep177_pairwise_fair_clustering_sharp.md"
+      ],
+      "summary": "Extended Prop 17's (l-1)t LP integrality gap to ALL real t > 1 (incl. four-fifths rule t=5/4 via q=max(1,ceil(1/(t-1)))); sped up real-t DP by n^2x (O(m^2 n^4) -> O(m^2 n^2)) via exact subtree cap-slack compression; proved exponential 4^(z-1)x leading OPT-coeff reduction in Thm 13 (2.19x tighter k-means on 2-HST) + exact algebraic 3/2x 4-HST improvement (3.28x combined k-means gain); 8/8 Lean 4.36.0 theorems (0 Classical.choice)."
     }
   ],
   "updated_at": "2026-12-01T21:12:41Z"

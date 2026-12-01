@@ -1,0 +1,117 @@
+{
+  "author": "Ali Vakilian",
+  "cap_slack_compositions_verified": 12006,
+  "checks": {
+    "binary_merge_tree_exact_C_m_2": true,
+    "exponential_opt_coeff_4_to_z_minus_1": true,
+    "kmeans_2hst_gt_2_18x_and_4hst_gt_3_27x": true,
+    "pass2_end_to_end_t2_and_t5_4": true,
+    "real_t_cap_slack_exhaustive": true,
+    "sigma4_hst_exact_3_over_2_gain": true,
+    "universal_lp_gap_all_real_t_gt_1": true
+  },
+  "kmeans_exact_Q": {
+    "gain_2hst": "1019600/466489",
+    "gain_4hst": "1529400/466489",
+    "our_2hst_ub": "466489/2500",
+    "our_4hst_ub": "466489/3750",
+    "vakilian_2hst": "10196/25"
+  },
+  "lp_gap_witnesses": [
+    {
+      "gap_formula": "(l-1)*11/10",
+      "q": 10,
+      "t": "11/10"
+    },
+    {
+      "gap_formula": "(l-1)*6/5",
+      "q": 5,
+      "t": "6/5"
+    },
+    {
+      "gap_formula": "(l-1)*5/4",
+      "q": 4,
+      "t": "5/4"
+    },
+    {
+      "gap_formula": "(l-1)*4/3",
+      "q": 3,
+      "t": "4/3"
+    },
+    {
+      "gap_formula": "(l-1)*3/2",
+      "q": 2,
+      "t": "3/2"
+    },
+    {
+      "gap_formula": "(l-1)*7/4",
+      "q": 2,
+      "t": "7/4"
+    },
+    {
+      "gap_formula": "(l-1)*2",
+      "q": 1,
+      "t": "2"
+    },
+    {
+      "gap_formula": "(l-1)*5/2",
+      "q": 1,
+      "t": "5/2"
+    },
+    {
+      "gap_formula": "(l-1)*3",
+      "q": 1,
+      "t": "3"
+    }
+  ],
+  "overall": "ALL PASS",
+  "paper": "arXiv:2611.40409",
+  "pass2_tests": {
+    "fig4_t2_2hst": {
+      "Phi_T": "5",
+      "W_T": "8"
+    },
+    "four_fifths_t5_4_4hst": {
+      "Phi_T": "25",
+      "W_T": "36"
+    }
+  },
+  "sha256": "82a12f3c51b4158df9345b8e39230e9f4c81dfc466a943d91a57ec1d69dd0cfe",
+  "sigma4_exact_ratio": "3/2",
+  "theorem13_constants": {
+    "1": {
+      "alpha": "2",
+      "opt_reduction_factor": 1,
+      "our_opt_coeff": 8,
+      "our_unweighted_lead": "24",
+      "vakilian_lead": "24",
+      "vakilian_opt_coeff": 8
+    },
+    "2": {
+      "alpha": "583/100",
+      "opt_reduction_factor": 4,
+      "our_opt_coeff": 32,
+      "our_unweighted_lead": "5464/25",
+      "vakilian_lead": "10196/25",
+      "vakilian_opt_coeff": 128
+    },
+    "3": {
+      "alpha": "15",
+      "opt_reduction_factor": 16,
+      "our_opt_coeff": 128,
+      "our_unweighted_lead": "2048",
+      "vakilian_lead": "6848",
+      "vakilian_opt_coeff": 2048
+    },
+    "4": {
+      "alpha": "40",
+      "opt_reduction_factor": 64,
+      "our_opt_coeff": 512,
+      "our_unweighted_lead": "20992",
+      "vakilian_lead": "124928",
+      "vakilian_opt_coeff": 32768
+    }
+  },
+  "title": "Tight Approximations for Pairwise Fair Clustering via Scalar Repair on Tree Embeddings",
+  "zero_float_exact_Q": true
+}
