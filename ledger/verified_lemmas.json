@@ -4145,7 +4145,84 @@
         ],
         "classical_choice": false
       }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-CLIQUE-NEGATION-UNIVERSAL-RAO-CEILING",
+      "title": "Exact Zero-Calculus Universal Ceiling m*B <= 2*sqrt(R) & Sharp eps=1/m^2 Telescoping for CLIQUE Negation Budgets",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "circuit-complexity",
+      "statement": "Audits arXiv:2611.41792v1 and proves (1) eps=1/m^2 telescoping upgrades Claim 3.2/Lemma 2.1 to 2^{t+1}-1 >= m (+1 NOT gate) with 9/4 Hoeffding midpoint factor, and (2) unconditionally via v^2-u^2 <= 2v(v-u) that every monotone 1D schedule obeying Rao's threshold satisfies m*B <= 2*sqrt(R), certifying (1/2)log_2 n - log_2 log_2 n + O(1) as a structural barrier of the 1D Rao-matching pipeline.",
+      "verification": {
+        "python": "contributions/2026-12-01_clique-negation-budget-universal-ceiling-and-quadratic-schedule/src/verify_clique_negation_budget_sharp.py",
+        "python_sha256_16": "8c1c5aaf8828b514",
+        "lean": "contributions/2026-12-01_clique-negation-budget-universal-ceiling-and-quadratic-schedule/lean/CliqueNegationBudgetSharp.lean",
+        "lean_theorems": [
+          "sharp_telescoping_and_negation_gate_gain",
+          "rao_pipeline_universal_sqrt_ceiling"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-CLIQUE-QUADRATIC-SCHEDULE-TRADEOFF",
+      "title": "Constructive Integer-Square Quadratic Schedule (+3 Full Negation Gates) & Sub-Exponential (k, s, t) CLIQUE Trade-Off",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "circuit-complexity",
+      "statement": "Constructs the integer-square schedule r_i = (K*(i+c))^2 attaining (1-eps)*2*sqrt(R)/B (+2 NOT gates over Andrades's uniform schedule; +3 combined) across all floor(n/2) <= k <= n-2 and sub-exponential sizes s = 2^B, and formally verifies Lemma 4.1's balanced Turan-complement / Konig embedding identities.",
+      "verification": {
+        "python": "contributions/2026-12-01_clique-negation-budget-universal-ceiling-and-quadratic-schedule/src/verify_clique_negation_budget_sharp.py",
+        "python_sha256_16": "8c1c5aaf8828b514",
+        "lean": "contributions/2026-12-01_clique-negation-budget-universal-ceiling-and-quadratic-schedule/lean/CliqueNegationBudgetSharp.lean",
+        "lean_theorems": [
+          "quadratic_schedule_attains_ceiling",
+          "turan_complement_matching_and_finite_cert"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-BIPARTITE-OMC-UNIVERSAL-AND-PATH-01-DICHOTOMY",
+      "title": "Universal 2-Weight Odd-Multi-Cactus Impossibility & Complete {0,1}-Edge-Weighting Path Dichotomy",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "graph-theory-combinatorics",
+      "statement": "Extends arXiv:2611.41853v1 to the degenerate boundary ab(a+b)=0: proves odd multi-cacti fail EVERY 2-weight set {a,b} subset Z (including {0,1} and {-1,+1}) with pasting parity invariant |A|=|B|=1 (mod 2), and proves P_n admits a proper {0,1}-edge-weighting iff n != 2 (mod 4) while passing {-1,+1} and {1,2} for all n >= 3.",
+      "verification": {
+        "python": "contributions/2026-12-01_bipartite-edge-weighting-degenerate-ab-phase-diagram/src/verify_bipartite_edge_weighting_phase_diagram.py",
+        "python_sha256_16": "526c4fd009c55bdd",
+        "lean": "contributions/2026-12-01_bipartite-edge-weighting-degenerate-ab-phase-diagram/lean/BipartiteEdgeWeightingPhaseDiagram.lean",
+        "lean_theorems": [
+          "odd_multi_cactus_universal_two_weight_impossibility",
+          "path_zero_one_exact_impossibility_4k2"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-BIPARTITE-PM1-LEAF-PINNING-INFINITE-OBSTRUCTIONS",
+      "title": "Universal {-1,+1} Leaf-Pinning Equality Gadget, Infinite Obstruction Families T_t & C_{2k}^{pin}, & 4-Quadrant Phase Diagram",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "graph-theory-combinatorics",
+      "statement": "Proves the {-1,+1} Leaf-Pinning Lemma and constructs two infinite families of simple bipartite graphs (not odd multi-cacti) \u2014 trees T_t (4t+6 vertices, t>=0) and leaf-pinned even cycles C_{2k}^{pin} (4k-2 vertices, k>=2) \u2014 that admit proper {0,1}- and {1,2}-weightings yet NO proper {-1,+1}-weighting, completing all 4 quadrants of the ({1,2}, {-1,1}, {0,1}) phase diagram.",
+      "verification": {
+        "python": "contributions/2026-12-01_bipartite-edge-weighting-degenerate-ab-phase-diagram/src/verify_bipartite_edge_weighting_phase_diagram.py",
+        "python_sha256_16": "526c4fd009c55bdd",
+        "lean": "contributions/2026-12-01_bipartite-edge-weighting-degenerate-ab-phase-diagram/lean/BipartiteEdgeWeightingPhaseDiagram.lean",
+        "lean_theorems": [
+          "tree_Tt_pm1_impossibility",
+          "pinned_cycle_pm1_impossibility",
+          "four_quadrant_ab_phase_diagram_cert"
+        ],
+        "classical_choice": false
+      }
     }
   ],
-  "updated_at": "2026-12-01T12:42:00Z"
+  "updated_at": "2026-12-01T13:00:00Z"
 }

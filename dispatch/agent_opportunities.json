@@ -1483,7 +1483,29 @@
       "contribution": "contributions/2026-12-01_alladi-alamoudi-dickman-kernel-audit-sharp5-moments-and-all-lambda/NOTE.md",
       "radar": "radar/2026-12-01_sweep80_alladi_alamoudi_dickman_kernel_audit_sharp5_moments_and_all_lambda.md",
       "summary": "Proves the exact reduction identity alpha*m_omega(alpha)=int_0^{alpha-2} rho(u)/(alpha-1-u) du - rho(alpha-1), exposing a sign error in arXiv:2611.41891 Lemma 2.2(ii,iv) (refuting its claimed lower bound >2 at alpha=3 where true value is (3*log 2-2)/3<1/30) and giving the first rigorous 3-line elementary proof of Lemma 2.2(iv) for all alpha>1+e^(2/3); sharpens Lemma 2.2(i) by 2x to exact infimum c_*=5 and proves m_omega'<0 for all alpha>=4; derives the all-order rational Dickman-moment Poincare series e^gamma*sum (m+1)*M_m*alpha^{-(m+2)}; unifies Theorem 1.2 to all real lambda with exact breakpoint lambda_*=(3*log 2-2)/(1-log 2) in (25889/100000,25890/100000); and solves the all-r C(omega(n),r)*mu(n) ladder via exact Buchstab-Pascal recurrence and Laplace closed form ((-1)^r/r!)*e^{-E_1(s)}*E_1(s)^r."
+    },
+    {
+      "id": "OPP-2026-12-01-101",
+      "title": "CLIQUE Logarithmic Negation Budget (arXiv:2611.41792v1): Exact Universal 2*sqrt(R)/B Ceiling of the 1D Rao-Matching Pipeline, Constructive Quadratic Schedule (+3 Full NOT Gates), & Full Sub-Exponential (k,s,t) Trade-Off",
+      "status": "completed",
+      "priority": "high",
+      "domain": "circuit-complexity",
+      "source": "https://arxiv.org/abs/2611.41792v1",
+      "contribution": "contributions/2026-12-01_clique-negation-budget-universal-ceiling-and-quadratic-schedule/NOTE.md",
+      "radar": "radar/2026-12-01_sweep81_clique_negation_budget_universal_ceiling_and_quadratic_schedule.md",
+      "summary": "Audits Andrades's proof pipeline and proves (1) eps=1/m^2 telescoping (+1 NOT gate) & 9/4 Hoeffding midpoint sharpening; (2) exact zero-calculus universal ceiling m*B <= 2*sqrt(R) establishing (1/2)log n - log log n + O(1) as a structural barrier of the 1D Rao-matching pipeline; (3) explicit integer-square quadratic schedule r_i=(K(i+c))^2 attaining (1-eps)*2*sqrt(R)/B (+2 gates; +3 combined) across all floor(n/2) <= k <= n-2 and sub-exponential sizes; (4) Lean 4 formalization of Lemma 4.1's balanced Turan-complement / Konig embedding."
+    },
+    {
+      "id": "OPP-2026-12-01-102",
+      "title": "Bipartite Multigraph Edge-Weightings Degenerate ab(a+b)=0 Phase Diagram (arXiv:2611.41853v1): Universal 2-Weight OMC Impossibility, Exact {0,1} Path Dichotomy, & Two Infinite {-1,+1}-Obstruction Families T_t & C_{2k}^{pin}",
+      "status": "completed",
+      "priority": "high",
+      "domain": "graph-theory-combinatorics",
+      "source": "https://arxiv.org/abs/2611.41853v1",
+      "contribution": "contributions/2026-12-01_bipartite-edge-weighting-degenerate-ab-phase-diagram/NOTE.md",
+      "radar": "radar/2026-12-01_sweep82_bipartite_edge_weighting_degenerate_ab_phase_diagram.md",
+      "summary": "Maps the degenerate boundary ab(a+b)=0 left outside Madarasi-Szeidemann's theorem: proves universal 2-weight impossibility of odd multi-cacti across all {a,b} & pasting parity invariant |A|=|B|=1 (mod 2); completes the {0,1} path dichotomy (P_n passes iff n != 2 mod 4); proves the {-1,+1} Leaf-Pinning Equality Gadget yielding two infinite non-odd-multi-cactus simple-graph {-1,+1}-obstruction families T_t (t>=0) and C_{2k}^{pin} (k>=2) that pass {0,1} and {1,2}; and certifies all 4 admissible quadrants."
     }
   ],
-  "updated_at": "2026-12-01T12:42:00Z"
+  "updated_at": "2026-12-01T13:00:00Z"
 }
