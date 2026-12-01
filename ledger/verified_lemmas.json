@@ -7564,6 +7564,28 @@
       "python_verifier": "contributions/2026-12-01_det_counting_unbounded_deg_sharp/src/verify_det_counting_unbounded_deg_sharp.py",
       "sha256": "cfa2437d514a5d7fc477dac3b474ad558459f63b778d13de4b811bae94566f2d",
       "zero_classical_choice": true
+    },
+    {
+      "id": "LEM-2026-12-01-163A",
+      "contrib": 163,
+      "paper": "arXiv:2611.41704",
+      "theorem": "PennyArrangementsSharp.collinear_radical_order_midpoint_preserved & fixed_center_n3_nonconvex_both_spaces",
+      "statement": "Dichotomy for lines 567-571 Open Problem: complete collinear fixed-center circularizability reduces in u_i=r_i^2 to strict convex QCQP (in P), whereas non-collinear fixed centers fail convexity in BOTH r-space and u-space and disconnect constant-perimeter slices already at n=3 (5-5-6 acute triangle, 0-axiom Lean cert).",
+      "lean_file": "contributions/2026-12-01_penny_arrangements_open_problem_and_radius_sharp/lean/PennyArrangementsSharp.lean",
+      "python_verifier": "contributions/2026-12-01_penny_arrangements_open_problem_and_radius_sharp/src/verify_penny_arrangements_sharp.py",
+      "sha256": "cb48efbb915db5bfd4dda24bfac673f9599c314c7b92ae55de2057398aae2314",
+      "zero_classical_choice": true
+    },
+    {
+      "id": "LEM-2026-12-01-163B",
+      "contrib": 163,
+      "paper": "arXiv:2611.41704",
+      "theorem": "PennyArrangementsSharp.inner_arc_sagitta_algebraic & explicit_inner_radius_threshold & outer_intersection_parallelogram_identity & outer_order_count_2n_minus_2",
+      "statement": "Explicit finite radius r > 4*R_B^2/(3*delta) with eta = delta/4 makes Sec 3.3 constructive; formalizes exact outer-intersection parallelogram identity and 2n-2 list cardinality; live zero-float 8-circle 48-crossing realization verifies all 8 cyclic orders.",
+      "lean_file": "contributions/2026-12-01_penny_arrangements_open_problem_and_radius_sharp/lean/PennyArrangementsSharp.lean",
+      "python_verifier": "contributions/2026-12-01_penny_arrangements_open_problem_and_radius_sharp/src/verify_penny_arrangements_sharp.py",
+      "sha256": "cb48efbb915db5bfd4dda24bfac673f9599c314c7b92ae55de2057398aae2314",
+      "zero_classical_choice": true
     }
   ],
   "updated_at": "2026-12-01T21:12:41Z"

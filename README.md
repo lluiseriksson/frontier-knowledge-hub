@@ -220,6 +220,7 @@ gh api repos/lluiseriksson/frontier-knowledge-hub/contents/dispatch/agent_opport
 | 160 | `2026-12-01_specc_nested_golden_ratio_and_2_1_lp_sharp` | `arXiv:2611.41816` (Sairam–Yalam–Veldt, Soft-Penalized Edge-Colored Clustering) | Resolves line-490 open question: exact golden-ratio nested threshold $\varphi=(1+\sqrt{5})/2$ ($t=2$ tight UB+LB), Join-Feasibility Closure, exact $t=3$ deterministic $2$-approx & all-$t$ randomized $e<3$; `(2,1)`-bicriteria Alg 1 upgrade beating Alg 2 ($2-\max(2/k,\theta)$, `7/6<8/5`); 4 proof repairs incl. Discrete Color-Transition Lemma (`8/8` Lean 4.36.0, `4/8` 0-axiom, `0 Classical.choice`) |
 | 161 | `2026-12-01_grid_range_uncond_sub74_and_uq_sharp` | `arXiv:2611.41763` (di Gravina–Di Gregorio, Multidimensional Grid Range Problems) | Unconditional Assumption-1-free sub-$7/4$ mixed sums ($(8\omega+1)/(4\omega+2) < 7/4 \iff \omega < 5/2$, giving `1.73880 < 1.75` at proven $\omega=2.371339$), global optimality of $y^*=x/2$ & $\beta^*=1/2$, sharp $(U,Q)$ dynamic exponent $\widetilde{O}(U^{3/2}+Q\sqrt{U}+U^{5/4}\sqrt{Q})$ ($N^{1/2}$ / $N^{1/4}$ gains), `2x` `-2W` vs `-4W` tightening & 5 live/Lean engines (`8/8` Lean 4.36.0, `0 Classical.choice`) |
 | 162 | `2026-12-01_det_counting_unbounded_deg_sharp` | `arXiv:2611.41741` (Yin–Zhang, Deterministic Approximate Counting Beyond Bounded Degree) | `4.55x`–`14.05x` Lemma 6 high-temp upgrade ($\alpha=1/22$ at identical $R_*=2$, $\alpha=1/10$ at $R_*=11/10$, ceiling `>0.14048`), `9.09x`–`20x` larger Thm 1 seed radius ($r=1/264, 1/120$ vs `1/2400`), Chebyshev extrapolation base collapse `4^{N-i}->3^{N-i}`, `2x` bipartite monomer–dimer BP convergence radius ($\lambda<1/2\to\lambda<1$) via alternating-path $r_v\ge 0$ (`7/7` Lean 4.36.0, `0 Classical.choice`) |
+| 163 | `2026-12-01_penny_arrangements_open_problem_and_radius_sharp` | `arXiv:2611.41704` (Bachmann–Meijer–Miltzow–Paul–Terziadis–Vazquez Alferez, Penny-Arrangements) | Sharp dichotomy for lines 567–571 Open Problem (fixed-center circularizability): complete collinear centers reduce in $u_i=r_i^2$ to strict convex QCQP (in P), while non-collinear fails convexity in BOTH $r$- & $u$-space + disconnects slices already at minimal $n=3$ (5–5–6 triangle, 0-axiom Lean cert); explicit Sec 3.3 finite radius $r>4R_B^2/(3\delta)$ + live 8-circle 48-crossing exact realization (`6/6` Lean 4.36.0, `0 Classical.choice`) |
 ---
 
 ## Reproducing Local Verification
@@ -885,6 +886,10 @@ lean -DwarningAsError=true contributions/2026-12-01_ym-d4-courant-w1-covariant-b
 # Contrib #162: Deterministic Counting Beyond Bounded Degree High-Temp, Chebyshev & Bipartite BP Upgrades (arXiv:2611.41741)
 python -W error contributions/2026-12-01_det_counting_unbounded_deg_sharp/src/verify_det_counting_unbounded_deg_sharp.py
 lean -DwarningAsError=true contributions/2026-12-01_det_counting_unbounded_deg_sharp/lean/DetCountingUnboundedDegSharp.lean
+
+# Contrib #163: Penny-Arrangements Fixed-Center Open Problem Dichotomy & Explicit Finite-Radius 8-Circle Cert (arXiv:2611.41704)
+python -W error contributions/2026-12-01_penny_arrangements_open_problem_and_radius_sharp/src/verify_penny_arrangements_sharp.py
+lean -DwarningAsError=true contributions/2026-12-01_penny_arrangements_open_problem_and_radius_sharp/lean/PennyArrangementsSharp.lean
 
 # Run full hub integrity suite
 python scripts/verify_hub.py --with-lean
