@@ -6570,6 +6570,48 @@
       "statement": "4D D4 UV propagator saturates at exact O(4)-isotropic m_CT=arccosh(2)=ln(2+sqrt(3)) (2.634/coarse link, 2.0x-2.9x over Z^4); exact C_lin + SU(2) block norm amplify D4_QOS LP-NK by 13.35x (7.2x-10.2x over Z^4); bare-A_V Neumann hits (1-x)^2-x^2=1-2x; and 1-shot b=2 D4 loses at kappa>=2, proving sequential b=sqrt(2)xsqrt(2) is essential.",
       "verification": "Lean 4.36.0 (YmD4W1DobrushinBianchiCtRg.lean) + zero-float Q (af32eea69af158e5)",
       "repo": "https://github.com/lluiseriksson/ym-d4-w1-dobrushin-bianchi-ct-rg"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-FEI-PSD-ENTROPY-GIBBS-CHANG",
+      "title": "Spectral Positivity & Entropy Contraction of D(mu,m) + Exact Gibbs-Variational Chang's Lemma (arXiv:2611.38354)",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "additive-combinatorics-harmonic-analysis",
+      "statement": "For any distribution mu on a finite Abelian group G and m>=1, 0 <= T_{D(mu,m)} <= I with exact entropy-deficit contraction Ent(h_{D(mu,m)}) <= m*Ent(h_mu) - ((m-1)*ln|G|-H(C)) <= m*Ent(h_mu); for any probability density f>=0, any maximal dissociated Lambda subset Spec_eta(f) satisfies |Lambda| <= Ent(f)/I(eta) <= 2*ln(||f||_2)/I(eta) (12.08x cut at eta=1/2 vs Fei's 128, literally sharp |Lambda|=d as eta->1^-).",
+      "verification": {
+        "python": "contributions/2026-12-01_fei_almost_periodicity_bogolyubov_ruzsa_sharp/src/verify_fei_almost_periodicity_sharp.py",
+        "python_sha256_16": "8c572906315e1d20",
+        "lean": "contributions/2026-12-01_fei_almost_periodicity_bogolyubov_ruzsa_sharp/lean/FeiAlmostPeriodicitySharp.lean",
+        "lean_theorems": [
+          "kl_quadratic_quartic_cert",
+          "d_mu_m_f2_psd_kernel_cert"
+        ],
+        "classical_choice": false
+      }
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-FEI-CENTERING-BERNSTEIN-BR-COLLAPSE",
+      "title": "Nonnegative Centering Contraction, Bernoulli-Variance L^1 Duality, Asymmetric Bernstein Kernel & 11,376x Bogolyubov-Ruzsa Collapse (arXiv:2611.38354)",
+      "status": "verified",
+      "date": "2026-12-01",
+      "author": "Lluis Eriksson",
+      "domain": "additive-combinatorics-harmonic-analysis",
+      "statement": "Proves |x-mu|^q <= x^q - mu^{q-1}(x-mu) for all x,mu>=0, q>=2 (halving Fei Lemma 2.13 for f>=0), Bernoulli-variance L^1 duality shifting K->K-1 for real f and cutting Lemma 2.17 m-constant 256->64*e*ln2<121 (>2.12x), and asymmetric a=floor((r-1)/3) Bernstein kernel ||T_1 f - f||_1 <= (2*pi/3)*rho*||f||_1 (<2.1*rho vs 3*sqrt(2)*rho), collapsing Lemma 2.18 (>647x), Theorem 1.3 F_2^n (>725x), and Bogolyubov-Ruzsa Corollary 1.4 (>10147x general G, >11376x F_2^n via eps->2^-).",
+      "verification": {
+        "python": "contributions/2026-12-01_fei_almost_periodicity_bogolyubov_ruzsa_sharp/src/verify_fei_almost_periodicity_sharp.py",
+        "python_sha256_16": "8c572906315e1d20",
+        "lean": "contributions/2026-12-01_fei_almost_periodicity_bogolyubov_ruzsa_sharp/lean/FeiAlmostPeriodicitySharp.lean",
+        "lean_theorems": [
+          "nonneg_centering_contraction_nat",
+          "bernoulli_moment_le_variance_nat",
+          "bernstein_small_r_bound",
+          "bernstein_asymmetric_u1_bound",
+          "bernstein_asymmetric_u2_bound",
+          "bernstein_r6_direct_bound"
+        ],
+        "classical_choice": false
+      }
     }
   ],
   "updated_at": "2026-12-01T18:42:47Z"
