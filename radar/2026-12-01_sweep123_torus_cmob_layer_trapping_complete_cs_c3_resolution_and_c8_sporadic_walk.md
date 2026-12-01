@@ -1,0 +1,10 @@
+# Radar Sweep #123 — Shallcross–Tuite Mobile General Position on Tori: Universal `C_s`-Layer Cap & Complete `cmob(C_s □ C_3)` Classification (`arXiv:2611.41282`)
+
+- **Date:** 2026-12-01
+- **Target:** Ethan Shallcross & James Tuite, *Mobile general position for torus and cylinder graphs* (`arXiv:2611.41282`)
+- **Contribution:** [`contributions/2026-12-01_torus-cmob-layer-trapping-complete-cs-c3-resolution-and-c8-sporadic-walk/NOTE.md`](../contributions/2026-12-01_torus-cmob-layer-trapping-complete-cs-c3-resolution-and-c8-sporadic-walk/NOTE.md)
+- **Key Breakthroughs:**
+  1. **Universal `C_s`-Layer Cap Lemma & Infinite Layer-Trapping Obstruction (`cmob(C_s □ C_3) <= 5 < 6 = mob` for ALL `s >= 7`):** Proves universally in Lean 4 that for any $s \ge 3$ and any graph $H$, no general-position set of size $\ge 4$ in $C_s \square H$ can place $\ge 3$ robots in a single $C_s$-layer; hence every 6-GP set in $C_s \square C_3$ has rigid layer profile `(2, 2, 2)` and admits ZERO inter-layer (`y`) moves!
+  2. **Complete Classification of `cmob(C_s □ C_3)` for ALL `s >= 3`:** `3` ($s=3,4$, strict gap `3 < 4` at $s=4$), `4` ($s=5,6$, strict gap `4 < 5` at $s=5$), and `5` (**ALL $s \ge 7$**, infinite strict gap `5 < 6`!). Proves universal parametric rigid 5-robot move blocks $S_{\mathrm{odd}}(2m+1)$ (`m >= 3`) and $S_{\mathrm{even}}(2m)$ (`m >= 5`) in Lean 4 (`0 Classical.choice`, `5.47s`).
+  3. **Sporadic Non-Rigid `C_8 □ C_3` (`k = 5`) 18-Step Generator Walk & `C_6 □ C_4` Separation:** Proves `0` rigid `(m_x, m_y)` shift pairs exist on $C_8 \square C_3$ at $k=5$, yet constructs and kernel-verifies an explicit **18-step** single-robot GP walk shifting all 5 robots by `(7, 1)` (order `24` in $\mathbb{Z}_8 \times \mathbb{Z}_3$); also establishes the sporadic strict gap $\mathrm{cmob}(C_6 \square C_4) = 4 < 5 = \mathrm{mob}(C_6 \square C_4)$ (all `240` 5-GP sets have `can_move_y = False`).
+- **Verification:** Python `SHA256-16: 2514839319b19232` (`AST 0/0/0`), Lean 4.36.0 `TorusCmobLayerTrapping.lean` (5/5 theorems, `5.47s`, `0 Classical.choice`).
