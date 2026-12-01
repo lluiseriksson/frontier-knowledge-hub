@@ -5077,6 +5077,54 @@
         "propext",
         "Quot.sound"
       ]
+    },
+    {
+      "id": "LEM-2026-12-01-300",
+      "contribution": 114,
+      "source": "arXiv:2611.38307",
+      "name": "pinned_cycle_gram_determinant_identity / pinned_cycle_csq_unique_maximizer",
+      "statement": "Closed-form pinned-cycle Gram determinant 4(1-b)(1-a)^2(a+b), c_s^2=4(1-b)(1-a)(a+b)/(1+a)<=1-a^2 uniquely maximized at b*=(1-a)/2, and exact full Jacobian determinant.",
+      "lean_file": "contributions/2026-12-01_small-spheres-pinned-jacobian-mycielski-sqrt-maxwell-obstruction-and-diameter/lean/SmallSpheresSharp.lean",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "LEM-2026-12-01-301",
+      "contribution": 114,
+      "source": "arXiv:2611.38307",
+      "name": "mycielski_shooting_amplitude_sandwich / mycielski_quadratic_speedup_cert",
+      "statement": "Quadratic speedup of Lemma 3.1 shooting step theta_{j+1}-theta_j >= arccos(-a/b) >= sqrt(2(b+a)/b), slashing Mycielski layers from O(1/eps) to O(1/sqrt(eps)) (15701->112, >140x at eps=1e-4).",
+      "lean_file": "contributions/2026-12-01_small-spheres-pinned-jacobian-mycielski-sqrt-maxwell-obstruction-and-diameter/lean/SmallSpheresSharp.lean",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "LEM-2026-12-01-302",
+      "contribution": 114,
+      "source": "arXiv:2611.38307",
+      "name": "maxwell_kn1_exact_one_edge_redundancy / critical_regular_witness_vertex_floor",
+      "statement": "Exact 1-edge spherical Maxwell overdetermination of K_{n+1} for all n>=3 (K_{n+1} is NEVER regular in Thm 5.1) and exact (n+1)-critical vertex floor |V|>=ceil(n(n-1)/(n-2)) (|V|>=6 for n=3,4).",
+      "lean_file": "contributions/2026-12-01_small-spheres-pinned-jacobian-mycielski-sqrt-maxwell-obstruction-and-diameter/lean/SmallSpheresSharp.lean",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "LEM-2026-12-01-303",
+      "contribution": 114,
+      "source": "arXiv:2611.38307",
+      "name": "r_delta_strict_monotonicity_all_n / r_delta_even_exact_sandwich / spherical_diameter_parity_identity",
+      "statement": "Strict monotonicity and 1/2+1/(4(n+2)) < r_Delta(n) < 1/2+1/(4n) sandwich for all n>=3, plus exact closed-form diameter of G_a on S^{n-1}(1) with factor-of-2 antipodal halving for a<0.",
+      "lean_file": "contributions/2026-12-01_small-spheres-pinned-jacobian-mycielski-sqrt-maxwell-obstruction-and-diameter/lean/SmallSpheresSharp.lean",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
     }
   ],
   "updated_at": "2026-12-01T14:50:00Z"

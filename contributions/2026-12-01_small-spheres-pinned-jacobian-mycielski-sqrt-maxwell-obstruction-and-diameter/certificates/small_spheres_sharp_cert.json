@@ -1,0 +1,41 @@
+{
+  "source": "arXiv:2611.38307",
+  "theorem_1_pinned_cycle_jacobian_and_opt": {
+    "status": "PASS",
+    "exact_gram_and_optimality_checks": 411,
+    "optimal_b_star": "(1 - a) / 2",
+    "max_c_sq": "1 - a^2"
+  },
+  "theorem_2_mycielski_quadratic_speedup": {
+    "status": "PASS",
+    "algebraic_shooting_checks": 55,
+    "layer_bound_at_eps_1e4": {
+      "sqrt_ub": 112,
+      "linear_lb": 15701,
+      "speedup_gt": 140
+    }
+  },
+  "theorem_3_maxwell_rigidity_kn1_obstruction": {
+    "status": "PASS",
+    "dimensions_checked_3_to_50": 48,
+    "K_n_plus_1_exact_redundancy": 1,
+    "critical_regular_min_vertices": {
+      "n=3": 6,
+      "n=4": 6,
+      "n=5": 7,
+      "n=6": 8,
+      "n=7": 9,
+      "n=8": 10,
+      "n=9": 11,
+      "n=10": 12
+    }
+  },
+  "theorem_4_r_delta_sandwich_and_exact_diameter": {
+    "status": "PASS",
+    "monotonicity_checks": 100,
+    "sandwich_checks_n3_to_100": 98,
+    "exact_diameter_interval_checks": 132
+  },
+  "overall": "ALL PASS",
+  "sha256": "a8ba723bad6f0269294cdf6a2d3255e81dd65d28b4c9e91cb82e7087f7868497"
+}
