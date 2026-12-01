@@ -2955,6 +2955,72 @@
       "python_verifier": "contributions/2026-12-01_euclidean-asymptotic-spectrum-sharp-motif-crossing-and-audit/src/verify_euclidean_tensor_spectrum.py",
       "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice, [propext, Quot.sound]) + AST-pure zero-float Z/Q (SHA256-16: 1a62cfee15f37c1d)",
       "source_repo": "openai/math (Euclidean geometry in the asymptotic spectrum of tensors, Nov 24, 2026)"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-KRIEPKE-BIFIX-FREE-MAIN-CONJECTURE",
+      "domain": "combinatorics-on-words-boolean-dynamics",
+      "title": "Universal Term-by-Term Bifix-Free Consistency Criterion & Complete Proof of Kriepke Main Conjecture (All m>=2, All n>=1)",
+      "statement": "For every m>=2, j>=1, n>=1, every subset I of Z/nZ, and every bifix-free w in {0,1}^m, the intersection cap_{i in I} E_i(w) of j-chain events is nonempty iff the word-independent geometric condition Compat_{m,j,n}(I) holds, hence |cap_{i in I} E_i(w)| is identical term-by-term across all bifix-free w. Circular Inclusion-Exclusion yields |ker(gamma_j^{(w)})| = z^{(m)}(j,n)+1 for all m,j,n, and for m|n the complement decomposes into m disjoint invariant blocks each conjugate to (I+S) on F_2^{n/m}\\{0}, proving identical cycle-length multisets and pre-periodic counts for id+*w and chi^{(m)} for every n>=1.",
+      "lean_file": "contributions/2026-12-01_shift-invariant-pcp-conjecture-and-landscapes/lean/ShiftInvariantPCP.lean",
+      "lean_decls": [
+        "ShiftInvariantPCP.bifix_free_necessity",
+        "ShiftInvariantPCP.bifix_free_sufficiency",
+        "ShiftInvariantPCP.bifix_free_satisfiable_invariance",
+        "ShiftInvariantPCP.bifix_free_m3_n5_n6_cert"
+      ],
+      "python_verifier": "contributions/2026-12-01_shift-invariant-pcp-conjecture-and-landscapes/src/verify_shift_invariant_pcp.py",
+      "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice, [propext, Quot.sound]) + pure-stdlib exact-Z/Q (SHA256-16: f641ef1f494a5d8d)",
+      "source_repo": "arXiv:2611.41513v1 (Bjorn Kriepke, Main Conjecture p. 103)"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-KRIEPKE-OP6-TWO-SIDED-DICHOTOMY",
+      "domain": "shift-invariant-boolean-landscapes",
+      "title": "Refutation of Literal Open Problem 6 (c=0*10) & Complete Unconditional Two-Sided Landscape Dichotomy Over F_2^Z",
+      "statement": "For every finite-support two-sided landscape c over F_2^Z with 0 not in supp(c) and q in supp(c), c o (id+c) = c + c^{(q)} * S^q c iff EITHER (c,q) is quasi-conserved OR (c is conserved and c^{(q)} * S^q c = 0). The conserved landscape c=0*10 (supp={-1,1,2}) satisfies the identity for all q in {-1,1,2} while not being quasi-conserved, refuting the literal equivalence.",
+      "lean_file": "contributions/2026-12-01_shift-invariant-pcp-conjecture-and-landscapes/lean/ShiftInvariantPCP.lean",
+      "lean_decls": [
+        "ShiftInvariantPCP.op6_claim_A",
+        "ShiftInvariantPCP.op6_claim_B",
+        "ShiftInvariantPCP.op6_necessity_dichotomy",
+        "ShiftInvariantPCP.op6_conserved_zero_implies_identity",
+        "ShiftInvariantPCP.counterexample_010_is_conserved",
+        "ShiftInvariantPCP.counterexample_010_not_qc",
+        "ShiftInvariantPCP.counterexample_010_satisfies_op6"
+      ],
+      "python_verifier": "contributions/2026-12-01_shift-invariant-pcp-conjecture-and-landscapes/src/verify_shift_invariant_pcp.py",
+      "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice, [propext, Quot.sound]) + pure-stdlib exact-Z/Q (SHA256-16: f641ef1f494a5d8d)",
+      "source_repo": "arXiv:2611.41513v1 (Bjorn Kriepke, Open Problem 6 p. 265)"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-KRIEPKE-OP1-NONLINEAR-ALPHA0-PCP",
+      "domain": "shift-invariant-boolean-landscapes",
+      "title": "Affirmative Resolution of Open Problem 1: Shift-Invariant Degree-4 Conserved Landscape c=0*110 Satisfying Full alpha_0 in {0,1} PCP",
+      "statement": "A map gamma_1 satisfies full alpha_0 in {0,1} polynomial composition modulo X^2 iff gamma_1(0)=0, gamma_1^2=0, and gamma_1 o (id+gamma_1)=gamma_1. Over F_2^Z (and F_2^n for all n>=5), the shift-invariant degree-4 conserved landscape c=0*110 satisfies all three conditions and is strictly nonlinear; direct sums (0, Q(u), L^j w) give arbitrary-order non-nilpotent nonlinear solutions.",
+      "lean_file": "contributions/2026-12-01_shift-invariant-pcp-conjecture-and-landscapes/lean/ShiftInvariantPCP.lean",
+      "lean_decls": [
+        "ShiftInvariantPCP.nilpotent_order2_full_pcp",
+        "ShiftInvariantPCP.map_0110_is_conserved",
+        "ShiftInvariantPCP.map_0110_full_pcp_and_nonlinear"
+      ],
+      "python_verifier": "contributions/2026-12-01_shift-invariant-pcp-conjecture-and-landscapes/src/verify_shift_invariant_pcp.py",
+      "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice, [propext, Quot.sound]) + pure-stdlib exact-Z/Q (SHA256-16: f641ef1f494a5d8d)",
+      "source_repo": "arXiv:2611.41513v1 (Bjorn Kriepke, Open Problem 1 p. 41)"
+    },
+    {
+      "id": "LEM-ERIKSSON-2026-KRIEPKE-OP3-GF-RATIONALITY-AND-NON-DFINITE",
+      "domain": "analytic-combinatorics-generating-functions",
+      "title": "Complete Resolution of Open Problem 3: Fixed-n Rationality P_{m,n}(mu)/(1-mu) & Exponential Pole Bracket Proving Bivariate Non-D-Finiteness",
+      "statement": "For every fixed m>=2, n>=1, sum_{j>=1} z^{(m)}(j,n) mu^j = P_{m,n}(mu)/(1-mu) is rational of degree <= ceil(n/m) with exact limit GF Z_inf^{(m)}(lambda). Conversely, B_j^{(m)}(1/2) = 1 - 2^{-(m-1)j} and B_j^{(m)}(1/2 + 2^{-(m-1)j}) >= 1 localize the strictly decreasing simple poles xi_{j,m} of Z_j^{(m)}(lambda) to (1/2, 1/2 + 2^{-(m-1)j}], proving that F^{(m)}(lambda,mu) is not rational, not algebraic, and not even D-finite over C(lambda,mu).",
+      "lean_file": "contributions/2026-12-01_shift-invariant-pcp-conjecture-and-landscapes/lean/ShiftInvariantPCP.lean",
+      "lean_decls": [
+        "ShiftInvariantPCP.fixed_n_telescoping_identity",
+        "ShiftInvariantPCP.scaledBHalf_exact",
+        "ShiftInvariantPCP.pole_exponential_upper_bracket"
+      ],
+      "python_verifier": "contributions/2026-12-01_shift-invariant-pcp-conjecture-and-landscapes/src/verify_shift_invariant_pcp.py",
+      "trust_base": "Lean 4.36.0 core (0 sorry, 0 Classical.choice, [propext, Quot.sound]) + pure-stdlib exact-Z/Q (SHA256-16: f641ef1f494a5d8d)",
+      "source_repo": "arXiv:2611.41513v1 (Bjorn Kriepke, Open Problem 3 p. 102)"
     }
-  ]
+  ],
+  "updated_at": "2026-12-01"
 }

@@ -1199,6 +1199,24 @@
         "Audit OpenAI's two headline companion preprints built on Theorem 1.1: The-matrix-multiplication-exponent-is-nine-fourths (omega = 9/4) and An-exponential-bound-for-sunflowers (bridging Sweep #22)",
         "Forensically audit Sections 9-10 (adaptive probing & local flattening) and Section 16 (trace distribution & external-wire diagonalization) of Euclidean geometry in the asymptotic spectrum of tensors"
       ]
+    },
+    {
+      "id": "OPP-2026-12-01-79",
+      "recommended_node": "MSI",
+      "priority": "HIGHEST",
+      "readiness": "PRE_ARCHIVE_COMPLETE_READY_FOR_PAPER_PACKAGING",
+      "title": "Complete Resolution of Kriepke Main Conjecture & Open Problems 1, 3, and 6 on Shift-Invariant Functions with the Polynomial Composition Property (arXiv:2611.41513v1)",
+      "source": "arXiv:2611.41513v1 (Bjorn Kriepke, math.CO, Nov 2026; Contribution #71, Radar Sweep #61)",
+      "contribution_path": "contributions/2026-12-01_shift-invariant-pcp-conjecture-and-landscapes/NOTE.md",
+      "lean_path": "contributions/2026-12-01_shift-invariant-pcp-conjecture-and-landscapes/lean/ShiftInvariantPCP.lean",
+      "verifier_path": "contributions/2026-12-01_shift-invariant-pcp-conjecture-and-landscapes/src/verify_shift_invariant_pcp.py",
+      "sha256_digest": "f641ef1f494a5d8d",
+      "summary": "Four complete unconditional resolutions of flagship problems in Kriepke (arXiv:2611.41513v1): (1) Main Conjecture (p. 103) completely proved for ALL m>=2, ALL n>=1 (both m not| n and m | n), and ALL bifix-free w in {0,1}^m via 12-line Universal Term-by-Term Bifix-Free Consistency Criterion (|cap_{i in I} E_i(w)| identical for every subset I of Z/nZ) + Circular Inclusion-Exclusion + m|n disjoint invariant-block (I+S)-conjugacy (+ sharp rooted-tree attachment refinement at m=3, n=6); (2) Open Problem 6 (p. 265) literal statement refuted via minimal conserved counterexample c=0*10 (ALL q in {-1,1,2}) and complete 10-line unconditional two-sided dichotomy proved over F_2^Z (c o (id+c) = c + c^{(q)} * S^q c <=> quasi-conserved OR (conserved AND c^{(q)} * S^q c = 0)); (3) Open Problem 1 (p. 41) resolved affirmatively via nilpotent order-2 characterization, minimal n=3 witness (0,0,x0*x1), arbitrary-order non-nilpotent direct-sum family, and shift-invariant degree-4 conserved landscape c=0*110; (4) Open Problem 3 (p. 102) resolved via exact fixed-n rationality P_{m,n}(mu)/(1-mu) + limit GF Z_inf^{(m)}(lambda) and exponential pole bracket 0 < xi_{j,m} - 1/2 <= 2^{-(m-1)j} proving bivariate F^{(m)}(lambda,mu) is not rational, not algebraic, and not even D-finite. Lean 4.36.0 17/17 (0 sorry, 0 warnings, 0 Classical.choice) + pure-stdlib exact-Z/Q verifier ALL PASS (SHA256-16: f641ef1f494a5d8d).",
+      "next_open_tracks": [
+        "Enumerate exact asymptotics and recurrence of q(k,m) (Open Problem 5, arXiv:2611.41513 p. 147) for two-sided quasi-conserved landscapes",
+        "Extend term-by-term consistency invariance to non-bifix-free quasi-conserved landscapes and general f in G (Open Problem 4, p. 103)"
+      ]
     }
-  ]
+  ],
+  "updated_at": "2026-12-01"
 }
