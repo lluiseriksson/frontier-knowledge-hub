@@ -1020,6 +1020,14 @@ lean -DwarningAsError=true contributions/2026-12-02_degree_bounded_indep_sharp/l
 
 python -W error contributions/2026-12-02_perfect_code_repair_sharp/src/verify_perfect_code_repair_sharp.py
 lean -DwarningAsError=true contributions/2026-12-02_perfect_code_repair_sharp/lean/PerfectCodeRepairSharp.lean
+# Contribution #185 (arXiv:2611.41509 Andrews-Jordan Median-of-3 Preferential Attachment: DISPROOF & sharp phase-transition repair of Theorem 2.5 / Prop 4.6 (rho>=1-1/m; counterexample m=2, rho=47/128, W1*=1099/2187<1) & Remark 2.1 (rho>=1/3; counterexample m=3, rho=191/1024), exact Vieta collapse rho=(2+a)J & hub-size envelope, weaker-type majority boundary, & r=7 BA alpha=0 crossing + universal alpha_full(k)<0; OPP-2026-12-02-222)
+python -W error contributions/2026-12-02_median-pa-dominance-disproof-sharp-phase-transition-vieta-collapse-and-r7-crossing/src/verify_median_pa_condensation_sharp.py
+lean -DwarningAsError=true contributions/2026-12-02_median-pa-dominance-disproof-sharp-phase-transition-vieta-collapse-and-r7-crossing/lean/MedianPACondensationSharp.lean
+
+# Contribution #186 (arXiv:2611.41258 Wang-Zeng Schatten Ball Volumes: closed-form 1-cut/2-cut difference rates Phi_{inf,2} & Phi_{4,2} with exact C^2 3rd-order GWW transitions (jumps 32 & 15625/512), exact global intersection duality, universal derivative law & (p<->q) curvature reciprocity, left-right Gaussian curvature match, & explicit p=2q quadratic closure; OPP-2026-12-02-223)
+python -W error contributions/2026-12-02_schatten-ball-closed-form-2cut-gww-transitions-global-duality-and-curvature-reciprocity/src/verify_schatten_ball_sharp.py
+lean -DwarningAsError=true contributions/2026-12-02_schatten-ball-closed-form-2cut-gww-transitions-global-duality-and-curvature-reciprocity/lean/SchattenBallSharp.lean
+
 # Run full hub integrity suite
 python scripts/verify_hub.py --with-lean
 ```

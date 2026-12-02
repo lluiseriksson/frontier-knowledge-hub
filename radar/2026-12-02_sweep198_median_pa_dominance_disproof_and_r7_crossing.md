@@ -1,0 +1,10 @@
+# Radar Sweep #198 — Preferential Attachment with Middle-of-Three Fitness Choice: Disproof & Sharp Repair of Theorem 2.5/Remark 2.1, Vieta Collapse & r=7 BA Crossing (arXiv:2611.41509)
+
+- **Target:** Ben Andrews & Jonathan Jordan, *Co-existence or dominance of types in preferential attachment models with middle-of-three fitness choice* (arXiv:2611.41509).
+- **Contribution #185:** `contributions/2026-12-02_median-pa-dominance-disproof-sharp-phase-transition-vieta-collapse-and-r7-crossing/`
+- **Opportunity:** `OPP-2026-12-02-222`
+- **Key Results:**
+  1. Universal Type-Dynamics Equation `(1-rho)*F_type(W1) = (m+alpha)*(rho + (1-rho)*B_u(p1) - p1)` and **DISPROOF + SHARP PHASE-TRANSITION REPAIR of Theorem 2.5, Proposition 4.6, and Remark 2.1**: complete dominance W1 -> 1 fails and becomes strictly repelling whenever `(1-rho)*m*(1-u_{m-1}) > 1`; for `u=(0,...,0,1)`, `W1 -> 1 <=> rho >= 1 - 1/m` (explicit rational counterexample `m=2, alpha=-17/16, x=1/2`: `J=1/4, rho=47/128 < 1/2, p*=47/81, W1*=1099/2187 < 1`); for Remark 2.1's `pick random visible type` (`m=3, u=(0,1/2,1/2,1)`), `W1 -> 1 <=> rho >= 1/3` (counterexample `alpha=-195/128, x=1/2`: `J=1/8, rho=191/1024 < 1/3, p* in (0.7901,0.7902), W1* in (0.7742,0.7744) < 1`). Universal sufficient repair for arbitrary `u` with `u_m=1`: `rho >= 1 - 1/m`.
+  2. Exact Vieta collapse `rho(a,x) == (2+a)*J(x,a)` simplifying Theorem 2.4, universal exact two-sided hub-size envelope `(sqrt(3)/2)*sqrt(-(1+2a)) <= J <= sqrt(-(1+2a))`, exact weaker-type majority boundary `eps1 < (2+a)*J/(1+a*J)`, and 100%-mutation majority thresholds `alpha < -5/8` (center) and `alpha < -2/3` (all x).
+  3. General median-of-(2k+1) condensation threshold `alpha_c(k) = (2k+1)/4^k * C(2k,k) - 2` proves `r = 7` (`alpha_c(3) = +3/16`) is the exact minimal odd median where standard Barabasi-Albert (`alpha = 0`) condenses, while `alpha_full(k) < 0` for EVERY finite `k >= 1` (impossible at `alpha = 0`).
+- **Verification:** Pure-Q Python (`AST 0/0/0`, `SHA256-16: 924bff4619d71ff3`, `0.41s`) + Lean 4.36.0 (`7/7` theorems, `0 Classical.choice`, `4.79s`).
