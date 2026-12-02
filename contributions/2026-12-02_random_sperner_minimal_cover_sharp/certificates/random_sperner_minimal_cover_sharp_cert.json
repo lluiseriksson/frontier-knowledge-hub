@@ -1,0 +1,76 @@
+{
+  "overall": "ALL PASS",
+  "part1_3powm_and_4x_expansion_constant": {
+    "claim32_c_sharp_coeff": "1/64",
+    "claim32_gain_over_yang": "4",
+    "e_11_over_10_taylor6_lb": "36015101/12000000",
+    "lemma21_alpha_sharp": "1/10",
+    "lemma21_exp_gain_over_yang": "16/5",
+    "random_graphs_mvc_le_3powm_verified": 250,
+    "sharp_mK3_equality": {
+      "1*K_3": {
+        "bound_3_pow_m": 3,
+        "m": 1,
+        "mvc_count": 3,
+        "yang_4_pow_m": 4
+      },
+      "2*K_3": {
+        "bound_3_pow_m": 9,
+        "m": 2,
+        "mvc_count": 9,
+        "yang_4_pow_m": 16
+      },
+      "3*K_3": {
+        "bound_3_pow_m": 27,
+        "m": 3,
+        "mvc_count": 27,
+        "yang_4_pow_m": 64
+      }
+    }
+  },
+  "part2_4x_johnson_packing_and_wallis_j5": {
+    "case2_critical_intersection_tightened_from_6_to": 5,
+    "johnson_ball_quarter_k4_verified_k3_to_200": 198,
+    "packing_constant_gain_over_yang": 4,
+    "wallis_central_binom_verified_k1_to_40": 40
+  },
+  "part3_middle_layer_lemma31_audit": {
+    "lemma31_closed_minimal_vc_verified": 67,
+    "lemma31_nonclosed_nonminimal_refuted": 60
+  },
+  "part4_middle_layer_claim34_audit": {
+    "M_3_ell_1": {
+      "all_closed_2linked_disjoint": true,
+      "g_exact": 3,
+      "packing_size_D": 1,
+      "t_exact": 2
+    },
+    "M_3_ell_2": {
+      "all_closed_2linked_disjoint": true,
+      "g_exact": 5,
+      "packing_size_D": 1,
+      "t_exact": 3
+    },
+    "M_4_ell_1": {
+      "all_closed_2linked_disjoint": true,
+      "g_exact": 4,
+      "packing_size_D": 2,
+      "t_exact": 3
+    },
+    "M_4_ell_2": {
+      "all_closed_2linked_disjoint": true,
+      "g_exact": 7,
+      "packing_size_D": 2,
+      "t_exact": 5
+    },
+    "M_4_ell_3": {
+      "all_closed_2linked_disjoint": true,
+      "g_exact": 10,
+      "packing_size_D": 2,
+      "t_exact": 7
+    }
+  },
+  "sha256": "22315888f4c6e5e9854e1ed2fc6193223dc12546f6b9d6faa7444f42bd434501",
+  "target_paper": "arXiv:2612.01781",
+  "title": "Sharp 3^m Minimal-Vertex-Cover Bound (Tight on m*K_3), 3.2x Sharpened Lemma 2.1 & 4x Expansion Constant (p^3/64 vs p^3/256), 4x Sharpened Johnson Packing (Case 2 j=6->5) & First-Principles Middle-Layer Verification of Random Sperner Expansion"
+}
