@@ -1,0 +1,63 @@
+{
+  "authors": "Junsoo Ha and Haipeng Luo",
+  "sha256": "61ef38e8514f1033ee95f391f3eeb008178f7b970428b42b981fb8e08844f6ae",
+  "target_paper": "arXiv:2611.41020",
+  "theorem1_varentropy_rescaling": {
+    "asymptotic_improvement_exact": "8x",
+    "c_res_exact": "7/10",
+    "improvement_vs_ha_luo_k2_gt": "625/100",
+    "ratio_sq_ub_at_k2": "476867/10^6"
+  },
+  "theorem2_sharp_main": {
+    "adversarial_asymp_ub": "31464/10^4",
+    "adversarial_coeff_ub": "37933/10^4",
+    "alpha_ub": "92928/10^6",
+    "c_L": "6",
+    "c_b": "20",
+    "c_rvu_p_ub": "1264578/10^6",
+    "c_rvu_q_lb": "737921/10^6",
+    "collapse_vs_5120_lb": "16214/100",
+    "gamma_fr": "1",
+    "name": "CAOH_sharp_main",
+    "r_b_ub": "1014427/10^6",
+    "self_play_coeff_ub": "315765/10^4",
+    "self_play_int_ceiling": 32,
+    "theta_wfd": "1/4",
+    "u_cert": "14697/200000"
+  },
+  "theorem2b_sharp_low_adv": {
+    "adversarial_asymp_ub": "29132/10^4",
+    "adversarial_coeff_ub": "34879/10^4",
+    "alpha_ub": "120642/10^6",
+    "c_L": "4",
+    "c_b": "22",
+    "c_rvu_p_ub": "1457293/10^6",
+    "c_rvu_q_lb": "548448/10^6",
+    "collapse_vs_5120_lb": "15356/100",
+    "gamma_fr": "1",
+    "name": "CAOH_sharp_low_adv",
+    "r_b_ub": "1021860/10^6",
+    "self_play_coeff_ub": "333410/10^4",
+    "self_play_int_ceiling": 34,
+    "theta_wfd": "1/4",
+    "u_cert": "16557/200000"
+  },
+  "theorem3_unchanged_algorithm": {
+    "adversarial_asymp_ub": "67159/10^4",
+    "adversarial_coeff_ub": "74904/10^4",
+    "alpha_ub": "1226/10^6",
+    "c_L": "16*(1+log d)",
+    "c_b": "128",
+    "c_rvu_p_ub": "1068336/10^6",
+    "c_rvu_q_lb": "931667/10^6",
+    "collapse_vs_5120_lb": "3815/100",
+    "gamma_fr": "1",
+    "name": "CAOH_unchanged_algo",
+    "r_b_ub": "1000489/10^6",
+    "self_play_coeff_ub": "1341928/10^4",
+    "self_play_int_ceiling": 135,
+    "theta_wfd": "1/4",
+    "u_cert": "1147/1000000"
+  },
+  "title": "Cautiously Adaptive Optimistic Hedge in General-Sum Games: Constant Regret and (Doubly) Exponential Improvement"
+}

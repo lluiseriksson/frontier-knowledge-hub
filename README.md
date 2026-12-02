@@ -248,6 +248,7 @@ gh api repos/lluiseriksson/frontier-knowledge-hub/contents/dispatch/agent_opport
 | 180 | **Stochastic Online Metric Matching** (`arXiv:2611.40856`, Fan–Kang) | **61x–92x constant collapse**: capped sampling integral `(1+ln B)/alpha` + halved Lemma 2.2 ($L(q)\le 4(q-1)R$) + random-walk Khintchine ($\frac{3}{4}\sqrt{m}$) + cutoff-1 convex dominance cut Fair-Bias CR **`700 -> 11.43 < 12`**, known i.i.d. **`1401 -> 24`**, unknown finite **`4201 -> 70`**, unknown arbitrary **`8403 -> 141`**; Lemma A.2 $C_0: 887\to 161$, $C_1: 5395\to 63.7$, Thm. A.1 single-match $C: 43163\to 469$ (**92x**, optimal $\theta^*=1/3$); **12/12 zero-`Classical.choice` Lean 4.36.0** | [`NOTE`](contributions/2026-12-02_stochastic_metric_matching_sharp/NOTE.md) · [`verify`](contributions/2026-12-02_stochastic_metric_matching_sharp/src/verify_stochastic_metric_matching_sharp.py) · [`Lean`](contributions/2026-12-02_stochastic_metric_matching_sharp/lean/StochasticMetricMatchingSharp.lean) |
 | 181 | **Degree-Bounded Graphs** (`arXiv:2611.41156`, Tomon) | **4x** $\mathrm{db}(G)$ collapse (`28 -> <9` unchanged $\kappa=2$, **`<7`** at $\kappa=6$) & **4x** anticomplete sharpening (`4n^2/r -> n^2/r` via $\alpha_r+\beta_r\le 1$); Lemma 3.2 **$n^{1-c/3} \to n^{1-c/2}$** at $\mathrm{db}\le 6$; super-exponential LP-duality collapses in Lemmas 5.4 (`16(4k)^k -> 12*5^k`) & 6.4 (`(1000k)^k k^{k+1}/2 -> (512+2k)^k`, $c_1=1/8$, $2.75\times 10^{23}\times$ at $k=10$); **12/12 zero-`Classical.choice` Lean 4.36.0** | [`NOTE`](contributions/2026-12-02_degree_bounded_indep_sharp/NOTE.md) · [`verify`](contributions/2026-12-02_degree_bounded_indep_sharp/src/verify_degree_bounded_indep_sharp.py) · [`Lean`](contributions/2026-12-02_degree_bounded_indep_sharp/lean/DegreeBoundedIndepSharp.lean) |
 | 182 | [2026-12-02_perfect_code_repair_sharp](contributions/2026-12-02_perfect_code_repair_sharp/NOTE.md) | `arXiv:2611.41121` (Paleta, Perfect Code Repair) | **Open Problems 1, 3 & 4 resolved:** exact $M(n)=\lceil(2n-1)/3\rceil$ ($\forall n\ge 2$), unbounded linear spread $\sigma_R=2r=\frac{2}{5}(n-4)$, connected irreparable $d$-regular graphs ($\forall d\ge 3$); `12/12` Lean 4.36 (`0 Classical.choice`) |
+| 183 | [2026-12-02_caoh_regret_sharp](contributions/2026-12-02_caoh_regret_sharp/NOTE.md) | `arXiv:2611.41020` (Ha & Luo, COLT 2026 CAOH) | **`162.14×` self-play collapse:** $5120\to 31.58\sqrt{n}\log d$ ($\beta: 128\to 20\sqrt{n}$), **`38.15×` unchanged-algo collapse** ($\le 134.19$), **`2.37×`–`2.74×` adversarial collapse** ($9\to 3.79/3.49\sqrt{T\log d}$); `13/13` Lean 4.36 (`0 Classical.choice`) |
 ---
 
 ## Reproducing Local Verification
@@ -1036,6 +1037,8 @@ lean -DwarningAsError=true contributions/2026-12-02_rough-gcd-log6-compression-s
 python -W error contributions/2026-12-02_quasibisection-forest-step2-odd-cacti-b7-realization-and-cubic-sharpness/src/verify_quasibisection_sharp.py
 lean -DwarningAsError=true contributions/2026-12-02_quasibisection-forest-step2-odd-cacti-b7-realization-and-cubic-sharpness/lean/QuasiBisectionSharp.lean
 
+python -W error contributions/2026-12-02_caoh_regret_sharp/src/verify_caoh_regret_sharp.py
+lean -DwarningAsError=true contributions/2026-12-02_caoh_regret_sharp/lean/CaohRegretSharp.lean
 # Run full hub integrity suite
 python scripts/verify_hub.py --with-lean
 ```
