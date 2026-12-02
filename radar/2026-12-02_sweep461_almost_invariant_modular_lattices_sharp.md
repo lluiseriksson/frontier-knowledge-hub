@@ -1,0 +1,11 @@
+# Sweep #461 — `arXiv:2612.00906` (Almost Invariant Elements in Modular Lattices and Subspaces)
+
+- **Contrib:** #444 | **OPP:** `OPP-2026-12-02-490` | **LEM:** `LEM-2026-12-02-14740`
+- **Authors:** Alexander Polishchuk & Jack Ryan (`math.CO` / `math.RT`)
+- **Contribution:** `contributions/2026-12-02_almost_invariant_modular_lattices_sharp/`
+- **Streak:** **`2,040 / 2,040` Zero-`Classical.choice` Lean 4.36.0 Theorems (Cycle #154, 146 consecutive Lean cycles)!**
+- **Headline Improvements:**
+  - **448x STRONGER LOWER BOUND ON $C_{\mathrm{inv}}$ (Upgrading Theorem 5.4 from $2 + 2/17475$ to $\mathbf{80/39 = 2 + 2/39 \approx 2.05128}$):** decoupling the top block weight $n_{m-1} = \sum_{i<m-1} f_i$ via exact power-of-2 dyadic weights $n = (16, 16, 32, 64, 128, 64)$ ($L_0 = 320$, $q_0 = 1024$) and fluxes $f = (16, 11, 12, 14, 11)$ yields $\min \sum n_i s_i^w s_i^z = 1025/128$ across all $4{,}096$ pairs, $M^{-1} d(A,B) < 78$, and $\delta/r = 160/78 = 80/39$ (**$5825/13 \approx 448.08\times$** larger excess over $2$, zero rounding); also certifies 4-block dyadic $544/269$ (**194.89x**).
+  - **COMPLETE RESOLUTION OF THE OPEN $\operatorname{char} k = 2$ CASE OF THEOREM 5.1:** (a) exact $d(A_\ell, W) = q^2 = r^2$ for ALL division rings with $|k| \ge 3$ (all $\operatorname{char} 2$ division rings except $\mathbb{F}_2$) via diagonal scalings $D_{p,\alpha}$; (b) unconditional $\mathbf{d_{\mathbb{F}_2}(A_\ell, 0) = 2q^2 = \frac{1}{2} r^2}$ over $k = \mathbb{F}_2$ for ALL prime powers $q \ge 2$ via $\mathbb{F}_4$-block restriction of scalars; (c) exact $d(A_\ell, W) = 9 = r^2$ over $\mathbb{F}_2$ at $q = 3$ via exhaustive $4{,}095$-vector irreducibility certificate of $W_{\mathrm{aug}}$ in $\mathbb{F}_2^{13}$.
+  - **Sharp Contraction Step Count $T_r < K_r$ in Theorem 4.3:** proves monotonicity, exact band drop $j$, and $T_r \le K_r - 1$ for all $r \ge 2$ (`r=2: 4 vs 5`, `r=10: 31 vs 37`, `r=100: 522 vs 582`).
+  - **Verification:** `verify_almost_invariant_modular_lattices_sharp.py` (`python -W error`, 0 floats, `OVERALL: ALL PASS`, SHA-256 `6682ff48131d356a9e96ed4896acbadda930bd3f482d0f683c4e07d25252634f`) + `AlmostInvariantModularLatticesSharp.lean` (`20/20` Lean 4.36.0 theorems, `6` axiom-free, `0 sorry`, `0 warnings`, **`0 Classical.choice`**).
