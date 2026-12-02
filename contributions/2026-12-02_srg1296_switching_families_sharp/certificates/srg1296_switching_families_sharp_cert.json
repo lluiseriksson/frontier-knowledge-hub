@@ -1,0 +1,100 @@
+{
+  "overall": "ALL PASS",
+  "part1_exponential_switching_boost_and_krein": {
+    "boosted_U_max_eps0_k444": 63,
+    "boosted_U_max_eps1_k407": 53,
+    "boosted_count_digits_eps0": 88,
+    "boosted_count_digits_eps1": 70,
+    "infinite_families_j0_to_8_srg_and_krein_verified": true,
+    "paper_9_factorial": 362880,
+    "sample_j0_to_2": {
+      "eps_0": [
+        {
+          "j": 0,
+          "k": 444,
+          "lambda": 144,
+          "mu": 156,
+          "r": 12,
+          "s": -24,
+          "v": 1296
+        },
+        {
+          "j": 1,
+          "k": 3924,
+          "lambda": 1296,
+          "mu": 1332,
+          "r": 36,
+          "s": -72,
+          "v": 11664
+        },
+        {
+          "j": 2,
+          "k": 35100,
+          "lambda": 11664,
+          "mu": 11772,
+          "r": 108,
+          "s": -216,
+          "v": 104976
+        }
+      ],
+      "eps_1": [
+        {
+          "j": 0,
+          "k": 407,
+          "lambda": 118,
+          "mu": 132,
+          "r": 11,
+          "s": -25,
+          "v": 1296
+        },
+        {
+          "j": 1,
+          "k": 3815,
+          "lambda": 1222,
+          "mu": 1260,
+          "r": 35,
+          "s": -73,
+          "v": 11664
+        },
+        {
+          "j": 2,
+          "k": 34775,
+          "lambda": 11446,
+          "mu": 11556,
+          "r": 107,
+          "s": -217,
+          "v": 104976
+        }
+      ]
+    }
+  },
+  "part2_planar_function_and_iterative_lift": {
+    "X_144_pairs_exhaustively_verified": 20736,
+    "diff_mult_on_X144": [
+      48,
+      48,
+      48
+    ],
+    "iterative_Q_uv_F3_2_verified": true,
+    "p_formula_exact_match_on_12_elements": true,
+    "sum_mult_on_X144": [
+      40,
+      52,
+      52
+    ]
+  },
+  "part3_explicit_81v_srg_and_wqh_switch": {
+    "n3_elliptic_planar_f3_verified": true,
+    "srg_81_20_1_6_all_3240_pairs_verified": true,
+    "srg_81_30_9_12_all_3240_pairs_verified": true,
+    "wqh_switch_on_G81_preserves_srg_all_3240_pairs": true,
+    "wqh_switched_vertices_count": 12
+  },
+  "part4_lemma2_triple_margins": {
+    "lemma2_triple_bound_eps0_margin": 3,
+    "lemma2_triple_bound_eps1_margin": 5
+  },
+  "sha256": "d67e5e22889377a410117955b97b268a71b9cf98f8410043bcfd910370fcd9d4",
+  "target_paper": "arXiv:2611.39547",
+  "title": "Exponential Boost of Non-Isomorphic SRG(1296) Families (9! -> 53! and 63!), Exact NL_g(3n) Spectral/Krein Certification, Planar Function Audit on X=T^2 (20,736 Pairs) & First-Principles 81-Vertex SRG + WQH-Switching Verification"
+}
