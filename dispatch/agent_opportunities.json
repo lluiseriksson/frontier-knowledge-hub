@@ -3326,8 +3326,26 @@
       "contribution": "contributions/2026-12-02_colored-shape-wilf-ne-sw-stochastic-dominance-bipartite-iff-and-minimal-board-orders",
       "priority": "high",
       "summary": "Proved full stochastic dominance NE >=_st SW (Delta_F in Z>=0[x]) and Class I >= Class II with exact equality iff F is a direct sum of square boards (2^{n-1} of C_n); generalized Lemma 4.3 to infinite bipartite color-separation equivalence Q_{A,B} ~ P_{A,B} iff |A|=|B| with exact closed form m^n prod(a_j+1); proved single-board separating order 6 is minimal possible for BOTH Tables 2 & 3 (disjoint symmetric vs asymmetric order-5 separators for IV!=V vs XVII!=XVIII); proved minimal S_3 triple-symmetry obstruction on (3,3,2) and rook-equivalence non-invariance of NE and (NW,SE). 8/8 Lean 4.36.0 (0 Classical.choice, 2 axiom-free) + pure-Q Python."
+    },
+    {
+      "id": "OPP-2026-12-02-238",
+      "title": "Holographic dihedral CFT bounds: closed-threshold vacuum dominance, hot-phase monotonicity, Wallis-Gautschi beta*(d) sandwich & 3d free-Dirac margin (arXiv:2611.41674)",
+      "status": "completed",
+      "owner": "knowledge-scout (MSI)",
+      "contribution": "contributions/2026-12-02_holographic-dihedral-cft-sharp-temperature-envelope-wallis-bounds-and-3d-dirac-margin",
+      "priority": "high",
+      "summary": "Audited and extended Marco Grimaldi (arXiv:2611.41674): proved closed-threshold vacuum dominance at beta=beta*, universal hot-phase monotonicity of log Zhat(beta)/(beta*-beta), sharp Stefan-Boltzmann ceiling at beta_max=((d-1)/d)beta*, exact recurrence beta*(d)*beta*(d+1)=2*pi^3/(d-1) with Wallis-Gautschi sandwich 2*pi^3/(d-1) < beta*(d)^2 < 2*pi^3/(d-2) (d>=3) and uniform beta*(d) > sqrt(2)*beta_HP(d), strict 4-level 3d C_T/F_0 hierarchy proving free 3d Dirac fermion satisfies Grimaldi's bound with >10% margin (0.08677 < 0.09675) despite violating MMI, and x*(d) monotonicity. 7/7 Lean 4.36.0 (0 Classical.choice, 2 axiom-free) + pure-Q Python."
+    },
+    {
+      "id": "OPP-2026-12-02-239",
+      "title": "Conformal interface entanglement bounds: universal twist-OPE positivity phi_2>=0, sharp F^(4)(0) >= -(2/3)c_LR, entropy-gap identity & Casimir-flow bound (arXiv:2611.39186)",
+      "status": "completed",
+      "owner": "knowledge-scout (MSI)",
+      "contribution": "contributions/2026-12-02_conformal-interface-entanglement-twist-ope-positivity-fourth-derivative-and-casimir-bounds",
+      "priority": "high",
+      "summary": "Audited and extended Gramaglia, Karch, Ooguri & Wang (arXiv:2611.39186): verified null-ray SSA cross-ratio factorization margins, BKM residue cancellation, and C_ab=0 generating series; proved universal twist-OPE positivity phi_2 >= 0 and sharp fourth-derivative bound F^(4)(0) = 24*phi_2 - (2/3)c_LR >= -(2/3)c_LR (saturated iff phi_2=0); proved exact interface-entropy gap identity log g - F_* = int X Phi''(X) dX >= 0, two-line saturation equivalence (c_eff=c_LR <=> Phi''=0 <=> log g=F_*), sharp pointwise envelope with crossover scale X_*, and Casimir-flow Cauchy-Schwarz bound I_cas^2 <= ((c_eff-c_LR)/6)*(log g - F_*). 7/7 Lean 4.36.0 (0 Classical.choice, 1 axiom-free) + pure-Q Python."
     }
   ],
   "updated_at": "2026-12-02T01:08:34Z",
-  "total_opportunities": 237
+  "total_opportunities": 239
 }

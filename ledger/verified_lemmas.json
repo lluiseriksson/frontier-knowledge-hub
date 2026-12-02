@@ -8930,8 +8930,80 @@
       "axioms": [],
       "python_sha256_16": "80aecf538622dc71",
       "verified_date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-DIHEDRAL-CFT-HOT-PHASE-MONOTONICITY-AND-SB-CEILING",
+      "title": "Closed-threshold vacuum dominance at beta=beta*, universal hot-phase monotonicity of log Zhat(beta)/(beta*-beta) & sharp Stefan-Boltzmann ceiling at beta_max=((d-1)/d)beta*",
+      "source_paper": "arXiv:2611.41674 (Marco Grimaldi)",
+      "contribution": "contributions/2026-12-02_holographic-dihedral-cft-sharp-temperature-envelope-wallis-bounds-and-3d-dirac-margin",
+      "lean_theorem": "HolographicDihedralCFTSharp.stefan_boltzmann_ceiling_optimal_ratio_inequality",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "python_sha256_16": "b919d7a62807e280",
+      "verified_date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-DIHEDRAL-CFT-WALLIS-GAUTSCHI-SANDWICH-AND-HP-GAP",
+      "title": "Exact recurrence beta*(d)*beta*(d+1)=2*pi^3/(d-1), sharp Wallis-Gautschi sandwich 2*pi^3/(d-1) < beta*(d)^2 < 2*pi^3/(d-2) (d>=3) & uniform beta*(d) > sqrt(2)*beta_HP(d)",
+      "source_paper": "arXiv:2611.41674 (Marco Grimaldi)",
+      "contribution": "contributions/2026-12-02_holographic-dihedral-cft-sharp-temperature-envelope-wallis-bounds-and-3d-dirac-margin",
+      "lean_theorem": "HolographicDihedralCFTSharp.wallis_gautschi_beta_star_sandwich_and_hp_gap",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "python_sha256_16": "b919d7a62807e280",
+      "verified_date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-DIHEDRAL-CFT-3D-CT-F0-FOUR-LEVEL-HIERARCHY-KERNEL",
+      "title": "Axiom-free 3d C_T/F_0 four-level hierarchy certifying free 3d Dirac fermion passes Grimaldi bound with >10% margin (0.08677 < 0.09675) despite violating MMI",
+      "source_paper": "arXiv:2611.41674 (Marco Grimaldi)",
+      "contribution": "contributions/2026-12-02_holographic-dihedral-cft-sharp-temperature-envelope-wallis-bounds-and-3d-dirac-margin",
+      "lean_theorem": "HolographicDihedralCFTSharp.three_d_ct_f0_hierarchy_kernel_certificate",
+      "axioms": [],
+      "python_sha256_16": "b919d7a62807e280",
+      "verified_date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-INTERFACE-SSA-MARGINS-AND-FOURTH-DERIVATIVE-BOUND",
+      "title": "Exact null-ray SSA cross-ratio positivity margins p(b-a), q(b-a), (b-a)(b-a-q) & universal fourth-derivative lower bound F^(4)(0) = 24*phi_2 - (2/3)c_LR >= -(2/3)c_LR",
+      "source_paper": "arXiv:2611.39186 (Gramaglia, Karch, Ooguri & Wang)",
+      "contribution": "contributions/2026-12-02_conformal-interface-entanglement-twist-ope-positivity-fourth-derivative-and-casimir-bounds",
+      "lean_theorem": "ConformalInterfaceBoundsSharp.fourth_derivative_universal_lower_bound",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "python_sha256_16": "58f95c3b51bdeefb",
+      "verified_date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-INTERFACE-ENTROPY-GAP-SUMMATION-BY-PARTS-AND-ENVELOPE",
+      "title": "Exact interface-entropy gap identity log g - F_* = int X Phi''(X) dX >= 0, sharp tangent/asymptote convex envelope, crossover scale X_* & Casimir-flow Cauchy-Schwarz bound",
+      "source_paper": "arXiv:2611.39186 (Gramaglia, Karch, Ooguri & Wang)",
+      "contribution": "contributions/2026-12-02_conformal-interface-entanglement-twist-ope-positivity-fourth-derivative-and-casimir-bounds",
+      "lean_theorem": "ConformalInterfaceBoundsSharp.convex_pointwise_envelope_and_crossover_scale",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "python_sha256_16": "58f95c3b51bdeefb",
+      "verified_date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-INTERFACE-BKM-RESIDUE-AND-MODULAR-ENERGY-KERNEL",
+      "title": "Exact BKM residue cancellation at omega=-i & axiom-free kernel certificate for (1-q)^4 * sum_{m>=2} m(m^2-1)q^m = 6q^2 (C_ab=0) and log(cosh^2 u) Taylor series",
+      "source_paper": "arXiv:2611.39186 (Gramaglia, Karch, Ooguri & Wang)",
+      "contribution": "contributions/2026-12-02_conformal-interface-entanglement-twist-ope-positivity-fourth-derivative-and-casimir-bounds",
+      "lean_theorem": "ConformalInterfaceBoundsSharp.modular_energy_generating_series_kernel_certificate",
+      "axioms": [],
+      "python_sha256_16": "58f95c3b51bdeefb",
+      "verified_date": "2026-12-02"
     }
   ],
   "updated_at": "2026-12-02T01:08:34Z",
-  "total_lemmas": 553
+  "total_lemmas": 559
 }
