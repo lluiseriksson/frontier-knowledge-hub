@@ -1,0 +1,212 @@
+{
+  "overall": "ALL PASS",
+  "pillar_1_bipartite_repair_and_upgrade": {
+    "K_4_2_exact_arb": 2,
+    "K_6_4_exact_arb": 1024,
+    "K_6_4_gilman_buggy_prediction": 1616,
+    "K_6_4_gilman_buggy_ratio": "101/54",
+    "K_6_4_true_ratio": "32/27",
+    "m_table": [
+      {
+        "gilman_line665": "3/2",
+        "m": 2,
+        "true_exact": "1"
+      },
+      {
+        "gilman_line665": "101/54",
+        "m": 4,
+        "true_exact": "32/27"
+      },
+      {
+        "gilman_line665": "12427/6250",
+        "m": 6,
+        "true_exact": "3888/3125"
+      },
+      {
+        "gilman_line665": "3370761/1647086",
+        "m": 8,
+        "true_exact": "1048576/823543"
+      },
+      {
+        "gilman_line665": "1612579511/774840978",
+        "m": 10,
+        "true_exact": "500000000/387420489"
+      },
+      {
+        "gilman_line665": "1200705070765/570623341222",
+        "m": 12,
+        "true_exact": "371504185344/285311670611"
+      }
+    ]
+  },
+  "pillar_2_question44_refutation_T_L": {
+    "C_L_E2_verified_L_3_to_8": [
+      {
+        "L": 3,
+        "N": 6,
+        "arb_alt": 21,
+        "arb_uni": 16
+      },
+      {
+        "L": 4,
+        "N": 8,
+        "arb_alt": 64,
+        "arb_uni": 64
+      },
+      {
+        "L": 5,
+        "N": 10,
+        "arb_alt": 205,
+        "arb_uni": 256
+      },
+      {
+        "L": 6,
+        "N": 12,
+        "arb_alt": 588,
+        "arb_uni": 1024
+      },
+      {
+        "L": 7,
+        "N": 14,
+        "arb_alt": 1673,
+        "arb_uni": 4096
+      },
+      {
+        "L": 8,
+        "N": 16,
+        "arb_alt": 4608,
+        "arb_uni": 16384
+      }
+    ],
+    "N100_factor_gt_8000": true,
+    "T_L_verified_L_3_to_14": 12,
+    "beta_ub_sq_lt_2": true,
+    "mu_bracket": [
+      "23247/10000",
+      "1453/625"
+    ]
+  },
+  "pillar_3_remark25_even_sylvester_family": {
+    "K4_box_K6_vertical_realization_verified": true,
+    "even_sylvester_family": [
+      {
+        "det_exact": "49/36",
+        "m": 6,
+        "q": 3,
+        "r": 2
+      },
+      {
+        "det_exact": "11390625/7529536",
+        "m": 14,
+        "q": 7,
+        "r": 6
+      },
+      {
+        "det_exact": "41426511213649/26559922791424",
+        "m": 22,
+        "q": 11,
+        "r": 10
+      }
+    ],
+    "m4_det_exact": "5/4",
+    "m5_regular_tournament_unique_det": "176/125"
+  },
+  "pillar_4_cayley_exact_audit": {
+    "cayley_k2_exact_lucas_verified_N_5_to_12": [
+      {
+        "N": 5,
+        "arb_12": 11,
+        "arb_1m2": 11
+      },
+      {
+        "N": 6,
+        "arb_12": 21,
+        "arb_1m2": 16
+      },
+      {
+        "N": 7,
+        "arb_12": 43,
+        "arb_1m2": 29
+      },
+      {
+        "N": 8,
+        "arb_12": 85,
+        "arb_1m2": 45
+      },
+      {
+        "N": 9,
+        "arb_12": 171,
+        "arb_1m2": 76
+      },
+      {
+        "N": 10,
+        "arb_12": 341,
+        "arb_1m2": 121
+      },
+      {
+        "N": 11,
+        "arb_12": 683,
+        "arb_1m2": 199
+      },
+      {
+        "N": 12,
+        "arb_12": 1365,
+        "arb_1m2": 320
+      }
+    ],
+    "cayley_k3_verified_N_7_to_12": [
+      {
+        "N": 7,
+        "arb_123": 379,
+        "arb_12m3": 392,
+        "plus_gt_minus": false
+      },
+      {
+        "N": 8,
+        "arb_123": 1088,
+        "arb_12m3": 1000,
+        "plus_gt_minus": true
+      },
+      {
+        "N": 9,
+        "arb_123": 3249,
+        "arb_12m3": 2439,
+        "plus_gt_minus": true
+      },
+      {
+        "N": 10,
+        "arb_123": 9922,
+        "arb_12m3": 6710,
+        "plus_gt_minus": true
+      },
+      {
+        "N": 11,
+        "arb_123": 29459,
+        "arb_12m3": 16951,
+        "plus_gt_minus": true
+      },
+      {
+        "N": 12,
+        "arb_123": 88464,
+        "arb_12m3": 42180,
+        "plus_gt_minus": true
+      },
+      {
+        "N": 13,
+        "arb_123": 266137,
+        "arb_12m3": 108173,
+        "plus_gt_minus": true
+      },
+      {
+        "N": 14,
+        "arb_123": 796658,
+        "arb_12m3": 269696,
+        "plus_gt_minus": true
+      }
+    ]
+  },
+  "sha256": "da311d72cf3d9325b55abe07b0656acd3b6e7cde5521c669ab0a47e3554d25a1",
+  "slug": "arborescence_ratios_sharp_repairs",
+  "target_arxiv": "2612.00800",
+  "zero_float": true
+}
