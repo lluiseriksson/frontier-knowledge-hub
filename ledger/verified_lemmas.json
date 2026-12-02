@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-02T08:41:23Z",
+  "updated_utc": "2026-12-02T08:56:01Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -12101,8 +12101,275 @@
       },
       "status": "verified",
       "verified_utc": "2026-12-02T08:41:23Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S277-01",
+      "title": "Author-Notifiable 128x Constant Sharpening (1/128 -> 1-o(1)) of Erdos Practical-Number Bound via Truncated Inversion & Base b -> 1+",
+      "source_arxiv": "2612.01830",
+      "source_authors": [
+        "John M. Campbell"
+      ],
+      "contribution": "contributions/2026-12-02_erdos-practical-numbers-128x-sharpening-1-over-128-to-1-and-60term-dp-audit",
+      "verification": {
+        "python": "contributions/2026-12-02_erdos-practical-numbers-128x-sharpening-1-over-128-to-1-and-60term-dp-audit/src/verify_erdos_practical_numbers_128x_sharp.py",
+        "python_sha16": "173be4e9b7e2bab1",
+        "lean": "contributions/2026-12-02_erdos-practical-numbers-128x-sharpening-1-over-128-to-1-and-60term-dp-audit/lean/ErdosPracticalNumbers128xSharp.lean",
+        "lean_theorems": [
+          "ErdosPracticalNumbers128xSharp.truncated_ratio_bound_and_base_b_optimization",
+          "ErdosPracticalNumbers128xSharp.exact_finite_geometric_and_weighted_sums",
+          "ErdosPracticalNumbers128xSharp.double_sum_inversion_weight_bound"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T08:56:01Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S277-02",
+      "title": "Universal Floor-Ratio Inequality (eq. 191) & Zero-Discrepancy 60-Term Practical-Number f(q_n) DP Audit",
+      "source_arxiv": "2612.01830",
+      "source_authors": [
+        "John M. Campbell"
+      ],
+      "contribution": "contributions/2026-12-02_erdos-practical-numbers-128x-sharpening-1-over-128-to-1-and-60term-dp-audit",
+      "verification": {
+        "python": "contributions/2026-12-02_erdos-practical-numbers-128x-sharpening-1-over-128-to-1-and-60term-dp-audit/src/verify_erdos_practical_numbers_128x_sharp.py",
+        "python_sha16": "173be4e9b7e2bab1",
+        "lean": "contributions/2026-12-02_erdos-practical-numbers-128x-sharpening-1-over-128-to-1-and-60term-dp-audit/lean/ErdosPracticalNumbers128xSharp.lean",
+        "lean_theorems": [
+          "ErdosPracticalNumbers128xSharp.floor_ratio_two_bound_universal",
+          "ErdosPracticalNumbers128xSharp.campbell_128x_sharpening_and_f12_witness"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T08:56:01Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S278-01",
+      "title": "Author-Notifiable 2.764x Secret-Bit Gap Sharpening (1/10 -> (1-1/sqrt(5))/2 > 11/40) for PPT o PPT Channels via 5(1-eps)^2 <= 1",
+      "source_arxiv": "2612.02372",
+      "source_authors": [
+        "Siddhartha Das",
+        "Stefan B\u00e4uml",
+        "Karol Horodecki"
+      ],
+      "contribution": "contributions/2026-12-02_ppt-composition-key-breaking-276x-secret-bit-gap-sharpening-and-exact-audits",
+      "verification": {
+        "python": "contributions/2026-12-02_ppt-composition-key-breaking-276x-secret-bit-gap-sharpening-and-exact-audits/src/verify_ppt_composition_key_breaking_sharp.py",
+        "python_sha16": "fa37230e7639dab9",
+        "lean": "contributions/2026-12-02_ppt-composition-key-breaking-276x-secret-bit-gap-sharpening-and-exact-audits/lean/PPTCompositionKeyBreakingSharp.lean",
+        "lean_theorems": [
+          "PPTCompositionKeyBreakingSharp.sharpened_ppt_squared_secret_bit_gap_276x",
+          "PPTCompositionKeyBreakingSharp.privacy_test_cauchy_schwarz_and_rank_bound"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T08:56:01Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S278-02",
+      "title": "Exact Werner PT Eigenvalue, Vollbrecht-Wolf Activator PPT Boundary, eq. (431) Choi Identity & Theorem 7 (p,q)-Extendibility",
+      "source_arxiv": "2612.02372",
+      "source_authors": [
+        "Siddhartha Das",
+        "Stefan B\u00e4uml",
+        "Karol Horodecki"
+      ],
+      "contribution": "contributions/2026-12-02_ppt-composition-key-breaking-276x-secret-bit-gap-sharpening-and-exact-audits",
+      "verification": {
+        "python": "contributions/2026-12-02_ppt-composition-key-breaking-276x-secret-bit-gap-sharpening-and-exact-audits/src/verify_ppt_composition_key_breaking_sharp.py",
+        "python_sha16": "fa37230e7639dab9",
+        "lean": "contributions/2026-12-02_ppt-composition-key-breaking-276x-secret-bit-gap-sharpening-and-exact-audits/lean/PPTCompositionKeyBreakingSharp.lean",
+        "lean_theorems": [
+          "PPTCompositionKeyBreakingSharp.werner_pt_eigenvalue_and_vollbrecht_wolf_ppt_boundary",
+          "PPTCompositionKeyBreakingSharp.distributed_extendibility_depolarizing_isotropic_equivalence",
+          "PPTCompositionKeyBreakingSharp.ppt_key_breaking_constants_witness"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T08:56:01Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S279-01",
+      "title": "Author-Notifiable 5.92x Narrowing of Chowdhury Prop. prop:rate via Exact Positive Polynomial Certificate & Sharp c=5,6 Thresholds",
+      "source_arxiv": "2612.01684",
+      "source_authors": [
+        "Pratik Chowdhury"
+      ],
+      "contribution": "contributions/2026-12-02_reusable-matching-urn-lp-592x-rate-narrowing-and-exact-c5-c6-thresholds",
+      "verification": {
+        "python": "contributions/2026-12-02_reusable-matching-urn-lp-592x-rate-narrowing-and-exact-c5-c6-thresholds/src/verify_reusable_matching_urn_lp_sharp.py",
+        "python_sha16": "f61a0a9e95f2f48e",
+        "lean": "contributions/2026-12-02_reusable-matching-urn-lp-592x-rate-narrowing-and-exact-c5-c6-thresholds/lean/ReusableMatchingUrnLPSharp.lean",
+        "lean_theorems": [
+          "ReusableMatchingUrnLPSharp.prop_rate_592x_narrowing_polynomial_certificate",
+          "ReusableMatchingUrnLPSharp.reusable_matching_sharp_thresholds_witness"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T08:56:01Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S279-02",
+      "title": "Universal Urn-LP Primal-Dual Tightness for All c >= 1, Two-Point Regularity SOS >= 3/4 & Memoryless Barrier Telescoping",
+      "source_arxiv": "2612.01684",
+      "source_authors": [
+        "Pratik Chowdhury"
+      ],
+      "contribution": "contributions/2026-12-02_reusable-matching-urn-lp-592x-rate-narrowing-and-exact-c5-c6-thresholds",
+      "verification": {
+        "python": "contributions/2026-12-02_reusable-matching-urn-lp-592x-rate-narrowing-and-exact-c5-c6-thresholds/src/verify_reusable_matching_urn_lp_sharp.py",
+        "python_sha16": "f61a0a9e95f2f48e",
+        "lean": "contributions/2026-12-02_reusable-matching-urn-lp-592x-rate-narrowing-and-exact-c5-c6-thresholds/lean/ReusableMatchingUrnLPSharp.lean",
+        "lean_theorems": [
+          "ReusableMatchingUrnLPSharp.urn_lp_dual_sum_and_averaging_identity",
+          "ReusableMatchingUrnLPSharp.urn_lp_general_dual_cancellation_coeff",
+          "ReusableMatchingUrnLPSharp.two_point_regularity_three_fourths_and_memoryless_barrier"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T08:56:01Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S280-01",
+      "title": "Universal Global Optimality of k=5 (525/1109) in Abdallah-Wajc Pairwise-Independent Prophet Bound & Finite-q Backward Induction",
+      "source_arxiv": "2612.01408",
+      "source_authors": [
+        "Shaza Abdallah",
+        "David Wajc"
+      ],
+      "contribution": "contributions/2026-12-02_pairwise-prophet-poi-unique-k5-525-1109-sos-cubic-and-golden-ratio-secretary",
+      "verification": {
+        "python": "contributions/2026-12-02_pairwise-prophet-poi-unique-k5-525-1109-sos-cubic-and-golden-ratio-secretary/src/verify_pairwise_prophet_poi_sharp.py",
+        "python_sha16": "1896179c81700fbf",
+        "lean": "contributions/2026-12-02_pairwise-prophet-poi-unique-k5-525-1109-sos-cubic-and-golden-ratio-secretary/lean/PairwiseProphetPoISharp.lean",
+        "lean_theorems": [
+          "PairwiseProphetPoISharp.pairwise_prophet_unique_k5_upper_bound_525_1109",
+          "PairwiseProphetPoISharp.abdallah_wajc_constants_and_root_brackets_witness"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T08:56:01Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S280-02",
+      "title": "Global SOS Cubic Monotonicity 3N'(S)=(3S-4)^2+2>=2, Exact Golden-Ratio Secretary Closed Form & Universal Bonferroni Pairwise Identity",
+      "source_arxiv": "2612.01408",
+      "source_authors": [
+        "Shaza Abdallah",
+        "David Wajc"
+      ],
+      "contribution": "contributions/2026-12-02_pairwise-prophet-poi-unique-k5-525-1109-sos-cubic-and-golden-ratio-secretary",
+      "verification": {
+        "python": "contributions/2026-12-02_pairwise-prophet-poi-unique-k5-525-1109-sos-cubic-and-golden-ratio-secretary/src/verify_pairwise_prophet_poi_sharp.py",
+        "python_sha16": "1896179c81700fbf",
+        "lean": "contributions/2026-12-02_pairwise-prophet-poi-unique-k5-525-1109-sos-cubic-and-golden-ratio-secretary/lean/PairwiseProphetPoISharp.lean",
+        "lean_theorems": [
+          "PairwiseProphetPoISharp.randomized_threshold_cubic_global_strict_monotonicity",
+          "PairwiseProphetPoISharp.prophet_secretary_golden_ratio_closed_form",
+          "PairwiseProphetPoISharp.bonferroni_pairwise_sum_squares_and_warmup_balance"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T08:56:01Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S281-01",
+      "title": "Universal BLZ Spectral Telescope Q_n(x)=H_n(x+1/2)-H_n(x-1/2), Singular Level L=w(m+w)/2 & Minimal Jordan Level N_min(j)=j(m+2j)",
+      "source_arxiv": "2612.01968",
+      "source_authors": [
+        "Ye Zhou"
+      ],
+      "contribution": "contributions/2026-12-02_quantum-kdv-blz-jordan-blocks-spectral-telescope-b42-audit-and-catalan-bound",
+      "verification": {
+        "python": "contributions/2026-12-02_quantum-kdv-blz-jordan-blocks-spectral-telescope-b42-audit-and-catalan-bound/src/verify_quantum_kdv_blz_jordan_blocks_sharp.py",
+        "python_sha16": "6c062cb26aaa5365",
+        "lean": "contributions/2026-12-02_quantum-kdv-blz-jordan-blocks-spectral-telescope-b42-audit-and-catalan-bound/lean/QuantumKdVBLZJordanBlocksSharp.lean",
+        "lean_theorems": [
+          "QuantumKdVBLZJordanBlocksSharp.blz_spectral_telescope_and_sea_shift_identity",
+          "QuantumKdVBLZJordanBlocksSharp.singular_level_and_min_jordan_level_universal"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T08:56:01Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S281-02",
+      "title": "Degree-2 Frobenius Pole Reduction, Universal Catalan Leading Coefficient c_{m,m}=C_m, Transposition Weight Bound & B_{4,2} (3,2,1) Audit",
+      "source_arxiv": "2612.01968",
+      "source_authors": [
+        "Ye Zhou"
+      ],
+      "contribution": "contributions/2026-12-02_quantum-kdv-blz-jordan-blocks-spectral-telescope-b42-audit-and-catalan-bound",
+      "verification": {
+        "python": "contributions/2026-12-02_quantum-kdv-blz-jordan-blocks-spectral-telescope-b42-audit-and-catalan-bound/src/verify_quantum_kdv_blz_jordan_blocks_sharp.py",
+        "python_sha16": "6c062cb26aaa5365",
+        "lean": "contributions/2026-12-02_quantum-kdv-blz-jordan-blocks-spectral-telescope-b42-audit-and-catalan-bound/lean/QuantumKdVBLZJordanBlocksSharp.lean",
+        "lean_theorems": [
+          "QuantumKdVBLZJordanBlocksSharp.degree2_local_pole_orbit_reduction",
+          "QuantumKdVBLZJordanBlocksSharp.catalan_leading_coeff_and_transposition_bound",
+          "QuantumKdVBLZJordanBlocksSharp.resonant_blz_concrete_audits_witness"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T08:56:01Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S282-01",
+      "title": "Author-Notifiable s-Resolved Refinement of Rodaro-Venturi Theorem D: 1/8 -> 1/18 Fibre Budget Drop for s>=3, s=5 Phase Transition & Convexity Transfer",
+      "source_arxiv": "2612.02285",
+      "source_authors": [
+        "Emanuele Rodaro",
+        "Riccardo Venturi"
+      ],
+      "contribution": "contributions/2026-12-02_cerny-minimal-counterexample-s-resolved-theorem-d-1-18-refinement-and-audits",
+      "verification": {
+        "python": "contributions/2026-12-02_cerny-minimal-counterexample-s-resolved-theorem-d-1-18-refinement-and-audits/src/verify_cerny_minimal_counterexample_structure_sharp.py",
+        "python_sha16": "27104e07bf6409f7",
+        "lean": "contributions/2026-12-02_cerny-minimal-counterexample-s-resolved-theorem-d-1-18-refinement-and-audits/lean/CernyMinimalCounterexampleSharp.lean",
+        "lean_theorems": [
+          "CernyMinimalCounterexampleSharp.s_resolved_fibre_budget_225x_refinement",
+          "CernyMinimalCounterexampleSharp.partition_pair_sum_convexity_transfer",
+          "CernyMinimalCounterexampleSharp.s5_phase_transition_and_automaton_witness"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T08:56:01Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S282-02",
+      "title": "Universal Weighted Mediant Existence (Cor. cor:simple-former-rank-sharp), Theorem C Denominators, Vertical-Suffix Identity & Envelope Induction",
+      "source_arxiv": "2612.02285",
+      "source_authors": [
+        "Emanuele Rodaro",
+        "Riccardo Venturi"
+      ],
+      "contribution": "contributions/2026-12-02_cerny-minimal-counterexample-s-resolved-theorem-d-1-18-refinement-and-audits",
+      "verification": {
+        "python": "contributions/2026-12-02_cerny-minimal-counterexample-s-resolved-theorem-d-1-18-refinement-and-audits/src/verify_cerny_minimal_counterexample_structure_sharp.py",
+        "python_sha16": "27104e07bf6409f7",
+        "lean": "contributions/2026-12-02_cerny-minimal-counterexample-s-resolved-theorem-d-1-18-refinement-and-audits/lean/CernyMinimalCounterexampleSharp.lean",
+        "lean_theorems": [
+          "CernyMinimalCounterexampleSharp.weighted_mediant_exists",
+          "CernyMinimalCounterexampleSharp.theorem_c_denominators_and_vertical_suffix",
+          "CernyMinimalCounterexampleSharp.envelope_cubic_induction_bounds"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T08:56:01Z"
     }
   ],
-  "updated_at": "2026-12-02T08:41:23Z",
-  "total_lemmas": 703
+  "updated_at": "2026-12-02T08:56:01Z",
+  "total_lemmas": 715
 }
