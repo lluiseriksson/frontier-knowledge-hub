@@ -4,8 +4,8 @@
   "attribution_policy": "Every shared frontier preprint is indexed with full original author attribution, arXiv identifier, and clear separation between original author theorems and our verified extensions/repairs.",
   "counts": {
     "total": 30,
-    "verified_in_hub": 7,
-    "verified_staged_wave_o": 2,
+    "verified_in_hub": 9,
+    "verified_staged_wave_o": 0,
     "audited_queued": 21
   },
   "papers": [
@@ -72,6 +72,23 @@
       "audit_note": "Verified & extended in hub contribution (full Lean 4 + pure-Q verifier)."
     },
     {
+      "arxiv_id": "2611.39008",
+      "url": "https://arxiv.org/abs/2611.39008",
+      "title": "Computing Vanishing Polynomials with Fast Walsh-Hadamard Transforms",
+      "authors": [
+        "Tang, Nianqi",
+        "Han, Yunghsiang S.",
+        "Chen, Chao"
+      ],
+      "date": "2026/11/28",
+      "abstract_excerpt": "This paper proposes an algorithm for computing vanishing polynomials with fast Walsh-Hadamard transforms over the field $GF(2^m)$, whose computational complexity is $O(2^m\\log(2^{\\tau}))$, where $\\tau$ is smallest non-negative integer such that $2^{\\tau}$ is larger than or equal ",
+      "status": "VERIFIED_IN_HUB",
+      "hub_contributions": [
+        "contributions/2026-12-02_fwht-vanishing-polynomials-l0-repair-sublinear-active-cosets-and-monic-stau-recovery"
+      ],
+      "audit_note": "Wave O (verified, staged): L_0:=0 repair & Alg.1 index fix, active-coset pruning O(min(2^m,|E|^2)log|E|), monic s_tau subtraction eliminating w_{2^tau}/extended IFFT & shortened-RS 2^{m-r}x repair."
+    },
+    {
       "arxiv_id": "2611.39186",
       "url": "https://arxiv.org/abs/2611.39186",
       "title": "Entanglement Across A Conformal Interface Is Bounded Below By Energy Transmission",
@@ -88,6 +105,21 @@
         "contributions/2026-12-02_conformal-interface-entanglement-twist-ope-positivity-fourth-derivative-and-casimir-bounds"
       ],
       "audit_note": "Wave N: Universal twist-OPE positivity phi_2>=0, sharp F^(4)(0) >= -(2/3)c_LR, exact log g - F_* = int X Phi''(X) dX, pointwise envelope X_* & Casimir-flow bound (7/7 Lean 0 Classical.choice, 1 axiom-free)."
+    },
+    {
+      "arxiv_id": "2611.40470",
+      "url": "https://arxiv.org/abs/2611.40470",
+      "title": "Full Eigenstate Thermalization in all-to-all Majorana Models",
+      "authors": [
+        "Saha, Abhik Kumar"
+      ],
+      "date": "2026/11/30",
+      "abstract_excerpt": "The eigenstate thermalization hypothesis (ETH) provides a framework for understanding thermalization in isolated quantum many-body systems. Its generalization to higher-order correlations of matrix elements, known as full ETH, establishes a connection with free probability throug",
+      "status": "VERIFIED_IN_HUB",
+      "hub_contributions": [
+        "contributions/2026-12-02_syk-full-eth-exact-haar-moments-fock-sparsity-bounds-and-clifford-quadratic-collapse"
+      ],
+      "audit_note": "Wave O (verified, staged): Complete analytical resolution of Outlook open question: universal involutory identity, deterministic Omega(N^{-2p}) Fock-sparsity lower bound refuting D^{-gamma}, exact Haar O(N) closed forms matching N=18..30 ED fits, and Clifford collapse Q_2^2 = (1/4)C(N,2)I - 2*H_4."
     },
     {
       "arxiv_id": "2611.41674",
@@ -119,34 +151,6 @@
         "contributions/2026-12-01_minh-conjecture-odd-cycle-packing-minmax-and-betti-rigidity"
       ],
       "audit_note": "Covered in hub Contrib #91 (Minh's conjecture / regularity of monomial ideals)."
-    },
-    {
-      "arxiv_id": "2611.39008",
-      "url": "https://arxiv.org/abs/2611.39008",
-      "title": "Computing Vanishing Polynomials with Fast Walsh-Hadamard Transforms",
-      "authors": [
-        "Tang, Nianqi",
-        "Han, Yunghsiang S.",
-        "Chen, Chao"
-      ],
-      "date": "2026/11/28",
-      "abstract_excerpt": "This paper proposes an algorithm for computing vanishing polynomials with fast Walsh-Hadamard transforms over the field $GF(2^m)$, whose computational complexity is $O(2^m\\log(2^{\\tau}))$, where $\\tau$ is smallest non-negative integer such that $2^{\\tau}$ is larger than or equal ",
-      "status": "VERIFIED_STAGED_WAVE_O",
-      "hub_contributions": [],
-      "audit_note": "Wave O (verified, staged): L_0:=0 repair & Alg.1 index fix, active-coset pruning O(min(2^m,|E|^2)log|E|), monic s_tau subtraction eliminating w_{2^tau}/extended IFFT & shortened-RS 2^{m-r}x repair."
-    },
-    {
-      "arxiv_id": "2611.40470",
-      "url": "https://arxiv.org/abs/2611.40470",
-      "title": "Full Eigenstate Thermalization in all-to-all Majorana Models",
-      "authors": [
-        "Saha, Abhik Kumar"
-      ],
-      "date": "2026/11/30",
-      "abstract_excerpt": "The eigenstate thermalization hypothesis (ETH) provides a framework for understanding thermalization in isolated quantum many-body systems. Its generalization to higher-order correlations of matrix elements, known as full ETH, establishes a connection with free probability throug",
-      "status": "VERIFIED_STAGED_WAVE_O",
-      "hub_contributions": [],
-      "audit_note": "Wave O (verified, staged): Complete analytical resolution of Outlook open question: universal involutory identity, deterministic Omega(N^{-2p}) Fock-sparsity lower bound refuting D^{-gamma}, exact Haar O(N) closed forms matching N=18..30 ED fits, and Clifford collapse Q_2^2 = (1/4)C(N,2)I - 2*H_4."
     },
     {
       "arxiv_id": "2611.00301",
