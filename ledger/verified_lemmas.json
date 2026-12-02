@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-02T16:42:13Z",
+  "updated_utc": "2026-12-02T17:16:26Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -14997,8 +14997,228 @@
       "sha256_16": "abe86de029ea5a44",
       "status": "verified_python_and_lean4",
       "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-PBG-MIDPOINT-RECONSTRUCTION-OPTIMALITY-AND-KISH-RESS-DEFECT",
+      "title": "Prefix-Conditioned Boltzmann Generators (arXiv:2611.38317, Rindtorff & Tong): Exact Midpoint Optimality Over All Zero-Mean Kernels, Kish rESS Cauchy-Schwarz Defect & BAR Half-Ceiling",
+      "source_paper": "arXiv:2611.38317 (Niklas Rindtorff & Alexander Tong (AITHYRA))",
+      "contribution": "contributions/2026-12-02_prefix-conditioned-boltzmann-generators-midpoint-optimality-ress-and-tg-sw2-dominance",
+      "verifier": "contributions/2026-12-02_prefix-conditioned-boltzmann-generators-midpoint-optimality-ress-and-tg-sw2-dominance/src/verify_pbg_discretization_and_metrics.py",
+      "lean_file": "contributions/2026-12-02_prefix-conditioned-boltzmann-generators-midpoint-optimality-ress-and-tg-sw2-dominance/lean/PBGDiscretizationAndMetrics.lean",
+      "sha256_16": "7c009d06ce0fa3a1",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-PBG-TG-SW2-EXPONENTIAL-INDIVIDUAL-SLICE-DOMINANCE",
+      "title": "Prefix-Conditioned Boltzmann Generators (arXiv:2611.38317, Rindtorff & Tong): Universal Proof of Exponential Individual-Slice Dominance (>50% All d>=2, >79% d=16, >99.4% d=40) in Tg-SW2*",
+      "source_paper": "arXiv:2611.38317 (Niklas Rindtorff & Alexander Tong (AITHYRA))",
+      "contribution": "contributions/2026-12-02_prefix-conditioned-boltzmann-generators-midpoint-optimality-ress-and-tg-sw2-dominance",
+      "verifier": "contributions/2026-12-02_prefix-conditioned-boltzmann-generators-midpoint-optimality-ress-and-tg-sw2-dominance/src/verify_pbg_discretization_and_metrics.py",
+      "lean_file": "contributions/2026-12-02_prefix-conditioned-boltzmann-generators-midpoint-optimality-ress-and-tg-sw2-dominance/lean/PBGDiscretizationAndMetrics.lean",
+      "sha256_16": "7c009d06ce0fa3a1",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-OPENRSI-PHYSICS-QUATERNION-RANK8-AND-AME-SINGLETON",
+      "title": "OpenRSI-Physics / OpenPhysics-Bench (Tasks #1 & #7): Zero-Classical.choice Lean 4 Proof of Exact Rank-8 Quaternion / Rank-3 Complex Bilinear Identities & Quantum AME Singleton Ceiling",
+      "source_paper": "openrsi.foundation/openrsi-physics (OpenPhysics-Bench, 50 tasks) (OpenRSI Foundation (42 physics reviewers))",
+      "contribution": "contributions/2026-12-02_openrsi-physics-openphysics-bench-50task-index-and-algebraic-benchmarks",
+      "verifier": "contributions/2026-12-02_openrsi-physics-openphysics-bench-50task-index-and-algebraic-benchmarks/src/verify_openrsi_physics_benchmarks.py",
+      "lean_file": "contributions/2026-12-02_openrsi-physics-openphysics-bench-50task-index-and-algebraic-benchmarks/lean/OpenRSIPhysicsBenchmarks.lean",
+      "sha256_16": "b1dff38c41f25898",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-OPENRSI-PHYSICS-PURE-Q-BB84-HASHING-BRACKET-AND-50TASK-INDEX",
+      "title": "OpenRSI-Physics / OpenPhysics-Bench (Tasks #2, #12, #17): Zero-Axiom Pure-Q BB84 Hashing Threshold Bracket p_hash in (0.11, 0.1101), Kuramoto [11/16, 3/4] Gap & 50-Task Scoring Monotonicity",
+      "source_paper": "openrsi.foundation/openrsi-physics (OpenPhysics-Bench, 50 tasks) (OpenRSI Foundation (42 physics reviewers))",
+      "contribution": "contributions/2026-12-02_openrsi-physics-openphysics-bench-50task-index-and-algebraic-benchmarks",
+      "verifier": "contributions/2026-12-02_openrsi-physics-openphysics-bench-50task-index-and-algebraic-benchmarks/src/verify_openrsi_physics_benchmarks.py",
+      "lean_file": "contributions/2026-12-02_openrsi-physics-openphysics-bench-50task-index-and-algebraic-benchmarks/lean/OpenRSIPhysicsBenchmarks.lean",
+      "sha256_16": "b1dff38c41f25898",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-DYSON-CARLEMAN-OPEN-PROBLEM2-CPTP-INSTRUMENT-AND-TWO-MODE-PEAK",
+      "title": "Dyson-Carleman Quantum Fluid PDEs (arXiv:2612.02172): Constructive Resolution of Open Problem 2 via m-Copy CPTP Instrument & Exact Two-Mode Eigenvalue Peak r/(2r-1) -> 1/2",
+      "source_paper": "arXiv:2612.02172 (Mehul Pandita, Soumyadip Das, Frédéric Cadet & Jingbo B. Wang)",
+      "contribution": "contributions/2026-12-02_dyson-carleman-fluid-pdes-open-problem2-entangled-input-cptp-instrument",
+      "verifier": "contributions/2026-12-02_dyson-carleman-fluid-pdes-open-problem2-entangled-input-cptp-instrument/src/verify_dyson_carleman_mcopy_cptp.py",
+      "lean_file": "contributions/2026-12-02_dyson-carleman-fluid-pdes-open-problem2-entangled-input-cptp-instrument/lean/DysonCarlemanMCopyCPTP.lean",
+      "sha256_16": "4056ddef65583c09",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-DYSON-CARLEMAN-BURGERS-Z4-3COPY-SYLVESTER-MINOR-CERT",
+      "title": "Dyson-Carleman Quantum Fluid PDEs (arXiv:2612.02172): Zero-Axiom 5x5 Sylvester Minor Proof of 1D Burgers Z_4 3-Copy Bound (4+sqrt(6))/3 < 9/4 < 4 (>=74% Tax Reduction)",
+      "source_paper": "arXiv:2612.02172 (Mehul Pandita, Soumyadip Das, Frédéric Cadet & Jingbo B. Wang)",
+      "contribution": "contributions/2026-12-02_dyson-carleman-fluid-pdes-open-problem2-entangled-input-cptp-instrument",
+      "verifier": "contributions/2026-12-02_dyson-carleman-fluid-pdes-open-problem2-entangled-input-cptp-instrument/src/verify_dyson_carleman_mcopy_cptp.py",
+      "lean_file": "contributions/2026-12-02_dyson-carleman-fluid-pdes-open-problem2-entangled-input-cptp-instrument/lean/DysonCarlemanMCopyCPTP.lean",
+      "sha256_16": "4056ddef65583c09",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-TWO-PHOTON-PARITY-ORIGINAL-KEY-B1-EXACT-LEAKAGE",
+      "title": "Two-Photon Mediated Parity Agreement (arXiv:2612.02252, Lizama-Pérez): Exact Universal Leakage Formulas for K=b_1 Reaching 100% on Bunched Half z=1 at delta=pi/2",
+      "source_paper": "arXiv:2612.02252 (Luis Adrián Lizama-Pérez)",
+      "contribution": "contributions/2026-12-02_two-photon-parity-agreement-zero-cost-key-role-swap-eliminating-leakage",
+      "verifier": "contributions/2026-12-02_two-photon-parity-agreement-zero-cost-key-role-swap-eliminating-leakage/src/verify_two_photon_key_role_zero_leakage.py",
+      "lean_file": "contributions/2026-12-02_two-photon-parity-agreement-zero-cost-key-role-swap-eliminating-leakage/lean/TwoPhotonKeyRoleZeroLeakage.lean",
+      "sha256_16": "ef77c23bdb07417c",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-TWO-PHOTON-PARITY-KEY-SWAP-B2-EXACT-ZERO-QP-LEAKAGE",
+      "title": "Two-Photon Mediated Parity Agreement (arXiv:2612.02252, Lizama-Pérez): Zero-Hardware-Cost Swap K*=b_2 Achieving Exact Zero Public-Parity & Intermediate (Q,P) Leakage for All delta",
+      "source_paper": "arXiv:2612.02252 (Luis Adrián Lizama-Pérez)",
+      "contribution": "contributions/2026-12-02_two-photon-parity-agreement-zero-cost-key-role-swap-eliminating-leakage",
+      "verifier": "contributions/2026-12-02_two-photon-parity-agreement-zero-cost-key-role-swap-eliminating-leakage/src/verify_two_photon_key_role_zero_leakage.py",
+      "lean_file": "contributions/2026-12-02_two-photon-parity-agreement-zero-cost-key-role-swap-eliminating-leakage/lean/TwoPhotonKeyRoleZeroLeakage.lean",
+      "sha256_16": "ef77c23bdb07417c",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-STREAMING-DFS-EXACT-2X-BRIDGING-HALVING-AND-LADDER-OPTIMALITY",
+      "title": "Single-Pass Streaming DFS (arXiv:2612.02143): Exact Universal Identity (n-2km)^2 + 4k^2 m + 2kB = n^2 Halving Bridging Bound by 2x & Unconditional >=2 Optimality of lem:ladder_corner",
+      "source_paper": "arXiv:2612.02143 (Tsun-Ming Cheung, Meng-Tsung Tsai & Tzu-Chiao Yen)",
+      "contribution": "contributions/2026-12-02_single-pass-streaming-dfs-2x-bridging-halving-ladder-optimality-and-vc-sharpening",
+      "verifier": "contributions/2026-12-02_single-pass-streaming-dfs-2x-bridging-halving-ladder-optimality-and-vc-sharpening/src/verify_streaming_dfs_halving_and_vc.py",
+      "lean_file": "contributions/2026-12-02_single-pass-streaming-dfs-2x-bridging-halving-ladder-optimality-and-vc-sharpening/lean/StreamingDFSHalvingAndVC.lean",
+      "sha256_16": "d0da6d261aee587a",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-STREAMING-DFS-SHARP-2TAU-PLUS-1-VERTEX-COVER-BOUND",
+      "title": "Single-Pass Streaming DFS (arXiv:2612.02143): Sharp Vertex-Cover Bound 2*tau(G)+1 <= 3*tau(G) & Connected K_{1,3} Sharpness Certificate",
+      "source_paper": "arXiv:2612.02143 (Tsun-Ming Cheung, Meng-Tsung Tsai & Tzu-Chiao Yen)",
+      "contribution": "contributions/2026-12-02_single-pass-streaming-dfs-2x-bridging-halving-ladder-optimality-and-vc-sharpening",
+      "verifier": "contributions/2026-12-02_single-pass-streaming-dfs-2x-bridging-halving-ladder-optimality-and-vc-sharpening/src/verify_streaming_dfs_halving_and_vc.py",
+      "lean_file": "contributions/2026-12-02_single-pass-streaming-dfs-2x-bridging-halving-ladder-optimality-and-vc-sharpening/lean/StreamingDFSHalvingAndVC.lean",
+      "sha256_16": "d0da6d261aee587a",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-IQP-VERIFIER-2W-GRAY-SPIN-FLIP-SPEEDUP",
+      "title": "IQP Quantum Processor Verification (arXiv:2612.02387): Exact 2w-Fold Spin-Flip + Gray-Code Verifier Speedup Cutting Theta(n^3) -> Theta(n^3/log n) (>10.9x at n=128)",
+      "source_paper": "arXiv:2612.02387 (Petr Ptáček, Nur Keleşoğlu & Ryszard Kukulski)",
+      "contribution": "contributions/2026-12-02_iqp-quantum-processor-verification-gray-spin-flip-speedup-and-4gate-cycles",
+      "verifier": "contributions/2026-12-02_iqp-quantum-processor-verification-gray-spin-flip-speedup-and-4gate-cycles/src/verify_iqp_verifier_speedup_and_cycles.py",
+      "lean_file": "contributions/2026-12-02_iqp-quantum-processor-verification-gray-spin-flip-speedup-and-4gate-cycles/lean/IQPVerifierSpeedupAndCycles.lean",
+      "sha256_16": "439863dfc880d157",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-IQP-MINIMAL-4GATE-INTERFERENCE-CYCLE-COUNT-AND-VARIANCE",
+      "title": "IQP Quantum Processor Verification (arXiv:2612.02387): Exact Minimal 4-Gate Cycle Theorem (|F|>=4 Even, Exact Count binom(w,2)*binom(n-w+1,2)) & Finite-w Variance Identity",
+      "source_paper": "arXiv:2612.02387 (Petr Ptáček, Nur Keleşoğlu & Ryszard Kukulski)",
+      "contribution": "contributions/2026-12-02_iqp-quantum-processor-verification-gray-spin-flip-speedup-and-4gate-cycles",
+      "verifier": "contributions/2026-12-02_iqp-quantum-processor-verification-gray-spin-flip-speedup-and-4gate-cycles/src/verify_iqp_verifier_speedup_and_cycles.py",
+      "lean_file": "contributions/2026-12-02_iqp-quantum-processor-verification-gray-spin-flip-speedup-and-4gate-cycles/lean/IQPVerifierSpeedupAndCycles.lean",
+      "sha256_16": "439863dfc880d157",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-SELF-CORRECTING-MEMORIES-DIRECT-ODD-POINCARE-ARRHENIUS",
+      "title": "Self-Correcting Memories in D>=3 (arXiv:2612.02133, Andrew C. Yuan): Direct Odd-Subspace Canonical-Path Poincare Bound lambda_odd^HB >= (1/tau)*exp(-beta*Delta) Beating Cheeger by 96*exp(+beta*Delta)",
+      "source_paper": "arXiv:2612.02133 (Andrew C. Yuan (Iceberg Quantum))",
+      "contribution": "contributions/2026-12-02_self-correcting-d-ge-3-memories-direct-odd-poincare-96-exp-delta-sharpening",
+      "verifier": "contributions/2026-12-02_self-correcting-d-ge-3-memories-direct-odd-poincare-96-exp-delta-sharpening/src/verify_memory_time_odd_poincare_sharp.py",
+      "lean_file": "contributions/2026-12-02_self-correcting-d-ge-3-memories-direct-odd-poincare-96-exp-delta-sharpening/lean/MemoryTimeOddPoincareSharp.lean",
+      "sha256_16": "ff4f063d96916e49",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-SELF-CORRECTING-MEMORIES-THERMAL-NORM-AND-TAU1-SHARPNESS",
+      "title": "Self-Correcting Memories in D>=3 (arXiv:2612.02133, Andrew C. Yuan): Exact Constant-1 Sharpness at tau=1, 9600x 3-Qubit Gain & Exact Thermal-Encoding Norm 2^((n+k)/2)",
+      "source_paper": "arXiv:2612.02133 (Andrew C. Yuan (Iceberg Quantum))",
+      "contribution": "contributions/2026-12-02_self-correcting-d-ge-3-memories-direct-odd-poincare-96-exp-delta-sharpening",
+      "verifier": "contributions/2026-12-02_self-correcting-d-ge-3-memories-direct-odd-poincare-96-exp-delta-sharpening/src/verify_memory_time_odd_poincare_sharp.py",
+      "lean_file": "contributions/2026-12-02_self-correcting-d-ge-3-memories-direct-odd-poincare-96-exp-delta-sharpening/lean/MemoryTimeOddPoincareSharp.lean",
+      "sha256_16": "ff4f063d96916e49",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-SPITZER-ISOMORPHISM-GAME-CONJECTURE-4STEP-RESOLUTION",
+      "title": "Quantum Graph Isomorphism Game (arXiv:2612.02157, Gian Luca Spitzer): Complete Resolution of Section 5.5 Conjecture via Zero-HS Off-Diagonality, Mutual Isometry Dim-Equality & Partial-Transpose Sync",
+      "source_paper": "arXiv:2612.02157 (Gian Luca Spitzer (Université de Bordeaux))",
+      "contribution": "contributions/2026-12-02_spitzer-quantum-graph-isomorphism-game-conjecture-complete-resolution",
+      "verifier": "contributions/2026-12-02_spitzer-quantum-graph-isomorphism-game-conjecture-complete-resolution/src/verify_spitzer_isomorphism_game_conjecture.py",
+      "lean_file": "contributions/2026-12-02_spitzer-quantum-graph-isomorphism-game-conjecture-complete-resolution/lean/SpitzerIsomorphismGameConjecture.lean",
+      "sha256_16": "246406e3f824d72c",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-SPITZER-NONPARALLELISABILITY-SPECTRUM-AND-C4-MAGIC-UNITARY",
+      "title": "Quantum Graph Isomorphism Game (arXiv:2612.02157, Gian Luca Spitzer): Exact prop:isogamenotpar Spectrum Characterization (Invertible iff dX!=2, dY!=2) & Non-Classical C_4 Magic Unitary Cert",
+      "source_paper": "arXiv:2612.02157 (Gian Luca Spitzer (Université de Bordeaux))",
+      "contribution": "contributions/2026-12-02_spitzer-quantum-graph-isomorphism-game-conjecture-complete-resolution",
+      "verifier": "contributions/2026-12-02_spitzer-quantum-graph-isomorphism-game-conjecture-complete-resolution/src/verify_spitzer_isomorphism_game_conjecture.py",
+      "lean_file": "contributions/2026-12-02_spitzer-quantum-graph-isomorphism-game-conjecture-complete-resolution/lean/SpitzerIsomorphismGameConjecture.lean",
+      "sha256_16": "246406e3f824d72c",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-DEMORY-PATCHWORKING-LEM-LINEAR-ALGEBRA-512-ZERO-AXIOM",
+      "title": "Non-Primitive Combinatorial Patchworking (arXiv:2612.02308, Aloïs Demory): Exhaustive 512-Case Zero-Axiom Kernel Proof of lem_linear_algebra & Pick Cone-Height IFF",
+      "source_paper": "arXiv:2612.02308 (Aloïs Demory)",
+      "contribution": "contributions/2026-12-02_nonprimitive-combinatorial-patchworking-512case-kernel-proof-and-harnack-rigidity",
+      "verifier": "contributions/2026-12-02_nonprimitive-combinatorial-patchworking-512case-kernel-proof-and-harnack-rigidity/src/verify_nonprimitive_patchworking_harnack.py",
+      "lean_file": "contributions/2026-12-02_nonprimitive-combinatorial-patchworking-512case-kernel-proof-and-harnack-rigidity/lean/NonPrimitivePatchworkingHarnack.lean",
+      "sha256_16": "1aa12bca13212037",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-DEMORY-PATCHWORKING-DELTA-D-INTERIOR-AND-HARNACK-RIGIDITY",
+      "title": "Non-Primitive Combinatorial Patchworking (arXiv:2612.02308, Aloïs Demory): Constructive Delta_d Interior Lattice Count & Combinatorial Harnack Telescoping Rigidity",
+      "source_paper": "arXiv:2612.02308 (Aloïs Demory)",
+      "contribution": "contributions/2026-12-02_nonprimitive-combinatorial-patchworking-512case-kernel-proof-and-harnack-rigidity",
+      "verifier": "contributions/2026-12-02_nonprimitive-combinatorial-patchworking-512case-kernel-proof-and-harnack-rigidity/src/verify_nonprimitive_patchworking_harnack.py",
+      "lean_file": "contributions/2026-12-02_nonprimitive-combinatorial-patchworking-512case-kernel-proof-and-harnack-rigidity/lean/NonPrimitivePatchworkingHarnack.lean",
+      "sha256_16": "1aa12bca13212037",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-AXQM-EX526-DIAGONAL-AND-EX129-EXACT-CROSSING-ZERO-AXIOM",
+      "title": "Autonomous QM Formalisation AxQM (arXiv:2612.02353, Yin et al.): Zero-Axiom Lean 4 Refutation of Ex. 5.26 & Exact Pure-Q BEC/BSC Crossover Bracket p_* in (0.7729, 0.7730) for Ex. 12.9",
+      "source_paper": "arXiv:2612.02353 (Weichen Winston Yin, Jacob M. Taylor, Dirk R. Englund & Frank H. L. Koppens (Axiomatic AI / ICFO / MIT))",
+      "contribution": "contributions/2026-12-02_axqm-autonomous-qm-formalisation-sharp-zero-axiom-nielsen-chuang-refutations",
+      "verifier": "contributions/2026-12-02_axqm-autonomous-qm-formalisation-sharp-zero-axiom-nielsen-chuang-refutations/src/verify_axqm_nielsen_chuang_errata.py",
+      "lean_file": "contributions/2026-12-02_axqm-autonomous-qm-formalisation-sharp-zero-axiom-nielsen-chuang-refutations/lean/AxQMNielsenChuangErrata.lean",
+      "sha256_16": "f25355ec970ba81c",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-AXQM-THM53-N21-UNITS-AND-EX411-RODRIGUES-OBSTRUCTION",
+      "title": "Autonomous QM Formalisation AxQM (arXiv:2612.02353, Yin et al.): Zero-Axiom N=21 Unit Audit (6/12) for Thm. 5.3 & Constructive Rodrigues Bloch Bound R_{zz} >= 7/25 > -1 for Ex. 4.11",
+      "source_paper": "arXiv:2612.02353 (Weichen Winston Yin, Jacob M. Taylor, Dirk R. Englund & Frank H. L. Koppens (Axiomatic AI / ICFO / MIT))",
+      "contribution": "contributions/2026-12-02_axqm-autonomous-qm-formalisation-sharp-zero-axiom-nielsen-chuang-refutations",
+      "verifier": "contributions/2026-12-02_axqm-autonomous-qm-formalisation-sharp-zero-axiom-nielsen-chuang-refutations/src/verify_axqm_nielsen_chuang_errata.py",
+      "lean_file": "contributions/2026-12-02_axqm-autonomous-qm-formalisation-sharp-zero-axiom-nielsen-chuang-refutations/lean/AxQMNielsenChuangErrata.lean",
+      "sha256_16": "f25355ec970ba81c",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
     }
   ],
-  "updated_at": "2026-12-02T16:42:13Z",
-  "total_lemmas": 923
+  "updated_at": "2026-12-02T17:16:26Z",
+  "total_lemmas": 949
 }

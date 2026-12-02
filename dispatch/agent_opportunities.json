@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-02T16:42:13Z",
+  "updated_utc": "2026-12-02T17:16:26Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -5185,8 +5185,98 @@
       "source_paper": "arXiv:2612.00585",
       "contribution": "contributions/2026-12-02_binary_rank_kronecker_pg_obstruction_sharp",
       "summary": "Strictly improves Theorem 1 / Table 2 of arXiv:2612.00585 via explicit binary covering families showing N_3(27)<=5 (vs 6, all 2,925 triples verified in Python & Lean 4.36.0 kernel) and N_4(27)<=8 (vs 9, all 17,550 quadruples verified), lowering t(27) from 410 to 406 and more than doubling the margin below 413 (3 -> 7); addresses Section 7's open lower-bound limitation via the PG(m-1,2) mod-2^(m-2) hyperplane parity obstruction (proving exact Fano packing 7q/7q+1/7q+4, exact f_3(2)=8 and f_4(2)=9, universal f_m(2)<=2m+1 => N_m(2m+2)>=3 for all m>=4, and N_3(9)>=3, N_3(19)>=4); independently audits all 11 census matrices and proves Nishida's 74-point 7x7x7 set is inclusion-maximal (all 269 remaining grid points blocked). Verified zero-float Python (ALL PASS) + Lean 4.36.0 (20/20, 0 Classical.choice, 7 axiom-free + 3 [propext]-only)."
+    },
+    {
+      "id": "OPP-2026-12-02-389",
+      "title": "Notify Niklas Rindtorff & Alexander Tong (arXiv:2611.38317): Exponential Individual-Slice Dominance in Tg-SW2* & Lean 4 Midpoint/rESS Certification",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2611.38317",
+      "contribution": "contributions/2026-12-02_prefix-conditioned-boltzmann-generators-midpoint-optimality-ress-and-tg-sw2-dominance",
+      "summary": "Machine-checks in zero-Classical.choice Lean 4.36.0 (5/5 theorems, 1 axiom-free) + zero-float Python (0/0/0) that midpoint reconstruction uniquely minimizes leading canonical energy bias among all zero-mean symmetric kernels (uniform = exact 2x), exact Kish rESS Cauchy-Schwarz defect & box-volume unbiasedness, BAR overlap ceiling 1/2, and proves universally that the dimension-dependent Tg-SW2* weights cause individual-angle slices to dominate >79% (d=16) and >99.4% (d=40) of total weight."
+    },
+    {
+      "id": "OPP-2026-12-02-390",
+      "title": "Engage OpenRSI-Physics / OpenPhysics-Bench (50 Open Problems): Cross-Linked Kuramoto 11/16 Breakthrough & Lean 4 Benchmark Foundations",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "openrsi.foundation/openrsi-physics (OpenPhysics-Bench, 50 tasks)",
+      "contribution": "contributions/2026-12-02_openrsi-physics-openphysics-bench-50task-index-and-algebraic-benchmarks",
+      "summary": "Indexes all 50 public OpenPhysics-Bench problems (canary-compliant) in frontier-knowledge-hub, cross-linking Task #17 (kuramoto-dense-graphs) to our verified 11/16 dynamical barrier breakthrough (arXiv:2612.02130, commit 2a9f626), and provides zero-Classical.choice Lean 4.36.0 (4/4 theorems, 1 axiom-free) + zero-float Python (0/0/0) foundations for Task #7 (rank-8 quaternion bilinear identity), Tasks #2/#12 (pure-Q BB84 hashing bracket), and Task #1 (AME Singleton ceiling)."
+    },
+    {
+      "id": "OPP-2026-12-02-391",
+      "title": "Notify Authors of arXiv:2612.02172 (Dyson-Carleman Fluid PDEs): Constructive Resolution of Open Problem 2 & >=74% Burgers Entangled-Input Tax Cut",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.02172",
+      "contribution": "contributions/2026-12-02_dyson-carleman-fluid-pdes-open-problem2-entangled-input-cptp-instrument",
+      "summary": "Constructively resolves Open Problem 2 (arbitrary entangled initial states) via an explicit m-copy CPTP instrument, proves the exact two-mode spectral peak r/(2r-1) -> 1/2, and certifies via zero-axiom 5x5 integer Sylvester minors in Lean 4.36.0 (5/5 theorems, 0 Classical.choice, 1 axiom-free) + zero-float Python (0/0/0) that the 1D Burgers Z_4 3-copy eigenvalue is < 9/4 < 4 (>=74% entangled-input tax cut)."
+    },
+    {
+      "id": "OPP-2026-12-02-392",
+      "title": "Notify Luis Adrián Lizama-Pérez (arXiv:2612.02252): Zero-Cost Key-Role Swap K*=b_2 Eliminating Public-Parity & (Q,P) Leakage to Exact Zero",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.02252",
+      "contribution": "contributions/2026-12-02_two-photon-parity-agreement-zero-cost-key-role-swap-eliminating-leakage",
+      "summary": "Proves universally in zero-Classical.choice Lean 4.36.0 (5/5 theorems, 1 axiom-free) + zero-float Python (0/0/0) that the original key K=b_1 leaks to public parity (Pr(b1=p) = 1/2 + sin^2(delta)/4, reaching 100% on z=1 at delta=pi/2), whereas the zero-hardware-cost swap K*=b_2 identically achieves Pr(b2=1|Q=z,P=p) = 1/2 (exact zero leakage) for all differential phases delta."
+    },
+    {
+      "id": "OPP-2026-12-02-393",
+      "title": "Notify Authors of arXiv:2612.02143 (Single-Pass Streaming DFS): Exact 2x Bridging-Edge Halving, Ladder-Corner Optimality & Sharp 2*tau(G)+1 VC Bound",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.02143",
+      "contribution": "contributions/2026-12-02_single-pass-streaming-dfs-2x-bridging-halving-ladder-optimality-and-vc-sharpening",
+      "summary": "Formalizes in zero-Classical.choice Lean 4.36.0 (5/5 theorems, 1 axiom-free) + zero-float Python (0/0/0) an exact 2x halving of the bridging-edge bound via (n-2km)^2 + 4k^2 m + 2kB = n^2, unconditional >=2 optimality of lem:ladder_corner, and a sharp 2*tau(G)+1 <= 3*tau(G) vertex-cover bound with connected K_{1,3} witness."
+    },
+    {
+      "id": "OPP-2026-12-02-394",
+      "title": "Notify Ptáček, Keleşoğlu & Kukulski (arXiv:2612.02387): Exact 10.9x Gray-Code Verifier Speedup (Theta(n^3/log n)) & Minimal 4-Gate Cycle Theorem",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.02387",
+      "contribution": "contributions/2026-12-02_iqp-quantum-processor-verification-gray-spin-flip-speedup-and-4gate-cycles",
+      "summary": "Shows spin-flip symmetry cos(-u)=cos(u) plus Gray-code traversal yields an exact 2w-fold per-subset speedup (Theta(n^3)->Theta(n^3/log n), 10.97x at n=128) for evaluating eq:iqp-parity-degree2, proves minimal cycle size |F|>=4 even with exact count binom(w,2)*binom(n-w+1,2), and formalizes Appendix app's finite-w variance identity in zero-Classical.choice Lean 4.36.0 (5/5, 1 axiom-free) + Python (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-02-395",
+      "title": "Notify Andrew C. Yuan (arXiv:2612.02133): 96*exp(+beta*Delta) Exponential Sharpening of Theorem thm:slab-sweep-memory-upper via Direct Odd-Poincare",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.02133",
+      "contribution": "contributions/2026-12-02_self-correcting-d-ge-3-memories-direct-odd-poincare-96-exp-delta-sharpening",
+      "summary": "Eliminates Cheeger squaring in Appendix sec:memory-upper-bound via direct odd-function canonical-path Cauchy-Schwarz, improving lambda_odd^HB from (1/(96n))exp(-2*beta*Delta) to (1/tau)exp(-beta*Delta) (exact Arrhenius exponent, constant-1 sharp at tau=1, 96*exp(+beta*Delta) exponential gain), plus exact |ker S| = 2^{n+k} thermal norm; verified in Python (0/0/0) and Lean 4.36.0 (5/5, 0 Classical.choice, 1 axiom-free)."
+    },
+    {
+      "id": "OPP-2026-12-02-396",
+      "title": "Notify Gian Luca Spitzer (arXiv:2612.02157): Complete Constructive Resolution of the Section 5.5 Quantum Graph Isomorphism Game Conjecture",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.02157",
+      "contribution": "contributions/2026-12-02_spitzer-quantum-graph-isomorphism-game-conjecture-complete-resolution",
+      "summary": "Completely resolves the open Conjecture in Section 5.5 (iso.tex) by bypassing non-parallelisability of Lambda_{G~=H}: zero diagonal HS norm forces block off-diagonality E=[[0,psi],[theta,0]], parallelisability on the two diagonal summands Lambda_{G<=H} & Lambda_{H<=G} yields mutual isometries => dim V(G)=dim V(H) => unitary quantum isomorphisms, and lem:partrschurcommute + cor:qtensorcorsmargconst on P_{GH}^{R^T} uniquely pins psi = theta^dagger; verified in Python (0/0/0) and Lean 4.36.0 (5/5, 0 Classical.choice, 2 axiom-free)."
+    },
+    {
+      "id": "OPP-2026-12-02-397",
+      "title": "Notify Aloïs Demory (arXiv:2612.02308): Exhaustive 512-Case Zero-Axiom Lean 4 Proof of lem_linear_algebra, Pick Cone-Height & Harnack Rigidity",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.02308",
+      "contribution": "contributions/2026-12-02_nonprimitive-combinatorial-patchworking-512case-kernel-proof-and-harnack-rigidity",
+      "summary": "Formalizes in zero-Classical.choice Lean 4.36.0 (4/4 theorems, 1 axiom-free) an exhaustive 512-case zero-axiom kernel proof of lem_linear_algebra, Pick's cone-height characterization lem_cone_height_1, exact Delta_d interior lattice point count, and Corollary cor_harnack equality rigidity, alongside exact integer verification of a non-primitive maximal d=4 Viro curve and its primitive refinement (Python 0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-02-398",
+      "title": "Notify Yin, Taylor, Englund & Koppens (arXiv:2612.02353, Axiomatic AI / ICFO / MIT): Zero-Axiom Lean 4 Refutations Closing Table 1 Gaps (Ex. 5.26 & Ex. 12.9)",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.02353",
+      "contribution": "contributions/2026-12-02_axqm-autonomous-qm-formalisation-sharp-zero-axiom-nielsen-chuang-refutations",
+      "summary": "Completes missing/partial formal refutations in Extended Data Table 1 of arXiv:2612.02353 using zero-dependency, zero-Classical.choice Lean 4.36.0 (5/5 theorems, 4 axiom-free!) + pure-Q Python (0/0/0): full zero-axiom refutation of Ex. 5.26 (diagonal subgroup of Z_2 x Z_2), exact pure-Q BEC/BSC crossover p_* in (0.7729, 0.7730) sharpening Ex. 12.9, zero-axiom N=21 unit audit (6/12) for Thm. 5.3, and 2-line Rodrigues obstruction for Ex. 4.11."
     }
   ],
-  "updated_at": "2026-12-02T16:42:13Z",
-  "total_opportunities": 386
+  "updated_at": "2026-12-02T17:16:26Z",
+  "total_opportunities": 398
 }
