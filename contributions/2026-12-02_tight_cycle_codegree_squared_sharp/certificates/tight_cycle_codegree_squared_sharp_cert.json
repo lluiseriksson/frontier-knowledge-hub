@@ -1,0 +1,93 @@
+{
+  "overall": "ALL PASS",
+  "part1_sos_and_higher_moments": {
+    "exact_degree12_sos_identity_verified": true,
+    "higher_moment_lp_strictly_increasing_x": true,
+    "higher_moment_lp_table": {
+      "1": {
+        "asymp_target_p1_over_p2_scaled_1e8": 66666666,
+        "pi_lp_MR_scaled_1e8": 46410161,
+        "x_star_scaled_1e8": 63397459
+      },
+      "2": {
+        "asymp_target_p1_over_p2_scaled_1e8": 75000000,
+        "pi_lp_MR_scaled_1e8": 25194080,
+        "x_star_scaled_1e8": 70021894
+      },
+      "3": {
+        "asymp_target_p1_over_p2_scaled_1e8": 80000000,
+        "pi_lp_MR_scaled_1e8": 16948753,
+        "x_star_scaled_1e8": 78521633
+      },
+      "4": {
+        "asymp_target_p1_over_p2_scaled_1e8": 83333333,
+        "pi_lp_MR_scaled_1e8": 13451014,
+        "x_star_scaled_1e8": 83123037
+      },
+      "5": {
+        "asymp_target_p1_over_p2_scaled_1e8": 85714285,
+        "pi_lp_MR_scaled_1e8": 11334957,
+        "x_star_scaled_1e8": 85691982
+      },
+      "6": {
+        "asymp_target_p1_over_p2_scaled_1e8": 87500000,
+        "pi_lp_MR_scaled_1e8": 9817690,
+        "x_star_scaled_1e8": 87498133
+      },
+      "7": {
+        "asymp_target_p1_over_p2_scaled_1e8": 88888888,
+        "pi_lp_MR_scaled_1e8": 8661001,
+        "x_star_scaled_1e8": 88888761
+      },
+      "8": {
+        "asymp_target_p1_over_p2_scaled_1e8": 90000000,
+        "pi_lp_MR_scaled_1e8": 7748410,
+        "x_star_scaled_1e8": 89999992
+      }
+    },
+    "pil_star_scaled_1e8": 25194080,
+    "pil_threshold_25194_verified": true,
+    "turan_threshold_464101615_verified": true,
+    "x_star_scaled_1e8": 70021894
+  },
+  "part2_tight_cycle_homomorphisms": {
+    "c7_disjoint_partition": {
+      "F2_only": 7,
+      "H5_only": 7,
+      "K4_only": 14
+    },
+    "c7_noninjective_quotients_total": 28,
+    "frobenius_homs_C_ell_to_C5_verified_count": 35,
+    "homomorphisms_C7_to_C5_exact_count": 0,
+    "witness_homomorphisms_fiber_le_2_verified": true
+  },
+  "part3_weighted_edge_sos_and_H7_separation": {
+    "H7_C5_free": true,
+    "H7_K4m_free": true,
+    "H7_co2_sum": 84,
+    "H7_edges": 14,
+    "H7_vs_E_l2_gap": "5/741",
+    "universal_lp_separation_verified_p2_to_50": true,
+    "weighted_edge_sos_triples_checked": 729
+  },
+  "part4_graham_link_lemma_sharp": {
+    "complete_bipartite_slack_eq_r_minus_s_sq_verified": true,
+    "equality_n_deg_seqs_n1_to_6": {
+      "n=2:[1, 1]": 1,
+      "n=4:[1, 1, 1, 1]": 3,
+      "n=4:[2, 2, 2, 2]": 3,
+      "n=6:[1, 1, 1, 1, 1, 1]": 15,
+      "n=6:[1, 1, 2, 2, 2, 2]": 45,
+      "n=6:[3, 3, 3, 3, 3, 3]": 10
+    },
+    "odd_n_min_slack": {
+      "1": 1,
+      "3": 1,
+      "5": 1
+    },
+    "triangle_free_labeled_graphs_checked_n1_to_6": 6228
+  },
+  "sha256": "0e2b419ff47b94e810eab67acf26782c0fee5e6c8495015db8e9f7ae7090eb91",
+  "target_paper": "arXiv:2612.00820",
+  "title": "Calculus-Free Degree-12 SOS Proof of Tight-Cycle Codegree-Squared Density, Disjoint C_7^3 Quotient Partition, Weighted Edge-Blowup SOS Uniqueness & Higher-Moment ell_p Separation"
+}
