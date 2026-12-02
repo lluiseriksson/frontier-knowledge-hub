@@ -1,0 +1,79 @@
+{
+  "overall": "ALL PASS",
+  "part1_scoin_and_budget_sharpening": {
+    "budget_expansion_factor": "74/5",
+    "claim32_eps_sharp_1_over_50_passes": true,
+    "log2_certified_lower_bound": "34657/50000",
+    "scoin_matrix_tree_kab_checked": 36,
+    "sharp_tree_entropy_budget": "37/100",
+    "yang_tree_entropy_budget": "1/40"
+  },
+  "part2_beta_doubling_and_kneser_identities": {
+    "exact_identity": "(1+2*xi) - (1+4*xi)*(1-2*xi) = 8*xi^2 > 0",
+    "kneser_nk_identities_checked": 72,
+    "rational_xi_beta_doubling_checked": 180
+  },
+  "part3_star_diff_and_nonstar_separation": {
+    "explicit_witness_checks": {
+      "K(5,2)": {
+        "R": 2,
+        "nonstar_witness_count": 1,
+        "star_diff": 3,
+        "star_size": 4
+      },
+      "K(6,2)": {
+        "R": 3,
+        "nonstar_witness_count": 1,
+        "star_diff": 4,
+        "star_size": 5
+      },
+      "K(7,3)": {
+        "R": 3,
+        "nonstar_witness_count": 7,
+        "star_diff": 10,
+        "star_size": 15
+      }
+    },
+    "min_nonstar_separation_achieved_at_K5_2": 1,
+    "min_star_diff_achieved_at_K5_2": 3,
+    "nk_pairs_checked": 72
+  },
+  "part4_finite_kneser_process_audit": {
+    "K5_2_petersen": {
+      "R": 2,
+      "edges": 15,
+      "k": 2,
+      "level_witnesses_verified": 80,
+      "n": 5,
+      "tau_EKR_eq_tau2_count": 40,
+      "tau_alpha_eq_tau1_count": 28,
+      "trials": 40,
+      "vertices": 10
+    },
+    "K6_2": {
+      "R": 3,
+      "edges": 45,
+      "k": 2,
+      "level_witnesses_verified": 75,
+      "n": 6,
+      "tau_EKR_eq_tau2_count": 22,
+      "tau_alpha_eq_tau1_count": 14,
+      "trials": 25,
+      "vertices": 15
+    },
+    "K7_2": {
+      "R": 4,
+      "edges": 105,
+      "k": 2,
+      "level_witnesses_verified": 40,
+      "n": 7,
+      "tau_EKR_eq_tau2_count": 7,
+      "tau_alpha_eq_tau1_count": 7,
+      "trials": 10,
+      "vertices": 21
+    }
+  },
+  "sha256": "f51fa9c0c01633d4eabfa14a3a1f29aff55d6eecd711f80a05f07647dd1c1ddd",
+  "target_paper": "arXiv:2612.01800",
+  "title": "Exact Scoins Matrix-Tree Tightening (Factor-a & 14.8x Tree-Entropy Budget), >2x Elementary Exponent Sharpening beta_elem(xi), Exact Star-Separation & First-Principles Finite Kneser Process Verification for EKR Hitting Times"
+}
