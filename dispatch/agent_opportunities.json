@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-02T16:07:26Z",
+  "updated_utc": "2026-12-02T16:42:13Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -5122,8 +5122,53 @@
       "source_paper": "arXiv:2612.01611",
       "contribution": "contributions/2026-12-02_certified_domination_subdivided_coronas_sharp",
       "summary": "Resolves the explicit open problem of arXiv:2612.01611 (Section 5: counting complexity for uniform r_v = 1 on bipartite bases): (1) The (r+1)-leaf corona H = Q o Kbar_{r+1} gives cer = (r^2+3r+1)|V(Q)| and mc = i(Q) for EVERY uniform r >= 1 via the vertex-cover bijection; (2) The alternating-cycle leaf-saturated gadget H_sub(Q) strengthens this to planar subcubic (Delta <= 3) bipartite bases with uniform r_v = 1 (|V|=4K-2|E_Q|, nu_2=3K-|E_Q|, cer=7K-3|E_Q|, mc=i(Q)), closing the exact degree dichotomy at Delta=2 (O(n)) vs Delta=3 (#P-complete & #BIS-hard); (3) Proves universal nu_b <= min f_b <= 2*nu_b (all b >= 1), exact Deficit-3 Dichotomy (min f_2 = nu_2 for nu_2 <= 2; min f_2 <= 2*nu_2 - 3 for nu_2 >= 3), universal additive gap <= n - 3 with UNIQUE K_n extremality for all n >= 4, plus generalized K_n (mc = C(n+1, b+1)) and K_{p,q} 5-regime count laws. Verified zero-float Python (ALL PASS, 1,099 exhaustive graphs n=1..5) and Lean 4.36.0 (20/20, 0 Classical.choice)."
+    },
+    {
+      "id": "OPP-2026-12-02-382",
+      "title": "Notify Kolin Huang (tesson-2001-plp-ba2): Independent Zero-Classical.choice Lean 4.36.0 Formalization of BA_2-PLP Refutation",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "github:kolinhuang0427/open-math-results (tesson-2001-plp-ba2)",
+      "contribution": "contributions/2026-12-02_tesson-therien-2001-conj4-ba2-plp-refutation-independent-lean4-audit",
+      "summary": "Independently audits and formalizes in zero-dependency, zero-Classical.choice Lean 4.36.0 (5/5 theorems, 1 axiom-free) + zero-float Python (0/0/0) Kolin Huang's refutation of Tesson & Thérien (2001) Conjecture 4 on BA_2-PLP: kernel-verified BA_2 monoid axioms/aperiodicity, Lemma 3 cardinality gap, and Lemma 4 exponential level-doubling & L >= 2^m program-length lower bound."
+    },
+    {
+      "id": "OPP-2026-12-02-383",
+      "title": "Notify Trevor Bissonette (Best-and-Wanless-3.15): Independent Lean 4 Audit, Uniform-Parity Reduction & Mod-8 Sharpness Certificate",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "github:Bissonette-Data-Solutions-Corp/Best-and-Wanless-s-Conjecture-3.15-Proof",
+      "contribution": "contributions/2026-12-02_best-wanless-conjecture-3-15-bissonette-lean4-audit-uniform-parity-and-mod8-sharpness",
+      "summary": "Independently audits BestWanless315.lean (1,623 lines, 0 sorry, 0 custom axioms, 0 native_decide) across 1,860 exact quadruples, proves in zero-Classical.choice Lean 4.36.0 (4/4 theorems, 2 axiom-free) the uniform-parity corollary and O(n^4)->O(n^2) anchored reduction, and certifies strict mod-8 sharpness via distinct-index witnesses on Z_3 (sum 4) and exampleFive (sum 12)."
+    },
+    {
+      "id": "OPP-2026-12-02-384",
+      "title": "Notify Zongxing Xiong (arXiv:2611.36524): Constructive Optimality of Constant 3 & Exact Three-Regime Lean 4 Phase Diagram",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2611.36524",
+      "contribution": "contributions/2026-12-02_quantum-independence-testing-constant3-sharpness-and-three-regime-phase-diagram",
+      "summary": "Constructively proves via an explicit (k+1)x(k+1) family that Batu et al.'s constant 3 used in arXiv:2611.36524 is strictly optimal (3 - 2/k - eps -> 3, >2.89 at k=20), and formalizes the exact 3-regime query-complexity crossover boundaries (nm)^{-1/2} and m/sqrt(n) in zero-Classical.choice Lean 4.36.0 (5/5 theorems, 1 axiom-free) + zero-float Python (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-02-385",
+      "title": "Notify Abouzeid M. Shalaby (arXiv:2611.40136): Exact Pure-Q & Zero-Classical.choice Lean 4 Certification of RG Crossings (N=7, N*, N_0)",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2611.40136",
+      "contribution": "contributions/2026-12-02_on-nlsm-vs-phi4-rg-exact-n7-crossover-4loop-partial-fractions-and-zeta3-brackets",
+      "summary": "Machine-checks in zero-Classical.choice Lean 4.36.0 (4/4 theorems, 2 axiom-free) and pure-Q Python (0/0/0) the exact N > 7 effective-parameter crossover, two-loop eta divergence for all N >= 3, exact 4-loop c_3(N) partial-fraction decomposition, and rigorous rational zeta(3) brackets pinning N* in (11.58, 11.59) and N_0 in (32.73, 32.75)."
+    },
+    {
+      "id": "OPP-2026-12-02-386",
+      "title": "Notify Ilmar Gahramanov (arXiv:2611.41002): Unified All-Even-Degree K_{p/2}-Absence Dichotomy, Machine-Checked lem:inf & Symbolic K=2 Schwarzian Verification",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2611.41002",
+      "contribution": "contributions/2026-12-02_higher-genus-pnp-relations-lem-inf-uniqueness-unified-k-half-dichotomy-and-schwarzian-k2",
+      "summary": "Formalizes in zero-Classical.choice Lean 4.36.0 (4/4 theorems, 1 axiom-free) the uniqueness of lem:inf (sextic p=4), Appendix B dimensional-analysis infinity vanishing (2 < (d+2)K), and a unified all-even-degree K_{p/2}-absence dichotomy covering both p==2 (mod 4) parity obstruction and p==0 (mod 4) conic vanishing; independently verifies in exact-Q Python (0/0/0) the K=2 Riccati-vs-Schwarzian turning-point residue identity across generic jets, all 9 rational sextic defect entries, decic K_4 vanishing, and Appendix app:errata octic 2/3 match."
     }
   ],
-  "updated_at": "2026-12-02T16:07:26Z",
-  "total_opportunities": 379
+  "updated_at": "2026-12-02T16:42:13Z",
+  "total_opportunities": 386
 }

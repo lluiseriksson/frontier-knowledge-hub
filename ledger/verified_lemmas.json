@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-02T16:07:26Z",
+  "updated_utc": "2026-12-02T16:42:13Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -14821,8 +14821,118 @@
       "sha256_16": "4b40204036d40c6f",
       "status": "verified_python_and_lean4",
       "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-TESSON-BA2-PLP-MONOID-AND-CARDINALITY-GAP",
+      "title": "Refutation of Tesson-Thérien (2001) Conj. 4 (Kolin Huang): Kernel-Verified BA_2 Aperiodicity & Constructive Witness-Slab Cardinality Gap 2^(m+4) < 2^(2m+1)",
+      "source_paper": "github:kolinhuang0427/open-math-results (tesson-2001-plp-ba2) (Kolin Huang (refuting Tesson & Thérien 2001 Conj. 4))",
+      "contribution": "contributions/2026-12-02_tesson-therien-2001-conj4-ba2-plp-refutation-independent-lean4-audit",
+      "verifier": "contributions/2026-12-02_tesson-therien-2001-conj4-ba2-plp-refutation-independent-lean4-audit/src/verify_tesson_ba2_plp_refutation.py",
+      "lean_file": "contributions/2026-12-02_tesson-therien-2001-conj4-ba2-plp-refutation-independent-lean4-audit/lean/TessonBA2PLPRefutation.lean",
+      "sha256_16": "7956192305d350ed",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-TESSON-BA2-PLP-EXPONENTIAL-L1-WEIGHT-LOWER-BOUND",
+      "title": "Refutation of Tesson-Thérien (2001) Conj. 4 (Kolin Huang): Constructive Lean 4.36.0 Proof of Exponential Level-Doubling & L1 Weight Lower Bound L >= 2^m",
+      "source_paper": "github:kolinhuang0427/open-math-results (tesson-2001-plp-ba2) (Kolin Huang (refuting Tesson & Thérien 2001 Conj. 4))",
+      "contribution": "contributions/2026-12-02_tesson-therien-2001-conj4-ba2-plp-refutation-independent-lean4-audit",
+      "verifier": "contributions/2026-12-02_tesson-therien-2001-conj4-ba2-plp-refutation-independent-lean4-audit/src/verify_tesson_ba2_plp_refutation.py",
+      "lean_file": "contributions/2026-12-02_tesson-therien-2001-conj4-ba2-plp-refutation-independent-lean4-audit/lean/TessonBA2PLPRefutation.lean",
+      "sha256_16": "7956192305d350ed",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-BEST-WANLESS-315-UNIFORM-PARITY-AND-ANCHORED-REDUCTION",
+      "title": "Best & Wanless Conjecture 3.15 (Bissonette Lean 4 Audit): Constructive Uniform-Parity Corollary & O(n^4)->O(n^2) Anchored Four-Corner Equivalence",
+      "source_paper": "github:Bissonette-Data-Solutions-Corp/Best-and-Wanless-s-Conjecture-3.15-Proof (Trevor Bissonette (proving Best & Wanless 2020 Conj. 3.15))",
+      "contribution": "contributions/2026-12-02_best-wanless-conjecture-3-15-bissonette-lean4-audit-uniform-parity-and-mod8-sharpness",
+      "verifier": "contributions/2026-12-02_best-wanless-conjecture-3-15-bissonette-lean4-audit-uniform-parity-and-mod8-sharpness/src/verify_best_wanless_315_audit_and_sharpness.py",
+      "lean_file": "contributions/2026-12-02_best-wanless-conjecture-3-15-bissonette-lean4-audit-uniform-parity-and-mod8-sharpness/lean/BestWanless315AuditAndSharpness.lean",
+      "sha256_16": "20ca578d9ad73081",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-BEST-WANLESS-315-STRICT-MOD8-SHARPNESS-WITNESSES",
+      "title": "Best & Wanless Conjecture 3.15 (Bissonette Lean 4 Audit): Zero-Axiom Certification of Z_3 & Non-Group exampleFive Distinct-Index Mod-8 Sharpness (Sums 4 and 12 == 4 mod 8)",
+      "source_paper": "github:Bissonette-Data-Solutions-Corp/Best-and-Wanless-s-Conjecture-3.15-Proof (Trevor Bissonette (proving Best & Wanless 2020 Conj. 3.15))",
+      "contribution": "contributions/2026-12-02_best-wanless-conjecture-3-15-bissonette-lean4-audit-uniform-parity-and-mod8-sharpness",
+      "verifier": "contributions/2026-12-02_best-wanless-conjecture-3-15-bissonette-lean4-audit-uniform-parity-and-mod8-sharpness/src/verify_best_wanless_315_audit_and_sharpness.py",
+      "lean_file": "contributions/2026-12-02_best-wanless-conjecture-3-15-bissonette-lean4-audit-uniform-parity-and-mod8-sharpness/lean/BestWanless315AuditAndSharpness.lean",
+      "sha256_16": "20ca578d9ad73081",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-QUANTUM-INDEPENDENCE-CONSTANT-3-STRICT-OPTIMALITY",
+      "title": "Quantum Independence Testing (arXiv:2611.36524, Zongxing Xiong): Constructive (k+1)x(k+1) Distribution Witness Proving Constant 3 in |p - p1 x p2|_1 <= 3 |p - q1 x q2|_1 is Strictly Optimal",
+      "source_paper": "arXiv:2611.36524 (Zongxing Xiong)",
+      "contribution": "contributions/2026-12-02_quantum-independence-testing-constant3-sharpness-and-three-regime-phase-diagram",
+      "verifier": "contributions/2026-12-02_quantum-independence-testing-constant3-sharpness-and-three-regime-phase-diagram/src/verify_quantum_independence_sharpness.py",
+      "lean_file": "contributions/2026-12-02_quantum-independence-testing-constant3-sharpness-and-three-regime-phase-diagram/lean/QuantumIndependenceSharpness.lean",
+      "sha256_16": "e69a6dccc8a74b33",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-QUANTUM-INDEPENDENCE-THREE-REGIME-CROSSOVERS",
+      "title": "Quantum Independence Testing (arXiv:2611.36524, Zongxing Xiong): Exact Three-Regime Query-Complexity Phase Boundaries at eps=(nm)^(-1/2) and eps=m/sqrt(n)",
+      "source_paper": "arXiv:2611.36524 (Zongxing Xiong)",
+      "contribution": "contributions/2026-12-02_quantum-independence-testing-constant3-sharpness-and-three-regime-phase-diagram",
+      "verifier": "contributions/2026-12-02_quantum-independence-testing-constant3-sharpness-and-three-regime-phase-diagram/src/verify_quantum_independence_sharpness.py",
+      "lean_file": "contributions/2026-12-02_quantum-independence-testing-constant3-sharpness-and-three-regime-phase-diagram/lean/QuantumIndependenceSharpness.lean",
+      "sha256_16": "e69a6dccc8a74b33",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-ON-NLSM-PHI4-EXACT-N7-CROSSOVER-AND-C3-PARTIAL-FRACTION",
+      "title": "O(N) NLSM vs Vector phi^4 RG (arXiv:2611.40136, Abouzeid M. Shalaby): Universal N > 7 Parameter Crossover, Two-Loop eta Divergence & Exact 4-Loop c_3 Partial-Fraction Identity",
+      "source_paper": "arXiv:2611.40136 (Abouzeid M. Shalaby)",
+      "contribution": "contributions/2026-12-02_on-nlsm-vs-phi4-rg-exact-n7-crossover-4loop-partial-fractions-and-zeta3-brackets",
+      "verifier": "contributions/2026-12-02_on-nlsm-vs-phi4-rg-exact-n7-crossover-4loop-partial-fractions-and-zeta3-brackets/src/verify_on_nlsm_phi4_rg_crossings.py",
+      "lean_file": "contributions/2026-12-02_on-nlsm-vs-phi4-rg-exact-n7-crossover-4loop-partial-fractions-and-zeta3-brackets/lean/ONNLSMPhi4RGCrossings.lean",
+      "sha256_16": "100dae650323acd5",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-ON-NLSM-PHI4-ZETA3-RATIONAL-CROSSING-BRACKETS",
+      "title": "O(N) NLSM vs Vector phi^4 RG (arXiv:2611.40136, Abouzeid M. Shalaby): Zero-Axiom Pure-Q zeta(3) Certification of N* in (11.58, 11.59) and N_0 in (32.73, 32.75)",
+      "source_paper": "arXiv:2611.40136 (Abouzeid M. Shalaby)",
+      "contribution": "contributions/2026-12-02_on-nlsm-vs-phi4-rg-exact-n7-crossover-4loop-partial-fractions-and-zeta3-brackets",
+      "verifier": "contributions/2026-12-02_on-nlsm-vs-phi4-rg-exact-n7-crossover-4loop-partial-fractions-and-zeta3-brackets/src/verify_on_nlsm_phi4_rg_crossings.py",
+      "lean_file": "contributions/2026-12-02_on-nlsm-vs-phi4-rg-exact-n7-crossover-4loop-partial-fractions-and-zeta3-brackets/lean/ONNLSMPhi4RGCrossings.lean",
+      "sha256_16": "100dae650323acd5",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-HIGHER-GENUS-PNP-LEM-INF-UNIQUENESS-AND-UNIFIED-K-HALF-DICHOTOMY",
+      "title": "Higher-Genus P/NP Relations (arXiv:2611.41002, Ilmar Gahramanov): Constructive Uniqueness of lem:inf (p=4) & Unified All-Even-Degree K_{p/2}-Absence Dichotomy (p==2 mod 4 Parity + p==0 mod 4 Conic)",
+      "source_paper": "arXiv:2611.41002 (Ilmar Gahramanov)",
+      "contribution": "contributions/2026-12-02_higher-genus-pnp-relations-lem-inf-uniqueness-unified-k-half-dichotomy-and-schwarzian-k2",
+      "verifier": "contributions/2026-12-02_higher-genus-pnp-relations-lem-inf-uniqueness-unified-k-half-dichotomy-and-schwarzian-k2/src/verify_higher_genus_pnp_and_k_half.py",
+      "lean_file": "contributions/2026-12-02_higher-genus-pnp-relations-lem-inf-uniqueness-unified-k-half-dichotomy-and-schwarzian-k2/lean/HigherGenusPNPAndKHalf.lean",
+      "sha256_16": "5ac3de1efe7dee84",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-HIGHER-GENUS-PNP-RICCATI-SCHWARZIAN-K2-AND-ERRATA-CERT",
+      "title": "Higher-Genus P/NP Relations (arXiv:2611.41002, Ilmar Gahramanov): Exact-Q Symbolic Riccati-vs-Schwarzian K=2 Residue Proof, Dimensional-Analysis Infinity Vanishing & Sextic/Octic app:errata Certification",
+      "source_paper": "arXiv:2611.41002 (Ilmar Gahramanov)",
+      "contribution": "contributions/2026-12-02_higher-genus-pnp-relations-lem-inf-uniqueness-unified-k-half-dichotomy-and-schwarzian-k2",
+      "verifier": "contributions/2026-12-02_higher-genus-pnp-relations-lem-inf-uniqueness-unified-k-half-dichotomy-and-schwarzian-k2/src/verify_higher_genus_pnp_and_k_half.py",
+      "lean_file": "contributions/2026-12-02_higher-genus-pnp-relations-lem-inf-uniqueness-unified-k-half-dichotomy-and-schwarzian-k2/lean/HigherGenusPNPAndKHalf.lean",
+      "sha256_16": "5ac3de1efe7dee84",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
     }
   ],
-  "updated_at": "2026-12-02T16:07:26Z",
-  "total_lemmas": 907
+  "updated_at": "2026-12-02T16:42:13Z",
+  "total_lemmas": 923
 }
