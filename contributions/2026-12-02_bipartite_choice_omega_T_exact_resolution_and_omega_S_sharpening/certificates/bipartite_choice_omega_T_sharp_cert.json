@@ -1,0 +1,101 @@
+{
+  "authors": [
+    "Julian Allagan",
+    "Benkam Bobga Jr.",
+    "Kevin Pereyra",
+    "Fidele F. Ngwane",
+    "Shanzhen Gao"
+  ],
+  "check_1_pt_mhs_and_F_identity": {
+    "M3_count": 32,
+    "M3_hit4": 25,
+    "M3_no4": 7,
+    "M4_count": 34,
+    "M4_extra": 9,
+    "exact_F_eq_w_minus_v": true,
+    "exact_w_invariance": true,
+    "pass": true
+  },
+  "check_2_exact_4block_radial_derivative_proof": {
+    "case_A2a_pos_monomials": 62,
+    "case_A2b_1line_SOS_exact": true,
+    "case_B_ord1_rem_pos_monomials": 43,
+    "case_B_ord2_rem_pos_monomials": 47,
+    "case_B_ord3_pos_monomials": 49,
+    "identity_1_K12_exact": true,
+    "master_4block_G_identity": true,
+    "pass": true,
+    "universal_U_sylvester_cholesky_exact": true
+  },
+  "check_3_exact_w_11_16_and_omega_T": {
+    "e_interval": [
+      "685/252",
+      "31967/11760"
+    ],
+    "omega_T_lower_Q": "4763/10960",
+    "p_sq_upper_Q": "408322849/1021889089",
+    "pass": true,
+    "strict_gap_above_p_sq": true,
+    "w_exact_min": "11/16"
+  },
+  "check_4_exact_rational_grid_audit_PT": {
+    "all_G_ge_0": true,
+    "all_taylor3_F_le_w": true,
+    "pass": true,
+    "rational_pts_checked": 737
+  },
+  "check_5_omega_S_strict_upper_sharpening": {
+    "K5_minimal_covers": 111,
+    "df_K5_at_1_5": "6/125",
+    "f_K5_at_13_66": "290695477/626166288",
+    "f_K5_at_1_5": "1451/3125",
+    "f_K5_at_64_325": "1683314959349/3625908203125",
+    "pass": true,
+    "strictly_beats_1451_3125": true
+  },
+  "check_6_p5_cover_counts_and_thresholds": {
+    "N_4_2": 110,
+    "N_5_2": 1320,
+    "N_6_2": 19502,
+    "U2_3_4_5": [
+      15,
+      126,
+      1455
+    ],
+    "p5_3cover_counts": {
+      "empty": {
+        "direct": 45,
+        "ie": 45,
+        "total_M5": 111
+      },
+      "star1": {
+        "direct": 49,
+        "ie": 49,
+        "total_M5": 100
+      },
+      "star2": {
+        "direct": 49,
+        "ie": 49,
+        "total_M5": 89
+      },
+      "star3": {
+        "direct": 42,
+        "ie": 42,
+        "total_M5": 73
+      },
+      "star4": {
+        "direct": 25,
+        "ie": 25,
+        "total_M5": 48
+      },
+      "triangle": {
+        "direct": 49,
+        "ie": 49,
+        "total_M5": 82
+      }
+    },
+    "pass": true
+  },
+  "paper": "arXiv:2612.00371",
+  "sha256": "e3b3fe94070d79298484b91bd702860c4e281efca55390a72b2f62b192b7d66d"
+}
