@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-02T09:28:58Z",
+  "updated_utc": "2026-12-02T09:37:51Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -12730,8 +12730,66 @@
       },
       "status": "verified",
       "verified_utc": "2026-12-02T09:28:58Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S290-01",
+      "title": "Complete Resolution of Jalan Conjecture 7.1 for k=4 (delta_4 = 139/120): Single/Double Folding, Global max W <= 1/10, and In-Kernel Zero-Axiom Audit of All 8,645 Finite-Box Tuples",
+      "source_arxiv": "2612.00099",
+      "source_authors": [
+        "Aarav Jalan"
+      ],
+      "contribution": "contributions/2026-12-02_pinwheel_covering_delta4_139_120_proof",
+      "verification": {
+        "python": "contributions/2026-12-02_pinwheel_covering_delta4_139_120_proof/src/verify_pinwheel_covering_delta4_139_120_proof.py",
+        "python_sha16": "83ef616469861387",
+        "lean": "contributions/2026-12-02_pinwheel_covering_delta4_139_120_proof/lean/PinwheelCoveringDelta4Proof.lean",
+        "lean_theorems": [
+          "PinwheelCoveringDelta4Proof.two_team_folding_residual_bound",
+          "PinwheelCoveringDelta4Proof.case1_b_ge_15_single_fold_complete",
+          "PinwheelCoveringDelta4Proof.global_max_W_bound_1_over_10",
+          "PinwheelCoveringDelta4Proof.case2_c_ge_36_double_fold_complete_clean",
+          "PinwheelCoveringDelta4Proof.linear_in_tb_upper_bound_clean",
+          "PinwheelCoveringDelta4Proof.double_fold_exact_d_elimination_bound",
+          "PinwheelCoveringDelta4Proof.single_fold_exact_d_elimination_bound",
+          "PinwheelCoveringDelta4Proof.finite_box_60_linear_and_2_final_survivors_cert",
+          "PinwheelCoveringDelta4Proof.survivor1_315371_periodic_schedule_valid",
+          "PinwheelCoveringDelta4Proof.survivor2_213151_strict_under_139_120",
+          "PinwheelCoveringDelta4Proof.master_theorem_delta4_equals_139_120"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T09:37:51Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S290-02",
+      "title": "O(1)-Per-Slot Constructive Double-Folding 4-Period Scheduler, Exact (2,3,5,[8z+1;z]) Lower Bound & k=5 (a_2 >= 24) Reduction to delta_5 = 869/720",
+      "source_arxiv": "2612.00099",
+      "source_authors": [
+        "Aarav Jalan"
+      ],
+      "contribution": "contributions/2026-12-02_pinwheel_covering_delta4_139_120_proof",
+      "verification": {
+        "python": "contributions/2026-12-02_pinwheel_covering_delta4_139_120_proof/src/verify_pinwheel_covering_delta4_139_120_proof.py",
+        "python_sha16": "83ef616469861387",
+        "lean": "contributions/2026-12-02_pinwheel_covering_delta4_139_120_proof/lean/PinwheelCoveringDelta4Proof.lean",
+        "lean_theorems": [
+          "PinwheelCoveringDelta4Proof.beatty_window_exact_bounds",
+          "PinwheelCoveringDelta4Proof.residual_window_folding_bound",
+          "PinwheelCoveringDelta4Proof.double_fold_slot_partition_and_period_clean",
+          "PinwheelCoveringDelta4Proof.ceil_div_exact_remainder_bounds",
+          "PinwheelCoveringDelta4Proof.four_team_exact_rounding_loss_identity_clean",
+          "PinwheelCoveringDelta4Proof.lower_bound_235_8z1_density_limit",
+          "PinwheelCoveringDelta4Proof.k5_single_fold_a2_ge_24_reduction",
+          "PinwheelCoveringDelta4Proof.kawamura_soejima_density_hierarchy",
+          "PinwheelCoveringDelta4Proof.pinwheel_delta4_concrete_witnesses"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T09:37:51Z"
     }
   ],
-  "updated_at": "2026-12-02T09:28:58Z",
-  "total_lemmas": 733
+  "updated_at": "2026-12-02T09:37:51Z",
+  "total_lemmas": 735
 }
