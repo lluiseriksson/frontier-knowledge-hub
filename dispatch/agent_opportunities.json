@@ -4475,6 +4475,19 @@
       "source_paper": "arXiv:2612.00243",
       "contribution": "contributions/2026-12-02_local-factor-two-minor-free-vertex-cover-507x-planar-and-exponential-threshold-sharpening",
       "summary": "Optimizes pairwise-independent seed retention to p - D*p^2 >= 15/(64D) (>1.875x over 1/(8(D+1))) and combines non-backtracking ball bounds with D = ceil(3a) cutoff to slash T(a) by 5.07x for planar graphs (71.4M -> 14.1M) and Omega((4/3)^a) asymptotically; verified in Python (0/0/0) and Lean 4.36.0 (5/5, 0 Classical.choice)."
+    },
+    {
+      "id": "OPP-2026-12-02-324",
+      "title": "Notify Rongjin Su & Enqiang Zhu (arXiv:2612.00306): 100% Closed-Form Algebraic Holey 1-Factorizations (All k>=3) Eliminating Rees-Stinson Black Box + 20-Theorem Lean 4.36.0 Certification of All 5 Tables & Rook Graphs",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.00306",
+      "contribution": "contributions/2026-12-02_line_graph_total_coloring_explicit_holey_and_rook_audit/NOTE.md",
+      "radar": "radar/2026-12-02_sweep298_line_graph_total_coloring_explicit_holey_and_rook_audit.md",
+      "verifier": "contributions/2026-12-02_line_graph_total_coloring_explicit_holey_and_rook_audit/src/verify_line_graph_total_coloring_sharp.py",
+      "lean_proof": "contributions/2026-12-02_line_graph_total_coloring_explicit_holey_and_rook_audit/lean/LineGraphTotalColoringSharp.lean",
+      "sha256": "32d6170981c44914fac6e1a7b33726157037406eced771e591b3c3c554a2c6c6",
+      "summary": "Replaces the external Rees-Stinson (1992) / Dinitz-Garnick (1996) holey one-factorization existence black box in Theorem 1.1 (chi''(L(K_n)) = 2n-3) with O(1)-explicit closed-form algebraic formulas for all odd k>=3 and even k>=4; formally verifies all 5 tables (Tables 2, 3, 5, 6, 7) and full Rook graph machinery in Lean 4.36.0 (20/20, 0 Classical.choice, 2 axiom-free)."
     }
   ],
   "updated_at": "2026-12-02T10:20:49Z",

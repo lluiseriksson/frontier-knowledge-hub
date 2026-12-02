@@ -1,0 +1,87 @@
+{
+  "authors": [
+    "Rongjin Su",
+    "Enqiang Zhu"
+  ],
+  "check_1_closed_form_holey_1fac": {
+    "k_verified_range": [
+      3,
+      26
+    ],
+    "odd_and_even_closed_form": true,
+    "pass": true
+  },
+  "check_2_embedded_tables": {
+    "pass": true,
+    "small_orders_verified": [
+      7,
+      10,
+      11
+    ],
+    "table2_checks": 47,
+    "table3_checks": 71
+  },
+  "check_3_complete_LK_2_to_20": {
+    "all_residue_classes_mod4": true,
+    "n_verified_range": [
+      2,
+      20
+    ],
+    "pass": true
+  },
+  "check_4_rook_constructions": {
+    "c4_3_total_colorings": 0,
+    "even_even_verified": {
+      "R_2_4": {
+        "max_class": 2,
+        "min_class": 0,
+        "q": 5
+      },
+      "R_4_4": {
+        "max_class": 4,
+        "min_class": 0,
+        "q": 7
+      },
+      "R_4_6": {
+        "max_class": 4,
+        "min_class": 0,
+        "q": 9
+      },
+      "R_6_8": {
+        "max_class": 6,
+        "min_class": 0,
+        "q": 13
+      }
+    },
+    "odd_row_verified": {
+      "R_3_3": {
+        "max_class": 3,
+        "min_class": 1,
+        "q": 5
+      },
+      "R_3_4": {
+        "max_class": 2,
+        "min_class": 2,
+        "q": 6
+      },
+      "R_5_16": {
+        "max_class": 4,
+        "min_class": 4,
+        "q": 20
+      },
+      "R_5_6": {
+        "max_class": 4,
+        "min_class": 2,
+        "q": 10
+      },
+      "R_7_36": {
+        "max_class": 6,
+        "min_class": 6,
+        "q": 42
+      }
+    },
+    "pass": true
+  },
+  "paper": "arXiv:2612.00306",
+  "sha256": "32d6170981c44914fac6e1a7b33726157037406eced771e591b3c3c554a2c6c6"
+}

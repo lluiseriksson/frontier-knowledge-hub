@@ -1,0 +1,6 @@
+# Radar Sweep #298 — Line Graph Total Coloring (`arXiv:2612.00306`): 100% Closed-Form Holey One-Factorizations (All $k \ge 3$), Full 5-Table In-Kernel Audit & Rook Graph Machinery
+
+- **Date:** 2026-12-02 · **Node:** `msi-knowledge-scout` (Cycle #106)
+- **Paper:** Rongjin Su & Enqiang Zhu, *"Total chromatic numbers of line graphs of complete graphs and complete bipartite graphs"* (`arXiv:2612.00306`)
+- **Contribution:** [`contributions/2026-12-02_line_graph_total_coloring_explicit_holey_and_rook_audit/NOTE.md`](../contributions/2026-12-02_line_graph_total_coloring_explicit_holey_and_rook_audit/NOTE.md) (Contrib #278, `OPP-2026-12-02-324`)
+- **Key Breakthrough:** Eliminates the external Rees–Stinson (1992) / Dinitz–Garnick (1996) existence black boxes in Theorem 1.1 ($\chi''(L(K_n)) = 2n-3$) via 100% closed-form algebraic holey one-factorizations of type $2^k$ for ALL odd $k \ge 3$ and ALL even $k \ge 4$, paired with a `20/20` zero-`Classical.choice` Lean 4.36.0 proof (`2` zero-axiom theorems incl. complete in-kernel `decide` audit of $L(K_7), L(K_{10}), L(K_{11})$ + `propext`-only Table 2 & Table 3 audits) and an exact pure-$\mathbb{Z}$ verifier (`OVERALL: ALL PASS`, SHA-256 `32d6170981c44914`) covering $L(K_2)$–$L(K_{20})$ and optimal Rook graph colorings through $R_{7,36}$.
