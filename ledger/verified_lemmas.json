@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-02T11:51:00Z",
+  "updated_utc": "2026-12-02T12:58:33Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -13820,8 +13820,96 @@
         "PartitionPolynomialUnimodalitySharp.c23_quasipolynomial_3term_sums",
         "PartitionPolynomialUnimodalitySharp.F3_even_L_sharpness_all_t_all_b_in_neg1_0"
       ]
+    },
+    {
+      "id": "LEM-2026-12-02-ORE-TRANSVERSAL-PACKING-EXACT-ODE-AND-ASYM-WEIGHT-TIGHTNESS",
+      "title": "Ore-Type Independent Transversal Packing (arXiv:2612.00775): Exact Discrete ODE Step Identity, AM-GM Pair-Weight Induction & Asymmetric-Edge Cap Tightness z_f <= 4/eps - 1",
+      "source_paper": "arXiv:2612.00775 (Xin Zhang)",
+      "contribution": "contributions/2026-12-02_ore-independent-transversal-packing-exact-ode-4x-hall-density-and-6p5x-error-exponent-cut",
+      "verifier": "contributions/2026-12-02_ore-independent-transversal-packing-exact-ode-4x-hall-density-and-6p5x-error-exponent-cut/src/verify_ore_transversal_packing_sharp.py",
+      "lean_file": "contributions/2026-12-02_ore-independent-transversal-packing-exact-ode-4x-hall-density-and-6p5x-error-exponent-cut/lean/OreTransversalPackingSharp.lean",
+      "sha256_16": "52f09cf462eaa704",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-ORE-TRANSVERSAL-PACKING-4X-HALL-133X-K0-AND-52-TO-8-CUT",
+      "title": "Ore-Type Independent Transversal Packing (arXiv:2612.00775): 4x Asymptotic Hall Density, 112x-133x K_0 Cut, 6.5x Error-Exponent Cut (52->8) & Axiom-Free 3.58x Halving Tail Boost",
+      "source_paper": "arXiv:2612.00775 (Xin Zhang)",
+      "contribution": "contributions/2026-12-02_ore-independent-transversal-packing-exact-ode-4x-hall-density-and-6p5x-error-exponent-cut",
+      "verifier": "contributions/2026-12-02_ore-independent-transversal-packing-exact-ode-4x-hall-density-and-6p5x-error-exponent-cut/src/verify_ore_transversal_packing_sharp.py",
+      "lean_file": "contributions/2026-12-02_ore-independent-transversal-packing-exact-ode-4x-hall-density-and-6p5x-error-exponent-cut/lean/OreTransversalPackingSharp.lean",
+      "sha256_16": "52f09cf462eaa704",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-MOTZKIN-ONE-SIDED-QUOTIENT-HOKKYO-THEOREM-AND-TRUNCATED-TOWER",
+      "title": "Motzkin Integrability Landscape (arXiv:2612.00796): General One-Sided Quotient-Injectivity Hokkyo Theorem, Symbolic All-g!=0 All-k B_<=^(k) Tower & Unconditional k=3,4 Nonintegrability of Truncated Chains",
+      "source_paper": "arXiv:2612.00796 (Wen-Ming Fan, Kun Hao, Yang-Yang Chen, Xiao-Hui Wang, Kun Zhang & Vladimir Korepin)",
+      "contribution": "contributions/2026-12-02_motzkin-integrability-landscape-one-sided-quotient-hokkyo-tower-and-q5-boost-charge",
+      "verifier": "contributions/2026-12-02_motzkin-integrability-landscape-one-sided-quotient-hokkyo-tower-and-q5-boost-charge/src/verify_motzkin_integrability_landscape_sharp.py",
+      "lean_file": "contributions/2026-12-02_motzkin-integrability-landscape-one-sided-quotient-hokkyo-tower-and-q5-boost-charge/lean/MotzkinIntegrabilitySharp.lean",
+      "sha256_16": "7ee986b0a42c5c21",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-MOTZKIN-FREE-TL-Q5-BOOST-CHARGE-AND-FULL-QI-AUDIT",
+      "title": "Motzkin Integrability Landscape (arXiv:2612.00796): Explicit Mutually Commuting 5-Local Boost Charge Q_free^(5), Axiom-Free delta=2 TL / XXX Intertwiner & 100% Pure-Q[i] Audit",
+      "source_paper": "arXiv:2612.00796 (Wen-Ming Fan, Kun Hao, Yang-Yang Chen, Xiao-Hui Wang, Kun Zhang & Vladimir Korepin)",
+      "contribution": "contributions/2026-12-02_motzkin-integrability-landscape-one-sided-quotient-hokkyo-tower-and-q5-boost-charge",
+      "verifier": "contributions/2026-12-02_motzkin-integrability-landscape-one-sided-quotient-hokkyo-tower-and-q5-boost-charge/src/verify_motzkin_integrability_landscape_sharp.py",
+      "lean_file": "contributions/2026-12-02_motzkin-integrability-landscape-one-sided-quotient-hokkyo-tower-and-q5-boost-charge/lean/MotzkinIntegrabilitySharp.lean",
+      "sha256_16": "7ee986b0a42c5c21",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-STABILIZER-RANK-ISOSCELES-LP-DUAL-AND-PYTHAGOREAN-325",
+      "title": "Exact Stabilizer Rank (arXiv:2612.02236): Tight Tripartite LP-Dual Isosceles Generalization & Axiom-Free Square-Root-Free Pythagorean Sharpening of Theorem 1 (2^{n/384} -> 2^{n/325}, +18.2%)",
+      "source_paper": "arXiv:2612.02236 (Yinchen Liu & Huanyi Zhou)",
+      "contribution": "contributions/2026-12-02_stabilizer-rank-exponential-bounds-lp-dual-isosceles-pythagorean-sharpening-and-pauli-dual",
+      "verifier": "contributions/2026-12-02_stabilizer-rank-exponential-bounds-lp-dual-isosceles-pythagorean-sharpening-and-pauli-dual/src/verify_stabilizer_rank_sharp.py",
+      "lean_file": "contributions/2026-12-02_stabilizer-rank-exponential-bounds-lp-dual-isosceles-pythagorean-sharpening-and-pauli-dual/lean/StabilizerRankSharp.lean",
+      "sha256_16": "61f49ff2c09ac0c9",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-STABILIZER-RANK-PROP1-LEGENDRE-DUAL-AND-LAGRANGIAN-COSETS",
+      "title": "Exact Stabilizer Rank (arXiv:2612.02236): Exact VW Legendre-Dual Spectral Frontier, Axiom-Free Proposition 1 Rate Certificate (>0.06562>1/16) & Exhaustive n=1..3 Lagrangian Y-Free Coset Audit",
+      "source_paper": "arXiv:2612.02236 (Yinchen Liu & Huanyi Zhou)",
+      "contribution": "contributions/2026-12-02_stabilizer-rank-exponential-bounds-lp-dual-isosceles-pythagorean-sharpening-and-pauli-dual",
+      "verifier": "contributions/2026-12-02_stabilizer-rank-exponential-bounds-lp-dual-isosceles-pythagorean-sharpening-and-pauli-dual/src/verify_stabilizer_rank_sharp.py",
+      "lean_file": "contributions/2026-12-02_stabilizer-rank-exponential-bounds-lp-dual-isosceles-pythagorean-sharpening-and-pauli-dual/lean/StabilizerRankSharp.lean",
+      "sha256_16": "61f49ff2c09ac0c9",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-SYMMETRY-CODES-UNIVERSAL-TRANSVECTANT-RECOUP-ELL0P1-OVER-3L",
+      "title": "Symmetry-Sector Quantum Codes (arXiv:2612.02314): Exact Universal Binary-Form Transvectant Identity 2(r+1)(h,g)_{r+1}, True Recoupling Law (ell_0+1)/(3L) & Platonic Coincidence L=ell_0(ell_0+1)",
+      "source_paper": "arXiv:2612.02314 (Jan Jakob)",
+      "contribution": "contributions/2026-12-02_symmetry-sector-codes-universal-1-over-3ell0-transvectant-recoupling-and-exact-klein-audit",
+      "verifier": "contributions/2026-12-02_symmetry-sector-codes-universal-1-over-3ell0-transvectant-recoupling-and-exact-klein-audit/src/verify_symmetry_sector_codes_recoupling.py",
+      "lean_file": "contributions/2026-12-02_symmetry-sector-codes-universal-1-over-3ell0-transvectant-recoupling-and-exact-klein-audit/lean/SymmetrySectorRecouplingSharp.lean",
+      "sha256_16": "d3bf1de4feb0cd10",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-SYMMETRY-CODES-PROP-A1-EXACT-KLEIN-CYCLOTOMIC-AND-MOLIEN",
+      "title": "Symmetry-Sector Quantum Codes (arXiv:2612.02314): Lean Formalization of Prop A.1 (-j/3, (j+1)/3), Exact Q(i,sqrt2)/Q(zeta5) Klein Invariance, All 6 Matrices & Axiom-Free Molien Uniqueness",
+      "source_paper": "arXiv:2612.02314 (Jan Jakob)",
+      "contribution": "contributions/2026-12-02_symmetry-sector-codes-universal-1-over-3ell0-transvectant-recoupling-and-exact-klein-audit",
+      "verifier": "contributions/2026-12-02_symmetry-sector-codes-universal-1-over-3ell0-transvectant-recoupling-and-exact-klein-audit/src/verify_symmetry_sector_codes_recoupling.py",
+      "lean_file": "contributions/2026-12-02_symmetry-sector-codes-universal-1-over-3ell0-transvectant-recoupling-and-exact-klein-audit/lean/SymmetrySectorRecouplingSharp.lean",
+      "sha256_16": "d3bf1de4feb0cd10",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
     }
   ],
-  "updated_at": "2026-12-02T11:51:00Z",
-  "total_lemmas": 810
+  "updated_at": "2026-12-02T12:58:33Z",
+  "total_lemmas": 843
 }

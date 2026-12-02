@@ -1,0 +1,22 @@
+# Exact Algebraic Core & Constant Sharpenings for Ore-Type Independent Transversal Packing
+
+- **Original Paper:** Xin Zhang (Xidian University), *"An Ore-type degree condition for packing independent transversals"*, [arXiv:2612.00775](https://arxiv.org/abs/2612.00775) (Dec 2026).
+- **Attribution & Scope:** All credit for the Ore-type independent transversal packing theorem (Theorem 1.1, resolving the Loh–Sudakov 2007 and Cambie–Cames van Batenburg–Davies–Kang conjectures), the weighted Rödl nibble with edge-average ODE envelope (Lemma 3.1), and the balanced halving local-degree reduction (Lemma 5.1) belongs to **Xin Zhang**. This note provides an independent zero-float (`int`/`Fraction`) audit and Lean 4.36.0 formalization (`0 Classical.choice`, `0 sorry`) of the algebraic core, identifies an exact sharpness barrier on individual pair weights, and establishes four rigorous constant sharpenings across the nibble, terminal completion, and halving stages.
+
+## Verified Results & Sharpenings
+
+1. **Exact Discrete ODE & AM–GM Pair-Weight Induction (Lemma 3.1):**
+   - Formalized the cleared-denominator exact step identity $B_{i+1} - B_i = a p s_i B_i B_{i+1} \ge a p s_i B_i^2$ for $B_i = (1 - a + a s_i)^{-1}$ ($a = 1 - \varepsilon/2$, $s_{i+1} = (1-p)s_i$) and universal AM–GM pair-weight bound $4 z_f z_g \le (z_f + z_g)^2$ (`ode_step_exact_and_lower`, `amgm_pair_weight_induction`).
+   - **Sharpness audit on $F = 4/\varepsilon$ (`asymmetric_edge_weight_tightness`):** While the edge average satisfies $(z_f + z_g)/2 \le B_i \le 2/\varepsilon$, an asymmetric edge with $d_G(u) \approx 2(1-\varepsilon)n, d_G(v) = 0$ keeps $z_g = 1$, allowing $z_f$ to reach $2 B_{i+1} - 1 \to 4/\varepsilon - 1$. Thus the factor of $2$ in $2 B_{i+1}$ cannot be dropped in general, though $z_g \ge 1$ strictly tightens $F = 4/\varepsilon$ to $F_{\mathrm{exact}} = 4/\varepsilon - 1$.
+2. **`4x` Asymptotic Hall-Density Sharpening & `112x–133x` Terminal Completion Cut (Lemmas 2.1 & 2.2):**
+   - In Section 3.3 (`eq:terminal-weight` and `eq:large-product`), replacing the coarse $E_J \le 1/2$ slacks by $E_J = o(1)$ yields $b \ge \frac{(1 - E_J/4)(1 - E_J)}{2 F^2} h m$, upgrading $\eta = \varepsilon^2 / 128$ to **$\eta_{\mathrm{sharp}} = (1 - o(1))\,\varepsilon^2 / 32$** (**`4x`** gain; concrete factor `39501/80000 > 3.95/8` at $E_J = 1/100$, and strictly $> 4\times$ when combined with $F_{\mathrm{exact}} = 4/\varepsilon - 1$).
+   - In Lemma 2.2 (`lem:hall-select`), the LLL sum $\sum_{k \ge 1} 2 n^{-(K_0 \eta/2 - 2)k} = o(\log^2 n / n)$ only requires $K_0 \eta > 6$ (e.g., $K_0 = 7/\eta_{\mathrm{sharp}}$) rather than $K_0 = 200/\eta$. Combined with the $4\times$ Hall-density upgrade, $K_0$ drops by **`39501/350 > 112.86x`** at $E_J = 1/100$ and **`400/3 = 133.33x`** asymptotically (`hall_density_4x_and_completion_112x_sharpening`).
+3. **`6.5x` Nibble Error-Growth Exponent Reduction (`52 -> 8`, Lemmas 3.2–3.4):**
+   - In Lemma 3.4 (`lem:means`), for $E \le 1/20$ and $p/E \le 1/100$, the conflict excess constant is at most $(2 + 1/20)(3 + 1/100) = 12341/2000 < 13/2$ and the vertex/color constant is at most $(1+1/20)(1+27/100) = 2667/2000 < 2$, cutting Lemma 3.3's constant from `13` to `7`.
+   - In Lemma 3.2 (`eq:change-of-scale`), replacing $(1-p)^2 \ge 1/4$ (valid for $p \le 1/2$) by $(1-p)^2 \ge (19/20)^2 = 361/400$ for $p \le 1/20$ gives $7 / (1-p)^2 \le 2800/361 < 8$, slashing the nibble error-growth exponent in $E_j \le p^{1/4}(2\log^2 n)^C$ from **`C = 52` down to `C = 8`** (**`6.5x`**, `error_exponent_cut_52_to_8`).
+4. **`2.72x–3.58x` Halving Tail-Exponent Boost & Exact Hypergeometric Bound (Lemma 5.1):**
+   - Balanced halving $T \in \{\lfloor S/2\rfloor, \lceil S/2\rceil\}$ obeys $T/S \le 51/100$ for all $S \ge 50$ (and $\to 1/2$), rather than the coarse $T/S \le 2/3$. Exact 32nd-power Nat inequalities certify `c^2 = (1 - (T/S)^{1/32})^2` improves by **`> 2.72x`** for all $S \ge 50$ and **`> 2.88x`** asymptotically (`> 3.58x` including the $5T \to (4+1/40)T$ denominator tightening in `eq:division-tail`, **zero axioms** in `halving_tail_exponent_boost_cert`), plus universal Lean certification of the hypergeometric negative-association step `(T - l) * S <= (S - l) * T` (`hypergeom_falling_step`).
+
+## Artifacts
+- Pure-$\mathbb{Q}$ verifier: [`src/verify_ore_transversal_packing_sharp.py`](src/verify_ore_transversal_packing_sharp.py)
+- Lean 4.36.0 formalization: [`lean/OreTransversalPackingSharp.lean`](lean/OreTransversalPackingSharp.lean)
