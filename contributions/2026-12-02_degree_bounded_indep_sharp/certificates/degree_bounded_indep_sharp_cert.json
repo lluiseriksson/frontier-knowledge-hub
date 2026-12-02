@@ -1,0 +1,126 @@
+{
+  "author": "Istvan Tomon",
+  "paper": "arXiv:2611.41156",
+  "sha256": "f4a2dc6ee9a8107b0202d3bd91182679774aafbb2afd8689c38a9025fc27b33c",
+  "status": "ALL PASS",
+  "theorem1_construction": {
+    "anticomplete_4x_lt_n2_over_r": true,
+    "db_configs": {
+      "kappa2_unchanged_db_lt_9": {
+        "alpha": "12/5",
+        "base_lt_quarter": true,
+        "db_strict_lt": 9,
+        "db_ub_milli": 8802,
+        "kappa": 2,
+        "t1": 2000
+      },
+      "kappa3_db_lt_8": {
+        "alpha": "19/10",
+        "base_lt_quarter": true,
+        "db_strict_lt": 8,
+        "db_ub_milli": 7803,
+        "kappa": 3,
+        "t1": 1000
+      },
+      "kappa6_db_lt_7": {
+        "alpha": "7/5",
+        "base_lt_quarter": true,
+        "db_strict_lt": 7,
+        "db_ub_milli": 6803,
+        "kappa": 6,
+        "t1": 1000
+      }
+    }
+  },
+  "theorem2_simple_construction": {
+    "k2_base_lt_1_over_100": true,
+    "tradeoff": {
+      "k2=2": {
+        "db_max": 6,
+        "deficit_over_c": "1/2"
+      },
+      "k2=3": {
+        "db_max": 8,
+        "deficit_over_c": "2/3"
+      },
+      "k2=4": {
+        "db_max": 10,
+        "deficit_over_c": "3/4"
+      },
+      "k2=5": {
+        "db_max": 12,
+        "deficit_over_c": "4/5"
+      },
+      "k2=6": {
+        "db_max": 14,
+        "deficit_over_c": "5/6"
+      },
+      "k2=7": {
+        "db_max": 16,
+        "deficit_over_c": "6/7"
+      }
+    }
+  },
+  "theorem3_k_property": {
+    "binomial_identity_verified_2_to_15": true,
+    "samples": {
+      "k=10": {
+        "collapse_floor": 1431655765,
+        "ours_half": 241864704,
+        "ours_twothird": 117187500,
+        "tomon": 167772160000000000
+      },
+      "k=15": {
+        "collapse_floor": 20542695432781824,
+        "ours_half": 1880739938304,
+        "ours_twothird": 366210937500,
+        "tomon": 7522959753216000000000000000
+      },
+      "k=2": {
+        "collapse_floor": 3,
+        "ours_half": 144,
+        "ours_twothird": 300,
+        "tomon": 1024
+      },
+      "k=4": {
+        "collapse_floor": 139,
+        "ours_half": 5184,
+        "ours_twothird": 7500,
+        "tomon": 1048576
+      },
+      "k=6": {
+        "collapse_floor": 16307,
+        "ours_half": 186624,
+        "ours_twothird": 187500,
+        "tomon": 3057647616
+      }
+    }
+  },
+  "theorem4_stable_lemma": {
+    "all_five_conditions_verified_2_to_15": true,
+    "samples": {
+      "k=10": {
+        "collapse_floor": 275330092952229851536427,
+        "ours_C1": 1816002001956069092831002624,
+        "tomon_C1": 500000000000000000000000000000000000000000000000000
+      },
+      "k=2": {
+        "collapse_floor": 60,
+        "ours_C1": 266256,
+        "tomon_C1": 16000000
+      },
+      "k=4": {
+        "collapse_floor": 1792654,
+        "ours_C1": 73116160000,
+        "tomon_C1": 131072000000000000
+      },
+      "k=6": {
+        "collapse_floor": 315463078704,
+        "ours_C1": 20700828238974976,
+        "tomon_C1": 6530347008000000000000000000
+      }
+    }
+  },
+  "title": "Independent sets in degree-bounded graphs",
+  "zero_float_exact_Q": true
+}
