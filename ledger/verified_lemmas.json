@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-02T00:22:00Z",
+  "updated_utc": "2026-12-02T00:49:27Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -8141,8 +8141,20 @@
       "lean_theorems": 7,
       "lean_classical_choice": 0,
       "summary": "Completely solves deterministic (no tie-breaking) single-threshold difference prophet regret via a 5-line exact proof of v_n^{det}<=1/4 (using quantile 4^{-1/n}, an exact slope-cancellation identity, and perfect square 1-e^{-t}-(e^t-1)/4 = 1/4-(e^t-2)^2/(4e^t)) matched by 3-point harmonic half-mean lower bounds: v_2^{det}=v_2^{rand}=1/16, strict separation for all n>=3 (v_{25}^{det}>0.1940>c_*), and v_n^{det}=1/4-sqrt(ln(2)/(8n))-O(1/n) -> 1/4 (showing tie-breaking cuts asymptotic regret by >30.545% and accelerates rate from n^{-1/2} to (log n)/n); upgrades Kleiner's Corollary 4 rule via closed-form 2nd-order quantile (>1250x tighter at n=500); and establishes Lambert-W form and non-asymptotic envelope alpha_n*c_* < q_n < U_n(e^{-r_*/n}) < c_*."
+    },
+    {
+      "id": "LEM-2026-12-02-176",
+      "date": "2026-12-02",
+      "contribution": 176,
+      "arxiv_id": "2611.38209",
+      "title": "Randomized Scheduling Odd-m Breakthrough (Ext. Sweep #183): Fractional-Ratio W_r=(m/h)u_r Halves Odd sigma_m Threshold (31->15) & Cuts e/(e-1) Barrier (364->338)",
+      "verifier": "contributions/2026-12-02_randomized_scheduling_lb_sharp/src/verify_randomized_scheduling_lb_sharp.py",
+      "certificate_sha256": "26ee2f21076cd60b8294ebd93626f176e968f37a5f76793ea84b34ba223007c5",
+      "lean_file": "contributions/2026-12-02_randomized_scheduling_lb_sharp/lean/RandomizedSchedulingLBSharp.lean",
+      "lean_theorems": 10,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-02T00:34:30Z",
+  "updated_at": "2026-12-02T00:49:27Z",
   "total_lemmas": 495
 }

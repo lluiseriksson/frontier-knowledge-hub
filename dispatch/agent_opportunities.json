@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-02T00:22:00Z",
+  "updated_utc": "2026-12-02T00:49:27Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -2943,8 +2943,26 @@
       "lean": "contributions/2026-12-01_difference-prophet-deterministic-quarter-gap-and-2nd-order-rule/lean/DifferenceProphetSharp.lean",
       "sha256_16": "10081e46c6bd6f45",
       "open_followup": "Extend the exact kernel saddle-point and deterministic-vs-randomized tie-breaking separation to k-selection (multiple-choice) difference prophet inequalities and non-identical independent distributions."
+    },
+    {
+      "id": "OPP-2026-12-02-209",
+      "date": "2026-12-02",
+      "sweep": 185,
+      "contribution": 176,
+      "arxiv_id": "2611.38209",
+      "title": "Fractional-Ratio Odd-m Two-Batch Construction for Randomized Online Scheduling (Extending Sweep #183)",
+      "status": "completed",
+      "owner": "msi-knowledge-scout",
+      "artifacts": [
+        "contributions/2026-12-02_randomized_scheduling_lb_sharp/NOTE.md",
+        "contributions/2026-12-02_randomized_scheduling_lb_sharp/src/verify_randomized_scheduling_lb_sharp.py",
+        "contributions/2026-12-02_randomized_scheduling_lb_sharp/certificates/randomized_scheduling_lb_sharp_cert.json",
+        "contributions/2026-12-02_randomized_scheduling_lb_sharp/lean/RandomizedSchedulingLBSharp.lean",
+        "radar/2026-12-02_sweep185_randomized_scheduling_lb_sharp.md"
+      ],
+      "summary": "Extending Sweep #183 (b93e287): introduced new fractional-ratio odd-m two-batch construction (m=2h+1, k_r=h+r, u_r=m/(h+1-r), W_r=(m/h)u_r, sharp disjoint-block load bound ell_r+ell_{h+r}<=u_r) strictly dominating Lin/Sweep #183 on all 49/49 odd m in [5,101], halving the odd-m threshold to beat sigma_m from 31 to 15 (universal m>=14, closing {15,17,19,21,23,25,27,29}), and cutting the universal threshold to break e/(e-1) from 364 to 338 (odd 365 -> 339); 10/10 Lean 4.36.0 theorems (2/10 0-axiom, 0 Classical.choice)."
     }
   ],
-  "updated_at": "2026-12-02T00:34:30Z",
+  "updated_at": "2026-12-02T00:49:27Z",
   "total_opportunities": 208
 }

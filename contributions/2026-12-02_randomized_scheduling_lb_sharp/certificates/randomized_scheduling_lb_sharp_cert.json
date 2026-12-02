@@ -1,0 +1,40 @@
+{
+  "overall": "ALL PASS",
+  "results": {
+    "check_1_thm2_200x_tighter_m0_and_const": {
+      "Phi0_lo": "1.58337666",
+      "asymptotic_constant_certified": "e/(e-1) + 13999/10^7 (> e/(e-1) + 1/714.34)",
+      "certified_m0_for_1_715": 500000,
+      "error_constant_C_hi": "0.5845",
+      "error_constant_tightening_ge": "92.3",
+      "lin_error_constant": 54,
+      "m0_reduction_over_lin_1e8": 200,
+      "margin_above_1_715_lo": "0.000001355",
+      "status": "PASS"
+    },
+    "check_2_break_asymptotic_at_m_339": {
+      "C_600_hi": "0.7348",
+      "analytic_tail_certified_from": 600,
+      "certified_all_m_ge": 339,
+      "certified_even_m_ge": 300,
+      "exact_Q_verified_all_339_599": 261,
+      "exact_Q_verified_even_300_338": 20,
+      "reduction_over_lin_1e8": ">294,000x",
+      "status": "PASS"
+    },
+    "check_3_4_odd_m_and_small_m_bounds": {
+      "even_m_beats_sigma_all_4_to_300": true,
+      "lin_odd_still_fails_at_29": true,
+      "m4_exact_bound": "40/27",
+      "m4_gain_exact": "88/4725",
+      "m4_sigma_4": "256/175",
+      "m6_exact_bound": "243/160",
+      "odd_new_beats_sigma_from": 15,
+      "odd_new_strictly_dominates_lin_5_to_101": 49,
+      "status": "PASS",
+      "unified_beats_sigma_for_all_m_ge": 14
+    },
+    "paper": "arXiv:2611.38209 (Jianan Lin \u2014 An Improved Lower Bound for Randomized Online Scheduling)"
+  },
+  "sha256": "26ee2f21076cd60b8294ebd93626f176e968f37a5f76793ea84b34ba223007c5"
+}
