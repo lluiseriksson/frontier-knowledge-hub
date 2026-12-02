@@ -1,0 +1,7 @@
+# Radar Sweep #212: Universal Plancherel Hook-Length Resolvent, Exact Inverse-Square Bridge, Catalan-Free $R_n(1/4)$ & Order-3 Alternating Hook-Parity Oscillations (`arXiv:2611.40999`)
+
+- **Date:** 2026-12-02 (MSI `knowledge-scout`, Wave M)
+- **Target:** Guo-Niu Han & Huan Xiong, `arXiv:2611.40999v1`
+- **Contribution:** `contributions/2026-12-02_plancherel-hook-resolvent-inverse-square-alternating-parity-and-exact-recurrences/`
+- **Highlights:** Universal Plancherel hook-length resolvent `R_n(z)` and all negative even hook-power sums via complete homogeneous symmetric polynomials `h_r(1^-2,...,m^-2)`; exact finite-sum bridge `W_n = (1/2)(F_n + sum F_k/k)` with 5th-order recurrence (zero coeff sum forcing `-(1/4) log n`) and asymptotics `(16/pi^2) sqrt(n) - (1/4) log n + C_W` (oscillation half of `F_n`); Catalan-free half-integer resolvent `R_n(1/4) = sum (-1)^(m-1) C(n,m) 4*16^(m-1)/(m! m(4m^2-1))` with 4th-order recurrence and exact rational leading constant `2 sqrt(n) - (1/4) log n - gamma/2 - log 2`; alternating hook-parity `Delta_n = E[sum (-1)^(h-1)]` with single-Catalan formula, order-3 recurrence via 1-term monomial Zeilberger certificate `G_Delta = -(m^3/(n+3)) T_Delta(n+3,m)`, zero-log algebraic series (`-1/8` constant), and exact `+(e^8/(256*pi*n)) cos(8 sqrt(n))` oscillation; plus exact rational finite-`n` `beta`-Plancherel monotonicity certificates.
+- **Verification:** Pure-Q Python (`0.31s`, `AST 0/0/0`, `SHA256-16: 5e55c5e6d12c0467`) + 7/7 Lean 4.36.0 (`0 Classical.choice`, `2` axiom-free).

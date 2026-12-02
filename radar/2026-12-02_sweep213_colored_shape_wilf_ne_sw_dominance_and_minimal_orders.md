@@ -1,0 +1,7 @@
+# Radar Sweep #213: Colored Shape-Wilf Equivalence: Exact $\mathrm{NE} \ge_{\mathrm{st}} \mathrm{SW}$ Stochastic Dominance, Infinite Bipartite $|A|=|B|$ IFF & Sharp Minimal Separating Board Orders (`arXiv:2611.41438`)
+
+- **Date:** 2026-12-02 (MSI `knowledge-scout`, Wave M)
+- **Target:** Tigran Arsenyan & Vít Jelínek, `arXiv:2611.41438v1`
+- **Contribution:** `contributions/2026-12-02_colored-shape-wilf-ne-sw-stochastic-dominance-bipartite-iff-and-minimal-board-orders/`
+- **Highlights:** Complete inductive proof via column-1 telescoping that `Delta_F(x) = (P_NE(F;x) - P_SW(F;x))/(x-1) in Z>=0[x]` (full stochastic dominance `NE >=_st SW` and `Class I >= Class II` on EVERY Ferrers board) with exact equality iff `F` is a direct sum of square boards (exact count `2^(n-1)` among `C_n` boards); infinite bipartite color-separation equivalence `Q_{A,B} ~ P_{A,B} iff |A|=|B|` with exact product formula `m^n prod(a_j+1)` and exact `2x2` gap `alpha(beta-alpha)`; sharp minimal single-board separating order `6` proved for BOTH `Tables 2 & 3` (order-5 `IV!=V` symmetric boards `((5, 5, 5, 4, 3), (5, 5, 5, 5, 4))` disjoint from `XVII!=XVIII` asymmetric transpose pair `((5, 5, 5, 4, 4), (5, 5, 5, 5, 3))`, while 2 order-5 boards separate all `19/19` pairs); minimal `S_3` triple-symmetry obstruction on `(3,3,2)` and rook-equivalence non-invariance of `NE` and `(NW,SE)`.
+- **Verification:** Pure-Q Python (`3.35s`, `AST 0/0/0`, `SHA256-16: 80aecf538622dc71`) + 8/8 Lean 4.36.0 (`0 Classical.choice`, `2` axiom-free, `1.59s`).
