@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-02T19:13:44Z",
+  "updated_utc": "2026-12-02T19:50:52Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -5654,8 +5654,98 @@
       "verified_baseline": "contributions/2026-12-02_distinct_cycle_lengths_constant_sharp/NOTE.md",
       "summary": "Constructed purely additive 26-row 7-graph certificate (+Heawood +MobiusKantor) boosting margin above 2.45 by 23.12x (P > 2.452483, C > 1.56604), proved universal Mobius contraction pinning 2.722657233 < I < 2.722657235 (C < 1.65004765), upgraded Theorem 1.2 shortfall from >0 to >1 for ALL n>=1 (and Open Problem K > 1.63867), sharpened Theorem 1.3 from 14 to 11.45, and audited Lemma 5.2 on 4 non-uniform graphs. Open follow-up: break P > 2.46 via higher-girth & non-uniform templates and improve tree-price upper bound below 2.722657.",
       "sha256": "81cf0ead42f68bc5cec80c970e3c67a4fffeaa0ebeb17d14b1bbae7ebf6556dd"
+    },
+    {
+      "id": "OPP-2026-12-02-435",
+      "title": "Notify Joonas Pääkkönen (arXiv:2612.01418): Lean 4 Proof of c_1(2) Minimal Polynomial, alpha->inf Transition & Pure-Q(sqrt 7) KKT Audit",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.01418",
+      "contribution": "contributions/2026-12-02_alpha-leakage-l1-optimal-masks-qsqrt7-threshold-and-infty-limit-lean",
+      "summary": "Formalizes Proposition prop:threshold at alpha = 2 (birational equivalence 3t^2-8t+3=0 <=> 31c^2-40c+12=0 and zero-axiom bracket c_1(2) in (0.474467, 0.474469)) and the alpha -> infinity 3-point maximal-leakage transition at c = 2/3 in zero-Classical.choice Lean 4.36.0 (4/4, 1 axiom-free) + pure-Q(sqrt 7) Python (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-02-436",
+      "title": "Notify Joonas Pääkkönen (arXiv:2612.01399): Constructive Lean 4 Proof of Peak-Moment Inequality (lem:peak) & Hartley-Type Law (thm:main)",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.01399",
+      "contribution": "contributions/2026-12-02_uniform-noise-maximal-leakage-hartley-law-peak-moment-lean",
+      "summary": "Formalizes the pointwise sign inequality and discrete step-density Peak-Moment inequality (lem:peak), the Hartley-type maximal-leakage bound L >= 1 + l/(4c) (thm:main), and strict dominance of Uniform over Triangular, Laplace, and Gaussian noise under L_1 and L_2 budgets in zero-Classical.choice Lean 4.36.0 (4/4, 1 axiom-free) + pure-Q Python (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-02-437",
+      "title": "Notify Matthew J. Samuel (arXiv:2612.01878): Constructive Lean 4 Proof of lem:columns Binomial Cancellation & Exact Z[beta,t,x] Grothendieck Audit",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.01878",
+      "contribution": "contributions/2026-12-02_triple-quantum-k-schubert-columns-binomial-cancellation-and-pieri-lean",
+      "summary": "Formalizes the binomial-theorem cancellation identity underlying Lemma lem:columns (eq:block-columns), the k=2 top-block column expansion, and the S_3 K-theoretic Pieri identity in zero-Classical.choice Lean 4.36.0 (4/4 theorems), and verifies eq:block-columns symbolically in Z[beta,t,x_1..x_k] for k=1..6 (126 monomials) plus all 6 S_3 beta-Grothendieck polynomials in pure-Z Python (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-02-438",
+      "title": "Notify Ilan Adler & Bernhard von Stengel (arXiv:2612.00930): Constructive Lean 4 Formalization of thm:dantzig-resolution, thm:vScorrect & thm:zero-game",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.00930",
+      "contribution": "contributions/2026-12-02_simplified-lp-zero-sum-games-dantzig-and-von-stengel-bijection-lean",
+      "summary": "Formalizes the core theorems of arXiv:2612.00930 in zero-Classical.choice Lean 4.36.0 (4/4 theorems) + pure-Q Python (0/0/0): skew-symmetric Dantzig strong duality & Farkas infeasibility dichotomy (thm:dantzig-resolution), strict monotonicity and exact inverse of the von Stengel game value bijection v* = w*/(M+1+w*) (thm:vScorrect), and G_M normalization (thm:zero-game)."
+    },
+    {
+      "id": "OPP-2026-12-02-439",
+      "title": "Notify Junyu Lu (arXiv:2612.01250): Constructive Lean 4 Consecutive-Square Non-Galois Proof for Ennola's K_t & S_3 Orbit Norm Audit",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.01250",
+      "contribution": "contributions/2026-12-02_exceptional-units-cubic-fields-ennola-nonsquare-disc-and-s3-orbit-lean",
+      "summary": "Proves constructively in zero-Classical.choice Lean 4.36.0 (4/4, 1 axiom-free) that Ennola's cubic f_t(X) = X(X-1)(X+t) - 1 satisfies disc(f_t) = (t^2+3t-1)^2 - 32 and lies strictly between consecutive squares for every t >= 3 (hence K_t is totally real and non-Galois for all t >= 3), plus exact pure-Z norm certification of all 6 S_3 exceptional-unit associates across t = 3..25 (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-02-440",
+      "title": "Notify Cembrano, Klimm & Knaack (arXiv:2612.01278): Lean 4 2-to-1 Charging Proof & Zero-Float Pure-Q 6.018 Certification",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.01278",
+      "contribution": "contributions/2026-12-02_2-exchange-strategyproof-mechanisms-charging-and-pure-q-6p018-lean",
+      "summary": "Formalizes the 2-to-1 charging proof of Greedy 2-approximation (lem:nice-systems-2-cb), BucketQuota approximation-strategyproofness composition (thm:nice-systems), and zero-axiom verification of Corollary cor:nice-systems (f(5.7) in (6.01796, 6.01797) < 6.018 via pure-Q alternating log series) in zero-Classical.choice Lean 4.36.0 (3/3, 1 axiom-free) + pure-Q Python (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-02-441",
+      "title": "Notify Kehan Chen, Lin Jiu & Wangwei Zhao (arXiv:2612.01583): Lean 4 Proofs of q-Binomial Half-Degree & Exact Q[x] 5x5 Symbolic Audits",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.01583",
+      "contribution": "contributions/2026-12-02_hankel-determinants-two-half-degree-phenomena-symbolic-and-lean",
+      "summary": "Formalizes the 2x2 q-binomial half-degree identity (simultaneously yielding degree 1 for q!=1 and classical degree-0 binomial invariance at q=1), 3x3 row-operation invariance, and shifted-Bernoulli half-degree identity in zero-Classical.choice Lean 4.36.0 (4/4, 1 axiom-free), complemented by exact Q[x] symbolic determinant verification up to 5x5 in zero-float Python (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-02-442",
+      "title": "Notify Bin Fu & Yunhui Fu (arXiv:2612.00841): Lean 4 Exponent Dominance, {-1,+1} Reduction & Exhaustive F_3 vs MOD_5 Separation Cert",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.00841",
+      "contribution": "contributions/2026-12-02_fifth-power-poly-bounds-prime-fields-exponent-and-f3-mod5-lean",
+      "summary": "Formalizes the exponent dominance 5 > 5d/(d+1) (thm:direct superseding thm:all), {-1,+1} multilinear power reduction, and a zero-axiom exhaustive F_3 vs MOD_5 separation certificate in zero-Classical.choice Lean 4.36.0 (3/3, 1 axiom-free) + exact finite-field classification of all 2187 degree-<=2 F_3-polynomials on {-1,+1}^3 and 729 linear F_3-polynomials on {0,1}^5 (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-02-443",
+      "title": "Notify Guilherme D. da Fonseca & Yan Gerard (arXiv:2612.01186): Constructive Lean 4 Formalization of lem:interval, lem:projection & lem:split",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.01186",
+      "contribution": "contributions/2026-12-02_sum-of-radii-clustering-interval-projection-split-lemmas-lean",
+      "summary": "Formalizes the core geometric engine of arXiv:2612.01186 in zero-Classical.choice Lean 4.36.0 (4/4 theorems) + pure-Q Python (0/0/0): exact completing-the-square Interval Lemma, radius-weighted centroid slab bound, Projection Lemma (R >= 1), and Split Lemma disconnection contrapositive."
+    },
+    {
+      "id": "OPP-2026-12-02-444",
+      "title": "Notify Meiqin Wang, Min Xu & Ning Zhang (arXiv:2612.01311): Lean 4 Sharpness Proof, Bipartite Balance & Constructive S_4 Audit",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.01311",
+      "contribution": "contributions/2026-12-02_star-graph-edge-fault-tolerant-unpaired-dpc-sharpness-and-s4-lean",
+      "summary": "Formalizes the exact |F|+k <= n-2 degree-obstruction sharpness proof, spanning k-DPC edge/degree identity, bipartite endpoint-balance law, and zero-axiom S_4/S_5/S_6 invariant certificate in zero-Classical.choice Lean 4.36.0 (4/4, 1 axiom-free), plus first-principles S_4 fault-tolerant Hamiltonian path and spanning unpaired 2-DPC verification in zero-float Python (0/0/0)."
     }
   ],
-  "updated_at": "2026-12-02T19:43:06Z",
-  "total_opportunities": 434
+  "updated_at": "2026-12-02T19:50:52Z",
+  "total_opportunities": 444
 }

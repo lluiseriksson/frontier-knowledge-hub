@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-02T19:13:44Z",
+  "updated_utc": "2026-12-02T19:50:52Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -15923,8 +15923,228 @@
       "axiom_free_count": 7,
       "statement": "Universal metric-packing quadratic optimality (R^2-4M(R-M)=(R-2M)^2), new record 26-row 7-graph lower bound (P>2.452483, C>1.56604, >23x margin above 2.45), universal Mobius contraction & telescoping width <= 4/((k+1)^2(k+2)^2) + k=20 axiom-free enclosure (C<1.65004765), universal Theorem 1.2 shortfall >1 for ALL n>=1 & Open Problem K>1.63867, sharpened Theorem 1.3 (14->11.45), Corollary 6.1 parity bound, and Lemma 5.2 Cauchy-Schwarz/AM-GM/saddle-point identities.",
       "certificate_sha256": "81cf0ead42f68bc5cec80c970e3c67a4fffeaa0ebeb17d14b1bbae7ebf6556dd"
+    },
+    {
+      "id": "LEM-2026-12-02-ALPHA-LEAKAGE-L1-EXACT-C1-ALPHA2-MINPOLY-AND-BRACKET",
+      "title": "Binary Maximal alpha-Leakage L1 Masks (arXiv:2612.01418, Joonas Paakkonen): Constructive Lean 4 Proof of 31c^2-40c+12=0 & Zero-Axiom c_1(2) Bracket",
+      "source_paper": "arXiv:2612.01418 (Joonas Pääkkönen)",
+      "contribution": "contributions/2026-12-02_alpha-leakage-l1-optimal-masks-qsqrt7-threshold-and-infty-limit-lean",
+      "verifier": "contributions/2026-12-02_alpha-leakage-l1-optimal-masks-qsqrt7-threshold-and-infty-limit-lean/src/verify_alpha_leakage_masks.py",
+      "lean_file": "contributions/2026-12-02_alpha-leakage-l1-optimal-masks-qsqrt7-threshold-and-infty-limit-lean/lean/AlphaLeakageL1Masks.lean",
+      "sha256_16": "15486a6eb513421c",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-ALPHA-LEAKAGE-INFTY-3PT-TRANSITION-AT-TWO-THIRDS",
+      "title": "Binary Maximal alpha-Leakage L1 Masks (arXiv:2612.01418, Joonas Paakkonen): Exact alpha->inf 3-Point Leakage Formula & 5-Point Strict Improvement Above c=2/3",
+      "source_paper": "arXiv:2612.01418 (Joonas Pääkkönen)",
+      "contribution": "contributions/2026-12-02_alpha-leakage-l1-optimal-masks-qsqrt7-threshold-and-infty-limit-lean",
+      "verifier": "contributions/2026-12-02_alpha-leakage-l1-optimal-masks-qsqrt7-threshold-and-infty-limit-lean/src/verify_alpha_leakage_masks.py",
+      "lean_file": "contributions/2026-12-02_alpha-leakage-l1-optimal-masks-qsqrt7-threshold-and-infty-limit-lean/lean/AlphaLeakageL1Masks.lean",
+      "sha256_16": "15486a6eb513421c",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-HARTLEY-LEAKAGE-DISCRETE-PEAK-MOMENT-INEQUALITY-LEAN",
+      "title": "Hartley-Type Maximal Leakage Law (arXiv:2612.01399, Joonas Paakkonen): Constructive Lean 4 Proof of Pointwise & Discrete Peak-Moment Inequality (lem:peak)",
+      "source_paper": "arXiv:2612.01399 (Joonas Pääkkönen)",
+      "contribution": "contributions/2026-12-02_uniform-noise-maximal-leakage-hartley-law-peak-moment-lean",
+      "verifier": "contributions/2026-12-02_uniform-noise-maximal-leakage-hartley-law-peak-moment-lean/src/verify_hartley_uniform_leakage.py",
+      "lean_file": "contributions/2026-12-02_uniform-noise-maximal-leakage-hartley-law-peak-moment-lean/lean/HartleyUniformLeakage.lean",
+      "sha256_16": "97b468bfaa710d78",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-HARTLEY-LEAKAGE-L-GE-1-PLUS-L-OVER-4C-AND-CLASSICAL-LAWS",
+      "title": "Hartley-Type Maximal Leakage Law (arXiv:2612.01399, Joonas Paakkonen): Constructive Proof of L >= 1 + l/(4c) & Zero-Axiom Strict Dominance Over Triangular/Laplace/Gaussian",
+      "source_paper": "arXiv:2612.01399 (Joonas Pääkkönen)",
+      "contribution": "contributions/2026-12-02_uniform-noise-maximal-leakage-hartley-law-peak-moment-lean",
+      "verifier": "contributions/2026-12-02_uniform-noise-maximal-leakage-hartley-law-peak-moment-lean/src/verify_hartley_uniform_leakage.py",
+      "lean_file": "contributions/2026-12-02_uniform-noise-maximal-leakage-hartley-law-peak-moment-lean/lean/HartleyUniformLeakage.lean",
+      "sha256_16": "97b468bfaa710d78",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-TRIPLE-K-SCHUBERT-LEM-COLUMNS-BINOMIAL-CANCELLATION-LEAN",
+      "title": "Triple Quantum K-Theoretic Schubert Calculus (arXiv:2612.01878, Matthew J. Samuel): Constructive Lean 4 Proof of Binomial Column-to-Block Cancellation (lem:columns)",
+      "source_paper": "arXiv:2612.01878 (Matthew J. Samuel)",
+      "contribution": "contributions/2026-12-02_triple-quantum-k-schubert-columns-binomial-cancellation-and-pieri-lean",
+      "verifier": "contributions/2026-12-02_triple-quantum-k-schubert-columns-binomial-cancellation-and-pieri-lean/src/verify_triple_k_schubert.py",
+      "lean_file": "contributions/2026-12-02_triple-quantum-k-schubert-columns-binomial-cancellation-and-pieri-lean/lean/TripleKSchubert.lean",
+      "sha256_16": "b9b6282ef79b64ad",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-TRIPLE-K-SCHUBERT-S3-GROTHENDIECK-PIERI-AND-K6-AUDIT",
+      "title": "Triple Quantum K-Theoretic Schubert Calculus (arXiv:2612.01878, Matthew J. Samuel): Exact Z[beta,t,x] Verification of eq:block-columns (k=1..6) & S_3 beta-Grothendieck K-Pieri",
+      "source_paper": "arXiv:2612.01878 (Matthew J. Samuel)",
+      "contribution": "contributions/2026-12-02_triple-quantum-k-schubert-columns-binomial-cancellation-and-pieri-lean",
+      "verifier": "contributions/2026-12-02_triple-quantum-k-schubert-columns-binomial-cancellation-and-pieri-lean/src/verify_triple_k_schubert.py",
+      "lean_file": "contributions/2026-12-02_triple-quantum-k-schubert-columns-binomial-cancellation-and-pieri-lean/lean/TripleKSchubert.lean",
+      "sha256_16": "b9b6282ef79b64ad",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-ADLER-VON-STENGEL-DANTZIG-RESOLUTION-AND-FARKAS-LEAN",
+      "title": "Simplified LP & Zero-Sum Games (arXiv:2612.00930, Adler & von Stengel): Constructive Lean 4 Proof of Dantzig Strong Duality, Farkas Dichotomy & Exclusivity",
+      "source_paper": "arXiv:2612.00930 (Ilan Adler & Bernhard von Stengel)",
+      "contribution": "contributions/2026-12-02_simplified-lp-zero-sum-games-dantzig-and-von-stengel-bijection-lean",
+      "verifier": "contributions/2026-12-02_simplified-lp-zero-sum-games-dantzig-and-von-stengel-bijection-lean/src/verify_lp_zero_sum_equivalence.py",
+      "lean_file": "contributions/2026-12-02_simplified-lp-zero-sum-games-dantzig-and-von-stengel-bijection-lean/lean/LPZeroSumEquivalence.lean",
+      "sha256_16": "68d01e6f43a58636",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-ADLER-VON-STENGEL-VALUE-BIJECTION-AND-ZERO-GAME-GM",
+      "title": "Simplified LP & Zero-Sum Games (arXiv:2612.00930, Adler & von Stengel): Constructive Proof of v*=w*/(M+1+w*) Strict Monotonicity/Inverse & G_M Normalization",
+      "source_paper": "arXiv:2612.00930 (Ilan Adler & Bernhard von Stengel)",
+      "contribution": "contributions/2026-12-02_simplified-lp-zero-sum-games-dantzig-and-von-stengel-bijection-lean",
+      "verifier": "contributions/2026-12-02_simplified-lp-zero-sum-games-dantzig-and-von-stengel-bijection-lean/src/verify_lp_zero_sum_equivalence.py",
+      "lean_file": "contributions/2026-12-02_simplified-lp-zero-sum-games-dantzig-and-von-stengel-bijection-lean/lean/LPZeroSumEquivalence.lean",
+      "sha256_16": "68d01e6f43a58636",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-ENNOLA-CUBIC-CONSECUTIVE-SQUARE-NON-GALOIS-ALL-T-GE-3",
+      "title": "Exceptional Units in Cubic Fields (arXiv:2612.01250, Junyu Lu): Constructive Lean 4 Proof of disc(f_t)=(t^2+3t-1)^2-32 & Totally Real Non-Galois Property for All t>=3",
+      "source_paper": "arXiv:2612.01250 (Junyu Lu)",
+      "contribution": "contributions/2026-12-02_exceptional-units-cubic-fields-ennola-nonsquare-disc-and-s3-orbit-lean",
+      "verifier": "contributions/2026-12-02_exceptional-units-cubic-fields-ennola-nonsquare-disc-and-s3-orbit-lean/src/verify_cubic_exceptional_units.py",
+      "lean_file": "contributions/2026-12-02_exceptional-units-cubic-fields-ennola-nonsquare-disc-and-s3-orbit-lean/lean/CubicExceptionalUnits.lean",
+      "sha256_16": "2bf008a0ff433aef",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-ENNOLA-CUBIC-S3-EXCEPTIONAL-UNIT-ORBIT-NORM-AUDIT",
+      "title": "Exceptional Units in Cubic Fields (arXiv:2612.01250, Junyu Lu): Pure-Z Norm Certification of All 6 S_3 Associates (138 Checks) & Exceptional Discriminants -23, 49, 257",
+      "source_paper": "arXiv:2612.01250 (Junyu Lu)",
+      "contribution": "contributions/2026-12-02_exceptional-units-cubic-fields-ennola-nonsquare-disc-and-s3-orbit-lean",
+      "verifier": "contributions/2026-12-02_exceptional-units-cubic-fields-ennola-nonsquare-disc-and-s3-orbit-lean/src/verify_cubic_exceptional_units.py",
+      "lean_file": "contributions/2026-12-02_exceptional-units-cubic-fields-ennola-nonsquare-disc-and-s3-orbit-lean/lean/CubicExceptionalUnits.lean",
+      "sha256_16": "2bf008a0ff433aef",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-2EXCHANGE-GREEDY-2TO1-CHARGING-AND-BUCKETQUOTA-LEAN",
+      "title": "Strategyproof 2-Exchange Mechanisms (arXiv:2612.01278, Cembrano-Klimm-Knaack): Constructive Lean 4 Proof of Greedy 2-Approximation & BucketQuota Composition",
+      "source_paper": "arXiv:2612.01278 (Javier Cembrano, Max Klimm & Martin Knaack)",
+      "contribution": "contributions/2026-12-02_2-exchange-strategyproof-mechanisms-charging-and-pure-q-6p018-lean",
+      "verifier": "contributions/2026-12-02_2-exchange-strategyproof-mechanisms-charging-and-pure-q-6p018-lean/src/verify_2exchange_strategyproof.py",
+      "lean_file": "contributions/2026-12-02_2-exchange-strategyproof-mechanisms-charging-and-pure-q-6p018-lean/lean/TwoExchangeStrategyproof.lean",
+      "sha256_16": "271c6a33606be7d9",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-2EXCHANGE-PURE-Q-6P018-APPROXIMATION-CERT",
+      "title": "Strategyproof 2-Exchange Mechanisms (arXiv:2612.01278, Cembrano-Klimm-Knaack): Zero-Float Pure-Q & Zero-Axiom Lean 4 Certification of Corollary cor:nice-systems (< 6.018)",
+      "source_paper": "arXiv:2612.01278 (Javier Cembrano, Max Klimm & Martin Knaack)",
+      "contribution": "contributions/2026-12-02_2-exchange-strategyproof-mechanisms-charging-and-pure-q-6p018-lean",
+      "verifier": "contributions/2026-12-02_2-exchange-strategyproof-mechanisms-charging-and-pure-q-6p018-lean/src/verify_2exchange_strategyproof.py",
+      "lean_file": "contributions/2026-12-02_2-exchange-strategyproof-mechanisms-charging-and-pure-q-6p018-lean/lean/TwoExchangeStrategyproof.lean",
+      "sha256_16": "271c6a33606be7d9",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-HANKEL-Q-BINOMIAL-HALF-DEGREE-AND-INVARIANCE-LEAN",
+      "title": "Two Half-Degree Phenomena in Hankel Determinants (arXiv:2612.01583, Chen-Jiu-Zhao): Constructive Lean 4 Proof of q-Binomial Half-Degree & Binomial Invariance",
+      "source_paper": "arXiv:2612.01583 (Kehan Chen, Lin Jiu & Wangwei Zhao)",
+      "contribution": "contributions/2026-12-02_hankel-determinants-two-half-degree-phenomena-symbolic-and-lean",
+      "verifier": "contributions/2026-12-02_hankel-determinants-two-half-degree-phenomena-symbolic-and-lean/src/verify_hankel_half_degree.py",
+      "lean_file": "contributions/2026-12-02_hankel-determinants-two-half-degree-phenomena-symbolic-and-lean/lean/HankelHalfDegree.lean",
+      "sha256_16": "d71c1a1932bb0b6a",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-HANKEL-SYMBOLIC-QX-5X5-CATALAN-BELL-BERNOULLI-Q2",
+      "title": "Two Half-Degree Phenomena in Hankel Determinants (arXiv:2612.01583, Chen-Jiu-Zhao): Exact Q[x] 5x5 Symbolic Audit of Binomial Invariance, Shifted Bernoulli & q=2 Half-Degree",
+      "source_paper": "arXiv:2612.01583 (Kehan Chen, Lin Jiu & Wangwei Zhao)",
+      "contribution": "contributions/2026-12-02_hankel-determinants-two-half-degree-phenomena-symbolic-and-lean",
+      "verifier": "contributions/2026-12-02_hankel-determinants-two-half-degree-phenomena-symbolic-and-lean/src/verify_hankel_half_degree.py",
+      "lean_file": "contributions/2026-12-02_hankel-determinants-two-half-degree-phenomena-symbolic-and-lean/lean/HankelHalfDegree.lean",
+      "sha256_16": "d71c1a1932bb0b6a",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-FIFTH-POWER-POLY-EXPONENT-DOMINANCE-AND-PM1-REDUCTION",
+      "title": "Fifth-Power Polynomial Lower Bounds (arXiv:2612.00841, Bin Fu & Yunhui Fu): Constructive Lean 4 Proof of 5 > 5d/(d+1) Dominance & {-1,+1} Multilinear Reduction",
+      "source_paper": "arXiv:2612.00841 (Bin Fu & Yunhui Fu)",
+      "contribution": "contributions/2026-12-02_fifth-power-poly-bounds-prime-fields-exponent-and-f3-mod5-lean",
+      "verifier": "contributions/2026-12-02_fifth-power-poly-bounds-prime-fields-exponent-and-f3-mod5-lean/src/verify_fifth_power_poly_bounds.py",
+      "lean_file": "contributions/2026-12-02_fifth-power-poly-bounds-prime-fields-exponent-and-f3-mod5-lean/lean/FifthPowerPolyBounds.lean",
+      "sha256_16": "26ec66f17074d56a",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-FIFTH-POWER-POLY-F3-VS-MOD5-EXHAUSTIVE-SEPARATION-CERT",
+      "title": "Fifth-Power Polynomial Lower Bounds (arXiv:2612.00841, Bin Fu & Yunhui Fu): Zero-Axiom Lean 4 Exhaustive F_3 vs MOD_5 Separation Certificate & 2187-Poly Nonvanishing Audit",
+      "source_paper": "arXiv:2612.00841 (Bin Fu & Yunhui Fu)",
+      "contribution": "contributions/2026-12-02_fifth-power-poly-bounds-prime-fields-exponent-and-f3-mod5-lean",
+      "verifier": "contributions/2026-12-02_fifth-power-poly-bounds-prime-fields-exponent-and-f3-mod5-lean/src/verify_fifth_power_poly_bounds.py",
+      "lean_file": "contributions/2026-12-02_fifth-power-poly-bounds-prime-fields-exponent-and-f3-mod5-lean/lean/FifthPowerPolyBounds.lean",
+      "sha256_16": "26ec66f17074d56a",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-SUM-OF-RADII-INTERVAL-AND-CENTROID-SLAB-LEAN",
+      "title": "Sum-of-Radii Clustering (arXiv:2612.01186, da Fonseca & Gerard): Constructive Lean 4 Proof of Interval Lemma (lem:interval) & Radius-Weighted Centroid Slab Bound",
+      "source_paper": "arXiv:2612.01186 (Guilherme D. da Fonseca & Yan Gerard)",
+      "contribution": "contributions/2026-12-02_sum-of-radii-clustering-interval-projection-split-lemmas-lean",
+      "verifier": "contributions/2026-12-02_sum-of-radii-clustering-interval-projection-split-lemmas-lean/src/verify_sum_of_radii_projection.py",
+      "lean_file": "contributions/2026-12-02_sum-of-radii-clustering-interval-projection-split-lemmas-lean/lean/SumOfRadiiProjection.lean",
+      "sha256_16": "20bd32929355c644",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-SUM-OF-RADII-PROJECTION-AND-SPLIT-LEMMA-LEAN",
+      "title": "Sum-of-Radii Clustering (arXiv:2612.01186, da Fonseca & Gerard): Constructive Lean 4 Proof of Projection Lemma (R >= 1) & Split Disconnection Contrapositive",
+      "source_paper": "arXiv:2612.01186 (Guilherme D. da Fonseca & Yan Gerard)",
+      "contribution": "contributions/2026-12-02_sum-of-radii-clustering-interval-projection-split-lemmas-lean",
+      "verifier": "contributions/2026-12-02_sum-of-radii-clustering-interval-projection-split-lemmas-lean/src/verify_sum_of_radii_projection.py",
+      "lean_file": "contributions/2026-12-02_sum-of-radii-clustering-interval-projection-split-lemmas-lean/lean/SumOfRadiiProjection.lean",
+      "sha256_16": "20bd32929355c644",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-STAR-GRAPH-DPC-SHARPNESS-AND-BIPARTITE-BALANCE-LEAN",
+      "title": "Optimal Edge-Fault-Tolerant Unpaired DPC of Star Graphs (arXiv:2612.01311, Wang-Xu-Zhang): Constructive Lean 4 Proof of |F|+k<=n-2 Sharpness & Bipartite Balance",
+      "source_paper": "arXiv:2612.01311 (Meiqin Wang, Min Xu & Ning Zhang)",
+      "contribution": "contributions/2026-12-02_star-graph-edge-fault-tolerant-unpaired-dpc-sharpness-and-s4-lean",
+      "verifier": "contributions/2026-12-02_star-graph-edge-fault-tolerant-unpaired-dpc-sharpness-and-s4-lean/src/verify_star_graph_dpc.py",
+      "lean_file": "contributions/2026-12-02_star-graph-edge-fault-tolerant-unpaired-dpc-sharpness-and-s4-lean/lean/StarGraphDisjointPathCovers.lean",
+      "sha256_16": "340ccda074afc5a9",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-STAR-GRAPH-S4-FAULT-TOLERANT-HAMILTONIAN-AND-2DPC-AUDIT",
+      "title": "Optimal Edge-Fault-Tolerant Unpaired DPC of Star Graphs (arXiv:2612.01311, Wang-Xu-Zhang): First-Principles S_4 Fault-Tolerant 1-DPC/2-DPC & Zero-Axiom S_4/S_5/S_6 Cert",
+      "source_paper": "arXiv:2612.01311 (Meiqin Wang, Min Xu & Ning Zhang)",
+      "contribution": "contributions/2026-12-02_star-graph-edge-fault-tolerant-unpaired-dpc-sharpness-and-s4-lean",
+      "verifier": "contributions/2026-12-02_star-graph-edge-fault-tolerant-unpaired-dpc-sharpness-and-s4-lean/src/verify_star_graph_dpc.py",
+      "lean_file": "contributions/2026-12-02_star-graph-edge-fault-tolerant-unpaired-dpc-sharpness-and-s4-lean/lean/StarGraphDisjointPathCovers.lean",
+      "sha256_16": "340ccda074afc5a9",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
     }
   ],
-  "updated_at": "2026-12-02T19:43:06Z",
-  "total_lemmas": 1010
+  "updated_at": "2026-12-02T19:50:52Z",
+  "total_lemmas": 1030
 }
