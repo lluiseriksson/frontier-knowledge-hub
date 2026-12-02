@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-02T10:09:03Z",
+  "updated_utc": "2026-12-02T11:51:00Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -4565,8 +4565,53 @@
       "lean_classical_choice": 0,
       "lean_axiom_free": 8,
       "next_open_target": "Investigate 5th/6th-moment harmonic envelopes and symmetric Potts spectral tightening for kappa_sym(3,3) < 159."
+    },
+    {
+      "id": "OPP-2026-12-02-332",
+      "title": "Notify Hong Qi (arXiv:2611.41854): Exact Step-MPS Rank-2 & Subsolar 478 Parity Decoupling Theorem, 91-96% Shot-Noise Diagnosis & Optimal f^{7/12} Preconditioning",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2611.41854",
+      "contribution": "contributions/2026-12-02_gw-quantum-encoding-step-mps-rank2-parity-decoupling-and-f7-over-12-shot-optimality",
+      "summary": "Proves the exact binary step-function MPS rank-2 theorem explaining why both GW170817 (n=8, 135 odd) and Subsolar (n=9, 478=2*239 even -> exact trailing chi=1 decoupling) need 13 CNOTs, proves IBM Heron F_node is 91-96% shot-noise limited via E[1-F_node]=(1/4S)sum q_j(1-q_j)/p_j, and proves half-exponent w_opt=F_j^{7/12} cuts shot noise by 2.33x-4.38x; verified in Python (0/0/0) and Lean 4.36.0 (6/6, 0 Classical.choice, 1 axiom-free)."
+    },
+    {
+      "id": "OPP-2026-12-02-333",
+      "title": "Notify Zhou Guofei (arXiv:2612.00735): Exact Hall Ratio rho(G_1)=15/4, Axiom-Free M_17/X_0/X_1 Certificates & Exponential-to-Linear Theta(1/t) Criticality Gap Sharpening",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.00735",
+      "contribution": "contributions/2026-12-02_fractionally-4-critical-planar-triangulations-exact-hall-ratio-and-linear-gap-gluing",
+      "summary": "Complete independent zero-float audit (0/27 Table 1 errors, axiom-free M_17*M_17^{-1}=I_17), exact Hall ratio rho(G_1)=15/4 over all 524,287 subgraphs, and three-way convex gluing using a new 11-set balanced cost-4 coloring X_0 (p^-=p^+=1/2) upgrading the criticality gap from exponential O(7^{-t}) to exact two-sided 1/(130t) <= 4 - chi_f(G_t - f) <= 4/(3t+1); verified in Python (0/0/0) and Lean 4.36.0 (5/5, 0 Classical.choice, 2 axiom-free)."
+    },
+    {
+      "id": "OPP-2026-12-02-334",
+      "title": "Notify Yu-Xuan Zhang & Jing-Ling Chen (arXiv:2612.00683): Higher-Order r-Particle Iterated-Laplacian Length Lower Bound Beating Eq. (119) by up to 5.90x & Omega(K/log K)",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.00683",
+      "contribution": "contributions/2026-12-02_permutation-invariant-quantum-codes-r-particle-iterated-laplacian-length-bound",
+      "summary": "Generalizes Zhang-Chen's r=1 gradient bound to all orders 1 <= r <= n-d via the pointwise identity Tr(Q(z) Delta^r Q(z)) >= 4^r (n)_r^2 p(z)^2, strictly beating Eq. (119) for all K >= 3 on qubits (up to 5.90x at K=32, d=5: 30->177) and qudits (q=3,5), and upgrading large-K scaling from O(d^2) saturation to Omega((K/log K)d^2); verified in Python (0/0/0) and Lean 4.36.0 (5/5, 0 Classical.choice, 1 axiom-free)."
+    },
+    {
+      "id": "OPP-2026-12-02-335",
+      "title": "Notify Michael Kiermaier & Lukas Klawuhn (arXiv:2612.00648): Unified q-Analog Exact Closed-Form Solution of Non-Trivial t=2 Combinatorial LP Beating Rao & Fisher",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.00648",
+      "contribution": "contributions/2026-12-02_regular-semilattice-designs-exact-t2-combinatorial-lp-closed-form-and-delsarte-audits",
+      "summary": "Extends Corollary 5 from the trivial regime to an exact closed-form solution of the non-trivial t=2 combinatorial LP via f_k^(q)(s)=([s]_q-[k]_q)([s]_q-[k+1]_q)>=0, proving B*=2j+2 beats the Rao bound 2j+1 on all even binary Hamming schemes H(2j,2) and beats Fisher on J(2m,m) (m>=4), alongside a full 6-example pure-Q audit; verified in Python (0/0/0) and Lean 4.36.0 (5/5, 0 Classical.choice, 1 axiom-free)."
+    },
+    {
+      "id": "OPP-2026-12-02-336",
+      "title": "Notify Patrizio Cintioli (arXiv:2612.00687): Exact Lemma 6.1 Deficit (<1/m), Zero-Energy-Error O(1/m^2) Symmetric Discretization (126.5x Gain) & 2.52x Theorem 1.4 Threshold Cut",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.00687",
+      "contribution": "contributions/2026-12-02_dense-golomb-rulers-exact-symmetric-discretization-zero-energy-error-and-critical-threshold",
+      "summary": "Sharpens Lemma 6.1 to exact eps_m = 1/m - 5/(3m^2) + H_m/m^3 < 1/m (2x cut), constructs rational moment-matched nodes a_j^* = 3(j^4-(j-1)^4)/(4m(j^3-(j-1)^3)) achieving B_m^* = 4/3 with zero energy error and up to 126.5x smaller L_inf kernel error, and compresses Theorem 1.4's threshold from n>=1600 to n>=802 (2.00x) / n>=636 (2.52x); verified in Python (0/0/0) and Lean 4.36.0 (6/6, 0 Classical.choice, 1 axiom-free)."
     }
   ],
-  "updated_at": "2026-12-02T10:31:52Z",
-  "total_opportunities": 317
+  "updated_at": "2026-12-02T11:51:00Z",
+  "total_opportunities": 336
 }

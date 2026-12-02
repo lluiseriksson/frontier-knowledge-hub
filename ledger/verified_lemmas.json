@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-02T10:09:03Z",
+  "updated_utc": "2026-12-02T11:51:00Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -13461,8 +13461,118 @@
       "file": "contributions/2026-12-02_hales_jewett_fourth_moment_harmonic_and_doubly_exp_sharpening/lean/HalesJewettSharp.lean",
       "axioms": "none",
       "description": "Zero-axiom audit of Table 2 HJ(3,2..4) and squared-integer doubly-exponential excess beats 1/r^2"
+    },
+    {
+      "id": "LEM-2026-12-02-GW-ENCODING-STEP-MPS-RANK2-AND-SUBSOLAR-PARITY",
+      "title": "GW Quantum Encoding (arXiv:2611.41854): Exact Binary Step-MPS Cut-Rank Theorem, Subsolar 478=2*239 Parity Decoupling (13 CNOTs) & Kantorovich Fidelity Bound",
+      "source_paper": "arXiv:2611.41854 (Hong Qi)",
+      "contribution": "contributions/2026-12-02_gw-quantum-encoding-step-mps-rank2-parity-decoupling-and-f7-over-12-shot-optimality",
+      "verifier": "contributions/2026-12-02_gw-quantum-encoding-step-mps-rank2-parity-decoupling-and-f7-over-12-shot-optimality/src/verify_gw_quantum_encoding_mps_sharp.py",
+      "lean_file": "contributions/2026-12-02_gw-quantum-encoding-step-mps-rank2-parity-decoupling-and-f7-over-12-shot-optimality/lean/GWQuantumEncodingMPSSharp.lean",
+      "sha256_16": "a783855733d4117e",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-GW-ENCODING-SHOT-NOISE-LAW-AND-F712-OPTIMALITY",
+      "title": "GW Quantum Encoding (arXiv:2611.41854): Exact Multinomial Shot-Noise Law (91-96% Heron Limit), Cauchy-Schwarz Optimal f^{7/12} Preconditioning & Depolarizing Echo Bias",
+      "source_paper": "arXiv:2611.41854 (Hong Qi)",
+      "contribution": "contributions/2026-12-02_gw-quantum-encoding-step-mps-rank2-parity-decoupling-and-f7-over-12-shot-optimality",
+      "verifier": "contributions/2026-12-02_gw-quantum-encoding-step-mps-rank2-parity-decoupling-and-f7-over-12-shot-optimality/src/verify_gw_quantum_encoding_mps_sharp.py",
+      "lean_file": "contributions/2026-12-02_gw-quantum-encoding-step-mps-rank2-parity-decoupling-and-f7-over-12-shot-optimality/lean/GWQuantumEncodingMPSSharp.lean",
+      "sha256_16": "a783855733d4117e",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-FRAC4CRIT-EXACT-HALL-RATIO-15-4-AND-UNIMODULAR-M17",
+      "title": "Fractionally 4-Critical Planar Triangulations (arXiv:2612.00735): Complete 27-Orbit Audit, Axiom-Free Unimodular M_17^{-1}, Exact Hall Ratio rho(G_1)=15/4 & Dual Bound 4-4/(3t+1)",
+      "source_paper": "arXiv:2612.00735 (Zhou Guofei)",
+      "contribution": "contributions/2026-12-02_fractionally-4-critical-planar-triangulations-exact-hall-ratio-and-linear-gap-gluing",
+      "verifier": "contributions/2026-12-02_fractionally-4-critical-planar-triangulations-exact-hall-ratio-and-linear-gap-gluing/src/verify_fractionally_4_critical_planar_triangulations.py",
+      "lean_file": "contributions/2026-12-02_fractionally-4-critical-planar-triangulations-exact-hall-ratio-and-linear-gap-gluing/lean/Fractionally4CriticalPlanarTriangulationsSharp.lean",
+      "sha256_16": "deab07507f368175",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-FRAC4CRIT-PAIR-MASS-CONSERVATION-AND-LINEAR-GAP-GLUING",
+      "title": "Fractionally 4-Critical Planar Triangulations (arXiv:2612.00735): Exact Conservation Law p^--p^+>=6(4-c), Balanced Cost-4 Witness X_0 & Exact Theta(1/t) Criticality Gap Law 1/(130t)<=4-chi_f(G_t-f)<=4/(3t+1)",
+      "source_paper": "arXiv:2612.00735 (Zhou Guofei)",
+      "contribution": "contributions/2026-12-02_fractionally-4-critical-planar-triangulations-exact-hall-ratio-and-linear-gap-gluing",
+      "verifier": "contributions/2026-12-02_fractionally-4-critical-planar-triangulations-exact-hall-ratio-and-linear-gap-gluing/src/verify_fractionally_4_critical_planar_triangulations.py",
+      "lean_file": "contributions/2026-12-02_fractionally-4-critical-planar-triangulations-exact-hall-ratio-and-linear-gap-gluing/lean/Fractionally4CriticalPlanarTriangulationsSharp.lean",
+      "sha256_16": "deab07507f368175",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-PI-CODES-R-PARTICLE-LAPLACIAN-BOUND-AND-TELESCOPING",
+      "title": "Permutation-Invariant Quantum Codes (arXiv:2612.00683): Pointwise r-Particle Coherent-State Bound, Exact r=1 Equivalence, Eigenvalue Monotonicity & q=2 Telescoping Identity",
+      "source_paper": "arXiv:2612.00683 (Yu-Xuan Zhang & Jing-Ling Chen)",
+      "contribution": "contributions/2026-12-02_permutation-invariant-quantum-codes-r-particle-iterated-laplacian-length-bound",
+      "verifier": "contributions/2026-12-02_permutation-invariant-quantum-codes-r-particle-iterated-laplacian-length-bound/src/verify_permutation_invariant_codes_r_particle_bound.py",
+      "lean_file": "contributions/2026-12-02_permutation-invariant-quantum-codes-r-particle-iterated-laplacian-length-bound/lean/PermutationInvariantCodesRParticleBound.lean",
+      "sha256_16": "ded89cfbd914db99",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-PI-CODES-UNBOUNDED-K-OVER-LOGK-QUBIT-QUDIT-SEPARATION",
+      "title": "Permutation-Invariant Quantum Codes (arXiv:2612.00683): Certified Qubit & Qudit Separations Reaching 5.90x (K=32,d=5: 30->177) & Omega((K/log K)d^2) Asymptotic Scaling",
+      "source_paper": "arXiv:2612.00683 (Yu-Xuan Zhang & Jing-Ling Chen)",
+      "contribution": "contributions/2026-12-02_permutation-invariant-quantum-codes-r-particle-iterated-laplacian-length-bound",
+      "verifier": "contributions/2026-12-02_permutation-invariant-quantum-codes-r-particle-iterated-laplacian-length-bound/src/verify_permutation_invariant_codes_r_particle_bound.py",
+      "lean_file": "contributions/2026-12-02_permutation-invariant-quantum-codes-r-particle-iterated-laplacian-length-bound/lean/PermutationInvariantCodesRParticleBound.lean",
+      "sha256_16": "ded89cfbd914db99",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-REGULAR-SEMILATTICE-T2-Q-ADJACENT-PAIR-CLOSED-FORM",
+      "title": "Regular Semilattice Designs (arXiv:2612.00648): Unified q-Analog Adjacent-Pair Closed-Form Solution of Non-Trivial t=2 Combinatorial LP & Complete 6-Example Audit",
+      "source_paper": "arXiv:2612.00648 (Michael Kiermaier & Lukas Klawuhn)",
+      "contribution": "contributions/2026-12-02_regular-semilattice-designs-exact-t2-combinatorial-lp-closed-form-and-delsarte-audits",
+      "verifier": "contributions/2026-12-02_regular-semilattice-designs-exact-t2-combinatorial-lp-closed-form-and-delsarte-audits/src/verify_regular_semilattice_designs_t2_lp.py",
+      "lean_file": "contributions/2026-12-02_regular-semilattice-designs-exact-t2-combinatorial-lp-closed-form-and-delsarte-audits/lean/RegularSemilatticeDesignsT2LPSharp.lean",
+      "sha256_16": "5820b5a21234b60f",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-REGULAR-SEMILATTICE-EVEN-HAMMING-BEATS-RAO-AND-FISHER",
+      "title": "Regular Semilattice Designs (arXiv:2612.00648): All-j Binary Hamming H(2j,2) Exact Optimum 2j+2 Beating Rao Bound & Balanced Johnson J(2m,m) Beating Fisher",
+      "source_paper": "arXiv:2612.00648 (Michael Kiermaier & Lukas Klawuhn)",
+      "contribution": "contributions/2026-12-02_regular-semilattice-designs-exact-t2-combinatorial-lp-closed-form-and-delsarte-audits",
+      "verifier": "contributions/2026-12-02_regular-semilattice-designs-exact-t2-combinatorial-lp-closed-form-and-delsarte-audits/src/verify_regular_semilattice_designs_t2_lp.py",
+      "lean_file": "contributions/2026-12-02_regular-semilattice-designs-exact-t2-combinatorial-lp-closed-form-and-delsarte-audits/lean/RegularSemilatticeDesignsT2LPSharp.lean",
+      "sha256_16": "5820b5a21234b60f",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-GOLOMB-LEMMA61-EXACT-AND-ZERO-ENERGY-DISCRETIZATION",
+      "title": "Dense Golomb Rulers (arXiv:2612.00687): Exact Lemma 6.1 Deficit eps_m<1/m (2x Cut) & Zero-Energy-Error Moment-Matched Symmetric Discretization (B_m^*=4/3, 126.5x L_inf Gain)",
+      "source_paper": "arXiv:2612.00687 (Patrizio Cintioli)",
+      "contribution": "contributions/2026-12-02_dense-golomb-rulers-exact-symmetric-discretization-zero-energy-error-and-critical-threshold",
+      "verifier": "contributions/2026-12-02_dense-golomb-rulers-exact-symmetric-discretization-zero-energy-error-and-critical-threshold/src/verify_dense_golomb_rulers_sharp.py",
+      "lean_file": "contributions/2026-12-02_dense-golomb-rulers-exact-symmetric-discretization-zero-energy-error-and-critical-threshold/lean/DenseGolombRulersSharp.lean",
+      "sha256_16": "7efd928896cce9f5",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-GOLOMB-WT-AMGM-AND-THM14-THRESHOLD-802-636",
+      "title": "Dense Golomb Rulers (arXiv:2612.00687): Constructive AM-GM Proof of 9*alpha*beta>=8 & Axiom-Free 2.00x-2.52x Compression of Theorem 1.4 Critical Threshold (1600->802/636)",
+      "source_paper": "arXiv:2612.00687 (Patrizio Cintioli)",
+      "contribution": "contributions/2026-12-02_dense-golomb-rulers-exact-symmetric-discretization-zero-energy-error-and-critical-threshold",
+      "verifier": "contributions/2026-12-02_dense-golomb-rulers-exact-symmetric-discretization-zero-energy-error-and-critical-threshold/src/verify_dense_golomb_rulers_sharp.py",
+      "lean_file": "contributions/2026-12-02_dense-golomb-rulers-exact-symmetric-discretization-zero-energy-error-and-critical-threshold/lean/DenseGolombRulersSharp.lean",
+      "sha256_16": "7efd928896cce9f5",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
     }
   ],
-  "updated_at": "2026-12-02T10:31:52Z",
-  "total_lemmas": 737
+  "updated_at": "2026-12-02T11:51:00Z",
+  "total_lemmas": 810
 }

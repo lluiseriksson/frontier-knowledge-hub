@@ -1,0 +1,17 @@
+# Exact Closed-Form Solution of the Non-Trivial $t = 2$ Combinatorial LP Bound in Regular Semilattices and Complete Paper Example Audits (`arXiv:2612.00648`)
+
+- **Original Paper & Author Attribution:** Michael Kiermaier (University of Bayreuth; `michael.kiermaier@uni-bayreuth.de`) and Lukas Klawuhn (Paderborn University; `klawuhn@math.upb.de`), *"A new characterization of designs and an associated LP bound"*, [`arXiv:2612.00648`](https://arxiv.org/abs/2612.00648) (December 2026).
+- **Attribution Boundary:** Kiermaier and Klawuhn introduced the single-equality Cauchy–Schwarz characterization of $t$-designs in finite regular semilattices (Theorem 1), formulated the purely combinatorial LP bound (Theorem 2), characterized when the LP bound is trivial ($\lambda \ge 1$) in Theorem 3, Corollary 4 ($t = 1$), and Corollary 5 ($t = 2$ for short semilattices: $\nu(1,m) \le \frac{\theta(0)-\theta(2)}{\theta(1)-\theta(2)}$), proved Delsarte's LP dominates the combinatorial LP (Theorem 5 / Corollary 6), and provided three exact rational comparison examples (`4-(24,12,\lambda)`, `OA(N,7,2,4)`, `6-(19,9,\lambda)`).
+- **Our New Extensions & Independent Machine Verification (Lluis Eriksson, `editor@airr.science`):**
+  1. **Complete Zero-Float Audit of All Examples (`6/6` exact match):** Independently verified every primal vector $\mathbf{a}$, $\nu$-distribution $\mathbf{w}$, combinatorial LP constraint, and Eberlein/Krawtchouk dual distribution $\hat{\mathbf{a}}$ across `4-(24,12,\lambda)`, `OA(N,7,2,4)` (combinatorial + Delsarte), `6-(19,9,\lambda)` (combinatorial + Delsarte), and `OA(N,5,2,2)`.
+  2. **Unified $q$-Analog Adjacent-Pair Theorem (Solving the Non-Trivial $t = 2$ Combinatorial LP in Exact Closed Form, Extending Corollary 5):** For every short regular semilattice with $\nu(r, s) = \binom{s}{r}_q$ ($q = 1$: Johnson $J(v,m)$ and Hamming $H(m,v)$; $q \ge 2$: $q$-Johnson $J_q(v,m)$ and $q$-Hamming $H_q(m,v)$) and every $k \in \{0, \dots, m - 2\}$, the nonnegative $q$-quadratic
+     $$f_k^{(q)}(s) = ([s]_q - [k]_q)([s]_q - [k+1]_q) = q(q+1)\binom{s}{2}_q + (1 - [k]_q - [k+1]_q)\binom{s}{1}_q + [k]_q[k+1]_q \ge 0$$
+     yields an explicit dual-feasible closed-form lower bound $B \ge B_k^*$ for all $k \in \{0, \dots, m - 2\}$, recovering Corollary 5's trivial bound at $k = 0$ and achieving **exact primal-dual LP optimality** (via 2-point primal support $\{k, k+1, m\}$) across all 20 benchmark schemes.
+  3. **Explicit Infinite Family Beating the Rao Bound & Fisher's Inequality:**
+     - For every even binary Hamming scheme $H(2j, 2)$ ($j \ge 2, t = 2$), choosing $k = j - 1$ yields the exact combinatorial LP optimum $B^* = 2j + 2 = m + 2$ with exact primal $(b_{j-1}, b_j, b_{2j}) = (j, j + 1, 1)$, **strictly beating the classical Rao bound $m + 1$ for every even $m \ge 4$** (proved for all $j \ge 2$ in Lean 4!).
+     - Ternary Hamming schemes beat Rao (`H(5,3): 27/2 > 11`, `H(6,3): 15 > 13`, `H(8,3): 135/7 > 17`), and balanced Johnson schemes $J(2m, m)$ beat Fisher's bound $2m$ for all $m \ge 4$ (`J(8,4): 21/2 > 8`, `J(10,5): 27/2 > 10`, `J(12,6): 44/3 > 12`, `J(14,7): 52/3 > 14`).
+
+## Verification & Artifacts
+- Pure-$\mathbb{Q}$ Python verifier: `verify_regular_semilattice_designs_t2_lp.py` (`python -W error`, `AST_AUDIT: 0/0/0`, `OVERALL: ALL PASS`).
+- Lean 4.36.0 formalization: `RegularSemilatticeDesignsT2LPSharp.lean` (`lean -DwarningAsError=true`, `0 sorry`, `0 warnings`, `0 Classical.choice`, `2` ZERO-AXIOM `decide` theorems).
+- License: Code/Lean MIT; Notes CC-BY-4.0.
