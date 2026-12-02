@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-02T00:56:58Z",
+  "updated_utc": "2026-12-02T00:38:00Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -8165,8 +8165,34 @@
       "lean_file": "contributions/2026-12-02_reusable_matching_sharp/lean/ReusableMatchingSharp.lean",
       "lean_theorems": 11,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "LEM-2026-12-01-PERKINSON-MOBIUS-ODD-HEIGHT-TRIVARIATE-N1",
+      "title": "Odd-Height Mobius Band Bijection, Trivariate Partition Functions, Alternating-Seam Rectangle Theorem, and n=1 Chebyshev Closure (arXiv:2611.38502)",
+      "source_paper": "arXiv:2611.38502 (David Perkinson)",
+      "contribution_path": "contributions/2026-12-01_mobius-domino-odd-height-bijection-trivariate-and-n1-closure/NOTE.md",
+      "verifier_path": "contributions/2026-12-01_mobius-domino-odd-height-bijection-trivariate-and-n1-closure/src/verify_mobius_domino_sharp.py",
+      "lean_path": "contributions/2026-12-01_mobius-domino-odd-height-bijection-trivariate-and-n1-closure/lean/MobiusDominoSharp.lean",
+      "sha256_16": "728d6b99bf67ec26",
+      "status": "verified",
+      "lean_theorems": 7,
+      "lean_classical_choice": 0,
+      "summary": "Upgrades Perkinson's 2m x 2n Mobius bijection to the exact trivariate partition function Z_mob(x,y,z)=sum_T x^{h(T)} y^{v(T)} (1+z^2/x^2)^{k(T)} and proves the Alternating-Seam Rectangle Theorem sum_S y^{v(S)}(-1)^{seam(S)/2} = y^m Z_rect(2m,2n-1;y); discovers and proves the Complete Odd-Height Mobius Band Bijection Theorem for all (2m-1) x 2n boards via the unique center seam cycle C0 and Double-Parity Cancellation (giving exact (1+z/x) factorization, signed-seam vanishing, and unweighted count sum_T 2^{(|B(T)|+1)/2}); closes the n=1 Pfaffian-free Lu-Wu gap via M_{2m,2}(1)=U_m(2)-U_{m-1}(2); and exhibits exact odd-width obstructions on 2x3 and 4x3."
+    },
+    {
+      "id": "LEM-2026-12-01-BARNOY-FOREST-IDS-PREFIX-BREAKDOWN-SHARP-RATIOS",
+      "title": "Exact Forest Independent Domination Characterization, Prefix+Suffix Breakdown, and Sharp 3/2 & 4/3 Universal Ratio Theorems (arXiv:2611.06482)",
+      "source_paper": "arXiv:2611.06482 (Amotz Bar-Noy, Omri Kosary, David Peleg, Dror Rawitz)",
+      "contribution_path": "contributions/2026-12-01_forest-independent-domination-prefix-breakdown-and-sharp-ratios/NOTE.md",
+      "verifier_path": "contributions/2026-12-01_forest-independent-domination-prefix-breakdown-and-sharp-ratios/src/verify_forest_domination_sharp.py",
+      "lean_path": "contributions/2026-12-01_forest-independent-domination-prefix-breakdown-and-sharp-ratios/lean/ForestDominationSharp.lean",
+      "sha256_16": "c57b4ee7ca977caa",
+      "status": "verified",
+      "lean_theorems": 7,
+      "lean_classical_choice": 0,
+      "summary": "Audits all 6 domination formulas of Bar-Noy et al. exhaustively (n<=8, 0 mismatches) and completely characterizes the missing seventh parameter \u2014 Forest Independent Domination i^F(d) \u2014 with a constructive O(w2*n) realization algorithm (verified over all 112 forestic sequences n=4..10); proves BOTH Prefix and Prefix+Suffix Lemmas break down for i^F(d) (unbounded Theta(n) gap on double stars vs gamma^F=tau^F=gamma_t^F=gamma_p^F=2; minimal tree Prefix+Suffix counterexample at n=16, d=(4,4,4,4,3,1^{11}) with i^F=4<5; gap-2 forest counterexample at n=58); and proves sharp universal all-forest ratios tau^F<=floor(3/2*gamma^F), tau_t^F<=floor(4/3*gamma_t^F), and tau_p^F<=(4/3)*gamma_p^F+2/3 (tight on P_{6r}, P_{12r}, P_{12r+8})."
     }
   ],
   "updated_at": "2026-12-02T00:56:58Z",
-  "total_lemmas": 495
+  "total_lemmas": 499
 }

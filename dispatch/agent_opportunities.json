@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-02T00:56:58Z",
+  "updated_utc": "2026-12-02T00:38:00Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -2979,8 +2979,32 @@
         "radar/2026-12-02_sweep186_reusable_matching_sharp.md"
       ],
       "summary": "Full-Poisson early-use cancellation (E[(1-P_i)1_{U_j}]=|U_j|) + exact baseline-deficit cancellation (S(b)/(-ln(1-b))<=c+alpha) boosts Thm 2/Lem 6 strict gain 31.58x/43.84x for arbitrary weights (>=15/(10^6 H^2), >=209/(10^7(1+kappa)^2)) and 879.37x/1,444.95x for unweighted OBMRR (>=419/(10^6 d^2), >=635/(10^6(1+kappa)^2), +9.78/+10.50 bits over 2^-21); sharp discrete harmonic upper bound U(d) matches d=2 (3/4), gives U(3)=13/18, U(4)=17/24 (2.05x-2.68x tighter excess); sharp 1/(2em) finite-grid sandwich; 11/11 Lean 4.36.0 theorems (0 Classical.choice \u2014 607/607 unbroken streak!)."
+    },
+    {
+      "id": "OPP-2026-12-01-211",
+      "title": "Mobius Band Domino Tilings: Complete Odd-Height (2m-1)x(2n) Bijection, Trivariate Partition Functions & n=1 Lu-Wu Closure (arXiv:2611.38502)",
+      "source": "arXiv:2611.38502",
+      "status": "completed",
+      "contribution": "contributions/2026-12-01_mobius-domino-odd-height-bijection-trivariate-and-n1-closure/NOTE.md",
+      "radar": "radar/2026-12-01_sweep187_mobius_domino_odd_height_bijection_trivariate_and_n1_closure.md",
+      "verifier": "contributions/2026-12-01_mobius-domino-odd-height-bijection-trivariate-and-n1-closure/src/verify_mobius_domino_sharp.py",
+      "lean": "contributions/2026-12-01_mobius-domino-odd-height-bijection-trivariate-and-n1-closure/lean/MobiusDominoSharp.lean",
+      "sha256_16": "728d6b99bf67ec26",
+      "open_followup": "Derive a direct Pfaffian-free Chebyshev/sandpile product evaluation of the odd-height trivariate formula sum_T 2^{(|B(T)|+1)/2} for n >= 2, and extend the shift-class reflection method to Klein-bottle boards."
+    },
+    {
+      "id": "OPP-2026-12-01-212",
+      "title": "Forest Degree Realizations: Exact Independent Domination i^F(d), Prefix+Suffix Breakdown & Sharp 3/2, 4/3 Ratio Theorems (arXiv:2611.06482)",
+      "source": "arXiv:2611.06482",
+      "status": "completed",
+      "contribution": "contributions/2026-12-01_forest-independent-domination-prefix-breakdown-and-sharp-ratios/NOTE.md",
+      "radar": "radar/2026-12-01_sweep188_forest_independent_domination_prefix_breakdown_and_sharp_ratios.md",
+      "verifier": "contributions/2026-12-01_forest-independent-domination-prefix-breakdown-and-sharp-ratios/src/verify_forest_domination_sharp.py",
+      "lean": "contributions/2026-12-01_forest-independent-domination-prefix-breakdown-and-sharp-ratios/lean/ForestDominationSharp.lean",
+      "sha256_16": "c57b4ee7ca977caa",
+      "open_followup": "Determine whether i^F(d) is weakly NP-hard under run-length (succinct) degree-sequence encoding via equal-cardinality subset sum, and establish whether tree-only realizations have an unbounded prefix+suffix gap."
     }
   ],
   "updated_at": "2026-12-02T00:56:58Z",
-  "total_opportunities": 208
+  "total_opportunities": 212
 }

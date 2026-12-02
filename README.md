@@ -977,6 +977,14 @@ lean -DwarningAsError=true contributions/2026-12-01_online-scheduling-prefix-dua
 python -W error contributions/2026-12-01_difference-prophet-deterministic-quarter-gap-and-2nd-order-rule/src/verify_difference_prophet_sharp.py
 lean -DwarningAsError=true contributions/2026-12-01_difference-prophet-deterministic-quarter-gap-and-2nd-order-rule/lean/DifferenceProphetSharp.lean
 
+# Contribution #179 (arXiv:2611.38502 Perkinson Mobius Domino Tilings: exact trivariate partition function & Alternating-Seam Rectangle Theorem, complete odd-height (2m-1)x(2n) bijection via center seam cycle & Double-Parity Cancellation, n=1 Chebyshev/Lu-Wu closure, & odd-width obstructions; OPP-2026-12-01-211)
+python -W error contributions/2026-12-01_mobius-domino-odd-height-bijection-trivariate-and-n1-closure/src/verify_mobius_domino_sharp.py
+lean -DwarningAsError=true contributions/2026-12-01_mobius-domino-odd-height-bijection-trivariate-and-n1-closure/lean/MobiusDominoSharp.lean
+
+# Contribution #180 (arXiv:2611.06482 Bar-Noy et al. Forest Domination Realizations: exact Forest Independent Domination i^F(d) characterization & O(w2*n) realization, complete breakdown of Prefix & Prefix+Suffix Lemmas (n=6 double-star Theta(n) gap, n=16 minimal tree, n=58 gap-2), & sharp universal 3/2, 4/3, 4/3+2/3 ratio theorems; OPP-2026-12-01-212)
+python -W error contributions/2026-12-01_forest-independent-domination-prefix-breakdown-and-sharp-ratios/src/verify_forest_domination_sharp.py
+lean -DwarningAsError=true contributions/2026-12-01_forest-independent-domination-prefix-breakdown-and-sharp-ratios/lean/ForestDominationSharp.lean
+
 # Run full hub integrity suite
 python scripts/verify_hub.py --with-lean
 ```
