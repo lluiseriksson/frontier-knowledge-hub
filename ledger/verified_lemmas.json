@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-02T07:01:50Z",
+  "updated_utc": "2026-12-02T07:12:25Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -10992,8 +10992,277 @@
       },
       "status": "verified",
       "verified_utc": "2026-12-02T07:01:50Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S254-01",
+      "title": "Universal Integer Midpoint l^1-Contraction, Height Admissibility & All-Stride Free-Energy Convexity",
+      "source_arxiv": "2611.40980",
+      "source_authors": [
+        "Thiago Carvalho Corso"
+      ],
+      "contribution": "contributions/2026-12-02_fermion-1d-ground-state-free-energy-convexity-nonconvex-sharpness-and-fem-one-third-floor",
+      "verification": {
+        "python": "contributions/2026-12-02_fermion-1d-ground-state-free-energy-convexity-nonconvex-sharpness-and-fem-one-third-floor/src/verify_fermion_1d_convexity_sharp.py",
+        "python_sha16": "f8a2b5e0ecb93bb6",
+        "lean": "contributions/2026-12-02_fermion-1d-ground-state-free-energy-convexity-nonconvex-sharpness-and-fem-one-third-floor/lean/Fermion1DConvexitySharp.lean",
+        "lean_theorems": [
+          "Fermion1DConvexitySharp.integer_midpoint_l1_contraction_universal",
+          "Fermion1DConvexitySharp.height_averaging_step_admissible",
+          "Fermion1DConvexitySharp.monotone_increments_from_local_convexity",
+          "Fermion1DConvexitySharp.all_stride_convexity_from_local"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T07:12:24Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S254-02",
+      "title": "Sharp 6-Site Non-Convex Counterexample to Lemma 2.2 (4>3) & Universal All-M [1/3, 1] P1 FEM Mass Bracket",
+      "source_arxiv": "2611.40980",
+      "source_authors": [
+        "Thiago Carvalho Corso"
+      ],
+      "contribution": "contributions/2026-12-02_fermion-1d-ground-state-free-energy-convexity-nonconvex-sharpness-and-fem-one-third-floor",
+      "verification": {
+        "python": "contributions/2026-12-02_fermion-1d-ground-state-free-energy-convexity-nonconvex-sharpness-and-fem-one-third-floor/src/verify_fermion_1d_convexity_sharp.py",
+        "python_sha16": "f8a2b5e0ecb93bb6",
+        "lean": "contributions/2026-12-02_fermion-1d-ground-state-free-energy-convexity-nonconvex-sharpness-and-fem-one-third-floor/lean/Fermion1DConvexitySharp.lean",
+        "lean_theorems": [
+          "Fermion1DConvexitySharp.nonconvex_step_potential_lemma22_counterexample",
+          "Fermion1DConvexitySharp.fem_mass_matrix_one_third_spectral_floor"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T07:12:24Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S255-01",
+      "title": "Exact Riccati sqrt(B) Concavity Defect & Arbitrary-Mass Three-Body Force-Matrix tr(S), det(S) Laws",
+      "source_arxiv": "2611.41774",
+      "source_authors": [
+        "Moritz Link",
+        "Lorenz Osburg",
+        "Moritz Scholz",
+        "Manuel Quaschner"
+      ],
+      "contribution": "contributions/2026-12-02_dropping-three-bodies-arbitrary-mass-riccati-invariants-sturm-ceiling-and-two-equal-mass-ordering",
+      "verification": {
+        "python": "contributions/2026-12-02_dropping-three-bodies-arbitrary-mass-riccati-invariants-sturm-ceiling-and-two-equal-mass-ordering/src/verify_dropping_three_bodies_sharp.py",
+        "python_sha16": "be9594a219611ed0",
+        "lean": "contributions/2026-12-02_dropping-three-bodies-arbitrary-mass-riccati-invariants-sturm-ceiling-and-two-equal-mass-ordering/lean/DroppingThreeBodiesSharp.lean",
+        "lean_theorems": [
+          "DroppingThreeBodiesSharp.riccati_sqrtB_concavity_defect_nonpos",
+          "DroppingThreeBodiesSharp.force_matrix_S_trace_and_det_exact"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T07:12:24Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S255-02",
+      "title": "Arbitrary-Mass & Arbitrary-L Kinematic Identity, Mass-Shifted Asymmetry & Two-Equal-Mass Pair-Torque Closure",
+      "source_arxiv": "2611.41774",
+      "source_authors": [
+        "Moritz Link",
+        "Lorenz Osburg",
+        "Moritz Scholz",
+        "Manuel Quaschner"
+      ],
+      "contribution": "contributions/2026-12-02_dropping-three-bodies-arbitrary-mass-riccati-invariants-sturm-ceiling-and-two-equal-mass-ordering",
+      "verification": {
+        "python": "contributions/2026-12-02_dropping-three-bodies-arbitrary-mass-riccati-invariants-sturm-ceiling-and-two-equal-mass-ordering/src/verify_dropping_three_bodies_sharp.py",
+        "python_sha16": "be9594a219611ed0",
+        "lean": "contributions/2026-12-02_dropping-three-bodies-arbitrary-mass-riccati-invariants-sturm-ceiling-and-two-equal-mass-ordering/lean/DroppingThreeBodiesSharp.lean",
+        "lean_theorems": [
+          "DroppingThreeBodiesSharp.generalized_kinematic_identity_all_masses_all_L",
+          "DroppingThreeBodiesSharp.mass_shifted_side_asymmetry_exact",
+          "DroppingThreeBodiesSharp.arbitrary_mass_pair_torque_exact"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T07:12:24Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S256-01",
+      "title": "Direct All-(N,n) Bernstein-Dicke Intertwining & Upper-Triangular Moment Hierarchy",
+      "source_arxiv": "2611.41890",
+      "source_authors": [
+        "Darius Bostan"
+      ],
+      "contribution": "contributions/2026-12-02_dicke-scs-diffusion-bernstein-intertwining-thermal-bath-separability-and-mobius-stationary-p",
+      "verification": {
+        "python": "contributions/2026-12-02_dicke-scs-diffusion-bernstein-intertwining-thermal-bath-separability-and-mobius-stationary-p/src/verify_dicke_scs_diffusion_sharp.py",
+        "python_sha16": "6ccbd36197842682",
+        "lean": "contributions/2026-12-02_dicke-scs-diffusion-bernstein-intertwining-thermal-bath-separability-and-mobius-stationary-p/lean/DickeSCSDiffusionSharp.lean",
+        "lean_theorems": [
+          "DickeSCSDiffusionSharp.bernstein_dicke_intertwining_universal",
+          "DickeSCSDiffusionSharp.moment_hierarchy_exact_identity"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T07:12:25Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S256-02",
+      "title": "Finite-Temperature Collective Dicke Diffusion Separability & Exact Mobius Stationary P-Function",
+      "source_arxiv": "2611.41890",
+      "source_authors": [
+        "Darius Bostan"
+      ],
+      "contribution": "contributions/2026-12-02_dicke-scs-diffusion-bernstein-intertwining-thermal-bath-separability-and-mobius-stationary-p",
+      "verification": {
+        "python": "contributions/2026-12-02_dicke-scs-diffusion-bernstein-intertwining-thermal-bath-separability-and-mobius-stationary-p/src/verify_dicke_scs_diffusion_sharp.py",
+        "python_sha16": "6ccbd36197842682",
+        "lean": "contributions/2026-12-02_dicke-scs-diffusion-bernstein-intertwining-thermal-bath-separability-and-mobius-stationary-p/lean/DickeSCSDiffusionSharp.lean",
+        "lean_theorems": [
+          "DickeSCSDiffusionSharp.thermal_dicke_diffusion_nonneg_and_inward_drift",
+          "DickeSCSDiffusionSharp.thermal_dicke_mobius_stationary_ode_identity",
+          "DickeSCSDiffusionSharp.azimuthal_diffusion_sign_flip_half"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T07:12:25Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S257-01",
+      "title": "Complete Parity Dichotomy of Lemma 4.7 Compatibility Determinant & Lemma 4.9 Unit-Coeff IFF",
+      "source_arxiv": "2611.41289",
+      "source_authors": [
+        "Vladimir A. Lazovskiy",
+        "Victor B. Kazantsev",
+        "Sergey V. Stasenko"
+      ],
+      "contribution": "contributions/2026-12-02_info-cohomology-moment-injectivity-lemma47-parity-dichotomy-dim-q2-and-nonmeasurable-cocycle",
+      "verification": {
+        "python": "contributions/2026-12-02_info-cohomology-moment-injectivity-lemma47-parity-dichotomy-dim-q2-and-nonmeasurable-cocycle/src/verify_info_cohomology_injectivity_sharp.py",
+        "python_sha16": "16a348315dac7f50",
+        "lean": "contributions/2026-12-02_info-cohomology-moment-injectivity-lemma47-parity-dichotomy-dim-q2-and-nonmeasurable-cocycle/lean/InfoCohomologyInjectivitySharp.lean",
+        "lean_theorems": [
+          "InfoCohomologyInjectivitySharp.lemma47_compat_even_d_always_pos",
+          "InfoCohomologyInjectivitySharp.lemma47_compat_odd_d_iff_equal",
+          "InfoCohomologyInjectivitySharp.lemma49_degree_shift_unit_coeff_iff"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T07:12:25Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S257-02",
+      "title": "Exact 2x2 Additive-Log Cocycle Chain Rule & Remark 5.4 Binary Sign-Separation Witness",
+      "source_arxiv": "2611.41289",
+      "source_authors": [
+        "Vladimir A. Lazovskiy",
+        "Victor B. Kazantsev",
+        "Sergey V. Stasenko"
+      ],
+      "contribution": "contributions/2026-12-02_info-cohomology-moment-injectivity-lemma47-parity-dichotomy-dim-q2-and-nonmeasurable-cocycle",
+      "verification": {
+        "python": "contributions/2026-12-02_info-cohomology-moment-injectivity-lemma47-parity-dichotomy-dim-q2-and-nonmeasurable-cocycle/src/verify_info_cohomology_injectivity_sharp.py",
+        "python_sha16": "16a348315dac7f50",
+        "lean": "contributions/2026-12-02_info-cohomology-moment-injectivity-lemma47-parity-dichotomy-dim-q2-and-nonmeasurable-cocycle/lean/InfoCohomologyInjectivitySharp.lean",
+        "lean_theorems": [
+          "InfoCohomologyInjectivitySharp.additive_log_cocycle_chain_rule_2x2",
+          "InfoCohomologyInjectivitySharp.remark54_binary_sign_separation_exact"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T07:12:25Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S258-01",
+      "title": "Cut-Paste Lemma 1 Sub-Multiplicativity & Strict Length Threshold |X| > w Sharpness",
+      "source_arxiv": "2611.40130",
+      "source_authors": [
+        "Paul Burchard"
+      ],
+      "contribution": "contributions/2026-12-02_cut-paste-metrics-lemma1-sharpness-line95-trivial-collapse-and-gap-quasimetric-repair",
+      "verification": {
+        "python": "contributions/2026-12-02_cut-paste-metrics-lemma1-sharpness-line95-trivial-collapse-and-gap-quasimetric-repair/src/verify_cut_paste_metrics_sharp.py",
+        "python_sha16": "9daab68cd5cf10b6",
+        "lean": "contributions/2026-12-02_cut-paste-metrics-lemma1-sharpness-line95-trivial-collapse-and-gap-quasimetric-repair/lean/CutPasteMetricsSharp.lean",
+        "lean_theorems": [
+          "CutPasteMetricsSharp.copypaste_lemma1_submultiplicative",
+          "CutPasteMetricsSharp.copypaste_strict_length_threshold_iff"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T07:12:25Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S258-02",
+      "title": "Trivial-Collapse Proof for Burchard Line-95 Axiom & Constructive w_l = l*w Gap Quasi-Metric Repair",
+      "source_arxiv": "2611.40130",
+      "source_authors": [
+        "Paul Burchard"
+      ],
+      "contribution": "contributions/2026-12-02_cut-paste-metrics-lemma1-sharpness-line95-trivial-collapse-and-gap-quasimetric-repair",
+      "verification": {
+        "python": "contributions/2026-12-02_cut-paste-metrics-lemma1-sharpness-line95-trivial-collapse-and-gap-quasimetric-repair/src/verify_cut_paste_metrics_sharp.py",
+        "python_sha16": "9daab68cd5cf10b6",
+        "lean": "contributions/2026-12-02_cut-paste-metrics-lemma1-sharpness-line95-trivial-collapse-and-gap-quasimetric-repair/lean/CutPasteMetricsSharp.lean",
+        "lean_theorems": [
+          "CutPasteMetricsSharp.burchard_line95_axiom_trivial_collapse",
+          "CutPasteMetricsSharp.repaired_gap_quasimetric_triangle"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T07:12:25Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S259-01",
+      "title": "Universal Boundary-Run Telescoping Proof of D(|Y(lambda)|) = 1 & D^2(|lambda|) = 2 on Young's Lattice",
+      "source_arxiv": "2611.41368",
+      "source_authors": [
+        "Guo-Niu Han",
+        "Huan Xiong"
+      ],
+      "contribution": "contributions/2026-12-02_gelfand-diff-operator-boundary-telescoping-removable-corners-and-derivative-integrality",
+      "verification": {
+        "python": "contributions/2026-12-02_gelfand-diff-operator-boundary-telescoping-removable-corners-and-derivative-integrality/src/verify_gelfand_diff_operator_sharp.py",
+        "python_sha16": "db7efd6edf2df283",
+        "lean": "contributions/2026-12-02_gelfand-diff-operator-boundary-telescoping-removable-corners-and-derivative-integrality/lean/GelfandDiffOperatorSharp.lean",
+        "lean_theorems": [
+          "GelfandDiffOperatorSharp.gelfand_removable_corners_diff_eq_one_all_partitions",
+          "GelfandDiffOperatorSharp.gelfand_size_second_diff_eq_two"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T07:12:25Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S259-02",
+      "title": "Exact Gelfand Involution EGF Identity & Axiom-Free Figure 1 (5,3,2) Certification",
+      "source_arxiv": "2611.41368",
+      "source_authors": [
+        "Guo-Niu Han",
+        "Huan Xiong"
+      ],
+      "contribution": "contributions/2026-12-02_gelfand-diff-operator-boundary-telescoping-removable-corners-and-derivative-integrality",
+      "verification": {
+        "python": "contributions/2026-12-02_gelfand-diff-operator-boundary-telescoping-removable-corners-and-derivative-integrality/src/verify_gelfand_diff_operator_sharp.py",
+        "python_sha16": "db7efd6edf2df283",
+        "lean": "contributions/2026-12-02_gelfand-diff-operator-boundary-telescoping-removable-corners-and-derivative-integrality/lean/GelfandDiffOperatorSharp.lean",
+        "lean_theorems": [
+          "GelfandDiffOperatorSharp.gelfand_size_egf_coeff_all_n",
+          "GelfandDiffOperatorSharp.han_xiong_involution_and_fig1_532_exact"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T07:12:25Z"
     }
   ],
-  "updated_at": "2026-12-02T07:01:50Z",
-  "total_lemmas": 657
+  "updated_at": "2026-12-02T07:12:25Z",
+  "total_lemmas": 669
 }
