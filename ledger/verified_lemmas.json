@@ -9302,6 +9302,21 @@
       "axioms": [],
       "python_sha256_16": "32a0c45375a52185",
       "verified_date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-C203",
+      "contribution": 203,
+      "sweep": 225,
+      "opportunity_id": "OPP-2026-12-02-249",
+      "paper": "arXiv:2611.39263",
+      "slug": "2026-12-02_lz77_k_edits_sharp",
+      "statement": "For LZ77 sensitivity under k edits (arXiv:2611.39263): exact 5-slack refinement of 3z+3k-6; Prefix-Run Break-Elimination bound z(T') <= (3z-6+m_cross+tau_z)+2e_12-2d_12+3e_mid+2e_z+e_z'+e_{z+1} beating 3z+3k-6 by (k-z+1)+2d_12 for header-concentrated edits; exact z=1 (1+ki), z=2 (2(ks+ki)+2, deletion-invariant), z=3 (2k+5 for e3=0, 2k+6 for e3=1, k>=6); pure-insertion tightness for all k>=2; binary/ternary/|Sigma|=2k-1 exact equalities.",
+      "verifier": "contributions/2026-12-02_lz77_k_edits_sharp/src/verify_lz77_k_edits_sharp.py",
+      "certificate_sha256": "71c451d4cf58d75ec3e9d1feae986a76b6fc20c8c2277aae43c12876c4447685",
+      "lean_file": "contributions/2026-12-02_lz77_k_edits_sharp/lean/LZ77KEditsSharp.lean",
+      "lean_theorems": 18,
+      "lean_axioms": "zero Classical.choice (1/18 zero-axiom, 2/18 propext, 15/18 propext+Quot.sound; 3 in-kernel LZ77 parser proofs)",
+      "status": "verified"
     }
   ],
   "updated_at": "2026-12-02T01:08:34Z",

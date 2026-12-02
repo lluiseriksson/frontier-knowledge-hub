@@ -1,0 +1,173 @@
+{
+  "check_1": {
+    "status": "PASS",
+    "z1_cases": 15,
+    "z2_adversarial_checked": 600,
+    "z2_tight_triples": 100
+  },
+  "check_2": {
+    "instances": [
+      {
+        "k": 2,
+        "len": 25,
+        "name": "binary_k2_z2",
+        "sigma": 2,
+        "z": 2,
+        "z_prime": 6
+      },
+      {
+        "k": 2,
+        "len": 39,
+        "name": "ternary_k2_z3",
+        "sigma": 3,
+        "z": 3,
+        "z_prime": 9
+      },
+      {
+        "k": 3,
+        "name": "reduced_sigma_k3",
+        "paper_sigma": 7,
+        "sigma": 5,
+        "z": 4,
+        "z_prime": 15
+      },
+      {
+        "k": 4,
+        "name": "reduced_sigma_k4",
+        "paper_sigma": 9,
+        "sigma": 7,
+        "z": 5,
+        "z_prime": 21
+      },
+      {
+        "k": 5,
+        "name": "reduced_sigma_k5",
+        "paper_sigma": 11,
+        "sigma": 9,
+        "z": 6,
+        "z_prime": 27
+      },
+      {
+        "k": 6,
+        "name": "reduced_sigma_k6",
+        "paper_sigma": 13,
+        "sigma": 11,
+        "z": 7,
+        "z_prime": 33
+      },
+      {
+        "k": 7,
+        "name": "reduced_sigma_k7",
+        "paper_sigma": 15,
+        "sigma": 13,
+        "z": 8,
+        "z_prime": 39
+      },
+      {
+        "k": 8,
+        "name": "reduced_sigma_k8",
+        "paper_sigma": 17,
+        "sigma": 15,
+        "z": 9,
+        "z_prime": 45
+      },
+      {
+        "k": 9,
+        "name": "reduced_sigma_k9",
+        "paper_sigma": 19,
+        "sigma": 17,
+        "z": 10,
+        "z_prime": 51
+      },
+      {
+        "k": 10,
+        "name": "reduced_sigma_k10",
+        "paper_sigma": 21,
+        "sigma": 19,
+        "z": 11,
+        "z_prime": 57
+      }
+    ],
+    "status": "PASS"
+  },
+  "check_3": {
+    "pure_insertion_instances": [
+      {
+        "k": 2,
+        "sigma": 2,
+        "z": 2,
+        "z_prime": 6
+      },
+      {
+        "k": 3,
+        "sigma": 5,
+        "z": 4,
+        "z_prime": 15
+      },
+      {
+        "k": 4,
+        "sigma": 7,
+        "z": 5,
+        "z_prime": 21
+      },
+      {
+        "k": 5,
+        "sigma": 9,
+        "z": 6,
+        "z_prime": 27
+      },
+      {
+        "k": 6,
+        "sigma": 11,
+        "z": 7,
+        "z_prime": 33
+      },
+      {
+        "k": 7,
+        "sigma": 13,
+        "z": 8,
+        "z_prime": 39
+      },
+      {
+        "k": 8,
+        "sigma": 15,
+        "z": 9,
+        "z_prime": 45
+      },
+      {
+        "k": 9,
+        "sigma": 17,
+        "z": 10,
+        "z_prime": 51
+      },
+      {
+        "k": 10,
+        "sigma": 19,
+        "z": 11,
+        "z_prime": 57
+      }
+    ],
+    "status": "PASS"
+  },
+  "check_4": {
+    "bivariate_pairs_count": 20,
+    "status": "PASS",
+    "z3_e3_0_count": 11,
+    "z3_e3_1_count": 9
+  },
+  "check_5": {
+    "alignments_verified": 3185,
+    "max_thm2_gain_over_inenaga": 22,
+    "status": "PASS",
+    "thm1_strictly_better_count": 2972,
+    "thm2_strictly_better_count": 1904
+  },
+  "check_6": {
+    "exact_equality_zero_slack_checked": 6,
+    "status": "PASS"
+  },
+  "overall": "ALL PASS",
+  "paper": "arXiv:2611.39263",
+  "sha256": "71c451d4cf58d75ec3e9d1feae986a76b6fc20c8c2277aae43c12876c4447685",
+  "title": "Sharpened Edit-Type & Prefix-Run Break-Elimination Bounds, Pure-Insertion Tightness, and Reduced-Alphabet Equalities for LZ77 Sensitivity"
+}

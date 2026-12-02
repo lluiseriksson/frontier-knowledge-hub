@@ -3444,6 +3444,22 @@
       "contribution": "contributions/2026-12-02_sklyanin-modular-triple-512-sign-matrix-classification-rank1-quad-iff-and-s3-orbit",
       "priority": "high",
       "summary": "Extended Mostovskii & Zotov (arXiv:2611.39174): proved over all 65,536 sign matrices in {-1,+1}^{4x4} that exactly 512=2^9 are Sklyanin-compatible (even row/col parity); proved universal Lean 4 IFF [A_2, A~_2]=0 <=> E is rank-1, isolating exactly 32=2+12+18 V_4-character outer products +-v_r*v_s^T (including eps_1, eps_2 and Mostovskii-Zotov's asymmetric eps=v_2*v_1^T) while all 480 remaining compatible matrices obstruct quadratic commutativity with discrete spectrum [(0,32),(64,288),(96,192)]; explained pairwise Ruijsenaars-van Diejen commutativity for arbitrary couplings & k,N; and formalized the S_3 3-period braid relation. 7/7 Lean 4.36.0 (0 Classical.choice, 2 axiom-free) + pure-Z/Q Python."
+    },
+    {
+      "id": "OPP-2026-12-02-249",
+      "date": "2026-12-02",
+      "sweep": 225,
+      "contribution": 203,
+      "paper": "arXiv:2611.39263",
+      "title": "Sharpened Edit-Type & Prefix-Run Break-Elimination Bounds, Pure-Insertion Tightness, and Reduced-Alphabet Equalities for LZ77 Sensitivity",
+      "status": "resolved_verified_lean",
+      "slug": "2026-12-02_lz77_k_edits_sharp",
+      "verifier": "contributions/2026-12-02_lz77_k_edits_sharp/src/verify_lz77_k_edits_sharp.py",
+      "lean": "contributions/2026-12-02_lz77_k_edits_sharp/lean/LZ77KEditsSharp.lean",
+      "certificate_sha256": "71c451d4cf58d75ec3e9d1feae986a76b6fc20c8c2277aae43c12876c4447685",
+      "lean_theorems": 18,
+      "classical_choice_count": 0,
+      "summary": "Refines Inenaga (arXiv:2611.39263) 3z+3k-6 with 5 exact slack terms & equality conditions; proves Prefix-Run Break-Elimination bound beating 3z+3k-6 by (k-z+1)+2*d12 (exact z=3: 2k+5 for e3=0 and 2k+6 for e3=1, k>=6); exact deletion-invariant z=2 bound 2(ks+ki)+2 & z=1 bound 1+ki; pure-insertion exact tightness for all k>=2; binary (k=2,z=2), ternary (k=2,z=3) & |Sigma|=2k-1 (k>=3) equalities. 18/18 Lean 4.36.0 theorems incl. in-kernel LZ77 parser (0 Classical.choice, 800/800 milestone!)."
     }
   ],
   "updated_at": "2026-12-02T01:08:34Z",
