@@ -1,0 +1,137 @@
+{
+  "overall": "ALL PASS",
+  "part1_lemma56_gap_and_repair": {
+    "minimal_5v_counterexample_without_outP": {
+      "F_witness": [
+        4
+      ],
+      "P_repaired_s2": [
+        1,
+        4
+      ],
+      "P_violating_s1_only": [
+        1,
+        3
+      ],
+      "Y_bipartite_in_U": [
+        3,
+        4
+      ],
+      "cross_edges_Q_to_outside_Y": 1,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "n": 5,
+      "out_P": 1,
+      "out_Pp": 2,
+      "theta": 0,
+      "weights": [
+        1,
+        2,
+        1,
+        1,
+        1
+      ]
+    },
+    "random_nonbip_graphs_audited": 298,
+    "s1_only_violations_repaired_by_outP": 6,
+    "s2_tight_F_instances_verified_zero_boundary": 2
+  },
+  "part2_sharp_Bt_and_gap_free": {
+    "budget_and_monotonicity_pairs_checked": 4324,
+    "gap_free_possible_induced_odd_cycles": [
+      3,
+      5
+    ],
+    "odd_cycles_C7_to_C49_verified_not_gap_free": 22
+  },
+  "part3_gallai_edmonds_connected_plus1": {
+    "gamma10_triangle_star": {
+      "anticomplete_induced_odd_cycles": 3,
+      "beats_lemma_6_1_by": 1,
+      "delta": 2,
+      "n": 10,
+      "nu": 4
+    },
+    "random_connected_strict_delta1_verified": 175,
+    "random_connected_strict_delta_ge2_plus1_verified": 0
+  },
+  "part4_first_principles_cech_minh": {
+    "C5_t2": {
+      "B_t_sharp": null,
+      "minh_equality_verified": true,
+      "n": 5,
+      "reg_D_t": null,
+      "reg_S_mod_I_sym_t": 3,
+      "reg_S_mod_I_t": 3,
+      "t": 2
+    },
+    "C5_t3": {
+      "B_t_sharp": 5,
+      "minh_equality_verified": true,
+      "n": 5,
+      "reg_D_t": 5,
+      "reg_S_mod_I_sym_t": 5,
+      "reg_S_mod_I_t": 5,
+      "t": 3
+    },
+    "K3_disj_K2_t2": {
+      "B_t_sharp": 4,
+      "minh_equality_verified": true,
+      "n": 5,
+      "reg_D_t": 4,
+      "reg_S_mod_I_sym_t": 4,
+      "reg_S_mod_I_t": 4,
+      "t": 2
+    },
+    "K3_t2": {
+      "B_t_sharp": 3,
+      "minh_equality_verified": true,
+      "n": 3,
+      "reg_D_t": 3,
+      "reg_S_mod_I_sym_t": 3,
+      "reg_S_mod_I_t": 3,
+      "t": 2
+    },
+    "K3_t3": {
+      "B_t_sharp": 5,
+      "minh_equality_verified": true,
+      "n": 3,
+      "reg_D_t": 5,
+      "reg_S_mod_I_sym_t": 5,
+      "reg_S_mod_I_t": 5,
+      "t": 3
+    },
+    "Paw_t2": {
+      "B_t_sharp": 3,
+      "minh_equality_verified": true,
+      "n": 4,
+      "reg_D_t": 3,
+      "reg_S_mod_I_sym_t": 3,
+      "reg_S_mod_I_t": 3,
+      "t": 2
+    }
+  },
+  "sha256": "8128f8fa461858444a7820ba6eb7f9fa9b8e37aeaeb96d405a4f5000a576aa35",
+  "target_paper": "arXiv:2612.02034",
+  "title": "Proof-Gap Diagnosis & Exact out(P) Exchange Repair of Lemma 5.6, Sharpened Odd-Cycle Bound B_t^sharp(G), Connected Gallai-Edmonds +1 Upgrade & First-Principles Q-Rank Cech Verification of Minh's Conjecture"
+}
