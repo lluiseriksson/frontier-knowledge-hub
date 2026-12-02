@@ -1,0 +1,113 @@
+{
+  "overall": "ALL PASS",
+  "part1_gauge_and_dets": {
+    "pairs_verified": 7,
+    "table": [
+      {
+        "d": 1,
+        "det_B_q_exp": 0,
+        "det_B_sign": -1,
+        "det_T_q_pow": 1,
+        "det_T_sign": 1,
+        "det_T_y_pow": 2,
+        "dim": 2,
+        "k": 1
+      },
+      {
+        "d": 2,
+        "det_B_q_exp": -2,
+        "det_B_sign": -1,
+        "det_T_q_pow": 2,
+        "det_T_sign": -1,
+        "det_T_y_pow": 2,
+        "dim": 3,
+        "k": 1
+      },
+      {
+        "d": 3,
+        "det_B_q_exp": -8,
+        "det_B_sign": 1,
+        "det_T_q_pow": 3,
+        "det_T_sign": 1,
+        "det_T_y_pow": 2,
+        "dim": 4,
+        "k": 1
+      },
+      {
+        "d": 1,
+        "det_B_q_exp": 0,
+        "det_B_sign": -1,
+        "det_T_q_pow": 3,
+        "det_T_sign": 1,
+        "det_T_y_pow": 6,
+        "dim": 3,
+        "k": 2
+      },
+      {
+        "d": 2,
+        "det_B_q_exp": -8,
+        "det_B_sign": 1,
+        "det_T_q_pow": 9,
+        "det_T_sign": -1,
+        "det_T_y_pow": 9,
+        "dim": 6,
+        "k": 2
+      },
+      {
+        "d": 3,
+        "det_B_q_exp": -40,
+        "det_B_sign": 1,
+        "det_T_q_pow": 18,
+        "det_T_sign": 1,
+        "det_T_y_pow": 12,
+        "dim": 10,
+        "k": 2
+      },
+      {
+        "d": 1,
+        "det_B_q_exp": 0,
+        "det_B_sign": 1,
+        "det_T_q_pow": 6,
+        "det_T_sign": 1,
+        "det_T_y_pow": 12,
+        "dim": 4,
+        "k": 3
+      }
+    ]
+  },
+  "part2_T0_resolvent_and_identities": {
+    "T0_nilpotent_projection_pairs_verified": 8,
+    "chebyshev_scaling_verified_r0_to_8": true,
+    "tridiagonal_zerotail_verified_m0_to_15": true
+  },
+  "part3_and_4_q_series_and_bivariate_HL": {
+    "bivariate_HL_matches_y3_q12": [
+      {
+        "d": 1,
+        "k": 1,
+        "nonzero_monomials_matched": 32
+      },
+      {
+        "d": 2,
+        "k": 1,
+        "nonzero_monomials_matched": 32
+      },
+      {
+        "d": 1,
+        "k": 2,
+        "nonzero_monomials_matched": 38
+      },
+      {
+        "d": 2,
+        "k": 2,
+        "nonzero_monomials_matched": 38
+      }
+    ],
+    "typeA_product_identities_q16": 10,
+    "typeC_product_identities_q16": 2,
+    "typeD_product_identities_q16": 2
+  },
+  "sha256": "b499c2e6b08f1c2512421720a3fe33decb02454a6ec138f91bcd6069c5825f35",
+  "target_paper": "arXiv:2612.01028",
+  "title": "Exact Closed-Form Transfer & Gauge Matrix Determinants, Nilpotent-Projection Resolvent Algebra, & Independent Exact Verification of the CMPP/KRTW Conjectures"
+}
