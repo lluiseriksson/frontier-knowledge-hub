@@ -15863,6 +15863,40 @@
       "lean_sorry": 0,
       "verifier": "contributions/2026-12-02_random_sperner_minimal_cover_sharp/src/verify_random_sperner_minimal_cover_sharp.py",
       "certificate_sha256": "22315888f4c6e5e9854e1ed2fc6193223dc12546f6b9d6faa7444f42bd434501"
+    },
+    {
+      "id": "YM-C13-01",
+      "name": "YmD4Sub100kCurlMismatchB64Su3Mcrg.balaban_sub100k_and_curlmismatch_contraction",
+      "contribution": "2026-12-02_ym-d4-sub100k-curlmismatch-b64-su3-mcrg",
+      "file": "contributions/2026-12-02_ym-d4-sub100k-curlmismatch-b64-su3-mcrg/lean/YmD4Sub100kCurlMismatchB64Su3Mcrg.lean",
+      "statement": "First L=12->inf unified covariant existence < 100,000 (99,177 / 93,753 / 91,495, >25x below C10), unconditional 171,222 / 206,256, and exact curl-mismatch contraction rho_d < 1/sqrt(2) cutting n=3 C2 > 8.78x.",
+      "axioms": []
+    },
+    {
+      "id": "YM-C13-02",
+      "name": "YmD4Sub100kCurlMismatchB64Su3Mcrg.curlmismatch_geometric_margin",
+      "contribution": "2026-12-02_ym-d4-sub100k-curlmismatch-b64-su3-mcrg",
+      "file": "contributions/2026-12-02_ym-d4-sub100k-curlmismatch-b64-su3-mcrg/lean/YmD4Sub100kCurlMismatchB64Su3Mcrg.lean",
+      "statement": "Constructive geometric-series contraction margin: 10*b <= 7*a implies 10*b + 3*a <= 10*a.",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "id": "YM-C13-03",
+      "name": "YmD4Sub100kCurlMismatchB64Su3Mcrg.zero_seed_7_records_b64_and_su3_b16",
+      "contribution": "2026-12-02_ym-d4-sub100k-curlmismatch-b64-su3-mcrg",
+      "file": "contributions/2026-12-02_ym-d4-sub100k-curlmismatch-b64-su3-mcrg/lean/YmD4Sub100kCurlMismatchB64Su3Mcrg.lean",
+      "statement": "Seven new watertight zero-seed records (SU(2) B16 0.31485, first B64 0.30924, SU(2) HK 0.13753, first SU(3) B16 Wilson/HK & new B2) + Poincare spectral-radius obstruction monotonicity.",
+      "axioms": []
+    },
+    {
+      "id": "YM-C13-04",
+      "name": "YmD4Sub100kCurlMismatchB64Su3Mcrg.su3_sym_square_mc_and_live_2step_mcrg",
+      "contribution": "2026-12-02_ym-d4-sub100k-curlmismatch-b64-su3-mcrg",
+      "file": "contributions/2026-12-02_ym-d4-sub100k-curlmismatch-b64-su3-mcrg/lean/YmD4Sub100kCurlMismatchB64Su3Mcrg.lean",
+      "statement": "Live SU(3) D4_Sym_Square MC (2.9x lower C_V, >13x bare-MF collapse, 2.4x-7.5x tighter isotropy) & live 2-step MCRG (-43.9%/-54.8% transient cut, b^2~2 Creutz scaling).",
+      "axioms": []
     }
   ],
   "updated_at": "2026-12-02T19:13:44Z",
