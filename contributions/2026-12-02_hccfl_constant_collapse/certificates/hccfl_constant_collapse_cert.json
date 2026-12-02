@@ -1,0 +1,109 @@
+{
+  "sha256": "5fab090baf05ee648ccff9bb0c6bb1307b18f12e295dbe1f9ed1ac07aa5f4d0d",
+  "target_paper": "arXiv:2611.40341",
+  "theorem1_bottom_up_edge_disjoint_clustering": {
+    "invariants": "entry-disjoint, edge-disjoint, connected, mu*Q <= W(S) < 2*mu*Q, W(R_root) < mu*Q, sum c(T_S) <= c(T*)",
+    "max_cluster_weight_over_muQ": "29/15",
+    "max_sum_cluster_cost_over_tree_cost": "1/1",
+    "total_clusters_verified": 4351,
+    "trees_tested": 630
+  },
+  "theorems2_3_4_constant_collapse": {
+    "ablation_ladder": [
+      {
+        "Gamma_ceil": 3853624870,
+        "alpha_C_ceil": 30365,
+        "alpha_Phi_ceil": 15197,
+        "beta_ceil": 7932,
+        "speedup_vs_2_33_floor": "2.22",
+        "stage": "S0_exact_no_pow2_rounding"
+      },
+      {
+        "Gamma_ceil": 2482003206,
+        "alpha_C_ceil": 19557,
+        "alpha_Phi_ceil": 1469,
+        "beta_ceil": 7932,
+        "speedup_vs_2_33_floor": "3.46",
+        "stage": "S1_add_weighted_budget"
+      },
+      {
+        "Gamma_ceil": 622678369,
+        "alpha_C_ceil": 9803,
+        "alpha_Phi_ceil": 750,
+        "beta_ceil": 7932,
+        "speedup_vs_2_33_floor": "13.79",
+        "stage": "S2_add_1_plus_eps_search"
+      },
+      {
+        "Gamma_ceil": 391878658,
+        "alpha_C_ceil": 7709,
+        "alpha_Phi_ceil": 101,
+        "beta_ceil": 6348,
+        "speedup_vs_2_33_floor": "21.91",
+        "stage": "S3_add_single_cable_4L_and_cfl_scale"
+      },
+      {
+        "Gamma_ceil": 210346281,
+        "alpha_C_ceil": 5683,
+        "alpha_Phi_ceil": 92,
+        "beta_ceil": 4622,
+        "speedup_vs_2_33_floor": "40.83",
+        "stage": "S4_add_quota_tree_2_plus_eps"
+      },
+      {
+        "Gamma_ceil": 42524570,
+        "alpha_C_ceil": 3176,
+        "alpha_Phi_ceil": 84,
+        "beta_ceil": 1672,
+        "speedup_vs_2_33_floor": "201.99",
+        "stage": "S5_add_bottom_up_edge_disjoint_clustering"
+      },
+      {
+        "Gamma_ceil": 21218991,
+        "alpha_C_ceil": 2614,
+        "alpha_Phi_ceil": 52,
+        "beta_ceil": 1014,
+        "speedup_vs_2_33_floor": "404.82",
+        "stage": "S6_add_decoupled_lam_23_over_2_FULL"
+      }
+    ],
+    "asymptotic_limit_eps_0": {
+      "Gamma_ceil": 21164628,
+      "speedup_vs_2_33_floor": "405.86"
+    },
+    "authors_constants": {
+      "ARP": 25769803776,
+      "Gamma_HCCFL": 8589934592,
+      "HCLR": 171798691840,
+      "MDSDVRP": 51539607552,
+      "local": "15198*Phi + 30366*C + 7932*c(T)"
+    },
+    "clean_1pct_certificate": {
+      "Gamma_ceil": 21712477,
+      "speedup_vs_2_33_floor": "395.62"
+    },
+    "main_certificate_eps_1e_3": {
+      "Gamma_ceil": 21218991,
+      "Gamma_exact": "1496104613403687708421/70507812500000",
+      "alpha_C_exact": "31039627667/11875000",
+      "alpha_Phi_exact": "1228131/23750",
+      "applications_ceil": {
+        "ARP_3Gamma": 63656973,
+        "HCLR_20Gamma": 424379820,
+        "MDSDVRP_6Gamma": 127313946
+      },
+      "beta_exact": "12030347/11875",
+      "delta_exact": "19/1932",
+      "kappa_mu_exact": "42/1",
+      "params": {
+        "eps_b": "1/1000",
+        "lam": "23/2",
+        "mu": "21/20",
+        "rho_q": "2001/1000",
+        "theta": "1/2"
+      },
+      "sigma_exact": "23/19",
+      "speedup_vs_2_33_floor": "404.82"
+    }
+  }
+}

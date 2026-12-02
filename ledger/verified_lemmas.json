@@ -8747,6 +8747,24 @@
       "lean_theorem": "TemporalISReconfigSharp.depth2_tightened_R_sharp",
       "certificate_sha256": "3286f9e771f9e0f2d2ea16dd55c34365ed75589d5a2a61c3696e15765d111f80",
       "classical_choice_free": true
+    },
+    {
+      "id": "LEM-2026-12-02-SW208-1",
+      "opportunity_id": "OPP-2026-12-02-232",
+      "paper": "arXiv:2611.40341",
+      "statement": "Bottom-up edge-disjoint tree clustering (sum c(T_S) <= Omega^0 + tau, weights in [mu*Q, 2*mu*Q)), decoupled (lam=23/2, sigma=23/19) CFL scaling, single-cable 4L delivery, metric scaling s=4*sigma, and weighted budget collapse H-CCFL local guarantee from 15198*Phi+30366*C+7932*c(T) to < 51.72*Phi+2613.87*C+1013.09*c(T)",
+      "lean_theorem": "HccflConstantCollapse.cfl_edge_scaling_opening_collapse",
+      "certificate_sha256": "5fab090baf05ee648ccff9bb0c6bb1307b18f12e295dbe1f9ed1ac07aa5f4d0d",
+      "classical_choice_free": true
+    },
+    {
+      "id": "LEM-2026-12-02-SW208-2",
+      "opportunity_id": "OPP-2026-12-02-232",
+      "paper": "arXiv:2611.40341",
+      "statement": "Global H-CCFL approximation constant collapses >404.82x from Gamma=2^33=8,589,934,592 to <21,218,991 (limit <21,164,628, 405.86x), collapsing ARP (<63,656,973), MDSDVRP (<127,313,946), and H-CLR (<424,379,820) by >404.82x",
+      "lean_theorem": "HccflConstantCollapse.main_gamma_collapse_404x_cert",
+      "certificate_sha256": "5fab090baf05ee648ccff9bb0c6bb1307b18f12e295dbe1f9ed1ac07aa5f4d0d",
+      "classical_choice_free": true
     }
   ],
   "updated_at": "2026-12-02T01:08:34Z",
