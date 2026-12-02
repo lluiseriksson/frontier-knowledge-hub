@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-02T00:49:27Z",
+  "updated_utc": "2026-12-02T00:56:58Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -2961,8 +2961,26 @@
         "radar/2026-12-02_sweep185_randomized_scheduling_lb_sharp.md"
       ],
       "summary": "Extending Sweep #183 (b93e287): introduced new fractional-ratio odd-m two-batch construction (m=2h+1, k_r=h+r, u_r=m/(h+1-r), W_r=(m/h)u_r, sharp disjoint-block load bound ell_r+ell_{h+r}<=u_r) strictly dominating Lin/Sweep #183 on all 49/49 odd m in [5,101], halving the odd-m threshold to beat sigma_m from 31 to 15 (universal m>=14, closing {15,17,19,21,23,25,27,29}), and cutting the universal threshold to break e/(e-1) from 364 to 338 (odd 365 -> 339); 10/10 Lean 4.36.0 theorems (2/10 0-axiom, 0 Classical.choice)."
+    },
+    {
+      "id": "OPP-2026-12-02-210",
+      "date": "2026-12-02",
+      "sweep": 186,
+      "contribution": 177,
+      "arxiv_id": "2611.40846",
+      "title": "Achieving 1-1/e in Online Matching with Unit-Capacity Reusable Resources (Yilin Cheng)",
+      "status": "completed",
+      "owner": "msi-knowledge-scout",
+      "artifacts": [
+        "contributions/2026-12-02_reusable_matching_sharp/NOTE.md",
+        "contributions/2026-12-02_reusable_matching_sharp/src/verify_reusable_matching_sharp.py",
+        "contributions/2026-12-02_reusable_matching_sharp/certificates/reusable_matching_sharp_cert.json",
+        "contributions/2026-12-02_reusable_matching_sharp/lean/ReusableMatchingSharp.lean",
+        "radar/2026-12-02_sweep186_reusable_matching_sharp.md"
+      ],
+      "summary": "Full-Poisson early-use cancellation (E[(1-P_i)1_{U_j}]=|U_j|) + exact baseline-deficit cancellation (S(b)/(-ln(1-b))<=c+alpha) boosts Thm 2/Lem 6 strict gain 31.58x/43.84x for arbitrary weights (>=15/(10^6 H^2), >=209/(10^7(1+kappa)^2)) and 879.37x/1,444.95x for unweighted OBMRR (>=419/(10^6 d^2), >=635/(10^6(1+kappa)^2), +9.78/+10.50 bits over 2^-21); sharp discrete harmonic upper bound U(d) matches d=2 (3/4), gives U(3)=13/18, U(4)=17/24 (2.05x-2.68x tighter excess); sharp 1/(2em) finite-grid sandwich; 11/11 Lean 4.36.0 theorems (0 Classical.choice \u2014 607/607 unbroken streak!)."
     }
   ],
-  "updated_at": "2026-12-02T00:49:27Z",
+  "updated_at": "2026-12-02T00:56:58Z",
   "total_opportunities": 208
 }

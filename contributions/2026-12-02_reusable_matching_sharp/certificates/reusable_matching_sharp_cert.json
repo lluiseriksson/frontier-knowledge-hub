@@ -1,0 +1,63 @@
+{
+  "overall": "ALL PASS",
+  "results": {
+    "check_1_2_strict_gain_collapses": {
+      "general_menu_G_lo": ">= 209/10^7 (1/47830)",
+      "general_menu_speedup_ge": "43.84",
+      "general_thm2_G_lo": ">= 15/10^6 (1/66396)",
+      "general_thm2_speedup_ge": "31.58",
+      "paper_constant": "2^-21 = 1/2097152",
+      "status": "PASS",
+      "unweighted_menu_G_lo": ">= 635/10^6 (1/1451)",
+      "unweighted_menu_speedup_ge": "1444.95",
+      "unweighted_thm2_G_lo": ">= 419/10^6 (1/2384)",
+      "unweighted_thm2_speedup_ge": "879.37"
+    },
+    "check_3_discrete_harmonic_upper_bound": {
+      "range_verified": "d=2..30",
+      "samples": {
+        "10": {
+          "U_d": "0.661746",
+          "excess_reduction_ge": "2.13"
+        },
+        "2": {
+          "U_d": "3/4",
+          "excess_reduction_ge": "2.68"
+        },
+        "20": {
+          "U_d": "0.648046",
+          "excess_reduction_ge": "1.98"
+        },
+        "3": {
+          "U_d": "13/18",
+          "excess_reduction_ge": "2.33"
+        },
+        "30": {
+          "U_d": "0.642459",
+          "excess_reduction_ge": "2.03"
+        },
+        "4": {
+          "U_d": "17/24",
+          "excess_reduction_ge": "2.07"
+        },
+        "5": {
+          "U_d": "103/150",
+          "excess_reduction_ge": "2.31"
+        },
+        "6": {
+          "U_d": "41/60",
+          "excess_reduction_ge": "2.05"
+        }
+      },
+      "status": "PASS"
+    },
+    "check_4_finite_grid_sandwich_and_d2": {
+      "d2_weights_1_2_optimal": "7/9",
+      "finite_grid_range_verified": "m=1..100",
+      "sandwich": "1/(2e(m+1)+e) < (1-1/e) - (1-(m/(m+1))^m) < 1/(2em)",
+      "status": "PASS"
+    },
+    "paper": "arXiv:2611.40846 (Yilin Cheng \u2014 Achieving 1-1/e in Online Matching with Unit-Capacity Reusable Resources)"
+  },
+  "sha256": "3160c6075ad5ae76a3df2ae27006c63cc7c939100041d569c13cd0bc45a13fc6"
+}
