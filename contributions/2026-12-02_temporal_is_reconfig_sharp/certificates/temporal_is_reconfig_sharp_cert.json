@@ -1,0 +1,199 @@
+{
+  "sha256": "3286f9e771f9e0f2d2ea16dd55c34365ed75589d5a2a61c3696e15765d111f80",
+  "target_paper": "arXiv:2611.41081",
+  "theorem1_depth1_stars": {
+    "cases": [
+      "(m=2,T=2): 16",
+      "(m=3,T=2): 64",
+      "(m=2,T=3): 64"
+    ],
+    "exhaustive_stars_verified": 144,
+    "formula": "OPT(K_{1,m}, T) = m + 1 if union(E_t) == empty else m"
+  },
+  "theorem2_cycles_lattice": {
+    "drift_benchmarks": [
+      {
+        "T": 40,
+        "iters_no": 3,
+        "iters_yes": 8,
+        "n": 4,
+        "potential_bound": 1681
+      },
+      {
+        "T": 80,
+        "iters_no": 3,
+        "iters_yes": 15,
+        "n": 4,
+        "potential_bound": 6561
+      },
+      {
+        "T": 60,
+        "iters_no": 5,
+        "iters_yes": 4,
+        "n": 6,
+        "potential_bound": 3841
+      },
+      {
+        "T": 80,
+        "iters_no": 7,
+        "iters_yes": 3,
+        "n": 8,
+        "potential_bound": 6881
+      }
+    ],
+    "exhaustive_C3_T2_checks": 192,
+    "leftWall_counterexamples_C4_to_C10": [
+      {
+        "OPT": 3,
+        "T": 5,
+        "lattice_iters_k_n1": 2,
+        "n": 4
+      },
+      {
+        "OPT": 4,
+        "T": 6,
+        "lattice_iters_k_n1": 2,
+        "n": 5
+      },
+      {
+        "OPT": 5,
+        "T": 7,
+        "lattice_iters_k_n1": 2,
+        "n": 6
+      },
+      {
+        "OPT": 6,
+        "T": 8,
+        "lattice_iters_k_n1": 2,
+        "n": 7
+      },
+      {
+        "OPT": 7,
+        "T": 9,
+        "lattice_iters_k_n1": 2,
+        "n": 8
+      },
+      {
+        "OPT": 8,
+        "T": 10,
+        "lattice_iters_k_n1": 2,
+        "n": 9
+      },
+      {
+        "OPT": 9,
+        "T": 11,
+        "lattice_iters_k_n1": 2,
+        "n": 10
+      }
+    ],
+    "max_iters_in_crosschecks": 8,
+    "minimal_C4_T2_counterexample_verified": true,
+    "mismatches": 0,
+    "random_brute_crosschecks": 1800
+  },
+  "theorem3_depth2_tightening": {
+    "exact_sharp_formulas": {
+      "L_new": "n - k + 3 (exact minimum integer satisfying 1 + (k-1)*L + (n-k+1) < k*L)",
+      "R_new": "(n - k)*(n - k + 3) + 2 (exact minimum integer > (n - k)*L_new + 1)"
+    },
+    "highlights": [
+      {
+        "L_new": 13,
+        "L_old": 22,
+        "R_new": 132,
+        "R_old": 442,
+        "R_reduction_exact": "221/66",
+        "R_reduction_floor_pct": 334,
+        "k": 10,
+        "n": 20
+      },
+      {
+        "L_new": 53,
+        "L_old": 102,
+        "R_new": 2652,
+        "R_old": 10202,
+        "R_reduction_exact": "5101/1326",
+        "R_reduction_floor_pct": 384,
+        "k": 50,
+        "n": 100
+      },
+      {
+        "L_new": 28,
+        "L_old": 102,
+        "R_new": 702,
+        "R_old": 10202,
+        "R_reduction_exact": "5101/351",
+        "R_reduction_floor_pct": 1453,
+        "k": 75,
+        "n": 100
+      },
+      {
+        "L_new": 103,
+        "L_old": 202,
+        "R_new": 10302,
+        "R_old": 40402,
+        "R_reduction_exact": "20201/5151",
+        "R_reduction_floor_pct": 392,
+        "k": 100,
+        "n": 200
+      },
+      {
+        "L_new": 53,
+        "L_old": 202,
+        "R_new": 2652,
+        "R_old": 40402,
+        "R_reduction_exact": "20201/1326",
+        "R_reduction_floor_pct": 1523,
+        "k": 150,
+        "n": 200
+      }
+    ],
+    "pairs_verified_sharpness": 5050
+  },
+  "theorem4_snapshot_reordering": {
+    "asymptotic_ratio": "2 (exact maximum possible on paths: (2m-1)/m -> 2)",
+    "m_range": "2..20 (n = 4..40, brute-force cross-checked m = 2..3)",
+    "sample_rows": [
+      {
+        "OPT_odd_then_even": 2,
+        "OPT_sequential": 3,
+        "T": 3,
+        "alpha_U": 2,
+        "m": 2,
+        "min_t_alpha_Gt": 3,
+        "n": 4,
+        "reordering_ratio": "3/2"
+      },
+      {
+        "OPT_odd_then_even": 5,
+        "OPT_sequential": 9,
+        "T": 9,
+        "alpha_U": 5,
+        "m": 5,
+        "min_t_alpha_Gt": 9,
+        "n": 10,
+        "reordering_ratio": "9/5"
+      },
+      {
+        "OPT_odd_then_even": 10,
+        "OPT_sequential": 19,
+        "T": 19,
+        "alpha_U": 10,
+        "m": 10,
+        "min_t_alpha_Gt": 19,
+        "n": 20,
+        "reordering_ratio": "19/10"
+      },
+      {
+        "OPT_odd_then_even": 20,
+        "OPT_sequential": 39,
+        "T": 39,
+        "alpha_U": 20,
+        "m": 20,
+        "min_t_alpha_Gt": 39,
+        "n": 40,
+        "reordering_ratio": "39/20"
+      }
+    ]
+  }
+}

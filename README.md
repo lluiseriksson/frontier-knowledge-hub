@@ -255,6 +255,7 @@ gh api repos/lluiseriksson/frontier-knowledge-hub/contents/dispatch/agent_opport
 | 185 | [`2026-12-02_ginibre-powers-max-nonperm-permanent-k1-exponential-upgrade-discrete-vdw-and-stirling`](contributions/2026-12-02_ginibre-powers-max-nonperm-permanent-k1-exponential-upgrade-discrete-vdw-and-stirling/NOTE.md) | `arXiv:2611.41087` (Seleznova & Dörnemann, Ginibre Powers) | Maximal non-perm permanent `((M-1)^2+1)M^{p-2}`, exp `k=1` upgrade `1/(2^{p-1}p!)`, exact `p=2` bridge, discrete vdW (`p=2,3`) & Stirling `C(k+2,4)` (`7/7` Lean `0 Classical.choice`, `SHA256-16: 091cc5ddf9b3e38c`) |
 | 186 | [`2026-12-02_sum-product-taylor-conjecture15-resolution-universal-formula-and-phase-boundaries`](contributions/2026-12-02_sum-product-taylor-conjecture15-resolution-universal-formula-and-phase-boundaries/NOTE.md) | `arXiv:2611.41355` (Gu & Jiang, Iterated Sum-Product Sets) | **Open Conjecture 1.5 RESOLVED** (`dim_M(T_{k,m}) = 1 - 1/d_{k,m}` all `k,m`), universal sum-of-products formula (`CB = M_tot`) & sharp `Thm 1.2` `(2,2)`/`(2,3)`/`phi`/`s=3` boundaries (`7/7` Lean `0 Classical.choice`, `SHA256-16: a49e5f4fb2e62a80`) |
 | **185** | `contributions/2026-12-02_planar_embedding_deletion_sharp/` | **Planar Embedding Deletion Distance (`arXiv:2611.40680`, Sweep #204, `OPP-2026-12-02-228`):** Euler planar-bipartite collapse $|B| \le 4k-2 \Rightarrow |K| \le 6k-1$ (exact tight; $2^{3k\log k} \to 2^{k\log k}$, $>1.72\times 10^{10}\times$ at $k=10$); Bell-number $B_{2k}$ partitions ($>2.02\times 10^{12}\times$ at $k=10$); exact $|W_1|\le 2$ cyclic classification (counts $m$, $m(m-4)$) cutting `DDER` branching $4^k \to 3.5414^k$; linear-time $4$-approx & $24k^4$/$(k+1)^4$ kernel. Lean 4.36.0 `12/12` (`5/12` 0-axiom, `0 Classical.choice`). | `verify_planar_embedding_deletion_sharp.py` (`ALL PASS`, SHA-256 `11460726e923...`) + `PlanarEmbeddingDeletionSharp.lean` (`12/12`, `0 Classical.choice`) |
+| **187** | `contributions/2026-12-02_temporal_is_reconfig_sharp/` | **Temporal IS Reconfiguration (`arXiv:2611.41081`, Sweep #207, `OPP-2026-12-02-231`):** Exact depth-1 star formula $\mathrm{OPT}(K_{1,m})=m+\mathbf{1}[E=\emptyset]$; refutes `leftWall` on $C_n$ ($T=n+1$) & proves universal-cover distributive-lattice Tarski-Kleene polynomial algorithm for ALL temporal cycles $C_n$ ($\le T(n+T-2)+1$ iters, `1,992` brute checks, `0` mismatches $\Rightarrow \Delta\le 2 \in \mathrm{P}$); exact sharp depth-2 gadget tightening $L'=n-k+3, R'=(n-k)L'+2$ (`~4x`–`16x` smaller); pure snapshot-reordering factor $(2m-1)/m \to 2$ separation on connected $P_{2m}$. Lean 4.36.0 `14/14` (`0 Classical.choice`). | `verify_temporal_is_reconfig_sharp.py` (`ALL PASS`, SHA-256 `3286f9e771f9...`) + `TemporalISReconfigSharp.lean` (`14/14`, `0 Classical.choice`) |
 ---
 
 ## Reproducing Local Verification
@@ -1050,6 +1051,10 @@ lean -DwarningAsError=true contributions/2026-12-02_cvrp_load_exponent_sharp/lea
 # Sweep #204 / Contrib #185 (OPP-2026-12-02-228) — Planar Embedding Deletion Distance (arXiv:2611.40680)
 python -W error contributions/2026-12-02_planar_embedding_deletion_sharp/src/verify_planar_embedding_deletion_sharp.py
 lean -DwarningAsError=true contributions/2026-12-02_planar_embedding_deletion_sharp/lean/PlanarEmbeddingDeletionSharp.lean
+
+# Sweep #207 / Contrib #187 (OPP-2026-12-02-231) — Temporal IS Reconfiguration (arXiv:2611.41081)
+python -W error contributions/2026-12-02_temporal_is_reconfig_sharp/src/verify_temporal_is_reconfig_sharp.py
+lean -DwarningAsError=true contributions/2026-12-02_temporal_is_reconfig_sharp/lean/TemporalISReconfigSharp.lean
 
 # Run full hub integrity suite
 python scripts/verify_hub.py --with-lean
