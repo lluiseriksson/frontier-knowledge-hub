@@ -1,0 +1,95 @@
+{
+  "overall": "ALL PASS",
+  "part1_baxter_4factor_and_zero_float_claim45": {
+    "N_exact_baxter_terms": 120,
+    "phase_transition_q3_lt_1_lt_q4_proved_zero_float": true,
+    "q3_certified_upper_bound_lt_1": "921/1000",
+    "q4_certified_lower_bound_gt_1": "158/125",
+    "rho_P_bracket_decimal6": [
+      "0.181172",
+      "0.181176"
+    ]
+  },
+  "part2_guillotine_surd_and_sign_flip": {
+    "guillotine_sandwich_d2_to_100_verified": 99,
+    "table1_general_d4_to_9_sign_flip_certified": {
+      "4": {
+        "gamma_bar_gt_4d_minus_2": false,
+        "gamma_d_gt_4d_minus_2_plus_1_over_4d": true,
+        "matches_table1_to_1e_4": true
+      },
+      "5": {
+        "gamma_bar_gt_4d_minus_2": false,
+        "gamma_d_gt_4d_minus_2_plus_1_over_4d": true,
+        "matches_table1_to_1e_4": true
+      },
+      "6": {
+        "gamma_bar_gt_4d_minus_2": false,
+        "gamma_d_gt_4d_minus_2_plus_1_over_4d": true,
+        "matches_table1_to_1e_4": true
+      },
+      "7": {
+        "gamma_bar_gt_4d_minus_2": false,
+        "gamma_d_gt_4d_minus_2_plus_1_over_4d": true,
+        "matches_table1_to_1e_4": true
+      },
+      "8": {
+        "gamma_bar_gt_4d_minus_2": false,
+        "gamma_d_gt_4d_minus_2_plus_1_over_4d": true,
+        "matches_table1_to_1e_4": true
+      },
+      "9": {
+        "gamma_bar_gt_4d_minus_2": false,
+        "gamma_d_gt_4d_minus_2_plus_1_over_4d": true,
+        "matches_table1_to_1e_4": true
+      }
+    },
+    "table1_guillotine_d2_to_9_exact_match": true
+  },
+  "part3_exact_series_F3_F4_and_typo": {
+    "F3_all_22_terms_exact_match": true,
+    "F3_bivariate_u_t1_to_t9_exact_match": true,
+    "F3_coeff_22": 9939681576142913943,
+    "F4_new_exact_coeffs_t1_to_t15": [
+      1,
+      4,
+      28,
+      244,
+      2392,
+      25204,
+      278788,
+      3193204,
+      37547284,
+      450627808,
+      5497697848,
+      67979951368,
+      850063243936,
+      10731172309420,
+      136578566919220
+    ],
+    "P_coeffs_y5_to_y15": [
+      2,
+      0,
+      12,
+      24,
+      116,
+      418,
+      1722,
+      7046,
+      29774,
+      127756,
+      557812
+    ],
+    "line_1036_typo_verified": {
+      "true_at_y_1_10": "4/55",
+      "typo_at_y_1_10": "-179/1210"
+    }
+  },
+  "part4_trivariate_F3_audit": {
+    "symmetries_and_prime_5block_weight_exact": true,
+    "trivariate_F3_xyz_t1_to_t5_points_verified": 27
+  },
+  "sha256": "b1d25de410aaef34eae289c5969e9dfe1a150a05d81d959cecd625a57623e33f",
+  "target_paper": "arXiv:2612.01989",
+  "title": "Zero-Float Rational Proof of the d=3 -> d=4 Phase Transition (q_3 < 1 < q_4), Exact Guillotine Growth Surd gamma_bar_d, 1/d Sign-Flip Algebra (4d-2 +/- 1/(4d)), Exact 22-Term F_3(t) + New F_4(t) Reconstruction & Line-1036 Typo Audit"
+}
