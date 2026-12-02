@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-02T07:17:58Z",
+  "updated_utc": "2026-12-02T07:43:10Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -11321,8 +11321,64 @@
       },
       "status": "verified",
       "verified_utc": "2026-12-02T07:17:58Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S261-01",
+      "title": "Edge-Saving Clone-Exchange & Unconditional Zero-Uncovered-Pair Collapse for All Minimum (m,4,3)-Turan Families (m >= 21)",
+      "source_arxiv": "2612.00048",
+      "source_authors": [
+        "Vaibhav Suvagiya"
+      ],
+      "contribution": "contributions/2026-12-02_four_token_turan_uncovered_collapse",
+      "verification": {
+        "python": "contributions/2026-12-02_four_token_turan_uncovered_collapse/src/verify_four_token_turan_uncovered_collapse.py",
+        "python_sha16": "29ccbd0108a6858c",
+        "lean": "contributions/2026-12-02_four_token_turan_uncovered_collapse/lean/FourTokenTuranUncoveredCollapse.lean",
+        "lean_theorems": [
+          "FourTokenTuranUncoveredCollapse.binom2_and_binom3_identities",
+          "FourTokenTuranUncoveredCollapse.turan3_mod3_closed_forms",
+          "FourTokenTuranUncoveredCollapse.turan3_cubic_barrier_r0",
+          "FourTokenTuranUncoveredCollapse.turan3_cubic_barrier_r1",
+          "FourTokenTuranUncoveredCollapse.turan3_cubic_barrier_r2",
+          "FourTokenTuranUncoveredCollapse.turan3_universal_cubic_barrier_m_ge_21",
+          "FourTokenTuranUncoveredCollapse.caseB_low_degree_impossible_m_ge_10",
+          "FourTokenTuranUncoveredCollapse.zero_uncovered_pair_collapse_m_ge_21",
+          "FourTokenTuranUncoveredCollapse.clone_exchange_covering_correctness",
+          "FourTokenTuranUncoveredCollapse.turan_three_part_covers_every_4set"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T07:43:10Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S261-02",
+      "title": "Sharp (1-1/sqrt(2))m Star-Support Quadratic Bound, Extension of F_4(K_{2,m}) Domination to m=5 & Constructive 3-Stratum Proof",
+      "source_arxiv": "2612.00048",
+      "source_authors": [
+        "Vaibhav Suvagiya"
+      ],
+      "contribution": "contributions/2026-12-02_four_token_turan_uncovered_collapse",
+      "verification": {
+        "python": "contributions/2026-12-02_four_token_turan_uncovered_collapse/src/verify_four_token_turan_uncovered_collapse.py",
+        "python_sha16": "29ccbd0108a6858c",
+        "lean": "contributions/2026-12-02_four_token_turan_uncovered_collapse/lean/FourTokenTuranUncoveredCollapse.lean",
+        "lean_theorems": [
+          "FourTokenTuranUncoveredCollapse.zero_degree_vertex_impossible_m_ge_5",
+          "FourTokenTuranUncoveredCollapse.sharp_star_support_inequality_m_ge_5",
+          "FourTokenTuranUncoveredCollapse.sharp_star_support_implies_ceil_half_all_m_ge_5",
+          "FourTokenTuranUncoveredCollapse.sharp_star_support_strictly_beats_ceil_half_m_ge_9",
+          "FourTokenTuranUncoveredCollapse.sharp_star_support_ratio_m_ge_20",
+          "FourTokenTuranUncoveredCollapse.mantel_exact_bipartition_identity",
+          "FourTokenTuranUncoveredCollapse.four_token_k2m_domination_from_compatible_families",
+          "FourTokenTuranUncoveredCollapse.exact_domination_values_m5_to_m8_and_m5_witness"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T07:43:10Z"
     }
   ],
-  "updated_at": "2026-12-02T07:17:58Z",
-  "total_lemmas": 671
+  "updated_at": "2026-12-02T07:43:10Z",
+  "total_lemmas": 673
 }
