@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-02T09:00:06Z",
+  "updated_utc": "2026-12-02T09:28:58Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -12460,8 +12460,278 @@
       "axioms": [
         "propext"
       ]
+    },
+    {
+      "id": "LEMMA-2026-12-02-S284-01",
+      "title": "Author-Notifiable 16->12 Multicolor Edge Exponent & 32->24 Multiplicity Sharpening of Draganic-Sudakov via Floor-Rounding Miracle (u+2d)^2<8m & 4*2^t>(t+1)^2",
+      "source_arxiv": "2612.02430",
+      "source_authors": [
+        "Nemanja Dragani\u0107",
+        "Benny Sudakov"
+      ],
+      "contribution": "contributions/2026-12-02_ramsey-sparse-many-cliques-16-to-12-edge-exponent-and-lambda-half-sharpening",
+      "verification": {
+        "python": "contributions/2026-12-02_ramsey-sparse-many-cliques-16-to-12-edge-exponent-and-lambda-half-sharpening/src/verify_ramsey_sparse_many_cliques_sharp.py",
+        "python_sha16": "651f107887cdba9d",
+        "lean": "contributions/2026-12-02_ramsey-sparse-many-cliques-16-to-12-edge-exponent-and-lambda-half-sharpening/lean/RamseySparseManyCliquesSharp.lean",
+        "lean_theorems": [
+          "RamseySparseManyCliquesSharp.edges_two_variable_opt_and_floor_miracle",
+          "RamseySparseManyCliquesSharp.exp_dominates_quad_universal"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T09:28:57Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S284-02",
+      "title": "Active-Threshold Cubic SOS Optimum (lambda=1/2 -> 27/4 vs 8, Off-Diagonal 2n->n) & Universal Clique-Order Optimality q=4*Delta / {4*Delta-1, 4*Delta}",
+      "source_arxiv": "2612.02430",
+      "source_authors": [
+        "Nemanja Dragani\u0107",
+        "Benny Sudakov"
+      ],
+      "contribution": "contributions/2026-12-02_ramsey-sparse-many-cliques-16-to-12-edge-exponent-and-lambda-half-sharpening",
+      "verification": {
+        "python": "contributions/2026-12-02_ramsey-sparse-many-cliques-16-to-12-edge-exponent-and-lambda-half-sharpening/src/verify_ramsey_sparse_many_cliques_sharp.py",
+        "python_sha16": "651f107887cdba9d",
+        "lean": "contributions/2026-12-02_ramsey-sparse-many-cliques-16-to-12-edge-exponent-and-lambda-half-sharpening/lean/RamseySparseManyCliquesSharp.lean",
+        "lean_theorems": [
+          "RamseySparseManyCliquesSharp.active_threshold_cubic_sos_optimum",
+          "RamseySparseManyCliquesSharp.clique_order_exact_optimality",
+          "RamseySparseManyCliquesSharp.draganic_sudakov_sharpenings_witness"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T09:28:57Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S285-01",
+      "title": "Universal All-Even Cycle Parity Collapse (Lemma lemeleme), Doubly-Even Golay Lattice Evenness & Leech Sector-1 Rootlessness",
+      "source_arxiv": "2612.01912",
+      "source_authors": [
+        "Titus Pavlovic"
+      ],
+      "contribution": "contributions/2026-12-02_niemeier-a124-m24-fixed-point-sublattices-theta-identities-and-cusp-audits",
+      "verification": {
+        "python": "contributions/2026-12-02_niemeier-a124-m24-fixed-point-sublattices-theta-identities-and-cusp-audits/src/verify_niemeier_a124_m24_theta_identities.py",
+        "python_sha16": "ac38c9108e1de245",
+        "lean": "contributions/2026-12-02_niemeier-a124-m24-fixed-point-sublattices-theta-identities-and-cusp-audits/lean/NiemeierA124M24ThetaIdentities.lean",
+        "lean_theorems": [
+          "NiemeierA124M24ThetaIdentities.all_even_cycles_force_even_sum",
+          "NiemeierA124M24ThetaIdentities.golay_lattice_universal_evenness",
+          "NiemeierA124M24ThetaIdentities.leech_sector1_rootless_bound"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T09:28:57Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S285-02",
+      "title": "Niemeier N(A_1^24) Root-Count 2*chi_g Characterization, Direct q^10 Theta-Identity Enumeration & 11-Class Cusp-Order Audit",
+      "source_arxiv": "2612.01912",
+      "source_authors": [
+        "Titus Pavlovic"
+      ],
+      "contribution": "contributions/2026-12-02_niemeier-a124-m24-fixed-point-sublattices-theta-identities-and-cusp-audits",
+      "verification": {
+        "python": "contributions/2026-12-02_niemeier-a124-m24-fixed-point-sublattices-theta-identities-and-cusp-audits/src/verify_niemeier_a124_m24_theta_identities.py",
+        "python_sha16": "ac38c9108e1de245",
+        "lean": "contributions/2026-12-02_niemeier-a124-m24-fixed-point-sublattices-theta-identities-and-cusp-audits/lean/NiemeierA124M24ThetaIdentities.lean",
+        "lean_theorems": [
+          "NiemeierA124M24ThetaIdentities.niemeier_root_cycle_characterization",
+          "NiemeierA124M24ThetaIdentities.pavlovic_gram_determinants_and_cusps_witness"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T09:28:57Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S286-01",
+      "title": "Author-Notifiable Exponential (9/4)^n Robustness-Window Sharpening of Rhea Alexander Theorem 1 via Exact kappa(Q_0)=1/2 & Asymptotically Sharp Loewner Bound",
+      "source_arxiv": "2612.02405",
+      "source_authors": [
+        "Rhea Alexander"
+      ],
+      "contribution": "contributions/2026-12-02_gibbs-covariant-landau-streater-exponential-9-4-n-robustness-sharpening",
+      "verification": {
+        "python": "contributions/2026-12-02_gibbs-covariant-landau-streater-exponential-9-4-n-robustness-sharpening/src/verify_gibbs_covariant_landau_streater_work_cost.py",
+        "python_sha16": "36c5d1d352653660",
+        "lean": "contributions/2026-12-02_gibbs-covariant-landau-streater-exponential-9-4-n-robustness-sharpening/lean/GibbsCovariantLandauStreaterSharp.lean",
+        "lean_theorems": [
+          "GibbsCovariantLandauStreaterSharp.landau_streater_omega0_exact_kappa_half",
+          "GibbsCovariantLandauStreaterSharp.general_x_loewner_bound_sos_universal",
+          "GibbsCovariantLandauStreaterSharp.alexander_exponential_window_widening_witness"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T09:28:58Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S286-02",
+      "title": "Exact Gibbs & Trace Preservation Polynomial Identities for Generalized Landau-Streater Channel Q_Omega & Cauchy-Schwarz Factor Bound",
+      "source_arxiv": "2612.02405",
+      "source_authors": [
+        "Rhea Alexander"
+      ],
+      "contribution": "contributions/2026-12-02_gibbs-covariant-landau-streater-exponential-9-4-n-robustness-sharpening",
+      "verification": {
+        "python": "contributions/2026-12-02_gibbs-covariant-landau-streater-exponential-9-4-n-robustness-sharpening/src/verify_gibbs_covariant_landau_streater_work_cost.py",
+        "python_sha16": "36c5d1d352653660",
+        "lean": "contributions/2026-12-02_gibbs-covariant-landau-streater-exponential-9-4-n-robustness-sharpening/lean/GibbsCovariantLandauStreaterSharp.lean",
+        "lean_theorems": [
+          "GibbsCovariantLandauStreaterSharp.q_omega_gibbs_and_trace_preservation",
+          "GibbsCovariantLandauStreaterSharp.cauchy_schwarz_exact_factor_bound"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T09:28:58Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S287-01",
+      "title": "Exact Q(2^{1/3}) FCC/BCC Gram Duality Y_B^{-1}=W^T Y_F W, Universal Hermite Reduction Bounds (27*d1^3<=64*D^3, 2*d2^2<9*d1^2) & Exact 13,151-Box Covering Audit",
+      "source_arxiv": "2612.01679",
+      "source_authors": [
+        "Zhongpu Qiu",
+        "Xinyu Cheng",
+        "Hongxia Hao",
+        "Jiazhen Liu"
+      ],
+      "contribution": "contributions/2026-12-02_bcc-fcc-epstein-zeta-q2-cbrt-duality-hermite-bounds-and-13151-boxes",
+      "verification": {
+        "python": "contributions/2026-12-02_bcc-fcc-epstein-zeta-q2-cbrt-duality-hermite-bounds-and-13151-boxes/src/verify_bcc_fcc_epstein_zeta_duality_cusp_sharp.py",
+        "python_sha16": "5fad4556bd709e77",
+        "lean": "contributions/2026-12-02_bcc-fcc-epstein-zeta-q2-cbrt-duality-hermite-bounds-and-13151-boxes/lean/BCCFCCEpsteinZetaSharp.lean",
+        "lean_theorems": [
+          "BCCFCCEpsteinZetaSharp.fcc_bcc_exact_matrix_duality_and_eigenvalues",
+          "BCCFCCEpsteinZetaSharp.hermite_reduction_universal_bounds",
+          "BCCFCCEpsteinZetaSharp.epstein_zeta_spectral_and_cusp_constants_witness"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T09:28:58Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S287-02",
+      "title": "Exact Ewald Self-Duality Coexistence D(3/4)=0 & Universal 3D L_infty-Shell Count (2k+1)^3-(2k-1)^3=24k^2+2",
+      "source_arxiv": "2612.01679",
+      "source_authors": [
+        "Zhongpu Qiu",
+        "Xinyu Cheng",
+        "Hongxia Hao",
+        "Jiazhen Liu"
+      ],
+      "contribution": "contributions/2026-12-02_bcc-fcc-epstein-zeta-q2-cbrt-duality-hermite-bounds-and-13151-boxes",
+      "verification": {
+        "python": "contributions/2026-12-02_bcc-fcc-epstein-zeta-q2-cbrt-duality-hermite-bounds-and-13151-boxes/src/verify_bcc_fcc_epstein_zeta_duality_cusp_sharp.py",
+        "python_sha16": "5fad4556bd709e77",
+        "lean": "contributions/2026-12-02_bcc-fcc-epstein-zeta-q2-cbrt-duality-hermite-bounds-and-13151-boxes/lean/BCCFCCEpsteinZetaSharp.lean",
+        "lean_theorems": [
+          "BCCFCCEpsteinZetaSharp.ewald_self_duality_exact_coexistence",
+          "BCCFCCEpsteinZetaSharp.cubic_shell_count_24k2_plus_2"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T09:28:58Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S288-01",
+      "title": "Universal Abstract-Group Interval-Product & Rainbow-Path Equivalence & Falling-Factorial Exposure Bounds (Kuang-Wang)",
+      "source_arxiv": "2612.02209",
+      "source_authors": [
+        "Peiru Kuang",
+        "Yan Wang"
+      ],
+      "contribution": "contributions/2026-12-02_graham-rearrangement-finite-groups-nonabelian-audits-and-lll-exposure-core",
+      "verification": {
+        "python": "contributions/2026-12-02_graham-rearrangement-finite-groups-nonabelian-audits-and-lll-exposure-core/src/verify_graham_rearrangement_finite_groups_sharp.py",
+        "python_sha16": "8c53fc21d5a11fbb",
+        "lean": "contributions/2026-12-02_graham-rearrangement-finite-groups-nonabelian-audits-and-lll-exposure-core/lean/GrahamRearrangementFiniteGroupsSharp.lean",
+        "lean_theorems": [
+          "GrahamRearrangementFiniteGroupsSharp.interval_product_and_left_translation_equiv",
+          "GrahamRearrangementFiniteGroupsSharp.falling_factorial_exposure_bounds"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T09:28:58Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S288-02",
+      "title": "Universal Weierstrass/LLL Negative-Dependency Product Bound (eq:permutation-lll), Walk-Measure Bound & 285/285 Non-Abelian Graham Audits",
+      "source_arxiv": "2612.02209",
+      "source_authors": [
+        "Peiru Kuang",
+        "Yan Wang"
+      ],
+      "contribution": "contributions/2026-12-02_graham-rearrangement-finite-groups-nonabelian-audits-and-lll-exposure-core",
+      "verification": {
+        "python": "contributions/2026-12-02_graham-rearrangement-finite-groups-nonabelian-audits-and-lll-exposure-core/src/verify_graham_rearrangement_finite_groups_sharp.py",
+        "python_sha16": "8c53fc21d5a11fbb",
+        "lean": "contributions/2026-12-02_graham-rearrangement-finite-groups-nonabelian-audits-and-lll-exposure-core/lean/GrahamRearrangementFiniteGroupsSharp.lean",
+        "lean_theorems": [
+          "GrahamRearrangementFiniteGroupsSharp.weierstrass_lll_product_bound",
+          "GrahamRearrangementFiniteGroupsSharp.lazy_walk_measure_lower_bound",
+          "GrahamRearrangementFiniteGroupsSharp.kuang_wang_concrete_audits_witness"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T09:28:58Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S289-01",
+      "title": "Universal Intrinsic Quantum-Code Capacity Landscape Intersection (a_*(h), b_*(h)) & Ahlfors-beta Scaling Saturation (Lu-Ding)",
+      "source_arxiv": "2612.02388",
+      "source_authors": [
+        "Yimin Lu",
+        "Xuzhihan Ding"
+      ],
+      "contribution": "contributions/2026-12-02_intrinsic-geometry-quantum-codes-capacity-landscape-and-f2-toric-css-audits",
+      "verification": {
+        "python": "contributions/2026-12-02_intrinsic-geometry-quantum-codes-capacity-landscape-and-f2-toric-css-audits/src/verify_intrinsic_geometry_quantum_codes_capacity_sharp.py",
+        "python_sha16": "ce1524e4847087c0",
+        "lean": "contributions/2026-12-02_intrinsic-geometry-quantum-codes-capacity-landscape-and-f2-toric-css-audits/lean/IntrinsicGeometryQuantumCodesSharp.lean",
+        "lean_theorems": [
+          "IntrinsicGeometryQuantumCodesSharp.intrinsic_capacity_intersection_identity",
+          "IntrinsicGeometryQuantumCodesSharp.ahlfors_beta_css_scaling_saturation",
+          "IntrinsicGeometryQuantumCodesSharp.intrinsic_capacity_landscape_witness"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T09:28:58Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S289-02",
+      "title": "Universal Metric-Doubling Covering Iteration (eq:uniform-intrinsic-cover) & Exact F_2 2D/3D Toric CSS Rank & Ball-Growth Audits",
+      "source_arxiv": "2612.02388",
+      "source_authors": [
+        "Yimin Lu",
+        "Xuzhihan Ding"
+      ],
+      "contribution": "contributions/2026-12-02_intrinsic-geometry-quantum-codes-capacity-landscape-and-f2-toric-css-audits",
+      "verification": {
+        "python": "contributions/2026-12-02_intrinsic-geometry-quantum-codes-capacity-landscape-and-f2-toric-css-audits/src/verify_intrinsic_geometry_quantum_codes_capacity_sharp.py",
+        "python_sha16": "ce1524e4847087c0",
+        "lean": "contributions/2026-12-02_intrinsic-geometry-quantum-codes-capacity-landscape-and-f2-toric-css-audits/lean/IntrinsicGeometryQuantumCodesSharp.lean",
+        "lean_theorems": [
+          "IntrinsicGeometryQuantumCodesSharp.uniform_metric_doubling_iteration",
+          "IntrinsicGeometryQuantumCodesSharp.toric_css_rank_and_bpt_saturation"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T09:28:58Z"
     }
   ],
-  "updated_at": "2026-12-02T09:00:06Z",
-  "total_lemmas": 717
+  "updated_at": "2026-12-02T09:28:58Z",
+  "total_lemmas": 733
 }
