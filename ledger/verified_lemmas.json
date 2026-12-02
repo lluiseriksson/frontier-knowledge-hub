@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-02T09:37:51Z",
+  "updated_utc": "2026-12-02T10:09:03Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -12788,8 +12788,66 @@
       },
       "status": "verified",
       "verified_utc": "2026-12-02T09:37:51Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S291-01",
+      "title": "Sharp Uniform Bound d(N) < (35/2)^((n-1)/3) for All Binary RV Phylogenetic Networks via Constructive Spanning Star-Forest Coupling (23 Core Stars + theta=99/100 Borrowing)",
+      "source_arxiv": "2612.00047",
+      "source_authors": [
+        "Miquel Pons Viver"
+      ],
+      "contribution": "contributions/2026-12-02_rv_phylogenetic_trees_sharp_bounds_17_5_and_central_envelope",
+      "verification": {
+        "python": "contributions/2026-12-02_rv_phylogenetic_trees_sharp_bounds_17_5_and_central_envelope/src/verify_rv_phylogenetic_trees_sharp_bounds.py",
+        "python_sha16": "9b5231649db1049d",
+        "lean": "contributions/2026-12-02_rv_phylogenetic_trees_sharp_bounds_17_5_and_central_envelope/lean/RVPhylogeneticTreesSharpBounds.lean",
+        "lean_theorems": [
+          "RVPhylogeneticTreesSharpBounds.decoupling_step_exact_identity",
+          "RVPhylogeneticTreesSharpBounds.b1_exact_coupled_edge_gain",
+          "RVPhylogeneticTreesSharpBounds.tree_star_partition_induction",
+          "RVPhylogeneticTreesSharpBounds.all_23_core_stars_exact_cert",
+          "RVPhylogeneticTreesSharpBounds.uniform_17_5_isolated_core_borrowing",
+          "RVPhylogeneticTreesSharpBounds.uniform_17_5_noncore_universal_b1",
+          "RVPhylogeneticTreesSharpBounds.uniform_17_5_noncore_universal_b2_b3",
+          "RVPhylogeneticTreesSharpBounds.uniform_17_5_noncore_universal_b_ge_4",
+          "RVPhylogeneticTreesSharpBounds.uniform_17_5_master_product_bound"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T10:09:03Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S291-02",
+      "title": "Multi-Step Exponential Defect Bound (50/3)^(m/4)*(3/2)^(k/2) for 2k > m & Universal Exact Rational Central-Region Tangent Family (a0=2..9)",
+      "source_arxiv": "2612.00047",
+      "source_authors": [
+        "Miquel Pons Viver"
+      ],
+      "contribution": "contributions/2026-12-02_rv_phylogenetic_trees_sharp_bounds_17_5_and_central_envelope",
+      "verification": {
+        "python": "contributions/2026-12-02_rv_phylogenetic_trees_sharp_bounds_17_5_and_central_envelope/src/verify_rv_phylogenetic_trees_sharp_bounds.py",
+        "python_sha16": "9b5231649db1049d",
+        "lean": "contributions/2026-12-02_rv_phylogenetic_trees_sharp_bounds_17_5_and_central_envelope/lean/RVPhylogeneticTreesSharpBounds.lean",
+        "lean_theorems": [
+          "RVPhylogeneticTreesSharpBounds.component_budget_exact_identities",
+          "RVPhylogeneticTreesSharpBounds.max_deg2_greedy_matching_bound",
+          "RVPhylogeneticTreesSharpBounds.multistep_defect_incidence_bound",
+          "RVPhylogeneticTreesSharpBounds.multistep_defect_local_universal",
+          "RVPhylogeneticTreesSharpBounds.multistep_defect_master_bound",
+          "RVPhylogeneticTreesSharpBounds.b1_log_concavity_universal",
+          "RVPhylogeneticTreesSharpBounds.central_tangent_23_universal",
+          "RVPhylogeneticTreesSharpBounds.central_tangent_34_universal",
+          "RVPhylogeneticTreesSharpBounds.central_tangent_45_finite_and_tail_cert",
+          "RVPhylogeneticTreesSharpBounds.paths_cycles_independent_set_poly_cert",
+          "RVPhylogeneticTreesSharpBounds.strict_improvement_over_pons_viver_witnesses"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T10:09:03Z"
     }
   ],
-  "updated_at": "2026-12-02T09:37:51Z",
-  "total_lemmas": 735
+  "updated_at": "2026-12-02T10:09:03Z",
+  "total_lemmas": 737
 }

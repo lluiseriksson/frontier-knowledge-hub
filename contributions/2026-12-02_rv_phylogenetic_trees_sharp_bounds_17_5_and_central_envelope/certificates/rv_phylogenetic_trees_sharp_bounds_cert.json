@@ -1,0 +1,148 @@
+{
+  "author": "Miquel Pons Viver",
+  "paper": "arXiv:2612.00047",
+  "sha256": "9b5231649db1049d8cb33011c49b028d39ceda78473346f7c770febac3973ca1",
+  "theorem_a_uniform_17_5": {
+    "a_step": "6590361045807/3200000000000",
+    "beta_sixth": "35/16",
+    "gamma_cubed": "35/2",
+    "noncore_checked": 462,
+    "pass": true,
+    "stars_checked": 23,
+    "theta": "99/100",
+    "unique_equality_star": "(3, (3,))"
+  },
+  "theorem_b_multistep_defect": {
+    "components_checked": 462,
+    "k_base_squared": "3/2",
+    "m_base_fourth": "50/3",
+    "pass": true,
+    "paths_cycles_checked_up_to": 16,
+    "step_a": "9/4",
+    "step_b": "675/8",
+    "unique_equality_component": [
+      3,
+      1
+    ]
+  },
+  "theorem_c_central_tangents": {
+    "flagship_a0_2": {
+      "R": "6/5",
+      "X": "125/144",
+      "Y": "10368/3125",
+      "checked_triples": 4183
+    },
+    "flagship_a0_3": {
+      "R": "9/8",
+      "X": "256/243",
+      "Y": "19683/8192",
+      "checked_triples": 4183
+    },
+    "flagship_a0_4": {
+      "R": "29/27",
+      "X": "14348907/11316496",
+      "Y": "19034346272/10460353203",
+      "checked_triples": 4183
+    },
+    "pass": true,
+    "strict_dominance_grid": [
+      {
+        "strictly_beats_PV": true,
+        "theta": "13/10",
+        "winner": "ThmC_a0=6"
+      },
+      {
+        "strictly_beats_PV": true,
+        "theta": "14/10",
+        "winner": "ThmC_a0=4"
+      },
+      {
+        "strictly_beats_PV": true,
+        "theta": "15/10",
+        "winner": "ThmA_17.5"
+      },
+      {
+        "strictly_beats_PV": true,
+        "theta": "16/10",
+        "winner": "ThmA_17.5"
+      },
+      {
+        "strictly_beats_PV": true,
+        "theta": "17/10",
+        "winner": "ThmA_17.5"
+      },
+      {
+        "strictly_beats_PV": true,
+        "theta": "18/10",
+        "winner": "ThmC_a0=2"
+      },
+      {
+        "strictly_beats_PV": true,
+        "theta": "19/10",
+        "winner": "ThmB_50_3"
+      },
+      {
+        "strictly_beats_PV": true,
+        "theta": "20/10",
+        "winner": "ThmB_50_3"
+      },
+      {
+        "strictly_beats_PV": true,
+        "theta": "21/10",
+        "winner": "ThmB_50_3"
+      },
+      {
+        "strictly_beats_PV": true,
+        "theta": "22/10",
+        "winner": "ThmB_50_3"
+      },
+      {
+        "strictly_beats_PV": true,
+        "theta": "23/10",
+        "winner": "ThmB_50_3"
+      },
+      {
+        "strictly_beats_PV": true,
+        "theta": "24/10",
+        "winner": "ThmB_50_3"
+      }
+    ],
+    "tangents_certified": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  "theorem_d_seeds_and_templates": {
+    "pass": true,
+    "seed_adjacent_5_leaf": {
+      "fibres": {
+        "1": 26,
+        "2": 2
+      },
+      "states": 30,
+      "trees": 28
+    },
+    "seed_adjacent_6_leaf": {
+      "fibres": {
+        "1": 58,
+        "2": 1
+      },
+      "states": 60,
+      "trees": 59
+    },
+    "seed_boundary_5_leaf": {
+      "states": 25,
+      "trees": 24
+    },
+    "template_4_leaf": 8,
+    "template_7_agree3": 10,
+    "template_7_agree4": 3,
+    "template_7_leaf": 128
+  }
+}
