@@ -1,0 +1,86 @@
+{
+  "sha256": "cf9f0ae4277d4dd4b9653e61fac7e92aa7b09a2eaff70b3e3d9476abe37556fd",
+  "status": "ALL PASS",
+  "target_paper": "arXiv:2612.00043",
+  "test1_equality_filters_5k_to_2k": {
+    "b2_exact_minimax_k0_k1": [
+      3,
+      4
+    ],
+    "descent_bound_d_le_k_verified": true,
+    "exhaustive_instances_b1_to_6": 19530,
+    "lu_max_excess_over_3k": 0,
+    "lu_max_ratio_excess_over_k": "3",
+    "status": "PASS",
+    "v1_max_excess_over_kminus_2kplus": 0,
+    "v1_max_ratio_excess_over_k": "2",
+    "v2_max_excess_over_2kminus_3halfkplus": 0,
+    "v2_max_ratio_excess_over_k": "2"
+  },
+  "test2_prefix_substitutions_boyer_moore": {
+    "cases_tested": 690,
+    "exact_3e_tightness_witnessed": true,
+    "max_non_q_gaps_per_e": "3",
+    "max_wrong_bm_repeats_per_e": "4",
+    "status": "PASS"
+  },
+  "test3_two_tier_virtual_rank_dict": {
+    "cases": [
+      {
+        "Q": 8,
+        "comparisons": 17,
+        "e": 0,
+        "log2_Q_fact_floor": 15,
+        "q": 8,
+        "word_ops": 48
+      },
+      {
+        "Q": 18,
+        "comparisons": 56,
+        "e": 2,
+        "log2_Q_fact_floor": 52,
+        "q": 16,
+        "word_ops": 205
+      },
+      {
+        "Q": 36,
+        "comparisons": 144,
+        "e": 4,
+        "log2_Q_fact_floor": 138,
+        "q": 32,
+        "word_ops": 476
+      },
+      {
+        "Q": 72,
+        "comparisons": 375,
+        "e": 8,
+        "log2_Q_fact_floor": 344,
+        "q": 64,
+        "word_ops": 1095
+      },
+      {
+        "Q": 144,
+        "comparisons": 876,
+        "e": 16,
+        "log2_Q_fact_floor": 829,
+        "q": 128,
+        "word_ops": 2497
+      },
+      {
+        "Q": 264,
+        "comparisons": 1769,
+        "e": 8,
+        "log2_Q_fact_floor": 1748,
+        "q": 256,
+        "word_ops": 3637
+      }
+    ],
+    "status": "PASS"
+  },
+  "test4_universal_packing_and_staircase": {
+    "packing_subset_L_checks": 24570,
+    "staircase_exact_checks": 3800,
+    "status": "PASS"
+  },
+  "title": "Optimal 2k Online Equality Filtering, Prefix-Perturbed Period Recovery (3e/6e), Two-Tier Virtual-Rank Dictionary & Universal Packing Proofs"
+}

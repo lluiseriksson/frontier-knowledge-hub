@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-02T08:56:01Z",
+  "updated_utc": "2026-12-02T09:00:06Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -12368,8 +12368,66 @@
       },
       "status": "verified",
       "verified_utc": "2026-12-02T08:56:01Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S283-01",
+      "title": "Exact Circle Descent Bound d<=k (5k->3k) and Online Stack Equality Filters V1 (b+1+k_-+2k_+<=b+1+2k) & V2 (b+1+2k_-+floor(3k_+/2))",
+      "source_arxiv": "2612.00043",
+      "source_authors": [
+        "Shunqi Lu"
+      ],
+      "contribution": "contributions/2026-12-02_stable_sorting_lookahead_sharp",
+      "verification": {
+        "python": "contributions/2026-12-02_stable_sorting_lookahead_sharp/src/verify_stable_sorting_lookahead_sharp.py",
+        "python_sha16": "cf9f0ae4277d4dd4",
+        "lean": "contributions/2026-12-02_stable_sorting_lookahead_sharp/lean/StableSortingLookaheadSharp.lean",
+        "lean_theorems": [
+          "StableSortingLookaheadSharp.descent_dichotomy_witness",
+          "StableSortingLookaheadSharp.circle_descents_le_mismatches",
+          "StableSortingLookaheadSharp.lu_circle_peel_tightened_3k",
+          "StableSortingLookaheadSharp.stack_v1_invariant_and_correctness",
+          "StableSortingLookaheadSharp.stack_v1_exact_2k_comparison_bound",
+          "StableSortingLookaheadSharp.stack_v2_exact_3half_kplus_bound",
+          "StableSortingLookaheadSharp.strong_connectivity_k0_lower_bound"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T09:00:06Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S283-02",
+      "title": "Exact 3e Gap-Deviation & 6e Boyer-Moore Prefix-Perturbed Period Recovery, Two-Tier Virtual-Rank Dictionary, and Universal Greedy Packing & Deletion Theorems",
+      "source_arxiv": "2612.00043",
+      "source_authors": [
+        "Shunqi Lu"
+      ],
+      "contribution": "contributions/2026-12-02_stable_sorting_lookahead_sharp",
+      "verification": {
+        "python": "contributions/2026-12-02_stable_sorting_lookahead_sharp/src/verify_stable_sorting_lookahead_sharp.py",
+        "python_sha16": "cf9f0ae4277d4dd4",
+        "lean": "contributions/2026-12-02_stable_sorting_lookahead_sharp/lean/StableSortingLookaheadSharp.lean",
+        "lean_theorems": [
+          "StableSortingLookaheadSharp.non_multiple_gap_requires_substitution",
+          "StableSortingLookaheadSharp.strict_multiple_gap_forces_m_minus_1_substitutions",
+          "StableSortingLookaheadSharp.exact_gap_deviation_3e_bound",
+          "StableSortingLookaheadSharp.boyer_moore_exact_invariant",
+          "StableSortingLookaheadSharp.prefix_substitution_first_repeat_zero_waste",
+          "StableSortingLookaheadSharp.two_tier_virtual_rank_bijection",
+          "StableSortingLookaheadSharp.merge_sort_exact_tight_bound",
+          "StableSortingLookaheadSharp.dictionary_work_strict_dominance",
+          "StableSortingLookaheadSharp.greedy_packing_optimal_sorted",
+          "StableSortingLookaheadSharp.packing_single_deletion_inequality",
+          "StableSortingLookaheadSharp.packing_window_removal_inequality",
+          "StableSortingLookaheadSharp.period_staircase_exact_ceil_formula",
+          "StableSortingLookaheadSharp.stable_sorting_lookahead_concrete_witnesses"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T09:00:06Z"
     }
   ],
-  "updated_at": "2026-12-02T08:56:01Z",
-  "total_lemmas": 715
+  "updated_at": "2026-12-02T09:00:06Z",
+  "total_lemmas": 717
 }
