@@ -4610,6 +4610,22 @@
       "source_paper": "arXiv:2612.00687",
       "contribution": "contributions/2026-12-02_dense-golomb-rulers-exact-symmetric-discretization-zero-energy-error-and-critical-threshold",
       "summary": "Sharpens Lemma 6.1 to exact eps_m = 1/m - 5/(3m^2) + H_m/m^3 < 1/m (2x cut), constructs rational moment-matched nodes a_j^* = 3(j^4-(j-1)^4)/(4m(j^3-(j-1)^3)) achieving B_m^* = 4/3 with zero energy error and up to 126.5x smaller L_inf kernel error, and compresses Theorem 1.4's threshold from n>=1600 to n>=802 (2.00x) / n>=636 (2.52x); verified in Python (0/0/0) and Lean 4.36.0 (6/6, 0 Classical.choice, 1 axiom-free)."
+    },
+    {
+      "id": "OPP-2026-12-02-337",
+      "date": "2026-12-02",
+      "sweep": 311,
+      "contribution_number": 291,
+      "status": "verified_closed",
+      "node": "msi-knowledge-scout",
+      "paper": "arXiv:2612.00735",
+      "title": "Exact All-t Hall Ratio rho(G_t) = 11/3 (for ALL t >= 2), Sharp Affine Law 2|V(H)| <= 7*alpha(H) + 2, & Exact Period-2 Asymptotic Limit 7/2 for Zhou's Fractionally 4-Critical Planar Triangulations (Extending Sweep #307)",
+      "slug": "2026-12-02_fractionally_4_critical_planar_triangulations_exact_hall_ratio_and_lean_audit",
+      "python_sha256": "5a3289238d6c475a0e97114b0743438fb2f2ece7ab5d542b601061632c82937e",
+      "lean_theorems": 20,
+      "lean_classical_choice": 0,
+      "lean_axiom_free": 2,
+      "next_open_target": "Investigate whether smaller (<19v) 4-connected blocks achieve even lower uniform Hall ratio rho(G_t) < 7/2 while preserving chi_f = 4 criticality."
     }
   ],
   "updated_at": "2026-12-02T11:51:00Z",

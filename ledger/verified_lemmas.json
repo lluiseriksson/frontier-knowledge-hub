@@ -13571,6 +13571,186 @@
       "sha256_16": "7efd928896cce9f5",
       "status": "verified_python_and_lean4",
       "date": "2026-12-02"
+    },
+    {
+      "id": "Fractionally4CriticalTriangulationsSharp.block_A_edges_triangles_k4free_cert",
+      "contribution": 291,
+      "date": "2026-12-02",
+      "paper": "arXiv:2612.00735",
+      "file": "contributions/2026-12-02_fractionally_4_critical_planar_triangulations_exact_hall_ratio_and_lean_audit/lean/Fractionally4CriticalTriangulationsSharp.lean",
+      "axioms": "propext",
+      "description": "In-kernel audit of 19v, 51e, 34 triangles, 0 K_4, degs in [4,8], seam degs [7,7,8,8], sum W=24"
+    },
+    {
+      "id": "Fractionally4CriticalTriangulationsSharp.block_A_sigma_automorphism_and_port_swap_cert",
+      "contribution": 291,
+      "date": "2026-12-02",
+      "paper": "arXiv:2612.00735",
+      "file": "contributions/2026-12-02_fractionally_4_critical_planar_triangulations_exact_hall_ratio_and_lean_audit/lean/Fractionally4CriticalTriangulationsSharp.lean",
+      "axioms": "propext",
+      "description": "In-kernel audit of involution sigma fixing 1,8,10, preserving weights/edges, swapping P<->Q"
+    },
+    {
+      "id": "Fractionally4CriticalTriangulationsSharp.block_A_independent_set_S_size6_avoiding_ports_cert",
+      "contribution": 291,
+      "date": "2026-12-02",
+      "paper": "arXiv:2612.00735",
+      "file": "contributions/2026-12-02_fractionally_4_critical_planar_triangulations_exact_hall_ratio_and_lean_audit/lean/Fractionally4CriticalTriangulationsSharp.lean",
+      "axioms": "propext",
+      "description": "In-kernel audit of port-disjoint independent 6-set S={5,8,10,11,14,16}"
+    },
+    {
+      "id": "Fractionally4CriticalTriangulationsSharp.lemma2_part1_six_clique_covers_cert",
+      "contribution": 291,
+      "date": "2026-12-02",
+      "paper": "arXiv:2612.00735",
+      "file": "contributions/2026-12-02_fractionally_4_critical_planar_triangulations_exact_hall_ratio_and_lean_audit/lean/Fractionally4CriticalTriangulationsSharp.lean",
+      "axioms": "propext",
+      "description": "In-kernel audit of all 6 clique-cover rows in Section 3"
+    },
+    {
+      "id": "Fractionally4CriticalTriangulationsSharp.lemma2_part1_all_1060_indep_sets_cert",
+      "contribution": 291,
+      "date": "2026-12-02",
+      "paper": "arXiv:2612.00735",
+      "file": "contributions/2026-12-02_fractionally_4_critical_planar_triangulations_exact_hall_ratio_and_lean_audit/lean/Fractionally4CriticalTriangulationsSharp.lean",
+      "axioms": "propext",
+      "description": "Exhaustive in-kernel verification of w(I) <= 6 + dP + dQ over all 1,060 indep sets of A-eP-eQ"
+    },
+    {
+      "id": "Fractionally4CriticalTriangulationsSharp.lemma2_part2_six_four_colorings_cert",
+      "contribution": 291,
+      "date": "2026-12-02",
+      "paper": "arXiv:2612.00735",
+      "file": "contributions/2026-12-02_fractionally_4_critical_planar_triangulations_exact_hall_ratio_and_lean_audit/lean/Fractionally4CriticalTriangulationsSharp.lean",
+      "axioms": "propext",
+      "description": "In-kernel audit of all 6 proper 4-colorings of A+hP+hQ with class weight 6 and unit port hits"
+    },
+    {
+      "id": "Fractionally4CriticalTriangulationsSharp.lemma2_part2_nullspace_annihilation_cert",
+      "contribution": 291,
+      "date": "2026-12-02",
+      "paper": "arXiv:2612.00735",
+      "file": "contributions/2026-12-02_fractionally_4_critical_planar_triangulations_exact_hall_ratio_and_lean_audit/lean/Fractionally4CriticalTriangulationsSharp.lean",
+      "axioms": "propext",
+      "description": "In-kernel verification that 6*1_P-w and 6*1_Q-w annihilate all 17 incidence rows"
+    },
+    {
+      "id": "Fractionally4CriticalTriangulationsSharp.lemma2_part2_unimodular_17x17_inverse_cert",
+      "contribution": 291,
+      "date": "2026-12-02",
+      "paper": "arXiv:2612.00735",
+      "file": "contributions/2026-12-02_fractionally_4_critical_planar_triangulations_exact_hall_ratio_and_lean_audit/lean/Fractionally4CriticalTriangulationsSharp.lean",
+      "axioms": "propext",
+      "description": "In-kernel pure-Nat verification of exact 17x17 unimodular inverse M*M^{-1} = M^{-1}*M = I_17"
+    },
+    {
+      "id": "Fractionally4CriticalTriangulationsSharp.lemma2_part3_table1_first_14_orbits_cert",
+      "contribution": 291,
+      "date": "2026-12-02",
+      "paper": "arXiv:2612.00735",
+      "file": "contributions/2026-12-02_fractionally_4_critical_planar_triangulations_exact_hall_ratio_and_lean_audit/lean/Fractionally4CriticalTriangulationsSharp.lean",
+      "axioms": "propext",
+      "description": "In-kernel audit of first 14 orbit obstruction rows of Table 1"
+    },
+    {
+      "id": "Fractionally4CriticalTriangulationsSharp.lemma2_part3_table1_last_13_orbits_and_51_edge_cover_cert",
+      "contribution": 291,
+      "date": "2026-12-02",
+      "paper": "arXiv:2612.00735",
+      "file": "contributions/2026-12-02_fractionally_4_critical_planar_triangulations_exact_hall_ratio_and_lean_audit/lean/Fractionally4CriticalTriangulationsSharp.lean",
+      "axioms": "propext",
+      "description": "In-kernel audit of rows 15-27 of Table 1 and full 51/51 edge coverage under sigma"
+    },
+    {
+      "id": "Fractionally4CriticalTriangulationsSharp.witness_H15_attains_15_4_on_G1_cert",
+      "contribution": 291,
+      "date": "2026-12-02",
+      "paper": "arXiv:2612.00735",
+      "file": "contributions/2026-12-02_fractionally_4_critical_planar_triangulations_exact_hall_ratio_and_lean_audit/lean/Fractionally4CriticalTriangulationsSharp.lean",
+      "axioms": "propext",
+      "description": "Exact independence number alpha(H_15)=4 on 15-vertex witness attaining rho(G_1) >= 15/4"
+    },
+    {
+      "id": "Fractionally4CriticalTriangulationsSharp.witness_H11_avoiding_Q_attains_11_3_all_t_cert",
+      "contribution": 291,
+      "date": "2026-12-02",
+      "paper": "arXiv:2612.00735",
+      "file": "contributions/2026-12-02_fractionally_4_critical_planar_triangulations_exact_hall_ratio_and_lean_audit/lean/Fractionally4CriticalTriangulationsSharp.lean",
+      "axioms": "propext",
+      "description": "Exact alpha(H_11)=3 on Q_1-avoiding 11-vertex witness attaining rho(G_t) >= 11/3 for ALL t >= 1"
+    },
+    {
+      "id": "Fractionally4CriticalTriangulationsSharp.cross_seam_bias_cancellation_universal",
+      "contribution": 291,
+      "date": "2026-12-02",
+      "paper": "arXiv:2612.00735",
+      "file": "contributions/2026-12-02_fractionally_4_critical_planar_triangulations_exact_hall_ratio_and_lean_audit/lean/Fractionally4CriticalTriangulationsSharp.lean",
+      "axioms": "none",
+      "description": "Zero-axiom proof of cross-seam bias cancellation dQ_i + dP_{i+1} = 0"
+    },
+    {
+      "id": "Fractionally4CriticalTriangulationsSharp.chain_weight_sum_and_order_universal",
+      "contribution": 291,
+      "date": "2026-12-02",
+      "paper": "arXiv:2612.00735",
+      "file": "contributions/2026-12-02_fractionally_4_critical_planar_triangulations_exact_hall_ratio_and_lean_audit/lean/Fractionally4CriticalTriangulationsSharp.lean",
+      "axioms": "propext, Quot.sound (0 Classical.choice)",
+      "description": "Universal induction for all t >= 1: |V(G_t)|=15t+4, 4*6t-|V|=9t-4>0, telescoping w(I) <= 6t"
+    },
+    {
+      "id": "Fractionally4CriticalTriangulationsSharp.affine_obstruction_rules_out_chi_f_4",
+      "contribution": 291,
+      "date": "2026-12-02",
+      "paper": "arXiv:2612.00735",
+      "file": "contributions/2026-12-02_fractionally_4_critical_planar_triangulations_exact_hall_ratio_and_lean_audit/lean/Fractionally4CriticalTriangulationsSharp.lean",
+      "axioms": "propext, Quot.sound (0 Classical.choice)",
+      "description": "Universal affine dual obstruction proof ruling out chi_f(K) = 4"
+    },
+    {
+      "id": "Fractionally4CriticalTriangulationsSharp.seam_pair_mass_positivity_and_trace_matching",
+      "contribution": 291,
+      "date": "2026-12-02",
+      "paper": "arXiv:2612.00735",
+      "file": "contributions/2026-12-02_fractionally_4_critical_planar_triangulations_exact_hall_ratio_and_lean_audit/lean/Fractionally4CriticalTriangulationsSharp.lean",
+      "axioms": "propext, Quot.sound (0 Classical.choice)",
+      "description": "Universal K_4-uv seam pair-mass positivity and padded trace distribution sum"
+    },
+    {
+      "id": "Fractionally4CriticalTriangulationsSharp.seam_dp_potential_induction_universal",
+      "contribution": 291,
+      "date": "2026-12-02",
+      "paper": "arXiv:2612.00735",
+      "file": "contributions/2026-12-02_fractionally_4_critical_planar_triangulations_exact_hall_ratio_and_lean_audit/lean/Fractionally4CriticalTriangulationsSharp.lean",
+      "axioms": "propext, Quot.sound (0 Classical.choice)",
+      "description": "Universal max-plus seam-DP potential induction for ALL chain lengths t >= 2"
+    },
+    {
+      "id": "Fractionally4CriticalTriangulationsSharp.hall_ratio_11_3_exact_and_uniform_gap_universal",
+      "contribution": 291,
+      "date": "2026-12-02",
+      "paper": "arXiv:2612.00735",
+      "file": "contributions/2026-12-02_fractionally_4_critical_planar_triangulations_exact_hall_ratio_and_lean_audit/lean/Fractionally4CriticalTriangulationsSharp.lean",
+      "axioms": "propext, Quot.sound (0 Classical.choice)",
+      "description": "Exact Hall ratio rho(G_t)=11/3 and constant uniform gap chi_f(G_t)-rho(G_t)=1/3 for all t >= 2"
+    },
+    {
+      "id": "Fractionally4CriticalTriangulationsSharp.affine_7_2_law_implies_large_subgraph_limit",
+      "contribution": 291,
+      "date": "2026-12-02",
+      "paper": "arXiv:2612.00735",
+      "file": "contributions/2026-12-02_fractionally_4_critical_planar_triangulations_exact_hall_ratio_and_lean_audit/lean/Fractionally4CriticalTriangulationsSharp.lean",
+      "axioms": "propext, Quot.sound (0 Classical.choice)",
+      "description": "Universal consequence of 2|V(H)| <= 7*alpha(H)+2: V/alpha <= 7/2 + 1/alpha (< 11/3 for alpha >= 7)"
+    },
+    {
+      "id": "Fractionally4CriticalTriangulationsSharp.periodic_cycle_7_2_exact_attainment_cert",
+      "contribution": 291,
+      "date": "2026-12-02",
+      "paper": "arXiv:2612.00735",
+      "file": "contributions/2026-12-02_fractionally_4_critical_planar_triangulations_exact_hall_ratio_and_lean_audit/lean/Fractionally4CriticalTriangulationsSharp.lean",
+      "axioms": "none",
+      "description": "Zero-axiom period-2 (14/4 = 7/2) cycle and exact 4-tier Hall hierarchy certificate"
     }
   ],
   "updated_at": "2026-12-02T11:51:00Z",
