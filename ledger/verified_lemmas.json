@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-02T07:43:10Z",
+  "updated_utc": "2026-12-02T07:43:22Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -11377,8 +11377,278 @@
       },
       "status": "verified",
       "verified_utc": "2026-12-02T07:43:10Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S262-01",
+      "title": "Calculus-Free Degree-5 SOS Proof of Universal 4:1 Adiabatic Drift Filter Optimum",
+      "source_arxiv": "2611.41911",
+      "source_authors": [
+        "Wonyong Chung"
+      ],
+      "contribution": "contributions/2026-12-02_adiabatic-drift-filter-degree5-sos-4to1-optimum-relativistic-drive-and-eq19-exponents",
+      "verification": {
+        "python": "contributions/2026-12-02_adiabatic-drift-filter-degree5-sos-4to1-optimum-relativistic-drive-and-eq19-exponents/src/verify_adiabatic_drift_filter_sharp.py",
+        "python_sha16": "aaf74fcbc29e27e1",
+        "lean": "contributions/2026-12-02_adiabatic-drift-filter-degree5-sos-4to1-optimum-relativistic-drive-and-eq19-exponents/lean/AdiabaticDriftFilterSharp.lean",
+        "lean_theorems": [
+          "AdiabaticDriftFilterSharp.optimum_4_to_1_degree5_sos_identity",
+          "AdiabaticDriftFilterSharp.optimum_4_to_1_unique_minimum"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T07:43:22Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S262-02",
+      "title": "Relativistic Drive Bounds, Finite-Exit Readout Monotonicity & Axiom-Free Eq. (19) Design Exponents",
+      "source_arxiv": "2611.41911",
+      "source_authors": [
+        "Wonyong Chung"
+      ],
+      "contribution": "contributions/2026-12-02_adiabatic-drift-filter-degree5-sos-4to1-optimum-relativistic-drive-and-eq19-exponents",
+      "verification": {
+        "python": "contributions/2026-12-02_adiabatic-drift-filter-degree5-sos-4to1-optimum-relativistic-drive-and-eq19-exponents/src/verify_adiabatic_drift_filter_sharp.py",
+        "python_sha16": "aaf74fcbc29e27e1",
+        "lean": "contributions/2026-12-02_adiabatic-drift-filter-degree5-sos-4to1-optimum-relativistic-drive-and-eq19-exponents/lean/AdiabaticDriftFilterSharp.lean",
+        "lean_theorems": [
+          "AdiabaticDriftFilterSharp.relativistic_drive_kappa_bounds",
+          "AdiabaticDriftFilterSharp.finite_exit_readout_weight_monotone",
+          "AdiabaticDriftFilterSharp.design_space_exponents_eq19_exact"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T07:43:22Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S263-01",
+      "title": "Universal x2..x7-Independent 6x6 Principal Pfaffian Theorem for All Six 7D Nilpotent Families",
+      "source_arxiv": "2611.41550",
+      "source_authors": [
+        "Vyacheslav M. Boyko",
+        "Vladyslav O. Leleka"
+      ],
+      "contribution": "contributions/2026-12-02_nilpotent-7d-lie-invariants-all-6-family-pfaffian-theorem-160-audit-and-quintic-casimir",
+      "verification": {
+        "python": "contributions/2026-12-02_nilpotent-7d-lie-invariants-all-6-family-pfaffian-theorem-160-audit-and-quintic-casimir/src/verify_nilpotent_7d_invariants_sharp.py",
+        "python_sha16": "6eafaf21a4c37881",
+        "lean": "contributions/2026-12-02_nilpotent-7d-lie-invariants-all-6-family-pfaffian-theorem-160-audit-and-quintic-casimir/lean/Nilpotent7DInvariantsSharp.lean",
+        "lean_theorems": [
+          "Nilpotent7DInvariantsSharp.pfaffian6_all_six_families_exact",
+          "Nilpotent7DInvariantsSharp.odd_dim_coadjoint_index_odd_and_pfaffian_jump"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T07:43:22Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S263-02",
+      "title": "Formal Symbolic Invariance X_i(F)=0 of Exceptional 7D Nilpotent Casimirs (Including Degree-5 Quintic) & 160-Algebra Census",
+      "source_arxiv": "2611.41550",
+      "source_authors": [
+        "Vyacheslav M. Boyko",
+        "Vladyslav O. Leleka"
+      ],
+      "contribution": "contributions/2026-12-02_nilpotent-7d-lie-invariants-all-6-family-pfaffian-theorem-160-audit-and-quintic-casimir",
+      "verification": {
+        "python": "contributions/2026-12-02_nilpotent-7d-lie-invariants-all-6-family-pfaffian-theorem-160-audit-and-quintic-casimir/src/verify_nilpotent_7d_invariants_sharp.py",
+        "python_sha16": "6eafaf21a4c37881",
+        "lean": "contributions/2026-12-02_nilpotent-7d-lie-invariants-all-6-family-pfaffian-theorem-160-audit-and-quintic-casimir/lean/Nilpotent7DInvariantsSharp.lean",
+        "lean_theorems": [
+          "Nilpotent7DInvariantsSharp.n7119_and_n7120_exceptional_casimirs_exact",
+          "Nilpotent7DInvariantsSharp.n7159_quintic_casimir_invariance_exact",
+          "Nilpotent7DInvariantsSharp.boyko_leleka_160_census_and_s3_orbit_exact"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T07:43:22Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S264-01",
+      "title": "8x Reserved-Prefix Reduction & < 16/15 Signed-Cancellation Overhead in Almost-Linear #Knapsack (Lemma 2.3)",
+      "source_arxiv": "2611.41067",
+      "source_authors": [
+        "Lin Chen",
+        "Biyou Ma",
+        "Yuchen Mao",
+        "Guochuan Zhang"
+      ],
+      "contribution": "contributions/2026-12-02_counting-knapsack-8x-prefix-reduction-16-15-cancellation-and-efron-stein-25-6",
+      "verification": {
+        "python": "contributions/2026-12-02_counting-knapsack-8x-prefix-reduction-16-15-cancellation-and-efron-stein-25-6/src/verify_counting_knapsack_sharp.py",
+        "python_sha16": "38b4e9164ee4b138",
+        "lean": "contributions/2026-12-02_counting-knapsack-8x-prefix-reduction-16-15-cancellation-and-efron-stein-25-6/lean/CountingKnapsackSharp.lean",
+        "lean_theorems": [
+          "CountingKnapsackSharp.amgm_partner_degree_fourfold_sharpening",
+          "CountingKnapsackSharp.prefix_size_eightfold_reduction_and_16_15_overhead",
+          "CountingKnapsackSharp.geometric_series_cancellation_bound"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T07:43:22Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S264-02",
+      "title": "Sharp 25n/6 Efron-Stein Balanced-Tilt Price Bound (Lemma 2.2) & Concrete Prefix Witness",
+      "source_arxiv": "2611.41067",
+      "source_authors": [
+        "Lin Chen",
+        "Biyou Ma",
+        "Yuchen Mao",
+        "Guochuan Zhang"
+      ],
+      "contribution": "contributions/2026-12-02_counting-knapsack-8x-prefix-reduction-16-15-cancellation-and-efron-stein-25-6",
+      "verification": {
+        "python": "contributions/2026-12-02_counting-knapsack-8x-prefix-reduction-16-15-cancellation-and-efron-stein-25-6/src/verify_counting_knapsack_sharp.py",
+        "python_sha16": "38b4e9164ee4b138",
+        "lean": "contributions/2026-12-02_counting-knapsack-8x-prefix-reduction-16-15-cancellation-and-efron-stein-25-6/lean/CountingKnapsackSharp.lean",
+        "lean_theorems": [
+          "CountingKnapsackSharp.efron_stein_balanced_tilt_sharp_25_over_6",
+          "CountingKnapsackSharp.cdf_compression_sandwich_and_concrete_witness"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T07:43:22Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S265-01",
+      "title": "Theorem 3.2 Exact Perfect-Square Discriminant Miracle (q=3(L-2), det=6) & Codegree Rational Equivalence (eq:cgproof-4)",
+      "source_arxiv": "2611.41011",
+      "source_authors": [
+        "Yang Xiao",
+        "Haotian Yang"
+      ],
+      "contribution": "contributions/2026-12-02_turan-spectra-number-fields-perfect-square-miracle-circulant-inverse-and-root-ordering",
+      "verification": {
+        "python": "contributions/2026-12-02_turan-spectra-number-fields-perfect-square-miracle-circulant-inverse-and-root-ordering/src/verify_turan_spectra_number_fields_sharp.py",
+        "python_sha16": "2554e532c69cabf3",
+        "lean": "contributions/2026-12-02_turan-spectra-number-fields-perfect-square-miracle-circulant-inverse-and-root-ordering/lean/TuranSpectraNumberFieldsSharp.lean",
+        "lean_theorems": [
+          "TuranSpectraNumberFieldsSharp.thm32_perfect_square_and_mobius_det_six",
+          "TuranSpectraNumberFieldsSharp.cgproof_eq4_codegree_rational_equivalence"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T07:43:22Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S265-02",
+      "title": "Termwise Real-Root Ordering Identity (eq:cgproof-6), Four-Block Product Tail Floor (>= 1/2) & Codegree Suspension Witness",
+      "source_arxiv": "2611.41011",
+      "source_authors": [
+        "Yang Xiao",
+        "Haotian Yang"
+      ],
+      "contribution": "contributions/2026-12-02_turan-spectra-number-fields-perfect-square-miracle-circulant-inverse-and-root-ordering",
+      "verification": {
+        "python": "contributions/2026-12-02_turan-spectra-number-fields-perfect-square-miracle-circulant-inverse-and-root-ordering/src/verify_turan_spectra_number_fields_sharp.py",
+        "python_sha16": "2554e532c69cabf3",
+        "lean": "contributions/2026-12-02_turan-spectra-number-fields-perfect-square-miracle-circulant-inverse-and-root-ordering/lean/TuranSpectraNumberFieldsSharp.lean",
+        "lean_theorems": [
+          "TuranSpectraNumberFieldsSharp.cgproof_eq6_real_root_ordering_termwise",
+          "TuranSpectraNumberFieldsSharp.four_block_tail_multiplier_sharp_lower_bound",
+          "TuranSpectraNumberFieldsSharp.codegree_suspension_step_and_mobius_witness"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T07:43:22Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S266-01",
+      "title": "Author-Notifiable Tilted-Bell Counterexample to Corollary 2 (eq. 4) & Complete Repaired 1D-Ancilla Rank-1 PSD IFF",
+      "source_arxiv": "2612.02410",
+      "source_authors": [
+        "Anna Honeycutt",
+        "Eric Chitambar"
+      ],
+      "contribution": "contributions/2026-12-02_minimal-ancilla-ud-corollary2-counterexample-repaired-iff-and-sylvester-rank",
+      "verification": {
+        "python": "contributions/2026-12-02_minimal-ancilla-ud-corollary2-counterexample-repaired-iff-and-sylvester-rank/src/verify_minimal_ancilla_ud_sharp.py",
+        "python_sha16": "905880a3febab655",
+        "lean": "contributions/2026-12-02_minimal-ancilla-ud-corollary2-counterexample-repaired-iff-and-sylvester-rank/lean/MinimalAncillaUDSharp.lean",
+        "lean_theorems": [
+          "MinimalAncillaUDSharp.corollary2_tilted_bell_counterexample",
+          "MinimalAncillaUDSharp.repaired_1d_ancilla_rank_one_outer_product",
+          "MinimalAncillaUDSharp.block_diagonal_two_blocks_needs_ancilla_ge_two"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T07:43:22Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S266-02",
+      "title": "Exact Sylvester Rank-(N-1) Determinant & Section IV.D Mirror-Symmetric / Lifted-Trine Audit",
+      "source_arxiv": "2612.02410",
+      "source_authors": [
+        "Anna Honeycutt",
+        "Eric Chitambar"
+      ],
+      "contribution": "contributions/2026-12-02_minimal-ancilla-ud-corollary2-counterexample-repaired-iff-and-sylvester-rank",
+      "verification": {
+        "python": "contributions/2026-12-02_minimal-ancilla-ud-corollary2-counterexample-repaired-iff-and-sylvester-rank/src/verify_minimal_ancilla_ud_sharp.py",
+        "python_sha16": "905880a3febab655",
+        "lean": "contributions/2026-12-02_minimal-ancilla-ud-corollary2-counterexample-repaired-iff-and-sylvester-rank/lean/MinimalAncillaUDSharp.lean",
+        "lean_theorems": [
+          "MinimalAncillaUDSharp.sec4c_sylvester_3x3_determinant_exact",
+          "MinimalAncillaUDSharp.mirror_symmetric_audit_and_lifted_trine_2copy_exact"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T07:43:22Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S267-01",
+      "title": "Pasten abc Subexponential Core: Sharpened K = D + q - 1 Degree-Drop Threshold & Universal Binomial Absorption Identity",
+      "source_arxiv": "2612.02284",
+      "source_authors": [
+        "Hector Pasten"
+      ],
+      "contribution": "contributions/2026-12-02_pasten-abc-subexp-injectivity-sharp-k-threshold-binomial-qadic-and-m2-range",
+      "verification": {
+        "python": "contributions/2026-12-02_pasten-abc-subexp-injectivity-sharp-k-threshold-binomial-qadic-and-m2-range/src/verify_pasten_abc_subexp_core.py",
+        "python_sha16": "43ae23422a0bc84c",
+        "lean": "contributions/2026-12-02_pasten-abc-subexp-injectivity-sharp-k-threshold-binomial-qadic-and-m2-range/lean/PastenABCSubexpCoreSharp.lean",
+        "lean_theorems": [
+          "PastenABCSubexpCoreSharp.pasten_degree_drop_sharp_threshold",
+          "PastenABCSubexpCoreSharp.pasten_binomial_absorption_identity"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T07:43:22Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S267-02",
+      "title": "Pasten Parity-Split Injection Bound (N_0 <= (m+1)2^m N_1), Sharp m=2 Height-Range Bound (<= 4) & Injectivity Witness",
+      "source_arxiv": "2612.02284",
+      "source_authors": [
+        "Hector Pasten"
+      ],
+      "contribution": "contributions/2026-12-02_pasten-abc-subexp-injectivity-sharp-k-threshold-binomial-qadic-and-m2-range",
+      "verification": {
+        "python": "contributions/2026-12-02_pasten-abc-subexp-injectivity-sharp-k-threshold-binomial-qadic-and-m2-range/src/verify_pasten_abc_subexp_core.py",
+        "python_sha16": "43ae23422a0bc84c",
+        "lean": "contributions/2026-12-02_pasten-abc-subexp-injectivity-sharp-k-threshold-binomial-qadic-and-m2-range/lean/PastenABCSubexpCoreSharp.lean",
+        "lean_theorems": [
+          "PastenABCSubexpCoreSharp.pasten_parity_split_injection_bound",
+          "PastenABCSubexpCoreSharp.pasten_height_range_sharp_at_m2",
+          "PastenABCSubexpCoreSharp.pasten_nonneg_shift_and_qadic_witness"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T07:43:22Z"
     }
   ],
-  "updated_at": "2026-12-02T07:43:10Z",
-  "total_lemmas": 673
+  "updated_at": "2026-12-02T07:43:22Z",
+  "total_lemmas": 685
 }
