@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-02T06:44:58Z",
+  "updated_utc": "2026-12-02T07:01:50Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -10932,8 +10932,68 @@
       },
       "status": "verified",
       "verified_utc": "2026-12-02T06:44:58Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S253-01",
+      "title": "Constructive Geometric Greedy Turn-Shielding Theorem & Staggered-Walk No-Jump Path Isolation",
+      "source_arxiv": "2612.00368",
+      "source_authors": [
+        "Moshe Lewenstein"
+      ],
+      "contribution": "contributions/2026-12-02_staggered_walk_nine_fourths_barrier",
+      "verification": {
+        "python": "contributions/2026-12-02_staggered_walk_nine_fourths_barrier/src/verify_staggered_walk_nine_fourths_barrier.py",
+        "python_sha16": "b655effbe87280c8",
+        "lean": "contributions/2026-12-02_staggered_walk_nine_fourths_barrier/lean/StaggeredWalkNineFourthsBarrier.lean",
+        "lean_theorems": [
+          "StaggeredWalkNineFourthsBarrier.greedy_right_scan_empty_when_shielded",
+          "StaggeredWalkNineFourthsBarrier.greedy_left_scan_empty_when_shielded",
+          "StaggeredWalkNineFourthsBarrier.greedy_step_preserves_right_shield",
+          "StaggeredWalkNineFourthsBarrier.greedy_step_preserves_left_shield",
+          "StaggeredWalkNineFourthsBarrier.greedy_multistep_right_shield",
+          "StaggeredWalkNineFourthsBarrier.greedy_multistep_left_shield",
+          "StaggeredWalkNineFourthsBarrier.staggered_no_jump_right_over_b",
+          "StaggeredWalkNineFourthsBarrier.staggered_no_jump_left_over_a",
+          "StaggeredWalkNineFourthsBarrier.staggered_path_stays_left_of_b",
+          "StaggeredWalkNineFourthsBarrier.staggered_path_stays_right_of_a"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T07:01:50Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S253-02",
+      "title": "Sharp Staggered-Walk Greedy Bound G <= 5H + 4T, Universal 4G - 9C + 5L <= -6T Barrier & Heterogeneous Tree Ceiling < 9/4",
+      "source_arxiv": "2612.00368",
+      "source_authors": [
+        "Moshe Lewenstein"
+      ],
+      "contribution": "contributions/2026-12-02_staggered_walk_nine_fourths_barrier",
+      "verification": {
+        "python": "contributions/2026-12-02_staggered_walk_nine_fourths_barrier/src/verify_staggered_walk_nine_fourths_barrier.py",
+        "python_sha16": "b655effbe87280c8",
+        "lean": "contributions/2026-12-02_staggered_walk_nine_fourths_barrier/lean/StaggeredWalkNineFourthsBarrier.lean",
+        "lean_theorems": [
+          "StaggeredWalkNineFourthsBarrier.staggered_walk_saving_identity_and_bound",
+          "StaggeredWalkNineFourthsBarrier.staggered_walk_unsubstituted_excess_sharp",
+          "StaggeredWalkNineFourthsBarrier.staggered_walk_nine_fourths_barrier",
+          "StaggeredWalkNineFourthsBarrier.staggered_walk_substitution_ratio_strictly_below_nine_fourths",
+          "StaggeredWalkNineFourthsBarrier.staggered_walk_one_cell_barrier",
+          "StaggeredWalkNineFourthsBarrier.lewenstein_sweep_sharpness_and_e2_T5_contrast",
+          "StaggeredWalkNineFourthsBarrier.heterogeneous_staggered_tree_barrier",
+          "StaggeredWalkNineFourthsBarrier.staggered_walk_cell_balance_implies_2L_le_m",
+          "StaggeredWalkNineFourthsBarrier.lewenstein_bitonic_recurrence_exact",
+          "StaggeredWalkNineFourthsBarrier.lewenstein_recursive_means_exact",
+          "StaggeredWalkNineFourthsBarrier.lewenstein_prefix_lengths_exact",
+          "StaggeredWalkNineFourthsBarrier.lewenstein_minimal_47_21_and_child_density_bound"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T07:01:50Z"
     }
   ],
-  "updated_at": "2026-12-02T06:44:58Z",
-  "total_lemmas": 655
+  "updated_at": "2026-12-02T07:01:50Z",
+  "total_lemmas": 657
 }
