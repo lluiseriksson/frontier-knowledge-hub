@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-02T08:20:39Z",
+  "updated_utc": "2026-12-02T08:24:08Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -11985,8 +11985,66 @@
       },
       "status": "verified",
       "verified_utc": "2026-12-02T08:20:39Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S275-01",
+      "title": "Resolution of Both Three-Gap Entropy Shortfall Blanks (<= 9/392 & >= 39/686) and Sharpened Variance Bounds (<= 9/280 & >= 13/98)",
+      "source_arxiv": "2612.00093",
+      "source_authors": [
+        "J. N. Ridley"
+      ],
+      "contribution": "contributions/2026-12-02_three_gap_entropy_markov_sharp",
+      "verification": {
+        "python": "contributions/2026-12-02_three_gap_entropy_markov_sharp/src/verify_three_gap_entropy_markov_sharp.py",
+        "python_sha16": "81e5fd50a6d66d99",
+        "lean": "contributions/2026-12-02_three_gap_entropy_markov_sharp/lean/ThreeGapEntropyMarkovSharp.lean",
+        "lean_theorems": [
+          "ThreeGapEntropyMarkovSharp.variance_midpoint_formula_exact",
+          "ThreeGapEntropyMarkovSharp.variance_midpoint_exact_polynomial_identity",
+          "ThreeGapEntropyMarkovSharp.variance_midpoint_universal_lower_13_98",
+          "ThreeGapEntropyMarkovSharp.entropy_midpoint_exact_polynomial_identity",
+          "ThreeGapEntropyMarkovSharp.entropy_midpoint_universal_lower_39_686",
+          "ThreeGapEntropyMarkovSharp.variance_last_ripple_square_completion",
+          "ThreeGapEntropyMarkovSharp.entropy_liminf_rational_and_derivative_kernel"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T08:24:08Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S275-02",
+      "title": "Exact Silver-Mean Discrepancy ((1+sqrt2)/2, (4+3*sqrt2)/4) & Hurwitz-Markov Imaginary Part (sqrt2) Extremizers, Sharpened Range (3/8, 72/61) & Line-225 Repair",
+      "source_arxiv": "2612.00093",
+      "source_authors": [
+        "J. N. Ridley"
+      ],
+      "contribution": "contributions/2026-12-02_three_gap_entropy_markov_sharp",
+      "verification": {
+        "python": "contributions/2026-12-02_three_gap_entropy_markov_sharp/src/verify_three_gap_entropy_markov_sharp.py",
+        "python_sha16": "81e5fd50a6d66d99",
+        "lean": "contributions/2026-12-02_three_gap_entropy_markov_sharp/lean/ThreeGapEntropyMarkovSharp.lean",
+        "lean_theorems": [
+          "ThreeGapEntropyMarkovSharp.discrepancy_liminf_rational_square_identity",
+          "ThreeGapEntropyMarkovSharp.discrepancy_liminf_universal_upper_bound",
+          "ThreeGapEntropyMarkovSharp.discrepancy_limsup_class3_q_ge_4",
+          "ThreeGapEntropyMarkovSharp.discrepancy_limsup_class3_q_eq_3",
+          "ThreeGapEntropyMarkovSharp.discrepancy_limsup_class21_gap",
+          "ThreeGapEntropyMarkovSharp.discrepancy_limsup_exact_silver_mean_hierarchy",
+          "ThreeGapEntropyMarkovSharp.cf_class21_tail_bounds",
+          "ThreeGapEntropyMarkovSharp.hurwitz_markov_class21_and_exact_sqrt2",
+          "ThreeGapEntropyMarkovSharp.variance_cubic_at_markov_threshold",
+          "ThreeGapEntropyMarkovSharp.range_monotonicity_repair_line225",
+          "ThreeGapEntropyMarkovSharp.range_limsup_sharpened_72_61",
+          "ThreeGapEntropyMarkovSharp.range_liminf_sharpened_3_8",
+          "ThreeGapEntropyMarkovSharp.complete_upgraded_table_strict_comparisons"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T08:24:08Z"
     }
   ],
-  "updated_at": "2026-12-02T08:20:39Z",
-  "total_lemmas": 699
+  "updated_at": "2026-12-02T08:24:08Z",
+  "total_lemmas": 701
 }

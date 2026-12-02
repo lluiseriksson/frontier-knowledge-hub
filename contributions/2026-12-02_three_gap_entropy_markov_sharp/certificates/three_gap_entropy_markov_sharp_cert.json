@@ -1,0 +1,36 @@
+{
+  "sha256": "81e5fd50a6d66d9952fd159cdbff9e20ff323007e89bb0a74b702af2ca295dd0",
+  "status": "ALL PASS",
+  "target_paper": "arXiv:2612.00093",
+  "test1_entropy_separation_exact_Q": {
+    "E_phi_hi_lt_5356_100000": true,
+    "E_phi_lo_gt_247_10000": true,
+    "non_phi_liminf_log_bound_lt_16_1000": true,
+    "non_phi_liminf_rational_bound": "9/392",
+    "non_phi_limsup_rational_bound": "39/686",
+    "status": "PASS",
+    "strict_gap_above_phi": "489/171500",
+    "strict_gap_below_phi": "853/490000"
+  },
+  "test2_exact_polynomial_certificates": {
+    "E_lower_bound": "39/686",
+    "V_lower_bound": "13/98",
+    "grid_points_verified": 625,
+    "status": "PASS"
+  },
+  "test3_exact_bounds_and_fixes": {
+    "D_class21_gap": "126/61",
+    "Im_class21_gap": "61/42",
+    "inf_limsup_D_exact": "(4 + 3*sqrt(2))/4",
+    "inf_limsup_Im_exact": "sqrt(2)",
+    "inf_limsup_R_sharp": "72/61",
+    "inf_limsup_V_sharp": "13/98",
+    "kl_rational_ineq_points_verified": 39,
+    "ridley_line225_monotonicity_fixed": true,
+    "status": "PASS",
+    "sup_liminf_D_exact": "(1 + sqrt(2))/2",
+    "sup_liminf_R_sharp": "3/8",
+    "sup_liminf_V_sharp": "9/280"
+  },
+  "title": "Complete Resolution of Three-Gap Entropy Shortfall Blanks, Exact Discrepancy & Hurwitz-Markov Extremizers, and Sharpened Range/Variance Bounds"
+}
