@@ -1,0 +1,38 @@
+{
+  "sha256": "ba3f3b653312c35ab3263e0395b4a8ab8d01d3614319ae9c7c849d9bfe07b84d",
+  "status": "ALL PASS",
+  "target_paper": "arXiv:2612.00059",
+  "test1_n3mod8_order8_anchor": {
+    "euler_pseudoprime_composites_verified": 0,
+    "exhaustive_H_size": null,
+    "exhaustive_accepted": null,
+    "exhaustive_ring_n": null,
+    "primes_verified": 570,
+    "sample_composites": [],
+    "status": "PASS"
+  },
+  "test2_n3mod4_universal_full_2part": {
+    "max_s_verified": 9,
+    "primes_verified": 279,
+    "status": "PASS"
+  },
+  "test3_omega5_frobenius_exact": {
+    "all_constant_1_for_omega_le_3": true,
+    "max_n": 200000,
+    "shape_configs_verified": {
+      "(2, 1, 1, 1)": 13432,
+      "(2, 2, 1)": 1984,
+      "(3, 1, 1)": 5852,
+      "(3, 2)": 98,
+      "(4, 1)": 910,
+      "(5,)": 4
+    },
+    "status": "PASS"
+  },
+  "test4_lemma5_and_qfc": {
+    "lemma5_strict_factor_cases": 96,
+    "qfc_numbers_below_200000": 0,
+    "status": "PASS"
+  },
+  "title": "Complete n=3 mod 4 Full 2-Part Ring Anchors, Exact Constant-1 Omega=5 Frobenius Kernel Bounds, QFC-k Obstructions & Sharpened Lemma 5"
+}

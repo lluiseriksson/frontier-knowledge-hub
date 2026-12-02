@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-02T08:24:08Z",
+  "updated_utc": "2026-12-02T08:41:23Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -12043,8 +12043,66 @@
       },
       "status": "verified",
       "verified_utc": "2026-12-02T08:24:08Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S276-01",
+      "title": "Complete n=3 mod 4 Full 2-Part Ring Anchors (Zero-Cost Order-8 Anchor Gamma_0=2^((n-3)/4)(1+X) for n=3 mod 8 + Universal Full-2^(s+1) Anchor for All n=3 mod 4) and -2 QR Filter",
+      "source_arxiv": "2612.00059",
+      "source_authors": [
+        "Alper Ferudun"
+      ],
+      "contribution": "contributions/2026-12-02_anchored_primality_n3mod4_omega5_sharp",
+      "verification": {
+        "python": "contributions/2026-12-02_anchored_primality_n3mod4_omega5_sharp/src/verify_anchored_primality_n3mod4_omega5_sharp.py",
+        "python_sha16": "ba3f3b653312c35a",
+        "lean": "contributions/2026-12-02_anchored_primality_n3mod4_omega5_sharp/lean/AnchoredPrimalityN3Mod4Omega5Sharp.lean",
+        "lean_theorems": [
+          "AnchoredPrimalityN3Mod4Omega5Sharp.ring_mul_assoc_and_comm",
+          "AnchoredPrimalityN3Mod4Omega5Sharp.ring_conj_homomorphism",
+          "AnchoredPrimalityN3Mod4Omega5Sharp.n3mod8_gamma0_square_and_order8",
+          "AnchoredPrimalityN3Mod4Omega5Sharp.n3mod8_gamma0_in_frobenius_kernel",
+          "AnchoredPrimalityN3Mod4Omega5Sharp.n3mod8_gamma0_four_odd_powers",
+          "AnchoredPrimalityN3Mod4Omega5Sharp.n3mod4_universal_gamma0_properties",
+          "AnchoredPrimalityN3Mod4Omega5Sharp.n3mod8_minus2_square_obstruction"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T08:41:23Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S276-02",
+      "title": "Exact Constant-1 (Omega=5, omega<=3) Frobenius Kernel Bounds, (5,4) Two-Split Bound & p=3 Exclusion, QFC-k Obstructions, and Sharpened Lemma 5 Strict Factor",
+      "source_arxiv": "2612.00059",
+      "source_authors": [
+        "Alper Ferudun"
+      ],
+      "contribution": "contributions/2026-12-02_anchored_primality_n3mod4_omega5_sharp",
+      "verification": {
+        "python": "contributions/2026-12-02_anchored_primality_n3mod4_omega5_sharp/src/verify_anchored_primality_n3mod4_omega5_sharp.py",
+        "python_sha16": "ba3f3b653312c35a",
+        "lean": "contributions/2026-12-02_anchored_primality_n3mod4_omega5_sharp/lean/AnchoredPrimalityN3Mod4Omega5Sharp.lean",
+        "lean_theorems": [
+          "AnchoredPrimalityN3Mod4Omega5Sharp.inert_local_kernel_universal_bound",
+          "AnchoredPrimalityN3Mod4Omega5Sharp.split_local_kernel_universal_bound",
+          "AnchoredPrimalityN3Mod4Omega5Sharp.omega5_shape_5_bound",
+          "AnchoredPrimalityN3Mod4Omega5Sharp.omega5_shape_41_bound",
+          "AnchoredPrimalityN3Mod4Omega5Sharp.omega5_shape_32_bound",
+          "AnchoredPrimalityN3Mod4Omega5Sharp.omega5_shape_221_bound",
+          "AnchoredPrimalityN3Mod4Omega5Sharp.omega5_shape_311_bound",
+          "AnchoredPrimalityN3Mod4Omega5Sharp.omega5_shape_2111_two_split_bound",
+          "AnchoredPrimalityN3Mod4Omega5Sharp.qfc_k2_and_k3_impossible",
+          "AnchoredPrimalityN3Mod4Omega5Sharp.qfc_prime3_excluded_and_mod24",
+          "AnchoredPrimalityN3Mod4Omega5Sharp.qfc_korselt_frobenius_and_p5_bound",
+          "AnchoredPrimalityN3Mod4Omega5Sharp.lemma5_partial_anchor_exact_and_sharp",
+          "AnchoredPrimalityN3Mod4Omega5Sharp.millennium_1000_concrete_witnesses"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T08:41:23Z"
     }
   ],
-  "updated_at": "2026-12-02T08:24:08Z",
-  "total_lemmas": 701
+  "updated_at": "2026-12-02T08:41:23Z",
+  "total_lemmas": 703
 }
