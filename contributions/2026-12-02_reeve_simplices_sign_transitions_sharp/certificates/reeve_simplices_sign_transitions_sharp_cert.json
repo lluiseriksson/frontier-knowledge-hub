@@ -1,0 +1,70 @@
+{
+  "authors": "Dongkyu Lim & Abdelmejid Bayad",
+  "overall": "ALL PASS",
+  "paper": "arXiv:2612.01096",
+  "results": {
+    "test1_darroch_negative_block_law": {
+      "additional_zeros_d3_to_d100": 0,
+      "dimensions_verified": 98,
+      "exact_jump_dimensions": {
+        "even_N=1": 4,
+        "even_N=2": 26,
+        "odd_N=1": 3,
+        "odd_N=2": 9,
+        "odd_N=3": 73
+      },
+      "status": "PASS"
+    },
+    "test2_Qd_dimension_uniform_and_parity_split": {
+      "dimensions_verified": "3..36",
+      "max_delta_even_a_ge_1": "107852408199241298/61467678851714135",
+      "max_delta_odd_a_ge_1": "3",
+      "oscillation_events_d3_to_d36": [
+        {
+          "Q_d": 152,
+          "d": 6,
+          "first_neg": 149,
+          "osc": 3
+        },
+        {
+          "Q_d": 369,
+          "d": 7,
+          "first_neg": 366,
+          "osc": 3
+        },
+        {
+          "Q_d": 36800,
+          "d": 27,
+          "first_neg": 36776,
+          "osc": 24
+        },
+        {
+          "Q_d": 56916,
+          "d": 36,
+          "first_neg": 56883,
+          "osc": 33
+        }
+      ],
+      "parity_crossover_Q2k_lt_Q2km1_from_d10": 14,
+      "status": "PASS",
+      "table2_d3_to_d10_exact_match": true
+    },
+    "test3_exact_binom_t1_t2_identities": {
+      "pairs_checked": 102,
+      "status": "PASS"
+    },
+    "test4_generalized_symmetric_c_switch_law": {
+      "exact_c_changes_realized": {
+        "1": true,
+        "2": true,
+        "3": true,
+        "4": true
+      },
+      "instances_verified": 56,
+      "status": "PASS"
+    }
+  },
+  "sha256": "d7e1b85a38dd85960a95ed2827e2a2d48464f2e526d4e13d0a00d9d27b818d76",
+  "title": "Centered Bernoulli-Barnes Coordinates and Sign Transitions for Higher-Dimensional Reeve Simplices",
+  "verification_mode": "pure-stdlib zero-float exact Z/Q"
+}

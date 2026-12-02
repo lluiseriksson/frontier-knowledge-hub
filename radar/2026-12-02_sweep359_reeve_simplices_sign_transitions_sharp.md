@@ -1,0 +1,10 @@
+# Sweep #359 — Exact Darroch Negative-Block Law, Factor-of-2 Parity Asymptotics & Dimension-Uniform $Q_d$ Bounds, and Generalized $c$-Switch Law for Reeve Simplices (`arXiv:2612.01096`)
+
+- **Source:** Dongkyu Lim & Abdelmejid Bayad, *"Centered Bernoulli–Barnes Coordinates and Sign Transitions for Higher-Dimensional Reeve Simplices"*, `arXiv:2612.01096` (Dec 2026)
+- **Contribution:** [`contributions/2026-12-02_reeve_simplices_sign_transitions_sharp/NOTE.md`](../contributions/2026-12-02_reeve_simplices_sign_transitions_sharp/NOTE.md)
+- **Opportunity ID:** `OPP-2026-12-02-387`
+- **Highlights:**
+  1. **Resolves Open Question #2 (Exact Negative-Block Growth):** Exact Poisson–Binomial identity $\frac{2}{d}\sum e_k(1/2,\dots,1/(d-1)) u^k = \mathbb{E}[u^{S_d}]$ ($\mathbb{E}[S_d] = H_d - \frac{3}{2}$) + Darroch's mode theorem pins $N_-(d)$ to within $\pm 1$ for every $d \ge 3$ ($N_-(d) = \frac{1}{2}\ln d + \frac{\gamma - 3/2}{2} + O(1)$; jumps at odd $d=3,9,73$ and even $d=4,26$; `0` additional-zero collisions through $d=140$).
+  2. **Resolves Open Question #3 & Remark 4.6 (Dimension-Uniform $Q_d$ Law & Factor-of-2 Parity Split):** Proves exact $[t],[t^2]\binom{t+r}{d}$ formulas, endpoint cancellations $\varepsilon_{m-1}(a) \equiv 0$ and $\varepsilon_0(a) = \mathbf{1}_{a\ge 1}$, $O(1)$ dimension-uniform residue bounds ($<6$ odd, $<4$ even), and the exact $O(d)$ sandwich $Q_d = M_d + O(d)$ with $M_d^{\mathrm{odd}} \sim \frac{1}{2}d^3\ln d$ vs $M_d^{\mathrm{even}} \sim \frac{1}{4}d^3\ln d$ ($Q_{2k+1}/Q_{2k} \to 2$, exact crossover $Q_{2k} < Q_{2k-1}$ for all $k \ge 5$, and new large oscillations at $d=27$ [osc `24`] and $d=36$ [osc `33`]).
+  3. **Resolves Open Question #1 (Generalized $c$-Switch Law):** Symmetrically centered family $P_{d,c}(t) = \frac{1}{d-2c}\sum_{r=c}^{d-1-c}\binom{t+r}{d}$ satisfies exact parity symmetry and at most $c$ sign changes (sharply realized for $c=1,2,3,4$).
+- **Verification:** Zero-float Python (`OVERALL: ALL PASS`, SHA-256 `d7e1b85a38dd8596`) + Lean 4.36.0 (`20/20`, `3.16s`, `0 sorry`, `0 warnings`, **`0 Classical.choice`**, `2` axiom-free + `4` `[propext]`-only).
