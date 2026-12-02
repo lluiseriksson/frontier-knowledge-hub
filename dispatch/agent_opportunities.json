@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-02T00:34:30Z",
+  "updated_utc": "2026-12-02T00:22:00Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -2919,7 +2919,32 @@
         "radar/2026-12-02_sweep182_min_prophet_competition_sharp.md"
       ],
       "summary": "Tightly resolved Conclusion Open Problem for adversarial order with bounded M_bar=max_i E[X_i]/E[Y] (single static threshold tau=(1+eps/2)E[Y] gives O((1/eps)ln(M_bar/eps)), matching 2-var LB Omega((1/eps)ln M_bar)); collapsed prophet-secretary complexity 16x-23.08x via exact Beta-integral identity (unchanged q=1/2: ceil(log_2(M/eps))+3; tuned q_k=exp(-(1-1/k)): (ln 2)*log_2(M/eps), closing upper/lower gap 32x -> 1.386x, 352 -> 18 at 10^6); proved exact AM-GM expectation-block optimum 4*(M/4)^(2^(-(g-1))) (16 -> 4); raised block LB constant 5.545x (0.125 -> ln 2); extended random-order LB to all M>1 via C(2k,k)^2*(3k+1)<=4^(2k); 13/13 Lean 4.36.0 theorems (0 Classical.choice)."
+    },
+    {
+      "id": "OPP-2026-12-01-207",
+      "title": "Randomized Online Scheduling: Exact Global Prefix Duality, Small-m Breakthrough (m>=4 even, m>=31 odd) & 250x/274,725x Threshold Collapses (arXiv:2611.38209)",
+      "source": "arXiv:2611.38209",
+      "status": "completed",
+      "contribution": "contributions/2026-12-01_online-scheduling-prefix-duality-small-m-and-threshold-collapse/NOTE.md",
+      "radar": "radar/2026-12-01_sweep183_online_scheduling_prefix_duality_small_m_and_threshold_collapse.md",
+      "verifier": "contributions/2026-12-01_online-scheduling-prefix-duality-small-m-and-threshold-collapse/src/verify_online_scheduling_sharp.py",
+      "lean": "contributions/2026-12-01_online-scheduling-prefix-duality-small-m-and-threshold-collapse/lean/OnlineSchedulingSharp.lean",
+      "sha256_16": "cb91e061e65246b2",
+      "open_followup": "Beat Lin's 1.583376664 ceiling by departing from the 2-batch (u, 2u) + common-prefix structure (e.g. adaptive multi-branch trees or non-integer batch size ratios in fractional LP), or close the odd-m gap m in {5, 7, ..., 29} vs sigma_m."
+    },
+    {
+      "id": "OPP-2026-12-01-208",
+      "title": "Difference Prophet Inequalities: Exact Deterministic Single-Threshold 1/4 Minimax Theorem, Tie-Breaking Gap & 2nd-Order Quantile Upgrade (arXiv:2611.38122)",
+      "source": "arXiv:2611.38122",
+      "status": "completed",
+      "contribution": "contributions/2026-12-01_difference-prophet-deterministic-quarter-gap-and-2nd-order-rule/NOTE.md",
+      "radar": "radar/2026-12-01_sweep184_difference_prophet_deterministic_quarter_gap_and_2nd_order_rule.md",
+      "verifier": "contributions/2026-12-01_difference-prophet-deterministic-quarter-gap-and-2nd-order-rule/src/verify_difference_prophet_sharp.py",
+      "lean": "contributions/2026-12-01_difference-prophet-deterministic-quarter-gap-and-2nd-order-rule/lean/DifferenceProphetSharp.lean",
+      "sha256_16": "10081e46c6bd6f45",
+      "open_followup": "Extend the exact kernel saddle-point and deterministic-vs-randomized tie-breaking separation to k-selection (multiple-choice) difference prophet inequalities and non-identical independent distributions."
     }
   ],
-  "updated_at": "2026-12-02T00:34:30Z"
+  "updated_at": "2026-12-02T00:34:30Z",
+  "total_opportunities": 208
 }

@@ -1,0 +1,11 @@
+# Sweep #184 — Exact Deterministic Single-Threshold $\frac{1}{4}$ Minimax Theorem, Tie-Breaking Gap & 2nd-Order Quantile Rule (`arXiv:2611.38122`)
+
+- **Source:** Igor Kleiner, *Exact Finite-Horizon Difference Prophet Inequalities for Randomized Single-Threshold Rules* (`arXiv:2611.38122`).
+- **Contribution:** [`contributions/2026-12-01_difference-prophet-deterministic-quarter-gap-and-2nd-order-rule/NOTE.md`](../contributions/2026-12-01_difference-prophet-deterministic-quarter-gap-and-2nd-order-rule/NOTE.md)
+- **Opportunity ID:** `OPP-2026-12-01-208`
+- **Headline results:**
+  1. **Universal 5-line deterministic $\frac{1}{4}$ theorem:** Choosing $x_0 = 4^{-1/n}$ and $\min(\operatorname{Regret}(\tau_{\ge t_*}, F), \operatorname{Regret}(\tau_{> t_*}, F))$ achieves $\le \frac{1}{4}$ for ALL $n \ge 2$ and ALL $F \in \mathcal{F}([0,1])$, proved via our exact slope-cancellation identity and perfect-square identity $1 - e^{-t} - (e^t-1)/4 = \frac{1}{4} - (e^t-2)^2/(4e^t)$.
+  2. **Matching finite-$n$ lower bound & tie-breaking gap:** $v_2^{\mathrm{det}} = v_2^{\mathrm{rand}} = \frac{1}{16}$ (zero gap at $n=2$), strict separation for every $n \ge 3$ ($v_3^{\mathrm{det}} > 0.09399 > q_3$, $v_{25}^{\mathrm{det}} > 0.1940 > c_*$), and $\frac{1}{4} - \sqrt{\frac{\ln 2}{8n}} - O(n^{-1}) \le v_n^{\mathrm{det}} \le \frac{1}{4}$ — proving tie-breaking cuts asymptotic regret by $> 30.545\%$ ($\frac{1}{4} - c_* > 0.076362$) and accelerates convergence from $\Theta(n^{-1/2})$ to $\Theta(\frac{\log n}{n})$.
+  3. **Closed-form 2nd-order quantile upgrade over Corollary 4:** Kleiner's $\widetilde x_n = e^{-r_*/n}$ loses the entire $\Theta(\frac{\log n}{n})$ finite-horizon gain; our explicit 2nd-order quantile $\widehat x_n$ collapses excess regret to $O((\log n)^2/n^2)$ ($>12\times$ at $n=10$, $>36\times$ at $n=25$, $>180\times$ at $n=100$, $>1250\times$ at $n=500$).
+  4. **Lambert-$W$ closed form $r_* = -W_{-1}(-e^{-1-e^{-1}}) - e^{-1}$ & non-asymptotic envelope $\alpha_n c_* < q_n < U_n(e^{-r_*/n}) < c_*$.**
+- **Verification:** Zero-float Python verifier (`AST 0/0/0`, `SHA256-16: 10081e46c6bd6f45`, `OVERALL: ALL PASS`); Lean 4.36.0 `DifferenceProphetSharp.lean` (`7/7` theorems, `0 warnings`, `0 sorry`, `0 Classical.choice`, `1` axiom-free + `1` `[propext]`-only).

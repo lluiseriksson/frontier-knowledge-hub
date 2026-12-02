@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-02T00:34:30Z",
+  "updated_utc": "2026-12-02T00:22:00Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -8115,7 +8115,34 @@
       "lean_file": "contributions/2026-12-02_min_prophet_competition_sharp/lean/MinProphetCompetitionSharp.lean",
       "lean_theorems": 13,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "LEM-2026-12-01-LIN-SCHED-PREFIX-DUALITY-AND-THRESHOLD-COLLAPSE",
+      "title": "Exact Global Prefix Duality, Small-m Breakthrough (Even m>=4, Odd m>=31), and 250x/274,725x Threshold Collapses for Randomized Online Scheduling (arXiv:2611.38209)",
+      "source_paper": "arXiv:2611.38209 (Jianan Lin)",
+      "contribution_path": "contributions/2026-12-01_online-scheduling-prefix-duality-small-m-and-threshold-collapse/NOTE.md",
+      "verifier_path": "contributions/2026-12-01_online-scheduling-prefix-duality-small-m-and-threshold-collapse/src/verify_online_scheduling_sharp.py",
+      "lean_path": "contributions/2026-12-01_online-scheduling-prefix-duality-small-m-and-threshold-collapse/lean/OnlineSchedulingSharp.lean",
+      "sha256_16": "cb91e061e65246b2",
+      "status": "verified",
+      "lean_theorems": 7,
+      "lean_classical_choice": 0,
+      "summary": "Proves exact global prefix duality Q[p]>=1-exp(-(1-x-x*exp(1/2-x))) uniquely attained by Lin's single flat block, certifying sup Phi_infty^* in (1.583376664, 1.583376665) < e/(e-1)+1/714 (1/715 is sharpest unit fraction); beats sigma_m with (K,D)=(1,2) for all even m>=4 (R_4*>=40/27>256/175) and odd m>=31; collapses e/(e-1) threshold to all even m>=294 & all m>=364 (274,725x) and Lin Theorem 2 (e/(e-1)+1/715) from m>=10^8 to m>=400,000 (250x) via stationary-point cancellation; and proves exact alpha>=3 and 3-batch (u,2u,4u) 4/3 barriers."
+    },
+    {
+      "id": "LEM-2026-12-01-KLEINER-DIFF-PROPHET-DET-QUARTER-AND-2ND-ORDER",
+      "title": "Exact Deterministic Single-Threshold 1/4 Minimax Theorem, Tie-Breaking Separation (>30.545%), and 2nd-Order Quantile Upgrade for Difference Prophet Inequalities (arXiv:2611.38122)",
+      "source_paper": "arXiv:2611.38122 (Igor Kleiner)",
+      "contribution_path": "contributions/2026-12-01_difference-prophet-deterministic-quarter-gap-and-2nd-order-rule/NOTE.md",
+      "verifier_path": "contributions/2026-12-01_difference-prophet-deterministic-quarter-gap-and-2nd-order-rule/src/verify_difference_prophet_sharp.py",
+      "lean_path": "contributions/2026-12-01_difference-prophet-deterministic-quarter-gap-and-2nd-order-rule/lean/DifferenceProphetSharp.lean",
+      "sha256_16": "10081e46c6bd6f45",
+      "status": "verified",
+      "lean_theorems": 7,
+      "lean_classical_choice": 0,
+      "summary": "Completely solves deterministic (no tie-breaking) single-threshold difference prophet regret via a 5-line exact proof of v_n^{det}<=1/4 (using quantile 4^{-1/n}, an exact slope-cancellation identity, and perfect square 1-e^{-t}-(e^t-1)/4 = 1/4-(e^t-2)^2/(4e^t)) matched by 3-point harmonic half-mean lower bounds: v_2^{det}=v_2^{rand}=1/16, strict separation for all n>=3 (v_{25}^{det}>0.1940>c_*), and v_n^{det}=1/4-sqrt(ln(2)/(8n))-O(1/n) -> 1/4 (showing tie-breaking cuts asymptotic regret by >30.545% and accelerates rate from n^{-1/2} to (log n)/n); upgrades Kleiner's Corollary 4 rule via closed-form 2nd-order quantile (>1250x tighter at n=500); and establishes Lambert-W form and non-asymptotic envelope alpha_n*c_* < q_n < U_n(e^{-r_*/n}) < c_*."
     }
   ],
-  "updated_at": "2026-12-02T00:34:30Z"
+  "updated_at": "2026-12-02T00:34:30Z",
+  "total_lemmas": 495
 }

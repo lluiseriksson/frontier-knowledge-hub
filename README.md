@@ -967,6 +967,14 @@ lean -DwarningAsError=true contributions/2026-12-01_harmonic-saturation-subcubic
 python -W error contributions/2026-12-01_stochastic-es-exact-moments-escape-exponent-and-correlation-barrier/src/verify_stochastic_es_sharp.py
 lean -DwarningAsError=true contributions/2026-12-01_stochastic-es-exact-moments-escape-exponent-and-correlation-barrier/lean/StochasticESSharp.lean
 
+# Contribution #175 (arXiv:2611.38209 Lin Randomized Online Scheduling: exact global prefix duality & 1/715 unit-fraction barrier, small-m beats sigma_m for all even m>=4 & odd m>=31, 274,725x collapse of e/(e-1) threshold to m>=364, 250x collapse of Theorem 2 to m>=400,000, & alpha>=3 / 3-batch 4/3 barriers; OPP-2026-12-01-207)
+python -W error contributions/2026-12-01_online-scheduling-prefix-duality-small-m-and-threshold-collapse/src/verify_online_scheduling_sharp.py
+lean -DwarningAsError=true contributions/2026-12-01_online-scheduling-prefix-duality-small-m-and-threshold-collapse/lean/OnlineSchedulingSharp.lean
+
+# Contribution #176 (arXiv:2611.38122 Kleiner Difference Prophet Inequalities: exact 5-line deterministic single-threshold 1/4 minimax theorem & >30.545% tie-breaking separation with Theta(n^-1/2) rate, 2nd-order closed-form quantile upgrade >1250x tighter at n=500, Lambert-W closed form, & non-asymptotic envelope; OPP-2026-12-01-208)
+python -W error contributions/2026-12-01_difference-prophet-deterministic-quarter-gap-and-2nd-order-rule/src/verify_difference_prophet_sharp.py
+lean -DwarningAsError=true contributions/2026-12-01_difference-prophet-deterministic-quarter-gap-and-2nd-order-rule/lean/DifferenceProphetSharp.lean
+
 # Run full hub integrity suite
 python scripts/verify_hub.py --with-lean
 ```
