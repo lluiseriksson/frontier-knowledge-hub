@@ -1,0 +1,167 @@
+{
+  "authors": [
+    "Ka Hin Leung",
+    "Bernhard Schmidt",
+    "Meng Zhao"
+  ],
+  "certificate_sha256": "e40e3d2edb8596212e3d88d30fdd62330edd4d357e145b043fc99066f70fd639",
+  "part1_remark1_3_equivalence_classes": {
+    "p2_exact_bfs": {
+      "2": {
+        "classes": 1,
+        "orbit_sizes": {
+          "8": 1
+        },
+        "total": 8
+      },
+      "4": {
+        "classes": 2,
+        "orbit_sizes": {
+          "16": 2
+        },
+        "total": 32
+      },
+      "6": {
+        "classes": 3,
+        "orbit_sizes": {
+          "24": 3
+        },
+        "total": 72
+      },
+      "8": {
+        "classes": 4,
+        "orbit_sizes": {
+          "32": 4
+        },
+        "total": 128
+      },
+      "10": {
+        "classes": 5,
+        "orbit_sizes": {
+          "40": 5
+        },
+        "total": 200
+      }
+    },
+    "p3_exact_bfs": {
+      "3": {
+        "classes": 2,
+        "orbit_sizes": {
+          "81": 2
+        },
+        "total": 162
+      },
+      "6": {
+        "classes": 6,
+        "orbit_sizes": {
+          "162": 4,
+          "324": 2
+        },
+        "total": 1296
+      },
+      "9": {
+        "classes": 12,
+        "orbit_sizes": {
+          "243": 6,
+          "486": 6
+        },
+        "total": 4374
+      },
+      "12": {
+        "classes": 20,
+        "orbit_sizes": {
+          "324": 8,
+          "648": 12
+        },
+        "total": 10368
+      }
+    },
+    "teichmuller_and_burnside_odd_primes": {
+      "11": {
+        "burnside_u0_exact_audits": 8,
+        "classes_at_h_eq_p": 77786556359648,
+        "teichmuller_lifts_verified": 9
+      },
+      "13": {
+        "burnside_u0_exact_audits": 4,
+        "classes_at_h_eq_p": 5502869848864651124,
+        "teichmuller_lifts_verified": 11
+      },
+      "3": {
+        "burnside_u0_exact_audits": 1,
+        "classes_at_h_eq_p": 2,
+        "teichmuller_lifts_verified": 1
+      },
+      "5": {
+        "burnside_u0_exact_audits": 3,
+        "classes_at_h_eq_p": 162,
+        "teichmuller_lifts_verified": 3
+      },
+      "7": {
+        "burnside_u0_exact_audits": 5,
+        "classes_at_h_eq_p": 288556,
+        "teichmuller_lifts_verified": 5
+      }
+    }
+  },
+  "part2_sharpened_lemma2_5": {
+    "algebraic_p_A_pairs_ge7_verified": 1175,
+    "exhaustive_no_S_le_p_for_primes": [
+      7,
+      11,
+      13
+    ],
+    "p5_unique_S_eq_p_witness": {
+      "S": 5,
+      "rhs": 15,
+      "sum_sq": 17,
+      "tuple": [
+        2,
+        2,
+        3
+      ]
+    }
+  },
+  "part3_exhaustive_cyclotomic_and_local_ring": {
+    "exhaustive_cyclotomic_searches": {
+      "BH(Z_4,2)": {
+        "matches_thm1_2": true,
+        "search_space": 16,
+        "verified_solutions": 8
+      },
+      "BH(Z_4,3)": {
+        "matches_thm1_2": true,
+        "search_space": 81,
+        "verified_solutions": 0
+      },
+      "BH(Z_4,4)": {
+        "matches_thm1_2": true,
+        "search_space": 256,
+        "verified_solutions": 32
+      },
+      "BH(Z_4,6)": {
+        "matches_thm1_2": true,
+        "search_space": 1296,
+        "verified_solutions": 72
+      },
+      "BH(Z_9,2)": {
+        "matches_thm1_2": true,
+        "search_space": 512,
+        "verified_solutions": 0
+      },
+      "BH(Z_9,3)": {
+        "matches_thm1_2": true,
+        "search_space": 19683,
+        "verified_solutions": 162
+      }
+    },
+    "local_ring_nilpotency_F_p": {
+      "2": true,
+      "3": true,
+      "5": true,
+      "7": true
+    }
+  },
+  "status": "ALL_PASS",
+  "target_paper": "arXiv:2611.39328"
+}
