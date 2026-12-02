@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-02T07:12:25Z",
+  "updated_utc": "2026-12-02T07:17:58Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -11261,8 +11261,68 @@
       },
       "status": "verified",
       "verified_utc": "2026-12-02T07:12:25Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S260-01",
+      "title": "Exact Subdivided Theta-Graph Base Bound (l=3 & All l>=3 Subdivided K_{2,l}) & Balanced mu_l Convexity/Monotonicity",
+      "source_arxiv": "2612.00029",
+      "source_authors": [
+        "Ahmed Alghafri",
+        "Audace A. V. Dossou-Olory"
+      ],
+      "contribution": "contributions/2026-12-02_two_connected_three_root_cis_sharp",
+      "verification": {
+        "python": "contributions/2026-12-02_two_connected_three_root_cis_sharp/src/verify_two_connected_three_root_cis_sharp.py",
+        "python_sha16": "ca747c3e68b7fe62",
+        "lean": "contributions/2026-12-02_two_connected_three_root_cis_sharp/lean/TwoConnectedThreeRootCISSharp.lean",
+        "lean_theorems": [
+          "TwoConnectedThreeRootCISSharp.tri_identities",
+          "TwoConnectedThreeRootCISSharp.mu_step_exact",
+          "TwoConnectedThreeRootCISSharp.mu_monotone_in_ell",
+          "TwoConnectedThreeRootCISSharp.mu3_exact_upper_quadratic",
+          "TwoConnectedThreeRootCISSharp.mu_ell_le_mu3_for_ge3",
+          "TwoConnectedThreeRootCISSharp.mu3_convex_composition_lower_bound",
+          "TwoConnectedThreeRootCISSharp.theta3_both_poles_expansion",
+          "TwoConnectedThreeRootCISSharp.theta3_universal_conjecture81_bound",
+          "TwoConnectedThreeRootCISSharp.theta_general_ell_universal_bound",
+          "TwoConnectedThreeRootCISSharp.k23_and_supergraph_k5_classification",
+          "TwoConnectedThreeRootCISSharp.subdivided_k2l_equality_forces_unsubdivided"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T07:17:58Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S260-02",
+      "title": "Universal & Strict Ear-Step Telescoping (Non-Cycle Strictness for k>=6) & Complete Section 8.1 Chain-Tie Classification",
+      "source_arxiv": "2612.00029",
+      "source_authors": [
+        "Ahmed Alghafri",
+        "Audace A. V. Dossou-Olory"
+      ],
+      "contribution": "contributions/2026-12-02_two_connected_three_root_cis_sharp",
+      "verification": {
+        "python": "contributions/2026-12-02_two_connected_three_root_cis_sharp/src/verify_two_connected_three_root_cis_sharp.py",
+        "python_sha16": "ca747c3e68b7fe62",
+        "lean": "contributions/2026-12-02_two_connected_three_root_cis_sharp/lean/TwoConnectedThreeRootCISSharp.lean",
+        "lean_theorems": [
+          "TwoConnectedThreeRootCISSharp.mu_increment_upper_bound",
+          "TwoConnectedThreeRootCISSharp.ear_step_conjecture81_universal",
+          "TwoConnectedThreeRootCISSharp.ear_step_strict_for_m_ge_1",
+          "TwoConnectedThreeRootCISSharp.ear_decomposition_telescoping",
+          "TwoConnectedThreeRootCISSharp.non_cycle_strictness_and_high_ell",
+          "TwoConnectedThreeRootCISSharp.chain_increment_exact_identity",
+          "TwoConnectedThreeRootCISSharp.chain_zero_a2_a3_ties",
+          "TwoConnectedThreeRootCISSharp.chain_exact_two_a3_a4_ties",
+          "TwoConnectedThreeRootCISSharp.chain_a_ge_4_tie_criterion_and_sec81_witnesses"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T07:17:58Z"
     }
   ],
-  "updated_at": "2026-12-02T07:12:25Z",
-  "total_lemmas": 669
+  "updated_at": "2026-12-02T07:17:58Z",
+  "total_lemmas": 671
 }
