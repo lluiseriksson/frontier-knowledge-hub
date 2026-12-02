@@ -5176,6 +5176,15 @@
       "source_paper": "arXiv:2612.01096",
       "contribution": "contributions/2026-12-02_reeve_simplices_sign_transitions_sharp",
       "summary": "Resolves all three open problems in Section 5 / Remark 4.6 of arXiv:2612.01096: (1) Via exact Poisson-Binomial factorization (mean H_d - 3/2) and Darroch's mode theorem, pins N_-(d) to within +-1 for all d>=3 (N_-(d) = (1/2)ln d + (gamma-3/2)/2 + O(1); exact jumps at odd d=3,9,73 and even d=4,26; 0 additional-zero collisions through d=140); (2) Proves exact [t],[t^2] binom(t+r,d) identities, endpoint cancellations eps_{m-1}(a)=0 & eps_0(a)=1_{a>=1}, O(1) dimension-uniform residue bounds (<6 odd, <4 even), and the exact O(d) sandwich with factor-of-2 parity split Q_d ~ (1/2)d^3 ln d (odd) vs (1/4)d^3 ln d (even) (Q_{2k+1}/Q_{2k} -> 2, exact crossover Q_{2k} < Q_{2k-1} for k>=5, new large oscillations at d=27 [osc=24] and d=36 [osc=33]); (3) Proves the generalized c-Switch Law for symmetrically centered slopes P_{d,c}(t) (realized sharply for c=1..4). Verified zero-float Python (ALL PASS) and Lean 4.36.0 (20/20, 0 Classical.choice)."
+    },
+    {
+      "id": "OPP-2026-12-02-388",
+      "title": "Notify Naoto Nishida (arXiv:2612.00585): Improved t(27) <= 406 (N_3(27)<=5, N_4(27)<=8), Universal PG(m-1,2) Mod-2^(m-2) Lower Bounds (Exact f_3(2)=8, f_4(2)=9) & 74-Pt Maximality",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.00585",
+      "contribution": "contributions/2026-12-02_binary_rank_kronecker_pg_obstruction_sharp",
+      "summary": "Strictly improves Theorem 1 / Table 2 of arXiv:2612.00585 via explicit binary covering families showing N_3(27)<=5 (vs 6, all 2,925 triples verified in Python & Lean 4.36.0 kernel) and N_4(27)<=8 (vs 9, all 17,550 quadruples verified), lowering t(27) from 410 to 406 and more than doubling the margin below 413 (3 -> 7); addresses Section 7's open lower-bound limitation via the PG(m-1,2) mod-2^(m-2) hyperplane parity obstruction (proving exact Fano packing 7q/7q+1/7q+4, exact f_3(2)=8 and f_4(2)=9, universal f_m(2)<=2m+1 => N_m(2m+2)>=3 for all m>=4, and N_3(9)>=3, N_3(19)>=4); independently audits all 11 census matrices and proves Nishida's 74-point 7x7x7 set is inclusion-maximal (all 269 remaining grid points blocked). Verified zero-float Python (ALL PASS) + Lean 4.36.0 (20/20, 0 Classical.choice, 7 axiom-free + 3 [propext]-only)."
     }
   ],
   "updated_at": "2026-12-02T16:42:13Z",

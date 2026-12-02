@@ -1,0 +1,10 @@
+# Sweep #360 — Improved Covering Families ($N_3(27) \le 5$, $N_4(27) \le 8$, $t(27) \le 406 < 410$), Universal $\mathrm{PG}(m-1,2)$ Mod-$2^{m-2}$ Obstructions, Exact $f_3(2)=8, f_4(2)=9$, & $74$-Point Maximality (`arXiv:2612.00585`)
+
+- **Source:** Naoto Nishida, *"Computer-verified results on the binary rank of Kronecker powers and on point sets with no three collinear in the $7\times 7\times 7$ grid"*, `arXiv:2612.00585` (Nov/Dec 2026)
+- **Contribution:** [`contributions/2026-12-02_binary_rank_kronecker_pg_obstruction_sharp/NOTE.md`](../contributions/2026-12-02_binary_rank_kronecker_pg_obstruction_sharp/NOTE.md)
+- **Opportunity ID:** `OPP-2026-12-02-388`
+- **Highlights:**
+  1. **Strictly Improves Theorem 1 & Table 2:** Explicit covering families proving $N_3(27) \le 5$ (vs `6`, all `2,925` triples verified directly in both Python and the Lean 4.36.0 kernel!) and $N_4(27) \le 8$ (vs `9`, all `17,550` quadruples verified!), cutting $t(27)$ from `410` to **`406`** and more than doubling the margin below `413` (`3 -> 7`).
+  2. **First General Lower Bounds on $N_m(k)$ (Addressing Section 7 Limitation):** Proves the $\mathrm{PG}(m-1,2)$ hyperplane double-counting + mod-$2^{m-2}$ slack congruence obstruction $s_u \equiv W - B \pmod{2^{m-2}}$, yielding the exact Fano integral packing law ($7q / 7q+1 / 7q+4$), exact **$f_3(2) = 8$** and **$f_4(2) = 9$**, universal **$f_m(2) \le 2m+1$** ($\forall m \ge 4 \implies N_m(2m+2) \ge 3$), and $N_3(5) \ge 2, N_3(9) \ge 3, N_3(19) \ge 4$.
+  3. **Independent Audit & Inclusion-Maximality:** Audited all 11 Table 3 + $M, B$ matrices (exact $\operatorname{rank}_{\mathbb{Q}} = 4$, fooling $= 4$, incidence-plus-ones dichotomy) and proved Nishida's 74-point set in $\{0,\dots,6\}^3$ is **inclusion-maximal** (all `269` remaining points blocked; `64,824` triples verified).
+- **Verification:** Zero-float Python (`OVERALL: ALL PASS`, SHA-256 `abe86de029ea5a44`) + Lean 4.36.0 (`20/20`, `4.45s`, `0 sorry`, `0 warnings`, **`0 Classical.choice`**, `7` axiom-free + `3` `[propext]`-only).

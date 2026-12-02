@@ -1,0 +1,60 @@
+{
+  "author": "Naoto Nishida",
+  "overall": "ALL PASS",
+  "paper": "arXiv:2612.00585",
+  "results": {
+    "test1_improved_t27_406_and_explicit_families": {
+      "N3_27_new_ub": 5,
+      "N3_27_triples_checked": 2925,
+      "N4_27_new_ub": 8,
+      "N4_27_quads_checked": 17550,
+      "br_M_pow_27_new_ub": 7313845794849685504,
+      "five_pow_27": 7450580596923828125,
+      "margin_below_413_old_vs_new": [
+        3,
+        7
+      ],
+      "status": "PASS",
+      "t27_new": 406,
+      "t27_old": 410
+    },
+    "test2_pg_parity_obstruction_and_exact_fm2": {
+      "N3_lower_bounds": {
+        "N3(19)>=4": true,
+        "N3(5)>=2": true,
+        "N3(9)>=3": true
+      },
+      "exact_f3_2": 8,
+      "exact_f4_2": 9,
+      "fano_packing_B_checked": 15,
+      "status": "PASS",
+      "universal_fm2_ub_for_m_ge_4": "2*m + 1 (hence N_m(2m + 2) >= 3 for all m >= 4)"
+    },
+    "test3_table3_census_independent_audit": {
+      "all_fooling_eq_4": true,
+      "all_rank_Q_eq_4": true,
+      "inc_plus_ones_dichotomy_verified": true,
+      "matrices_audited": 11,
+      "status": "PASS"
+    },
+    "test4_a7_74pt_verified_and_maximal": {
+      "inclusion_maximal_blocked_points": 269,
+      "points": 74,
+      "reflection_symmetric_xzy": true,
+      "status": "PASS",
+      "triples_checked": 64824,
+      "x_slice_profile": [
+        9,
+        12,
+        10,
+        13,
+        10,
+        8,
+        12
+      ]
+    }
+  },
+  "sha256": "abe86de029ea5a44fe180053161c93197e46beffd4d11eb5bee78f3f8698f0b3",
+  "title": "Computer-verified results on the binary rank of Kronecker powers and on point sets with no three collinear in the 7x7x7 grid",
+  "verification_mode": "pure-stdlib zero-float exact Z/Q/F_2"
+}
