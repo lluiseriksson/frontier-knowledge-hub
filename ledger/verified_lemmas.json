@@ -13281,6 +13281,186 @@
       "file": "contributions/2026-12-02_bipartite_choice_omega_T_exact_resolution_and_omega_S_sharpening/lean/BipartiteChoiceOmegaTSharp.lean",
       "axioms": "propext, Quot.sound (0 Classical.choice)",
       "description": "Strict quadratic lower-bound sharpening 1/4 + 1/1960 + 1/480000 < W for Corollary cor:gamma2lower"
+    },
+    {
+      "id": "HalesJewettSharp.bp_quad_lower_bound",
+      "contribution": 285,
+      "date": "2026-12-02",
+      "paper": "arXiv:2612.00469",
+      "file": "contributions/2026-12-02_hales_jewett_fourth_moment_harmonic_and_doubly_exp_sharpening/lean/HalesJewettSharp.lean",
+      "axioms": "propext, Quot.sound (0 Classical.choice)",
+      "description": "Universal exact quadratic lower bound T*(T-P) <= 2*P*bp(T,P) for all T >= 0, P >= 1"
+    },
+    {
+      "id": "HalesJewettSharp.bp_succ_eq_add_div",
+      "contribution": 285,
+      "date": "2026-12-02",
+      "paper": "arXiv:2612.00469",
+      "file": "contributions/2026-12-02_hales_jewett_fourth_moment_harmonic_and_doubly_exp_sharpening/lean/HalesJewettSharp.lean",
+      "axioms": "propext, Quot.sound (0 Classical.choice)",
+      "description": "Exact step increment bp(T+1,P) = bp(T,P) + T/P"
+    },
+    {
+      "id": "HalesJewettSharp.bernoulli_lower_nat",
+      "contribution": 285,
+      "date": "2026-12-02",
+      "paper": "arXiv:2612.00469",
+      "file": "contributions/2026-12-02_hales_jewett_fourth_moment_harmonic_and_doubly_exp_sharpening/lean/HalesJewettSharp.lean",
+      "axioms": "propext, Quot.sound (0 Classical.choice)",
+      "description": "Pure-integer Bernoulli inequality (L-k)*L^k <= (L-1)^k*L"
+    },
+    {
+      "id": "HalesJewettSharp.geometric_bernoulli_product_bound",
+      "contribution": 285,
+      "date": "2026-12-02",
+      "paper": "arXiv:2612.00469",
+      "file": "contributions/2026-12-02_hales_jewett_fourth_moment_harmonic_and_doubly_exp_sharpening/lean/HalesJewettSharp.lean",
+      "axioms": "propext, Quot.sound (0 Classical.choice)",
+      "description": "r-independent geometric Bernoulli product lower bound prod_{j<m}(1-1/(4^j Lam))^{2^j} > 1-2/Lam"
+    },
+    {
+      "id": "HalesJewettSharp.rho_perfect_square_Pi",
+      "contribution": 285,
+      "date": "2026-12-02",
+      "paper": "arXiv:2612.00469",
+      "file": "contributions/2026-12-02_hales_jewett_fourth_moment_harmonic_and_doubly_exp_sharpening/lean/HalesJewettSharp.lean",
+      "axioms": "propext, Quot.sound (0 Classical.choice)",
+      "description": "Exact perfect-square structure Pi_r = rho_{r-2}^2 for all r >= 3 and rho_1 >= 48, rho_2 >= 4608 for r >= 4"
+    },
+    {
+      "id": "HalesJewettSharp.level_adaptive_excess_below_3_div_isqrt",
+      "contribution": 285,
+      "date": "2026-12-02",
+      "paper": "arXiv:2612.00469",
+      "file": "contributions/2026-12-02_hales_jewett_fourth_moment_harmonic_and_doubly_exp_sharpening/lean/HalesJewettSharp.lean",
+      "axioms": "propext, Quot.sound (0 Classical.choice)",
+      "description": "Universal doubly-exponential Theorem 3.3 upgrade: level-adaptive excess < 3/isqrt(rho_{r-2}) for all r >= 4"
+    },
+    {
+      "id": "HalesJewettSharp.harmonic_gap_fourth_order_identity",
+      "contribution": 285,
+      "date": "2026-12-02",
+      "paper": "arXiv:2612.00469",
+      "file": "contributions/2026-12-02_hales_jewett_fourth_moment_harmonic_and_doubly_exp_sharpening/lean/HalesJewettSharp.lean",
+      "axioms": "propext, Quot.sound (0 Classical.choice)",
+      "description": "Exact 4th-order harmonic-gap telescoping identity and envelope upgrading Lemma 4.3"
+    },
+    {
+      "id": "HalesJewettSharp.tri_moment_1_exact",
+      "contribution": 285,
+      "date": "2026-12-02",
+      "paper": "arXiv:2612.00469",
+      "file": "contributions/2026-12-02_hales_jewett_fourth_moment_harmonic_and_doubly_exp_sharpening/lean/HalesJewettSharp.lean",
+      "axioms": "propext",
+      "description": "Exact 1st triangular frame-length moment E[l] = (n+2)/3 for all n"
+    },
+    {
+      "id": "HalesJewettSharp.tri_moment_2_exact",
+      "contribution": 285,
+      "date": "2026-12-02",
+      "paper": "arXiv:2612.00469",
+      "file": "contributions/2026-12-02_hales_jewett_fourth_moment_harmonic_and_doubly_exp_sharpening/lean/HalesJewettSharp.lean",
+      "axioms": "propext, Quot.sound (0 Classical.choice)",
+      "description": "Exact 2nd triangular frame-length moment E[l^2] = (n+1)(n+2)/6 for all n"
+    },
+    {
+      "id": "HalesJewettSharp.tri_moment_3_exact",
+      "contribution": 285,
+      "date": "2026-12-02",
+      "paper": "arXiv:2612.00469",
+      "file": "contributions/2026-12-02_hales_jewett_fourth_moment_harmonic_and_doubly_exp_sharpening/lean/HalesJewettSharp.lean",
+      "axioms": "propext, Quot.sound (0 Classical.choice)",
+      "description": "Exact 3rd triangular frame-length moment E[l^3] = (n+2)(3n^2+6n+1)/30 for all n"
+    },
+    {
+      "id": "HalesJewettSharp.tri_moment_4_exact",
+      "contribution": 285,
+      "date": "2026-12-02",
+      "paper": "arXiv:2612.00469",
+      "file": "contributions/2026-12-02_hales_jewett_fourth_moment_harmonic_and_doubly_exp_sharpening/lean/HalesJewettSharp.lean",
+      "axioms": "propext, Quot.sound (0 Classical.choice)",
+      "description": "Exact 4th triangular frame-length moment E[l^4] = (n+1)(n+2)(2n^2+4n-1)/30 for all n >= 1"
+    },
+    {
+      "id": "HalesJewettSharp.hj33_bracket_465_sharpened_12x_cert",
+      "contribution": 285,
+      "date": "2026-12-02",
+      "paper": "arXiv:2612.00469",
+      "file": "contributions/2026-12-02_hales_jewett_fourth_moment_harmonic_and_doubly_exp_sharpening/lean/HalesJewettSharp.lean",
+      "axioms": "none",
+      "description": "Zero-axiom certificate HJ^[465](3,3) <= 95,132 (12.30x sharper than Mouhib's 1,169,998)"
+    },
+    {
+      "id": "HalesJewettSharp.hj33_bracket_470_to_550_all_sharpened_cert",
+      "contribution": 285,
+      "date": "2026-12-02",
+      "paper": "arXiv:2612.00469",
+      "file": "contributions/2026-12-02_hales_jewett_fourth_moment_harmonic_and_doubly_exp_sharpening/lean/HalesJewettSharp.lean",
+      "axioms": "none",
+      "description": "Zero-axiom certificate slashing all 5 companion bounds K=470..550 by 2.00x-2.36x"
+    },
+    {
+      "id": "HalesJewettSharp.kappa_all_3_4_fourth_moment_sharpened_cert",
+      "contribution": 285,
+      "date": "2026-12-02",
+      "paper": "arXiv:2612.00469",
+      "file": "contributions/2026-12-02_hales_jewett_fourth_moment_harmonic_and_doubly_exp_sharpening/lean/HalesJewettSharp.lean",
+      "axioms": "none",
+      "description": "Zero-axiom 4th-moment certificate kappa_all(3,4) <= 21,667,294 (shaving 2,179 off Theorem 4.4)"
+    },
+    {
+      "id": "HalesJewettSharp.kappa_all_3_5_fourth_moment_sharpened_cert",
+      "contribution": 285,
+      "date": "2026-12-02",
+      "paper": "arXiv:2612.00469",
+      "file": "contributions/2026-12-02_hales_jewett_fourth_moment_harmonic_and_doubly_exp_sharpening/lean/HalesJewettSharp.lean",
+      "axioms": "none",
+      "description": "Zero-axiom 4th-moment certificate kappa_all(3,5) <= 3,240,088,744,614,779,568 (shaving 617,909,607)"
+    },
+    {
+      "id": "HalesJewettSharp.kappa_all_3_6_first_ever_fourth_moment_cert",
+      "contribution": 285,
+      "date": "2026-12-02",
+      "paper": "arXiv:2612.00469",
+      "file": "contributions/2026-12-02_hales_jewett_fourth_moment_harmonic_and_doubly_exp_sharpening/lean/HalesJewettSharp.lean",
+      "axioms": "none",
+      "description": "Zero-axiom first-ever bracket ceiling kappa_all(3,6) <= 25786061996653678419361886522485885984358323"
+    },
+    {
+      "id": "HalesJewettSharp.ordered_bell_seven_term_expansion_cert",
+      "contribution": 285,
+      "date": "2026-12-02",
+      "paper": "arXiv:2612.00469",
+      "file": "contributions/2026-12-02_hales_jewett_fourth_moment_harmonic_and_doubly_exp_sharpening/lean/HalesJewettSharp.lean",
+      "axioms": "none",
+      "description": "Zero-axiom 7-term all-integer Ordered-Bell expansion of Pi_r^{2^{-r}} (-86r^-4 - 650r^-5 - 5822r^-6)"
+    },
+    {
+      "id": "HalesJewettSharp.lavrov_and_t2_parity_gap_triple_exact",
+      "contribution": 285,
+      "date": "2026-12-02",
+      "paper": "arXiv:2612.00469",
+      "file": "contributions/2026-12-02_hales_jewett_fourth_moment_harmonic_and_doubly_exp_sharpening/lean/HalesJewettSharp.lean",
+      "axioms": "propext, Quot.sound (0 Classical.choice)",
+      "description": "Universal Lavrov 15-line (44/90) vs T_2^(4) 5-corner (7/15) triple parity-gap theorem"
+    },
+    {
+      "id": "HalesJewettSharp.potts_120_corner_dichotomy_exact",
+      "contribution": 285,
+      "date": "2026-12-02",
+      "paper": "arXiv:2612.00469",
+      "file": "contributions/2026-12-02_hales_jewett_fourth_moment_harmonic_and_doubly_exp_sharpening/lean/HalesJewettSharp.lean",
+      "axioms": "none",
+      "description": "Zero-axiom 120-deg Potts corner dichotomy (non-monochromatic => 2*3J in {0, -3}, J <= 0)"
+    },
+    {
+      "id": "HalesJewettSharp.table2_hj3r_finite_exact_cert",
+      "contribution": 285,
+      "date": "2026-12-02",
+      "paper": "arXiv:2612.00469",
+      "file": "contributions/2026-12-02_hales_jewett_fourth_moment_harmonic_and_doubly_exp_sharpening/lean/HalesJewettSharp.lean",
+      "axioms": "none",
+      "description": "Zero-axiom audit of Table 2 HJ(3,2..4) and squared-integer doubly-exponential excess beats 1/r^2"
     }
   ],
   "updated_at": "2026-12-02T10:31:52Z",
