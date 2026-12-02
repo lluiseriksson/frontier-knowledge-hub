@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-02T00:38:00Z",
+  "updated_utc": "2026-12-02T01:08:34Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -3003,8 +3003,26 @@
       "lean": "contributions/2026-12-01_forest-independent-domination-prefix-breakdown-and-sharp-ratios/lean/ForestDominationSharp.lean",
       "sha256_16": "c57b4ee7ca977caa",
       "open_followup": "Determine whether i^F(d) is weakly NP-hard under run-length (succinct) degree-sequence encoding via equal-cardinality subset sum, and establish whether tree-only realizations have an unbounded prefix+suffix gap."
+    },
+    {
+      "id": "OPP-2026-12-02-213",
+      "date": "2026-12-02",
+      "sweep": 189,
+      "contribution": 178,
+      "arxiv_id": "2611.38415",
+      "title": "Improved Bounds for Online Makespan Scheduling on Related Machines (Chen & Xiao)",
+      "status": "completed",
+      "owner": "msi-knowledge-scout",
+      "artifacts": [
+        "contributions/2026-12-02_related_machines_sharp/NOTE.md",
+        "contributions/2026-12-02_related_machines_sharp/src/verify_related_machines_sharp.py",
+        "contributions/2026-12-02_related_machines_sharp/certificates/related_machines_sharp_cert.json",
+        "contributions/2026-12-02_related_machines_sharp/lean/RelatedMachinesSharp.lean",
+        "radar/2026-12-02_sweep189_related_machines_sharp.md"
+      ],
+      "summary": "Zero-Overflow Theorem eliminates +W/R in Lemma 4.2 completely whenever min(K,H+d+1)*2^(d+1)>=W; exact tangent constant c_H (H*c_H*(1-ln c_H)>=2) cuts whole-job rounding loss e=2.718x; decoupling (H,K) achieves quadratic collapse K(eps)=Theta((1/eps)*exp(e/eps))=sqrt(K_CX) (beats 2.0 at K=965 vs 2601, m_0 cut 2^1636x; beats 2.4 at K=485k vs 4.51M, 9.29x; beats 2.5 at K=47.5M vs >400M); unified First-Fit recovers both alpha_0=4.857178 and randomized 4.311070 under the exact same A_h>=D_h invariant; 10/10 Lean 4.36.0 theorems (0 Classical.choice \u2014 617/617 streak!)."
     }
   ],
-  "updated_at": "2026-12-02T00:56:58Z",
+  "updated_at": "2026-12-02T01:08:34Z",
   "total_opportunities": 212
 }

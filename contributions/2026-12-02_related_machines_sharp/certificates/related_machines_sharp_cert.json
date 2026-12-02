@@ -1,0 +1,145 @@
+{
+  "overall": "ALL PASS",
+  "results": {
+    "check_1_zero_overflow": {
+      "H_tested": [
+        3,
+        4,
+        5,
+        8,
+        10,
+        15,
+        20,
+        30
+      ],
+      "samples": {
+        "H=10": {
+          "cx_hi": "1.2725",
+          "d": 1,
+          "our_lo": "1.4161"
+        },
+        "H=20": {
+          "cx_hi": "1.6673",
+          "d": 2,
+          "our_lo": "1.7670"
+        },
+        "H=30": {
+          "cx_hi": "1.8365",
+          "d": 2,
+          "our_lo": "1.9161"
+        },
+        "H=5": {
+          "cx_hi": "0.7546",
+          "d": 0,
+          "our_lo": "0.9046"
+        }
+      },
+      "status": "PASS"
+    },
+    "check_2_tangent_cH": {
+      "certified_H": {
+        "10": {
+          "c_H": "251/100",
+          "cx_e_H_minus_2_over_H_hi": "2.1746",
+          "rounding_loss_cut_ge": "2.61"
+        },
+        "192": {
+          "c_H": "13539/5000",
+          "cx_e_H_minus_2_over_H_hi": "2.6899",
+          "rounding_loss_cut_ge": "2.70"
+        },
+        "25": {
+          "c_H": "2637/1000",
+          "cx_e_H_minus_2_over_H_hi": "2.5008",
+          "rounding_loss_cut_ge": "2.67"
+        },
+        "3": {
+          "c_H": "191/100",
+          "cx_e_H_minus_2_over_H_hi": "0.9060",
+          "rounding_loss_cut_ge": "2.24"
+        },
+        "4": {
+          "c_H": "43/20",
+          "cx_e_H_minus_2_over_H_hi": "1.3591",
+          "rounding_loss_cut_ge": "2.39"
+        },
+        "42": {
+          "c_H": "267/100",
+          "cx_e_H_minus_2_over_H_hi": "2.5888",
+          "rounding_loss_cut_ge": "2.68"
+        },
+        "5": {
+          "c_H": "57/25",
+          "cx_e_H_minus_2_over_H_hi": "1.6309",
+          "rounding_loss_cut_ge": "2.48"
+        },
+        "98": {
+          "c_H": "2697/1000",
+          "cx_e_H_minus_2_over_H_hi": "2.6628",
+          "rounding_loss_cut_ge": "2.60"
+        }
+      },
+      "status": "PASS"
+    },
+    "check_3_speed_level_collapse": {
+      "status": "PASS",
+      "target_2_0": {
+        "K_reduction_ge": "2.69",
+        "cx_min_K_ge": 2601,
+        "m0_log2_savings": 1636,
+        "our_H_K_d": [
+          25,
+          965,
+          3
+        ],
+        "our_ratio_lo": "2.00055"
+      },
+      "target_2_2": {
+        "K_reduction_ge": "2.85",
+        "cx_min_K_ge": 20449,
+        "m0_log2_savings": 13289,
+        "our_H_K_d": [
+          42,
+          7160,
+          3
+        ],
+        "our_ratio_lo": "2.20018"
+      },
+      "target_2_4": {
+        "K_reduction_ge": "9.29",
+        "cx_min_K_ge": 4507129,
+        "m0_log2_savings": 4022129,
+        "our_H_K_d": [
+          98,
+          485000,
+          4
+        ],
+        "our_ratio_lo": "2.40027"
+      },
+      "target_2_5": {
+        "K_reduction_gt": "8.24",
+        "cx_min_K_gt": 400000000,
+        "our_H_K_d": [
+          192,
+          48500000,
+          5
+        ],
+        "our_ratio_lo": "2.50046"
+      }
+    },
+    "check_4_unified_first_fit_constants": {
+      "alpha0_interval": [
+        "4.857178",
+        "4.857178"
+      ],
+      "alpha_rand_interval": [
+        "4.311070",
+        "4.311070"
+      ],
+      "b_star": "431107/200000",
+      "status": "PASS"
+    },
+    "paper": "arXiv:2611.38415 (Chen & Xiao \u2014 Improved Bounds for Online Makespan Scheduling on Related Machines)"
+  },
+  "sha256": "6f05efa4b4fa1e10b701952ed0b48998467f30a4f398743130d95c27b72f1a00"
+}

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-02T00:38:00Z",
+  "updated_utc": "2026-12-02T01:08:34Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -8191,8 +8191,20 @@
       "lean_theorems": 7,
       "lean_classical_choice": 0,
       "summary": "Audits all 6 domination formulas of Bar-Noy et al. exhaustively (n<=8, 0 mismatches) and completely characterizes the missing seventh parameter \u2014 Forest Independent Domination i^F(d) \u2014 with a constructive O(w2*n) realization algorithm (verified over all 112 forestic sequences n=4..10); proves BOTH Prefix and Prefix+Suffix Lemmas break down for i^F(d) (unbounded Theta(n) gap on double stars vs gamma^F=tau^F=gamma_t^F=gamma_p^F=2; minimal tree Prefix+Suffix counterexample at n=16, d=(4,4,4,4,3,1^{11}) with i^F=4<5; gap-2 forest counterexample at n=58); and proves sharp universal all-forest ratios tau^F<=floor(3/2*gamma^F), tau_t^F<=floor(4/3*gamma_t^F), and tau_p^F<=(4/3)*gamma_p^F+2/3 (tight on P_{6r}, P_{12r}, P_{12r+8})."
+    },
+    {
+      "id": "LEM-2026-12-02-178",
+      "date": "2026-12-02",
+      "contribution": 178,
+      "arxiv_id": "2611.38415",
+      "title": "Related-Machine Scheduling: Zero-Overflow Theorem, 2.718x Tangent Rounding, Quadratic Speed-Level Collapse (K=965 vs 2601) & Unified Randomized First-Fit",
+      "verifier": "contributions/2026-12-02_related_machines_sharp/src/verify_related_machines_sharp.py",
+      "certificate_sha256": "6f05efa4b4fa1e10b701952ed0b48998467f30a4f398743130d95c27b72f1a00",
+      "lean_file": "contributions/2026-12-02_related_machines_sharp/lean/RelatedMachinesSharp.lean",
+      "lean_theorems": 10,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-02T00:56:58Z",
+  "updated_at": "2026-12-02T01:08:34Z",
   "total_lemmas": 499
 }
