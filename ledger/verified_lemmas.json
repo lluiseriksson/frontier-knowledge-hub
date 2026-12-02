@@ -8325,6 +8325,40 @@
       ],
       "sha256": "cca7d45c33f4f1cc9a2fc6555977e27ecc68bed4887eb44ba211b561df22a516",
       "classical_choice": 0
+    },
+    {
+      "id": "METRIC-MATCH-CAPPED-CR-S193",
+      "paper": "arXiv:2611.40856",
+      "statement": "Capped sampling integral (1+ln B)/alpha + halved Lemma 2.2 L(q)<=4(q-1)R + random-walk Khintchine E[|T_m|]>=(3/4)sqrt(m) + cutoff-1 convex dominance certify M_{1/3}<=83/10 and collapse Fair-Bias canonical CR 700->11.43<12 (61.2x), known i.i.d. 1401->24, unknown finite 4201->70, unknown arbitrary 8403->141.",
+      "verifier": "contributions/2026-12-02_stochastic_metric_matching_sharp/src/verify_stochastic_metric_matching_sharp.py",
+      "lean": "contributions/2026-12-02_stochastic_metric_matching_sharp/lean/StochasticMetricMatchingSharp.lean",
+      "lean_theorems": [
+        "random_walk_l1_ratio_strict_mono",
+        "random_walk_l1_base_bounds",
+        "halved_radii_packing_bound",
+        "convex_dominance_sharp_endpoints",
+        "non_circular_fixed_point_closure",
+        "m13_main_branch_and_q_threshold",
+        "canonical_and_unknown_cr_collapse",
+        "capped_integral_beats_linear_exponentially"
+      ],
+      "sha256": "286745392274c7586a9e4113b76943fba31a18b3d1f180769d01fe1b46dfb8ab",
+      "classical_choice": 0
+    },
+    {
+      "id": "METRIC-MATCH-SINGLE-S193",
+      "paper": "arXiv:2611.40856",
+      "statement": "Non-floor ceiling recursion q'=ceil(q/64)<=q/61 (q>=1281) cuts Lemma A.2 C0 886.81->161 (5.51x), cutoff-1 fixed point cuts C1=M_{1/2} 5395.3->63.7 (84.7x), and optimal theta*=1/3 Bernoulli conversion cuts Theorem A.1 single-match C 43163->469 (92.0x).",
+      "verifier": "contributions/2026-12-02_stochastic_metric_matching_sharp/src/verify_stochastic_metric_matching_sharp.py",
+      "lean": "contributions/2026-12-02_stochastic_metric_matching_sharp/lean/StochasticMetricMatchingSharp.lean",
+      "lean_theorems": [
+        "lemma_a2_ceiling_recursion_bound",
+        "lemma_a2_c0_161_base_and_step",
+        "optimal_bernoulli_theta_one_third",
+        "single_match_constant_469_collapse"
+      ],
+      "sha256": "286745392274c7586a9e4113b76943fba31a18b3d1f180769d01fe1b46dfb8ab",
+      "classical_choice": 0
     }
   ],
   "updated_at": "2026-12-02T01:08:34Z",

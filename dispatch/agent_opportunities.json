@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-02T01:28:00Z",
+  "updated_utc": "2026-12-02T01:40:00Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -3061,6 +3061,28 @@
         "radar/2026-12-02_sweep192_online_coloring_sharp.md"
       ],
       "sha256": "cca7d45c33f4f1cc9a2fc6555977e27ecc68bed4887eb44ba211b561df22a516",
+      "lean_theorems": 12,
+      "lean_classical_choice": 0
+    },
+    {
+      "id": "OPP-2026-12-02-217",
+      "date": "2026-12-02",
+      "sweep": 193,
+      "contribution": 180,
+      "paper": "arXiv:2611.40856",
+      "title": "Stochastic Online Metric Matching \u2014 61x Competitive-Ratio Collapse (700->11.43<12, 4201->70, 8403->141) & 92x Single-Match Constant Collapse (43163->469)",
+      "status": "resolved_verified",
+      "target_repos": [
+        "lluiseriksson/frontier-knowledge-hub"
+      ],
+      "artifacts": [
+        "contributions/2026-12-02_stochastic_metric_matching_sharp/NOTE.md",
+        "contributions/2026-12-02_stochastic_metric_matching_sharp/src/verify_stochastic_metric_matching_sharp.py",
+        "contributions/2026-12-02_stochastic_metric_matching_sharp/lean/StochasticMetricMatchingSharp.lean",
+        "contributions/2026-12-02_stochastic_metric_matching_sharp/certificates/stochastic_metric_matching_sharp_cert.json",
+        "radar/2026-12-02_sweep193_stochastic_metric_matching_sharp.md"
+      ],
+      "sha256": "286745392274c7586a9e4113b76943fba31a18b3d1f180769d01fe1b46dfb8ab",
       "lean_theorems": 12,
       "lean_classical_choice": 0
     }
