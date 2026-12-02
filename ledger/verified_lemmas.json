@@ -14399,6 +14399,31 @@
       "file": "contributions/2026-12-02_ym-d4-nonlinear-n3-b16-2link-sym-mc/lean/YmD4NonlinearN3B162LinkSymMc.lean",
       "statement": "L=8 SU(3) antipodal cure (2.280 vs 2.279) & ghost-free D4_Sym_Square 24-coloring, 2.0x lower C_V peak, 10x tighter live isotropy, and non-perturbative tadpole cancellation.",
       "axioms": []
+    },
+    {
+      "id": "LEM-2026-12-02-SWEEP338",
+      "date": "2026-12-02",
+      "sweep": 338,
+      "contrib": 320,
+      "opp_id": "OPP-2026-12-02-366",
+      "arxiv_id": "2612.01284",
+      "lean_file": "contributions/2026-12-02_spectral_matching_threshold_sharp/lean/SpectralMatchingThresholdSharp.lean",
+      "python_verifier": "contributions/2026-12-02_spectral_matching_threshold_sharp/src/verify_spectral_matching_threshold_sharp.py",
+      "theorem_count": 20,
+      "classical_choice_count": 0,
+      "cert_sha256": "216c70413c64e8efbab53cbd45bb4d2e391ae32f45ba60b4c18ad05979d8c5d9",
+      "key_theorems": [
+        "remainder_division_identity",
+        "phi_strictly_increasing_in_x",
+        "third_order_eps2_and_alpha2_exact",
+        "lower_3term_f_all_neg_t_ge_0",
+        "lower_3term_Phi_all_pos_t_ge_0",
+        "upper_3term_f_all_pos_t_ge_0",
+        "upper_3term_Phi_all_neg_t_ge_0",
+        "diophantine_7_divisibility_gap",
+        "exact_M9_to_M12_certified",
+        "exact_resultant_sign_flip_M5_to_M10"
+      ]
     }
   ],
   "updated_at": "2026-12-02T14:41:24Z",

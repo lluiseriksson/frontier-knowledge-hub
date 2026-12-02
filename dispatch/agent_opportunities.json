@@ -4946,6 +4946,23 @@
         "Breaking <cos psi> = 1/12 (beta > 0.3349) zero-seed via joint multi-link Stein solver or larger block (> B_16), isotropic 1-variable HK envelope breaking 0.14380, and SU(3) B_16 zero-seed!",
         "First live non-perturbative SU(3) MC of ghost-free D4_Sym_Square (testing 18.56x Lambda boost & 385x Abelian tadpole cancellation in SU(3)!) + live 2-step Symanzik MCRG flow on 4D D_4"
       ]
+    },
+    {
+      "id": "OPP-2026-12-02-366",
+      "date": "2026-12-02",
+      "sweep": 338,
+      "contrib": 320,
+      "arxiv_id": "2612.01284",
+      "title": "Exact O(1/beta^2) Q(sqrt(21)) Determination of the Spectral-Matching Phase Transition M_beta (All beta >= 5), Sylvester Resultant Oracle, and Odd-a Defect Sharpening",
+      "status": "verified_and_formalized",
+      "contribution_path": "contributions/2026-12-02_spectral_matching_threshold_sharp",
+      "radar_path": "radar/2026-12-02_sweep338_spectral_matching_threshold_sharp.md",
+      "python_verifier": "contributions/2026-12-02_spectral_matching_threshold_sharp/src/verify_spectral_matching_threshold_sharp.py",
+      "lean_file": "contributions/2026-12-02_spectral_matching_threshold_sharp/lean/SpectralMatchingThresholdSharp.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "cert_sha256": "216c70413c64e8efbab53cbd45bb4d2e391ae32f45ba60b4c18ad05979d8c5d9",
+      "summary": "Collapsed Ma-Shan-Chen Theorem 1.1(iii)(b)'s (beta-2)-wide gap on M_beta to a proved shrinking width 1/(10*beta^2) for ALL beta>=5 via kernel-verified sign-definite shifted Z[sqrt(21)] polynomials (750x tightening at beta=5, 9,800,000x at beta=100), yielding 496/496 zero-ambiguity exact M_beta values for beta=5..500, exact 5x5 Sylvester resultant oracle, Diophantine mod-49 separation, and odd-a Corollary 4.5 sharpening. 1,300/1,300 zero-Classical.choice Lean milestone!"
     }
   ],
   "updated_at": "2026-12-02T14:41:24Z",

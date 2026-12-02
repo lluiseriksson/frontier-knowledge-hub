@@ -1,0 +1,13 @@
+# Sweep #338 — Exact $O(1/\beta^2)$ Algebraic Determination of the Spectral-Matching Phase Transition $M_\beta$ in $\mathbb{Q}(\sqrt{21})$, Universal Sign-Definite Certificates, and Integer Resultant Oracle (`arXiv:2612.01284`, `1,300/1,300` Lean Milestone!)
+
+- **Date:** 2026-12-02
+- **Target:** Pingchuan Ma, Haiying Shan, Chaohui Chen, *"Maximum adjacency spectral radius of graphs with given size and matching number"*, `arXiv:2612.01284`
+- **Opportunity ID:** `OPP-2026-12-02-366`
+- **Contribution:** [`contributions/2026-12-02_spectral_matching_threshold_sharp/NOTE.md`](../contributions/2026-12-02_spectral_matching_threshold_sharp/NOTE.md)
+- **Key Upgrades:**
+  1. **Universal $O(1/\beta^2)$ Closed-Form Determination of $M_\beta$ (ALL $\beta \ge 5$):** Collapses Ma–Shan–Chen Theorem 1.1(iii)(b)'s $(\beta - 2)$-wide interval ($1 < \gamma_\beta < \beta$) to a proved shrinking width $\frac{1}{10\beta^2}$ for **every** integer $\beta \ge 5$ (`750x` at $\beta=5$, **`9,800,000x`** at $\beta=100$!):
+     $$\sqrt{\frac{3}{7}}\,\beta + \frac{171 - 179\sqrt{3/7}}{392} + \frac{1777 + 9086\sqrt{3/7}}{76832\,\beta} < \gamma_\beta < \sqrt{\frac{3}{7}}\,\beta + \frac{171 - 179\sqrt{3/7}}{392} + \frac{1777 + 9086\sqrt{3/7}}{76832\,\beta} + \frac{1}{10\beta^2},$$
+     proved purely algebraically via kernel-verified sign-definite shifted polynomials in $t = \beta - 5 \ge 0$ over $\mathbb{Z}[\sqrt{21}]$ (zero calculus, zero floats, zero `Classical.choice`!).
+  2. **496 / 496 Zero-Ambiguity Exact $M_\beta$ ($\beta = 5..500$) & $5\times 5$ Sylvester Resultant Oracle:** Both endpoints of our proved $O(1/\beta^2)$ sandwich have the exact same ceiling for every single $\beta \in [5, 500]$ (`496/496` exact, `0` ambiguities, extending the paper's lone example $M_5=59$ to $M_6=86, M_7=117, M_8=154, M_9=196, M_{10}=242, M_{11}=294, M_{12}=351, \dots, M_{500}=624{,}578$), cross-checked with exact $5\times 5$ Sylvester resultant sign flips $R_\beta(\lceil\gamma_\beta\rceil - 1) > 0 > R_\beta(\lceil\gamma_\beta\rceil)$ for $\beta = 5..60$.
+  3. **Diophantine $7$-Divisibility Gap & Odd-$a$ Sharpening of Corollary 4.5:** Proved $(21 A^2 - B^2) \equiv 42 \pmod{49}$ for $A=392\beta-179, B=2744k-1197$ (certifying $|21 A^2 - B^2| \ge 7$ for all $\beta, k$) and sharpened Corollary 4.5's defect bound for odd $a$ from $a/4$ to $a/4 - 1/(4a)$.
+- **Verification:** `verify_spectral_matching_threshold_sharp.py` (`python -W error`, zero-float, `OVERALL: ALL PASS`, SHA-256 `216c70413c64e8efbab53cbd45bb4d2e391ae32f45ba60b4c18ad05979d8c5d9`) + `SpectralMatchingThresholdSharp.lean` (`20/20` theorems, Lean 4.36.0 `-DwarningAsError=true`, `LEAN_EXIT=0`, `0 sorry`, `0 warnings`, `0 Classical.choice`, **`1,300/1,300` milestone!**).
