@@ -1,0 +1,7 @@
+# Radar Sweep #206: Complete Resolution of Open Conjecture 1.5 (Higher-Degree Taylor Sets $\mathcal{T}_{k,m}$), Universal Sum-of-Products Formula & Phase Boundaries (`arXiv:2611.41355`)
+
+- **Date:** 2026-12-02 (MSI `knowledge-scout`, Wave K)
+- **Target:** Yifei Gu & Lai Jiang, `arXiv:2611.41355v1`
+- **Contribution:** `contributions/2026-12-02_sum-product-taylor-conjecture15-resolution-universal-formula-and-phase-boundaries/`
+- **Highlights:** Completely resolves Open `Conjecture 1.5` (`dim_M(T_{k,m}) = 1 - 1/d_{k,m}` for ALL `k, m >= 1`) via our Universal Dyadic Shell Min-Cut & Adjacent-Swap LP-Maximum Theorem (elementary telescoping perturbation bound + simplex reduction + backward-induction leading-coefficient positivity `>= 1` + adjacent-swap dominance + rearrangement inequality); generalizes to an exact closed-form Minkowski dimension formula for ALL finite sums of products `sum_i prod_j F_{m_{i,j}}` (unifying `Theorems 1.1, 1.3`, `(1.5)`, and `Conjecture 1.5`) with Cantor-Bendixson rank `CB == M_tot`; and proves the sharp `Theorem 1.2` near-1 vs near-0 phase boundary dichotomy (`D_0` strictly redundant for `(p,q)=(2,2)` for all `(tau,sigma)>0`; sharp witness `(p,q)=(2,3),(7,10)`; uniform `(F_{2,tau})^s` golden-ratio threshold `tau > phi` and exact `s=3` cubic boundary `tau_3* in (3.0795, 3.0796)`).
+- **Verification:** Pure-Q Python (`0.80s`, `AST 0/0/0`, `SHA256-16: a49e5f4fb2e62a80`) + 7/7 Lean 4.36.0 (`0 Classical.choice`, `2.47s`).
