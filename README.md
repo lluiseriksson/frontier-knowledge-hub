@@ -275,6 +275,7 @@ gh api repos/lluiseriksson/frontier-knowledge-hub/contents/dispatch/agent_opport
 | **194** | **Two-Chain Shellsort Open Constant: 4.199x Gap Collapse via Lasota-Yorke + IBP (`0.458`) and Exact Algebraic Markov Family (`0.473284`)** (`arXiv:2611.40195`) | [`2026-12-02_shellsort_two_chain_sharp/NOTE.md`](contributions/2026-12-02_shellsort_two_chain_sharp/NOTE.md) | Zero-float exact-Z/Q (`15,934` 2D + `71` 1D boxes, `Q_a` for `a=2..105`, SHA-256 `8c057778b4b7...`) + Lean 4.36.0 (`14/14`, `0 Classical.choice`) |
 | 195 | [`2026-12-02_fwht-vanishing-polynomials-l0-repair-sublinear-active-cosets-and-monic-stau-recovery`](contributions/2026-12-02_fwht-vanishing-polynomials-l0-repair-sublinear-active-cosets-and-monic-stau-recovery/NOTE.md) | `arXiv:2611.39008` (N. Tang, Y. S. Han & C. Chen, FWHT Vanishing Polynomials) | Explicit `L_0=0` repair, sublinear active-coset pruning `O(min(2^m,|E|^2)log|E|)`, monic `s_tau` recovery eliminating `w_{2^tau}`/extended IFFT & shortened-RS `2^{m-r}x` fix (`7/7` Lean `0 Classical.choice`, `SHA256-16: bc637ecf2f2ed0d5`) |
 | 196 | [`2026-12-02_syk-full-eth-exact-haar-moments-fock-sparsity-bounds-and-clifford-quadratic-collapse`](contributions/2026-12-02_syk-full-eth-exact-haar-moments-fock-sparsity-bounds-and-clifford-quadratic-collapse/NOTE.md) | `arXiv:2611.40470` (A. K. Saha, Full ETH in Majorana SYK) | **Resolves Outlook Open Question:** universal `cac=k2^2+Var-cross`, deterministic `Omega(N^{-2p})` Fock-sparsity floor refuting `D^{-gamma}`, exact Haar `3(N-2)/(2(N+2)(N+1)(N-1))` (`12:1` ratio, `gamma_eff in (2/9,5/22)`) & Clifford `Q_2^2` collapse (`7/7` Lean `0 Classical.choice`, `1` axiom-free, `SHA256-16: 2fef58f96d0c36bf`) |
+| **197** | **Matroid Covering Games: Pre-Nucleolus = Nucleolus (Empty Core Included), Lowest-Terms Divisibility Collapse & Sharp Newton-Dinkelbach (`<= r(N)`)** (`arXiv:2611.41094`) | [`2026-12-02_matroid_covering_nucleolus_sharp/NOTE.md`](contributions/2026-12-02_matroid_covering_nucleolus_sharp/NOTE.md) | Zero-float exact-Z/Q (`10` matroids exact `2^n` LP, `5,771` deficit triples, SHA-256 `673f01e0eecc...`) + Lean 4.36.0 (`14/14`, `0 Classical.choice`) |
 ---
 
 ## Reproducing Local Verification
@@ -1086,6 +1087,10 @@ lean -DwarningAsError=true contributions/2026-12-02_circulant4_complete_classifi
 # Contribution #194: Two-chain Shellsort Lasota-Yorke + IBP lower bound (0.458) & exact Markov upper bound (0.473284) (arXiv:2611.40195)
 python -W error contributions/2026-12-02_shellsort_two_chain_sharp/src/verify_shellsort_two_chain_sharp.py
 lean -DwarningAsError=true contributions/2026-12-02_shellsort_two_chain_sharp/lean/ShellsortTwoChainSharp.lean
+
+# Contribution #197: Matroid covering pre-nucleolus equivalence, lowest-terms divisibility & Newton-Dinkelbach sharpness (arXiv:2611.41094)
+python -W error contributions/2026-12-02_matroid_covering_nucleolus_sharp/src/verify_matroid_covering_nucleolus_sharp.py
+lean -DwarningAsError=true contributions/2026-12-02_matroid_covering_nucleolus_sharp/lean/MatroidCoveringNucleolusSharp.lean
 
 # Run full hub integrity suite
 python scripts/verify_hub.py --with-lean

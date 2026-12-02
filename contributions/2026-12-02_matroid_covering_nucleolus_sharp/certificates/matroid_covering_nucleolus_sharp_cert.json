@@ -1,0 +1,342 @@
+{
+  "check_1_prenucleolus_eq_nucleolus": [
+    {
+      "core_empty": true,
+      "eps1_nonneg": "-1/3",
+      "eps1_unconstrained": "-1/3",
+      "matroid": "U_{2,3}",
+      "min_coord_over_all_unconstrained_X1": "2/3",
+      "n": 3
+    },
+    {
+      "core_empty": true,
+      "eps1_nonneg": "-2/5",
+      "eps1_unconstrained": "-2/5",
+      "matroid": "U_{2,5}",
+      "min_coord_over_all_unconstrained_X1": "3/5",
+      "n": 5
+    },
+    {
+      "core_empty": true,
+      "eps1_nonneg": "-4/7",
+      "eps1_unconstrained": "-4/7",
+      "matroid": "U_{3,7}",
+      "min_coord_over_all_unconstrained_X1": "3/7",
+      "n": 7
+    },
+    {
+      "core_empty": true,
+      "eps1_nonneg": "-1/3",
+      "eps1_unconstrained": "-1/3",
+      "matroid": "PaperTwoLevel(m=3)",
+      "min_coord_over_all_unconstrained_X1": "0",
+      "n": 7
+    },
+    {
+      "core_empty": false,
+      "eps1_nonneg": "0",
+      "eps1_unconstrained": "0",
+      "matroid": "PaperTwoLevel(m=4)",
+      "min_coord_over_all_unconstrained_X1": "0",
+      "n": 9
+    },
+    {
+      "core_empty": true,
+      "eps1_nonneg": "-2/5",
+      "eps1_unconstrained": "-2/5",
+      "matroid": "PaperTwoLevel(m=5)",
+      "min_coord_over_all_unconstrained_X1": "0",
+      "n": 11
+    },
+    {
+      "core_empty": true,
+      "eps1_nonneg": "-1/3",
+      "eps1_unconstrained": "-1/3",
+      "matroid": "ThreeLevel(p=3,q=2)",
+      "min_coord_over_all_unconstrained_X1": "0",
+      "n": 10
+    },
+    {
+      "core_empty": false,
+      "eps1_nonneg": "0",
+      "eps1_unconstrained": "0",
+      "matroid": "K4_plus_bridge",
+      "min_coord_over_all_unconstrained_X1": "0",
+      "n": 7
+    },
+    {
+      "core_empty": false,
+      "eps1_nonneg": "0",
+      "eps1_unconstrained": "0",
+      "matroid": "K4_minus_e_plus_double",
+      "min_coord_over_all_unconstrained_X1": "0",
+      "n": 6
+    },
+    {
+      "core_empty": true,
+      "eps1_nonneg": "-1/2",
+      "eps1_unconstrained": "-1/2",
+      "matroid": "TwoLevel_4_3",
+      "min_coord_over_all_unconstrained_X1": "0",
+      "n": 9
+    }
+  ],
+  "check_2_divisibility_and_levels": [
+    {
+      "a_f": "3/2",
+      "a_star": 2,
+      "block_sizes": [
+        3
+      ],
+      "ell": 1,
+      "ell_ub": 1,
+      "eta_cap": "2/3",
+      "eta_max": "2/3",
+      "matroid": "U_{2,3}",
+      "n": 3
+    },
+    {
+      "a_f": "5/2",
+      "a_star": 3,
+      "block_sizes": [
+        5
+      ],
+      "ell": 1,
+      "ell_ub": 1,
+      "eta_cap": "3/5",
+      "eta_max": "3/5",
+      "matroid": "U_{2,5}",
+      "n": 5
+    },
+    {
+      "a_f": "7/3",
+      "a_star": 3,
+      "block_sizes": [
+        7
+      ],
+      "ell": 1,
+      "ell_ub": 1,
+      "eta_cap": "3/7",
+      "eta_max": "3/7",
+      "matroid": "U_{3,7}",
+      "n": 7
+    },
+    {
+      "a_f": "3/2",
+      "a_star": 2,
+      "block_sizes": [
+        3,
+        3
+      ],
+      "ell": 2,
+      "ell_ub": 2,
+      "eta_cap": "4/9",
+      "eta_max": "4/9",
+      "matroid": "PaperTwoLevel(m=3)",
+      "n": 7
+    },
+    {
+      "a_f": "2/1",
+      "a_star": 2,
+      "block_sizes": [
+        4,
+        4
+      ],
+      "ell": 2,
+      "ell_ub": 4,
+      "eta_cap": "2/3",
+      "eta_max": "1/3",
+      "matroid": "PaperTwoLevel(m=4)",
+      "n": 9
+    },
+    {
+      "a_f": "5/2",
+      "a_star": 3,
+      "block_sizes": [
+        5,
+        5
+      ],
+      "ell": 2,
+      "ell_ub": 2,
+      "eta_cap": "2/5",
+      "eta_max": "2/5",
+      "matroid": "PaperTwoLevel(m=5)",
+      "n": 11
+    },
+    {
+      "a_f": "3/2",
+      "a_star": 2,
+      "block_sizes": [
+        3,
+        3,
+        3
+      ],
+      "ell": 3,
+      "ell_ub": 3,
+      "eta_cap": "1/3",
+      "eta_max": "1/3",
+      "matroid": "ThreeLevel(p=3,q=2)",
+      "n": 10
+    },
+    {
+      "a_f": "2/1",
+      "a_star": 2,
+      "block_sizes": [
+        6
+      ],
+      "ell": 1,
+      "ell_ub": 3,
+      "eta_cap": "1",
+      "eta_max": "1/3",
+      "matroid": "K4_plus_bridge",
+      "n": 7
+    },
+    {
+      "a_f": "2/1",
+      "a_star": 2,
+      "block_sizes": [
+        2,
+        2,
+        2
+      ],
+      "ell": 3,
+      "ell_ub": 3,
+      "eta_cap": "1/2",
+      "eta_max": "1/2",
+      "matroid": "K4_minus_e_plus_double",
+      "n": 6
+    },
+    {
+      "a_f": "4/3",
+      "a_star": 2,
+      "block_sizes": [
+        4,
+        4
+      ],
+      "ell": 2,
+      "ell_ub": 2,
+      "eta_cap": "1/3",
+      "eta_max": "1/3",
+      "matroid": "TwoLevel_4_3",
+      "n": 9
+    }
+  ],
+  "check_3_newton_dinkelbach_benchmarks": [
+    {
+      "a_f": "3/2",
+      "iters": 1,
+      "matroid": "U_{2,3}",
+      "rank": 2
+    },
+    {
+      "a_f": "5/2",
+      "iters": 1,
+      "matroid": "U_{2,5}",
+      "rank": 2
+    },
+    {
+      "a_f": "7/3",
+      "iters": 1,
+      "matroid": "U_{3,7}",
+      "rank": 3
+    },
+    {
+      "a_f": "3/2",
+      "iters": 2,
+      "matroid": "PaperTwoLevel(m=3)",
+      "rank": 5
+    },
+    {
+      "a_f": "2/1",
+      "iters": 2,
+      "matroid": "PaperTwoLevel(m=4)",
+      "rank": 5
+    },
+    {
+      "a_f": "5/2",
+      "iters": 2,
+      "matroid": "PaperTwoLevel(m=5)",
+      "rank": 5
+    },
+    {
+      "a_f": "3/2",
+      "iters": 2,
+      "matroid": "ThreeLevel(p=3,q=2)",
+      "rank": 7
+    },
+    {
+      "a_f": "2/1",
+      "iters": 2,
+      "matroid": "K4_plus_bridge",
+      "rank": 4
+    },
+    {
+      "a_f": "2/1",
+      "iters": 1,
+      "matroid": "K4_minus_e_plus_double",
+      "rank": 3
+    },
+    {
+      "a_f": "4/3",
+      "iters": 2,
+      "matroid": "TwoLevel_4_3",
+      "rank": 7
+    }
+  ],
+  "check_3b_newton_sharpness_ranks_1_to_8": [
+    {
+      "d_max": 2,
+      "d_min": 2,
+      "iters": 1,
+      "rank": 1
+    },
+    {
+      "d_max": 3,
+      "d_min": 2,
+      "iters": 2,
+      "rank": 2
+    },
+    {
+      "d_max": 5,
+      "d_min": 2,
+      "iters": 3,
+      "rank": 3
+    },
+    {
+      "d_max": 11,
+      "d_min": 2,
+      "iters": 4,
+      "rank": 4
+    },
+    {
+      "d_max": 35,
+      "d_min": 2,
+      "iters": 5,
+      "rank": 5
+    },
+    {
+      "d_max": 155,
+      "d_min": 2,
+      "iters": 6,
+      "rank": 6
+    },
+    {
+      "d_max": 875,
+      "d_min": 2,
+      "iters": 7,
+      "rank": 7
+    },
+    {
+      "d_max": 5915,
+      "d_min": 2,
+      "iters": 8,
+      "rank": 8
+    }
+  ],
+  "check_4_deficit_triples_checked": 5771,
+  "check_5_caratheodory_m5_bases": 5,
+  "overall": "ALL PASS",
+  "paper": "arXiv:2611.41094",
+  "sha256": "673f01e0eecc2668a51819f090537b66cbcb66afafe3d42073a06e8ea84ab594",
+  "title": "Pre-Nucleolus Equivalence, Lowest-Terms Divisibility Collapse, and Newton-Dinkelbach Sharpness for Matroid Covering Games"
+}
