@@ -1,0 +1,422 @@
+{
+  "author": "Diego Arcis",
+  "overall": "ALL PASS",
+  "paper": "arXiv:2612.00594",
+  "theorem1_Dn_split_semisimplicity": {
+    "involution_certificates": [
+      {
+        "H_order": 8,
+        "J_sq_eq_plus_I": true,
+        "Ke_order": 4,
+        "V_dim": 2,
+        "V_minus_dim": 1,
+        "V_plus_dim": 1,
+        "case": "B_2_lambda_(1)",
+        "schur_orthogonality_over_Q": "1, 1, 0"
+      },
+      {
+        "H_order": 384,
+        "J_sq_eq_plus_I": true,
+        "Ke_order": 192,
+        "V_dim": 6,
+        "V_minus_dim": 3,
+        "V_plus_dim": 3,
+        "case": "B_4_lambda_(2)",
+        "schur_orthogonality_over_Q": "1, 1, 0"
+      },
+      {
+        "H_order": 384,
+        "J_sq_eq_plus_I": true,
+        "Ke_order": 192,
+        "V_dim": 6,
+        "V_minus_dim": 3,
+        "V_plus_dim": 3,
+        "case": "B_4_lambda_(1,1)",
+        "schur_orthogonality_over_Q": "1, 1, 0"
+      },
+      {
+        "H_order": 64,
+        "J_sq_eq_plus_I": true,
+        "Ke_order": 32,
+        "V_dim": 4,
+        "V_minus_dim": 2,
+        "V_plus_dim": 2,
+        "case": "B_2xB_2_tensor_involution",
+        "schur_orthogonality_over_Q": "1, 1, 0"
+      }
+    ],
+    "irrep_count_certificates": [
+      {
+        "Ke_order": 4,
+        "irr_count": 4,
+        "ms": [
+          2
+        ],
+        "prod_c": 5,
+        "prod_s": 1
+      },
+      {
+        "Ke_order": 24,
+        "irr_count": 5,
+        "ms": [
+          3
+        ],
+        "prod_c": 10,
+        "prod_s": 0
+      },
+      {
+        "Ke_order": 192,
+        "irr_count": 13,
+        "ms": [
+          4
+        ],
+        "prod_c": 20,
+        "prod_s": 2
+      },
+      {
+        "Ke_order": 8,
+        "irr_count": 5,
+        "ms": [
+          2,
+          1
+        ],
+        "prod_c": 10,
+        "prod_s": 0
+      },
+      {
+        "Ke_order": 32,
+        "irr_count": 14,
+        "ms": [
+          2,
+          2
+        ],
+        "prod_c": 25,
+        "prod_s": 1
+      },
+      {
+        "Ke_order": 192,
+        "irr_count": 25,
+        "ms": [
+          3,
+          2
+        ],
+        "prod_c": 50,
+        "prod_s": 0
+      },
+      {
+        "Ke_order": 256,
+        "irr_count": 64,
+        "ms": [
+          2,
+          2,
+          2
+        ],
+        "prod_c": 125,
+        "prod_s": 1
+      }
+    ],
+    "status": "PASS"
+  },
+  "theorem2_I2m_split_and_enumeration": {
+    "Q_split_dihedral_types": [
+      3,
+      4,
+      6
+    ],
+    "m5_non_split_Q_check": {
+      "Q_simples": 5,
+      "U_size": 36,
+      "end_field": "Q(sqrt(5))",
+      "split_simples": 6
+    },
+    "m_range": [
+      3,
+      24
+    ],
+    "sample_records": [
+      {
+        "P_W": 5,
+        "U_W": 16,
+        "deg_Q_zeta_plus_inv": 1,
+        "m": 3,
+        "num_D_classes": 3,
+        "split_simples": 5,
+        "splits_over_Q": true
+      },
+      {
+        "P_W": 8,
+        "U_W": 29,
+        "deg_Q_zeta_plus_inv": 1,
+        "m": 4,
+        "num_D_classes": 6,
+        "split_simples": 14,
+        "splits_over_Q": true
+      },
+      {
+        "P_W": 7,
+        "U_W": 36,
+        "deg_Q_zeta_plus_inv": 2,
+        "m": 5,
+        "num_D_classes": 3,
+        "split_simples": 6,
+        "splits_over_Q": false
+      },
+      {
+        "P_W": 13,
+        "U_W": 62,
+        "deg_Q_zeta_plus_inv": 1,
+        "m": 6,
+        "num_D_classes": 7,
+        "split_simples": 16,
+        "splits_over_Q": true
+      },
+      {
+        "P_W": 16,
+        "U_W": 101,
+        "deg_Q_zeta_plus_inv": 2,
+        "m": 8,
+        "num_D_classes": 8,
+        "split_simples": 20,
+        "splits_over_Q": false
+      },
+      {
+        "P_W": 29,
+        "U_W": 234,
+        "deg_Q_zeta_plus_inv": 2,
+        "m": 12,
+        "num_D_classes": 11,
+        "split_simples": 27,
+        "splits_over_Q": false
+      },
+      {
+        "P_W": 25,
+        "U_W": 290,
+        "deg_Q_zeta_plus_inv": 4,
+        "m": 15,
+        "num_D_classes": 5,
+        "split_simples": 13,
+        "splits_over_Q": false
+      },
+      {
+        "P_W": 61,
+        "U_W": 898,
+        "deg_Q_zeta_plus_inv": 4,
+        "m": 24,
+        "num_D_classes": 15,
+        "split_simples": 41,
+        "splits_over_Q": false
+      }
+    ],
+    "status": "PASS"
+  },
+  "theorem3_Bessel_EGF_cardinalities": {
+    "U_B_0_to_7": [
+      1,
+      3,
+      29,
+      494,
+      13061,
+      482550,
+      23537476,
+      1453368117
+    ],
+    "U_D_1_to_7": [
+      1,
+      9,
+      131,
+      3141,
+      105027,
+      4698819,
+      267652723
+    ],
+    "bell_B_0_to_7": [
+      1,
+      2,
+      8,
+      38,
+      218,
+      1430,
+      10514,
+      85202
+    ],
+    "bell_D_0_to_7": [
+      1,
+      1,
+      4,
+      15,
+      75,
+      428,
+      2781,
+      20093
+    ],
+    "brute_force_B": {
+      "B_1": {
+        "P_W": 2,
+        "U_W": 3
+      },
+      "B_2": {
+        "P_W": 8,
+        "U_W": 29
+      },
+      "B_3": {
+        "P_W": 38,
+        "U_W": 494
+      },
+      "B_4": {
+        "P_W": 218,
+        "U_W": 13061
+      }
+    },
+    "brute_force_D": {
+      "D_2": {
+        "P_W": 4,
+        "U_W": 9
+      },
+      "D_3": {
+        "P_W": 15,
+        "U_W": 131
+      },
+      "D_4": {
+        "P_W": 75,
+        "U_W": 3141
+      }
+    },
+    "status": "PASS"
+  },
+  "theorem4_submonoid_union_dichotomy": {
+    "classical_checks": [
+      {
+        "non_closure_witness": {
+          "class_i_We_ord": 2,
+          "class_i_n_e": 2,
+          "class_j_We_ord": 2,
+          "class_j_n_e": 2,
+          "escaped_We_ord": 8,
+          "escaped_class_n_e": 1
+        },
+        "num_D_classes": 6,
+        "type": "B_2",
+        "union_closed": false
+      },
+      {
+        "non_closure_witness": {
+          "class_i_We_ord": 2,
+          "class_i_n_e": 3,
+          "class_j_We_ord": 2,
+          "class_j_n_e": 6,
+          "escaped_We_ord": 8,
+          "escaped_class_n_e": 3
+        },
+        "num_D_classes": 13,
+        "type": "B_3",
+        "union_closed": false
+      },
+      {
+        "non_closure_witness": {
+          "class_i_We_ord": 2,
+          "class_i_n_e": 1,
+          "class_j_We_ord": 2,
+          "class_j_n_e": 1,
+          "escaped_We_ord": 4,
+          "escaped_class_n_e": 1
+        },
+        "num_D_classes": 4,
+        "type": "D_2",
+        "union_closed": false
+      },
+      {
+        "non_closure_witness": null,
+        "num_D_classes": 5,
+        "type": "D_3",
+        "union_closed": true
+      },
+      {
+        "non_closure_witness": {
+          "class_i_We_ord": 4,
+          "class_i_n_e": 6,
+          "class_j_We_ord": 4,
+          "class_j_n_e": 6,
+          "escaped_We_ord": 8,
+          "escaped_class_n_e": 12
+        },
+        "num_D_classes": 12,
+        "type": "D_4",
+        "union_closed": false
+      }
+    ],
+    "dihedral_dichotomy_m3_to_16": [
+      {
+        "m": 3,
+        "odd": true,
+        "union_closed": true
+      },
+      {
+        "m": 4,
+        "odd": false,
+        "union_closed": false
+      },
+      {
+        "m": 5,
+        "odd": true,
+        "union_closed": true
+      },
+      {
+        "m": 6,
+        "odd": false,
+        "union_closed": false
+      },
+      {
+        "m": 7,
+        "odd": true,
+        "union_closed": true
+      },
+      {
+        "m": 8,
+        "odd": false,
+        "union_closed": false
+      },
+      {
+        "m": 9,
+        "odd": true,
+        "union_closed": true
+      },
+      {
+        "m": 10,
+        "odd": false,
+        "union_closed": false
+      },
+      {
+        "m": 11,
+        "odd": true,
+        "union_closed": true
+      },
+      {
+        "m": 12,
+        "odd": false,
+        "union_closed": false
+      },
+      {
+        "m": 13,
+        "odd": true,
+        "union_closed": true
+      },
+      {
+        "m": 14,
+        "odd": false,
+        "union_closed": false
+      },
+      {
+        "m": 15,
+        "odd": true,
+        "union_closed": true
+      },
+      {
+        "m": 16,
+        "odd": false,
+        "union_closed": false
+      }
+    ],
+    "status": "PASS"
+  },
+  "title": "Coxeter generalizations of uniform block permutation monoids and their deformations"
+}
