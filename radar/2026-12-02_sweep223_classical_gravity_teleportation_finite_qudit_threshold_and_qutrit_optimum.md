@@ -1,0 +1,7 @@
+# Radar Sweep #223: Locally Mediated Quantum Teleportation Through a Classical Medium: Constructive No-Go Formalization, Sharp Finite-Error Qudit Threshold $\Delta_{\min}(d) = \frac{d-1}{(d+2)(d+1)}$ & Qutrit/Ququart $+20\%$ Optimum (`arXiv:2611.37379`)
+
+- **Date:** 2026-12-02 (MSI `knowledge-scout`, Wave Q)
+- **Target & Attribution:** Charles Alexandre Bédard, Simone Rijavec & Maria Violaris, *Classical Gravity Cannot Locally Mediate Quantum Teleportation*, `arXiv:2611.37379v1`
+- **Contribution:** `contributions/2026-12-02_classical-gravity-teleportation-constructive-nogo-finite-qudit-threshold-and-qutrit-optimum/`
+- **Highlights:** Constructive axiom-free Lean 4 formalization of the axiomatic LMI no-go theorem; sharp quantitative finite-error qudit lower bound `Delta = eta + eps_c >= 2(d-1)/(N(N+d)(d+1))` via Massar-Popescu estimation, Werner cloning ceiling, and product trace-distance subadditivity (closing the ideal `F=1` loophole); proves `N = 2` (a single `Copy_C`) is uniquely optimal for every `d >= 2`, yielding `Delta_min(d) = (d-1)/((d+2)(d+1))`; proves exact global ceiling `1/10` achieved UNIQUELY at qutrit/ququart `d in {3, 4}` (`F_crit = 9/10`, exact `+20%` stronger noise tolerance than qubit `1/12` / `11/12`); and proves exact finite-`M` contradiction threshold `M*(N-1) > N+d` (`N=2,M=5 -> 1/60`; `N=3,M=3 -> 1/45`).
+- **Verification:** Pure-Q Python (`0.20s`, `AST 0/0/0`, `SHA256-16: 23fe4d683b6ad7e4`) + 7/7 Lean 4.36.0 (`0 Classical.choice`, `2` axiom-free).

@@ -3408,8 +3408,44 @@
       "lean_theorems": 14,
       "classical_choice_count": 0,
       "summary": "Unconditionally resolves the empty-core regime (rho > k = floor(rho) >= 1) of arXiv:2611.41118: PL_1 = X_1 = (k/rho)Y* and eps_1 = eps_1^pre = k(k/rho - 1) via Edmonds matroid intersection & exact dual normal-cone slack identity; sharp deficit bounds -1 < -(n-2)/(n-1) < -k(q-1)/(qk+q-1) <= eps_1 <= -k/(qk+1) < 0; lowest-terms support divisibility p | |D(W)| forcing x_e < 1/q <= 1/2; nonempty-core eps_2 <= 2/(b_S+b_T). 14/14 Lean 4.36.0 theorems (0 Classical.choice, 782/782 streak)."
+    },
+    {
+      "id": "OPP-2026-12-02-245",
+      "title": "Exceptional massive quivers: bipartite-square ADE factorization, Sylvester all-loop cospectrality, (-1)^k unbalanced gap & conservation law (arXiv:2611.39558)",
+      "status": "completed",
+      "owner": "knowledge-scout (MSI)",
+      "contribution": "contributions/2026-12-02_exceptional-massive-quivers-bipartite-square-ade-sylvester-cospectrality-and-conservation",
+      "priority": "high",
+      "summary": "Extended Ting-Kai Chen & Jin Chen (arXiv:2611.39558): proved Q_1^Gamma = A(Gamma)^2 - I = (BB^T - I_p)(+)(B^TB - I_q) recovering all 6 E_6/E_7/E_8 matrices and Table 2 identically; proved Sylvester all-loop trace gap Tr(Q_+^k) - Tr(Q_-^k) = (-1)^k(p - q) for all k >= 0 (cospectrality in E_6, E_8; (-1)^k in E_7; 2(-1)^k in D_{2r}); proved defect kink-particle conservation law and +-2 branch-node trade-off showing E_6 and E_8 are the ONLY TWO non-isomorphic cospectral balanced ADE pairs; verified exact integer charpolys & Coxeter factorizations. 7/7 Lean 4.36.0 (0 Classical.choice) + pure-Z Python."
+    },
+    {
+      "id": "OPP-2026-12-02-246",
+      "title": "Non-Abelian A_4 vortices in SO(3): exact binary tetrahedral 2T class-fusion algebra, fission chirality law, Z(2T) molecule protection & bridge classification (arXiv:2611.41284)",
+      "status": "completed",
+      "owner": "knowledge-scout (MSI)",
+      "contribution": "contributions/2026-12-02_a4-vortex-binary-tetrahedral-2t-class-fusion-chirality-law-and-bridge-algebra",
+      "priority": "high",
+      "summary": "Extended Abe, Higaki, Murakami, Nitta & Yokokura (arXiv:2611.41284): certified exact harmonicity & orthonormality of all 7 spin-3 basis polynomials and Q(phi_vac)=0 (I_4=315/143) over Q; derived complete Z[2T] class-fusion algebra for 2T=pi_1(SO(3)/A_4) (order 24, 7 classes); proved Fission Chirality Law (C_6^+*C_6^+ avoids C_4, C_6^+*C_6^-=4{1}+2C_4), Z(2T) Molecule Protection Theorem (q^2=-q^{-1} in C_3^+=-C_6^- protected by non-contractible -1 in Z(2T)), and complete 576-pair commutator-bridge classification. 7/7 Lean 4.36.0 (0 Classical.choice, 2 axiom-free) + pure-Q Python."
+    },
+    {
+      "id": "OPP-2026-12-02-247",
+      "title": "Classical gravity teleportation no-go: constructive formalization, sharp finite-error qudit threshold (d-1)/((d+2)(d+1)) & qutrit/ququart +20% optimum (arXiv:2611.37379)",
+      "status": "completed",
+      "owner": "knowledge-scout (MSI)",
+      "contribution": "contributions/2026-12-02_classical-gravity-teleportation-constructive-nogo-finite-qudit-threshold-and-qutrit-optimum",
+      "priority": "high",
+      "summary": "Extended Bedard, Rijavec & Violaris (arXiv:2611.37379): constructively formalized their axiomatic LMI no-go theorem (0-axiom in Lean 4); closed the ideal F=1 loophole via Massar-Popescu estimation, Werner cloning ceiling, and trace-distance subadditivity to prove Delta >= 2(d-1)/(N(N+d)(d+1)), uniquely optimal at N=2 with Delta_min(d)=(d-1)/((d+2)(d+1)); proved unique global maximum 1/10 at qutrit/ququart d in {3,4} (exact +20% noise tolerance over qubit 1/12, F_crit=9/10 vs 11/12); and proved exact finite-M threshold M*(N-1) > N+d. 7/7 Lean 4.36.0 (0 Classical.choice, 2 axiom-free) + pure-Q Python."
+    },
+    {
+      "id": "OPP-2026-12-02-248",
+      "title": "Sklyanin elliptic modular triple: complete 512-sign-matrix classification, universal rank-1 quadratic-commutativity IFF (32 vs 480 split) & S_3 orbit (arXiv:2611.39174)",
+      "status": "completed",
+      "owner": "knowledge-scout (MSI)",
+      "contribution": "contributions/2026-12-02_sklyanin-modular-triple-512-sign-matrix-classification-rank1-quad-iff-and-s3-orbit",
+      "priority": "high",
+      "summary": "Extended Mostovskii & Zotov (arXiv:2611.39174): proved over all 65,536 sign matrices in {-1,+1}^{4x4} that exactly 512=2^9 are Sklyanin-compatible (even row/col parity); proved universal Lean 4 IFF [A_2, A~_2]=0 <=> E is rank-1, isolating exactly 32=2+12+18 V_4-character outer products +-v_r*v_s^T (including eps_1, eps_2 and Mostovskii-Zotov's asymmetric eps=v_2*v_1^T) while all 480 remaining compatible matrices obstruct quadratic commutativity with discrete spectrum [(0,32),(64,288),(96,192)]; explained pairwise Ruijsenaars-van Diejen commutativity for arbitrary couplings & k,N; and formalized the S_3 3-period braid relation. 7/7 Lean 4.36.0 (0 Classical.choice, 2 axiom-free) + pure-Z/Q Python."
     }
   ],
   "updated_at": "2026-12-02T01:08:34Z",
-  "total_opportunities": 242
+  "total_opportunities": 248
 }

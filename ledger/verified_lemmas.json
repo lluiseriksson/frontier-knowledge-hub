@@ -9162,8 +9162,148 @@
       "lean_theorems": 14,
       "lean_axioms": "zero Classical.choice (2/14 zero-axiom, 1/14 propext, 11/14 propext+Quot.sound)",
       "status": "verified"
+    },
+    {
+      "id": "LEM-2026-12-02-ADE-BIPARTITE-SQUARE-SYLVESTER-ALL-LOOP-GAP",
+      "title": "Universal bipartite-square ADE quiver identity Q_1=(BB^T-I)(+)(B^TB-I) & Sylvester all-loop trace gap Tr(Q_+^k)-Tr(Q_-^k)=(-1)^k(p-q) for all k>=0",
+      "source_paper": "arXiv:2611.39558 (Ting-Kai Chen & Jin Chen)",
+      "contribution": "contributions/2026-12-02_exceptional-massive-quivers-bipartite-square-ade-sylvester-cospectrality-and-conservation",
+      "lean_theorem": "ExceptionalMassiveQuiversSharp.bipartite_square_power_trace_sylvester_gap",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "python_sha256_16": "751368004b6e49bd",
+      "verified_date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-ADE-DEFECT-KINK-PARTICLE-CONSERVATION-AND-TRADEOFF",
+      "title": "Exact tree defect kink-particle conservation (#P_def(+)-#P_def(-))+(n_K(+)-n_K(-))=p-q & exact +-2 branch-node trade-off proving E_6, E_8 unique non-isomorphic balanced ADE pairs",
+      "source_paper": "arXiv:2611.39558 (Ting-Kai Chen & Jin Chen)",
+      "contribution": "contributions/2026-12-02_exceptional-massive-quivers-bipartite-square-ade-sylvester-cospectrality-and-conservation",
+      "lean_theorem": "ExceptionalMassiveQuiversSharp.balanced_ade_unique_degree3_branch_tradeoff",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "python_sha256_16": "751368004b6e49bd",
+      "verified_date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-E678-CAYLEY-HAMILTON-AND-COXETER-FACTORIZATION",
+      "title": "Exact E_6, E_7, E_8 quiver recovery, integer Cayley-Hamilton charpolys (y^3-2y^2-2y; y^3-3y^2+1; y^4-3y^3-y^2+3y+1) & Dynkin-to-quiver Coxeter factorizations",
+      "source_paper": "arXiv:2611.39558 (Ting-Kai Chen & Jin Chen)",
+      "contribution": "contributions/2026-12-02_exceptional-massive-quivers-bipartite-square-ade-sylvester-cospectrality-and-conservation",
+      "lean_theorem": "ExceptionalMassiveQuiversSharp.e6_e7_e8_charpoly_cayley_hamilton_and_all_loop_traces_kernel_cert",
+      "axioms": [
+        "propext"
+      ],
+      "python_sha256_16": "751368004b6e49bd",
+      "verified_date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-A4-VORTEX-2T-FISSION-CHIRALITY-AND-Z2T-PROTECTION",
+      "title": "Universal Hurwitz sign-parity Fission Chirality Law (C_6^+*C_6^+ avoids C_4) & Z(2T) Molecule Protection Identity q^2 = -q^{-1} in C_3^+ = -C_6^-",
+      "source_paper": "arXiv:2611.41284 (Abe, Higaki, Murakami, Nitta & Yokokura)",
+      "contribution": "contributions/2026-12-02_a4-vortex-binary-tetrahedral-2t-class-fusion-chirality-law-and-bridge-algebra",
+      "lean_theorem": "A4VortexBinaryTetrahedralSharp.fission_chirality_sign_parity_selection_law",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "python_sha256_16": "5eebded78641a7af",
+      "verified_date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-A4-VORTEX-SPIN3-VACUUM-AND-PURE-2PI-BRIDGE-KERNEL",
+      "title": "Axiom-free certificates for spin-3 quartic vacuum cancellation Q(sqrt(105)*xyz)=0 (I_4=315/143) & pure SO(3) 2*pi-string commutator bridge [i,j]=-1",
+      "source_paper": "arXiv:2611.41284 (Abe, Higaki, Murakami, Nitta & Yokokura)",
+      "contribution": "contributions/2026-12-02_a4-vortex-binary-tetrahedral-2t-class-fusion-chirality-law-and-bridge-algebra",
+      "lean_theorem": "A4VortexBinaryTetrahedralSharp.spin3_quartic_vacuum_invariant_exact_cancellation",
+      "axioms": [],
+      "python_sha256_16": "5eebded78641a7af",
+      "verified_date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-A4-VORTEX-2T-CLASS-FUSION-AND-576-BRIDGE-TABLE",
+      "title": "Exact Z[2T] class-fusion algebra (C6+*C6-=4{1}+2C4, C6+*C6+=3C6-+C3+, C4*C4=6{1}+6{-1}+4C4) & complete 576-pair commutator-bridge classification",
+      "source_paper": "arXiv:2611.41284 (Abe, Higaki, Murakami, Nitta & Yokokura)",
+      "contribution": "contributions/2026-12-02_a4-vortex-binary-tetrahedral-2t-class-fusion-chirality-law-and-bridge-algebra",
+      "lean_theorem": "A4VortexBinaryTetrahedralSharp.binary_tetrahedral_2t_class_fusion_kernel_certificate",
+      "axioms": [
+        "propext"
+      ],
+      "python_sha256_16": "5eebded78641a7af",
+      "verified_date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-GRAV-TELE-CONSTRUCTIVE-AXIOMATIC-NOGO",
+      "title": "Axiom-free constructive formalization of Bedard-Rijavec-Violaris's LMI classical-mediator teleportation no-go theorem",
+      "source_paper": "arXiv:2611.37379 (Bedard, Rijavec & Violaris)",
+      "contribution": "contributions/2026-12-02_classical-gravity-teleportation-constructive-nogo-finite-qudit-threshold-and-qutrit-optimum",
+      "lean_theorem": "ClassicalGravityTeleportationSharp.axiomatic_lmi_classical_mediator_nogo",
+      "axioms": [],
+      "python_sha256_16": "23fe4d683b6ad7e4",
+      "verified_date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-GRAV-TELE-QUTRIT-QUQUART-OPTIMUM-AND-N2",
+      "title": "Sharp N=2 finite-error qudit no-go threshold Delta_min(d)=(d-1)/((d+2)(d+1)) & unique global maximum 1/10 at d in {3,4} (+20% over qubit 1/12)",
+      "source_paper": "arXiv:2611.37379 (Bedard, Rijavec & Violaris)",
+      "contribution": "contributions/2026-12-02_classical-gravity-teleportation-constructive-nogo-finite-qudit-threshold-and-qutrit-optimum",
+      "lean_theorem": "ClassicalGravityTeleportationSharp.qutrit_ququart_global_maximum_theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "python_sha256_16": "23fe4d683b6ad7e4",
+      "verified_date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-GRAV-TELE-FINITE-M-CLONING-THRESHOLD-KERNEL",
+      "title": "Exact finite-(N,M) Werner cloning threshold M*(N-1) > N+d & axiom-free experimental threshold kernel cert (11/12 qubit, 9/10 qutrit/ququart)",
+      "source_paper": "arXiv:2611.37379 (Bedard, Rijavec & Violaris)",
+      "contribution": "contributions/2026-12-02_classical-gravity-teleportation-constructive-nogo-finite-qudit-threshold-and-qutrit-optimum",
+      "lean_theorem": "ClassicalGravityTeleportationSharp.gravitational_teleportation_thresholds_kernel_certificate",
+      "axioms": [],
+      "python_sha256_16": "23fe4d683b6ad7e4",
+      "verified_date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-SKLYANIN-UNIVERSAL-RANK1-QUAD-COMM-IFF",
+      "title": "Universal quadratic-commutativity IFF theorem [A_2, A~_2]=0 <=> E is rank-1 & Sklyanin row-parity V_4-character equivalence (512 -> 32 split)",
+      "source_paper": "arXiv:2611.39174 (A. Mostovskii & A. Zotov)",
+      "contribution": "contributions/2026-12-02_sklyanin-modular-triple-512-sign-matrix-classification-rank1-quad-iff-and-s3-orbit",
+      "lean_theorem": "SklyaninModularTripleSharp.quadratic_commutativity_iff_rank1_factorization",
+      "axioms": [
+        "propext"
+      ],
+      "python_sha256_16": "32a0c45375a52185",
+      "verified_date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-SKLYANIN-TRIPLE-OUTER-DECOMP-AND-HADAMARD-OBS",
+      "title": "Exact outer-product decomposition eps_1=v1*v1^T, eps_2=v2*v2^T, Mostovskii-Zotov eps=v2*v1^T, V_4 closure & full-rank Hadamard obstruction",
+      "source_paper": "arXiv:2611.39174 (A. Mostovskii & A. Zotov)",
+      "contribution": "contributions/2026-12-02_sklyanin-modular-triple-512-sign-matrix-classification-rank1-quad-iff-and-s3-orbit",
+      "lean_theorem": "SklyaninModularTripleSharp.rank1_hadamard_outer_product_decomposition",
+      "axioms": [
+        "propext"
+      ],
+      "python_sha256_16": "32a0c45375a52185",
+      "verified_date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-SKLYANIN-S3-PERIOD-BRAID-AND-STRATIFICATION-KERNEL",
+      "title": "Axiom-free S_3 Coxeter braid relation on 3-period modular-triple orbit (1,tau,2h) & exact 65536->512->32/480 stratification kernel cert",
+      "source_paper": "arXiv:2611.39174 (A. Mostovskii & A. Zotov)",
+      "contribution": "contributions/2026-12-02_sklyanin-modular-triple-512-sign-matrix-classification-rank1-quad-iff-and-s3-orbit",
+      "lean_theorem": "SklyaninModularTripleSharp.s3_period_triple_involution_and_braid_relation",
+      "axioms": [],
+      "python_sha256_16": "32a0c45375a52185",
+      "verified_date": "2026-12-02"
     }
   ],
   "updated_at": "2026-12-02T01:08:34Z",
-  "total_lemmas": 567
+  "total_lemmas": 582
 }

@@ -1,0 +1,7 @@
+# Radar Sweep #221: Exceptional Massive Quivers: Bipartite-Square ADE Factorization, Sylvester All-Loop Cospectrality, Exact $(-1)^k$ Unbalanced Gap & Complete ADE Conservation Law (`arXiv:2611.39558`)
+
+- **Date:** 2026-12-02 (MSI `knowledge-scout`, Wave P)
+- **Target & Attribution:** Ting-Kai Chen & Jin Chen, *Exceptional Massive Quivers*, `arXiv:2611.39558v1`
+- **Contribution:** `contributions/2026-12-02_exceptional-massive-quivers-bipartite-square-ade-sylvester-cospectrality-and-conservation/`
+- **Highlights:** Proves universal Bipartite-Square ADE Theorem `Q_1^Gamma = A(Gamma)^2 - I = (B B^T - I_p) (+) (B^T B - I_q)`, reproducing all 6 exceptional matrices (`E_6, E_7, E_8`) and all 36 entries of Table 2 in one line; proves Sylvester All-Loop Trace-Gap Theorem `Tr(Q_+^k) - Tr(Q_-^k) = (-1)^k (p - q)` for EVERY `k >= 0` (exact cospectrality in `E_6, E_8`; alternating `(-1)^k` gap in `E_7`; `2(-1)^k` in `D_{2r}`); proves exact defect kink-particle conservation law `(#P_def(+) - #P_def(-)) + (n_K(+) - n_K(-)) = p - q` and exact `+-2` trade-off proving `E_6` and `E_8` are the ONLY TWO non-isomorphic cospectral balanced ADE quiver pairs; and verifies exact Dynkin-to-quiver Coxeter charpoly factorizations (`E6: y^3-2y^2-2y`, `E7: y^3-3y^2+1`, `E8: y^4-3y^3-y^2+3y+1`).
+- **Verification:** Pure-Z Python (`0.25s`, `AST 0/0/0`, `SHA256-16: 751368004b6e49bd`) + 7/7 Lean 4.36.0 (`0 Classical.choice`, `3.97s`).

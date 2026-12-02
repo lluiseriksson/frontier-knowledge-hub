@@ -1,0 +1,7 @@
+# Radar Sweep #224: Elliptic Modular Triple of Sklyanin Algebras: Complete 512-Sign-Matrix Classification, Universal Rank-1 Quadratic-Commutativity IFF Theorem (32 vs 480 Split) & $S_3$ Period Orbit (`arXiv:2611.39174`)
+
+- **Date:** 2026-12-02 (MSI `knowledge-scout`, Wave Q)
+- **Target & Attribution:** A. Mostovskii & A. Zotov, *Representations of Sklyanin-type algebras, the elliptic modular triple and the one-body quantum Ruijsenaars-van Diejen model*, `arXiv:2611.39174v1`
+- **Contribution:** `contributions/2026-12-02_sklyanin-modular-triple-512-sign-matrix-classification-rank1-quad-iff-and-s3-orbit/`
+- **Highlights:** Exhaustive classification over all `65,536` sign matrices in `{-1,+1}^{4x4}` proves EXACTLY `512 = 2^9` preserve 4d Sklyanin relations (even row/col parity); universal Lean 4 IFF theorem proves `[A_2, A~_2] = 0 <=> E` is rank-1, isolating EXACTLY `32 = 2 + 12 + 18` rank-1 `V_4`-character outer products `+-v_r*v_s^T` (including Spiridonov's `eps_1, eps_2` and Mostovskii-Zotov's asymmetric `eps = v_2*v_1^T`) while ALL `480` remaining compatible matrices obstruct quadratic commutativity with exact discrete spectrum `[(0, 32), (64, 288), (96, 192)]`; explains universally why all three Ruijsenaars-van Diejen Hamiltonians commute pairwise for arbitrary couplings & `k, N in Z`; and formalizes the `S_3` Coxeter braid relation on the 3-period modular-triple orbit `(1, tau, 2*hbar)`.
+- **Verification:** Pure-Z/Q Python (`1.35s`, `AST 0/0/0`, `SHA256-16: 32a0c45375a52185`) + 7/7 Lean 4.36.0 (`0 Classical.choice`, `2` axiom-free).
