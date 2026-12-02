@@ -5104,6 +5104,15 @@
       "source_paper": "arXiv:2612.02136",
       "contribution": "contributions/2026-12-02_multiplayer-bidding-games-monotone-forall-collapse-and-richman-sharpness",
       "summary": "Proves that in Theorem thm:two-bid-predecessor / Corollary cor:two-bid-winning, the universal quantifier forall b_j in [b_i, B_j] collapses identically to b_j = b_i for Poorman (all n, all coalitions) and Richman-equal iff |not-C| = 1 (eliminating one QE alternation per round and cutting c^{2K} -> c^K), proves sharpness via an exact 3-player 2-round Richman-equal counterexample at B=(11,6,4), and formally certifies Horizon-1 least-index determinacy plus the Figure 1 scale-ray inequalities; verified in Python (0/0/0) and Lean 4.36.0 (5/5, 0 Classical.choice, 2 axiom-free)."
+    },
+    {
+      "id": "OPP-2026-12-02-380",
+      "title": "Notify James Davies (arXiv:2612.00608): Exact Limacon Gosper Telescoping, Universal 2x m_1(R^d) Doubling (1/4 -> 1/2, asymp 0.5409) & 6.83x/14.79x chi(R^d) Collapse (41 -> 6 / 2.773)",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.00608",
+      "contribution": "contributions/2026-12-02_euclidean_colouring_limacon_sharp",
+      "summary": "Replaces the enclosing-ball bound in Davies (arXiv:2612.00608) with the exact d-dimensional limacon volume polynomial, proving L_{d+2}/L_d = 27/16 + 15/(4(4d^2-1)) => V_d(1/2) < (2*sqrt(2)/3)*v_d*(3*sqrt(3)/4)^d for all d>=2, an exact Gosper telescoping identity (6 f_d'(1) = d f_d(1)), and a 3-line one-sign-change radial domination V_d(t/2) <= V_d(1/2)*((2+t^2)/3)^(d/2); combining with Poisson radial integration & Power-Mean Monotonicity doubles m_1(R^d) universally to >= (1/2)*(2/(3*sqrt(3)))^d (2.00x for all d>=2, asymptotic C_rad = (9/(4*sqrt(2)))*L*exp(-L*) in (0.540931,0.540974) = 2.1637x) and via unconditional two-stage ball-cleanup covering collapses chi(R^d) from 41*d*ln(d)*(3*sqrt(3)/2)^d to <= 6*d*ln(d)*(3*sqrt(3)/2)^d for all d>=2 (6.83x) and <= (2.7730+o(1))*d*ln(d)*(3*sqrt(3)/2)^d asymptotically (14.79x); verified zero-float Python (ALL PASS) and Lean 4.36.0 (20/20, 0 Classical.choice)."
     }
   ],
   "updated_at": "2026-12-02T16:07:26Z",
