@@ -1,0 +1,58 @@
+{
+  "sha256": "c48fca3da95bebc58dc5a7f6c5c9a7f0aa64f6630412677a1ed3f125c77d7dde",
+  "status": "ALL PASS",
+  "target_paper": "arXiv:2612.00556",
+  "test1_fpt_ef1_fpo": {
+    "ef1_allocs_core_concentration_checked": 5575,
+    "instances_cross_checked_vs_bruteforce": 66,
+    "large_m14_branch_bound": 169,
+    "large_m14_tie_instance_branches": 3,
+    "no_instances": 7,
+    "status": "PASS",
+    "yes_instances": 59
+  },
+  "test2_w1_k_subset_sum": {
+    "cases_verified": 6,
+    "exhaustive_full_A_q_cases": 4,
+    "fpo_and_po_both_verified": true,
+    "heavy_agents": 2,
+    "status": "PASS",
+    "surplus_formula": "k + 1"
+  },
+  "test3_strongly_w1_unary_mc": {
+    "instances": [
+      {
+        "S_q": 12,
+        "fpo_combos_checked": 729,
+        "k": 3,
+        "max_cost": 22000,
+        "name": "k3_n3_YES",
+        "wef1_fpo_solutions": 1
+      },
+      {
+        "S_q": 12,
+        "fpo_combos_checked": 729,
+        "k": 3,
+        "max_cost": 22000,
+        "name": "k3_n3_NO_adversarial",
+        "wef1_fpo_solutions": 0
+      },
+      {
+        "S_q": 5,
+        "fpo_combos_checked": 18,
+        "k": 2,
+        "max_cost": 4900,
+        "name": "k2_n3_YES",
+        "wef1_fpo_solutions": 2
+      }
+    ],
+    "lambda_all_ones_dual_verified": true,
+    "status": "PASS"
+  },
+  "test4_tight_subgraph": {
+    "allocs_verified": 2700,
+    "instances": 15,
+    "status": "PASS"
+  },
+  "title": "Complete FPT vs W[1]-Hardness Dichotomy for Prescribed-Quota EF1/WEF1 + fPO/PO Chores"
+}

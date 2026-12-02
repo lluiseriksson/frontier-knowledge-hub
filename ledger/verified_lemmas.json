@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-02T07:43:22Z",
+  "updated_utc": "2026-12-02T08:03:36Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -11647,8 +11647,66 @@
       },
       "status": "verified",
       "verified_utc": "2026-12-02T07:43:22Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S268-01",
+      "title": "Core-Concentration Lemma & Exact (2S^2+2S+1)^S * poly(n,m) FPT Algorithm for Equal-Entitlement Prescribed-Quota EF1+fPO Chores",
+      "source_arxiv": "2612.00556",
+      "source_authors": [
+        "Nicholas Teh"
+      ],
+      "contribution": "contributions/2026-12-02_chore_surplus_fpt_w1_dichotomy",
+      "verification": {
+        "python": "contributions/2026-12-02_chore_surplus_fpt_w1_dichotomy/src/verify_chore_surplus_fpt_w1_dichotomy.py",
+        "python_sha16": "c48fca3da95bebc5",
+        "lean": "contributions/2026-12-02_chore_surplus_fpt_w1_dichotomy/lean/ChoreSurplusFPTW1Dichotomy.lean",
+        "lean_theorems": [
+          "ChoreSurplusFPTW1Dichotomy.heavy_bundle_chore_budget",
+          "ChoreSurplusFPTW1Dichotomy.sub_threshold_chores_contained_in_heavy_bundles",
+          "ChoreSurplusFPTW1Dichotomy.q_ge_3_core_strictly_below_threshold",
+          "ChoreSurplusFPTW1Dichotomy.threshold_rank_bound_from_sorted",
+          "ChoreSurplusFPTW1Dichotomy.free_core_q2_automatic_ef1_all_heavy",
+          "ChoreSurplusFPTW1Dichotomy.fpt_branch_bound_polynomial_in_S",
+          "ChoreSurplusFPTW1Dichotomy.fpt_2slot_assignment_soundness"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T08:03:36Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S268-02",
+      "title": "W[1]-Hardness (|H|=2, S=k+1) & Strong Unary W[1]-Hardness (S=(3k^2-k)/2) for Prescribed-Quota WEF1+fPO & WEF1+PO + Tight-Subgraph Equivalence",
+      "source_arxiv": "2612.00556",
+      "source_authors": [
+        "Nicholas Teh"
+      ],
+      "contribution": "contributions/2026-12-02_chore_surplus_fpt_w1_dichotomy",
+      "verification": {
+        "python": "contributions/2026-12-02_chore_surplus_fpt_w1_dichotomy/src/verify_chore_surplus_fpt_w1_dichotomy.py",
+        "python_sha16": "c48fca3da95bebc5",
+        "lean": "contributions/2026-12-02_chore_surplus_fpt_w1_dichotomy/lean/ChoreSurplusFPTW1Dichotomy.lean",
+        "lean_theorems": [
+          "ChoreSurplusFPTW1Dichotomy.kss_dual_optimality_strict_tiers",
+          "ChoreSurplusFPTW1Dichotomy.kss_po_layer_strict_preference",
+          "ChoreSurplusFPTW1Dichotomy.kss_wef1_forces_guard_in_h1",
+          "ChoreSurplusFPTW1Dichotomy.kss_wef1_exact_subset_sum_iff",
+          "ChoreSurplusFPTW1Dichotomy.kss_surplus_and_heavy_count_exact",
+          "ChoreSurplusFPTW1Dichotomy.vector_sum_compression_exact_iff",
+          "ChoreSurplusFPTW1Dichotomy.mc_incidence_coordinate_exact_iff",
+          "ChoreSurplusFPTW1Dichotomy.mc_unary_lambda_one_dual_optimality",
+          "ChoreSurplusFPTW1Dichotomy.mc_unary_wef1_forces_guard_in_h1",
+          "ChoreSurplusFPTW1Dichotomy.mc_unary_surplus_and_poly_cost_bound",
+          "ChoreSurplusFPTW1Dichotomy.multiplicative_dual_product_lower_bound",
+          "ChoreSurplusFPTW1Dichotomy.weighted_cost_fpo_certificate",
+          "ChoreSurplusFPTW1Dichotomy.concrete_dichotomy_witnesses_verified"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T08:03:36Z"
     }
   ],
-  "updated_at": "2026-12-02T07:43:22Z",
-  "total_lemmas": 685
+  "updated_at": "2026-12-02T08:03:36Z",
+  "total_lemmas": 687
 }
