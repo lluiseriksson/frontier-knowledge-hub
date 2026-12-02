@@ -1,0 +1,119 @@
+{
+  "results": {
+    "overall": "ALL PASS",
+    "table3_degrees_verified": {
+      "157": 54,
+      "223": 83,
+      "271": 97
+    },
+    "theorem1_sl3_f8_census": {
+      "all_element_orders": [
+        1,
+        2,
+        3,
+        4,
+        7,
+        9,
+        14,
+        21,
+        63,
+        73
+      ],
+      "element_counts": {
+        "1 1 1": 1681920,
+        "1 2": 7325696,
+        "1^2 1": 1794048,
+        "1^3": 262144,
+        "3": 5419008
+      },
+      "exact_chebotarev_fractions": {
+        "1 1 1": "5/49",
+        "1 2": "4/9",
+        "1^2 1": "16/147",
+        "1^3": "512/32193",
+        "3": "24/73"
+      },
+      "group_order": 16482816,
+      "num_conjugacy_classes": 72,
+      "num_det1_cubics": 64,
+      "poly_counts": {
+        "1 1 1": 5,
+        "1 2": 28,
+        "1^2 1": 6,
+        "1^3": 1,
+        "3": 24
+      }
+    },
+    "theorem2_tame_inertia_restrictions": {
+      "157": {
+        "allowed_tame_inertia_orders": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "surviving_classes_out_of_72": 4
+      },
+      "223": {
+        "allowed_tame_inertia_orders": [
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        "surviving_classes_out_of_72": 7
+      },
+      "271": {
+        "allowed_tame_inertia_orders": [
+          1,
+          2,
+          3,
+          4,
+          9
+        ],
+        "surviving_classes_out_of_72": 7
+      }
+    },
+    "theorem3_surjectivity_and_table1_audit": {
+      "all_surjectivity_partner_orders": [
+        2,
+        4,
+        7,
+        9,
+        14,
+        21,
+        63
+      ],
+      "maximal_subgroups": {
+        "2^6:(7 x L_2(8))": 225792,
+        "73:3": 219,
+        "7^2:S_3": 294,
+        "L_3(2)": 168
+      },
+      "observed_chebotarev_counts": {
+        "1 1 1": 7,
+        "1 2": 29,
+        "1^2 1": 8,
+        "1^3": 2,
+        "3": 26
+      },
+      "sqfree_triple_distinguishing_primes_le_97": [
+        37,
+        41,
+        73
+      ],
+      "table1_entries_verified": 72,
+      "type_triple_distinguishing_primes_le_97": [
+        11,
+        13,
+        37,
+        43,
+        59,
+        83
+      ],
+      "unique_73_maximal": "73:3 (order 219)"
+    }
+  },
+  "sha256": "e4d5c36b8cd8fa5d7046f1a8f18cae98cffcdfd40db49087a709c6c54a266778"
+}

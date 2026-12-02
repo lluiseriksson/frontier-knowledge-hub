@@ -1,0 +1,11 @@
+# Sweep #474 — `arXiv:2612.00708` (Realization of $L_3(8)$ as a Galois Group over $\mathbb{Q}$)
+
+- **Contrib:** #457 | **OPP:** `OPP-2026-12-02-503` | **LEM:** `LEM-2026-12-02-14743`
+- **Author:** T. Shaska (`math.NT` / `math.GR`)
+- **Contribution:** `contributions/2026-12-02_l38_galois_tame_inertia_sharp/`
+- **Milestone:** **`2,100 / 2,100` Zero-`Classical.choice` Lean 4.36.0 Theorem Milestone (Cycle #157, 149 consecutive Lean cycles)!**
+- **Headline Improvements:**
+  - **Theorem 1 (Exact 72-Class Conjugacy & Rational Chebotarev Partition of $\mathrm{SL}_3(\mathbb{F}_8)$):** certifies all `64` monic det-1 cubics, all `72` conjugacy classes, all `16,482,816` elements, exact order spectrum $\{1,2,3,4,7,9,14,21,63,73\}$, and exact Chebotarev partition $\frac{24}{73} + \frac{4}{9} + \frac{5}{49} + \frac{16}{147} + \frac{512}{32193} = 1$ (upgrading Table 2's approximate decimals `0.109` and `0.016`).
+  - **Theorem 2 (Sharp Tame-Inertia Restriction Theorem for $K_{157}, K_{223}, K_{271}$ — Answering Section 7):** exhaustive $\gamma \sim \gamma^q$ conjugacy check across all `72` classes proves $\operatorname{ord}(I_{157}) \in \{1,2,3,4\}$ (`4/72` classes ONLY), $\operatorname{ord}(I_{223}) \in \{1,2,3,4,7\}$ (`7/72` classes ONLY, completely eliminating order `14`!), and $\operatorname{ord}(I_{271}) \in \{1,2,3,4,9\}$ (`7/72` classes ONLY).
+  - **Theorem 3 (Sharper Surjectivity Partner-Order Criterion & Full 72/72 Table 1 Audit):** sharpens Lemma 2.2 / Prop. 2.5 to ALL `7` partner orders $\{2,4,7,9,14,21,63\}$ not dividing `219 = |73:3|`; independently kernel-verifies all `72` Frobenius polynomials in Table 1, exact counts `(26,29,7,8,2)`, all squarefree triple-distinguishing primes $\le 97$ (`37, 41, 73`), minimal type-distinguishing primes (`11, 13`), Table 3 degrees (`54, 83, 97`), and the Section 7 conductor-1 transvection order-2 proof.
+  - **Verification:** `verify_l38_galois_tame_inertia_sharp.py` (`python -W error`, 0 floats, `OVERALL: ALL PASS`, SHA-256 `e4d5c36b8cd8fa5d7046f1a8f18cae98cffcdfd40db49087a709c6c54a266778`) + `L38GaloisTameInertiaSharp.lean` (`20/20` Lean 4.36.0 theorems, `0 sorry`, `0 warnings`, **`0 Classical.choice`** — **`2,100 / 2,100` MILESTONE!**).
