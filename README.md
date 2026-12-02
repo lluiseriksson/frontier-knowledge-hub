@@ -1004,6 +1004,14 @@ lean -DwarningAsError=true contributions/2026-12-02_online_coloring_sharp/lean/O
 python -W error contributions/2026-12-02_stochastic_metric_matching_sharp/src/verify_stochastic_metric_matching_sharp.py
 lean -DwarningAsError=true contributions/2026-12-02_stochastic_metric_matching_sharp/lean/StochasticMetricMatchingSharp.lean
 
+# Contribution #183 (arXiv:2611.40928 Schwede Cumulative k-Server: exact Minimax Uniform-Count Distribution (1/2) upgrading randomized Phase 1 by 2x-4.575x (> 1*ln k), exact continuous line-cycle separation V_3*=2 > 11/6 (k=4) & V_4*>=9/4 > 25/12 (k=5), & floating-phase even-grid Bellman barrier C*=2; OPP-2026-12-02-218)
+python -W error contributions/2026-12-02_kserver-cumulative-uniform-adversary-line-cycle-separation-and-bellman-barrier/src/verify_kserver_cumulative_sharp.py
+lean -DwarningAsError=true contributions/2026-12-02_kserver-cumulative-uniform-adversary-line-cycle-separation-and-bellman-barrier/lean/KServerCumulativeSharp.lean
+
+# Contribution #184 (arXiv:2611.41727 Di Wu 2x2 Circulant (p,q)-Norms: exact sharp folding angles B_max(Q) (1/3, (sqrt(3)-1)/2, B_max(4), Laplace limit (2-c*^2)/c*^2 ~ 0.389633) & universal no-folding sector phi<=67.068 deg, cubic-free (3/2,3) bifurcation test, exact Landau pitchfork identity & curvature jump at J_4=4, & pure-imaginary universal folding; OPP-2026-12-02-219)
+python -W error contributions/2026-12-02_circulant-pq-sharp-folding-angles-cubic-free-q3-and-landau-pitchfork/src/verify_circulant_pq_sharp.py
+lean -DwarningAsError=true contributions/2026-12-02_circulant-pq-sharp-folding-angles-cubic-free-q3-and-landau-pitchfork/lean/CirculantPQSharp.lean
+
 # Run full hub integrity suite
 python scripts/verify_hub.py --with-lean
 ```
