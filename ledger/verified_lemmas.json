@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-02T08:03:36Z",
+  "updated_utc": "2026-12-02T08:20:39Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -11705,8 +11705,288 @@
       },
       "status": "verified",
       "verified_utc": "2026-12-02T08:03:36Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S269-01",
+      "title": "Calculus-Free Degree-3 SOS Proof of Symmetric-Cut / |HS_4> Optimality & K_4 Eq. (16)/Matrix-Tree Unification",
+      "source_arxiv": "2612.02394",
+      "source_authors": [
+        "Masoud Gharahi"
+      ],
+      "contribution": "contributions/2026-12-02_polytope-gme-measure-k4-matrix-tree-unification-hs4-cubic-sos-and-all-n-ghz",
+      "verification": {
+        "python": "contributions/2026-12-02_polytope-gme-measure-k4-matrix-tree-unification-hs4-cubic-sos-and-all-n-ghz/src/verify_polytope_gme_measure_sharp.py",
+        "python_sha16": "1e816bd4767637d8",
+        "lean": "contributions/2026-12-02_polytope-gme-measure-k4-matrix-tree-unification-hs4-cubic-sos-and-all-n-ghz/lean/PolytopeGMESharp.lean",
+        "lean_theorems": [
+          "PolytopeGMESharp.higuchi_sudbery_cubic_jensen_sos",
+          "PolytopeGMESharp.k4_cycle_network_eq16_equals_16_spanning_trees"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T08:20:38Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S269-02",
+      "title": "Tripartite Heron Volume Identity, Symmetric 4-Party Collapse & Exact Table I / All-n GHZ Ratios",
+      "source_arxiv": "2612.02394",
+      "source_authors": [
+        "Masoud Gharahi"
+      ],
+      "contribution": "contributions/2026-12-02_polytope-gme-measure-k4-matrix-tree-unification-hs4-cubic-sos-and-all-n-ghz",
+      "verification": {
+        "python": "contributions/2026-12-02_polytope-gme-measure-k4-matrix-tree-unification-hs4-cubic-sos-and-all-n-ghz/src/verify_polytope_gme_measure_sharp.py",
+        "python_sha16": "1e816bd4767637d8",
+        "lean": "contributions/2026-12-02_polytope-gme-measure-k4-matrix-tree-unification-hs4-cubic-sos-and-all-n-ghz/lean/PolytopeGMESharp.lean",
+        "lean_theorems": [
+          "PolytopeGMESharp.tripartite_heron_volume_identity",
+          "PolytopeGMESharp.symmetric_four_party_volume_formula",
+          "PolytopeGMESharp.table1_iso_concurrence_and_ghz_ratios_exact"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T08:20:38Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S270-01",
+      "title": "3D Ising Extremal Droplet Superadditivity Defect (>= ab/2), Unique Balanced Rectangles & Universal Capped List Bound",
+      "source_arxiv": "2612.02396",
+      "source_authors": [
+        "Jinzheng Li",
+        "Yuqi Li",
+        "Yidi Qi",
+        "Hao-Yu Sun"
+      ],
+      "contribution": "contributions/2026-12-02_ising-3d-low-temp-cluster-a2-to-a5-discrete-isoperimetry-and-stirling-euler",
+      "verification": {
+        "python": "contributions/2026-12-02_ising-3d-low-temp-cluster-a2-to-a5-discrete-isoperimetry-and-stirling-euler/src/verify_ising_3d_droplet_cluster_sharp.py",
+        "python_sha16": "d1f2a5a581046f06",
+        "lean": "contributions/2026-12-02_ising-3d-low-temp-cluster-a2-to-a5-discrete-isoperimetry-and-stirling-euler/lean/Ising3DDropletClusterSharp.lean",
+        "lean_theorems": [
+          "Ising3DDropletClusterSharp.droplet_increment_and_strict_superadditivity",
+          "Ising3DDropletClusterSharp.droplet_balanced_rectangle_extremality",
+          "Ising3DDropletClusterSharp.droplet_capped_list_sum_bound"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T08:20:38Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S270-02",
+      "title": "Formal Closure of 3D Ising Low-Temp Cluster Enumeration (A_2..A_4) + NEW Order-5 A_5(Q) & Stirling-Euler Identity",
+      "source_arxiv": "2612.02396",
+      "source_authors": [
+        "Jinzheng Li",
+        "Yuqi Li",
+        "Yidi Qi",
+        "Hao-Yu Sun"
+      ],
+      "contribution": "contributions/2026-12-02_ising-3d-low-temp-cluster-a2-to-a5-discrete-isoperimetry-and-stirling-euler",
+      "verification": {
+        "python": "contributions/2026-12-02_ising-3d-low-temp-cluster-a2-to-a5-discrete-isoperimetry-and-stirling-euler/src/verify_ising_3d_droplet_cluster_sharp.py",
+        "python_sha16": "d1f2a5a581046f06",
+        "lean": "contributions/2026-12-02_ising-3d-low-temp-cluster-a2-to-a5-discrete-isoperimetry-and-stirling-euler/lean/Ising3DDropletClusterSharp.lean",
+        "lean_theorems": [
+          "Ising3DDropletClusterSharp.stirling_euler_falling_factorial_identity",
+          "Ising3DDropletClusterSharp.low_temp_a2_to_a5_and_isotropic_match_exact"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T08:20:38Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S271-01",
+      "title": "Universal Finite-Field Nikodym Exponent Duality (alpha_d = d - 2^{1-d}) & Mixed-Digit Ring Separation",
+      "source_arxiv": "2612.02415",
+      "source_authors": [
+        "Ting-Wei Chao",
+        "Zach Hunter",
+        "Cosmin Pohoata",
+        "Hung-Hsun Hans Yu",
+        "Shengtong Zhang"
+      ],
+      "contribution": "contributions/2026-12-02_nikodym-finite-fields-exponent-duality-zsqrt3-matching-and-sharpened-young-tail",
+      "verification": {
+        "python": "contributions/2026-12-02_nikodym-finite-fields-exponent-duality-zsqrt3-matching-and-sharpened-young-tail/src/verify_nikodym_finite_fields_sharp.py",
+        "python_sha16": "94ab6cdde5c55a24",
+        "lean": "contributions/2026-12-02_nikodym-finite-fields-exponent-duality-zsqrt3-matching-and-sharpened-young-tail/lean/NikodymFiniteFieldsSharp.lean",
+        "lean_theorems": [
+          "NikodymFiniteFieldsSharp.nikodym_upper_lower_exponent_duality",
+          "NikodymFiniteFieldsSharp.szonyi_parabola_and_mixed_digit_identities"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T08:20:39Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S271-02",
+      "title": "Sharpened Young Tail Bound (3*tp^2 vs 4*tp^2), Legendre Pigeonhole & Z[sqrt(3)] -> F_193 Product Matching",
+      "source_arxiv": "2612.02415",
+      "source_authors": [
+        "Ting-Wei Chao",
+        "Zach Hunter",
+        "Cosmin Pohoata",
+        "Hung-Hsun Hans Yu",
+        "Shengtong Zhang"
+      ],
+      "contribution": "contributions/2026-12-02_nikodym-finite-fields-exponent-duality-zsqrt3-matching-and-sharpened-young-tail",
+      "verification": {
+        "python": "contributions/2026-12-02_nikodym-finite-fields-exponent-duality-zsqrt3-matching-and-sharpened-young-tail/src/verify_nikodym_finite_fields_sharp.py",
+        "python_sha16": "94ab6cdde5c55a24",
+        "lean": "contributions/2026-12-02_nikodym-finite-fields-exponent-duality-zsqrt3-matching-and-sharpened-young-tail/lean/NikodymFiniteFieldsSharp.lean",
+        "lean_theorems": [
+          "NikodymFiniteFieldsSharp.sharpened_young_tail_bound_three_vs_four",
+          "NikodymFiniteFieldsSharp.legendre_symbol_pair_product_pigeonhole",
+          "NikodymFiniteFieldsSharp.hilbert_growth_binomial_step_and_f37_witness"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T08:20:39Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S272-01",
+      "title": "Author-Notifiable 36/7 Sharp Geometric Exponent (vs 10) & Extended 8/9 Elementary Disjoint-Crossing Threshold",
+      "source_arxiv": "2612.02321",
+      "source_authors": [
+        "Nathan Klein",
+        "Neil Olver",
+        "Zi Song Yeoh"
+      ],
+      "contribution": "contributions/2026-12-02_pritchard-spanning-tree-sharp-36-7-exponent-8-9-crossing-and-tree-packing",
+      "verification": {
+        "python": "contributions/2026-12-02_pritchard-spanning-tree-sharp-36-7-exponent-8-9-crossing-and-tree-packing/src/verify_pritchard_spanning_tree_sharp.py",
+        "python_sha16": "8a185ad11aef0c8f",
+        "lean": "contributions/2026-12-02_pritchard-spanning-tree-sharp-36-7-exponent-8-9-crossing-and-tree-packing/lean/PritchardSpanningTreeSharp.lean",
+        "lean_theorems": [
+          "PritchardSpanningTreeSharp.pritchard_sharp_geometric_exponent_36_over_7",
+          "PritchardSpanningTreeSharp.elementary_disjoint_crossing_extended_8_over_9"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T08:20:39Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S272-02",
+      "title": "Tree-Packing Crossing Clique Bound l <= 4/(3*eps), Thin-Tree Averaging Boost & Davies 112/9 Witness",
+      "source_arxiv": "2612.02321",
+      "source_authors": [
+        "Nathan Klein",
+        "Neil Olver",
+        "Zi Song Yeoh"
+      ],
+      "contribution": "contributions/2026-12-02_pritchard-spanning-tree-sharp-36-7-exponent-8-9-crossing-and-tree-packing",
+      "verification": {
+        "python": "contributions/2026-12-02_pritchard-spanning-tree-sharp-36-7-exponent-8-9-crossing-and-tree-packing/src/verify_pritchard_spanning_tree_sharp.py",
+        "python_sha16": "8a185ad11aef0c8f",
+        "lean": "contributions/2026-12-02_pritchard-spanning-tree-sharp-36-7-exponent-8-9-crossing-and-tree-packing/lean/PritchardSpanningTreeSharp.lean",
+        "lean_theorems": [
+          "PritchardSpanningTreeSharp.tree_packing_crossing_clique_bound",
+          "PritchardSpanningTreeSharp.thin_tree_averaging_connectivity_boost",
+          "PritchardSpanningTreeSharp.davies_circle_graph_and_k4_witness"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T08:20:39Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S273-01",
+      "title": "Formal Positivity Proof Closure of All Four Cubic Coefficients (c_0, c_1, c_2, c_3 > 0) in 5D MP-dS Lemma A.3",
+      "source_arxiv": "2612.02455",
+      "source_authors": [
+        "Michele Giorgi",
+        "Alba Grassi"
+      ],
+      "contribution": "contributions/2026-12-02_seiberg-witten-mode-stability-lemma-a3-cubic-positivity-19-mpds-and-exact-rts-bound-state",
+      "verification": {
+        "python": "contributions/2026-12-02_seiberg-witten-mode-stability-lemma-a3-cubic-positivity-19-mpds-and-exact-rts-bound-state/src/verify_seiberg_witten_mode_stability_sharp.py",
+        "python_sha16": "9bfcd4f9789aa445",
+        "lean": "contributions/2026-12-02_seiberg-witten-mode-stability-lemma-a3-cubic-positivity-19-mpds-and-exact-rts-bound-state/lean/SeibergWittenModeStabilitySharp.lean",
+        "lean_theorems": [
+          "SeibergWittenModeStabilitySharp.lemma_a3_c0_and_c3_strict_positivity",
+          "SeibergWittenModeStabilitySharp.lemma_a3_c1_strict_positivity_via_cancellation",
+          "SeibergWittenModeStabilitySharp.lemma_a3_c2_strict_positivity_two_case_closure"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T08:20:39Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S273-02",
+      "title": "Equal-Momenta MP-dS Vieta Identity, RTS Radial Positivity, 19 Rational MP-dS & First Exact Rational RTS Bound State (lambda=313)",
+      "source_arxiv": "2612.02455",
+      "source_authors": [
+        "Michele Giorgi",
+        "Alba Grassi"
+      ],
+      "contribution": "contributions/2026-12-02_seiberg-witten-mode-stability-lemma-a3-cubic-positivity-19-mpds-and-exact-rts-bound-state",
+      "verification": {
+        "python": "contributions/2026-12-02_seiberg-witten-mode-stability-lemma-a3-cubic-positivity-19-mpds-and-exact-rts-bound-state/src/verify_seiberg_witten_mode_stability_sharp.py",
+        "python_sha16": "9bfcd4f9789aa445",
+        "lean": "contributions/2026-12-02_seiberg-witten-mode-stability-lemma-a3-cubic-positivity-19-mpds-and-exact-rts-bound-state/lean/SeibergWittenModeStabilitySharp.lean",
+        "lean_theorems": [
+          "SeibergWittenModeStabilitySharp.equal_momenta_vieta_and_rts_radial_positivity",
+          "SeibergWittenModeStabilitySharp.mpds_rational_horizon_and_rts_bound_state_witness"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T08:20:39Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S274-01",
+      "title": "Bhargava Perimeter Edge-Split Concavity, Greedy-Prefix Optimality & Division-Free Example 1.2 Non-TN Obstruction",
+      "source_arxiv": "2612.02365",
+      "source_authors": [
+        "Darij Grinberg",
+        "Benjamin Liber"
+      ],
+      "contribution": "contributions/2026-12-02_phylogenetic-positive-greedoids-pascal-mixer-1827x-char-bounds-and-ex12-obstruction",
+      "verification": {
+        "python": "contributions/2026-12-02_phylogenetic-positive-greedoids-pascal-mixer-1827x-char-bounds-and-ex12-obstruction/src/verify_phylogenetic_positive_greedoids_sharp.py",
+        "python_sha16": "cd649114490655cd",
+        "lean": "contributions/2026-12-02_phylogenetic-positive-greedoids-pascal-mixer-1827x-char-bounds-and-ex12-obstruction/lean/PhylogeneticPositiveGreedoidsSharp.lean",
+        "lean_theorems": [
+          "PhylogeneticPositiveGreedoidsSharp.bhargava_perimeter_edge_split_and_concavity",
+          "PhylogeneticPositiveGreedoidsSharp.discrete_concavity_greedy_prefix_optimal",
+          "PhylogeneticPositiveGreedoidsSharp.example12_no_totally_nonnegative_representation"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T08:20:39Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S274-02",
+      "title": "Totally Positive Pascal Mixer (1827x Minor Reduction), Stalactic Ratio & Explicit phi-Independent F_p Characteristic Bounds",
+      "source_arxiv": "2612.02365",
+      "source_authors": [
+        "Darij Grinberg",
+        "Benjamin Liber"
+      ],
+      "contribution": "contributions/2026-12-02_phylogenetic-positive-greedoids-pascal-mixer-1827x-char-bounds-and-ex12-obstruction",
+      "verification": {
+        "python": "contributions/2026-12-02_phylogenetic-positive-greedoids-pascal-mixer-1827x-char-bounds-and-ex12-obstruction/src/verify_phylogenetic_positive_greedoids_sharp.py",
+        "python_sha16": "cd649114490655cd",
+        "lean": "contributions/2026-12-02_phylogenetic-positive-greedoids-pascal-mixer-1827x-char-bounds-and-ex12-obstruction/lean/PhylogeneticPositiveGreedoidsSharp.lean",
+        "lean_theorems": [
+          "PhylogeneticPositiveGreedoidsSharp.stalactic_minor_ratio_and_pascal_2x2_positivity",
+          "PhylogeneticPositiveGreedoidsSharp.example12_matrix_and_pascal_reduction_witness"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T08:20:39Z"
     }
   ],
-  "updated_at": "2026-12-02T08:03:36Z",
-  "total_lemmas": 687
+  "updated_at": "2026-12-02T08:20:39Z",
+  "total_lemmas": 699
 }
