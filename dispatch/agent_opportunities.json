@@ -4700,6 +4700,28 @@
       "source_paper": "arXiv:2612.02314",
       "contribution": "contributions/2026-12-02_symmetry-sector-codes-universal-1-over-3ell0-transvectant-recoupling-and-exact-klein-audit",
       "summary": "Resolves Remark 70 by proving the exact universal binary-form transvectant identity yielding block_{(x,x)} = ((ell_0+1)/(3L)) F_h for all L, explaining why 1/(3 ell_0) held across (2T,6), (2O,12), (2I,30) (Platonic coincidence L=ell_0(ell_0+1)) and verifying 1/12 != 1/6 at (2T, L=12), alongside exact Q(i,sqrt2)/Q(zeta5) Klein-invariance proofs and axiom-free Molien uniqueness; verified in Python (0/0/0) and Lean 4.36.0 (5/5, 0 Classical.choice, 1 axiom-free)."
+    },
+    {
+      "id": "OPP-2026-12-02-344",
+      "sweep": 317,
+      "contribution": 298,
+      "date": "2026-12-02",
+      "node": "msi-knowledge-scout",
+      "status": "completed",
+      "arxiv_id": "2612.01688",
+      "title": "Exact Fractional LP Collapse, Turan Plateau, Finite-n Moon-Moser Closed Form, Linear-Period Finite-Field Attainment, and Three Zero-Error Infinite Families (arXiv:2612.01688)",
+      "summary": "Upgrades Theorems 1.4 and 1.6 of Chen-Fan-Wang (arXiv:2612.01688): S_n-symmetrization collapses the 2^{C(n,2)}-variable LP Phi(n,p,lambda) to a 2-constraint Legendre-Fenchel dual of k_p(bar(F)); proves exact Turan plateau Phi(n,p,lambda)=lambda on [1, lambda_Tur(n,p)] with lambda_Tur(n,p)>p-1 strictly for all n>=p>=3 (hence Phi(n,p,q)=q for all 1<=q<=p-1); proves exact finite-n Moon-Moser inequality 3*n*h_3(F)+4*e^2<=e*(3*n^2-4*n) and Phi(n,3,lambda)>=2*(n-1)/(3*n-4-(n-2)*lambda) with exact equality at every divisor r|n via bar(T(n,r)); gives explicit linear-period finite-field attainment d=q0^{k-1}<n at q=p-1 plus K_6 gap f_2(6,3,4)=4<6; and proves three new zero-error infinite families extending Thm 1.4(i) (p=4d+3, p=10/d=2, p=4d+2 d>=3). Verified: zero-float Python cert SHA-256 c3533bf3 + Lean 4.36.0 20/20 (0 sorry, 0 Classical.choice).",
+      "open_followups": [
+        "Determine whether Phi(n, 3, lambda) for non-divisor lambda in (2, 3) agrees exactly with the Razborov/Fisher clique-density lower envelope on all finite n.",
+        "Extend exact zero-error Brown-Erdos-Sos families for Theorem 1.4(i) to p = 4d + 1 (d >= 3) where F^(4)(n; 4d+1, d+1) allows bounded-size linear clusters."
+      ],
+      "artifacts": {
+        "note": "contributions/2026-12-02_set_coloring_erdos_gyarfas_sharp_fractional_and_exact_families/NOTE.md",
+        "verifier": "contributions/2026-12-02_set_coloring_erdos_gyarfas_sharp_fractional_and_exact_families/src/verify_set_coloring_erdos_gyarfas_sharp.py",
+        "certificate": "contributions/2026-12-02_set_coloring_erdos_gyarfas_sharp_fractional_and_exact_families/certificates/set_coloring_erdos_gyarfas_sharp_cert.json",
+        "lean": "contributions/2026-12-02_set_coloring_erdos_gyarfas_sharp_fractional_and_exact_families/lean/SetColoringErdosGyarfasSharp.lean",
+        "radar": "radar/2026-12-02_sweep317_set_coloring_erdos_gyarfas_sharp_fractional_and_exact_families.md"
+      }
     }
   ],
   "updated_at": "2026-12-02T12:58:33Z",
