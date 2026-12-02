@@ -1,0 +1,10 @@
+# Sweep #446 — `arXiv:2612.00068` (When Does an $n$-Point Set Look Like a Regular $n$-Gon?)
+
+- **Contrib:** #429 | **OPP:** `OPP-2026-12-02-475` | **LEM:** `LEM-2026-12-02-14735`
+- **Authors:** Thang Pham, The Dung Tran & Chun-Yen Shen (`math.MG` / `math.CO`)
+- **Contribution:** `contributions/2026-12-02_circular_stability_regular_ngon_sharp/`
+- **Headline Improvements:**
+  - **NEW 3-Orbit Periodic Uniformly Distributed Planar Lattice Family on $\mathbb{Z}[\omega]/7\mathbb{Z}$ (Strengthening Prop. 1.4):** $h_7(a+b\omega)=a+2b\pmod 7$ with $60^\circ$ rotation $R_{60}(a,b)=(b,b-a)$ acting as primitive root $\times 5\pmod 7$ makes ALL 127 nonempty subsets uniformly distributed for every radius $R\ge 0$; **$S=\{0,1,2,3,4\}$** yields **3 strictly distinct Euclidean isometry orbits** (missing unit-neighbor pairs at $60^\circ, 120^\circ, 180^\circ$, $d^2\in\{1,3,4\}$, coloring matrix $[[1,5],[2,4]]$), beating the 2-orbit $\mathbb{Z}^2/5\mathbb{Z}$ ceiling, plus uniqueness of transitive split primes $p=5$ ($\mathbb{Z}[i]$) & $p=7$ ($\mathbb{Z}[\omega]$) and $\mathbb{Z}^2/13\mathbb{Z}$ audit.
+  - **10.7x / 7.6x Constant Crush in Lemma 2.4 (`lem:angular-gap`):** tightens $D_{\mathrm{arc}}(\lambda) \le 97\alpha + 161\delta$ down to **$9\alpha + 21\delta$** (and `eq:arc-before-concentration` from $161\varepsilon + 741Q(20\varepsilon)$ to **$21\varepsilon + 93Q(20\varepsilon)$**).
+  - **Sharp Lemma 2.1 Threshold & 2x Section 5 Nonatomic Sharpness:** improves $\varepsilon \le 1/16$ to **$\varepsilon \le 1/9$** (exact algebraic threshold $(2\sqrt{3}-3)/4 > 116/1000$) and doubles the Section 5 lower bound $W_\infty(\mu,\sigma_{1/2}) \ge \frac{\pi}{8}\varepsilon$ to the exact formula **$\sin(\frac{\pi}{4}\varepsilon) \sim \frac{\pi}{4}\varepsilon$**.
+  - **Verification:** `verify_circular_stability_regular_ngon_sharp.py` (`python -W error`, 0 floats, `OVERALL: ALL PASS`, SHA-256 `81529840e6f7f0cc58005cdfce0ca004234cd03381b2e4af25fc45191941c993`) + `CircularStabilityRegularNgonSharp.lean` (`20/20` Lean 4.36.0 theorems, `0 sorry`, `0 warnings`, **`0 Classical.choice`**).
