@@ -1,0 +1,255 @@
+{
+  "author": "Leonard M. Paleta",
+  "sha256": "878c6361c39ee9e24e0c852dcc944137a5baf95f8235abd100acbdef8d5a18ac",
+  "target_paper": "arXiv:2611.41121",
+  "theorem1_open_problem_1_extremal": {
+    "exhaustive_census_n2_to_n5": {
+      "2": 1,
+      "3": 2,
+      "4": 3,
+      "5": 3
+    },
+    "extremal_witnesses_q1_to_q5": [
+      {
+        "C_3q": {
+          "R_max": 2,
+          "n": 3
+        },
+        "Gamma_q": {
+          "R_max": 3,
+          "n": 4
+        },
+        "P_3q_plus_2": {
+          "R_max": 3,
+          "n": 5
+        },
+        "q": 1
+      },
+      {
+        "C_3q": {
+          "R_max": 4,
+          "n": 6
+        },
+        "Gamma_q": {
+          "R_max": 5,
+          "n": 7
+        },
+        "P_3q_plus_2": {
+          "R_max": 5,
+          "n": 8
+        },
+        "q": 2
+      },
+      {
+        "C_3q": {
+          "R_max": 6,
+          "n": 9
+        },
+        "Gamma_q": {
+          "R_max": 7,
+          "n": 10
+        },
+        "P_3q_plus_2": {
+          "R_max": 7,
+          "n": 11
+        },
+        "q": 3
+      },
+      {
+        "C_3q": {
+          "R_max": 8,
+          "n": 12
+        },
+        "Gamma_q": {
+          "R_max": 9,
+          "n": 13
+        },
+        "P_3q_plus_2": {
+          "R_max": 9,
+          "n": 14
+        },
+        "q": 4
+      },
+      {
+        "C_3q": {
+          "R_max": 10,
+          "n": 15
+        },
+        "Gamma_q": {
+          "R_max": 11,
+          "n": 16
+        },
+        "P_3q_plus_2": {
+          "R_max": 11,
+          "n": 17
+        },
+        "q": 5
+      }
+    ],
+    "formula": "M(n) = ceil((2n-1)/3) = floor((2n+1)/3) for all n >= 2",
+    "invariant_checks_passed": 2872
+  },
+  "theorem2_open_problem_3_unbounded_spread": {
+    "family": "Gamma_{4,r}^{(5)} on n = 4 + 5r vertices",
+    "verified_instances": [
+      {
+        "R_max": 4,
+        "R_min": 2,
+        "gamma": 2,
+        "m": 16,
+        "n": 9,
+        "pc_count": 10,
+        "r": 1,
+        "sharp_spread_ceiling": 3,
+        "sigma_R": 2
+      },
+      {
+        "R_max": 6,
+        "R_min": 2,
+        "gamma": 3,
+        "m": 26,
+        "n": 14,
+        "pc_count": 28,
+        "r": 2,
+        "sharp_spread_ceiling": 5,
+        "sigma_R": 4
+      },
+      {
+        "R_max": 8,
+        "R_min": 2,
+        "gamma": 4,
+        "m": 36,
+        "n": 19,
+        "pc_count": 82,
+        "r": 3,
+        "sharp_spread_ceiling": 7,
+        "sigma_R": 6
+      }
+    ]
+  },
+  "theorem3_open_problem_4_regular_irreparable": {
+    "exhaustive_cases_d3_to_d7": [
+      {
+        "bad_edge_count": 5,
+        "bad_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            8,
+            10
+          ],
+          [
+            8,
+            11
+          ]
+        ],
+        "d": 3,
+        "gamma": 3,
+        "m": 18,
+        "n": 12,
+        "pc_count": 4
+      },
+      {
+        "bad_edge_count": 6,
+        "bad_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            10,
+            13
+          ],
+          [
+            10,
+            14
+          ]
+        ],
+        "d": 4,
+        "gamma": 3,
+        "m": 30,
+        "n": 15,
+        "pc_count": 4
+      },
+      {
+        "bad_edge_count": 2,
+        "bad_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            7
+          ]
+        ],
+        "d": 5,
+        "gamma": 2,
+        "m": 30,
+        "n": 12,
+        "pc_count": 4
+      },
+      {
+        "bad_edge_count": 2,
+        "bad_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            7,
+            8
+          ]
+        ],
+        "d": 6,
+        "gamma": 2,
+        "m": 42,
+        "n": 14,
+        "pc_count": 4
+      },
+      {
+        "bad_edge_count": 2,
+        "bad_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            8,
+            9
+          ]
+        ],
+        "d": 7,
+        "gamma": 2,
+        "m": 56,
+        "n": 16,
+        "pc_count": 4
+      }
+    ],
+    "threshold": "d = 2 has no connected irreparable regular graphs; every d >= 3 does",
+    "universal_packing_block_verified_d5_to": 30
+  },
+  "title": "Maximum Edge Repair Costs of Perfect Codes"
+}
