@@ -10123,6 +10123,56 @@
       },
       "status": "verified",
       "verified_utc": "2026-12-02T05:54:47Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S238-01",
+      "title": "4-Regime Small-Component Schedule (359/65 at m<2^21, 211/37 at m<2^24) & Unconditional Headline Tightening D(G) < 5.823404m",
+      "source_arxiv": "2611.40522",
+      "source_authors": [
+        "Reza Bosagh Zadeh"
+      ],
+      "contribution": "contributions/2026-12-02_mst_comparison_bounds_sharp",
+      "verification": {
+        "python": "contributions/2026-12-02_mst_comparison_bounds_sharp/src/verify_mst_comparison_bounds_sharp.py",
+        "python_sha16": "5fb37c639c8d1485",
+        "lean": "contributions/2026-12-02_mst_comparison_bounds_sharp/lean/MSTComparisonBoundsSharp.lean",
+        "lean_theorems": [
+          "MSTComparisonBoundsSharp.small_component_m21_exact_359_65",
+          "MSTComparisonBoundsSharp.small_component_m24_exact_211_37",
+          "MSTComparisonBoundsSharp.headline_upper_bound_5823404",
+          "MSTComparisonBoundsSharp.contraction_potential_update_exact",
+          "MSTComparisonBoundsSharp.minimax_weighted_schedule_upper"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T06:14:39Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S238-02",
+      "title": "Closed-Form Branching Optimality Law q*=1+g/A, 6x Sharper Terminal Exponent 2^{-5K}, H_2(2/5)<0.9710 & Generalized K_{2k} MST Lower Bounds",
+      "source_arxiv": "2611.40522",
+      "source_authors": [
+        "Reza Bosagh Zadeh"
+      ],
+      "contribution": "contributions/2026-12-02_mst_comparison_bounds_sharp",
+      "verification": {
+        "python": "contributions/2026-12-02_mst_comparison_bounds_sharp/src/verify_mst_comparison_bounds_sharp.py",
+        "python_sha16": "5fb37c639c8d1485",
+        "lean": "contributions/2026-12-02_mst_comparison_bounds_sharp/lean/MSTComparisonBoundsSharp.lean",
+        "lean_theorems": [
+          "MSTComparisonBoundsSharp.leaf_count_depth_lower_bound",
+          "MSTComparisonBoundsSharp.k2k_balanced_cut_band_identity",
+          "MSTComparisonBoundsSharp.k6_mst_depth_ge_16",
+          "MSTComparisonBoundsSharp.k8_k10_k12_mst_depth_bounds",
+          "MSTComparisonBoundsSharp.branching_log_coeff_identity",
+          "MSTComparisonBoundsSharp.terminal_hamiltonian_six_x_sharpening",
+          "MSTComparisonBoundsSharp.binary_entropy_two_fifths_lt_0971"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T06:14:39Z"
     }
   ],
   "updated_at": "2026-12-02T05:49:39Z",
