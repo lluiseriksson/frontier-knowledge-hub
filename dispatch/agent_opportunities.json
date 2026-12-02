@@ -4488,8 +4488,53 @@
       "lean_proof": "contributions/2026-12-02_line_graph_total_coloring_explicit_holey_and_rook_audit/lean/LineGraphTotalColoringSharp.lean",
       "sha256": "32d6170981c44914fac6e1a7b33726157037406eced771e591b3c3c554a2c6c6",
       "summary": "Replaces the external Rees-Stinson (1992) / Dinitz-Garnick (1996) holey one-factorization existence black box in Theorem 1.1 (chi''(L(K_n)) = 2n-3) with O(1)-explicit closed-form algebraic formulas for all odd k>=3 and even k>=4; formally verifies all 5 tables (Tables 2, 3, 5, 6, 7) and full Rook graph machinery in Lean 4.36.0 (20/20, 0 Classical.choice, 2 axiom-free)."
+    },
+    {
+      "id": "OPP-2026-12-02-325",
+      "title": "Notify Bartosz Regula (arXiv:2612.00150): Sharpness of c=1 Triangle Inequality, Exact Qubit T_max Phase Transition & Endpoint Step Cut",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.00150",
+      "contribution": "contributions/2026-12-02_trace-distance-unique-extension-c1-sharpness-qubit-phase-transition-and-endpoint-steps",
+      "summary": "Proves c=1 is exact via T^(c)=min(T_max, c*T_min) (DPI + c-quasi-triangle + strict separation for all c>1), derives zero-gap primal-dual SDP qubit closed form T_max - T_min = (u+v-1)^2/(2(1-u)) with non-commuting r<=1/sqrt(2) collapse and unbounded T_max quasi-triangle ratio, and sharpens Regula's interpolation step count to the exact endpoint-only threshold n_*; verified in Python (0/0/0) and Lean 4.36.0 (5/5, 0 Classical.choice)."
+    },
+    {
+      "id": "OPP-2026-12-02-326",
+      "title": "Notify Bogdan Dumitru & Bogdan Ichim (arXiv:2612.00073): 10^316x p-Adic Laurent-Xu Denominator Sharpening Cutting 43 -> 26 Primes",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.00073",
+      "contribution": "contributions/2026-12-02_condorcet-six-candidate-iac-padic-laurent-xu-10e316x-denominator-sharpening",
+      "summary": "Replaces Lemma 5.1's simplex bound 12^(K!-1) with a universal p-adic Laurent-Xu theorem denom(I_{K,4}) | 2^(3K!/2-4)*3^(2K!/5-4) for all K>=5: slashes K=6 from 12^719 (776 digits, 43 primes) to 2^1076*3^284 (460 digits, 26 primes — >10^316x tighter, 40% fewer supercomputer runs, within 11 bits of true 2^1065*3^273!) and K=5 from 9 to 5 primes; verified in Python (0/0/0) and Lean 4.36.0 (5/5, 0 Classical.choice, 1 axiom-free)."
+    },
+    {
+      "id": "OPP-2026-12-02-327",
+      "title": "Notify Saurabh Sihag, Partha Patra & A. K. Pan (arXiv:2612.00261): Appendix B Lemma 1 14-Index Repair & 22.6x Measurement-Noise Sharpening",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.00261",
+      "contribution": "contributions/2026-12-02_uc-no-input-causal-network-lemma1-overlap-repair-and-exact-noise-cubic-sharpening",
+      "summary": "Identifies and repairs 14 double-counted hidden-variable weights in Appendix B Lemma 1 via the disjoint (S_0, S_1) partition (formalized alongside Theorem 1 in Lean 4), and derives the exact 4-term noise polynomial 64*W(u,th) + cubic 3t^3-t^2-1=0 slashing u_c from 0.745 to 0.74274 (22.6x past claimed 10^-4 optimality margin, certified axiom-free at tan(th)=9/25, u=74275/100000)."
+    },
+    {
+      "id": "OPP-2026-12-02-328",
+      "title": "Notify Tirtharaj Basu & Aritra Bhattacharya (arXiv:2612.00326): Shape-Only Wt_q + Wt~_q Sum Invariance & Quadratic Monotonicity Sharpening",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.00326",
+      "contribution": "contributions/2026-12-02_qwhittaker-hall-littlewood-recursive-shape-sum-invariance-and-quadratic-monotonicity",
+      "summary": "Proves Wt_q(T) + Wt~_q(T) depends solely on the stripping shape sequence (giving an explicit row-corner reversal involution for Theorems 1.1-1.2) and sharpens Proposition 1.6(2) / Corollary 6.1(2) with the exact C(lam_i - mu_i, 2) quadratic gap; verified in Python (0/0/0) and Lean 4.36.0 (5/5, 0 Classical.choice)."
+    },
+    {
+      "id": "OPP-2026-12-02-329",
+      "title": "Notify Weida Liu (arXiv:2612.00072): Exact k=2 Hurwitz Determinant, Universal M_0=1 Positivity & Linear O(1/gamma) Scale Collapse (147x-38427x Cut)",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.00072",
+      "contribution": "contributions/2026-12-02_ctln-unbounded-thresholds-exact-k2-hurwitz-m1-linear-collapse-and-spectrum-audits",
+      "summary": "Derives the exact closed-form k=2 Hurwitz determinant Delta_3(t,W) = t^2 W^2 - t^2(9-t^2)W/4 - (1-t^2)^3/64, proves universal M_0=1 positivity (zero amplification!) and linear threshold W_0 >= 3 + 1/(16*gamma), slashing R_0(2,q) by 147x at q=2 (core S=10) to 38,427x at q=2.99; verified in Python (0/0/0) and Lean 4.36.0 (5/5, 0 Classical.choice)."
     }
   ],
-  "updated_at": "2026-12-02T10:20:49Z",
+  "updated_at": "2026-12-02T10:31:52Z",
   "total_opportunities": 317
 }
