@@ -5113,6 +5113,15 @@
       "source_paper": "arXiv:2612.00608",
       "contribution": "contributions/2026-12-02_euclidean_colouring_limacon_sharp",
       "summary": "Replaces the enclosing-ball bound in Davies (arXiv:2612.00608) with the exact d-dimensional limacon volume polynomial, proving L_{d+2}/L_d = 27/16 + 15/(4(4d^2-1)) => V_d(1/2) < (2*sqrt(2)/3)*v_d*(3*sqrt(3)/4)^d for all d>=2, an exact Gosper telescoping identity (6 f_d'(1) = d f_d(1)), and a 3-line one-sign-change radial domination V_d(t/2) <= V_d(1/2)*((2+t^2)/3)^(d/2); combining with Poisson radial integration & Power-Mean Monotonicity doubles m_1(R^d) universally to >= (1/2)*(2/(3*sqrt(3)))^d (2.00x for all d>=2, asymptotic C_rad = (9/(4*sqrt(2)))*L*exp(-L*) in (0.540931,0.540974) = 2.1637x) and via unconditional two-stage ball-cleanup covering collapses chi(R^d) from 41*d*ln(d)*(3*sqrt(3)/2)^d to <= 6*d*ln(d)*(3*sqrt(3)/2)^d for all d>=2 (6.83x) and <= (2.7730+o(1))*d*ln(d)*(3*sqrt(3)/2)^d asymptotically (14.79x); verified zero-float Python (ALL PASS) and Lean 4.36.0 (20/20, 0 Classical.choice)."
+    },
+    {
+      "id": "OPP-2026-12-02-381",
+      "title": "Notify Gałązka & Wdowicka (arXiv:2612.01611): Resolution of Open Uniform r_v=1 Counting Complexity, Sharp Delta<=3 Planar Bipartite Dichotomy, Exact Deficit-3 Gap & Unique K_n Extremality",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.01611",
+      "contribution": "contributions/2026-12-02_certified_domination_subdivided_coronas_sharp",
+      "summary": "Resolves the explicit open problem of arXiv:2612.01611 (Section 5: counting complexity for uniform r_v = 1 on bipartite bases): (1) The (r+1)-leaf corona H = Q o Kbar_{r+1} gives cer = (r^2+3r+1)|V(Q)| and mc = i(Q) for EVERY uniform r >= 1 via the vertex-cover bijection; (2) The alternating-cycle leaf-saturated gadget H_sub(Q) strengthens this to planar subcubic (Delta <= 3) bipartite bases with uniform r_v = 1 (|V|=4K-2|E_Q|, nu_2=3K-|E_Q|, cer=7K-3|E_Q|, mc=i(Q)), closing the exact degree dichotomy at Delta=2 (O(n)) vs Delta=3 (#P-complete & #BIS-hard); (3) Proves universal nu_b <= min f_b <= 2*nu_b (all b >= 1), exact Deficit-3 Dichotomy (min f_2 = nu_2 for nu_2 <= 2; min f_2 <= 2*nu_2 - 3 for nu_2 >= 3), universal additive gap <= n - 3 with UNIQUE K_n extremality for all n >= 4, plus generalized K_n (mc = C(n+1, b+1)) and K_{p,q} 5-regime count laws. Verified zero-float Python (ALL PASS, 1,099 exhaustive graphs n=1..5) and Lean 4.36.0 (20/20, 0 Classical.choice)."
     }
   ],
   "updated_at": "2026-12-02T16:07:26Z",

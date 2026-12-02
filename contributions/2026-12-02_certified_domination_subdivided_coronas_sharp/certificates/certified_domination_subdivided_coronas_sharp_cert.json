@@ -1,0 +1,105 @@
+{
+  "authors": "Marek Galazka & Hanna Wdowicka",
+  "overall": "ALL PASS",
+  "paper": "arXiv:2612.01611",
+  "results": {
+    "test1_uniform_r_leaf_corona_parsimonious": {
+      "formula_cer": "(r^2 + 3r + 1) * |V(Q)|",
+      "formula_mc": "i(Q) exact for all r >= 1 and all simple graphs Q",
+      "instances_verified": 19,
+      "status": "PASS"
+    },
+    "test2_subcubic_delta3_bipartite_sharp_dichotomy": {
+      "instances_verified": 9,
+      "samples": {
+        "C_4": {
+          "Delta_H": 3,
+          "V_H": 24,
+          "cer": 44,
+          "mc_eq_iQ": 7,
+          "nu_2": 20
+        },
+        "K_1": {
+          "Delta_H": 3,
+          "V_H": 8,
+          "cer": 14,
+          "mc_eq_iQ": 2,
+          "nu_2": 6
+        },
+        "K_2": {
+          "Delta_H": 3,
+          "V_H": 14,
+          "cer": 25,
+          "mc_eq_iQ": 3,
+          "nu_2": 11
+        },
+        "K_{1,3}": {
+          "Delta_H": 3,
+          "V_H": 30,
+          "cer": 54,
+          "mc_eq_iQ": 9,
+          "nu_2": 24
+        },
+        "K_{1,4}_high_deg": {
+          "Delta_H": 3,
+          "V_H": 40,
+          "cer": 72,
+          "mc_eq_iQ": 17,
+          "nu_2": 32
+        },
+        "K_{2,3}": {
+          "Delta_H": 3,
+          "V_H": 36,
+          "cer": 66,
+          "mc_eq_iQ": 11,
+          "nu_2": 30
+        },
+        "K_{3,3}": {
+          "Delta_H": 3,
+          "V_H": 54,
+          "cer": 99,
+          "mc_eq_iQ": 15,
+          "nu_2": 45
+        },
+        "P_3": {
+          "Delta_H": 3,
+          "V_H": 20,
+          "cer": 36,
+          "mc_eq_iQ": 5,
+          "nu_2": 16
+        },
+        "Q_3": {
+          "Delta_H": 3,
+          "V_H": 72,
+          "cer": 132,
+          "mc_eq_iQ": 35,
+          "nu_2": 60
+        }
+      },
+      "status": "PASS"
+    },
+    "test3_deficit3_dichotomy_and_unique_Kn": {
+      "exhaustive_labeled_graphs_n1_to_n5": 1099,
+      "status": "PASS",
+      "structured_graphs_n6_n7_verified": 6,
+      "unique_Kn_extremizers_n4_n5": {
+        "n=4": {
+          "max_gap": 1,
+          "unique_extremizer_count": 1
+        },
+        "n=5": {
+          "max_gap": 2,
+          "unique_extremizer_count": 1
+        }
+      }
+    },
+    "test4_generalized_Kn_and_Kpq_exact_counts": {
+      "Kn_general_b_checks": 15,
+      "Kpq_5_regime_checks": 40,
+      "status": "PASS"
+    }
+  },
+  "sha256": "4b40204036d40c6fa823e5fac7eeb83758bec3c78b0da4154387412d6bee31c1",
+  "title": "Minimum certified dominating sets in subdivided corona graphs",
+  "verification_mode": "pure-stdlib zero-float exact integer/combinatorial"
+}
