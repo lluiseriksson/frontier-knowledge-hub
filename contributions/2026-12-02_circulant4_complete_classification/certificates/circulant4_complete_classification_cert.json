@@ -1,0 +1,554 @@
+{
+  "sha256": "b63ff40d8e95dac725170b769fedde9172095686582415c47d949c5ae658fb4f",
+  "step1_2_four_templates_and_cramer_bound": {
+    "exact_max_cramer_gcd": 20,
+    "max_gcd_witness": [
+      [
+        0,
+        4
+      ],
+      [
+        5,
+        -2
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "quadruples_exhaustively_verified": 9801,
+    "templates": [
+      {
+        "I": [
+          [
+            -2,
+            -1
+          ],
+          [
+            -2,
+            1
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "P3": [
+          [
+            -1,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "live_forbidden": [
+          [
+            0,
+            4
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            -3
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            -2
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        "live_forbidden_count": 9,
+        "name": "T1_C0_1_1",
+        "total_forbidden": 27
+      },
+      {
+        "I": [
+          [
+            -2,
+            1
+          ],
+          [
+            -1,
+            -2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            -1
+          ]
+        ],
+        "P3": [
+          [
+            -1,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            -1
+          ]
+        ],
+        "live_forbidden": [
+          [
+            1,
+            -4
+          ],
+          [
+            2,
+            -3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            -2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            -3
+          ],
+          [
+            4,
+            -1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            -2
+          ]
+        ],
+        "live_forbidden_count": 11,
+        "name": "T2_C2_1_-1",
+        "total_forbidden": 29
+      },
+      {
+        "I": [
+          [
+            -2,
+            -1
+          ],
+          [
+            -1,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            -2
+          ]
+        ],
+        "P3": [
+          [
+            -1,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            -1
+          ]
+        ],
+        "live_forbidden": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            -4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            -5
+          ],
+          [
+            2,
+            -3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            -4
+          ],
+          [
+            3,
+            -2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            -1
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "live_forbidden_count": 11,
+        "name": "T3_C3_1_-1",
+        "total_forbidden": 29
+      },
+      {
+        "I": [
+          [
+            -2,
+            1
+          ],
+          [
+            -2,
+            -1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            -2
+          ]
+        ],
+        "P3": [
+          [
+            -1,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            -1
+          ]
+        ],
+        "live_forbidden": [
+          [
+            0,
+            4
+          ],
+          [
+            2,
+            -3
+          ],
+          [
+            3,
+            -4
+          ],
+          [
+            3,
+            -2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            -3
+          ],
+          [
+            4,
+            -1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "live_forbidden_count": 9,
+        "name": "T4_C0_1_-1",
+        "total_forbidden": 27
+      }
+    ],
+    "universal_corollary": "For EVERY n >= 21, every connected C_n(a,b) with n != 3a, 3b outside (2x, 3x, half) is isolated by one of T1..T4 and hence NOT well-covered!"
+  },
+  "step3_n19_n20_closure": {
+    "exact_escapes_in_n19_n20": [
+      [
+        19,
+        1,
+        4
+      ],
+      [
+        19,
+        2,
+        8
+      ],
+      [
+        19,
+        3,
+        7
+      ],
+      [
+        19,
+        7,
+        9
+      ],
+      [
+        20,
+        2,
+        5
+      ],
+      [
+        20,
+        5,
+        6
+      ]
+    ],
+    "explicit_MIS_witnesses": [
+      {
+        "MIS_large": [
+          0,
+          2,
+          5,
+          7,
+          10,
+          13,
+          16
+        ],
+        "MIS_small": [
+          0,
+          2,
+          5,
+          7,
+          10,
+          12
+        ],
+        "a": 1,
+        "b": 4,
+        "n": 19,
+        "sizes": [
+          6,
+          7
+        ]
+      },
+      {
+        "MIS_large": [
+          0,
+          1,
+          4,
+          7,
+          10,
+          13,
+          14
+        ],
+        "MIS_small": [
+          0,
+          1,
+          4,
+          5,
+          10,
+          14
+        ],
+        "a": 2,
+        "b": 8,
+        "n": 19,
+        "sizes": [
+          6,
+          7
+        ]
+      },
+      {
+        "MIS_large": [
+          0,
+          1,
+          2,
+          6,
+          10,
+          11,
+          15
+        ],
+        "MIS_small": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10
+        ],
+        "a": 3,
+        "b": 7,
+        "n": 19,
+        "sizes": [
+          6,
+          7
+        ]
+      },
+      {
+        "MIS_large": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "MIS_small": [
+          0,
+          2,
+          3,
+          5,
+          8,
+          16
+        ],
+        "a": 7,
+        "b": 9,
+        "n": 19,
+        "sizes": [
+          6,
+          7
+        ]
+      },
+      {
+        "MIS_large": [
+          0,
+          1,
+          4,
+          7,
+          8,
+          11,
+          14,
+          17
+        ],
+        "MIS_small": [
+          0,
+          1,
+          4,
+          8,
+          11,
+          12
+        ],
+        "a": 2,
+        "b": 5,
+        "n": 20,
+        "sizes": [
+          6,
+          8
+        ]
+      },
+      {
+        "MIS_large": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          11,
+          12,
+          13
+        ],
+        "MIS_small": [
+          0,
+          1,
+          4,
+          8,
+          11,
+          12
+        ],
+        "a": 5,
+        "b": 6,
+        "n": 20,
+        "sizes": [
+          6,
+          8
+        ]
+      }
+    ],
+    "isomorphism_classes": [
+      "C_19(1,4) (4 reps)",
+      "C_20(2,5) (2 reps)"
+    ]
+  },
+  "step4_three_elementary_families": {
+    "family1_Cn_1_2": "verified n = 12..60 (exact sharp threshold n >= 12; sizes floor(n/3) vs floor(n/3)-1)",
+    "family2_Cn_1_3": "verified even n >= 10 & odd n >= 15 up to n = 60 (exact sharp threshold; size gap = 3)",
+    "family3_C2m_1_m_minus_1": "verified C_{2m}(1,m-1) = C_m[2K_1] twin isomorphism & MIS sizes 2*floor(m/2) vs 2*floor(m/2)-2 for m = 6, 8..35"
+  },
+  "step5_bulk_crosscheck_n21_to_60": {
+    "failures": 0,
+    "non_special_certified_by_T1_T4": 5454,
+    "range": "n = 21..60 (ALL connected C_n(a,b), n != 3a, 3b)",
+    "special_certified_by_families_1_3": 1097
+  },
+  "target_paper": "arXiv:2611.41142"
+}
