@@ -1,0 +1,289 @@
+{
+  "authors": "Xin Liu, Xiying Yuan",
+  "pillar1_elliptope_chung_richardson": {
+    "Xstar_parity_dichotomy": [
+      {
+        "F_Xstar": "3/4",
+        "in_conv_hull": false,
+        "max_clique_F": "2/3",
+        "parity": "odd",
+        "q": 3
+      },
+      {
+        "F_Xstar": "1",
+        "in_conv_hull": true,
+        "max_clique_F": "1",
+        "parity": "even",
+        "q": 4
+      },
+      {
+        "F_Xstar": "5/4",
+        "in_conv_hull": false,
+        "max_clique_F": "6/5",
+        "parity": "odd",
+        "q": 5
+      },
+      {
+        "F_Xstar": "3/2",
+        "in_conv_hull": true,
+        "max_clique_F": "3/2",
+        "parity": "even",
+        "q": 6
+      },
+      {
+        "F_Xstar": "7/4",
+        "in_conv_hull": false,
+        "max_clique_F": "12/7",
+        "parity": "odd",
+        "q": 7
+      },
+      {
+        "F_Xstar": "2",
+        "in_conv_hull": true,
+        "max_clique_F": "2",
+        "parity": "even",
+        "q": 8
+      },
+      {
+        "F_Xstar": "9/4",
+        "in_conv_hull": false,
+        "max_clique_F": "20/9",
+        "parity": "odd",
+        "q": 9
+      },
+      {
+        "F_Xstar": "5/2",
+        "in_conv_hull": true,
+        "max_clique_F": "5/2",
+        "parity": "even",
+        "q": 10
+      }
+    ],
+    "Y_counterexamples": [
+      {
+        "F123_Y": "3/4",
+        "gap": "1/12",
+        "max_clique_F123": "2/3",
+        "min_edge": "1/24",
+        "n": 6,
+        "q": 3
+      },
+      {
+        "F123_Y": "9/16",
+        "gap": "1/16",
+        "max_clique_F123": "1/2",
+        "min_edge": "1/32",
+        "n": 8,
+        "q": 4
+      },
+      {
+        "F123_Y": "9/20",
+        "gap": "1/20",
+        "max_clique_F123": "2/5",
+        "min_edge": "1/40",
+        "n": 10,
+        "q": 5
+      },
+      {
+        "F123_Y": "3/8",
+        "gap": "1/24",
+        "max_clique_F123": "1/3",
+        "min_edge": "1/48",
+        "n": 12,
+        "q": 6
+      },
+      {
+        "F123_Y": "9/28",
+        "gap": "1/28",
+        "max_clique_F123": "2/7",
+        "min_edge": "1/56",
+        "n": 14,
+        "q": 7
+      },
+      {
+        "F123_Y": "9/32",
+        "gap": "1/32",
+        "max_clique_F123": "1/4",
+        "min_edge": "1/64",
+        "n": 16,
+        "q": 8
+      },
+      {
+        "F123_Y": "1/4",
+        "gap": "1/36",
+        "max_clique_F123": "2/9",
+        "min_edge": "1/72",
+        "n": 18,
+        "q": 9
+      },
+      {
+        "F123_Y": "9/40",
+        "gap": "1/40",
+        "max_clique_F123": "1/5",
+        "min_edge": "1/80",
+        "n": 20,
+        "q": 10
+      }
+    ]
+  },
+  "pillar2_generalized_clique_sdp": [
+    {
+      "U_K": "1/3",
+      "beta_K": "1/2",
+      "graph": "K_3",
+      "omega": 3
+    },
+    {
+      "U_K": "1/4",
+      "beta_K": "2/3",
+      "graph": "K_4",
+      "omega": 4
+    },
+    {
+      "U_K": "1/5",
+      "beta_K": "3/4",
+      "graph": "K_5",
+      "omega": 5
+    },
+    {
+      "U_K": "1/6",
+      "beta_K": "4/5",
+      "graph": "K_6",
+      "omega": 6
+    },
+    {
+      "U_K": "1/4",
+      "beta_K": "2/3",
+      "graph": "Rook_4x4",
+      "omega": 4
+    },
+    {
+      "U_K": "1/4",
+      "beta_K": "2/3",
+      "graph": "K_{2,2,2,2}",
+      "omega": 4
+    }
+  ],
+  "pillar3_trace_subtraction_resistance": [
+    {
+      "U_eff_sub": "13/28",
+      "U_kappa": "8/17",
+      "U_kappa_sub": "13/28",
+      "graph": "K3+e (paw)",
+      "kappa_Q": "9",
+      "kappa_Q_sub": "15/2",
+      "n": 4,
+      "r": 3,
+      "tr_eff_sub": "15/2"
+    },
+    {
+      "U_eff_sub": "5/11",
+      "U_kappa": "7/15",
+      "U_kappa_sub": "5/11",
+      "graph": "K4+e (r=4)",
+      "kappa_Q": "8",
+      "kappa_Q_sub": "6",
+      "n": 5,
+      "r": 4,
+      "tr_eff_sub": "6"
+    },
+    {
+      "U_eff_sub": "22/47",
+      "U_kappa": "19/39",
+      "U_kappa_sub": "17/35",
+      "graph": "K4+e (r=3)",
+      "kappa_Q": "20",
+      "kappa_Q_sub": "18",
+      "n": 5,
+      "r": 3,
+      "tr_eff_sub": "25/3"
+    },
+    {
+      "U_eff_sub": "11/25",
+      "U_kappa": "17/37",
+      "U_kappa_sub": "11/25",
+      "graph": "K5 (r=5)",
+      "kappa_Q": "20/3",
+      "kappa_Q_sub": "14/3",
+      "n": 5,
+      "r": 5,
+      "tr_eff_sub": "14/3"
+    },
+    {
+      "U_eff_sub": "4/9",
+      "U_kappa": "13/28",
+      "U_kappa_sub": "4/9",
+      "graph": "K6 (r=6)",
+      "kappa_Q": "15/2",
+      "kappa_Q_sub": "5",
+      "n": 6,
+      "r": 6,
+      "tr_eff_sub": "5"
+    },
+    {
+      "U_eff_sub": "96/199",
+      "U_kappa": "35/71",
+      "U_kappa_sub": "32/65",
+      "graph": "W_6 (r=3)",
+      "kappa_Q": "36",
+      "kappa_Q_sub": "33",
+      "n": 7,
+      "r": 3,
+      "tr_eff_sub": "103/7"
+    },
+    {
+      "U_eff_sub": "26/53",
+      "U_kappa": "29/59",
+      "U_kappa_sub": "26/53",
+      "graph": "Lollipop K3-P4",
+      "kappa_Q": "30",
+      "kappa_Q_sub": "27",
+      "n": 7,
+      "r": 3,
+      "tr_eff_sub": "27"
+    },
+    {
+      "U_eff_sub": "155/324",
+      "U_kappa": "35/71",
+      "U_kappa_sub": "65/132",
+      "graph": "K_{2,2,2} (r=3)",
+      "kappa_Q": "36",
+      "kappa_Q_sub": "67/2",
+      "n": 6,
+      "r": 3,
+      "tr_eff_sub": "169/14"
+    },
+    {
+      "U_eff_sub": "17/36",
+      "U_kappa": "16/33",
+      "U_kappa_sub": "14/29",
+      "graph": "Diamond+e (r=3)",
+      "kappa_Q": "17",
+      "kappa_Q_sub": "15",
+      "n": 5,
+      "r": 3,
+      "tr_eff_sub": "19/2"
+    }
+  ],
+  "pillar4_paw_exact_sdp_and_c5": {
+    "c5_dnn5_minus_cp5_alpha_witness": "9/20",
+    "paw_U_K": "(sqrt(913) - 7) / 54",
+    "paw_alpha0_C": "(1 + sqrt(33)) / 16",
+    "paw_beta_star": "(43 - sqrt(913)) / 52",
+    "paw_fractional_vs_integral_integers": {
+      "lhs_sq": 913,
+      "margin": 8112,
+      "rhs_sq": 9025
+    },
+    "paw_strict_separation_integers": {
+      "lhs_sq": 227337,
+      "margin": 31744,
+      "rhs_sq": 259081
+    },
+    "paw_w_star": "(121 - sqrt(913)) / 104"
+  },
+  "sha256_canonical": "42204db45dbd6c20fbb6df6dda1f754fa66f28a59f87e552235c5ed2a926015b",
+  "status": "ALL PASS",
+  "target_paper": "arXiv:2612.01591",
+  "title": "A_alpha-matrix thresholds, Schrijver number, and the clique number"
+}
