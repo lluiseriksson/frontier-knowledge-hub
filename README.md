@@ -250,6 +250,7 @@ gh api repos/lluiseriksson/frontier-knowledge-hub/contents/dispatch/agent_opport
 | 182 | [2026-12-02_perfect_code_repair_sharp](contributions/2026-12-02_perfect_code_repair_sharp/NOTE.md) | `arXiv:2611.41121` (Paleta, Perfect Code Repair) | **Open Problems 1, 3 & 4 resolved:** exact $M(n)=\lceil(2n-1)/3\rceil$ ($\forall n\ge 2$), unbounded linear spread $\sigma_R=2r=\frac{2}{5}(n-4)$, connected irreparable $d$-regular graphs ($\forall d\ge 3$); `12/12` Lean 4.36 (`0 Classical.choice`) |
 | 183 | [2026-12-02_caoh_regret_sharp](contributions/2026-12-02_caoh_regret_sharp/NOTE.md) | `arXiv:2611.41020` (Ha & Luo, COLT 2026 CAOH) | **`162.14×` self-play collapse:** $5120\to 31.58\sqrt{n}\log d$ ($\beta: 128\to 20\sqrt{n}$), **`38.15×` unchanged-algo collapse** ($\le 134.19$), **`2.37×`–`2.74×` adversarial collapse** ($9\to 3.79/3.49\sqrt{T\log d}$); `13/13` Lean 4.36 (`0 Classical.choice`) |
 | 184 | [2026-12-02_cvrp_load_exponent_sharp](contributions/2026-12-02_cvrp_load_exponent_sharp/NOTE.md) | `arXiv:2611.40742` (Exact CVRP, Base-2 Exponential) | **Universal load exponent** $\gamma: 1-\log_3 2\approx 0.36907\to >0.37013$ (within $2.3\times 10^{-7}$ of exact single-anchor ceiling $\gamma_{1/2}$; $\gamma(\theta)\to 1/2$), Line-230 benchmark $1.90025^n\to 1.87576^n$, optimal threshold grid (**`2.885×`** asymp.), `2.701715^n`; `12/12` Lean 4.36 (`0 Classical.choice`) |
+| **185** | `contributions/2026-12-02_planar_embedding_deletion_sharp/` | **Planar Embedding Deletion Distance (`arXiv:2611.40680`, Sweep #204, `OPP-2026-12-02-228`):** Euler planar-bipartite collapse $|B| \le 4k-2 \Rightarrow |K| \le 6k-1$ (exact tight; $2^{3k\log k} \to 2^{k\log k}$, $>1.72\times 10^{10}\times$ at $k=10$); Bell-number $B_{2k}$ partitions ($>2.02\times 10^{12}\times$ at $k=10$); exact $|W_1|\le 2$ cyclic classification (counts $m$, $m(m-4)$) cutting `DDER` branching $4^k \to 3.5414^k$; linear-time $4$-approx & $24k^4$/$(k+1)^4$ kernel. Lean 4.36.0 `12/12` (`5/12` 0-axiom, `0 Classical.choice`). | `verify_planar_embedding_deletion_sharp.py` (`ALL PASS`, SHA-256 `11460726e923...`) + `PlanarEmbeddingDeletionSharp.lean` (`12/12`, `0 Classical.choice`) |
 ---
 
 ## Reproducing Local Verification
@@ -1042,6 +1043,10 @@ python -W error contributions/2026-12-02_caoh_regret_sharp/src/verify_caoh_regre
 lean -DwarningAsError=true contributions/2026-12-02_caoh_regret_sharp/lean/CaohRegretSharp.lean
 python -W error contributions/2026-12-02_cvrp_load_exponent_sharp/src/verify_cvrp_load_exponent_sharp.py
 lean -DwarningAsError=true contributions/2026-12-02_cvrp_load_exponent_sharp/lean/CvrpLoadExponentSharp.lean
+# Sweep #204 / Contrib #185 (OPP-2026-12-02-228) — Planar Embedding Deletion Distance (arXiv:2611.40680)
+python -W error contributions/2026-12-02_planar_embedding_deletion_sharp/src/verify_planar_embedding_deletion_sharp.py
+lean -DwarningAsError=true contributions/2026-12-02_planar_embedding_deletion_sharp/lean/PlanarEmbeddingDeletionSharp.lean
+
 # Run full hub integrity suite
 python scripts/verify_hub.py --with-lean
 ```

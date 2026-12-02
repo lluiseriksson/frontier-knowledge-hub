@@ -1,0 +1,166 @@
+{
+  "sha256": "11460726e9236c671009c06c0a1d662ac098747e5ad3e8e1d43f72d815f2b2b1",
+  "target_paper": "arXiv:2611.40680",
+  "theorem1_euler_branch_collapse": {
+    "comparison_rows": [
+      {
+        "k": 1,
+        "new_K": 5,
+        "node_speedup": "100/100",
+        "old_K": 5
+      },
+      {
+        "k": 2,
+        "new_K": 11,
+        "node_speedup": "227/100",
+        "old_K": 25
+      },
+      {
+        "k": 5,
+        "new_K": 29,
+        "node_speedup": "1175/100",
+        "old_K": 341
+      },
+      {
+        "k": 10,
+        "new_K": 59,
+        "node_speedup": "4544/100",
+        "old_K": 2681
+      },
+      {
+        "k": 15,
+        "new_K": 89,
+        "node_speedup": "10135/100",
+        "old_K": 9021
+      },
+      {
+        "k": 20,
+        "new_K": 119,
+        "node_speedup": "17950/100",
+        "old_K": 21361
+      }
+    ],
+    "formula_new": "6k - 1 (via Euler bound |B| <= 4k - 2, exact tight)",
+    "formula_old": "2*C(2k+1, 3) + 2k + 1",
+    "tightness_witnesses_verified": "k = 1..15 stacked triangulations attaining |B| = 4k - 2",
+    "tree_speedup_at_k10_gt": "17267619778"
+  },
+  "theorem2_bell_partitions": {
+    "bell_partition_rows": [
+      {
+        "bell_B_2k": "2",
+        "k": 1,
+        "m_2k": 2,
+        "naive_2k_pow_2k": "4",
+        "speedup_floor": "2"
+      },
+      {
+        "bell_B_2k": "15",
+        "k": 2,
+        "m_2k": 4,
+        "naive_2k_pow_2k": "256",
+        "speedup_floor": "17"
+      },
+      {
+        "bell_B_2k": "203",
+        "k": 3,
+        "m_2k": 6,
+        "naive_2k_pow_2k": "46656",
+        "speedup_floor": "229"
+      },
+      {
+        "bell_B_2k": "115975",
+        "k": 5,
+        "m_2k": 10,
+        "naive_2k_pow_2k": "10000000000",
+        "speedup_floor": "86225"
+      },
+      {
+        "bell_B_2k": "10480142147",
+        "k": 8,
+        "m_2k": 16,
+        "naive_2k_pow_2k": "18446744073709551616",
+        "speedup_floor": "1760161629"
+      },
+      {
+        "bell_B_2k": "51724158235372",
+        "k": 10,
+        "m_2k": 20,
+        "naive_2k_pow_2k": "104857600000000000000000000",
+        "speedup_floor": "2027246137536"
+      },
+      {
+        "bell_B_2k": "846749014511809332450147",
+        "k": 15,
+        "m_2k": 30,
+        "naive_2k_pow_2k": "205891132094649000000000000000000000000000000",
+        "speedup_floor": "243154852932843305369"
+      }
+    ],
+    "speedup_at_k10": "2027246137536",
+    "speedup_at_k5": "86225"
+  },
+  "theorem3_cyclic_classification_branching": {
+    "branching_bases": {
+      "W1_eq_0_drot_ge_2": "(1 + sqrt(37))/2 < 3.5414 < 4",
+      "W1_eq_1": "1 + sqrt(5) < 3.2361",
+      "W1_eq_2": "(3 + sqrt(13))/2 < 3.3028"
+    },
+    "counts_by_m": {
+      "4": {
+        "0": 1,
+        "1": 0,
+        "2": 4
+      },
+      "5": {
+        "0": 13,
+        "1": 5,
+        "2": 5
+      },
+      "6": {
+        "0": 101,
+        "1": 12,
+        "2": 6
+      },
+      "7": {
+        "0": 691,
+        "1": 21,
+        "2": 7
+      }
+    },
+    "exact_formulas": "|W1|=2 count = m; |W1|=1 count = m*(m-4) for all m >= 4",
+    "exhaustive_cyclic_orders_verified": 866
+  },
+  "theorem4_approx_and_kernel": {
+    "erdos_rado_4hs_kernel_edges": "24 * k^4",
+    "erdos_rado_4hs_kernel_verts": "96 * k^4",
+    "kernel_table": [
+      {
+        "abu_khzam_edges": 16,
+        "erdos_rado_edges": 24,
+        "erdos_rado_verts": 96,
+        "k": 1
+      },
+      {
+        "abu_khzam_edges": 81,
+        "erdos_rado_edges": 384,
+        "erdos_rado_verts": 1536,
+        "k": 2
+      },
+      {
+        "abu_khzam_edges": 1296,
+        "erdos_rado_edges": 15000,
+        "erdos_rado_verts": 60000,
+        "k": 5
+      },
+      {
+        "abu_khzam_edges": 14641,
+        "erdos_rado_edges": 240000,
+        "erdos_rado_verts": 960000,
+        "k": 10
+      }
+    ],
+    "linear_time_approx_factor": 4
+  },
+  "title": "Deletion Distance of Planar Embeddings"
+}
