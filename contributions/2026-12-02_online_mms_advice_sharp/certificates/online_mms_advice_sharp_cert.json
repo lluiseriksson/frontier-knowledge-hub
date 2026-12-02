@@ -1,0 +1,138 @@
+{
+  "overall": "ALL PASS",
+  "results": {
+    "check_1_three_batch_8_13": {
+      "b1_compositions_checked": 35,
+      "gap_closed_of_4_7_to_12_19": "7/26",
+      "n4_game_tree_leaves_checked": 2618,
+      "n_reduction_factor": "19/2",
+      "our_bound": "8/13",
+      "our_min_n": 4,
+      "paper_12_19_also_works_at_n4": true,
+      "paper_bound": "12/19",
+      "paper_min_n": 38,
+      "status": "PASS",
+      "template_optimal_M_le_24": [
+        8,
+        4,
+        1,
+        13
+      ]
+    },
+    "check_2_alpha_t_sandwich": {
+      "range_verified": "t=2..50",
+      "samples": {
+        "10": {
+          "alpha_hi1": "0.298833",
+          "alpha_hi2": "0.291853",
+          "alpha_lo1": "0.286121",
+          "alpha_lo2": "0.289875",
+          "step1_tightening_factor_ge": "6.3130",
+          "step2_tightening_factor_ge": "40.5706"
+        },
+        "2": {
+          "alpha_hi1": "0.631578",
+          "alpha_hi2": "0.610630",
+          "alpha_lo1": "0.545454",
+          "alpha_lo2": "0.565916",
+          "step1_tightening_factor_ge": "1.9351",
+          "step2_tightening_factor_ge": "3.7273"
+        },
+        "20": {
+          "alpha_hi1": "0.242951",
+          "alpha_hi2": "0.239132",
+          "alpha_lo1": "0.236735",
+          "alpha_lo2": "0.238477",
+          "step1_tightening_factor_ge": "9.3406",
+          "step2_tightening_factor_ge": "88.6259"
+        },
+        "3": {
+          "alpha_hi1": "0.498718",
+          "alpha_hi2": "0.479500",
+          "alpha_lo1": "0.444893",
+          "alpha_lo2": "0.459744",
+          "step1_tightening_factor_ge": "2.7023",
+          "step2_tightening_factor_ge": "7.3627"
+        },
+        "5": {
+          "alpha_hi1": "0.389296",
+          "alpha_hi2": "0.376251",
+          "alpha_lo1": "0.360756",
+          "alpha_lo2": "0.369198",
+          "step1_tightening_factor_ge": "3.9814",
+          "step2_tightening_factor_ge": "16.1112"
+        },
+        "50": {
+          "alpha_hi1": "0.195576",
+          "alpha_hi2": "0.193704",
+          "alpha_lo1": "0.192813",
+          "alpha_lo2": "0.193514",
+          "step1_tightening_factor_ge": "14.3845",
+          "step2_tightening_factor_ge": "209.4436"
+        }
+      },
+      "status": "PASS"
+    },
+    "check_3_batched_bound_optimal_n_prime": {
+      "activation_speedup_certified": ">190x (<=350000 vs >68000000)",
+      "asymptotic_leading_excess_coeff": "5 vs 6 (provably optimal)",
+      "finite_scales": {
+        "10^10": {
+          "certified_improvement_ratio_ge": "1.6443",
+          "opt_bound_hi": "0.1169",
+          "opt_n5_4": 6179,
+          "paper_bound_lo": "0.1922",
+          "paper_n6": 67
+        },
+        "10^12": {
+          "certified_improvement_ratio_ge": "1.3957",
+          "opt_bound_hi": "0.0822",
+          "opt_n5_4": 248356,
+          "paper_bound_lo": "0.1148",
+          "paper_n6": 2247
+        },
+        "10^15": {
+          "certified_improvement_ratio_ge": "1.2486",
+          "opt_bound_hi": "0.0561",
+          "opt_n5_4": 81381417,
+          "paper_bound_lo": "0.0700",
+          "paper_n6": 589058
+        },
+        "10^7": {
+          "opt_bound_hi": "0.2810",
+          "opt_n5_4": 36,
+          "paper_active": false,
+          "paper_n6": 0
+        },
+        "10^8": {
+          "certified_improvement_ratio_ge": "3.0432",
+          "opt_bound_hi": "0.1941",
+          "opt_n5_4": 188,
+          "paper_bound_lo": "0.5908",
+          "paper_n6": 2
+        },
+        "10^9": {
+          "certified_improvement_ratio_ge": "1.9583",
+          "opt_bound_hi": "0.1466",
+          "opt_n5_4": 1046,
+          "paper_bound_lo": "0.2871",
+          "paper_n6": 12
+        }
+      },
+      "status": "PASS"
+    },
+    "check_4_five_batch_3_5_barrier": {
+      "barrier": "5a >= 3M => a/M >= 3/5 > 4/7",
+      "status": "PASS",
+      "tuples_checked": 1600066
+    },
+    "check_5_paper_core_bounds": {
+      "lem_4_8_all_6_branches_exact_mms_7": true,
+      "status": "PASS",
+      "thm_3_9_checked": true,
+      "thm_4_3_k_range": "3..25"
+    },
+    "paper": "arXiv:2611.40073 (Berlin, Eden & Feldman \u2014 Online Maximin-Share Allocation with MMS Advice)"
+  },
+  "sha256": "704b15894bce5b0bd486f3202786e5e18ee0e785d922581032161ffae24280df"
+}
