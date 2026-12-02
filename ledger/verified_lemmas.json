@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-02T05:22:21Z",
+  "updated_utc": "2026-12-02T05:49:39Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -9648,8 +9648,429 @@
       "file": "contributions/2026-12-02_ym-d4-parametrix-2loop-sun-w1/lean/YmD4Parametrix2LoopSunW1.lean",
       "statement": "Exact U(1) 2-loop c2=121/2048, SU(N) non-planar -121/8192, strictly smaller c2/c1^2 on 4D D4 than Z4 for all N>=2, and 8.14x RMS / 14.78x equal-R rotational isotropy suppression.",
       "axioms": []
+    },
+    {
+      "id": "LEMMA-2026-12-02-S231-01",
+      "title": "SL(2,Z) Elliptic Stabilizers, Minimal Odd Weight k_phi=3 & All-Order Tadpole Immunity at tau=omega",
+      "source_arxiv": "2611.37441",
+      "source_authors": [
+        "Xin Wang",
+        "Tsutomu T. Yanagida"
+      ],
+      "contribution": "contributions/2026-12-02_modular-topological-inflation-sl2z-selection-quartic-degeneracy-and-exact-trapping-boundary",
+      "verification": {
+        "python": "contributions/2026-12-02_modular-topological-inflation-sl2z-selection-quartic-degeneracy-and-exact-trapping-boundary/src/verify_modular_topological_inflation_sharp.py",
+        "python_sha16": "0773bc8c8be7457e",
+        "lean": "contributions/2026-12-02_modular-topological-inflation-sl2z-selection-quartic-degeneracy-and-exact-trapping-boundary/lean/ModularTopologicalInflationSharp.lean",
+        "lean_theorems": [
+          "ModularTopologicalInflationSharp.sl2z_group_relations_and_elliptic_vanishing",
+          "ModularTopologicalInflationSharp.modular_hilbert_min_odd_weight_3"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T05:49:38Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S231-02",
+      "title": "Quartic Degeneracy Breaking Delta_alpha6=-c*kappa/32+g4*g/4 & Exact Non-Truncated Trapping Boundary g*=1-1/sqrt(2)",
+      "source_arxiv": "2611.37441",
+      "source_authors": [
+        "Xin Wang",
+        "Tsutomu T. Yanagida"
+      ],
+      "contribution": "contributions/2026-12-02_modular-topological-inflation-sl2z-selection-quartic-degeneracy-and-exact-trapping-boundary",
+      "verification": {
+        "python": "contributions/2026-12-02_modular-topological-inflation-sl2z-selection-quartic-degeneracy-and-exact-trapping-boundary/src/verify_modular_topological_inflation_sharp.py",
+        "python_sha16": "0773bc8c8be7457e",
+        "lean": "contributions/2026-12-02_modular-topological-inflation-sl2z-selection-quartic-degeneracy-and-exact-trapping-boundary/lean/ModularTopologicalInflationSharp.lean",
+        "lean_theorems": [
+          "ModularTopologicalInflationSharp.quartic_degeneracy_breaking_universal",
+          "ModularTopologicalInflationSharp.full_potential_trapping_quadratic_universal",
+          "ModularTopologicalInflationSharp.trapping_onset_g_star_exact_sandwich"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T05:49:38Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S231-03",
+      "title": "Reheating Kinematic Optimum u*=2/3 (M_N*=m_phi/sqrt(6)) & Exact Even/Odd-h 4x/2x Scaling",
+      "source_arxiv": "2611.37441",
+      "source_authors": [
+        "Xin Wang",
+        "Tsutomu T. Yanagida"
+      ],
+      "contribution": "contributions/2026-12-02_modular-topological-inflation-sl2z-selection-quartic-degeneracy-and-exact-trapping-boundary",
+      "verification": {
+        "python": "contributions/2026-12-02_modular-topological-inflation-sl2z-selection-quartic-degeneracy-and-exact-trapping-boundary/src/verify_modular_topological_inflation_sharp.py",
+        "python_sha16": "0773bc8c8be7457e",
+        "lean": "contributions/2026-12-02_modular-topological-inflation-sl2z-selection-quartic-degeneracy-and-exact-trapping-boundary/lean/ModularTopologicalInflationSharp.lean",
+        "lean_theorems": [
+          "ModularTopologicalInflationSharp.reheating_kinematic_optimum_universal",
+          "ModularTopologicalInflationSharp.even_vs_odd_h_reheating_ratio"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T05:49:38Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S232-01",
+      "title": "Unique Linear-Decay Optimality p*=1 in Polynomial-Decay SGD (J/I=(p+1)^2/p >= 4) & Finite-T Harmonic Identity",
+      "source_arxiv": "2611.35517",
+      "source_authors": [
+        "Zhiqi Bu",
+        "Junlin Han",
+        "Zeyuan Allen-Zhu",
+        "Ashok Cutkosky",
+        "Aaron Defazio",
+        "Mike Lewis",
+        "Lin Xiao"
+      ],
+      "contribution": "contributions/2026-12-02_universal-scaling-law-linear-decay-optimality-harmonic-identity-and-profiled-ols-collapse",
+      "verification": {
+        "python": "contributions/2026-12-02_universal-scaling-law-linear-decay-optimality-harmonic-identity-and-profiled-ols-collapse/src/verify_universal_scaling_law_sharp.py",
+        "python_sha16": "024bd6d349ee2202",
+        "lean": "contributions/2026-12-02_universal-scaling-law-linear-decay-optimality-harmonic-identity-and-profiled-ols-collapse/lean/UniversalScalingLawSharp.lean",
+        "lean_theorems": [
+          "UniversalScalingLawSharp.linear_decay_unique_optimality_universal",
+          "UniversalScalingLawSharp.discrete_linear_decay_harmonic_step_identity",
+          "UniversalScalingLawSharp.interior_log_tightening_amgm_universal"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T05:49:38Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S232-02",
+      "title": "Universal Pairwise-vs-Centroid Collapse Equivalence & Profiled-OLS Projection Completion (App. C)",
+      "source_arxiv": "2611.35517",
+      "source_authors": [
+        "Zhiqi Bu",
+        "Junlin Han",
+        "Zeyuan Allen-Zhu",
+        "Ashok Cutkosky",
+        "Aaron Defazio",
+        "Mike Lewis",
+        "Lin Xiao"
+      ],
+      "contribution": "contributions/2026-12-02_universal-scaling-law-linear-decay-optimality-harmonic-identity-and-profiled-ols-collapse",
+      "verification": {
+        "python": "contributions/2026-12-02_universal-scaling-law-linear-decay-optimality-harmonic-identity-and-profiled-ols-collapse/src/verify_universal_scaling_law_sharp.py",
+        "python_sha16": "024bd6d349ee2202",
+        "lean": "contributions/2026-12-02_universal-scaling-law-linear-decay-optimality-harmonic-identity-and-profiled-ols-collapse/lean/UniversalScalingLawSharp.lean",
+        "lean_theorems": [
+          "UniversalScalingLawSharp.pairwise_vs_centroid_collapse_equivalence_universal",
+          "UniversalScalingLawSharp.profiled_ols_projection_completion_universal"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T05:49:38Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S232-03",
+      "title": "1/sqrt(T) Timescale Invariance & MoE Active/Body TPP Ratio-Locking",
+      "source_arxiv": "2611.35517",
+      "source_authors": [
+        "Zhiqi Bu",
+        "Junlin Han",
+        "Zeyuan Allen-Zhu",
+        "Ashok Cutkosky",
+        "Aaron Defazio",
+        "Mike Lewis",
+        "Lin Xiao"
+      ],
+      "contribution": "contributions/2026-12-02_universal-scaling-law-linear-decay-optimality-harmonic-identity-and-profiled-ols-collapse",
+      "verification": {
+        "python": "contributions/2026-12-02_universal-scaling-law-linear-decay-optimality-harmonic-identity-and-profiled-ols-collapse/src/verify_universal_scaling_law_sharp.py",
+        "python_sha16": "024bd6d349ee2202",
+        "lean": "contributions/2026-12-02_universal-scaling-law-linear-decay-optimality-harmonic-identity-and-profiled-ols-collapse/lean/UniversalScalingLawSharp.lean",
+        "lean_theorems": [
+          "UniversalScalingLawSharp.timescale_invariance_1_over_sqrt_T",
+          "UniversalScalingLawSharp.moe_tpp_ratio_locking_universal"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T05:49:38Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S233-01",
+      "title": "Inert-Doublet Reference Wall Universal BPS Saturation & Exact Overlap Ratio J/I=6",
+      "source_arxiv": "2611.41636",
+      "source_authors": [
+        "Muneto Nitta"
+      ],
+      "contribution": "contributions/2026-12-02_inert-higgs-interface-instantons-bps-saturation-phasef-latent-boundary-and-meron-charges",
+      "verification": {
+        "python": "contributions/2026-12-02_inert-higgs-interface-instantons-bps-saturation-phasef-latent-boundary-and-meron-charges/src/verify_inert_higgs_instantons_sharp.py",
+        "python_sha16": "36d48166143c0c98",
+        "lean": "contributions/2026-12-02_inert-higgs-interface-instantons-bps-saturation-phasef-latent-boundary-and-meron-charges/lean/InertHiggsInstantonsSharp.lean",
+        "lean_theorems": [
+          "InertHiggsInstantonsSharp.reference_wall_bps_saturation_universal",
+          "InertHiggsInstantonsSharp.overlap_integrals_and_ratio_six"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T05:49:38Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S233-02",
+      "title": "Exact 8-Phase Energy Gaps & Phase-F First-Order Latent Boundary b*(1 - h^2/(a*(a-b)))",
+      "source_arxiv": "2611.41636",
+      "source_authors": [
+        "Muneto Nitta"
+      ],
+      "contribution": "contributions/2026-12-02_inert-higgs-interface-instantons-bps-saturation-phasef-latent-boundary-and-meron-charges",
+      "verification": {
+        "python": "contributions/2026-12-02_inert-higgs-interface-instantons-bps-saturation-phasef-latent-boundary-and-meron-charges/src/verify_inert_higgs_instantons_sharp.py",
+        "python_sha16": "36d48166143c0c98",
+        "lean": "contributions/2026-12-02_inert-higgs-interface-instantons-bps-saturation-phasef-latent-boundary-and-meron-charges/lean/InertHiggsInstantonsSharp.lean",
+        "lean_theorems": [
+          "InertHiggsInstantonsSharp.phase_AB_and_AC_energy_gaps_universal",
+          "InertHiggsInstantonsSharp.phase_F_boundary_latent_slope_universal"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T05:49:38Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S233-03",
+      "title": "YM Instanton Uplift Integral (-1/3), Baby Skyrme 64/3, Derrick AM-GM & Phase-B4 Meron Charge Law",
+      "source_arxiv": "2611.41636",
+      "source_authors": [
+        "Muneto Nitta"
+      ],
+      "contribution": "contributions/2026-12-02_inert-higgs-interface-instantons-bps-saturation-phasef-latent-boundary-and-meron-charges",
+      "verification": {
+        "python": "contributions/2026-12-02_inert-higgs-interface-instantons-bps-saturation-phasef-latent-boundary-and-meron-charges/src/verify_inert_higgs_instantons_sharp.py",
+        "python_sha16": "36d48166143c0c98",
+        "lean": "contributions/2026-12-02_inert-higgs-interface-instantons-bps-saturation-phasef-latent-boundary-and-meron-charges/lean/InertHiggsInstantonsSharp.lean",
+        "lean_theorems": [
+          "InertHiggsInstantonsSharp.yang_mills_uplift_and_baby_skyrme_constants",
+          "InertHiggsInstantonsSharp.derrick_scaling_amgm_universal",
+          "InertHiggsInstantonsSharp.phase_B4_meron_charges_and_minimality_universal"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T05:49:38Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S234-01",
+      "title": "Landau Double-Well Condensation Gain (r < MR) & BCC Normal Index-2 Extension Pm-3m <| Im-3m",
+      "source_arxiv": "2611.38747",
+      "source_authors": [
+        "Qiu-Shi Huang",
+        "Xin-Gao Gong",
+        "Su-Huai Wei"
+      ],
+      "contribution": "contributions/2026-12-02_electronic-hidden-symmetry-all-period-layer-gauge-iff-bcc-normality-and-landau-gain",
+      "verification": {
+        "python": "contributions/2026-12-02_electronic-hidden-symmetry-all-period-layer-gauge-iff-bcc-normality-and-landau-gain/src/verify_electronic_hidden_symmetry_sharp.py",
+        "python_sha16": "7ff528b70a421f61",
+        "lean": "contributions/2026-12-02_electronic-hidden-symmetry-all-period-layer-gauge-iff-bcc-normality-and-landau-gain/lean/ElectronicHiddenSymmetrySharp.lean",
+        "lean_theorems": [
+          "ElectronicHiddenSymmetrySharp.landau_double_well_condensation_universal",
+          "ElectronicHiddenSymmetrySharp.bcc_tc_normal_index2_extension"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T05:49:38Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S234-02",
+      "title": "All-Period Close-Packed Layer-Gauge Equivalence IFF (All L>=2, All 20 L=6 Zero-Chirality Stackings) & Hidden Exchange g(k)",
+      "source_arxiv": "2611.38747",
+      "source_authors": [
+        "Qiu-Shi Huang",
+        "Xin-Gao Gong",
+        "Su-Huai Wei"
+      ],
+      "contribution": "contributions/2026-12-02_electronic-hidden-symmetry-all-period-layer-gauge-iff-bcc-normality-and-landau-gain",
+      "verification": {
+        "python": "contributions/2026-12-02_electronic-hidden-symmetry-all-period-layer-gauge-iff-bcc-normality-and-landau-gain/src/verify_electronic_hidden_symmetry_sharp.py",
+        "python_sha16": "7ff528b70a421f61",
+        "lean": "contributions/2026-12-02_electronic-hidden-symmetry-all-period-layer-gauge-iff-bcc-normality-and-landau-gain/lean/ElectronicHiddenSymmetrySharp.lean",
+        "lean_theorems": [
+          "ElectronicHiddenSymmetrySharp.all_period_layer_gauge_telescoping_universal",
+          "ElectronicHiddenSymmetrySharp.abab_to_abac_gauge_and_hidden_exchange_exact",
+          "ElectronicHiddenSymmetrySharp.l6_all_20_zero_chirality_stackings_isospectral"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T05:49:38Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S234-03",
+      "title": "Constructive Kramers-Like Antiunitary Orthogonality & hP4 Ideal Close-Packing Identity",
+      "source_arxiv": "2611.38747",
+      "source_authors": [
+        "Qiu-Shi Huang",
+        "Xin-Gao Gong",
+        "Su-Huai Wei"
+      ],
+      "contribution": "contributions/2026-12-02_electronic-hidden-symmetry-all-period-layer-gauge-iff-bcc-normality-and-landau-gain",
+      "verification": {
+        "python": "contributions/2026-12-02_electronic-hidden-symmetry-all-period-layer-gauge-iff-bcc-normality-and-landau-gain/src/verify_electronic_hidden_symmetry_sharp.py",
+        "python_sha16": "7ff528b70a421f61",
+        "lean": "contributions/2026-12-02_electronic-hidden-symmetry-all-period-layer-gauge-iff-bcc-normality-and-landau-gain/lean/ElectronicHiddenSymmetrySharp.lean",
+        "lean_theorems": [
+          "ElectronicHiddenSymmetrySharp.kramers_antiunitary_orthogonality_universal",
+          "ElectronicHiddenSymmetrySharp.hp4_ideal_close_packing_identity"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T05:49:38Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S235-01",
+      "title": "Universal 3-Point Rational Syzygy for dLambda_i/dt=0 & Zero-Curvature z^1 Lax Uniqueness",
+      "source_arxiv": "2611.41194",
+      "source_authors": [
+        "Xiaomeng Xu"
+      ],
+      "contribution": "contributions/2026-12-02_stokes-third-order-isomonodromy-3point-syzygy-all-n-frob-bound-and-casimir-invariance",
+      "verification": {
+        "python": "contributions/2026-12-02_stokes-third-order-isomonodromy-3point-syzygy-all-n-frob-bound-and-casimir-invariance/src/verify_stokes_third_order_isomonodromy_sharp.py",
+        "python_sha16": "af97c82d3cb4918c",
+        "lean": "contributions/2026-12-02_stokes-third-order-isomonodromy-3point-syzygy-all-n-frob-bound-and-casimir-invariance/lean/StokesThirdOrderIsomonodromySharp.lean",
+        "lean_theorems": [
+          "StokesThirdOrderIsomonodromySharp.stokes_three_point_syzygy_cleared",
+          "StokesThirdOrderIsomonodromySharp.lax_z1_uniqueness"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T05:49:39Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S235-02",
+      "title": "Exact Frobenius Conservation Identity & All-n List-Inductive Cauchy-Schwarz Global A-Priori Bound",
+      "source_arxiv": "2611.41194",
+      "source_authors": [
+        "Xiaomeng Xu"
+      ],
+      "contribution": "contributions/2026-12-02_stokes-third-order-isomonodromy-3point-syzygy-all-n-frob-bound-and-casimir-invariance",
+      "verification": {
+        "python": "contributions/2026-12-02_stokes-third-order-isomonodromy-3point-syzygy-all-n-frob-bound-and-casimir-invariance/src/verify_stokes_third_order_isomonodromy_sharp.py",
+        "python_sha16": "af97c82d3cb4918c",
+        "lean": "contributions/2026-12-02_stokes-third-order-isomonodromy-3point-syzygy-all-n-frob-bound-and-casimir-invariance/lean/StokesThirdOrderIsomonodromySharp.lean",
+        "lean_theorems": [
+          "StokesThirdOrderIsomonodromySharp.skew_hermitian_product_pure_imag",
+          "StokesThirdOrderIsomonodromySharp.pairwise_frob_and_trace_identities",
+          "StokesThirdOrderIsomonodromySharp.cauchy_schwarz_all_n",
+          "StokesThirdOrderIsomonodromySharp.global_frob_apriori_bound"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T05:49:39Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S235-03",
+      "title": "All-n Matrix Casimir Conservation (k=1,2,3), 2x2 Stokes LU Positivity & n^2 Spectral-Curve Nodes",
+      "source_arxiv": "2611.41194",
+      "source_authors": [
+        "Xiaomeng Xu"
+      ],
+      "contribution": "contributions/2026-12-02_stokes-third-order-isomonodromy-3point-syzygy-all-n-frob-bound-and-casimir-invariance",
+      "verification": {
+        "python": "contributions/2026-12-02_stokes-third-order-isomonodromy-3point-syzygy-all-n-frob-bound-and-casimir-invariance/src/verify_stokes_third_order_isomonodromy_sharp.py",
+        "python_sha16": "af97c82d3cb4918c",
+        "lean": "contributions/2026-12-02_stokes-third-order-isomonodromy-3point-syzygy-all-n-frob-bound-and-casimir-invariance/lean/StokesThirdOrderIsomonodromySharp.lean",
+        "lean_theorems": [
+          "StokesThirdOrderIsomonodromySharp.isomonodromy_casimirs_k123_all_n",
+          "StokesThirdOrderIsomonodromySharp.stokes_2x2_unimodular_and_lu_positive",
+          "StokesThirdOrderIsomonodromySharp.spectral_curve_nodal_count_all_n"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T05:49:39Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S236-01",
+      "title": "Infinite Closed Massive RR Quadratic Invariant Tower d Omega_{4m} = 0 (All m >= 1)",
+      "source_arxiv": "2611.41736",
+      "source_authors": [
+        "Nikita Golub",
+        "Hisham Sati",
+        "Urs Schreiber"
+      ],
+      "contribution": "contributions/2026-12-02_massive-iia-borcherds-infinite-rr-cocycles-all-degree-parity-dichotomy-and-z-repair",
+      "verification": {
+        "python": "contributions/2026-12-02_massive-iia-borcherds-infinite-rr-cocycles-all-degree-parity-dichotomy-and-z-repair/src/verify_massive_iia_borcherds_sharp.py",
+        "python_sha16": "1bcdecb3ab87fa21",
+        "lean": "contributions/2026-12-02_massive-iia-borcherds-infinite-rr-cocycles-all-degree-parity-dichotomy-and-z-repair/lean/MassiveIIABorcherdsSharp.lean",
+        "lean_theorems": [
+          "MassiveIIABorcherdsSharp.massive_rr_cocycle_omega_closed"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T05:49:39Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S236-02",
+      "title": "All-Degree Massive IIA Borcherds CE Even/Odd Parity Dichotomy, Automatic Palindrome Consistency & Romans Couplings (5/2, -35/4, 63)",
+      "source_arxiv": "2611.41736",
+      "source_authors": [
+        "Nikita Golub",
+        "Hisham Sati",
+        "Urs Schreiber"
+      ],
+      "contribution": "contributions/2026-12-02_massive-iia-borcherds-infinite-rr-cocycles-all-degree-parity-dichotomy-and-z-repair",
+      "verification": {
+        "python": "contributions/2026-12-02_massive-iia-borcherds-infinite-rr-cocycles-all-degree-parity-dichotomy-and-z-repair/src/verify_massive_iia_borcherds_sharp.py",
+        "python_sha16": "1bcdecb3ab87fa21",
+        "lean": "contributions/2026-12-02_massive-iia-borcherds-infinite-rr-cocycles-all-degree-parity-dichotomy-and-z-repair/lean/MassiveIIABorcherdsSharp.lean",
+        "lean_theorems": [
+          "MassiveIIABorcherdsSharp.borcherds_d2_component_zero_iff",
+          "MassiveIIABorcherdsSharp.borcherds_recurrence_telescoping",
+          "MassiveIIABorcherdsSharp.borcherds_even_k_unique_romans",
+          "MassiveIIABorcherdsSharp.borcherds_odd_k_free_shift",
+          "MassiveIIABorcherdsSharp.palindrome_odd_consistency_all_m",
+          "MassiveIIABorcherdsSharp.borcherds_certified_romans_couplings_h9_h13_h17"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T05:49:39Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S236-03",
+      "title": "Exact Massless-to-Massive Obstruction dz = -5 h_3 f_0 f_8, Unique +5 f_0 f_{10} Repair & Nilpotent Massive Derivation delta_m",
+      "source_arxiv": "2611.41736",
+      "source_authors": [
+        "Nikita Golub",
+        "Hisham Sati",
+        "Urs Schreiber"
+      ],
+      "contribution": "contributions/2026-12-02_massive-iia-borcherds-infinite-rr-cocycles-all-degree-parity-dichotomy-and-z-repair",
+      "verification": {
+        "python": "contributions/2026-12-02_massive-iia-borcherds-infinite-rr-cocycles-all-degree-parity-dichotomy-and-z-repair/src/verify_massive_iia_borcherds_sharp.py",
+        "python_sha16": "1bcdecb3ab87fa21",
+        "lean": "contributions/2026-12-02_massive-iia-borcherds-infinite-rr-cocycles-all-degree-parity-dichotomy-and-z-repair/lean/MassiveIIABorcherdsSharp.lean",
+        "lean_theorems": [
+          "MassiveIIABorcherdsSharp.cocycle_z_massive_obstruction_and_unique_repair",
+          "MassiveIIABorcherdsSharp.massive_derivation_dual_5_over_2_and_nilpotent"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T05:49:39Z"
     }
   ],
-  "updated_at": "2026-12-02T05:22:21Z",
-  "total_lemmas": 595
+  "updated_at": "2026-12-02T05:49:39Z",
+  "total_lemmas": 618
 }

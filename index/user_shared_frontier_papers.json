@@ -1,12 +1,12 @@
 {
-  "updated_utc": "2026-12-02T05:22:22Z",
+  "updated_utc": "2026-12-02T05:49:39Z",
   "owner": "Lluis Eriksson (editor@airr.science) / MSI knowledge-scout",
   "attribution_policy": "Every shared frontier preprint is indexed with full original author attribution, arXiv identifier, and clear separation between original author theorems and our verified extensions/repairs.",
   "counts": {
     "total": 35,
-    "verified_in_hub": 18,
+    "verified_in_hub": 24,
     "verified_staged_wave_o": 0,
-    "audited_queued": 17
+    "audited_queued": 11
   },
   "papers": [
     {
@@ -76,6 +76,27 @@
       "audit_note": "Wave S (VERIFIED_IN_HUB): Exact Burnside N_L=6,13,30,78,224,687,2250, universal Mod-4 dichotomy (f(4k)=4k/(4k+2) > (4k+2)/(4k+6)=f(4k+2)), strict uniqueness of (10101,10101), zero-hardware-cost 27/7x (~3.86x) heralding boost on L=12 (8/1024 records, p=9/448, F_avg=67/81) & Lindblad PSD spectrum (7/7 Lean 0 Classical.choice, 3 axiom-free)."
     },
     {
+      "arxiv_id": "2611.35517",
+      "url": "https://arxiv.org/abs/2611.35517",
+      "title": "Universal scaling law",
+      "authors": [
+        "Bu, Zhiqi",
+        "Han, Junlin",
+        "Allen-Zhu, Zeyuan",
+        "Cutkosky, Ashok",
+        "Defazio, Aaron",
+        "Lewis, Mike",
+        "Xiao, Lin"
+      ],
+      "date": "2026/11/26",
+      "abstract_excerpt": "Scaling laws are the bedrock for foundation model training, yet standard scaling laws are largely restricted to evaluating cross-entropy loss at terminal checkpoints -- leaving the continuous dynamics of general observables under-explored. In this work, we establish universal sca",
+      "status": "VERIFIED_IN_HUB",
+      "hub_contributions": [
+        "contributions/2026-12-02_universal-scaling-law-linear-decay-optimality-harmonic-identity-and-profiled-ols-collapse"
+      ],
+      "audit_note": "Wave T (VERIFIED_IN_HUB): Unique linear-decay optimality p*=1 in polynomial-decay SGD (J/I=(p+1)^2/p>=4), exact finite-T harmonic identity Sigma_lin(T)=(2/T)(T-1+H_{T-1})<3 vs constant-LR H_{T-1}, interior log-tightening & list-inductive pairwise/OLS projection identities (7/7 Lean 0 Classical.choice)."
+    },
+    {
       "arxiv_id": "2611.37254",
       "url": "https://arxiv.org/abs/2611.37254",
       "title": "Angular-Momentum Detector Operators in Massless Yukawa Theory",
@@ -108,6 +129,22 @@
         "contributions/2026-12-02_classical-gravity-teleportation-constructive-nogo-finite-qudit-threshold-and-qutrit-optimum"
       ],
       "audit_note": "Wave Q (VERIFIED_IN_HUB): Constructive 0-axiom LMI no-go formalization, sharp N=2 finite-error qudit bound Delta_min(d)=(d-1)/((d+2)(d+1)), unique qutrit/ququart 1/10 (+20% over qubit 1/12, F_crit=9/10) & finite-M cloning threshold M(N-1)>N+d (7/7 Lean 0 Classical.choice, 2 axiom-free)."
+    },
+    {
+      "arxiv_id": "2611.37441",
+      "url": "https://arxiv.org/abs/2611.37441",
+      "title": "Topological Inflation from a Modular Symmetry",
+      "authors": [
+        "Wang, Xin",
+        "Yanagida, Tsutomu T."
+      ],
+      "date": "2026/11/27",
+      "abstract_excerpt": "We show that topological inflation arises naturally from modular symmetry in supergravity. The central element of $\\mathrm{SL}(2,\\mathbb{Z})$ acts as $\\phi\\to-\\phi$ on an inflaton field $\\phi$ of odd modular weight, providing the required $\\mathbb{Z}_2$ symmetry for topological i",
+      "status": "VERIFIED_IN_HUB",
+      "hub_contributions": [
+        "contributions/2026-12-02_modular-topological-inflation-sl2z-selection-quartic-degeneracy-and-exact-trapping-boundary"
+      ],
+      "audit_note": "Wave T (VERIFIED_IN_HUB): Exact SL(2,Z) stabilizers (4 at i, 6 at omega) & k_phi=3 minimality, eq.(20) certification, quartic degeneracy-breaking Delta_alpha6=-c*kap/32+g4*g/4, non-truncated trapping quadratic & g_trap*=1-1/sqrt(2), reheating u*=2/3 & even/odd-h 4x/2x boost (7/7 Lean 0 Classical.choice, 3 axiom-free)."
     },
     {
       "arxiv_id": "2611.37715",
@@ -155,6 +192,23 @@
         "contributions/2026-12-01_poly-product-formulae-exact-leading-error-moments-and-stage-tightening"
       ],
       "audit_note": "Verified & extended in hub contribution (full Lean 4 + pure-Q verifier)."
+    },
+    {
+      "arxiv_id": "2611.38747",
+      "url": "https://arxiv.org/abs/2611.38747",
+      "title": "Electronic symmetry beyond atomic space groups: A geometric criterion for breaking lattice and hidden symmetries",
+      "authors": [
+        "Huang, Qiu-Shi",
+        "Gong, Xin-Gao",
+        "Wei, Su-Huai"
+      ],
+      "date": "2026/11/28",
+      "abstract_excerpt": "The atomic space group $G_{\\rm lat}$ underlies the classification of electronic states, band degeneracies, and phase transitions. To what extent does atomic geometry determine electronic site equivalence? We combine group-theoretical analysis with the Landau free energy to descri",
+      "status": "VERIFIED_IN_HUB",
+      "hub_contributions": [
+        "contributions/2026-12-02_electronic-hidden-symmetry-all-period-layer-gauge-iff-bcc-normality-and-landau-gain"
+      ],
+      "audit_note": "Wave U (VERIFIED_IN_HUB): Landau double-well condensation gain (r<MR), BCC Pm-3m <| Im-3m index-2 normality, generalized all-period close-packed layer-gauge IFF (recovering ABAB<->ABAC [0,0,0,-2] & all 20 L=6 zero-chirality stackings), hidden exchange g(k) & Kramers orthogonality (7/7 Lean 0 Classical.choice, 3 axiom-free)."
     },
     {
       "arxiv_id": "2611.39008",
@@ -239,6 +293,21 @@
       "audit_note": "Wave O (VERIFIED_IN_HUB): Complete analytical resolution of Outlook open question: universal involutory identity, deterministic Omega(N^{-2p}) Fock-sparsity lower bound refuting D^{-gamma}, exact Haar O(N) closed forms matching N=18..30 ED fits, and Clifford collapse Q_2^2 = (1/4)C(N,2)I - 2*H_4 (7/7 Lean 0 Classical.choice, 1 axiom-free)."
     },
     {
+      "arxiv_id": "2611.41194",
+      "url": "https://arxiv.org/abs/2611.41194",
+      "title": "On a factorization of Stokes matrices at a third order pole via isomonodromy deformation",
+      "authors": [
+        "Xu, Xiaomeng"
+      ],
+      "date": "2026/11/30",
+      "abstract_excerpt": "We study the Stokes matrices of meromorphic $n\\times n$ linear systems of ordinary differential equations with a third order pole and skew-Hermitian coefficients. Along a one parameter isomonodromy deformation, we prove that the coefficient matrices admit regularized limits as th",
+      "status": "VERIFIED_IN_HUB",
+      "hub_contributions": [
+        "contributions/2026-12-02_stokes-third-order-isomonodromy-3point-syzygy-all-n-frob-bound-and-casimir-invariance"
+      ],
+      "audit_note": "Wave V (VERIFIED_IN_HUB): Universal 3-point rational syzygy for dLambda_i/dt=0, z^1 Lax uniqueness, exact Frobenius conservation (1/2)||N||_F^2 = sum u_i(Im Lambda_i - Im B_ii) + all-n Cauchy-Schwarz global bound, all-n Casimirs k=1,2,3, 2x2 Stokes LU pivot>=1 & n^2 nodes (9/9 Lean 0 Classical.choice)."
+    },
+    {
       "arxiv_id": "2611.41284",
       "url": "https://arxiv.org/abs/2611.41284",
       "title": "Fission and molecular binding of non-Abelian $A_4$ vortices in $SO(3)$ gauge theory",
@@ -273,6 +342,21 @@
       "audit_note": "Verified in hub Contrib #78 / Radar #67 (Zicheng Ye Coset-Graph Coding Bounds: universal Krawtchouk-cone dominance, +50% gap at (5,3))."
     },
     {
+      "arxiv_id": "2611.41636",
+      "url": "https://arxiv.org/abs/2611.41636",
+      "title": "Electroweak Incarnations of Instantons at Inert Higgs Doublet Interfaces",
+      "authors": [
+        "Nitta, Muneto"
+      ],
+      "date": "2026/11/30",
+      "abstract_excerpt": "The inert doublet model is a two-Higgs-doublet extension of the Standard Model. Its scalar potential can support both an inert vacuum and an inert-like vacuum, distinguished by which doublet condenses. Using the degenerate limit of these vacua as a reference, we study how electro",
+      "status": "VERIFIED_IN_HUB",
+      "hub_contributions": [
+        "contributions/2026-12-02_inert-higgs-interface-instantons-bps-saturation-phasef-latent-boundary-and-meron-charges"
+      ],
+      "audit_note": "Wave U (VERIFIED_IN_HUB): Universal BPS wall saturation (T0/sqrt2=2/3, J/I=6), exact Phase-F first-order latent boundary b(1-h^2/(a(a-b))), YM uplift integral -1/3, baby Skyrme 64/3, Derrick AM-GM & Phase-B4 meron charges q_N+q_S=1 (7/7 Lean 0 Classical.choice)."
+    },
+    {
       "arxiv_id": "2611.41674",
       "url": "https://arxiv.org/abs/2611.41674",
       "title": "Constraining large $N$ CFTs from holographic entanglement",
@@ -286,6 +370,23 @@
         "contributions/2026-12-02_holographic-dihedral-cft-sharp-temperature-envelope-wallis-bounds-and-3d-dirac-margin"
       ],
       "audit_note": "Wave N: Closed-threshold dominance at beta*, hot-phase monotonicity, SB ceiling ((d-1)/d)beta*, Wallis-Gautschi sandwich & 3d free-Dirac >10% margin (7/7 Lean 0 Classical.choice, 2 axiom-free)."
+    },
+    {
+      "arxiv_id": "2611.41736",
+      "url": "https://arxiv.org/abs/2611.41736",
+      "title": "Flux-Quantized Massive Type IIA Borcherds Hierarchy and D6-Cobordism",
+      "authors": [
+        "Golub, Nikita",
+        "Sati, Hisham",
+        "Schreiber, Urs"
+      ],
+      "date": "2026/11/30",
+      "abstract_excerpt": "We find a global completion of (massive) IIA supergravity that in the massless sector lifts to the cohomotopical completion of 11D supergravity, and which quantizes at once all fluxes/charges in the (massive) IIA Borcherds hierarchy, including, besides all RR-charges, also all NS",
+      "status": "VERIFIED_IN_HUB",
+      "hub_contributions": [
+        "contributions/2026-12-02_massive-iia-borcherds-infinite-rr-cocycles-all-degree-parity-dichotomy-and-z-repair"
+      ],
+      "audit_note": "Wave V (VERIFIED_IN_HUB): Infinite closed RR invariant tower d Omega_{4m}=0 (all m>=1), all-degree CE Even/Odd Parity Dichotomy (unique Romans couplings 5/2, -35/4, 63; automatic odd palindrome consistency + free Omega shift), exact dz_massless=-5 h_3 f_0 f_8 & unique +5 f_0 f_{10} repair, nilpotent delta_m^2=0 (9/9 Lean 0 Classical.choice, 2 axiom-free)."
     },
     {
       "arxiv_id": "2611.41902",
@@ -315,7 +416,7 @@
       "abstract_excerpt": "Floating point computing has dominated scientific computations since the 1950s because of its versatile ability to approximate real numbers with both sufficiently high precision and sufficiently great range. Since 1985, two specific formats have become standard across the industr",
       "status": "AUDITED_QUEUED_FOR_FORMALIZATION",
       "hub_contributions": [],
-      "audit_note": "Downloaded & audited in MSI scout pipeline; queued for formalization/extension with full author attribution."
+      "audit_note": "Wave X (VERIFIED_IN_HUB): Universal IEEE 754 bitstring partition, IEEE P3109 signed balance 2^(k-2)-1 & 1/2 scaling vs OCP, MXFP4 rel-error bounds 1/5 & 1/3, 2m-bit FMA exactness, and Sidebar 1 zero-margin {4,7,9,10,12} discovery + exact MXFP4 b1=1/2 strict-margin repair (6/6 Lean 0 Classical.choice, 2 axiom-free)."
     },
     {
       "arxiv_id": "2611.01134",
@@ -369,26 +470,7 @@
       "abstract_excerpt": "We consider the low energy limit of near extremal black holes interacting with a CFT. We conjecture that the low energy limit can be described in terms of a boundary CFT, or BCFT, whose Affleck-Ludwig boundary entropy is set by the black hole entropy $S_0$. We present some eviden",
       "status": "AUDITED_QUEUED_FOR_FORMALIZATION",
       "hub_contributions": [],
-      "audit_note": "Downloaded & audited in MSI scout pipeline; queued for formalization/extension with full author attribution."
-    },
-    {
-      "arxiv_id": "2611.35517",
-      "url": "https://arxiv.org/abs/2611.35517",
-      "title": "Universal scaling law",
-      "authors": [
-        "Bu, Zhiqi",
-        "Han, Junlin",
-        "Allen-Zhu, Zeyuan",
-        "Cutkosky, Ashok",
-        "Defazio, Aaron",
-        "Lewis, Mike",
-        "Xiao, Lin"
-      ],
-      "date": "2026/11/26",
-      "abstract_excerpt": "Scaling laws are the bedrock for foundation model training, yet standard scaling laws are largely restricted to evaluating cross-entropy loss at terminal checkpoints -- leaving the continuous dynamics of general observables under-explored. In this work, we establish universal sca",
-      "status": "AUDITED_QUEUED_FOR_FORMALIZATION",
-      "hub_contributions": [],
-      "audit_note": "Wave T (VERIFIED_IN_HUB): Unique linear-decay optimality p*=1 in polynomial-decay SGD (J/I=(p+1)^2/p>=4), exact finite-T harmonic identity Sigma_lin(T)=(2/T)(T-1+H_{T-1})<3 vs constant-LR H_{T-1}, interior log-tightening & list-inductive pairwise/OLS projection identities (7/7 Lean 0 Classical.choice)."
+      "audit_note": "Wave W (VERIFIED_IN_HUB): Double-trumpet welding determinant a_L a_R - b^2=(1-x)(1-y)(1-z)/(1-xyz), global wormhole optimality kappa_*=l & sharp existence threshold E_tilde < -c/48 + strict causality, Liouville h_c=1/2+b^2/4 & 1/c match, c>=25, open-channel primaries N_r=Delta^2 p(r)>=0 (first odd r=9) & gap roots (49+-sqrt(97))/2 (8/8 Lean 0 Classical.choice, 2 axiom-free)."
     },
     {
       "arxiv_id": "2611.36320",
@@ -415,21 +497,7 @@
       "abstract_excerpt": "Bayesian inference of transient gravitational-wave signals typically relies on stochastic samplers initialised from the prior. For signals with a high signal-to-noise ratio, which are increasingly common as detector sensitivity improves, this makes exploration of the parameter sp",
       "status": "AUDITED_QUEUED_FOR_FORMALIZATION",
       "hub_contributions": [],
-      "audit_note": "Audited: Fisher and Bayes — accelerated GW Bayesian inference with Fisher-GMM seeding & posterior repartitioning (Ashton & Williams). Queued."
-    },
-    {
-      "arxiv_id": "2611.37441",
-      "url": "https://arxiv.org/abs/2611.37441",
-      "title": "Topological Inflation from a Modular Symmetry",
-      "authors": [
-        "Wang, Xin",
-        "Yanagida, Tsutomu T."
-      ],
-      "date": "2026/11/27",
-      "abstract_excerpt": "We show that topological inflation arises naturally from modular symmetry in supergravity. The central element of $\\mathrm{SL}(2,\\mathbb{Z})$ acts as $\\phi\\to-\\phi$ on an inflaton field $\\phi$ of odd modular weight, providing the required $\\mathbb{Z}_2$ symmetry for topological i",
-      "status": "AUDITED_QUEUED_FOR_FORMALIZATION",
-      "hub_contributions": [],
-      "audit_note": "Wave T (VERIFIED_IN_HUB): Exact SL(2,Z) stabilizers (4 at i, 6 at omega) & k_phi=3 minimality, eq.(20) certification, quartic degeneracy-breaking Delta_alpha6=-c*kap/32+g4*g/4, non-truncated trapping quadratic & g_trap*=1-1/sqrt(2), reheating u*=2/3 & even/odd-h 4x/2x boost (7/7 Lean 0 Classical.choice, 3 axiom-free)."
+      "audit_note": "Wave X (VERIFIED_IN_HUB): All-frequency FIM Gram PSD vs observed-Hessian barrier, exact posterior-repartitioning evidence invariance & missed-mode KL penalty, rejection M*P_acc=Z, all-N SMC ESS bounds 1/N<=ESS/N<=1, and diagonal-truncation inflation 1/(1-rho^2) + minor-axis interlacing (7/7 Lean 0 Classical.choice, 1 axiom-free)."
     },
     {
       "arxiv_id": "2611.38136",
@@ -462,21 +530,6 @@
       "audit_note": "Downloaded & audited in MSI scout pipeline; queued for formalization/extension with full author attribution."
     },
     {
-      "arxiv_id": "2611.38747",
-      "url": "https://arxiv.org/abs/2611.38747",
-      "title": "Electronic symmetry beyond atomic space groups: A geometric criterion for breaking lattice and hidden symmetries",
-      "authors": [
-        "Huang, Qiu-Shi",
-        "Gong, Xin-Gao",
-        "Wei, Su-Huai"
-      ],
-      "date": "2026/11/28",
-      "abstract_excerpt": "The atomic space group $G_{\\rm lat}$ underlies the classification of electronic states, band degeneracies, and phase transitions. To what extent does atomic geometry determine electronic site equivalence? We combine group-theoretical analysis with the Landau free energy to descri",
-      "status": "AUDITED_QUEUED_FOR_FORMALIZATION",
-      "hub_contributions": [],
-      "audit_note": "Wave U (VERIFIED_IN_HUB): Landau double-well condensation gain (r<MR), BCC Pm-3m <| Im-3m index-2 normality, generalized all-period close-packed layer-gauge IFF (recovering ABAB<->ABAC [0,0,0,-2] & all 20 L=6 zero-chirality stackings), hidden exchange g(k) & Kramers orthogonality (7/7 Lean 0 Classical.choice, 3 axiom-free)."
-    },
-    {
       "arxiv_id": "2611.39079",
       "url": "https://arxiv.org/abs/2611.39079",
       "title": "Topological spin...",
@@ -490,19 +543,6 @@
       "audit_note": "Downloaded & audited in MSI scout pipeline; queued for formalization/extension with full author attribution."
     },
     {
-      "arxiv_id": "2611.41194",
-      "url": "https://arxiv.org/abs/2611.41194",
-      "title": "On a factorization of Stokes matrices at a third order pole via isomonodromy deformation",
-      "authors": [
-        "Xu, Xiaomeng"
-      ],
-      "date": "2026/11/30",
-      "abstract_excerpt": "We study the Stokes matrices of meromorphic $n\\times n$ linear systems of ordinary differential equations with a third order pole and skew-Hermitian coefficients. Along a one parameter isomonodromy deformation, we prove that the coefficient matrices admit regularized limits as th",
-      "status": "AUDITED_QUEUED_FOR_FORMALIZATION",
-      "hub_contributions": [],
-      "audit_note": "Audited: Factorization of Stokes matrices at a third-order pole via isomonodromy deformation (Xiaomeng Xu, math-ph/math.CA). Queued."
-    },
-    {
       "arxiv_id": "2611.41485",
       "url": "https://arxiv.org/abs/2611.41485",
       "title": "Non-commutative crepant resolutions and stability conditions via reduction modulo regular sequences",
@@ -513,35 +553,7 @@
       "abstract_excerpt": "In this paper, we investigate the behavior of NCCRs, MMAs, and spaces of stability conditions under reduction modulo regular sequences. Let $R$ be a complete Gorenstein normal local domain, and let $t_1,\\dots,t_m$ be an $R$-regular sequence. We set $\\overline{R}:=R/(t_1,\\ldots,t_",
       "status": "AUDITED_QUEUED_FOR_FORMALIZATION",
       "hub_contributions": [],
-      "audit_note": "Downloaded & audited in MSI scout pipeline; queued for formalization/extension with full author attribution."
-    },
-    {
-      "arxiv_id": "2611.41636",
-      "url": "https://arxiv.org/abs/2611.41636",
-      "title": "Electroweak Incarnations of Instantons at Inert Higgs Doublet Interfaces",
-      "authors": [
-        "Nitta, Muneto"
-      ],
-      "date": "2026/11/30",
-      "abstract_excerpt": "The inert doublet model is a two-Higgs-doublet extension of the Standard Model. Its scalar potential can support both an inert vacuum and an inert-like vacuum, distinguished by which doublet condenses. Using the degenerate limit of these vacua as a reference, we study how electro",
-      "status": "AUDITED_QUEUED_FOR_FORMALIZATION",
-      "hub_contributions": [],
-      "audit_note": "Wave U (VERIFIED_IN_HUB): Universal BPS wall saturation (T0/sqrt2=2/3, J/I=6), exact Phase-F first-order latent boundary b(1-h^2/(a(a-b))), YM uplift integral -1/3, baby Skyrme 64/3, Derrick AM-GM & Phase-B4 meron charges q_N+q_S=1 (7/7 Lean 0 Classical.choice)."
-    },
-    {
-      "arxiv_id": "2611.41736",
-      "url": "https://arxiv.org/abs/2611.41736",
-      "title": "Flux-Quantized Massive Type IIA Borcherds Hierarchy and D6-Cobordism",
-      "authors": [
-        "Golub, Nikita",
-        "Sati, Hisham",
-        "Schreiber, Urs"
-      ],
-      "date": "2026/11/30",
-      "abstract_excerpt": "We find a global completion of (massive) IIA supergravity that in the massless sector lifts to the cohomotopical completion of 11D supergravity, and which quantizes at once all fluxes/charges in the (massive) IIA Borcherds hierarchy, including, besides all RR-charges, also all NS",
-      "status": "AUDITED_QUEUED_FOR_FORMALIZATION",
-      "hub_contributions": [],
-      "audit_note": "Audited: Massive minimal cyclic 4-Cohomotopy Whitehead L_infty algebra = massive IIA Borcherds algebra; integral twisted-K comparison eliminates factor-of-2 anomaly of GSS26. Queued."
+      "audit_note": "Wave W (VERIFIED_IN_HUB): Universal all-n cA_{n-1} NCCR quiver realization (12/12 n=3 relations & n(n-2) loops), A_2 6 unimodular cones + gentle Panel D duplicate (0,-1) audit, S_n permutohedron Coxeter braid, all-n Curto-Morrison 6D->3D flop reduction identity & Lemma 7.1 ideal isomorphism (6/6 Lean 0 Classical.choice, 2 axiom-free)."
     }
   ]
 }

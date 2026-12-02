@@ -1,0 +1,15 @@
+# Electroweak Incarnations of Instantons at Inert Higgs Doublet Interfaces — Exact BPS Wall Saturation, Phase-F Latent Boundary, YM Uplift & Phase-B4 Meron Charge Law
+
+- **Source paper:** Muneto Nitta, *"Electroweak Incarnations of Instantons at Inert Higgs Doublet Interfaces"*, [arXiv:2611.41636](https://arxiv.org/abs/2611.41636) (2026).
+- **Author attribution vs. our verified exact algebraic proofs:**
+  - **Original author (Muneto Nitta):** Analytic reference domain wall eqs. (2.4)–(2.5), overlap integrals $I = \sqrt{2}/12$ and $J = 1/\sqrt{2}$, $S^3$ interface orientation potential $V_w = I(a u_0^2 + b u_3^2 - 2 h u_0)$ and 8-phase vacuum classification (Table 1), bulk Yang–Mills instanton uplift $Q_{\mathrm{YM}} = -k_w$, Derrick scaling eqs. (2.23)/(3.11), and Phase-B string orientation subphases B1–B6 eq. (3.9).
+  - **Our formally verified exact theorems (pure-$\mathbb{Q}$ Python + zero-dependency Lean 4.36.0 with `0 Classical.choice`):**
+    1. **Universal BPS Wall Saturation & Overlap Ratio $J/I = 6$:** Exact polynomial proof over $\mathbb{Z}$ that $V_0\bigl(\frac{(1-u)^2}{4}, \frac{(1+u)^2}{4}\bigr) + \frac{1}{2} = \frac{(1-u^2)^2}{4} = (f_-')^2 + (f_+')^2$ identically for all $u = \tanh(z/\sqrt{2}) \in [-1,1]$, certifying $T_0/\sqrt{2} = 2/3$, $I/\sqrt{2} = 1/12$, $J/\sqrt{2} = 1/2$, and $J/I = 6$.
+    2. **Exact Phase-Transition Energy Gaps & Phase-F First-Order Latent Boundary:** Universal identities $V_B - V_A = -\frac{(a-b-h)^2}{a-b} < 0$, $V_C - V_A = -\frac{(a-h)^2}{a} < 0$, and $V_B - V_C = b\left(1 - \frac{h^2}{a(a-b)}\right)$, proving that Phase F ($b=0, a>h$, $S^2$ vacuum manifold) is an exact first-order phase boundary with strictly positive latent slope $1 - h^2/a^2 > 0$.
+    3. **Exact Topological Uplift Integral & World-Sheet Baby Skyrme Constants:** Exact verification $2\int_0^1 q(q-1)\,dq = -\frac{1}{3}$ (yielding $-\frac{1}{8\pi^2}(-\frac{1}{3}) = +\frac{1}{24\pi^2}$, hence $Q_{\mathrm{YM}} = -k_w$ independently of the profile $q_g(z)$), exact AM–GM Derrick minima in Phases H and B2/B3, and exact world-sheet integrals $m_B\int\sin^2\theta\,dx = 2$, $m_B\int\sin^4\theta\,dx = 4/3$ ($\Rightarrow \lambda_B = \frac{64\kappa_{\mathrm{YM}}}{3m_B}$).
+    4. **Universal Phase-B4 Meron Charge Law & Global Minimality:** Exact completion of the square $(-4D)(-Dn^2 - Hn) + H^2 = (2Dn + H)^2 \ge 0$ proving global minimality at latitude $n_3^* = -\frac{H}{2D} \in [0,1)$ for $D < -H/2$, with complementary meron geometric charges $q_N = \frac{1}{2} + \frac{H}{4D}$ and $q_S = \frac{1}{2} - \frac{H}{4D}$ summing identically to `1`.
+
+## Verification Certificates
+- **Python verifier:** `src/verify_inert_higgs_instantons_sharp.py` (`python -W error`, AST audit `0/0/0`, runtime `0.18s`, `SHA256-16: 36d48166143c0c98`, `OVERALL: ALL PASS`).
+- **Lean 4.36.0 proof:** `lean/InertHiggsInstantonsSharp.lean` (`lean -DwarningAsError=true`, `0 sorry`, `0 warnings`, **`0 Classical.choice`**, `7/7` headline theorems, compile `< 2s`).
+- **License:** MIT (code/Lean/data), CC-BY-4.0 (notes). Author: Lluis Eriksson (`editor@airr.science`).
