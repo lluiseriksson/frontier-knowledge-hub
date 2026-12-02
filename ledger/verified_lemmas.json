@@ -10602,6 +10602,66 @@
       },
       "status": "verified",
       "verified_utc": "2026-12-02T06:28:09Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S246-01",
+      "title": "Exact 1-Line Linear Rearrangement, AM-GM Single-Agent Recovery (3/35 > 1/12) & Cauchy-Schwarz High-Share Factor-of-5 Elimination",
+      "source_arxiv": "2611.41397",
+      "source_authors": [
+        "Tomer Ezra",
+        "Michal Feldman",
+        "Mathieu Molina",
+        "Maya Schlesinger"
+      ],
+      "contribution": "contributions/2026-12-02_subadditive_contracts_sharp",
+      "verification": {
+        "python": "contributions/2026-12-02_subadditive_contracts_sharp/src/verify_subadditive_contracts_sharp.py",
+        "python_sha16": "133320d28f143fbc",
+        "lean": "contributions/2026-12-02_subadditive_contracts_sharp/lean/SubadditiveContractsSharp.lean",
+        "lean_theorems": [
+          "SubadditiveContractsSharp.cce_subadditive_cost_certificate",
+          "SubadditiveContractsSharp.single_agent_recovery_general",
+          "SubadditiveContractsSharp.single_agent_gamma_7_10_beats_1_12",
+          "SubadditiveContractsSharp.single_agent_amgm_optimality",
+          "SubadditiveContractsSharp.low_share_one_line_rearrangement",
+          "SubadditiveContractsSharp.cauchy_schwarz_beta_optimality",
+          "SubadditiveContractsSharp.high_share_cce_linear_tradeoff",
+          "SubadditiveContractsSharp.high_share_eliminates_factor_5"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T06:38:14Z"
+    },
+    {
+      "id": "LEMMA-2026-12-02-S246-02",
+      "title": "All-n Universal Subadditive Contract Bounds: 17*sqrt(n) Price of Equality & CCE-to-PNE (585x asymp), 33*sqrt(n) Tuned 2-Approx (414x asymp) & 112*sqrt(n) Alg 1 Verbatim (84x asymp)",
+      "source_arxiv": "2611.41397",
+      "source_authors": [
+        "Tomer Ezra",
+        "Michal Feldman",
+        "Mathieu Molina",
+        "Maya Schlesinger"
+      ],
+      "contribution": "contributions/2026-12-02_subadditive_contracts_sharp",
+      "verification": {
+        "python": "contributions/2026-12-02_subadditive_contracts_sharp/src/verify_subadditive_contracts_sharp.py",
+        "python_sha16": "133320d28f143fbc",
+        "lean": "contributions/2026-12-02_subadditive_contracts_sharp/lean/SubadditiveContractsSharp.lean",
+        "lean_theorems": [
+          "SubadditiveContractsSharp.block_ceiling_rounding_bounds",
+          "SubadditiveContractsSharp.universal_17_sqrt_n_finite_base",
+          "SubadditiveContractsSharp.universal_17_sqrt_n_asymptotic_ge_64",
+          "SubadditiveContractsSharp.universal_33_sqrt_n_finite_base",
+          "SubadditiveContractsSharp.universal_26_sqrt_n_asymptotic_ge_64",
+          "SubadditiveContractsSharp.verbatim_alg1_112_sqrt_n_finite_base",
+          "SubadditiveContractsSharp.verbatim_alg1_112_sqrt_n_asymptotic_ge_100",
+          "SubadditiveContractsSharp.asymptotic_improvement_factors_certified"
+        ],
+        "classical_choice_free": true
+      },
+      "status": "verified",
+      "verified_utc": "2026-12-02T06:38:14Z"
     }
   ],
   "updated_at": "2026-12-02T06:18:50Z",
