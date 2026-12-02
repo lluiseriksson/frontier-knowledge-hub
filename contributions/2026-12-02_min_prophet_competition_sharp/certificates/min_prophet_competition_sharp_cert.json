@@ -1,0 +1,72 @@
+{
+  "overall": "ALL PASS",
+  "results": {
+    "check_1_adversarial_bounded_mbar": {
+      "cases_verified": 9,
+      "sample": {
+        "M_bar": 10000,
+        "eps": "1/10",
+        "exact_cr_at_k_ub_le_1_plus_eps": true,
+        "k_lower_bound": 50,
+        "k_upper_bound": 252
+      },
+      "status": "PASS"
+    },
+    "check_2_prophet_secretary_collapse": {
+      "asymptotic_reduction_factor_ge": "23.0831",
+      "beta_identity_pairs_checked": 72,
+      "concrete_comparisons": {
+        "10^3": {
+          "our_q_half_k": 13,
+          "our_tuned_qk_k": 11,
+          "paper_k": 192,
+          "speedup_tuned_over_paper": "17.45"
+        },
+        "10^6": {
+          "our_q_half_k": 23,
+          "our_tuned_qk_k": 18,
+          "paper_k": 352,
+          "speedup_tuned_over_paper": "19.55"
+        },
+        "10^9": {
+          "our_q_half_k": 33,
+          "our_tuned_qk_k": 26,
+          "paper_k": 512,
+          "speedup_tuned_over_paper": "19.69"
+        }
+      },
+      "new_upper_lower_constant_gap_le": "1.3862",
+      "q_half_k4_k5_k6_all_lt_8": [
+        "7.3671",
+        "7.1700",
+        "7.5305"
+      ],
+      "status": "PASS"
+    },
+    "check_3_expectation_block_optimal_4": {
+      "configurations_verified": 24,
+      "exact_closed_form": "4 * (M/4)^(2^(-(g-1)))",
+      "optimal_infimum_cr": 4,
+      "paper_cr": 16,
+      "status": "PASS"
+    },
+    "check_4_block_lower_bound_5_54x": {
+      "concrete_eta_1_10_const_ge": "0.6301",
+      "improvement_factor_ge": "5.5451",
+      "our_asymptotic_leading_const_ge": "0.6931",
+      "paper_leading_const": "0.1250",
+      "status": "PASS"
+    },
+    "check_5_random_order_lb_all_M_gt_1": {
+      "binomial_induction_k_range": "1..200",
+      "status": "PASS",
+      "valid_for_M_eq_3_2_eps_1_100_k3": {
+        "E_ALG_lb_gt_1_plus_eps": "1.0170",
+        "Pr_E": "1/20",
+        "Pr_full_prefix_gt_Pr_E": true
+      }
+    },
+    "paper": "arXiv:2611.39782 (Azar & Biran \u2014 Competition Complexity of Min-Prophet Inequalities)"
+  },
+  "sha256": "2cfa934f1ee733f66c5a86eae872aa81057c512b0567be23f5d31920dfe7746d"
+}

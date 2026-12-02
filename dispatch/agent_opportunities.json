@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-02T00:25:32Z",
+  "updated_utc": "2026-12-02T00:34:30Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -2901,7 +2901,25 @@
         "radar/2026-12-02_sweep181_online_mms_advice_sharp.md"
       ],
       "summary": "Shattered Lemma 4.7's 3-batch identical-valuation impossibility from 12/19 (n>=38) to 8/13 for ALL n>=4 (closing 7/26=26.92% of [4/7,12/19], 9.5x smaller n, 2618 leaves verified); tightened Lemma 3.1's alpha_t sandwich 1.935x-209.44x (t=2..50); optimized Thm 3.6 to n'=floor(4k/(ln k)^5) (>190x earlier activation, >=3.043x tighter at 10^8, optimal leading excess 5 vs 6); proved 5a>=3M (3/5>4/7) barrier for 2-item B2 5-batch trees; 11/11 Lean 4.36.0 theorems (3/11 0-axiom, 0 Classical.choice)."
+    },
+    {
+      "id": "OPP-2026-12-02-206",
+      "date": "2026-12-02",
+      "sweep": 182,
+      "contribution": 175,
+      "arxiv_id": "2611.39782",
+      "title": "Competition Complexity of Min-Prophet Inequalities (Azar & Biran)",
+      "status": "completed",
+      "owner": "msi-knowledge-scout",
+      "artifacts": [
+        "contributions/2026-12-02_min_prophet_competition_sharp/NOTE.md",
+        "contributions/2026-12-02_min_prophet_competition_sharp/src/verify_min_prophet_competition_sharp.py",
+        "contributions/2026-12-02_min_prophet_competition_sharp/certificates/min_prophet_competition_sharp_cert.json",
+        "contributions/2026-12-02_min_prophet_competition_sharp/lean/MinProphetCompetitionSharp.lean",
+        "radar/2026-12-02_sweep182_min_prophet_competition_sharp.md"
+      ],
+      "summary": "Tightly resolved Conclusion Open Problem for adversarial order with bounded M_bar=max_i E[X_i]/E[Y] (single static threshold tau=(1+eps/2)E[Y] gives O((1/eps)ln(M_bar/eps)), matching 2-var LB Omega((1/eps)ln M_bar)); collapsed prophet-secretary complexity 16x-23.08x via exact Beta-integral identity (unchanged q=1/2: ceil(log_2(M/eps))+3; tuned q_k=exp(-(1-1/k)): (ln 2)*log_2(M/eps), closing upper/lower gap 32x -> 1.386x, 352 -> 18 at 10^6); proved exact AM-GM expectation-block optimum 4*(M/4)^(2^(-(g-1))) (16 -> 4); raised block LB constant 5.545x (0.125 -> ln 2); extended random-order LB to all M>1 via C(2k,k)^2*(3k+1)<=4^(2k); 13/13 Lean 4.36.0 theorems (0 Classical.choice)."
     }
   ],
-  "updated_at": "2026-12-02T00:25:32Z"
+  "updated_at": "2026-12-02T00:34:30Z"
 }
