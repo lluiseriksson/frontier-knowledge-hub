@@ -1,0 +1,83 @@
+{
+  "algebraic_identities": {
+    "a_alpha_in_Q_alpha": [
+      "7/23",
+      "10/23",
+      "1/23"
+    ],
+    "a_in_Q_alpha": [
+      "3/23",
+      "1/23",
+      "7/23"
+    ],
+    "inv_3a2_m1": [
+      "4/23",
+      "9/23",
+      "-6/23"
+    ],
+    "minpoly_23a3_m23a2_p6a_m1_zero": true,
+    "trace_binet_verified_upto_l": 25
+  },
+  "cf_and_convergents": {
+    "b_max_0_to_64": 64,
+    "b_max_0_to_8": 6,
+    "certified_cf_len": 97,
+    "paper_cf_0_to_65_exact_match": true,
+    "q_54": "110095375909261353788564955367",
+    "q_55": "566615323555273215179450750199",
+    "q_60": "722546402692124058304485813141551",
+    "q_64": "60443537419079188472468542019027327",
+    "q_67": "7529594696224261050460438410815090837",
+    "q_74": "525546733900304644780734633946996307307",
+    "q_75": "2295398584680845270288319838838122956215"
+  },
+  "dp_and_legendre_audit_and_two_pass": {
+    "paper_pad_L43_r_minus_s_max": 197,
+    "paper_pad_L44_exceptions": [
+      6,
+      18,
+      36,
+      70,
+      82,
+      97,
+      114,
+      162
+    ],
+    "paper_pad_L44_max_k": 76,
+    "paper_pad_L44_max_r": 205,
+    "paper_per_L55_max_r": 193,
+    "paper_per_L55_min_eps_w": 56,
+    "sharp_pad_pass1_max_r": 178,
+    "sharp_pad_pass1_r_minus_s_max": 165,
+    "sharp_pad_pass2_final_r_max": 28,
+    "sharp_pad_pass2_r_minus_s_max": 28,
+    "sharp_per_pass1_max_r": 164,
+    "sharp_per_pass1_r_minus_s_max": 152,
+    "sharp_per_pass2_final_r_max": 29,
+    "sharp_per_pass2_r1_max": 20,
+    "sharp_per_pass2_r_minus_s_max": 22
+  },
+  "exhaustive_search": {
+    "extra_solutions_found": 0,
+    "padovan_max_r": 12,
+    "padovan_solution_count": 15,
+    "perrin_max_r": 13,
+    "perrin_solution_count": 17,
+    "search_range": "0 <= s <= r <= 400, 0 <= l <= 1200"
+  },
+  "matveev_sharpening": {
+    "M_pad_star": "9e31 (paper: 6e37, 666666x smaller)",
+    "M_per_star": "6e28 (paper: 4.78e34, 796666x smaller)",
+    "pad_L1_upper": "8.6e13 * log(2r) (paper: 4e16, >465x tighter)",
+    "pad_L2_coeff_upper": "3.6e27 * (log 2r)^2 (paper: 1.5e33, >416666x tighter)",
+    "pad_r_upper": "4.5e31 (paper: 3e37)",
+    "per_L3_upper": "7.4e10 * log(2r) (paper: 5e13, >675x tighter)",
+    "per_L4_coeff_upper": "3.1e24 * (log 2r)^2 (paper: 1.8e30, >580645x tighter)",
+    "per_r_upper": "3e28 (paper: 2.39e34)"
+  },
+  "overall_status": "ALL PASS",
+  "paper": "arXiv:2611.39389",
+  "sha256": "fb91ea8eea28ba1d6f6346f2c393845ec3feb73c6dd82aead150015257f731f7",
+  "title": "Padovan and Perrin Numbers as Sums of Two Lucas Numbers",
+  "zero_float_arithmetic": true
+}
