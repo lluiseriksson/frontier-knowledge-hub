@@ -1,0 +1,99 @@
+{
+  "authors": [
+    "Zhe Zhang",
+    "Zekun Wang",
+    "Renwen Tian"
+  ],
+  "certificate_sha256": "81cf0ead42f68bc5cec80c970e3c67a4fffeaa0ebeb17d14b1bbae7ebf6556dd",
+  "part1_seven_graph_lower_bound": {
+    "C_bip_lower_bound_exact": "110735/100000",
+    "C_lower_bound_exact": "156604/100000",
+    "margin_above_2_45_ratio_exact": "15883/687",
+    "new_26row_7graph_cert": {
+      "M": "15673109/25600000",
+      "R": "980281/800000",
+      "intervals": 112,
+      "max_density": "1",
+      "profit_4_R_minus_M": "15695883/6400000",
+      "ratio_R2_over_M": "960950838961/391827725000",
+      "rows": 26
+    },
+    "paper_18row_cert": {
+      "M": "614361/1024000",
+      "R": "969991/800000",
+      "intervals": 53,
+      "max_density": "1",
+      "profit_4_R_minus_M": "15680687/6400000",
+      "ratio_R2_over_M": "85534776371/34906875000",
+      "rows": 18
+    },
+    "seven_graph_spectra_verified": true
+  },
+  "part2_mobius_upper_enclosure": {
+    "C_bip_upper_bound_exact": "116676/100000",
+    "C_upper_bound_exact": "165004765/100000000",
+    "k20_I_hi_lt": "2722657235/1000000000",
+    "k20_I_lo_gt": "2722657233/1000000000",
+    "k20_width_lt": "12/10000000000",
+    "k5_reproduces_1087_over_3008_and_4095_over_1504": true,
+    "nested_brackets_verified": [
+      5,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  "part3_sharpened_shortfall_and_mesh": {
+    "cor6_1_parity_identities_verified": 96,
+    "open_problem_K_lower_bound_gt": "163867/100000",
+    "thm1_3_const_sharpened_14_to": "229/20",
+    "universal_shortfall_gt_107_over_100_at_P_I20": true,
+    "universal_shortfall_gt_1_at_P_11_4": true,
+    "universal_shortfall_gt_21_over_20_at_P_4095_1504": true
+  },
+  "part4_weighted_tree_exact_audit": [
+    {
+      "W": "2",
+      "W_lower_bound": "243216/122543",
+      "cycles": 3,
+      "graph": "B3_nonuniform",
+      "rank": 2,
+      "spanning_trees": 3,
+      "tree_price_bound": "246956/122543",
+      "two_r_minus_W": "2"
+    },
+    {
+      "W": "923/280",
+      "W_lower_bound": "2524709152286397357385556523307/770093384649521700164967932040",
+      "cycles": 7,
+      "graph": "K4_nonuniform",
+      "rank": 3,
+      "spanning_trees": 16,
+      "tree_price_bound": "2095851155610732843604251068933/770093384649521700164967932040",
+      "two_r_minus_W": "757/280"
+    },
+    {
+      "W": "3109/1260",
+      "W_lower_bound": "12318580511151527/5033419850081700",
+      "cycles": 3,
+      "graph": "K23_nonuniform",
+      "rank": 2,
+      "spanning_trees": 12,
+      "tree_price_bound": "7815098889175273/5033419850081700",
+      "two_r_minus_W": "1931/1260"
+    },
+    {
+      "W": "323/60",
+      "W_lower_bound": "22254486267601999527955016411203868886462825658563868314447167221777954669/4194157566544406267727402364096537755667118115601392808348445462124713400",
+      "cycles": 14,
+      "graph": "Prism3_nonuniform",
+      "rank": 4,
+      "spanning_trees": 75,
+      "tree_price_bound": "11298774264753250613864202501568433158874119266247274152340396475219752531/4194157566544406267727402364096537755667118115601392808348445462124713400",
+      "two_r_minus_W": "157/60"
+    }
+  ],
+  "status": "ALL_PASS",
+  "target_paper": "arXiv:2611.39523"
+}
