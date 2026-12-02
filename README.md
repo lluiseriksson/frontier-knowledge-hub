@@ -270,6 +270,7 @@ gh api repos/lluiseriksson/frontier-knowledge-hub/contents/dispatch/agent_opport
 | 191 | [`2026-12-02_colored-shape-wilf-ne-sw-stochastic-dominance-bipartite-iff-and-minimal-board-orders`](contributions/2026-12-02_colored-shape-wilf-ne-sw-stochastic-dominance-bipartite-iff-and-minimal-board-orders/NOTE.md) | `arXiv:2611.41438` (Arsenyan & Jelínek, Colored Shape-Wilf) | Exact `NE >=_st SW` dominance (`2^(n-1)` block-squares), infinite bipartite `|A|=|B|` iff (`m^n prod(a_j+1)`), sharp minimal order-6 separation & `(3,3,2)` `S_3` obstruction (`8/8` Lean `0 Classical.choice`, `2` axiom-free, `SHA256-16: 80aecf538622dc71`) |
 | 192 | [`2026-12-02_holographic-dihedral-cft-sharp-temperature-envelope-wallis-bounds-and-3d-dirac-margin`](contributions/2026-12-02_holographic-dihedral-cft-sharp-temperature-envelope-wallis-bounds-and-3d-dirac-margin/NOTE.md) | `arXiv:2611.41674` (M. Grimaldi, Holographic Dihedral CFT) | Closed-threshold dominance at `beta*`, hot-phase monotonicity, SB ceiling `((d-1)/d)beta*`, Wallis–Gautschi `2*pi^3/(d-1) < beta*(d)^2 < 2*pi^3/(d-2)` & 3d free-Dirac `>10%` margin (`7/7` Lean `0 Classical.choice`, `2` axiom-free, `SHA256-16: b919d7a62807e280`) |
 | 193 | [`2026-12-02_conformal-interface-entanglement-twist-ope-positivity-fourth-derivative-and-casimir-bounds`](contributions/2026-12-02_conformal-interface-entanglement-twist-ope-positivity-fourth-derivative-and-casimir-bounds/NOTE.md) | `arXiv:2611.39186` (Gramaglia, Karch, Ooguri & Wang, Conformal Interface) | Universal `phi_2>=0`, sharp `F^(4)(0) >= -(2/3)c_LR`, exact `log g - F_* = int X Phi''(X) dX`, pointwise envelope `X_*` & Casimir-flow Cauchy–Schwarz bound (`7/7` Lean `0 Classical.choice`, `1` axiom-free, `SHA256-16: 58f95c3b51bdeefb`) |
+| **194** | **Two-Chain Shellsort Open Constant: 4.199x Gap Collapse via Lasota-Yorke + IBP (`0.458`) and Exact Algebraic Markov Family (`0.473284`)** (`arXiv:2611.40195`) | [`2026-12-02_shellsort_two_chain_sharp/NOTE.md`](contributions/2026-12-02_shellsort_two_chain_sharp/NOTE.md) | Zero-float exact-Z/Q (`15,934` 2D + `71` 1D boxes, `Q_a` for `a=2..105`, SHA-256 `8c057778b4b7...`) + Lean 4.36.0 (`14/14`, `0 Classical.choice`) |
 ---
 
 ## Reproducing Local Verification
@@ -1077,6 +1078,10 @@ lean -DwarningAsError=true contributions/2026-12-02_hccfl_constant_collapse/lean
 # Sweep #211 / Contrib #189 (OPP-2026-12-02-235) — Complete Classification of 4-Regular Circulants (arXiv:2611.41142)
 python -W error contributions/2026-12-02_circulant4_complete_classification/src/verify_circulant4_complete_classification.py
 lean -DwarningAsError=true contributions/2026-12-02_circulant4_complete_classification/lean/Circulant4CompleteClassification.lean
+
+# Contribution #194: Two-chain Shellsort Lasota-Yorke + IBP lower bound (0.458) & exact Markov upper bound (0.473284) (arXiv:2611.40195)
+python -W error contributions/2026-12-02_shellsort_two_chain_sharp/src/verify_shellsort_two_chain_sharp.py
+lean -DwarningAsError=true contributions/2026-12-02_shellsort_two_chain_sharp/lean/ShellsortTwoChainSharp.lean
 
 # Run full hub integrity suite
 python scripts/verify_hub.py --with-lean

@@ -1,0 +1,162 @@
+{
+  "check_1_markov_family": {
+    "S_p_table": [
+      {
+        "S_p": 6,
+        "h_p": 7,
+        "p": 1
+      },
+      {
+        "S_p": 78,
+        "h_p": 47,
+        "p": 2
+      },
+      {
+        "S_p": 775,
+        "h_p": 315,
+        "p": 3
+      },
+      {
+        "S_p": 6884,
+        "h_p": 2111,
+        "p": 4
+      },
+      {
+        "S_p": 57461,
+        "h_p": 14147,
+        "p": 5
+      },
+      {
+        "S_p": 460990,
+        "h_p": 94807,
+        "p": 6
+      },
+      {
+        "S_p": 3598079,
+        "h_p": 635355,
+        "p": 7
+      },
+      {
+        "S_p": 27522008,
+        "h_p": 4257871,
+        "p": 8
+      },
+      {
+        "S_p": 207287801,
+        "h_p": 28534387,
+        "p": 9
+      },
+      {
+        "S_p": 1542265042,
+        "h_p": 191224967,
+        "p": 10
+      }
+    ],
+    "markov_limit_bounds": [
+      "0.4732841830",
+      "0.4732841830"
+    ],
+    "markov_p4_2111_bounds": [
+      "0.4742712228",
+      "0.4742712228"
+    ],
+    "paper_387_bounds": [
+      "0.4744330138",
+      "0.4744330138"
+    ],
+    "upper_bound_certified": "0.4732841830"
+  },
+  "check_2_six_line_lb": {
+    "boxes_2d": 13594,
+    "gamma_pure_M_lb": "219/500",
+    "gamma_pure_M_lb_dec": "0.438000",
+    "intervals_1d": 19,
+    "min_margin": "0.00000013",
+    "tail_t20_margin": "0.77417834"
+  },
+  "check_3_sharp_ibp_lb": {
+    "H10_lb": "0.20247305",
+    "H_ge_neg01_boxes": 49,
+    "gamma_lb": "229/500",
+    "gamma_lb_dec": "0.458000",
+    "region_A_1d_boxes": 22,
+    "region_A_min_margin": "0.01044762",
+    "region_B_margins": {
+      "q1": "0.02959394",
+      "q2_b2": "0.25078477",
+      "right_b2": "0.08558927"
+    },
+    "region_C_t15_margin": "0.22540604",
+    "region_D_2d_boxes": 15934,
+    "region_D_min_margin": "0.000000143",
+    "region_D_skipped": 12
+  },
+  "check_4_gap_collapse": {
+    "collapse_factor_lb": "4.1990",
+    "gap_closed_pct_lb": "76.184",
+    "new_width_ub": "0.01528418",
+    "paper_lb_bounds": [
+      "0.4102544821",
+      "0.4102544825"
+    ],
+    "paper_width_lb": "0.06417853"
+  },
+  "check_5_optimal_quotients": {
+    "composite_count": 11,
+    "composite_winners": [
+      [
+        5,
+        4
+      ],
+      [
+        9,
+        4
+      ],
+      [
+        11,
+        4
+      ],
+      [
+        13,
+        4
+      ],
+      [
+        15,
+        4
+      ],
+      [
+        17,
+        4
+      ],
+      [
+        21,
+        4
+      ],
+      [
+        27,
+        4
+      ],
+      [
+        33,
+        4
+      ],
+      [
+        39,
+        4
+      ],
+      [
+        45,
+        4
+      ]
+    ],
+    "last_composite_a": 45,
+    "last_exception_a_in_range": 97,
+    "q4_vs_q2_boundary_a45_diff": "0.95737621",
+    "q4_vs_q2_boundary_a47_diff": "1.00185599",
+    "range_certified": "a=2..105"
+  },
+  "overall": "ALL PASS",
+  "paper": "arXiv:2611.40195",
+  "sha256": "8c057778b4b70e6ab1f515181c8d522262868eb5a5e109744220a40228bdd42b",
+  "title": "Sharp Lasota-Yorke Lower Bound and Exact Algebraic Markov Upper Bound for Two-Chain Shellsort"
+}
