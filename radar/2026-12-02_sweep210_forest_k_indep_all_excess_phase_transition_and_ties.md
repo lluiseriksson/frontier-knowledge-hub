@@ -1,0 +1,7 @@
+# Radar Sweep #210: Complete Fixed-$(n, \alpha_k)$ Solution for Generalized $k$-Independent Sets in Forests Across All Excesses, Star-Absorption Phase Transition & Infinite Quadratic Coexistence Ties (`arXiv:2611.41090`)
+
+- **Date:** 2026-12-02 (MSI `knowledge-scout`, Wave L)
+- **Target:** Xinyi Zhang & Kexiang Xu, `arXiv:2611.41090v1`
+- **Contribution:** `contributions/2026-12-02_forest-k-indep-complete-all-excess-phase-transition-quadratic-ties-and-crossover/`
+- **Highlights:** Completes the exact maximum `Phi_k(F)` over all `n`-vertex forests with `alpha_k(F) = n - m` and minimum component order `>= k` for ALL `k >= 2`, `1 <= m <= floor(n/k)`, and ALL excesses `s = n - m*k >= 0` (simultaneously generalizing Sun–Li 2023 from `k = 3` and Zhang–Xu `Theorem 2` from `s < k` to all `k >= 2, s >= 0`): proves sharp star-absorption phase transition `(m-1)P_k U K_{1,k+s-1}` attaining `k^{m-1}`, exact overflow forcing `|N_F| >= 1` for `s > m(k-2)`, infinite quadratic bimodal coexistence tie family `(k, m, s) = (t^2, 2, 2t(t-1))` for every `t >= 2`, sporadic ties `(6, 2, 7)` & `(6, 3, 8)`, exact large-`m` crossover `s_inf*(k) = max{s : (k-1)^s >= k^{s-1}} ~ k ln k` (`[2, 4, 7, 9, 12, 15, 18, 21]` for `k = 3..10`), and first-principles brute-force kernel verification on the 12-vertex tie `2 P_6` vs `P_4 U K_{1,7}`.
+- **Verification:** Pure-Q Python (`0.25s`, `AST 0/0/0`, `SHA256-16: 6d5acbdcd5d936c4`) + 7/7 Lean 4.36.0 (`0 Classical.choice`, `2` axiom-free).

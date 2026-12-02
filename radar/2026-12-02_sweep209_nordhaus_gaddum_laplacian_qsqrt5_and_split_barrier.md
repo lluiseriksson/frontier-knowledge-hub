@@ -1,0 +1,7 @@
+# Radar Sweep #209: Exact $\mathbb{Q}(\sqrt{5})$ Nordhaus–Gaddum Laplacian Certificate, Product Envelope, Tree Diameter Threshold & Universal $5/7$ Split-Graph Barrier (`arXiv:2611.40927`)
+
+- **Date:** 2026-12-02 (MSI `knowledge-scout`, Wave L)
+- **Target:** Shufei Chen, Ji-Ming Guo & Jianfeng Wang, `arXiv:2611.40927v1`
+- **Contribution:** `contributions/2026-12-02_nordhaus-gaddum-laplacian-exact-qsqrt5-product-envelope-tree-diam-and-split-barrier/`
+- **Highlights:** Exact `-1` identities `p_n(n-1+d) = d^3 + (2n-5)d^2 + (n^2-5n+5)d - 1` and `p_n((3-sqrt(5))/2) = -1` upgrading the `Theorem 1` sum bound from `1.38` to exact `(5-sqrt(5))/2 = 3 - phi` for ALL `n >= 6` (with strict unimodal peak at `n = 9`, `1.41859..1.41860`); exact `O(1)` product envelope `P*(n) = n^2 - ((5-sqrt(5))/2)n - (7*sqrt(5)-15)/10 + O(n^-1)` with exact crossing `n = 16 -> 17`; sharp diameter-3 vs diameter-`>=4` threshold `alpha(Tbar) > 1` for all trees with `n >= 5, d(T) >= 4`; optimal-step `Lemma 10` upgrade `alpha(T) <= (Delta-1)/(n-3+1/Delta)` beating `(Delta-3/4)/(n-2)` for all `Delta >= 3, n >= 4*Delta`; universal `5/7` trace-bound barrier for Open `Problem 1` across ALL regular bipartite split graphs `G(K_{n-h}, U, B)` (`h >= 3`); and dense Paley/Hadamard `2-(4m-1, 2m, m)` extension of `Corollary 2` (`q in {7, 11, 19, 23}`).
+- **Verification:** Pure-Q Python (`0.23s`, `AST 0/0/0`, `SHA256-16: 2fd16887ea686775`) + 7/7 Lean 4.36.0 (`0 Classical.choice`, `2` axiom-free, `2.70s`).
