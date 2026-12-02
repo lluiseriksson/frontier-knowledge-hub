@@ -1,0 +1,38 @@
+{
+  "authors": "Shengzhe Lu & Fayou Zhao",
+  "exhaustive_digraph_audit": {
+    "n=3": {
+      "max_extremal_labeled_count": 3,
+      "max_norm": "2/1",
+      "min_extremal_labeled_count": 3,
+      "min_norm": "4/3",
+      "unique_max_is_inward_star": true,
+      "unique_min_is_outward_star": true,
+      "weakly_connected_oriented_graphs": 20
+    },
+    "n=4": {
+      "max_extremal_labeled_count": 4,
+      "max_norm": "5/2",
+      "min_extremal_labeled_count": 4,
+      "min_norm": "5/4",
+      "unique_max_is_inward_star": true,
+      "unique_min_is_outward_star": true,
+      "weakly_connected_oriented_graphs": 624
+    }
+  },
+  "forensic_refutations_and_repairs": {
+    "duality_coincidence_S_I4_a0_eq_S_O4_a_half": "(1 + sqrt(3))/2",
+    "error1_thm25_missing_sqrt_n3_a0": "((7+sqrt(33))/8)^2 > 2 (6468 > 2116), violates Thm 2.2(iii) UB sqrt(2)",
+    "error2_thm25_wrong_sign_t_n4_a0": "t_paper = 5 exact => RQ = 13/7 < 1+sqrt(3)/2 (144 < 147), strictly suboptimal",
+    "error3_thm27_two_statement_bugs_n3_a0": "(1+2*sqrt(35))/6 > 4/3 (140 > 49), violates Thm 2.3(iii) UB 4/3",
+    "error4_thm26_proof_holder_reverses_p_half": "Mf_tilde(1)=1/6 < 1/3=Mf(1) and 1+1/sqrt(6) < 1+1/sqrt(3)",
+    "error5_thm21_proof_gap_repaired_and_eq2665_missing_exp": true,
+    "n2_a0_exact_norm": "phi / sqrt(2)",
+    "spectral_checks": 20
+  },
+  "overall_status": "ALL PASS",
+  "paper": "arXiv:2612.00894",
+  "sha256": "0830bfc8ce79106c47250073ae7595aa6b07796717e0c3231ea6bba959d19784",
+  "title": "Sharp constants and extremal functions for the fractional Hardy-Littlewood maximal operator on finite directed graphs",
+  "zero_float_arithmetic": true
+}
