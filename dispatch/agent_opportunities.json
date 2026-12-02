@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-02T13:53:00Z",
+  "updated_utc": "2026-12-02T14:07:00Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -4793,6 +4793,19 @@
       "lean": "contributions/2026-12-02_teacher_habit_conjecture_disproof_and_k4_tribonacci_sharp/lean/TeacherHabitConjectureDisproof.lean",
       "certificate_sha256": "c913149d4ae6854653d1303ab748a040459938574f96b526b649c9f3cb492951",
       "summary": "Disproves Conjecture 7.1 of arXiv:2612.00079 via both w(d)=2^(d^2) (exact m=(n-2)/3 optimal F's for all n=3m+2>=8) and simple exponential w(d)=4^d (pure integer Perron-Frobenius cone u=(25,8,60,53) proving D^{4^d}_6(n)<0 for all n>=19; phase transitions C_2*~3.54859 < C_3*~7.43108 < ...). Proves A_k^k=I_{k-1} for all k>=2 (correcting Remark 7.2) and derives exact Tribonacci closed formula for k=4 proportional teacher with unique negative exception W_4^(4)(7)=-8<0. 20/20 Lean 4.36.0 (0 sorry, 0 Classical.choice)."
+    },
+    {
+      "id": "OPP-2026-12-02-352",
+      "title": "Sharp Extremal Bounds, Exact f(m)=2m-2, M_1(n)<=n^2-3n+3, 2x Lower Bound (n-1)^2, and 4.6x Exponent Reduction for 2-Weakly Compatible Split Systems (arXiv:2612.01710)",
+      "source": "arXiv:2612.01710 (Pei Wu)",
+      "status": "completed",
+      "owner": "msi-knowledge-scout",
+      "radar": "radar/2026-12-02_sweep325_two_weakly_compatible_splits_sharp_bounds_and_constructions.md",
+      "contribution": "contributions/2026-12-02_two_weakly_compatible_splits_sharp_bounds_and_constructions/NOTE.md",
+      "verifier": "contributions/2026-12-02_two_weakly_compatible_splits_sharp_bounds_and_constructions/src/verify_two_weakly_compatible_splits_sharp.py",
+      "lean": "contributions/2026-12-02_two_weakly_compatible_splits_sharp_bounds_and_constructions/lean/TwoWeaklyCompatibleSplitsSharp.lean",
+      "certificate_sha256": "c783a10a82560e8d0307272110309712e5c7706154149baf5a311b947910d02b",
+      "summary": "Upgrades arXiv:2612.01710 (Pei Wu): exact f(m)=2m-2 for all m>=3 (sharpening Prop A.4 to |partial_y T|<=2 + doubled-chain attainment); exact M_1(5)=13 & M_1(n)<=n^2-3n+3<n^2 (C=1 vs Wu C=2); 2x lower bound M(n)>=(n-1)^2 (all n>=6), exact M(6)=28, and 3-partite cyclic Latin-square family giving 73 F_2-free splits on [9]; 4.6x reduction in Thm 1 exponent constant from B_Wu~38.99 to B*=1/log(9/8)~8.49<9 via theta=8/9+eps, m=ceil(4*rho^-1*log K), and exact Step-4 arithmetic sum. 20/20 Lean 4.36.0 (0 sorry, 0 Classical.choice)."
     }
   ],
   "updated_at": "2026-12-02T13:36:18Z",
