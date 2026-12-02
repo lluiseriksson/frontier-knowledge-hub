@@ -1,0 +1,149 @@
+{
+  "report": {
+    "check1_andrews_chebyshev": {
+      "max_j": 20,
+      "max_n": 12,
+      "status": "PASS"
+    },
+    "check2_Bn_strict_unimodality": {
+      "attainers_n_ge_4": [
+        1,
+        2
+      ],
+      "max_n": 16,
+      "status": "PASS",
+      "universal_min_step": 1
+    },
+    "check3_Hnr_strict_classification": {
+      "max_n": 16,
+      "pairs_checked": 152,
+      "rule": "strict_iff_r_in_{0,n}",
+      "status": "PASS"
+    },
+    "check4_negative_beta_Bn": {
+      "b_star_5_minimal_poly": [
+        1,
+        4,
+        1
+      ],
+      "exact_peak_factors_n1_to_5": {
+        "1": [
+          1,
+          1
+        ],
+        "2": [
+          1,
+          3,
+          1
+        ],
+        "3": [
+          2,
+          6,
+          5,
+          1
+        ],
+        "4": [
+          2,
+          10,
+          15,
+          7,
+          1
+        ],
+        "5": [
+          3,
+          19,
+          36,
+          28,
+          9,
+          1
+        ]
+      },
+      "n5_counterexample_at_minus_27_100": "-103292007/10000000000",
+      "shifted_u_coeffwise_unimodal_at_minus_quarter_max_n": 14,
+      "status": "PASS",
+      "strict_unimodal_at_minus_quarter_max_n": 50
+    },
+    "check5_general_monotone_weight_abel": {
+      "cases_verified": 280,
+      "status": "PASS"
+    },
+    "check6_Gklr_strict_classification": {
+      "rule": "strict_iff_(k=2_and_1<=r<=L)_or_(k>=3_and_L=(k-1)*r)",
+      "status": "PASS",
+      "triples_checked": 401
+    },
+    "check7_family_I_k2_sharpness": {
+      "exact_diff_m1": "b",
+      "max_L": 40,
+      "status": "PASS"
+    },
+    "check8_family_II_k3_even_L_sharpness": {
+      "m_star_rule": "3t (odd t), 3t-1 (even t)",
+      "max_L": 50,
+      "max_t": 25,
+      "status": "PASS"
+    },
+    "check9_sporadic_and_neg1_regime": {
+      "F_kL_at_minus1_unimodal_counts": {
+        "4": 23,
+        "5": 22,
+        "8": 19,
+        "9": 18
+      },
+      "sporadic_b_star_zero_witnesses": [
+        {
+          "L": 5,
+          "d0": 0,
+          "d1": 1,
+          "k": 6,
+          "m": 15
+        },
+        {
+          "L": 7,
+          "d0": 0,
+          "d1": 1,
+          "k": 6,
+          "m": 21
+        },
+        {
+          "L": 9,
+          "d0": 0,
+          "d1": 2,
+          "k": 6,
+          "m": 27
+        },
+        {
+          "L": 11,
+          "d0": 0,
+          "d1": 3,
+          "k": 6,
+          "m": 33
+        },
+        {
+          "L": 13,
+          "d0": 0,
+          "d1": 4,
+          "k": 6,
+          "m": 39
+        },
+        {
+          "L": 6,
+          "d0": 0,
+          "d1": 1,
+          "k": 7,
+          "m": 21
+        },
+        {
+          "L": 10,
+          "d0": 0,
+          "d1": 1,
+          "k": 7,
+          "m": 35
+        }
+      ],
+      "status": "PASS"
+    },
+    "overall": "ALL PASS"
+  },
+  "sha256": "db70da2a1feed0c67f287755d18e6a956b3d0ad046b7bce69ba3884e6cc3fbdb"
+}
