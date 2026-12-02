@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-02T15:22:42Z",
+  "updated_utc": "2026-12-02T16:07:26Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -14645,8 +14645,118 @@
         "certified_gain_ratios_over_dp",
         "dp_d11_threshold_obstruction_at_d10"
       ]
+    },
+    {
+      "id": "LEM-2026-12-02-KURAMOTO-SQUARE-BARRIER-11-OVER-16-AND-SPECTRAL-GAP",
+      "title": "Kuramoto Networks Below 3/4 (arXiv:2612.02130): Breaking the 0.7 Barrier to 11/16=0.6875 (At Most 2 Split Components, No Adjacent Splits Above 2/3, Explicit Spectral Gap)",
+      "source_paper": "arXiv:2612.02130 (Kevin P. O'Keeffe)",
+      "contribution": "contributions/2026-12-02_kuramoto-below-three-quarters-breaking-07-dynamical-barrier-to-11-16",
+      "verifier": "contributions/2026-12-02_kuramoto-below-three-quarters-breaking-07-dynamical-barrier-to-11-16/src/verify_kuramoto_square_barrier_11_16.py",
+      "lean_file": "contributions/2026-12-02_kuramoto-below-three-quarters-breaking-07-dynamical-barrier-to-11-16/lean/KuramotoSquareBarrier.lean",
+      "sha256_16": "92bc85c9effcaac4",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-KURAMOTO-SPLIT-CUBIC-ESCAPING-DIRECTION-AND-MU0-BRACKET",
+      "title": "Kuramoto Networks Below 3/4 (arXiv:2612.02130): Universal Split-Square Cubic Negative-Curvature Identity & Zero-Axiom Certification 11/16 < mu_0 < 7/10",
+      "source_paper": "arXiv:2612.02130 (Kevin P. O'Keeffe)",
+      "contribution": "contributions/2026-12-02_kuramoto-below-three-quarters-breaking-07-dynamical-barrier-to-11-16",
+      "verifier": "contributions/2026-12-02_kuramoto-below-three-quarters-breaking-07-dynamical-barrier-to-11-16/src/verify_kuramoto_square_barrier_11_16.py",
+      "lean_file": "contributions/2026-12-02_kuramoto-below-three-quarters-breaking-07-dynamical-barrier-to-11-16/lean/KuramotoSquareBarrier.lean",
+      "sha256_16": "92bc85c9effcaac4",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-BOOTSTRAP-WITH-REPLACEMENT-MONOTONE-EQUIV-AND-GATOPRED-IE",
+      "title": "Bootstrap Percolation (arXiv:2612.02322): With-Replacement Decision Equivalence, Parsimonious Transfer & Exact Preservation of Lemma lem:gatopred Inclusion-Exclusion via s=max(s1,s2)",
+      "source_paper": "arXiv:2612.02322 (Rocco Ascone, Pedro Montealegre & Martín Ríos-Wilson)",
+      "contribution": "contributions/2026-12-02_bootstrap-percolation-open-question2-with-replacement-dichotomy-and-egf-dp",
+      "verifier": "contributions/2026-12-02_bootstrap-percolation-open-question2-with-replacement-dichotomy-and-egf-dp/src/verify_bootstrap_with_replacement_dichotomy.py",
+      "lean_file": "contributions/2026-12-02_bootstrap-percolation-open-question2-with-replacement-dichotomy-and-egf-dp/lean/BootstrapWithReplacementDichotomy.lean",
+      "sha256_16": "8e006108e29e11b1",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-BOOTSTRAP-WITH-REPLACEMENT-POISSON-EGF-DP-AND-MOD-P-OBSTRUCTION",
+      "title": "Bootstrap Percolation (arXiv:2612.02322): Exact Polynomial-Time Poisson-EGF Tree DP for Freezing Rules & Universal Junction-Repetition Residue 3 (mod p) Obstructing lem:modular-extraction",
+      "source_paper": "arXiv:2612.02322 (Rocco Ascone, Pedro Montealegre & Martín Ríos-Wilson)",
+      "contribution": "contributions/2026-12-02_bootstrap-percolation-open-question2-with-replacement-dichotomy-and-egf-dp",
+      "verifier": "contributions/2026-12-02_bootstrap-percolation-open-question2-with-replacement-dichotomy-and-egf-dp/src/verify_bootstrap_with_replacement_dichotomy.py",
+      "lean_file": "contributions/2026-12-02_bootstrap-percolation-open-question2-with-replacement-dichotomy-and-egf-dp/lean/BootstrapWithReplacementDichotomy.lean",
+      "sha256_16": "8e006108e29e11b1",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-LAYER-CODES-DEFECT-VOLUME-LOWER-BOUND-AND-SPARSITY-THRESHOLD",
+      "title": "Optimal Codes in D>=3 (arXiv:2612.02151): Rigorous Edge-Disjoint Defect Volume Bound 2*D*N_grid >= sum deg_X*deg_Z, D>=4 Dense Impossibility & Sharp d(n)=O(n^{1/(D-2)}) Threshold",
+      "source_paper": "arXiv:2612.02151 (Andrew C. Yuan)",
+      "contribution": "contributions/2026-12-02_optimal-codes-d-ge-3-layer-codes-open-question1-dense-impossibility-and-gap-sharpening",
+      "verifier": "contributions/2026-12-02_optimal-codes-d-ge-3-layer-codes-open-question1-dense-impossibility-and-gap-sharpening/src/verify_layer_codes_dense_obstruction_and_gap.py",
+      "lean_file": "contributions/2026-12-02_optimal-codes-d-ge-3-layer-codes-open-question1-dense-impossibility-and-gap-sharpening/lean/LayerCodesDenseObstructionAndGap.lean",
+      "sha256_16": "6a0a5b95306fa321",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-LAYER-CODES-DIRICHLET-SINGLE-RATIO-AND-AMGM-COVARIANCE",
+      "title": "Optimal Codes in D>=3 (arXiv:2612.02151): Exponential e^{+beta*h} Dirichlet-Form Spectral-Gap Sharpening & Exact AM-GM Covariance Sharpening in lem:graph-gap",
+      "source_paper": "arXiv:2612.02151 (Andrew C. Yuan)",
+      "contribution": "contributions/2026-12-02_optimal-codes-d-ge-3-layer-codes-open-question1-dense-impossibility-and-gap-sharpening",
+      "verifier": "contributions/2026-12-02_optimal-codes-d-ge-3-layer-codes-open-question1-dense-impossibility-and-gap-sharpening/src/verify_layer_codes_dense_obstruction_and_gap.py",
+      "lean_file": "contributions/2026-12-02_optimal-codes-d-ge-3-layer-codes-open-question1-dense-impossibility-and-gap-sharpening/lean/LayerCodesDenseObstructionAndGap.lean",
+      "sha256_16": "6a0a5b95306fa321",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-VR-BARCODE-SHARP-R4-R6-LENZ-DIMENSION-BARRIERS",
+      "title": "Worst-Case VR Barcode Reduction (arXiv:2612.02255): Sharp Euclidean Dimension Barriers (R^4 for Bipartite Homology, R^6 for 3-Partite Cohomology) via Lenz Polarization & 1D Sphere Bound",
+      "source_paper": "arXiv:2612.02255 (Barbara Giunti & Ethan Wright)",
+      "contribution": "contributions/2026-12-02_vietoris-rips-barcode-reduction-sharp-r4-r6-dimension-barriers-and-exact-deg0",
+      "verifier": "contributions/2026-12-02_vietoris-rips-barcode-reduction-sharp-r4-r6-dimension-barriers-and-exact-deg0/src/verify_vr_barcode_dimension_barriers_and_exact_deg0.py",
+      "lean_file": "contributions/2026-12-02_vietoris-rips-barcode-reduction-sharp-r4-r6-dimension-barriers-and-exact-deg0/lean/VRBarcodeDimensionBarriers.lean",
+      "sha256_16": "bc9ff9648ef796e5",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-VR-BARCODE-EXACT-DEG0-COST-AND-2COBOUNDARY-ERRATUM",
+      "title": "Worst-Case VR Barcode Reduction (arXiv:2612.02255): Exact Deg-0 VR Fill-in (4n-2) & Column Additions (n^3-1 + (n-1)(n-2)(n+3)/3) Fixing O->Theta + 2-Boundary->2-Coboundary Erratum",
+      "source_paper": "arXiv:2612.02255 (Barbara Giunti & Ethan Wright)",
+      "contribution": "contributions/2026-12-02_vietoris-rips-barcode-reduction-sharp-r4-r6-dimension-barriers-and-exact-deg0",
+      "verifier": "contributions/2026-12-02_vietoris-rips-barcode-reduction-sharp-r4-r6-dimension-barriers-and-exact-deg0/src/verify_vr_barcode_dimension_barriers_and_exact_deg0.py",
+      "lean_file": "contributions/2026-12-02_vietoris-rips-barcode-reduction-sharp-r4-r6-dimension-barriers-and-exact-deg0/lean/VRBarcodeDimensionBarriers.lean",
+      "sha256_16": "bc9ff9648ef796e5",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-BIDDING-GAMES-SINGLE-POINT-FORALL-COLLAPSE-AND-RICHMAN-IFF",
+      "title": "Multiplayer Bidding Games (arXiv:2612.02136): Exact Single-Point forall-Collapse for Poorman (All n,C) & Richman-Equal (|not-C|=1) + Sharp |not-C|>=2 Counterexample",
+      "source_paper": "arXiv:2612.02136 (Léonard Brice, Ehsan Goharshady, Thomas Henzinger, Pavol Kebis, Kaushik Mallik & Satya Prakash Nayak)",
+      "contribution": "contributions/2026-12-02_multiplayer-bidding-games-monotone-forall-collapse-and-richman-sharpness",
+      "verifier": "contributions/2026-12-02_multiplayer-bidding-games-monotone-forall-collapse-and-richman-sharpness/src/verify_bidding_games_monotone_collapse.py",
+      "lean_file": "contributions/2026-12-02_multiplayer-bidding-games-monotone-forall-collapse-and-richman-sharpness/lean/BiddingGamesMonotoneCollapse.lean",
+      "sha256_16": "20818126401eef07",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-BIDDING-GAMES-HORIZON1-DETERMINACY-AND-FIG1-SCALE-RAY",
+      "title": "Multiplayer Bidding Games (arXiv:2612.02136): Constructive Horizon-1 Least-Index Total Determinacy & Zero-Axiom Certification of Figure 1 Scale-Ray Inequalities",
+      "source_paper": "arXiv:2612.02136 (Léonard Brice, Ehsan Goharshady, Thomas Henzinger, Pavol Kebis, Kaushik Mallik & Satya Prakash Nayak)",
+      "contribution": "contributions/2026-12-02_multiplayer-bidding-games-monotone-forall-collapse-and-richman-sharpness",
+      "verifier": "contributions/2026-12-02_multiplayer-bidding-games-monotone-forall-collapse-and-richman-sharpness/src/verify_bidding_games_monotone_collapse.py",
+      "lean_file": "contributions/2026-12-02_multiplayer-bidding-games-monotone-forall-collapse-and-richman-sharpness/lean/BiddingGamesMonotoneCollapse.lean",
+      "sha256_16": "20818126401eef07",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-02"
     }
   ],
-  "updated_at": "2026-12-02T15:22:42Z",
-  "total_lemmas": 894
+  "updated_at": "2026-12-02T16:07:26Z",
+  "total_lemmas": 907
 }

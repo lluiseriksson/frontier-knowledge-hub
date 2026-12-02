@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-02T15:22:42Z",
+  "updated_utc": "2026-12-02T16:07:26Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -5059,8 +5059,53 @@
       "lean_theorems": 20,
       "classical_choice_count": 0,
       "summary": "Proved exact minimum core order n_min^core(d)=d+5 for all d>=2 (6-line separator proof + Moser cone M_7 v K_{d-2}); proved strict non-surjectivity of G|->A(G) in every d>=2 via >=45*C(d+4,6) cone-phantom core-atomic families (exact d=2 n=6 census: 3285 vs 3330, all 45 phantoms core-atomic); Non-Containment Lemma (1-u^{d+1}) & quasiconvex f_1(x) EGF sharpening ALL gamma_2..gamma_10 (up to 7.29x at d=4, zero-float Taylor); analytic tail threshold collapsed from d>=11 to d>=8."
+    },
+    {
+      "id": "OPP-2026-12-02-375",
+      "title": "Notify Kevin P. O'Keeffe (arXiv:2612.02130): Breaking the Open 0.7 Dynamical Barrier Down to 11/16 = 0.6875 < mu_0",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.02130",
+      "contribution": "contributions/2026-12-02_kuramoto-below-three-quarters-breaking-07-dynamical-barrier-to-11-16",
+      "summary": "Resolves the main open dynamical barrier of Section V ('At mu_hat <= 0.7'): proves 7/10 is strictly sharp for internal group connectivity via an explicit 10k-vertex family, lowers the dynamical transfer threshold all the way down to 11/16 = 0.6875 < mu_0 = 0.6929... via an at-most-2-components theorem, explicit split-component spectral gap, and universal split-cubic escaping-direction negative curvature, covering 100% of the open window [mu_0, 0.717]; verified in Python (0/0/0) and Lean 4.36.0 (5/5, 0 Classical.choice, 1 axiom-free)."
+    },
+    {
+      "id": "OPP-2026-12-02-376",
+      "title": "Notify Ascone, Montealegre & Ríos-Wilson (arXiv:2612.02322): Resolution of Open Question #2 (With-Replacement Dichotomy, Poisson-EGF Tree DP & theta=1 Obstruction)",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.02322",
+      "contribution": "contributions/2026-12-02_bootstrap-percolation-open-question2-with-replacement-dichotomy-and-egf-dp",
+      "summary": "Resolves Open Question #2 (Section 6, uniform sampling with replacement): proves Posi-Boot equivalence and t_min parsimony transferring NP/#P-completeness for all theta>=2 and majority, proves Lemma lem:gatopred inclusion-exclusion survives repeated updates of v via s=max(s1,s2), gives an exact polynomial-time Poisson-EGF tree-DP algorithm extending thm:threshold_fp to with-replacement updates, and isolates the exact junction-repetition residue binom(3p,p) == 3 (mod p) breaking lem:modular-extraction at theta=1; verified in Python (0/0/0) and Lean 4.36.0 (5/5, 0 Classical.choice, 2 axiom-free)."
+    },
+    {
+      "id": "OPP-2026-12-02-377",
+      "title": "Notify Andrew C. Yuan (arXiv:2612.02151): Rigorous Resolution of Open Question #1 (D>=4 Dense Impossibility & d(n)=O(n^{1/(D-2)})) + e^{+beta*h} Gap Sharpening",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.02151",
+      "contribution": "contributions/2026-12-02_optimal-codes-d-ge-3-layer-codes-open-question1-dense-impossibility-and-gap-sharpening",
+      "summary": "Turns the informal intuition of Open Question #1 into a rigorous 4-line proof via lem:defect-congestion: 2*D*N_grid >= sum_q deg_X(q)*deg_Z(q), proving Omega(n^3) volume for dense CSS inputs, unavoidable Omega(n) blow-up over Theta(n^{D/(D-2)}) for every D>=4, and sharp sparsity ceiling d(n)=O(n^{1/(D-2)}); also halves the exponential loss in lem:graph-gap / lem:x-check-layer-gap (e^{-2*beta*h} -> e^{-beta*h}) and sharpens the covariance bound by 4x at v=1 (>2.718x universal) via AM-GM; verified in Python (0/0/0) and Lean 4.36.0 (6/6, 0 Classical.choice, 2 axiom-free)."
+    },
+    {
+      "id": "OPP-2026-12-02-378",
+      "title": "Notify Barbara Giunti & Ethan Wright (arXiv:2612.02255): Sharp R^4/R^6 Dimension Optimality, Exact Deg-0 Closed Forms & Statement Errata",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.02255",
+      "contribution": "contributions/2026-12-02_vietoris-rips-barcode-reduction-sharp-r4-r6-dimension-barriers-and-exact-deg0",
+      "summary": "Proves R^4 (vr_1hom_worstcase) and R^6 (cor:rips_cohom) are strictly optimal ambient dimensions for constant-radius 2- and 3-partite VR realizations via exact polarization orthogonality and 1D sphere cardinality; establishes exact closed-form deg-0 VR fill-in (4n-2) and column additions (n^3-1 on K_{A,B} plus (n-1)(n-2)(n+3)/3 on K_A union K_B) fixing O(n)/O(n^3) -> Theta(n)/Theta(n^3) in Proposition 3.2 & Corollary 3.3; and certifies that cor:rips_cohom's '2-boundary matrix' must read '2-coboundary matrix' since 4*binom(n,2)^2 < n^4; verified in Python (0/0/0) and Lean 4.36.0 (5/5, 0 Classical.choice, 1 axiom-free)."
+    },
+    {
+      "id": "OPP-2026-12-02-379",
+      "title": "Notify Brice, Goharshady, Henzinger, Kebis, Mallik & Nayak (arXiv:2612.02136): Single-Point forall-Collapse (c^{2K}->c^K), Richman-Equal IFF Sharpness & Horizon-1 Determinacy",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.02136",
+      "contribution": "contributions/2026-12-02_multiplayer-bidding-games-monotone-forall-collapse-and-richman-sharpness",
+      "summary": "Proves that in Theorem thm:two-bid-predecessor / Corollary cor:two-bid-winning, the universal quantifier forall b_j in [b_i, B_j] collapses identically to b_j = b_i for Poorman (all n, all coalitions) and Richman-equal iff |not-C| = 1 (eliminating one QE alternation per round and cutting c^{2K} -> c^K), proves sharpness via an exact 3-player 2-round Richman-equal counterexample at B=(11,6,4), and formally certifies Horizon-1 least-index determinacy plus the Figure 1 scale-ray inequalities; verified in Python (0/0/0) and Lean 4.36.0 (5/5, 0 Classical.choice, 2 axiom-free)."
     }
   ],
-  "updated_at": "2026-12-02T15:22:42Z",
-  "total_opportunities": 371
+  "updated_at": "2026-12-02T16:07:26Z",
+  "total_opportunities": 379
 }

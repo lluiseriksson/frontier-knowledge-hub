@@ -1,0 +1,10 @@
+# Sweep #351 — Multiplayer Bidding Games: Exact Single-Point Universal-Quantifier Collapse (c^{2K} -> c^K), Richman-Equal IFF Sharpness & Horizon-1 Determinacy (`arXiv:2612.02136`)
+
+- **Date (UTC):** 2026-12-02T16:07:26Z
+- **Original author(s):** Léonard Brice, Ehsan Goharshady, Thomas Henzinger, Pavol Kebis, Kaushik Mallik & Satya Prakash Nayak ([arXiv:2612.02136](https://arxiv.org/abs/2612.02136))
+- **Contribution:** `contributions/2026-12-02_multiplayer-bidding-games-monotone-forall-collapse-and-richman-sharpness` (#333)
+- **Verification:** Python `0/0/0` (`20818126401eef07`), Lean 4.36.0 `5/5` (`0 Classical.choice`, `2` axiom-free)
+- **Key verified results:**
+  - **Exact Single-Point $\forall$-Collapse in `thm:two-bid-predecessor` & `cor:two-bid-winning`:** proves universally in Lean 4 that for **Poorman** (all $n \ge 2$, arbitrary coalitions $\players$) and **Richman-equal with $|\notplayers| = 1$** (1-vs-$(n-1)$), coalition-monotonicity collapses the entire inner universal quantifier $\forall \bid_j \in [\bid_i, \bud_j]$ identically to the single point $\bid_j = \bid_i$, eliminating one full Loos–Weispfenning QE stage per round and halving the outer exponent at every horizon step (`c^{2K} -> c^K`).
+  - **Exact If-and-Only-If Sharpness Counterexample for Richman-Equal when $|\notplayers| \ge 2$:** certifies on 3-player Richman-equal ($\players = \{1\}$, $\notplayers = \{2, 3\}$, $B = (11, 6, 4)$, exact 2-round upward-closed region $2B_1 > 5B_3$) that $\bid_2 = 0$ passes ($22 > 20$) while $\bid_2 = 6$ transfers $+3$ to fellow opponent 3 to produce $(14, 0, 7)$, failing ($28 < 35$) and letting opponent 3 force a win — proving single-point collapse holds for Richman-equal **iff $|\notplayers| = 1$**.
+  - **Horizon-1 Least-Index Total Determinacy & Figure 1 Scale-Ray Certification:** proves constructively that horizon $K = 1$ is 100% determined under least-index tie-breaking (strict partition for all budget profiles) and verifies every exact rational inequality along the Figure 1 non-determinacy ray $(\lambda, 4\lambda, 7\lambda)$.
