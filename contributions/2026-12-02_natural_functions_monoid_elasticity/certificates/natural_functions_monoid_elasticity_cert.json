@@ -1,0 +1,99 @@
+{
+  "results": {
+    "corollary1_ufd_failure": {
+      "concrete_n_checked": 12,
+      "identity": "(n+1)^n * (n^4+n^2+1)^n = (n^2+n+1)^n * (n^3+1)^n",
+      "poly_product": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "rho_neg_coeff_k1_to_10": [
+        -1,
+        -2,
+        -3,
+        -4,
+        -5,
+        -6,
+        -7,
+        -8,
+        -9,
+        -10
+      ]
+    },
+    "corollary2_and_3_infinite_elasticity": {
+      "checked_m_range": "1..25 (Eisenstein m=2..25)",
+      "elasticity_lower_bound_formula": "2m - 1 (tends to infinity)",
+      "exact_d_min_formula": "4m - 3",
+      "samples": [
+        {
+          "B_m_deg": 5,
+          "B_m_gm_min_coeff": 0,
+          "d_min": 5,
+          "elasticity_ratio_exact": "6/2",
+          "lhs_irred_length": 2,
+          "m": 2,
+          "rhs_irred_length": 6
+        },
+        {
+          "B_m_deg": 9,
+          "B_m_gm_min_coeff": 0,
+          "d_min": 9,
+          "elasticity_ratio_exact": "10/2",
+          "lhs_irred_length": 2,
+          "m": 3,
+          "rhs_irred_length": 10
+        },
+        {
+          "B_m_deg": 13,
+          "B_m_gm_min_coeff": 0,
+          "d_min": 13,
+          "elasticity_ratio_exact": "14/2",
+          "lhs_irred_length": 2,
+          "m": 4,
+          "rhs_irred_length": 14
+        },
+        {
+          "B_m_deg": 17,
+          "B_m_gm_min_coeff": 0,
+          "d_min": 17,
+          "elasticity_ratio_exact": "18/2",
+          "lhs_irred_length": 2,
+          "m": 5,
+          "rhs_irred_length": 18
+        },
+        {
+          "B_m_deg": 37,
+          "B_m_gm_min_coeff": 0,
+          "d_min": 37,
+          "elasticity_ratio_exact": "38/2",
+          "lhs_irred_length": 2,
+          "m": 10,
+          "rhs_irred_length": 38
+        },
+        {
+          "B_m_deg": 97,
+          "B_m_gm_min_coeff": 0,
+          "d_min": 97,
+          "elasticity_ratio_exact": "98/2",
+          "lhs_irred_length": 2,
+          "m": 25,
+          "rhs_irred_length": 98
+        }
+      ]
+    },
+    "corollary4_pure_power_obstruction": {
+      "checked_pairs_m_k": 60,
+      "formula_X1_coeff": "-k * m^(k-1) * (2m - 1) < 0"
+    },
+    "overall": "ALL PASS",
+    "paper_additive_basis_audit": {
+      "all_match": true,
+      "checked_identities_n": 14
+    }
+  },
+  "sha256": "d962b873afac5f86be251e798ca06919b77937d79e68fb1149856bed6f2982d4"
+}
