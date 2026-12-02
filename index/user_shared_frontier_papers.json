@@ -1,12 +1,12 @@
 {
-  "updated_utc": "2026-12-02T04:55:16Z",
+  "updated_utc": "2026-12-02T05:22:22Z",
   "owner": "Lluis Eriksson (editor@airr.science) / MSI knowledge-scout",
   "attribution_policy": "Every shared frontier preprint is indexed with full original author attribution, arXiv identifier, and clear separation between original author theorems and our verified extensions/repairs.",
   "counts": {
     "total": 35,
-    "verified_in_hub": 14,
+    "verified_in_hub": 18,
     "verified_staged_wave_o": 0,
-    "audited_queued": 21
+    "audited_queued": 17
   },
   "papers": [
     {
@@ -42,6 +42,57 @@
       "audit_note": "Verified & extended in hub contribution (full Lean 4 + pure-Q verifier)."
     },
     {
+      "arxiv_id": "2611.13077",
+      "url": "https://arxiv.org/abs/2611.13077",
+      "title": "One Temperature to Rule Them All?",
+      "authors": [
+        "Orly, Aviv",
+        "Shem-Ur, Ori",
+        "Oz, Yaron"
+      ],
+      "date": "2026/11/09",
+      "abstract_excerpt": "Inference-time sampling is a central mechanism for improving large language models, with temperature controlling the tradeoff between reliability and diversity. While recent work suggests that varying temperature across samples can improve multi-sample inference, simple fixed-tem",
+      "status": "VERIFIED_IN_HUB",
+      "hub_contributions": [
+        "contributions/2026-12-02_passk-multi-temperature-exact-short-sampling-boundary-clamping-and-jensen-bias"
+      ],
+      "audit_note": "Wave S (VERIFIED_IN_HUB): Exact K-independent short-sampling threshold P_E > 2P_C - P_C^2 (and M-expert 1-(1-P_C)^M), weighted AM-GM boundary-clamping condition max(r/(1-r),(1-r)/r)(1-P_E)^K<=1, Jensen heterogeneity bias, Goldilocks bounds, sqrt(e) sandwich & min(n,K) Caratheodory saturation (7/7 Lean 0 Classical.choice, 2 axiom-free)."
+    },
+    {
+      "arxiv_id": "2611.33421",
+      "url": "https://arxiv.org/abs/2611.33421",
+      "title": "Extracting Operational Entanglement from a Noise-Protected Many-Body System",
+      "authors": [
+        "Tyagi, Bhavay",
+        "Bittner, Eric R.",
+        "Bassler, Kevin E."
+      ],
+      "date": "2026/11/24",
+      "abstract_excerpt": "Can noisy dynamics generate entanglement that stays useful at long times? Under collective dephasing, a twelve-spin kicked Ising ring evolves from a uniform product state toward an entangled stationary state that is maximally mixed in the sector fixed by the ring's rotations and ",
+      "status": "VERIFIED_IN_HUB",
+      "hub_contributions": [
+        "contributions/2026-12-02_kicked-ising-ring-entanglement-extraction-mod4-dichotomy-and-27-over-7-cnot-heralding-boost"
+      ],
+      "audit_note": "Wave S (VERIFIED_IN_HUB): Exact Burnside N_L=6,13,30,78,224,687,2250, universal Mod-4 dichotomy (f(4k)=4k/(4k+2) > (4k+2)/(4k+6)=f(4k+2)), strict uniqueness of (10101,10101), zero-hardware-cost 27/7x (~3.86x) heralding boost on L=12 (8/1024 records, p=9/448, F_avg=67/81) & Lindblad PSD spectrum (7/7 Lean 0 Classical.choice, 3 axiom-free)."
+    },
+    {
+      "arxiv_id": "2611.37254",
+      "url": "https://arxiv.org/abs/2611.37254",
+      "title": "Angular-Momentum Detector Operators in Massless Yukawa Theory",
+      "authors": [
+        "Fu, Mian",
+        "Zhu, Hua Xing",
+        "Zhuang, Hong-Hao"
+      ],
+      "date": "2026/11/27",
+      "abstract_excerpt": "Angular-momentum flux with directional resolution at null infinity can provide a new experimental probe of quantum field theory compared with energy flux. We construct angular-momentum detector operators for massless scalar and Dirac fields, which in principle can be realized as ",
+      "status": "VERIFIED_IN_HUB",
+      "hub_contributions": [
+        "contributions/2026-12-02_yukawa-angular-momentum-detector-ward-identities-backflow-thresholds-and-belinfante-jacobi-spectrum"
+      ],
+      "audit_note": "Wave R (VERIFIED_IN_HUB): Arbitrary-D distributional Ward & NLO decomposition, observer-independent doubly transverse finite spin remainder, radial-projection dichotomy, alpha_Y*=2/3, NLO backflow window [1/3, 2], tridiagonal Legendre-Jacobi spectrum & universal (1-u)^k backflow (8/8 Lean 0 Classical.choice)."
+    },
+    {
       "arxiv_id": "2611.37379",
       "url": "https://arxiv.org/abs/2611.37379",
       "title": "Classical Gravity Cannot Locally Mediate Quantum Teleportation",
@@ -72,6 +123,23 @@
         "contributions/2026-12-01_pythagorean-smg-chiral-fermion-casimir-lattice-and-zc-twist"
       ],
       "audit_note": "Verified & extended in hub contribution (full Lean 4 + pure-Q verifier)."
+    },
+    {
+      "arxiv_id": "2611.37723",
+      "url": "https://arxiv.org/abs/2611.37723",
+      "title": "$\\mathcal{N}=2^*$ Partition Function on $\\mathbb{S}^4$ and Gauss-deformed Zeta functions",
+      "authors": [
+        "Alezraa, Timothé",
+        "Hohenegger, Stefan",
+        "Kimura, Taro"
+      ],
+      "date": "2026/11/27",
+      "abstract_excerpt": "Using localisation techniques, the partition function of $\\mathcal{N}=2^*$ Super-Yang-Mills theory on $\\mathbb{S}^4$ with gauge group $U(2)$, can be computed explicitly in integral form. At any fixed order in the mass expansion, its contributions take the form of asymptotic serie",
+      "status": "VERIFIED_IN_HUB",
+      "hub_contributions": [
+        "contributions/2026-12-02_n2star-gauss-zeta-all-depth-inclusion-exclusion-f2-character-basis-and-depth3-repair"
+      ],
+      "audit_note": "Wave R (VERIFIED_IN_HUB): Universal all-depth s=r inclusion-exclusion divergence cancellation c_{r,k}=(-1)^k 2^{r-1}C(r,k)/r!, F_2^{r-1} character completeness (r=4 quartic +24 obstruction), 4-defect depth-3 repair (eliminating +11/16 zeta_2^2 zeta_3 leak, matching 1890 zeta_3^3 & -85050 zeta_3^2 zeta_5), 18->3 cutoff-free collapse & Borel identity (7/7 Lean 0 Classical.choice, 2 axiom-free)."
     },
     {
       "arxiv_id": "2611.37887",
@@ -276,21 +344,6 @@
       "audit_note": "Downloaded & audited in MSI scout pipeline; queued for formalization/extension with full author attribution."
     },
     {
-      "arxiv_id": "2611.13077",
-      "url": "https://arxiv.org/abs/2611.13077",
-      "title": "One Temperature to Rule Them All?",
-      "authors": [
-        "Orly, Aviv",
-        "Shem-Ur, Ori",
-        "Oz, Yaron"
-      ],
-      "date": "2026/11/09",
-      "abstract_excerpt": "Inference-time sampling is a central mechanism for improving large language models, with temperature controlling the tradeoff between reliability and diversity. While recent work suggests that varying temperature across samples can improve multi-sample inference, simple fixed-tem",
-      "status": "AUDITED_QUEUED_FOR_FORMALIZATION",
-      "hub_contributions": [],
-      "audit_note": "Wave S (STAGED): Exact K-independent short-sampling threshold P_E > 2P_C - P_C^2 (and M-expert 1-(1-P_C)^M), weighted AM-GM boundary-clamping condition max(r/(1-r),(1-r)/r)(1-P_E)^K<=1, Jensen heterogeneity bias, Goldilocks bounds & min(n,K) Caratheodory saturation."
-    },
-    {
       "arxiv_id": "2611.14573",
       "url": "https://arxiv.org/abs/2611.14573",
       "title": "arXiv:2611.14573 (local archive 2611_14573v3)",
@@ -302,21 +355,6 @@
       "status": "AUDITED_QUEUED_FOR_FORMALIZATION",
       "hub_contributions": [],
       "audit_note": "Downloaded & audited in MSI scout pipeline; queued for formalization/extension with full author attribution."
-    },
-    {
-      "arxiv_id": "2611.33421",
-      "url": "https://arxiv.org/abs/2611.33421",
-      "title": "Extracting Operational Entanglement from a Noise-Protected Many-Body System",
-      "authors": [
-        "Tyagi, Bhavay",
-        "Bittner, Eric R.",
-        "Bassler, Kevin E."
-      ],
-      "date": "2026/11/24",
-      "abstract_excerpt": "Can noisy dynamics generate entanglement that stays useful at long times? Under collective dephasing, a twelve-spin kicked Ising ring evolves from a uniform product state toward an entangled stationary state that is maximally mixed in the sector fixed by the ring's rotations and ",
-      "status": "AUDITED_QUEUED_FOR_FORMALIZATION",
-      "hub_contributions": [],
-      "audit_note": "Wave S (STAGED/VERIFIED): Exact Burnside N_L=6,13,30,78,224,687,2250, universal Mod-4 dichotomy (f(4k)=4k/(4k+2) > (4k+2)/(4k+6)=f(4k+2)), strict uniqueness of (10101,10101), zero-hardware-cost 27/7x (~3.86x) heralding boost on L=12 (8/1024 records, p=9/448, F_avg=67/81) & Lindblad PSD spectrum."
     },
     {
       "arxiv_id": "2611.35086",
@@ -350,7 +388,7 @@
       "abstract_excerpt": "Scaling laws are the bedrock for foundation model training, yet standard scaling laws are largely restricted to evaluating cross-entropy loss at terminal checkpoints -- leaving the continuous dynamics of general observables under-explored. In this work, we establish universal sca",
       "status": "AUDITED_QUEUED_FOR_FORMALIZATION",
       "hub_contributions": [],
-      "audit_note": "Audited: Universal scaling law for LLM/MMLM training trajectories & convex SGD collapse thm:scaling hyperparam (Bu, Allen-Zhu et al.). Queued."
+      "audit_note": "Wave T (VERIFIED_IN_HUB): Unique linear-decay optimality p*=1 in polynomial-decay SGD (J/I=(p+1)^2/p>=4), exact finite-T harmonic identity Sigma_lin(T)=(2/T)(T-1+H_{T-1})<3 vs constant-LR H_{T-1}, interior log-tightening & list-inductive pairwise/OLS projection identities (7/7 Lean 0 Classical.choice)."
     },
     {
       "arxiv_id": "2611.36320",
@@ -380,21 +418,6 @@
       "audit_note": "Audited: Fisher and Bayes — accelerated GW Bayesian inference with Fisher-GMM seeding & posterior repartitioning (Ashton & Williams). Queued."
     },
     {
-      "arxiv_id": "2611.37254",
-      "url": "https://arxiv.org/abs/2611.37254",
-      "title": "Angular-Momentum Detector Operators in Massless Yukawa Theory",
-      "authors": [
-        "Fu, Mian",
-        "Zhu, Hua Xing",
-        "Zhuang, Hong-Hao"
-      ],
-      "date": "2026/11/27",
-      "abstract_excerpt": "Angular-momentum flux with directional resolution at null infinity can provide a new experimental probe of quantum field theory compared with energy flux. We construct angular-momentum detector operators for massless scalar and Dirac fields, which in principle can be realized as ",
-      "status": "AUDITED_QUEUED_FOR_FORMALIZATION",
-      "hub_contributions": [],
-      "audit_note": "Wave R (STAGED/VERIFIED): Arbitrary-D distributional Ward & NLO decomposition, observer-independent doubly transverse finite spin remainder, radial-projection dichotomy, alpha_Y*=2/3, NLO backflow window [1/3, 2], tridiagonal Legendre-Jacobi spectrum & universal (1-u)^k backflow (8/8 Lean 0 Classical.choice)."
-    },
-    {
       "arxiv_id": "2611.37441",
       "url": "https://arxiv.org/abs/2611.37441",
       "title": "Topological Inflation from a Modular Symmetry",
@@ -406,22 +429,7 @@
       "abstract_excerpt": "We show that topological inflation arises naturally from modular symmetry in supergravity. The central element of $\\mathrm{SL}(2,\\mathbb{Z})$ acts as $\\phi\\to-\\phi$ on an inflaton field $\\phi$ of odd modular weight, providing the required $\\mathbb{Z}_2$ symmetry for topological i",
       "status": "AUDITED_QUEUED_FOR_FORMALIZATION",
       "hub_contributions": [],
-      "audit_note": "Downloaded & audited in MSI scout pipeline; queued for formalization/extension with full author attribution."
-    },
-    {
-      "arxiv_id": "2611.37723",
-      "url": "https://arxiv.org/abs/2611.37723",
-      "title": "$\\mathcal{N}=2^*$ Partition Function on $\\mathbb{S}^4$ and Gauss-deformed Zeta functions",
-      "authors": [
-        "Alezraa, Timothé",
-        "Hohenegger, Stefan",
-        "Kimura, Taro"
-      ],
-      "date": "2026/11/27",
-      "abstract_excerpt": "Using localisation techniques, the partition function of $\\mathcal{N}=2^*$ Super-Yang-Mills theory on $\\mathbb{S}^4$ with gauge group $U(2)$, can be computed explicitly in integral form. At any fixed order in the mass expansion, its contributions take the form of asymptotic serie",
-      "status": "AUDITED_QUEUED_FOR_FORMALIZATION",
-      "hub_contributions": [],
-      "audit_note": "Wave R (STAGED/VERIFIED): Universal all-depth s=r inclusion-exclusion divergence cancellation c_{r,k}=(-1)^k 2^{r-1}C(r,k)/r!, F_2^{r-1} character completeness (r=4 quartic +24 obstruction), 4-defect depth-3 repair (eliminating +11/16 zeta_2^2 zeta_3 leak, matching 1890 zeta_3^3 & -85050 zeta_3^2 zeta_5), 18->3 cutoff-free collapse & Borel identity (7/7 Lean 0 Classical.choice, 2 axiom-free)."
+      "audit_note": "Wave T (VERIFIED_IN_HUB): Exact SL(2,Z) stabilizers (4 at i, 6 at omega) & k_phi=3 minimality, eq.(20) certification, quartic degeneracy-breaking Delta_alpha6=-c*kap/32+g4*g/4, non-truncated trapping quadratic & g_trap*=1-1/sqrt(2), reheating u*=2/3 & even/odd-h 4x/2x boost (7/7 Lean 0 Classical.choice, 3 axiom-free)."
     },
     {
       "arxiv_id": "2611.38136",
@@ -466,7 +474,7 @@
       "abstract_excerpt": "The atomic space group $G_{\\rm lat}$ underlies the classification of electronic states, band degeneracies, and phase transitions. To what extent does atomic geometry determine electronic site equivalence? We combine group-theoretical analysis with the Landau free energy to descri",
       "status": "AUDITED_QUEUED_FOR_FORMALIZATION",
       "hub_contributions": [],
-      "audit_note": "Audited: Electronic symmetry beyond crystallographic space groups (spin-space / projective magnetic representations). Queued for formalization."
+      "audit_note": "Wave U (VERIFIED_IN_HUB): Landau double-well condensation gain (r<MR), BCC Pm-3m <| Im-3m index-2 normality, generalized all-period close-packed layer-gauge IFF (recovering ABAB<->ABAC [0,0,0,-2] & all 20 L=6 zero-chirality stackings), hidden exchange g(k) & Kramers orthogonality (7/7 Lean 0 Classical.choice, 3 axiom-free)."
     },
     {
       "arxiv_id": "2611.39079",
@@ -518,7 +526,7 @@
       "abstract_excerpt": "The inert doublet model is a two-Higgs-doublet extension of the Standard Model. Its scalar potential can support both an inert vacuum and an inert-like vacuum, distinguished by which doublet condenses. Using the degenerate limit of these vacua as a reference, we study how electro",
       "status": "AUDITED_QUEUED_FOR_FORMALIZATION",
       "hub_contributions": [],
-      "audit_note": "Downloaded & audited in MSI scout pipeline; queued for formalization/extension with full author attribution."
+      "audit_note": "Wave U (VERIFIED_IN_HUB): Universal BPS wall saturation (T0/sqrt2=2/3, J/I=6), exact Phase-F first-order latent boundary b(1-h^2/(a(a-b))), YM uplift integral -1/3, baby Skyrme 64/3, Derrick AM-GM & Phase-B4 meron charges q_N+q_S=1 (7/7 Lean 0 Classical.choice)."
     },
     {
       "arxiv_id": "2611.41736",
