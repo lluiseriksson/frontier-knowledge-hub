@@ -1,0 +1,171 @@
+{
+  "authors": "Oren Dubin, Yuval Peled",
+  "pillar1_min_core_order": {
+    "complement_6edge_graphs_checked": 18,
+    "moser_cone_sharpness": [
+      {
+        "N": 7,
+        "d": 2,
+        "edges": 11,
+        "min_deg": 3
+      },
+      {
+        "N": 8,
+        "d": 3,
+        "edges": 18,
+        "min_deg": 4
+      },
+      {
+        "N": 9,
+        "d": 4,
+        "edges": 26,
+        "min_deg": 5
+      },
+      {
+        "N": 10,
+        "d": 5,
+        "edges": 35,
+        "min_deg": 6
+      }
+    ],
+    "wsat_found": 0
+  },
+  "pillar2_phantom_core_atomic": {
+    "cone_phantom_families": [
+      {
+        "N": 6,
+        "cone_phantom_count": 45,
+        "d": 2
+      },
+      {
+        "N": 7,
+        "cone_phantom_count": 315,
+        "d": 3
+      },
+      {
+        "N": 8,
+        "cone_phantom_count": 1260,
+        "d": 4
+      },
+      {
+        "N": 9,
+        "cone_phantom_count": 3780,
+        "d": 5
+      }
+    ],
+    "d2_census": [
+      {
+        "atomic": 1,
+        "core_atomic": 0,
+        "core_wsat": 0,
+        "min_K4_wsat": 1,
+        "n": 3,
+        "phantom_total": 0
+      },
+      {
+        "atomic": 6,
+        "core_atomic": 0,
+        "core_wsat": 0,
+        "min_K4_wsat": 6,
+        "n": 4,
+        "phantom_total": 0
+      },
+      {
+        "atomic": 100,
+        "core_atomic": 0,
+        "core_wsat": 0,
+        "min_K4_wsat": 100,
+        "n": 5,
+        "phantom_total": 0
+      },
+      {
+        "atomic": 3330,
+        "core_atomic": 45,
+        "core_wsat": 0,
+        "min_K4_wsat": 3285,
+        "n": 6,
+        "phantom_total": 45
+      }
+    ]
+  },
+  "pillar3_4_egf_sharpening_and_collapse": {
+    "analytic_tail_collapse_d8_to_11": [
+      {
+        "analytic_margin_gt_0": true,
+        "d": 8
+      },
+      {
+        "analytic_margin_gt_0": true,
+        "d": 9
+      },
+      {
+        "analytic_margin_gt_0": true,
+        "d": 10
+      },
+      {
+        "analytic_margin_gt_0": true,
+        "d": 11
+      }
+    ],
+    "sharpened_gaps_d2_to_10": [
+      {
+        "d": 2,
+        "gain_ratio": "17577/10000",
+        "gamma_DP": "7/500",
+        "gamma_cert": "24609/1000000"
+      },
+      {
+        "d": 3,
+        "gain_ratio": "6661/5000",
+        "gamma_DP": "93/1000",
+        "gamma_cert": "123903/1000000"
+      },
+      {
+        "d": 4,
+        "gain_ratio": "72941/10000",
+        "gamma_DP": "7/200",
+        "gamma_cert": "127647/500000"
+      },
+      {
+        "d": 5,
+        "gain_ratio": "3471/2000",
+        "gamma_DP": "109/500",
+        "gamma_cert": "47293/125000"
+      },
+      {
+        "d": 6,
+        "gain_ratio": "12857/10000",
+        "gamma_DP": "421/1000",
+        "gamma_cert": "270643/500000"
+      },
+      {
+        "d": 7,
+        "gain_ratio": "2643/2500",
+        "gamma_DP": "319/500",
+        "gamma_cert": "674519/1000000"
+      },
+      {
+        "d": 8,
+        "gain_ratio": "10333/10000",
+        "gamma_DP": "777/1000",
+        "gamma_cert": "100367/125000"
+      },
+      {
+        "d": 9,
+        "gain_ratio": "26/25",
+        "gamma_DP": "449/500",
+        "gamma_cert": "58371/62500"
+      },
+      {
+        "d": 10,
+        "gain_ratio": "10587/10000",
+        "gamma_DP": "1009/1000",
+        "gamma_cert": "213663/200000"
+      }
+    ]
+  },
+  "sha256_canonical": "2108cd55cfdef808f08aa1201c0aefc529a952d9bbfb037f7f215373aa6f5378",
+  "status": "ALL PASS",
+  "target_paper": "arXiv:2612.01128",
+  "title": "On the structure of minimally K_r-weakly saturated graphs"
+}

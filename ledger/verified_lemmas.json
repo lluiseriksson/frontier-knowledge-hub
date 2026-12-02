@@ -14608,6 +14608,43 @@
         "catalan_exceeds_sf_2_pow_bound",
         "exact_b_n_table_and_sf_dominance"
       ]
+    },
+    {
+      "id": "SWEEP-346-MIN-KR-WSAT-STRUCTURE-SHARP",
+      "date": "2026-12-02",
+      "sweep": 346,
+      "contribution": 328,
+      "opportunity_id": "OPP-2026-12-02-374",
+      "target_paper": "arXiv:2612.01128",
+      "node": "msi-knowledge-scout",
+      "lean_file": "contributions/2026-12-02_min_kr_wsat_structure_sharp/lean/MinKrWsatStructureSharp.lean",
+      "lean_version": "4.36.0",
+      "theorem_count": 20,
+      "classical_choice": 0,
+      "verifier": "contributions/2026-12-02_min_kr_wsat_structure_sharp/src/verify_min_kr_wsat_structure_sharp.py",
+      "certificate_sha256": "2108cd55cfdef808f08aa1201c0aefc529a952d9bbfb037f7f215373aa6f5378",
+      "theorems": [
+        "min_core_n_eq_d4_edge_count",
+        "min_core_separator_split_forced_2_2",
+        "min_core_separator_missing_exactly_two_edges",
+        "min_core_no_edge_percolates_cross",
+        "min_core_no_edge_percolates_inside_S_adj",
+        "min_core_no_edge_percolates_inside_S_disj",
+        "moser_cone_exact_edge_and_degree",
+        "moser_spindle_k4_percolation_cert",
+        "cone_phantom_core_atomic_multiplicities",
+        "cone_phantom_forced_cone_degrees",
+        "k33_and_prism_zero_k4_percolation",
+        "phantom_count_n6_exact_45",
+        "cone_phantom_lower_bound_all_d",
+        "non_containment_remaining_atom",
+        "non_containment_binom_strict_saving",
+        "quasiconvex_entropy_derivative_cancel",
+        "separator_edge_count_identity",
+        "atom_count_and_degree_sum_identity",
+        "certified_gain_ratios_over_dp",
+        "dp_d11_threshold_obstruction_at_d10"
+      ]
     }
   ],
   "updated_at": "2026-12-02T15:22:42Z",
