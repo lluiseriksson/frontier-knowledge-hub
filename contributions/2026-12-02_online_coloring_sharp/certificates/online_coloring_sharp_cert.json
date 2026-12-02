@@ -1,0 +1,91 @@
+{
+  "authors": "Xin Li, Yaqiao Li",
+  "paper": "arXiv:2611.39505",
+  "sha256": "cca7d45c33f4f1cc9a2fc6555977e27ecc68bed4887eb44ba211b561df22a516",
+  "status": "ALL PASS",
+  "theorem1_clique_seed": {
+    "analytic_coeff_lt_7_over_4": true,
+    "analytic_coeff_ub_exact": "10570662841/6056211088",
+    "ex_1024": "380089/20950240",
+    "ex_16": "223/290",
+    "ex_24310": "106073012/109372315455",
+    "ex_64": "5309/23240",
+    "speedup_1024_gt_2p69": true,
+    "speedup_24310_gt_3p18": true
+  },
+  "theorem2_large_k_constant": {
+    "asymptotic_constant": 4,
+    "ub_17_approx_milli": 67022,
+    "ub_gen_lt_27_over_4": true,
+    "ub_gen_num_over_den_approx_milli": 67277
+  },
+  "theorem3_small_k_exponents": {
+    "T_1024": 63833975,
+    "T_24310": 1141985742,
+    "exponents": {
+      "k=3": {
+        "exact_1e8_floor": 20234877,
+        "new_certified": "35/173",
+        "paper_4dec_ref": "2023/10000",
+        "paper_thm3": "18/89"
+      },
+      "k=4": {
+        "exact_1e8_floor": 29456661,
+        "new_certified": "43/146",
+        "paper_4dec_ref": "184/625",
+        "paper_thm3": "5/17"
+      },
+      "k=5": {
+        "exact_1e8_floor": 35099825,
+        "new_certified": "53/151",
+        "paper_4dec_ref": "3509/10000",
+        "paper_thm3": "7/20"
+      },
+      "k=6": {
+        "exact_1e8_floor": 40293301,
+        "new_certified": "56/139",
+        "paper_4dec_ref": "1007/2500",
+        "paper_thm3": "154/383"
+      },
+      "k=7": {
+        "exact_1e8_floor": 43687837,
+        "new_certified": "38/87",
+        "paper_4dec_ref": "4367/10000",
+        "paper_thm3": "17/39"
+      },
+      "k=8": {
+        "exact_1e8_floor": 46216300,
+        "new_certified": "61/132",
+        "paper_4dec_ref": "4619/10000",
+        "paper_thm3": "6/13"
+      }
+    },
+    "finite_table_margins": {
+      "all_k_ge_12_const_27_over_4": {
+        "argmin_k": 12,
+        "min_margin": 133009208
+      },
+      "all_k_ge_4_const_31_over_4": {
+        "argmin_k": 4,
+        "min_margin": 18249728
+      },
+      "all_k_ge_9_const_29_over_4": {
+        "argmin_k": 10,
+        "min_margin": 25499904
+      }
+    },
+    "k5_orbits_and_65_centers_ok": true,
+    "q4_new": 469,
+    "q4_paper": 140,
+    "q8_new": 2828,
+    "q8_paper": 1540
+  },
+  "theorem4_sparse_selector": {
+    "combined_boost_exact": "64/11",
+    "core_boost_exact": "4/1",
+    "thinning_opt": "1/4",
+    "thinning_paper": "11/64"
+  },
+  "title": "New stronger bounds for online coloring k-colorable graphs",
+  "zero_float_exact_Q": true
+}
