@@ -1028,6 +1028,14 @@ lean -DwarningAsError=true contributions/2026-12-02_median-pa-dominance-disproof
 python -W error contributions/2026-12-02_schatten-ball-closed-form-2cut-gww-transitions-global-duality-and-curvature-reciprocity/src/verify_schatten_ball_sharp.py
 lean -DwarningAsError=true contributions/2026-12-02_schatten-ball-closed-form-2cut-gww-transitions-global-duality-and-curvature-reciprocity/lean/SchattenBallSharp.lean
 
+# Contribution #187 (arXiv:2611.41149 Hauke-Treuer & Munsch Rough GCD Sums: 11.16x Theorem 4 compression (20 -> log 6 + eps) + iterated-log cascade for Theorem 2, sub-polynomial Open-Problem breakthrough in Theorem 5 (T=exp(log N/exp((sqrt(6)+eta)sqrt(log log N * log log log N)))), exact constant-1 layer-cake Lemma 3.5, & Brownian-RKHS sharpness of Lemma 4.1; OPP-2026-12-02-224)
+python -W error contributions/2026-12-02_rough-gcd-log6-compression-subpolynomial-theorem5-and-rkhs-sharpness/src/verify_rough_gcd_sharp.py
+lean -DwarningAsError=true contributions/2026-12-02_rough-gcd-log6-compression-subpolynomial-theorem5-and-rkhs-sharpness/lean/RoughGCDSharp.lean
+
+# Contribution #188 (arXiv:2611.41176 Mamleev-Shapko 2-Quasi-Bisections: zero-gap spectral step <= 2 for ALL boundary-free subcubic forests (83 trees n<=10), all-4-signature sharpness of Lemma 5, odd-order subcubic 3-quasi-bisection & exact 1-quasi-bisection on odd cacti, rigid K_{3,3}-subdivided realization B_7, & axiom-free kernel-verified cubic sharpness on Petersen & bridged G_22; OPP-2026-12-02-225)
+python -W error contributions/2026-12-02_quasibisection-forest-step2-odd-cacti-b7-realization-and-cubic-sharpness/src/verify_quasibisection_sharp.py
+lean -DwarningAsError=true contributions/2026-12-02_quasibisection-forest-step2-odd-cacti-b7-realization-and-cubic-sharpness/lean/QuasiBisectionSharp.lean
+
 # Run full hub integrity suite
 python scripts/verify_hub.py --with-lean
 ```

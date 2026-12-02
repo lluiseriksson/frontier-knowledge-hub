@@ -8539,6 +8539,72 @@
       "sha256_16": "522652ef247f91a7",
       "classical_choice_free": true,
       "verified_at": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-ROUGH-GCD-LOG6-AND-SUBPOLY-THM5",
+      "title": "11.16x Exponent Compression (20 -> log 6) in Theorem 4 and Sub-Polynomial Quantified-eps Breakthrough in Theorem 5 for Rough GCD Sums",
+      "paper": "arXiv:2611.41149",
+      "contribution": "contributions/2026-12-02_rough-gcd-log6-compression-subpolynomial-theorem5-and-rkhs-sharpness",
+      "lean_file": "contributions/2026-12-02_rough-gcd-log6-compression-subpolynomial-theorem5-and-rkhs-sharpness/lean/RoughGCDSharp.lean",
+      "lean_theorems": [
+        "RoughGCDSharp.divisor_power_sum_collapse",
+        "RoughGCDSharp.lemma34_falling_factorial_sharp",
+        "RoughGCDSharp.theorem4_constant_compression_log6",
+        "RoughGCDSharp.theorem5_quantified_eps_balance"
+      ],
+      "verifier": "contributions/2026-12-02_rough-gcd-log6-compression-subpolynomial-theorem5-and-rkhs-sharpness/src/verify_rough_gcd_sharp.py",
+      "sha256_16": "93800eef73f567c9",
+      "classical_choice_free": true,
+      "verified_at": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-ROUGH-GCD-LAYER-CAKE-AND-RKHS",
+      "title": "Exact Constant-1 Layer-Cake Upgrade of Lemma 3.5 and Brownian-RKHS Lagrange Deficit & Sharp Theta_opt Refinement of Lemma 4.1",
+      "paper": "arXiv:2611.41149",
+      "contribution": "contributions/2026-12-02_rough-gcd-log6-compression-subpolynomial-theorem5-and-rkhs-sharpness",
+      "lean_file": "contributions/2026-12-02_rough-gcd-log6-compression-subpolynomial-theorem5-and-rkhs-sharpness/lean/RoughGCDSharp.lean",
+      "lean_theorems": [
+        "RoughGCDSharp.layer_cake_min_exact_identity",
+        "RoughGCDSharp.lemma41_lagrange_deficit_nonneg",
+        "RoughGCDSharp.lemma41_theta_sharp_refinement"
+      ],
+      "verifier": "contributions/2026-12-02_rough-gcd-log6-compression-subpolynomial-theorem5-and-rkhs-sharpness/src/verify_rough_gcd_sharp.py",
+      "sha256_16": "93800eef73f567c9",
+      "classical_choice_free": true,
+      "verified_at": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-QUASIBISECTION-FOREST-STEP2-AND-ODD",
+      "title": "Zero-Gap Spectral Step 2 for All Boundary-Free Subcubic Forests, All-4-Signature Sharpness of Lemma 5, and Odd-Order Cactus 1-Quasi-Bisections",
+      "paper": "arXiv:2611.41176",
+      "contribution": "contributions/2026-12-02_quasibisection-forest-step2-odd-cacti-b7-realization-and-cubic-sharpness",
+      "lean_file": "contributions/2026-12-02_quasibisection-forest-step2-odd-cacti-b7-realization-and-cubic-sharpness/lean/QuasiBisectionSharp.lean",
+      "lean_theorems": [
+        "QuasiBisectionSharp.odd_symmetric_gap4_hits_pm1",
+        "QuasiBisectionSharp.odd_order_3quasibisection_from_even",
+        "QuasiBisectionSharp.deg2_zero_bisection_to_1quasibisection",
+        "QuasiBisectionSharp.forest_leaf_flip_repair_step2",
+        "QuasiBisectionSharp.lemma5_sharpness_all_four_signatures"
+      ],
+      "verifier": "contributions/2026-12-02_quasibisection-forest-step2-odd-cacti-b7-realization-and-cubic-sharpness/src/verify_quasibisection_sharp.py",
+      "sha256_16": "33099c3754c92b3d",
+      "classical_choice_free": true,
+      "verified_at": "2026-12-02"
+    },
+    {
+      "id": "LEM-2026-12-02-QUASIBISECTION-B7-AND-CUBIC-SHARPNESS",
+      "title": "Exact Rigid Opposite-Profile Realization B_7 (K_{3,3}-Subdivided) and Kernel-Verified Cubic Sharpness (Petersen & Bridged G_22)",
+      "paper": "arXiv:2611.41176",
+      "contribution": "contributions/2026-12-02_quasibisection-forest-step2-odd-cacti-b7-realization-and-cubic-sharpness",
+      "lean_file": "contributions/2026-12-02_quasibisection-forest-step2-odd-cacti-b7-realization-and-cubic-sharpness/lean/QuasiBisectionSharp.lean",
+      "lean_theorems": [
+        "QuasiBisectionSharp.b7_k33_subdivided_rigid_opposite_profile",
+        "QuasiBisectionSharp.petersen_and_g22_no_exact_bisection"
+      ],
+      "verifier": "contributions/2026-12-02_quasibisection-forest-step2-odd-cacti-b7-realization-and-cubic-sharpness/src/verify_quasibisection_sharp.py",
+      "sha256_16": "33099c3754c92b3d",
+      "classical_choice_free": true,
+      "verified_at": "2026-12-02"
     }
   ],
   "updated_at": "2026-12-02T01:08:34Z",
