@@ -249,6 +249,7 @@ gh api repos/lluiseriksson/frontier-knowledge-hub/contents/dispatch/agent_opport
 | 181 | **Degree-Bounded Graphs** (`arXiv:2611.41156`, Tomon) | **4x** $\mathrm{db}(G)$ collapse (`28 -> <9` unchanged $\kappa=2$, **`<7`** at $\kappa=6$) & **4x** anticomplete sharpening (`4n^2/r -> n^2/r` via $\alpha_r+\beta_r\le 1$); Lemma 3.2 **$n^{1-c/3} \to n^{1-c/2}$** at $\mathrm{db}\le 6$; super-exponential LP-duality collapses in Lemmas 5.4 (`16(4k)^k -> 12*5^k`) & 6.4 (`(1000k)^k k^{k+1}/2 -> (512+2k)^k`, $c_1=1/8$, $2.75\times 10^{23}\times$ at $k=10$); **12/12 zero-`Classical.choice` Lean 4.36.0** | [`NOTE`](contributions/2026-12-02_degree_bounded_indep_sharp/NOTE.md) · [`verify`](contributions/2026-12-02_degree_bounded_indep_sharp/src/verify_degree_bounded_indep_sharp.py) · [`Lean`](contributions/2026-12-02_degree_bounded_indep_sharp/lean/DegreeBoundedIndepSharp.lean) |
 | 182 | [2026-12-02_perfect_code_repair_sharp](contributions/2026-12-02_perfect_code_repair_sharp/NOTE.md) | `arXiv:2611.41121` (Paleta, Perfect Code Repair) | **Open Problems 1, 3 & 4 resolved:** exact $M(n)=\lceil(2n-1)/3\rceil$ ($\forall n\ge 2$), unbounded linear spread $\sigma_R=2r=\frac{2}{5}(n-4)$, connected irreparable $d$-regular graphs ($\forall d\ge 3$); `12/12` Lean 4.36 (`0 Classical.choice`) |
 | 183 | [2026-12-02_caoh_regret_sharp](contributions/2026-12-02_caoh_regret_sharp/NOTE.md) | `arXiv:2611.41020` (Ha & Luo, COLT 2026 CAOH) | **`162.14×` self-play collapse:** $5120\to 31.58\sqrt{n}\log d$ ($\beta: 128\to 20\sqrt{n}$), **`38.15×` unchanged-algo collapse** ($\le 134.19$), **`2.37×`–`2.74×` adversarial collapse** ($9\to 3.79/3.49\sqrt{T\log d}$); `13/13` Lean 4.36 (`0 Classical.choice`) |
+| 184 | [2026-12-02_cvrp_load_exponent_sharp](contributions/2026-12-02_cvrp_load_exponent_sharp/NOTE.md) | `arXiv:2611.40742` (Exact CVRP, Base-2 Exponential) | **Universal load exponent** $\gamma: 1-\log_3 2\approx 0.36907\to >0.37013$ (within $2.3\times 10^{-7}$ of exact single-anchor ceiling $\gamma_{1/2}$; $\gamma(\theta)\to 1/2$), Line-230 benchmark $1.90025^n\to 1.87576^n$, optimal threshold grid (**`2.885×`** asymp.), `2.701715^n`; `12/12` Lean 4.36 (`0 Classical.choice`) |
 ---
 
 ## Reproducing Local Verification
@@ -1039,6 +1040,8 @@ lean -DwarningAsError=true contributions/2026-12-02_quasibisection-forest-step2-
 
 python -W error contributions/2026-12-02_caoh_regret_sharp/src/verify_caoh_regret_sharp.py
 lean -DwarningAsError=true contributions/2026-12-02_caoh_regret_sharp/lean/CaohRegretSharp.lean
+python -W error contributions/2026-12-02_cvrp_load_exponent_sharp/src/verify_cvrp_load_exponent_sharp.py
+lean -DwarningAsError=true contributions/2026-12-02_cvrp_load_exponent_sharp/lean/CvrpLoadExponentSharp.lean
 # Run full hub integrity suite
 python scripts/verify_hub.py --with-lean
 ```

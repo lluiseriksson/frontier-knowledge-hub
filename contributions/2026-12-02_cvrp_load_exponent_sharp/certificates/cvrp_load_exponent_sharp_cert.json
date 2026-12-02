@@ -1,0 +1,192 @@
+{
+  "sha256": "346888a1f6e20bd79f1ae84d5f04ea45366a8d48fcdbd79e404d9818b3e39102",
+  "target_paper": "arXiv:2611.40742",
+  "theorem1_universal_and_adaptive_load": {
+    "author_gamma_ub": "36907025/10^8",
+    "min_interval_gamma_lb": "37013039/10^8",
+    "seven_interval_cover": [
+      {
+        "c": "5/2",
+        "gamma_lb": "3712265/10^7",
+        "interval": "(0, 1/3]",
+        "lambda1": "1"
+      },
+      {
+        "c": "27/10",
+        "gamma_lb": "3701747/10^7",
+        "interval": "(1/3, 9/25]",
+        "lambda1": "1"
+      },
+      {
+        "c": "3",
+        "gamma_lb": "3710217/10^7",
+        "interval": "(9/25, 9/20]",
+        "lambda1": "53/50"
+      },
+      {
+        "c": "14/5",
+        "gamma_lb": "3710416/10^7",
+        "interval": "(9/20, 49/100]",
+        "lambda1": "121/100"
+      },
+      {
+        "c": "27/10",
+        "gamma_lb": "3702240/10^7",
+        "interval": "(49/100, 499/1000]",
+        "lambda1": "31/25"
+      },
+      {
+        "c": "31/10",
+        "gamma_lb": "3701303/10^7",
+        "interval": "(499/1000, 1/2]",
+        "lambda1": "11/10"
+      },
+      {
+        "c": "17/5",
+        "gamma_lb": "3701305/10^7",
+        "interval": "(1/2, 1]",
+        "lambda1": "1"
+      }
+    ],
+    "theta_adaptive_samples": [
+      {
+        "c": "71/50",
+        "gamma_lb": "425874/10^6",
+        "theta": "1/20"
+      },
+      {
+        "c": "163/100",
+        "gamma_lb": "404785/10^6",
+        "theta": "1/10"
+      },
+      {
+        "c": "2",
+        "gamma_lb": "383226/10^6",
+        "theta": "1/5"
+      },
+      {
+        "H0_excluded": true,
+        "c": "5",
+        "gamma_lb": "421838/10^6",
+        "theta": "3/5"
+      },
+      {
+        "H0_excluded": true,
+        "c": "47/10",
+        "gamma_lb": "461730/10^6",
+        "theta": "7/10"
+      },
+      {
+        "H0_excluded": true,
+        "c": "47/10",
+        "gamma_lb": "488631/10^6",
+        "theta": "4/5"
+      },
+      {
+        "H0_excluded": true,
+        "c": "22/5",
+        "gamma_lb": "496585/10^6",
+        "theta": "9/10"
+      }
+    ],
+    "universal_certified_gamma": "37013/100000"
+  },
+  "theorem2_ceiling_and_line230_benchmark": {
+    "finite_n_exact_counts": [
+      {
+        "best_a_new": 1,
+        "best_a_old": 1,
+        "max_family_new": 512,
+        "max_family_old": 512,
+        "n": 10
+      },
+      {
+        "best_a_new": 2,
+        "best_a_old": 2,
+        "max_family_new": 262144,
+        "max_family_old": 380928,
+        "n": 20
+      },
+      {
+        "best_a_new": 3,
+        "best_a_old": 3,
+        "max_family_new": 134217728,
+        "max_family_old": 208142336,
+        "n": 30
+      },
+      {
+        "best_a_new": 4,
+        "best_a_old": 3,
+        "max_family_new": 68719476736,
+        "max_family_old": 137438953472,
+        "n": 40
+      }
+    ],
+    "line230_base_ub": "1.87576 (vs author 1.90025)",
+    "line230_uniform_gamma_bracket": [
+      "462663/1000000",
+      "57833/125000"
+    ],
+    "single_anchor_ceiling_bracket": [
+      "46266327/125000000",
+      "370130617/1000000000"
+    ]
+  },
+  "theorem3_optimal_geometric_thresholds": {
+    "Dmax": 1048576,
+    "asymptotic_worst_case_factor_lb": "28853/10000",
+    "b65_reduction_at_2_20": "270/100",
+    "cumulative_b1_to_64_reduction": "190/100",
+    "selected_b_rows": [
+      {
+        "author_count": 41,
+        "b": 2,
+        "optimal_count": 21,
+        "reduction_factor": "195/100"
+      },
+      {
+        "author_count": 77,
+        "b": 3,
+        "optimal_count": 33,
+        "reduction_factor": "233/100"
+      },
+      {
+        "author_count": 145,
+        "b": 5,
+        "optimal_count": 58,
+        "reduction_factor": "250/100"
+      },
+      {
+        "author_count": 273,
+        "b": 9,
+        "optimal_count": 104,
+        "reduction_factor": "262/100"
+      },
+      {
+        "author_count": 513,
+        "b": 17,
+        "optimal_count": 192,
+        "reduction_factor": "267/100"
+      },
+      {
+        "author_count": 961,
+        "b": 33,
+        "optimal_count": 356,
+        "reduction_factor": "269/100"
+      },
+      {
+        "author_count": 1793,
+        "b": 65,
+        "optimal_count": 663,
+        "reduction_factor": "270/100"
+      }
+    ]
+  },
+  "theorem4_tightened_conv_base": {
+    "author_base": "2.70172",
+    "tau_exact": "1157/4000",
+    "tightened_base": "540343/200000",
+    "verified_all_five_inequalities": true
+  },
+  "title": "Exact Capacitated Vehicle Routing in Base-Two Exponential Time"
+}
