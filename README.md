@@ -986,6 +986,14 @@ lean -DwarningAsError=true contributions/2026-12-01_mobius-domino-odd-height-bij
 python -W error contributions/2026-12-01_forest-independent-domination-prefix-breakdown-and-sharp-ratios/src/verify_forest_domination_sharp.py
 lean -DwarningAsError=true contributions/2026-12-01_forest-independent-domination-prefix-breakdown-and-sharp-ratios/lean/ForestDominationSharp.lean
 
+# Contribution #181 (arXiv:2611.41115 Wang All-Transvection Walk: all-q SL_n(F_q) quotient-fiber & hybrid LSI theorem breaking Remark 2.5 with O((log q)/q) excess (< 2.03 large-n), universal strict lower bound C_LS > log|SL_n(F_q)| & K_{3,3} upgrade > 2.074413, & exact 3-term Erdos-Borwein/Euler q=2 refinement; OPP-2026-12-02-214)
+python -W error contributions/2026-12-02_transvection-walk-slnq-all-q-lsi-erdos-borwein-and-strict-lower-bound/src/verify_transvection_lsi_sharp.py
+lean -DwarningAsError=true contributions/2026-12-02_transvection-walk-slnq-all-q-lsi-erdos-borwein-and-strict-lower-bound/lean/TransvectionLSISharp.lean
+
+# Contribution #182 (arXiv:2611.41468 Lee SDAKM: exact Dual-Anchoring conservation law, unique AM-GM bias optimum, & universal Fact 1 log-barrier sum W_i >= ln(1/R_K), optimal beta*(r)=(3r-2)/(r-1) (beta*(2)=4, 2.25x-2.81x Fact 1 collapse), disjoint-support L_r variance halving sum c^2 <= alpha/(2-alpha), & K-adaptive D_K->1 b-penalty collapse (82.9x total at b=0); OPP-2026-12-02-215)
+python -W error contributions/2026-12-02_sdakm-log-barrier-optimal-schedule-variance-halving-and-b-collapse/src/verify_sdakm_sharp.py
+lean -DwarningAsError=true contributions/2026-12-02_sdakm-log-barrier-optimal-schedule-variance-halving-and-b-collapse/lean/SDAKMSharp.lean
+
 # Run full hub integrity suite
 python scripts/verify_hub.py --with-lean
 ```
