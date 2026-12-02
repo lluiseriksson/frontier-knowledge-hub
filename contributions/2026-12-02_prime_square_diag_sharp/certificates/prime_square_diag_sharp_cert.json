@@ -1,0 +1,123 @@
+{
+  "author": "Irina Yaroshevskaya",
+  "overall": "ALL PASS",
+  "paper": "arXiv:2612.00975",
+  "theorem1_sharp_bounds": {
+    "bound_comparisons_s3": [
+      {
+        "delta": "1/50",
+        "new_log2_bound": 324,
+        "old_log2_bound": 1764,
+        "ratio_exact": "49/9",
+        "s": 3
+      },
+      {
+        "delta": "1/57",
+        "new_log2_bound": 324,
+        "old_log2_bound": 1764,
+        "ratio_exact": "49/9",
+        "s": 3
+      }
+    ],
+    "sample_single_prime": [
+      {
+        "P_p_value": "1/2^3",
+        "a_p": 1,
+        "delta": "1/2",
+        "p": 2,
+        "u_p_exact_exp": 1
+      },
+      {
+        "P_p_value": "1/2^3",
+        "a_p": 1,
+        "delta": "1/3",
+        "p": 2,
+        "u_p_exact_exp": 1
+      },
+      {
+        "P_p_value": "1/2^3",
+        "a_p": 1,
+        "delta": "1/5",
+        "p": 2,
+        "u_p_exact_exp": 1
+      },
+      {
+        "P_p_value": "1/2^5",
+        "a_p": 2,
+        "delta": "1/10",
+        "p": 2,
+        "u_p_exact_exp": 4
+      },
+      {
+        "P_p_value": "1/2^7",
+        "a_p": 3,
+        "delta": "1/50",
+        "p": 2,
+        "u_p_exact_exp": 9
+      },
+      {
+        "P_p_value": "1/2^7",
+        "a_p": 3,
+        "delta": "1/57",
+        "p": 2,
+        "u_p_exact_exp": 9
+      }
+    ],
+    "single_prime_exact_count": 21,
+    "status": "PASS"
+  },
+  "theorem2_shifted_and_collision": {
+    "collision_bench1": {
+      "L": 1418493632083,
+      "max_t": 836987264164
+    },
+    "collision_bench2": {
+      "L": 1046664901372974,
+      "max_t": 93329802745946
+    },
+    "h_witness": {
+      "D_h_exact": "21611019521/1099511627776",
+      "P2_at_n": 7,
+      "P3_at_n": 4,
+      "P5_at_n": 5,
+      "strictly_lt_1_50": true,
+      "v2_of_h_minus_1": 9,
+      "value": "3914458306129929505181663745"
+    },
+    "k_star": {
+      "D_k_star_exact": "50752758169861001567877/2910383045673370361328125",
+      "P2_at_n": 4,
+      "P3_at_n": 7,
+      "P5_at_n": 6,
+      "attained_at_prime": 5,
+      "strictly_lt_1_57": true,
+      "value": "-14057403874393228150222683135"
+    },
+    "status": "PASS"
+  },
+  "theorem3_close_triples_and_first_gap": {
+    "n35_certified_lt_exp_neg_t_half": true,
+    "n35_inv_residual_floor": 3887638,
+    "n35_sorted_periods": [
+      "2^1225",
+      "5^529",
+      "3^784"
+    ],
+    "n35_vector": [
+      -66,
+      650,
+      553
+    ],
+    "status": "PASS",
+    "verified_close_triples": 38
+  },
+  "theorem4_transference_and_quartic": {
+    "alpha_lt_4_5": true,
+    "beta_lt_2_3": true,
+    "quartic_norm_symmetry_verified": true,
+    "reach_boost_factor": "6/5 (+20% reach: 2^(2K)/3 -> (2/5)*2^(2K))",
+    "status": "PASS",
+    "sum_coeff_bound": "37/15 < 5/2 (for all n >= 60)"
+  },
+  "title": "Diagonal Approximation in Prime-Square Chains: A Joint Summary of Results and Computations"
+}
