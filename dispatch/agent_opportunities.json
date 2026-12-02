@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-02T17:16:26Z",
+  "updated_utc": "2026-12-02T17:49:41Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -5320,8 +5320,80 @@
       "sha256": "bee05ee7e1cc9f6abf3c4e099545f7eb8e3d7c48d46bae6af3d8d2045014ca96",
       "lean_theorems": 20,
       "classical_choice_count": 0
+    },
+    {
+      "id": "OPP-2026-12-02-402",
+      "title": "Notify Andrew R. Booker & Andrew V. Sutherland (arXiv:2612.02193): Lean 4 Formalization of prop:swan, lem:parity & S_6 5-Cycle Primitivity for N=1274",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.02193",
+      "contribution": "contributions/2026-12-02_lfunctions-from-nothing-swan-parity-and-13-prym-nonjacobians",
+      "summary": "Formalizes in zero-Classical.choice Lean 4.36.0 (6/6 theorems, 2 axiom-free) + zero-float Python (0/0/0) Booker & Sutherland's prop:swan (including g=2 tameness for all p>=7), lem:parity + E^2 counterexample, exact Theorem 1.1 accounting (1059 classes; 193+13=206 generic), full Table 1 good-prime audit for all 13 Prym non-Jacobians, and an exhaustive 64-subset kernel proof of S_6 5-cycle primitivity for N=1274."
+    },
+    {
+      "id": "OPP-2026-12-02-403",
+      "title": "Notify Firdaus, Barletta & Dytso (arXiv:2612.01667): Pure-Q & Zero-Axiom Lean 4 Certificate for Theorem 2 Constant (0.163028) & KKT/Deconvolution Inequalities",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.01667",
+      "contribution": "contributions/2026-12-02_awgn-amplitude-constrained-a43-support-cardinality-pure-q-and-lean",
+      "summary": "Provides pure-Q (zero-float) and zero-Classical.choice Lean 4.36.0 (5/5 theorems, 2 axiom-free) verification of arXiv:2612.01667: certified 6th-power rational brackets pinning C_* in (0.163027, 0.163029) and Fig. 1's beta=0.4 < beta_max, constructive KKT comparison inequalities (lem:comparison_inequalities), Shannon-McKellips density sandwich (lem:capacity_bounds), and Prop. 1's interior weight shift bound."
+    },
+    {
+      "id": "OPP-2026-12-02-404",
+      "title": "Notify Takashi Noguchi & Tatsuya Terao (arXiv:2612.02081): Pivot-Centered O-Degree Compression Slashing PTAS Exponent Constant from 1457 to 322 (>4.52x)",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.02081",
+      "contribution": "contributions/2026-12-02_square-free-2matching-ptas-pivot-o-degree-compression-1457-to-322",
+      "summary": "Unconditionally sharpens the PTAS exponent constant in arXiv:2612.02081 from c = 2*3^6 - 1 = 1457 down to c = 2*(2*3^4 - 1) = 322 (>4.5248x smaller exponent, shrinking K_eps by 3^{2270/eps}) by centering radius-2 balls at the shared pivot v(u) of S_u = {u v(u), v(u) w(u)} (separation >= 5) and injecting covered deficient vertices into directed O-edges (d_O <= 2) leaving B_H(v(u), 4), plus notes a missing 1-line edge-introduction in Lemma 7 line 521 and formalizes Gallai's nu_4 + rho_4 = 2|V| in Lean 4.36.0 (6/6, 0 Classical.choice, 2 axiom-free) + Python (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-02-405",
+      "title": "Notify Joanna Polcyn & Christian Reiher (arXiv:2612.02101): Unconditional Constant Sharpening of Theorem 1.1 (180 -> 79, >2.30x) and Theorem 5.2 (360 -> 127, >2.83x)",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.02101",
+      "contribution": "contributions/2026-12-02_last-schoen-theorem-adaptive-riemann-sharpening-180-to-79-and-360-to-127",
+      "summary": "Unconditionally sharpens the headline Bogolyubov-Ruzsa codimension constants in arXiv:2612.02101 for every alpha in (0, 1] using zero new lemmas: retaining e^{-D_m/2} from line 1541 of Prop. 4.4 and applying adaptive eps_m = 2m/(CL) with a monotone left-Riemann-sum contradiction over [0, 1/2] slashes Theorem 1.1 from 180 to 24/(1 - log 2) < 79 (>2.301x; and < 87 even treating Prop. 2.3 as a black box), and optimizing delta_m^2 = 3*eps_m - 1/2 slashes Theorem 5.2 from 360 to 24/(1 - 2*log(3/2)) < 127 (>2.836x) with the exact same (1/9)*alpha^18*N^11 representations; verified in pure-Q Python (0/0/0) and Lean 4.36.0 (6/6, 0 Classical.choice, 1 axiom-free)."
+    },
+    {
+      "id": "OPP-2026-12-02-406",
+      "title": "Notify Blagojević, Frick & Sadovek (arXiv:2612.02152): Exact Minimal Dimension d = 2r+2 for Regime (ii.b), r=2 Balance & Lean 4 Verification",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.02152",
+      "contribution": "contributions/2026-12-02_admissible-prescribable-conjecture-exact-minimal-dim-2r-plus-2-and-r2-balance",
+      "summary": "Formalizes the balanced-replacement dichotomy of arXiv:2612.02152 in zero-Classical.choice Lean 4.36.0 (5/5 theorems, 1 axiom-free) + Python (0/0/0), proving universally that regime (ii.b) unbalanced counterexamples exist iff d >= 2r+2 (attained by (2r-2, 2r, ..., 2r)) for r >= 3, that r = 2 admissible tuples always have admissible balanced replacements, and clarifying the exact (1) + (ii.a) => d >= 3r implication on line 282."
+    },
+    {
+      "id": "OPP-2026-12-02-407",
+      "title": "Notify Ilmar Gahramanov (arXiv:2612.02271): Pure-Q Hypervirial Verification Through O(g^5) & Lean 4 Krefl-DU Scaling Equivalence",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.02271",
+      "contribution": "contributions/2026-12-02_beta-ensembles-pnp-relations-hypervirial-pure-q-and-euler-scaling-lean",
+      "summary": "Independently verifies arXiv:2612.02271 (companion to arXiv:2611.41002) via pure-Q symbolic hypervirial recursion through O(g^5) (confirming every rational coefficient in Appendix F and the O(g^4) erratum to [GT]), exact (N,j)<->(B,j) audit confirming the O(hbar) correction to [Krefl1], and zero-Classical.choice Lean 4.36.0 proofs (5/5, 1 axiom-free) of Krefl<->Dunne-Unsal equivalence and the genus-2 residue-preserving flow."
+    },
+    {
+      "id": "OPP-2026-12-02-408",
+      "title": "Notify Bajaj, Fu & Schweller (arXiv:2612.01022): Zero-Dependency Axiom-Free Lean 4 Proof of Strict m < 3 log_3 N + 1 Bound",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.01022",
+      "contribution": "contributions/2026-12-02_probabilistic-line-tile-complexity-positive-ternary-strict-bound-lean",
+      "summary": "Complements arXiv:2612.01022's external-axiom Lean formalization with a completely self-contained, zero-dependency, zero-Classical.choice Lean 4.36.0 proof (4/4 theorems, 1 axiom-free) of the positive-ternary Markov recurrence and universal strict bound 3^{m-1} < N^3 (m < 3 log_3 N + 1 for all N >= 2), plus exact rational Bellman verification over N = 1..2000."
+    },
+    {
+      "id": "OPP-2026-12-02-409",
+      "title": "Notify Zhirui Li & Hong Zhang (arXiv:2612.01951): Exact Z_2^3 70-Alphabet FUP Dichotomy & Zero-Classical.choice Lean 4 Verification",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.01951",
+      "contribution": "contributions/2026-12-02_discrete-fup-higher-dim-z2-cube-classification-and-sylvester-gap",
+      "summary": "Certifies Theorem 1.1 of arXiv:2612.01951 concretely in dimension n = 3 (G_1 = Z_2^3): proves sub-multiplicativity decay, an exact norm-1 orthogonal-subtori necessity witness, a zero-axiom Sylvester minor spectral-gap certificate (7, 33, 119, 49 > 0) for A = B = {0,1,2,4}, and an exhaustive exact-Q classification of all 70 4-element alphabets (6 self-orthogonal planes at norm 1 vs 64 strictly gapped at <= 15/16) in Lean 4.36.0 (4/4, 0 Classical.choice) + Python (0/0/0)."
     }
   ],
-  "updated_at": "2026-12-02T17:16:26Z",
-  "total_opportunities": 398
+  "updated_at": "2026-12-02T17:49:41Z",
+  "total_opportunities": 409
 }
