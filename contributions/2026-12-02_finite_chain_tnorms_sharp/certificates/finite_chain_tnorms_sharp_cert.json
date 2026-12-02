@@ -1,0 +1,124 @@
+{
+  "authors": "Amir Saki, Usef Faghihi",
+  "pillar1_exact_bn_asymptotics": {
+    "I_1_3_beats_275_pct_thm21": true,
+    "I_3_8_beats_278_pct_thm21": true,
+    "alpha_star_bracket": [
+      "370/1000",
+      "371/1000"
+    ],
+    "b_16_to_20": {
+      "16": 45934528103,
+      "17": 1283817948026,
+      "18": 44376502541257,
+      "19": 1897756013216508,
+      "20": 100434747836174148
+    },
+    "b_n_table_2_to_15_match": true,
+    "telescoping_checked_pairs": 100
+  },
+  "pillar2_optimal_checkerboard_q2": [
+    {
+      "free_bits": 1,
+      "h": 1,
+      "m": 3,
+      "tables_verified": 2
+    },
+    {
+      "free_bits": 1,
+      "h": 1,
+      "m": 4,
+      "tables_verified": 2
+    },
+    {
+      "free_bits": 2,
+      "h": 2,
+      "m": 5,
+      "tables_verified": 4
+    },
+    {
+      "free_bits": 2,
+      "h": 2,
+      "m": 6,
+      "tables_verified": 4
+    },
+    {
+      "free_bits": 4,
+      "h": 3,
+      "m": 7,
+      "tables_verified": 16
+    },
+    {
+      "free_bits": 4,
+      "h": 3,
+      "m": 8,
+      "tables_verified": 16
+    },
+    {
+      "free_bits": 6,
+      "h": 4,
+      "m": 9,
+      "tables_verified": 64
+    }
+  ],
+  "pillar3_robbins_exponent_collapse": {
+    "R_14": 9995541355448167482000,
+    "a_15_lt_R_14_gap_factor_floor": 2042416453865,
+    "new_upper_to_lower_ratio_lt_245_pct": true,
+    "robbins_beats_thm21_upper_by_gt_529_pct": true
+  },
+  "pillar4_archimedean_compression_and_zero_ext": [
+    {
+      "G_S0_size_Catalan": 1,
+      "a_n": 1,
+      "a_n_Arch": 1,
+      "c": 0,
+      "ext_zero": 1,
+      "n": 2
+    },
+    {
+      "G_S0_size_Catalan": 1,
+      "a_n": 2,
+      "a_n_Arch": 1,
+      "c": 1,
+      "ext_zero": 2,
+      "n": 3
+    },
+    {
+      "G_S0_size_Catalan": 2,
+      "a_n": 6,
+      "a_n_Arch": 2,
+      "c": 2,
+      "ext_zero": 4,
+      "n": 4
+    },
+    {
+      "G_S0_size_Catalan": 5,
+      "a_n": 22,
+      "a_n_Arch": 6,
+      "c": 3,
+      "ext_zero": 9,
+      "n": 5
+    },
+    {
+      "G_S0_size_Catalan": 14,
+      "a_n": 94,
+      "a_n_Arch": 22,
+      "c": 4,
+      "ext_zero": 20,
+      "n": 6
+    },
+    {
+      "G_S0_size_Catalan": 42,
+      "a_n": 451,
+      "a_n_Arch": 95,
+      "c": 5,
+      "ext_zero": 44,
+      "n": 7
+    }
+  ],
+  "sha256_canonical": "5b30974ebfbe8e42ae6ad913b9a6a5736565951e04f547b3c2c81d2cead63646",
+  "status": "ALL PASS",
+  "target_paper": "arXiv:2612.01228",
+  "title": "The growth and enumeration of triangular norms on finite chains"
+}
