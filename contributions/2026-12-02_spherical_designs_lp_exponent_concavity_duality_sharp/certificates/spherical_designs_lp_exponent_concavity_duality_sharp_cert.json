@@ -1,0 +1,84 @@
+{
+  "overall": "ALL PASS",
+  "part1_exact_small_iota_series": {
+    "Rdes_minus_HB_analytic_coeffs_2_to_6": {
+      "2": "-1/4",
+      "3": "-3/8",
+      "4": "37/96",
+      "5": "45/64",
+      "6": "237/640"
+    },
+    "ell_rem_coeffs_1_to_5": [
+      "-3/2",
+      "5/8",
+      "15/8",
+      "209/64",
+      "-333/160"
+    ],
+    "q_iota_coeffs_1_to_6": [
+      "1/2",
+      "3/4",
+      "1/4",
+      "-9/8",
+      "-51/16",
+      "-15/8"
+    ],
+    "zero_higher_log_terms": true
+  },
+  "part2_global_concavity_and_elliptic": {
+    "moduli_checks": {
+      "1/10": {
+        "ratio_ellVar_over_D2_hi_1e6": 124128,
+        "strict_concavity_and_duality_pass": true
+      },
+      "1/2": {
+        "ratio_ellVar_over_D2_hi_1e6": 380623,
+        "strict_concavity_and_duality_pass": true
+      },
+      "1/4": {
+        "ratio_ellVar_over_D2_hi_1e6": 244985,
+        "strict_concavity_and_duality_pass": true
+      },
+      "3/4": {
+        "ratio_ellVar_over_D2_hi_1e6": 463781,
+        "strict_concavity_and_duality_pass": true
+      },
+      "9/10": {
+        "ratio_ellVar_over_D2_hi_1e6": 492131,
+        "strict_concavity_and_duality_pass": true
+      }
+    },
+    "regime1_exp8_lt_3125": true,
+    "regime1_pi2_over_6_gt_8_5": true,
+    "regime2_60_exp_m12_lt_1_8": true
+  },
+  "part3_self_dual_and_crossing": {
+    "H2_beats_crossing_by_gt_0_03": true,
+    "K_sd_1e9": 1854074677,
+    "R_sd_1e9": 173239484,
+    "g0_1e8": 3264417,
+    "iota_cross_bracket": [
+      "0.194003",
+      "0.194004"
+    ],
+    "iota_sd_1e9": 77326107,
+    "s_sd_1e9": 383996755,
+    "sandwich_checks": {
+      "1/10": {
+        "H2_lo_1e6": 212982,
+        "HB_v_hi_1e6": 216008
+      },
+      "1/2": {
+        "H2_lo_1e6": 661563,
+        "HB_v_hi_1e6": 805684
+      },
+      "1/5": {
+        "H2_lo_1e6": 366924,
+        "HB_v_hi_1e6": 381359
+      }
+    }
+  },
+  "sha256": "bee05ee7e1cc9f6abf3c4e099545f7eb8e3d7c48d46bae6af3d8d2045014ca96",
+  "target_paper": "arXiv:2612.00830",
+  "title": "Global Strict Concavity of Salmon's Spherical Design LP Exponent & Yudin Gap, Exact Analytic Small-iota Series (Zero Higher Log Terms), Modular Legendre Duality, & Elementary Shannon/Bose Sandwich"
+}
