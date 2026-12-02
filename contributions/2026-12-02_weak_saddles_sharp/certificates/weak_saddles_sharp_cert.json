@@ -1,0 +1,224 @@
+{
+  "check_1": {
+    "fig1_saddles": 4,
+    "random_sat_checked": 40,
+    "unsat_c_star": 4,
+    "unsat_tau": 3
+  },
+  "check_2": {
+    "pairs_verified": [
+      {
+        "count": 1,
+        "pair": "I2+I3",
+        "shape": [
+          5,
+          5
+        ]
+      },
+      {
+        "count": 4,
+        "pair": "SAT2+I2",
+        "shape": [
+          4,
+          4
+        ]
+      },
+      {
+        "count": 4,
+        "pair": "SAT2+UNSAT2",
+        "shape": [
+          8,
+          6
+        ]
+      },
+      {
+        "count": 1,
+        "pair": "I2+UNSAT2",
+        "shape": [
+          8,
+          6
+        ]
+      }
+    ]
+  },
+  "check_3": {
+    "A_k3p_saddles": 3,
+    "Diamond_v_sizes": [
+      6,
+      7
+    ],
+    "star_family": [
+      {
+        "col_sizes": [
+          3,
+          4
+        ],
+        "t": 2,
+        "total_sizes": [
+          5,
+          6
+        ]
+      },
+      {
+        "col_sizes": [
+          3,
+          5
+        ],
+        "t": 3,
+        "total_sizes": [
+          5,
+          7
+        ]
+      },
+      {
+        "col_sizes": [
+          3,
+          6
+        ],
+        "t": 4,
+        "total_sizes": [
+          5,
+          8
+        ]
+      },
+      {
+        "col_sizes": [
+          3,
+          7
+        ],
+        "t": 5,
+        "total_sizes": [
+          5,
+          9
+        ]
+      }
+    ]
+  },
+  "check_4": {
+    "cnfs": [
+      {
+        "cnf": "SAT2_2sol",
+        "min_size": 6,
+        "num_saddles": 2,
+        "sat": true
+      },
+      {
+        "cnf": "SAT2_1sol",
+        "min_size": 6,
+        "num_saddles": 1,
+        "sat": true
+      },
+      {
+        "cnf": "SAT2_3sol",
+        "min_size": 6,
+        "num_saddles": 3,
+        "sat": true
+      },
+      {
+        "cnf": "SAT2_has_extra_mhs",
+        "min_size": 6,
+        "num_saddles": 3,
+        "sat": true
+      },
+      {
+        "cnf": "UNSAT2_all4",
+        "min_size": 7,
+        "num_saddles": 4,
+        "sat": false
+      },
+      {
+        "cnf": "UNSAT2_unit",
+        "min_size": 7,
+        "num_saddles": 3,
+        "sat": false
+      }
+    ],
+    "graphs": [
+      {
+        "alpha": 2,
+        "graph": "P4",
+        "min_size": 6,
+        "n": 4,
+        "num_saddles": 3,
+        "tau": 2
+      },
+      {
+        "alpha": 2,
+        "graph": "C4",
+        "min_size": 6,
+        "n": 4,
+        "num_saddles": 2,
+        "tau": 2
+      },
+      {
+        "alpha": 2,
+        "graph": "K3+pendant",
+        "min_size": 6,
+        "n": 4,
+        "num_saddles": 3,
+        "tau": 2
+      },
+      {
+        "alpha": 1,
+        "graph": "K4",
+        "min_size": 7,
+        "n": 4,
+        "num_saddles": 4,
+        "tau": 3
+      },
+      {
+        "alpha": 3,
+        "graph": "K1_3",
+        "min_size": 5,
+        "n": 4,
+        "num_saddles": 2,
+        "tau": 1
+      },
+      {
+        "alpha": 2,
+        "graph": "House",
+        "min_size": 7,
+        "n": 5,
+        "num_saddles": 4,
+        "tau": 3
+      }
+    ]
+  },
+  "check_5": {
+    "winlose_bbfh_cases": [
+      {
+        "cnf": "SAT2_2sol",
+        "min_5n4_saddles": 2,
+        "total_saddles": 4
+      },
+      {
+        "cnf": "SAT2_1sol",
+        "min_5n4_saddles": 1,
+        "total_saddles": 4
+      },
+      {
+        "cnf": "SAT2_3sol",
+        "min_5n4_saddles": 3,
+        "total_saddles": 4
+      },
+      {
+        "cnf": "UNSAT2_all4",
+        "min_5n4_saddles": 0,
+        "total_saddles": 8
+      },
+      {
+        "cnf": "UNSAT2_unit",
+        "min_5n4_saddles": 0,
+        "total_saddles": 7
+      }
+    ]
+  },
+  "check_6": {
+    "S_phi_fig2_symmetric_components": 4,
+    "S_phi_fig2_total_weak_saddles": 16
+  },
+  "overall": "ALL PASS",
+  "paper": "arXiv:2611.41309",
+  "sha256": "dd5b6a0bcdcbc7f5bff0d04bfc904ee4a99bac11fc7ca664db150e60df0704a8",
+  "title": "Exact Row-Set Characterization, Direct-Sum Additivity, Ordinal-Minimax Separation, and Constructive BBFH Weak-Saddle Bijection for Zero-Sum Games"
+}
