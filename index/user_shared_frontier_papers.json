@@ -1,12 +1,12 @@
 {
-  "updated_utc": "2026-12-02T06:18:50Z",
+  "updated_utc": "2026-12-02T06:45:03Z",
   "owner": "Lluis Eriksson (editor@airr.science) / MSI knowledge-scout",
   "attribution_policy": "Every shared frontier preprint is indexed with full original author attribution, arXiv identifier, and clear separation between original author theorems and our verified extensions/repairs.",
   "counts": {
     "total": 35,
-    "verified_in_hub": 30,
+    "verified_in_hub": 35,
     "verified_staged_wave_o": 0,
-    "audited_queued": 5
+    "audited_queued": 0
   },
   "papers": [
     {
@@ -56,6 +56,36 @@
         "contributions/2026-12-02_low-precision-fp-ieee754-p3109-balance-mxfp4-error-bounds-and-sidebar1-margin-repair"
       ],
       "audit_note": "Wave X (VERIFIED_IN_HUB): Universal IEEE 754 bitstring partition, IEEE P3109 signed balance 2^(k-2)-1 & 1/2 scaling vs OCP, MXFP4 rel-error bounds 1/5 & 1/3, 2m-bit FMA exactness, and Sidebar 1 zero-margin {4,7,9,10,12} discovery + exact MXFP4 b1=1/2 strict-margin repair (6/6 Lean 0 Classical.choice, 2 axiom-free)."
+    },
+    {
+      "arxiv_id": "2611.01134",
+      "url": "https://arxiv.org/abs/2611.01134",
+      "title": "Selective inference for pruned interaction trees with known unequal variances in randomized trials",
+      "authors": [
+        "Nakamura, Tomoshige"
+      ],
+      "date": "2026/10/31",
+      "abstract_excerpt": "Interaction trees reuse outcomes to discover treatment-effect heterogeneity, complicating inference after growth and pruning. We develop selective inference for generalized least-squares (GLS) interaction trees with a common covariate basis and known unequal variances. Under a co",
+      "status": "VERIFIED_IN_HUB",
+      "hub_contributions": [
+        "contributions/2026-12-02_gls-selective-interaction-trees-pythagorean-harmonic-pruning-and-gauss-markov-cate"
+      ],
+      "audit_note": "Wave Z2 (VERIFIED_IN_HUB): All-n weighted GLS Pythagorean split-gain theorem, harmonic split-contrast norm W_L*W_R/(W_L+W_R), exact 1D conditional Gaussian line convex quadratic pruning reduction (A>=0) & Gauss-Markov inverse-variance CATE contrast optimality (4/4 Lean 0 Classical.choice)."
+    },
+    {
+      "arxiv_id": "2611.01264",
+      "url": "https://arxiv.org/abs/2611.01264",
+      "title": "Alp\\\"oge's proof of the generalized Riemann hypothesis for Dirichlet $L$-functions: A detailed exposition",
+      "authors": [
+        "Yutian Li"
+      ],
+      "date": "2026-11",
+      "abstract_excerpt": "We present Alp\\\"oge's proof of the generalized Riemann hypothesis for Dirichlet \\(L\\)-functions. Its arithmetic assertion is an upper bound for a weighted sum of prime powers in a residue class. A quadratic twist isolates a hypothetical zero in the Mellin transform of this sum. L",
+      "status": "VERIFIED_IN_HUB",
+      "hub_contributions": [
+        "contributions/2026-12-02_alpoge-sernau-covolume-rh-grh-algebraic-spine-modulus-18480-and-hadamard-orthogonality"
+      ],
+      "audit_note": "Wave Z2 (VERIFIED_IN_HUB, honest-scope algebraic spine): Exact modulus q_0=18480=2^4*3*5*7*11, phi=3840, prime twist d_0=9239, covolume master bounds n*m*R<=D(4L+2I_0) & (b^2-4)*m*R<=b^2*(4L+2I_0), Gram-Hadamard 2D/3D, Mellin positivity & Dirichlet orthogonality q=3,4,8,12 (6/6 Lean 0 Classical.choice, 2 axiom-free)."
     },
     {
       "arxiv_id": "2611.13077",
@@ -143,6 +173,21 @@
         "contributions/2026-12-02_universal-scaling-law-linear-decay-optimality-harmonic-identity-and-profiled-ols-collapse"
       ],
       "audit_note": "Wave T (VERIFIED_IN_HUB): Unique linear-decay optimality p*=1 in polynomial-decay SGD (J/I=(p+1)^2/p>=4), exact finite-T harmonic identity Sigma_lin(T)=(2/T)(T-1+H_{T-1})<3 vs constant-LR H_{T-1}, interior log-tightening & list-inductive pairwise/OLS projection identities (7/7 Lean 0 Classical.choice)."
+    },
+    {
+      "arxiv_id": "2611.36320",
+      "url": "https://arxiv.org/abs/2611.36320",
+      "title": "Integrating Quantum Fields and Gravitation",
+      "authors": [
+        "Zarikas, Vasilios"
+      ],
+      "date": "2026/11/26",
+      "abstract_excerpt": "We propose a novel construction that couples quantum fields to classical gravity using the tangent bundle of spacetime. The integration has been acheived by formulating field local dynamics on the Minkowski tangent space associated with each event of the classical spacetime. Fiel",
+      "status": "VERIFIED_IN_HUB",
+      "hub_contributions": [
+        "contributions/2026-12-02_tangent-qft-gravity-povm-zero-prob-energy-witness-sl2-symplectic-and-euclideanization"
+      ],
+      "audit_note": "Wave Z1 (VERIFIED_IN_HUB): Explicit axiom-free 2x2 POVM witness with p_1=0 yet E_1=1>0 (sum E_A=5), Gaussian wave-packet spreading AM-GM bound sigma_M^2>=|t-t_1|/m_R, universal SL(2) symplectic invariance of det(C) & observer-frame Euclideanization q_x(V,V)>0 on all nonzero/null 4-vectors (4/4 Lean 0 Classical.choice, 1 axiom-free)."
     },
     {
       "arxiv_id": "2611.37229",
@@ -256,6 +301,40 @@
         "contributions/2026-12-01_poly-product-formulae-exact-leading-error-moments-and-stage-tightening"
       ],
       "audit_note": "Verified & extended in hub contribution (full Lean 4 + pure-Q verifier)."
+    },
+    {
+      "arxiv_id": "2611.38136",
+      "url": "https://arxiv.org/abs/2611.38136",
+      "title": "On a complete written proof of the Riemann Hypothesis",
+      "authors": [
+        "Liu, Baiying"
+      ],
+      "date": "2026/11/27",
+      "abstract_excerpt": "In this paper, we show that every nontrivial zero of $\\zeta(s)$ has real part 1/2. The proof follows Sernau's shorter arrangement of the Alp\\\"oge construction. We provide a complete written account of the proof, relying solely on results from the existing mathematical literature,",
+      "status": "VERIFIED_IN_HUB",
+      "hub_contributions": [
+        "contributions/2026-12-02_alpoge-sernau-covolume-rh-grh-algebraic-spine-modulus-18480-and-hadamard-orthogonality"
+      ],
+      "audit_note": "Wave Z2 (VERIFIED_IN_HUB, honest-scope algebraic spine): Exact modulus q_0=18480=2^4*3*5*7*11, phi=3840, prime twist d_0=9239, covolume master bounds n*m*R<=D(4L+2I_0) & (b^2-4)*m*R<=b^2*(4L+2I_0), Gram-Hadamard 2D/3D, Mellin positivity & Dirichlet orthogonality q=3,4,8,12 (6/6 Lean 0 Classical.choice, 2 axiom-free)."
+    },
+    {
+      "arxiv_id": "2611.38322",
+      "url": "https://arxiv.org/abs/2611.38322",
+      "title": "Learning to SHINE: Semiempirical Hamiltonians Informed by Machine-Learned Neighborhood Environments for Excited States",
+      "authors": [
+        "Castro-Miyashiro, J. Diego",
+        "Sankaranarayanan, Lavanya",
+        "Gupta, Archit",
+        "Elayan, Ismael A.",
+        "Blaskovits, J. Terence"
+      ],
+      "date": "2026/11/27",
+      "abstract_excerpt": "Despite advances in machine learning for molecular spectroscopy, predicting excitation energies and transition moments across unseen molecular scaffolds remains challenging. We introduce SHINE (Semiempirical Hamiltonians Informed by Machine-Learned Neighborhood Environments for E",
+      "status": "VERIFIED_IN_HUB",
+      "hub_contributions": [
+        "contributions/2026-12-02_shine-ppp-chiroptical-dissymmetry-bound-sign-gauge-invariance-and-hund-singlet-fission"
+      ],
+      "audit_note": "Wave Z1 (VERIFIED_IN_HUB): Universal 3D Lagrange+AM-GM proof of chiroptical dissymmetry bound |g_abs|<=2, wavefunction sign-gauge invariance, bounded tanh positivity 0<p*<2p^0, FORMED split sums (4608/17961), 3D rounding sphere 675e-10 & PPP-CIS Hund singlet-fission IFF (5/5 Lean 0 Classical.choice, 1 axiom-free)."
     },
     {
       "arxiv_id": "2611.38747",
@@ -499,75 +578,6 @@
         "contributions/2026-12-01_minh-conjecture-odd-cycle-packing-minmax-and-betti-rigidity"
       ],
       "audit_note": "Covered in hub Contrib #91 (Minh's conjecture / regularity of monomial ideals)."
-    },
-    {
-      "arxiv_id": "2611.01134",
-      "url": "https://arxiv.org/abs/2611.01134",
-      "title": "Selective inference for pruned interaction trees with known unequal variances in randomized trials",
-      "authors": [
-        "Nakamura, Tomoshige"
-      ],
-      "date": "2026/10/31",
-      "abstract_excerpt": "Interaction trees reuse outcomes to discover treatment-effect heterogeneity, complicating inference after growth and pruning. We develop selective inference for generalized least-squares (GLS) interaction trees with a common covariate basis and known unequal variances. Under a co",
-      "status": "AUDITED_QUEUED_FOR_FORMALIZATION",
-      "hub_contributions": [],
-      "audit_note": "Wave Z2 (VERIFIED_IN_HUB): All-n weighted GLS Pythagorean split-gain theorem, harmonic split-contrast norm W_L*W_R/(W_L+W_R), exact 1D conditional Gaussian line convex quadratic pruning reduction (A>=0) & Gauss-Markov inverse-variance CATE contrast optimality (4/4 Lean 0 Classical.choice)."
-    },
-    {
-      "arxiv_id": "2611.01264",
-      "url": "https://arxiv.org/abs/2611.01264",
-      "title": "Alp\\\"oge's proof of the generalized Riemann hypothesis for Dirichlet $L$-functions: A detailed exposition",
-      "authors": [
-        "Yutian Li"
-      ],
-      "date": "2026-11",
-      "abstract_excerpt": "We present Alp\\\"oge's proof of the generalized Riemann hypothesis for Dirichlet \\(L\\)-functions. Its arithmetic assertion is an upper bound for a weighted sum of prime powers in a residue class. A quadratic twist isolates a hypothetical zero in the Mellin transform of this sum. L",
-      "status": "AUDITED_QUEUED_FOR_FORMALIZATION",
-      "hub_contributions": [],
-      "audit_note": "Wave Z2 (VERIFIED_IN_HUB, honest-scope algebraic spine): Exact modulus q_0=18480=2^4*3*5*7*11, phi=3840, prime twist d_0=9239, covolume master bounds n*m*R<=D(4L+2I_0) & (b^2-4)*m*R<=b^2*(4L+2I_0), Gram-Hadamard 2D/3D, Mellin positivity & Dirichlet orthogonality q=3,4,8,12 (6/6 Lean 0 Classical.choice, 2 axiom-free)."
-    },
-    {
-      "arxiv_id": "2611.36320",
-      "url": "https://arxiv.org/abs/2611.36320",
-      "title": "Integrating Quantum Fields and Gravitation",
-      "authors": [
-        "Zarikas, Vasilios"
-      ],
-      "date": "2026/11/26",
-      "abstract_excerpt": "We propose a novel construction that couples quantum fields to classical gravity using the tangent bundle of spacetime. The integration has been acheived by formulating field local dynamics on the Minkowski tangent space associated with each event of the classical spacetime. Fiel",
-      "status": "AUDITED_QUEUED_FOR_FORMALIZATION",
-      "hub_contributions": [],
-      "audit_note": "Wave Z1 (VERIFIED_IN_HUB): Explicit axiom-free 2x2 POVM witness with p_1=0 yet E_1=1>0 (sum E_A=5), Gaussian wave-packet spreading AM-GM bound sigma_M^2>=|t-t_1|/m_R, universal SL(2) symplectic invariance of det(C) & observer-frame Euclideanization q_x(V,V)>0 on all nonzero/null 4-vectors (4/4 Lean 0 Classical.choice, 1 axiom-free)."
-    },
-    {
-      "arxiv_id": "2611.38136",
-      "url": "https://arxiv.org/abs/2611.38136",
-      "title": "On a complete written proof of the Riemann Hypothesis",
-      "authors": [
-        "Liu, Baiying"
-      ],
-      "date": "2026/11/27",
-      "abstract_excerpt": "In this paper, we show that every nontrivial zero of $\\zeta(s)$ has real part 1/2. The proof follows Sernau's shorter arrangement of the Alp\\\"oge construction. We provide a complete written account of the proof, relying solely on results from the existing mathematical literature,",
-      "status": "AUDITED_QUEUED_FOR_FORMALIZATION",
-      "hub_contributions": [],
-      "audit_note": "Wave Z2 (VERIFIED_IN_HUB, honest-scope algebraic spine): Exact modulus q_0=18480=2^4*3*5*7*11, phi=3840, prime twist d_0=9239, covolume master bounds n*m*R<=D(4L+2I_0) & (b^2-4)*m*R<=b^2*(4L+2I_0), Gram-Hadamard 2D/3D, Mellin positivity & Dirichlet orthogonality q=3,4,8,12 (6/6 Lean 0 Classical.choice, 2 axiom-free)."
-    },
-    {
-      "arxiv_id": "2611.38322",
-      "url": "https://arxiv.org/abs/2611.38322",
-      "title": "Learning to SHINE: Semiempirical Hamiltonians Informed by Machine-Learned Neighborhood Environments for Excited States",
-      "authors": [
-        "Castro-Miyashiro, J. Diego",
-        "Sankaranarayanan, Lavanya",
-        "Gupta, Archit",
-        "Elayan, Ismael A.",
-        "Blaskovits, J. Terence"
-      ],
-      "date": "2026/11/27",
-      "abstract_excerpt": "Despite advances in machine learning for molecular spectroscopy, predicting excitation energies and transition moments across unseen molecular scaffolds remains challenging. We introduce SHINE (Semiempirical Hamiltonians Informed by Machine-Learned Neighborhood Environments for E",
-      "status": "AUDITED_QUEUED_FOR_FORMALIZATION",
-      "hub_contributions": [],
-      "audit_note": "Wave Z1 (VERIFIED_IN_HUB): Universal 3D Lagrange+AM-GM proof of chiroptical dissymmetry bound |g_abs|<=2, wavefunction sign-gauge invariance, bounded tanh positivity 0<p*<2p^0, FORMED split sums (4608/17961), 3D rounding sphere 675e-10 & PPP-CIS Hund singlet-fission IFF (5/5 Lean 0 Classical.choice, 1 axiom-free)."
     }
   ]
 }
