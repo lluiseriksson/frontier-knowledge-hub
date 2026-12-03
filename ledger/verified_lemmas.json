@@ -25938,6 +25938,20 @@
       "classical_choice_count": 0,
       "sorry_count": 0,
       "statement": "For every n x n (n >= 2) doubly stochastic matrix A with rank(A) <= 2 and exponent alpha >= 2, sum_{i,j} a_{ij}^alpha <= 1 + (n - 1)^(2 - alpha) with exact equality at J_1 (+) J_{n-1}; for arbitrary rank k and alpha >= 2, bin superadditivity yields sum |z_{ij}|^alpha <= k; and all core packing, Ostrowski, eigenvalue-disc, balanced-majorization, mass-defect, and permanent vertex-ratio/recurrence lemmas hold constructively without Classical.choice."
+    },
+    {
+      "id": "LEM-2026-12-03-14792",
+      "date": "2026-12-03",
+      "source": "arXiv:2612.02532",
+      "opportunity_id": "OPP-2026-12-03-913",
+      "contribution": "contributions/2026-12-03_mesh_patterns_132_123_distributions",
+      "lean_file": "contributions/2026-12-03_mesh_patterns_132_123_distributions/lean/MeshPatterns132CatalanTreeBijections.lean",
+      "python_verifier": "contributions/2026-12-03_mesh_patterns_132_123_distributions/src/verify_mesh_patterns_132_123_distributions.py",
+      "certificate_sha256": "9bd20d668c33efab3997dc60ffe926766b9b3f99ad5dc001f00601a172475b31",
+      "theorem_count": 20,
+      "classical_choice_count": 0,
+      "sorry_count": 0,
+      "statement": "On canonical Catalan binary trees representing Av(132), the tree bijections phi_1, mu, phi_3, phi_4 are size-preserving involutions satisfying inc(t)=vdec(mu(t)), lmax(t)=rmax(mu(t)), all six Theorem 4.3 mirror identities, q_2(t)=(rmax(t)-1)*rmin(t), and auxiliary pointwise identities; Av(132) has 2^7+2^8=384 occurrence-set classes (D_132=91, W_132=23) while Av(123) has 2^6+2^9=576 (D_123>=162, W_123>=72 through n=7)."
     }
   ],
   "updated_at": "2026-12-03T10:29:46Z",

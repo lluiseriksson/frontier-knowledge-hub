@@ -10394,6 +10394,21 @@
       "lean_theorems": 20,
       "lean_axioms": "0 Classical.choice, 0 sorry, 2 axiom-free []",
       "summary": "Solves Lavi Section 6.4 open problem for rank k=2 via zero-calculus algebraic proof: every n x n doubly stochastic matrix of rank <= 2 satisfies sum a_{ij}^alpha <= 1 + (n-1)^(2-alpha) for all alpha >= 2, attained by J_1 (+) J_{n-1} (certifying Eq. (6.7) 4/3 as exact global max); proves universal sum |z_{ij}|^alpha <= k and block-diagonal extremality flip; formalizes Lemma 2.1, Ostrowski, Fan-Hoffman improvement, mass defect, and Theorem 5.2 permanent induction in 20 zero-Classical.choice Lean 4 theorems."
+    },
+    {
+      "id": "OPP-2026-12-03-913",
+      "date": "2026-12-03",
+      "source": "arXiv:2612.02532",
+      "title": "Distributions of mesh patterns of short lengths on 132-avoiding permutations \u2014 Full n<=7 SOS-DP Audit, Catalan-Tree Lean Bijections & Av(123) Question #3 Census",
+      "status": "verified",
+      "owner": "msi-knowledge-scout",
+      "contribution": "contributions/2026-12-03_mesh_patterns_132_123_distributions",
+      "radar": "radar/2026-12-03_sweep890_mesh_patterns_132_123_distributions.md",
+      "lemma_id": "LEM-2026-12-03-14792",
+      "certificate_sha256": "9bd20d668c33efab3997dc60ffe926766b9b3f99ad5dc001f00601a172475b31",
+      "lean_theorems": 20,
+      "lean_axioms": "0 Classical.choice, 0 sorry, 9 axiom-free []",
+      "summary": "Independent 9-bit SOS-DP audit of all 1,024 length-2 mesh patterns on Av_n(132) through n=7 (384 occ-sets, D_132=91, W_132=23, exact 48 same-shading codes, 52 Table 1 pairs, 65,536 Lemma 4.7 checks, 4 Cor. 5.4 GFs); addresses Further Question #3 on Av(123) proving 576=2^6+2^9 occ-set classes, M_0..7=[1,1,1,30,137,161,162,162] (D_123>=162), Z_0..7=[1,1,1,6,31,67,71,72] (W_123>=72 still splitting at n=7); 20 BinTree Lean 4 theorems (9 axiom-free)."
     }
   ],
   "updated_at": "2026-12-03T10:29:46Z",
