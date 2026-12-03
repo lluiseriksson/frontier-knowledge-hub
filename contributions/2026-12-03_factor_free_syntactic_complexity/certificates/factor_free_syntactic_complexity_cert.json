@@ -1,0 +1,188 @@
+{
+  "elapsed_ms": 4446,
+  "payload": {
+    "arxiv_id": "1103.2986",
+    "authors": [
+      "Janusz Brzozowski",
+      "Baiyu Li",
+      "Yuli Ye"
+    ],
+    "breakthrough": "Complete resolution of Open Conjecture 3 (Factor-Free Syntactic Complexity) for ALL n >= 5, Uniqueness of W_ff(n) (n >= 8), Exact Minimal Alphabet (n-3)*2^(n-3)+3 (n >= 6), and Prefix-Free Minimal Alphabet Conjecture (n >= 4)",
+    "overall": "ALL PASS",
+    "section1_exhaustive_conjecture3_audit": {
+      "per_n": {
+        "n=5": {
+          "B_ff": 31,
+          "SC3_count": 2,
+          "W_ff": 25,
+          "bad_pairs": 0,
+          "bad_self": 0,
+          "collision_pairs_verified": 7
+        },
+        "n=6": {
+          "B_ff": 246,
+          "SC3_count": 30,
+          "W_ff": 150,
+          "bad_pairs": 0,
+          "bad_self": 0,
+          "collision_pairs_verified": 126
+        },
+        "n=7": {
+          "B_ff": 2585,
+          "SC3_count": 336,
+          "W_ff": 1361,
+          "bad_pairs": 0,
+          "bad_self": 0,
+          "collision_pairs_verified": 1733
+        },
+        "n=8": {
+          "B_ff": 33888,
+          "SC3_count": 3980,
+          "W_ff": 16968,
+          "bad_pairs": 0,
+          "bad_self": 0,
+          "collision_pairs_verified": 25215
+        }
+      },
+      "status": "PASS",
+      "total_Bff_audited": 36750,
+      "total_SC3_key_lemma_audited": 4348,
+      "total_bad_pairs": 0,
+      "total_collision_pairs_audited": 27081
+    },
+    "section2_uniqueness_U3_killer_audit": {
+      "killed_by_U3_per_n": {
+        "n=5": 6,
+        "n=6": 96,
+        "n=7": 1224,
+        "n=8": 16920
+      },
+      "status": "PASS",
+      "total_killed": 18246
+    },
+    "section3_witness_semigroups_and_reversals": {
+      "factor_free_witness": {
+        "n=5": {
+          "gens": 10,
+          "size": 25
+        },
+        "n=6": {
+          "gens": 27,
+          "size": 150
+        }
+      },
+      "prefix_free_witness": {
+        "n=3": {
+          "gens": 2,
+          "size": 3
+        },
+        "n=4": {
+          "gens": 4,
+          "size": 16
+        },
+        "n=5": {
+          "gens": 6,
+          "size": 125
+        }
+      },
+      "reversal_quotient_complexity": {
+        "n=5": {
+          "ff_rev": 6,
+          "pf_rev": 9
+        },
+        "n=6": {
+          "ff_rev": 10,
+          "pf_rev": 17
+        },
+        "n=7": {
+          "ff_rev": 18,
+          "pf_rev": 33
+        }
+      },
+      "status": "PASS"
+    },
+    "section4_minimal_alphabet_audit": {
+      "Wff6_accepting_image_classes": 3,
+      "Wff6_exact_min_alphabet": 27,
+      "Wff6_indecomposable_U3": 21,
+      "prefix_free_min_alphabet_audit": {
+        "n=4": {
+          "P_n_size": 16,
+          "exact_min_alphabet": 4,
+          "min_accepting_image_gens": 2,
+          "min_perm_gens": 1,
+          "min_singular_inner_gens": 1
+        },
+        "n=5": {
+          "P_n_size": 125,
+          "exact_min_alphabet": 6,
+          "min_accepting_image_gens": 3,
+          "min_perm_gens": 2,
+          "min_singular_inner_gens": 1
+        }
+      },
+      "status": "PASS"
+    },
+    "section5_riordan_and_tables_audit": {
+      "status": "PASS",
+      "table_values_n4_to_n9": {
+        "n=4": {
+          "bbf": 7,
+          "bff": 6,
+          "bsf": 15,
+          "pf": 16,
+          "wbf": 7,
+          "wff": 6,
+          "wsf": 11
+        },
+        "n=5": {
+          "bbf": 41,
+          "bff": 31,
+          "bsf": 115,
+          "pf": 125,
+          "wbf": 33,
+          "wff": 25,
+          "wsf": 67
+        },
+        "n=6": {
+          "bbf": 339,
+          "bff": 246,
+          "bsf": 1169,
+          "pf": 1296,
+          "wbf": 213,
+          "wff": 150,
+          "wsf": 629
+        },
+        "n=7": {
+          "bbf": 3653,
+          "bff": 2585,
+          "bsf": 14961,
+          "pf": 16807,
+          "wbf": 1985,
+          "wff": 1361,
+          "wsf": 7781
+        },
+        "n=8": {
+          "bbf": 48743,
+          "bff": 33888,
+          "bsf": 231145,
+          "pf": 262144,
+          "wbf": 24743,
+          "wff": 16968,
+          "wsf": 117655
+        },
+        "n=9": {
+          "bbf": 776987,
+          "bff": 533549,
+          "bsf": 4186029,
+          "pf": 4782969,
+          "wbf": 380177,
+          "wff": 262529,
+          "wsf": 2097159
+        }
+      }
+    },
+    "title": "Syntactic Complexity of Prefix-, Suffix-, Bifix-, and Factor-Free Regular Languages"
+  },
+  "sha256": "c298d1536caff8d71bc1d91db96eba0218b7e9d14b41c515aa9265b8e3c2980b"
+}

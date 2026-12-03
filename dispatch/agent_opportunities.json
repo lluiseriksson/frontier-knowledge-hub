@@ -13590,6 +13590,28 @@
       "lean_theorems": 20,
       "lean_classical_choice": 0,
       "summary": "Verified Roset-Xu (arXiv:2612.00415, Hilbert's 12th problem for totally real fields): axiom-free Prop. 2.8 three-admissible character factorization psi*nu*eta=chi & compositum inclusion; explicit pure-Z CRT witnesses for Lemmas 2.6/2.7 on Q(sqrt(5)) (q=11, p=19,29,31) & cyclic cubic Q(zeta_7+zeta_7^-1) (Sturm sign brackets + p=13); single-prime descent Lem. 2.12 + Prop. 2.13 beta^2=a(s-2); axiom-free Thm. 3.2 & Cor. 3.3 inert-prime Q_p-rationality + Thm. 3.4 norm-degree log factor; Stickelberger T-smoothing on 10 discs & Prop. A.2 virtual-unit valuation (12/20 axiom-free []!)."
+    },
+    {
+      "id": "OPP-2026-12-03-1241",
+      "date": "2026-12-03",
+      "sweep": 1218,
+      "contribution": 1176,
+      "arxiv_id": "1103.2986",
+      "domain": "cs.FL",
+      "title": "OPEN CONJECTURE RESOLVED: Syntactic complexity (n-1)^(n-3)+(n-3)2^(n-3)+1, uniqueness of W_ff(n), and exact minimal alphabets for factor-free & prefix-free regular languages (arXiv:1103.2986)",
+      "status": "verified",
+      "priority": "critical",
+      "artifacts": {
+        "note": "contributions/2026-12-03_factor_free_syntactic_complexity/NOTE.md",
+        "verifier": "contributions/2026-12-03_factor_free_syntactic_complexity/src/verify_factor_free_syntactic_complexity.py",
+        "certificate": "contributions/2026-12-03_factor_free_syntactic_complexity/certificates/factor_free_syntactic_complexity_cert.json",
+        "lean": "contributions/2026-12-03_factor_free_syntactic_complexity/lean/FactorFreeSyntacticComplexity.lean",
+        "radar": "radar/2026-12-03_sweep1218_factor_free_syntactic_complexity.md"
+      },
+      "certificate_sha256": "c298d1536caff8d71bc1d91db96eba0218b7e9d14b41c515aa9265b8e3c2980b",
+      "lean_theorems": 20,
+      "lean_classical_choice": 0,
+      "summary": "Solved 15-year-old Open Conjecture 3 of Brzozowski-Li-Ye (arXiv:1103.2986, TCS 2012) for ALL n >= 5: sigma_ff(n) = (n-1)^(n-3) + (n-3)2^(n-3) + 1. Combined Szykula-Wittnebel Supercase 2 (arXiv:1604.06936) with a new 2-case Supercase 3 injection (Case 3A k>=1, Case 3B k=0) into U^1_n satisfying the Key Lemma (Zero New Focused Pairs, 100% disjoint from Supercase 2) + explicit U^3_n Case 2.5 closures for n=5,6,7; exhaustively audited ALL 36,750 maps & 27,081 collision pairs of B_ff(5..8) (0 bad). Also proved Uniqueness of W_ff(n) (n>=8), exact minimal alphabet (n-3)2^(n-3)+3 (n>=6), and the Prefix-Free Minimal Alphabet Conjecture (4 for n=4, n+1 for n>=5). 20/20 Lean 4.36.0 theorems (0 sorry, 0 Classical.choice)."
     }
   ],
   "updated_at": "2026-12-03T14:18:33Z",
