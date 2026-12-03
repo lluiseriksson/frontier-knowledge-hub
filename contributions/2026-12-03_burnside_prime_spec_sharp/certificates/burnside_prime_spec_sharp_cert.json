@@ -1,0 +1,72 @@
+{
+  "dihedral_B_group_classification": {
+    "B_group_ns": [
+      2,
+      3,
+      5,
+      6,
+      7,
+      10,
+      11,
+      13,
+      14,
+      15
+    ],
+    "criterion": "D_{2n} is a B-group iff n is squarefree",
+    "non_B_group_ns": [
+      4,
+      8,
+      9,
+      12,
+      16
+    ],
+    "range": "n = 2..16"
+  },
+  "example1_zero_gap": {
+    "D12_is_B": true,
+    "D12xS3_is_B": false,
+    "D12xS3_m_C2": "-1",
+    "S3xD12_B_classes_orders": [
+      12,
+      36,
+      36
+    ],
+    "S3xD12_saturating_classes": 5,
+    "S3xS3_is_B": true
+  },
+  "example4_correction": {
+    "B_subgroup_conjugacy_classes": 3,
+    "breakdown": "1 normal copy of D_60 (|Z|=2) + 2 distinct normal non-conjugate copies of S_3 x D_10 (|Z|=1)",
+    "conjugacy_classes": 4,
+    "group": "S_3 x D_20 (order 120)",
+    "total_saturating_subgroups": 4
+  },
+  "infinite_non_lub_family": {
+    "certified_instances": [
+      {
+        "K": "D_60",
+        "L": "S_3 x D_10",
+        "order": 60,
+        "p": 3,
+        "q": 5
+      },
+      {
+        "K": "D_84",
+        "L": "S_3 x D_14",
+        "order": 84,
+        "p": 3,
+        "q": 7
+      }
+    ],
+    "family": "(D_{2p}, D_{4q}) for odd primes 3 <= p < q -> minimal B-bounds D_{4pq} (|Z|=2) and D_{2p} x D_{2q} (|Z|=1)"
+  },
+  "sha256": "4e04a49e43351ee0aecf4d6cf0ff4817dbe11ad5f10636e6b2e874c88964bfca",
+  "status": "ALL PASS",
+  "target_paper": "arXiv:2612.00643 (Serge Bouc, J. Miguel Calderon & Nadia Romero)",
+  "theorem6_4_proof_audit": {
+    "corrected_proof_basis": "Corollary 5.3 (kB is integral => 0 is the unique generic point of Spec(kB))",
+    "counterexample": "3-point local sober space X={0,1,2} with unique closed point 2: all nonempty closed sets intersect, yet X={0,2}U{1,2} is reducible",
+    "general_criterion": "Spec(A) is irreducible iff nilradical sqrt(0) is prime",
+    "published_proof_status": "FALLACIOUS (conflates localness [closed intersections] with irreducibility [open intersections])"
+  }
+}
