@@ -12402,6 +12402,28 @@
       "lean_theorems": 20,
       "lean_classical_choice": 0,
       "summary": "Zero-GAP verification of Ivanov's six-cell Wall D(2) counterexample X_Gamma and Whitehead/Wall group G_1: Felsch Todd-Coxeter (48/240), Lean-kernel verified 48-element Z[GL(2,3)] Fox witness c proving h^6 in [C,C], full integral SNF proving C^ab ~= Z^17 torsion-free, NEW unprinted integral Z[A_1] witness c_1 for h^10 in [C_1,C_1] (rk C_1^ab = 34), and NEW 2-line closed-form bijection tau_p : GL(2,p) -> GL(2,p) conjugating -I to diag(1,-1) (p=3,5,7; axiom-free in Lean for GL(2,3))."
+    },
+    {
+      "id": "OPP-2026-12-03-1122",
+      "date": "2026-12-03",
+      "sweep": 1099,
+      "contribution": 1064,
+      "arxiv_id": "2612.00638",
+      "domain": "math.GR",
+      "title": "Automatic tubular groups: tight max padding 11 for Wise's W, non-CAT(0) K obstruction & universal Brady-Bridson fortification dichotomy",
+      "status": "verified",
+      "priority": "high",
+      "artifacts": {
+        "note": "contributions/2026-12-03_automatic_tubular_groups/NOTE.md",
+        "verifier": "contributions/2026-12-03_automatic_tubular_groups/src/verify_automatic_tubular_groups.py",
+        "certificate": "contributions/2026-12-03_automatic_tubular_groups/certificates/automatic_tubular_groups_cert.json",
+        "lean": "contributions/2026-12-03_automatic_tubular_groups/lean/AutomaticTubularGroups.lean",
+        "radar": "radar/2026-12-03_sweep1099_automatic_tubular_groups.md"
+      },
+      "certificate_sha256": "5262703a375aefa417437785cff9ab8ac378144032be2604c4b73859e68e522d",
+      "lean_theorems": 20,
+      "lean_classical_choice": 0,
+      "summary": "Verified Wise's automaticity of non-Hopfian W (unit carries, residue chains, 4n equal lengths, NEW exact max padding 11 at (a,d) for n<=-1 with |n|>=2 tail constancy), exposed-attachment telescoping delay & ambient cyclic-torsion intersection Eq. (11), non-CAT(0) K octagon exposure & 16r<18r parallelogram obstruction, NEW universal fortified equitable set S_{p,q}={2(q-p)a,pa+b,pa-b} (norm 2q for p<q) + universal unfortifiability for ALL p>=q, and one-relator non-Hopfian R_q Klein-bottle core."
     }
   ],
   "updated_at": "2026-12-03T13:00:05Z",

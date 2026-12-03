@@ -1,0 +1,61 @@
+{
+  "certificate_sha256": "5262703a375aefa417437785cff9ab8ac378144032be2604c4b73859e68e522d",
+  "elapsed_ms": 80,
+  "payload": {
+    "arxiv_id": "2612.00638",
+    "author": "Daniel T. Wise",
+    "checks": {
+      "check1_wise_W_automatic_structure": {
+        "exact_max_padding_W": 11,
+        "hnn_carry_propagation_checks": 6,
+        "max_component_size": 4,
+        "max_pad_witness": [
+          "a",
+          "d",
+          -25,
+          0,
+          [
+            -75,
+            -100
+          ],
+          11
+        ],
+        "motivating_example_4n_verified": true,
+        "status": "PASS",
+        "tail_constant_threshold_abs_n": 2,
+        "unit_carry_checks": 1512
+      },
+      "check2_general_carry_and_ambient_embedding": {
+        "ambient_torsion_eq11_checks": 3194,
+        "residue_chain_bound_checks": 2240,
+        "status": "PASS"
+      },
+      "check3_W_and_nonCAT0_K": {
+        "K_fortified_norms": [
+          12,
+          12,
+          12,
+          12
+        ],
+        "K_octagon_strictly_exposed": true,
+        "K_parallelogram_16r_ne_18r_verified": true,
+        "W_fortified_norms": {
+          "a": 4,
+          "b": 4,
+          "d": 4
+        },
+        "status": "PASS"
+      },
+      "check4_BB_Gersten_and_Rq": {
+        "bb_cat0_pairs_checked": 105,
+        "bb_unfortifiable_p_ge_q_checks": 2268,
+        "bb_universal_fortified_S_pq_checked": 105,
+        "gersten_B11_checks": 169,
+        "one_relator_Rq_odd_q_checked": 24,
+        "status": "PASS"
+      }
+    },
+    "overall": "ALL PASS",
+    "title": "Automatic Tubular Groups"
+  }
+}
