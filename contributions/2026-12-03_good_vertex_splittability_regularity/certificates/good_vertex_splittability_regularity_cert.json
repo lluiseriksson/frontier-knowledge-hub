@@ -1,0 +1,91 @@
+{
+  "sha256": "0ff653609a12159f6706caa37a9e98e417a3f6bd4008ea58a9f5b35e009a5045",
+  "elapsed_ms": 1152,
+  "payload": {
+    "paper": "arXiv:2611.40114",
+    "title": "Good-vertex splittability and constraints for regularity",
+    "authors": [
+      "Hoai Dao",
+      "Ritika Nair"
+    ],
+    "checks": {
+      "question3_part1_bad_vertices_bound": {
+        "all_noniso_graphs_n2_to_6_checked": 202,
+        "max_reg_by_bad_count": {
+          "0": 2,
+          "4": 3,
+          "2": 2,
+          "1": 2,
+          "5": 3,
+          "3": 2,
+          "6": 4
+        },
+        "sharp_b7_K2_C5_reg": 4
+      },
+      "question3_part2_deg_ge_3_counterexamples": {
+        "I_oct_d3": {
+          "vars": 6,
+          "gens": 12,
+          "comp_gens": 8,
+          "bad_vertices": 0,
+          "reg_Q": 4
+        },
+        "I_4_d4": {
+          "vars": 8,
+          "gens": 54,
+          "comp_gens": 16,
+          "bad_vertices": 0,
+          "cycle_d3_zero": true,
+          "no_4simplices": true
+        }
+      },
+      "table1_erratum_14_vs_13": {
+        "expected_forbidden_6v_count": 14,
+        "table1_listed_count": 13,
+        "missing_graph_M14": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        "M14_deg_seq": [
+          1,
+          1,
+          2,
+          2,
+          3,
+          3
+        ],
+        "M14_has_triangle": true,
+        "cell9_has_triangle": false
+      },
+      "paper_theorems_and_examples": {
+        "ex34_RP2_verified": true,
+        "ex310_verified": true,
+        "thm53_54_bounds_verified": true,
+        "thm63_6v_no_iso_graphs_verified": 108
+      }
+    },
+    "overall": "ALL PASS"
+  }
+}
