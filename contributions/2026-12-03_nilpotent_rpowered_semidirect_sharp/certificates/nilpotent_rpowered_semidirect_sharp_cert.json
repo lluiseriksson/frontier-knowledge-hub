@@ -1,0 +1,131 @@
+{
+  "overall": "ALL PASS",
+  "paper": "arXiv:2612.01227",
+  "pillar1_bug1_codomain_and_typo": {
+    "line797_typo_phi_id_of_1": 7,
+    "status": "PASS",
+    "theta_alpha2_kernels": {
+      "q=1": [
+        0,
+        4
+      ],
+      "q=y": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "theta_zero_images": {
+      "q=1": [
+        0
+      ],
+      "q=y": [
+        0
+      ]
+    }
+  },
+  "pillar2_bug2_a8_and_dihedral_family": {
+    "d16_all_256_pairs_x_64_z2_checks": 16384,
+    "d16_k1_valid_tau1": [],
+    "d16_k1_witness_alpha2": {
+      "lhs": [
+        0,
+        0
+      ],
+      "rhs_k1": [
+        2,
+        0
+      ]
+    },
+    "d16_repaired_k3_taus": [
+      [
+        1,
+        0
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        4,
+        0
+      ]
+    ],
+    "dihedral_family_tau_a_coeffs": {
+      "D_128": [
+        1,
+        62,
+        4,
+        56,
+        16,
+        32
+      ],
+      "D_16": [
+        1,
+        6,
+        4
+      ],
+      "D_32": [
+        1,
+        14,
+        4,
+        8
+      ],
+      "D_4": [
+        1
+      ],
+      "D_64": [
+        1,
+        30,
+        4,
+        24,
+        16
+      ],
+      "D_8": [
+        1,
+        2
+      ]
+    },
+    "status": "PASS"
+  },
+  "pillar3_canonical_binomial_theorem": {
+    "status": "PASS",
+    "symbolic_classes_verified_A2_A3_A4_A5_A6_Prop52": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "pillar4_bug4_galois_counterexample": {
+    "comm_x_pow_sqrt2_y": [
+      "0",
+      "-1"
+    ],
+    "comm_xy": [
+      "1",
+      "0"
+    ],
+    "comm_xy_pow_sqrt2": [
+      "0",
+      "1"
+    ],
+    "ring": "Q(sqrt(2))",
+    "status": "PASS"
+  },
+  "pillar5_q3_class3_construction": {
+    "checks_A1_to_A7": 575,
+    "checks_A8_Hall_Petresco_exact_Q": 112,
+    "closed_form_tau2": "(q1*b1 - q2*a1 + ((2*q1*q2 + 3*q2^2)/2)*a2 - ((q1^2 + 4*q1*q2)/2)*b2, q1*b2 - q2*a2, 0; 0)",
+    "closed_form_tau3": "((q1 + 2*q2)*(q2*a2 - q1*b2), 0, 0; 0)",
+    "status": "PASS"
+  },
+  "sha256": "c2403cdf1b1cacea359bf7140eb4c9493d6c6824ca9782915b0a8f6891d47093",
+  "title": "Semi-Direct Products of Nilpotent R-Powered Groups (Ginster, Kwashira & Mba)"
+}
