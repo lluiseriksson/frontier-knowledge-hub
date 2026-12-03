@@ -1,0 +1,98 @@
+{
+  "certificate_sha256": "d2630b978e99e2e8c535f93d7a0f20425d33e1fe8249e89935f2308cc99a6a6a",
+  "pillar1_melikian_125_and_index3": {
+    "B_rank": 125,
+    "F25_witness_adX_rank": 122,
+    "b5_alpha_beta": [
+      0,
+      0
+    ],
+    "c5_zero": true,
+    "center_dim": 0,
+    "dim_M": 125,
+    "dim_P": 120,
+    "dim_S": 5,
+    "dim_n": 60,
+    "h5_zero": true,
+    "index_M": 3,
+    "jacobi_B_inv_500_triples": true
+  },
+  "pillar2_slice_jordan_and_whittaker": {
+    "adDelta_5_blocks_of_25": true,
+    "adDelta_key_ranks": [
+      [
+        1,
+        120
+      ],
+      [
+        5,
+        100
+      ],
+      [
+        10,
+        75
+      ],
+      [
+        15,
+        50
+      ],
+      [
+        20,
+        25
+      ],
+      [
+        24,
+        5
+      ],
+      [
+        25,
+        0
+      ]
+    ],
+    "skryabin_pairings_11_to_25_nondeg": true,
+    "theta_symmetric_pair_counts": {
+      "a0": 14,
+      "d0": 7,
+      "t0": 29,
+      "w0": 15
+    },
+    "transverse_P_Delta_plus_S_rank": 125,
+    "xi0_support": [
+      [
+        79,
+        1
+      ],
+      [
+        124,
+        1
+      ]
+    ]
+  },
+  "pillar3_exact_kappa3_gamma0": {
+    "Psi_D2_cubed": 141,
+    "Psi_t3_other_max": 120,
+    "Psi_w5": 120,
+    "gamma_exact_mod5": 0,
+    "kappa_exact_mod5": 3,
+    "low_aux_indices": [
+      50,
+      55
+    ],
+    "nonzero_K_witnesses": 30,
+    "slice_points_certified": 50,
+    "vandermonde_deg2_rank": 21
+  },
+  "pillar4_master_spectral_and_simple_locus": {
+    "F5_1_simple_locus": 125,
+    "F5_25_simple_locus": 2500,
+    "F5_5_simple_locus": 500,
+    "F5_has_5_60_simple": 25,
+    "F5_no_5_61_simple_unique_origin": 1,
+    "F5_slice_total_points": 3125,
+    "derivative_P_chi": "-sw",
+    "master_spectral_poly": "P_chi(t) = t^25 + sv*t^5 - sw*t - (st^5 + 3*sa^2 + sd*sw)",
+    "weyl_identity_exact": "(K - a^2 + 2tv)^5 = K^5 - sa^2 + 2 t^5 sv"
+  },
+  "status": "ALL PASS",
+  "target_paper": "arXiv:2612.02248 (Chao Ma, Reduced enveloping algebras and the index of the restricted Melikian algebra)"
+}
