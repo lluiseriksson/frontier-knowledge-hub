@@ -1,0 +1,7 @@
+# Sweep #1974 — arXiv:2611.39563: Whiskered Graph Algebras Lefschetz Properties & Char-p Nagata Separation
+
+- **Source:** Tran Quang Hoa, *Lefschetz properties of generalized whiskered graph algebras in arbitrary characteristic*, `arXiv:2611.39563` (`math.AC`/`math.CO`).
+- **Contribution:** `contributions/2026-12-03_whiskered_lefschetz/` (Contrib `#1918`, `OPP-2026-12-03-1997`, `LEM-2026-12-03-333315610`).
+- **Key Breakthrough Beyond Paper:**
+  - **NEW Sharp Positive-Characteristic Nagata Idealization Separation Theorem (Extending Theorem 5.2):** For even $m = 2k \ge 2$ and $H = K_{2k}$, $A(w(K_{2k}))$ has WLP iff $p > k$, whereas its Nagata idealization $B = A(w(K_{2k})) \ltimes A^\vee(-2k-1)$ has WLP iff $p > k + 1$ (since nondegeneracy on $K \subseteq (\mathcal{B}_{2k})_k$ requires $\ell^2 : (\mathcal{B}_{2k})_{k-1} \to (\mathcal{B}_{2k})_{k+1}$ bijective). Thus for every prime $p \ge 2$ at $m = 2(p-1)$, $A$ has WLP while $B$ FAILS WLP with **exact Wilson rank defect `1`** (unique $h=0$ vanishing pivot $(k+1)k \equiv 0 \pmod p$); verified directly by exact $\mathbb{F}_p$ matrix rank on $K_2/p=2$ (`6/7`), $K_4/p=3$ (`33/34`), odd $K_3, P_3$, plus universal char-2 $L^2 = 0$ obstruction.
+- **Verification:** Python `ALL PASS` (`402 ms`, `595` direct matrix ranks, `456` Thm 4.1 pair checks, SHA-256 `b852815cdb11ce2e...`) + Lean 4.36.0 `20/20` (`0 sorry`, `0 warnings`, `0 Classical.choice`, `4` axiom-free).

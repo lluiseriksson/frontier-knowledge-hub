@@ -1,0 +1,160 @@
+{
+  "elapsed_ms": 402,
+  "payload": {
+    "author": "Tran Quang Hoa",
+    "check_1_attachments_and_structural_cases": {
+      "direct_matrix_rank_checks": 595,
+      "primes": [
+        2,
+        3,
+        5,
+        7,
+        101
+      ],
+      "status": "PASS",
+      "structural_cases": 7
+    },
+    "check_2_holleben_nicklasson_and_theorem41": {
+      "graphs_verified": 10,
+      "status": "PASS",
+      "thm41_pair_checks": 456
+    },
+    "check_3_example37_weighted_char2": {
+      "char0_distinct_rank_pairs": 7,
+      "char2_all_ranks_equal": true,
+      "exact_diff_verified": true,
+      "first_char0_separation": [
+        1,
+        7,
+        12,
+        13
+      ],
+      "status": "PASS"
+    },
+    "check_4_level_girth6_and_slp_trees": {
+      "C7_hilbert": [
+        1,
+        7,
+        14,
+        7
+      ],
+      "C7_rk12_char2": 6,
+      "C7_rk12_char3": 7,
+      "slp_trees_verified_n_1_to_20": 20,
+      "status": "PASS"
+    },
+    "check_5_new_nagata_char_p_separation": {
+      "critical_primes_defect_1": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19
+      ],
+      "direct_even_checks": [
+        {
+          "A_WLP": true,
+          "B_WLP": false,
+          "dim_Bk": 7,
+          "m": 2,
+          "p": 2,
+          "rk_B": 6
+        },
+        {
+          "A_WLP": true,
+          "B_WLP": true,
+          "dim_Bk": 7,
+          "m": 2,
+          "p": 3,
+          "rk_B": 7
+        },
+        {
+          "A_WLP": true,
+          "B_WLP": true,
+          "dim_Bk": 7,
+          "m": 2,
+          "p": 5,
+          "rk_B": 7
+        },
+        {
+          "A_WLP": false,
+          "B_WLP": false,
+          "dim_Bk": 34,
+          "m": 4,
+          "p": 2,
+          "rk_B": 22
+        },
+        {
+          "A_WLP": true,
+          "B_WLP": false,
+          "dim_Bk": 34,
+          "m": 4,
+          "p": 3,
+          "rk_B": 33
+        },
+        {
+          "A_WLP": true,
+          "B_WLP": true,
+          "dim_Bk": 34,
+          "m": 4,
+          "p": 5,
+          "rk_B": 34
+        },
+        {
+          "A_WLP": true,
+          "B_WLP": true,
+          "dim_Bk": 34,
+          "m": 4,
+          "p": 7,
+          "rk_B": 34
+        }
+      ],
+      "direct_odd_checks": [
+        {
+          "dim_B1": 10,
+          "graph": "K3",
+          "p": 2,
+          "rk": 9
+        },
+        {
+          "dim_B1": 10,
+          "graph": "K3",
+          "p": 3,
+          "rk": 10
+        },
+        {
+          "dim_B1": 10,
+          "graph": "K3",
+          "p": 5,
+          "rk": 10
+        },
+        {
+          "dim_B1": 11,
+          "graph": "P3",
+          "p": 2,
+          "rk": 10
+        },
+        {
+          "dim_B1": 11,
+          "graph": "P3",
+          "p": 3,
+          "rk": 11
+        },
+        {
+          "dim_B1": 11,
+          "graph": "P3",
+          "p": 5,
+          "rk": 11
+        }
+      ],
+      "status": "PASS"
+    },
+    "overall": "ALL PASS",
+    "paper": "arXiv:2611.39563",
+    "title": "Lefschetz properties of generalized whiskered graph algebras in arbitrary characteristic"
+  },
+  "sha256": "b852815cdb11ce2ead6c70575a72fe52fdd9b66c2f44a36a410b0806cdacbc5e"
+}
