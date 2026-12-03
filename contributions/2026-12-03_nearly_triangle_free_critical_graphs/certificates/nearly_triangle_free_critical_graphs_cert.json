@@ -1,0 +1,68 @@
+{
+  "sha256": "c2874f111a968ddd7055edc76420982e1d96c6f1ce8ab2597d42ad0c832ba8ab",
+  "elapsed_ms": 29,
+  "payload": {
+    "paper": "arXiv:2611.40142",
+    "title": "From Nearly Triangle-Free to Nearly Bipartite in Edge-Chromatic Critical Graphs",
+    "authors": [
+      "Xuli Qi",
+      "Chunhui Ge"
+    ],
+    "checks": {
+      "lemma29_and_sharpness": {
+        "G11_cond2_exact_tight": {
+          "n": 11,
+          "x_y_z": [
+            5,
+            5,
+            1
+          ],
+          "delta_d1_d2": [
+            4,
+            4,
+            4
+          ],
+          "cond2_lhs_rhs": [
+            12,
+            12
+          ]
+        },
+        "G13_cond3_exact_tight": {
+          "n": 13,
+          "x_y_z": [
+            5,
+            6,
+            2
+          ],
+          "delta_d1_d2": [
+            4,
+            6,
+            6
+          ],
+          "cond3_lhs_rhs": [
+            8,
+            8
+          ]
+        },
+        "blowups_verified_without_cond1": 243
+      },
+      "strengthened_thm12": {
+        "thm12_parameter_checks": 27320,
+        "strictly_sharper_Delta_da_pairs": 1306
+      },
+      "thm11_rational_chain": {
+        "thm11_exact_rational_cases": 16
+      },
+      "thm14_and_overfull": {
+        "thm14_admissible_tuples": 1235,
+        "odd_cycle_overfull_checks": 49
+      },
+      "corollaries_nonvacuous_thresholds": {
+        "cor13_first_nonvacuous_n": 189,
+        "cor13_vacuous_range": "3..188",
+        "cor15_da2_first_nonvacuous_n": 21
+      }
+    },
+    "overall": "ALL PASS"
+  }
+}
