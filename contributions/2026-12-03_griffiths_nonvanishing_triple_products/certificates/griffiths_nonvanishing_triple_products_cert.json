@@ -1,0 +1,120 @@
+{
+  "elapsed_ms": 217,
+  "payload": {
+    "arxiv_id": "2612.00332",
+    "authors": [
+      "Ari Shnidman",
+      "Naomi Sweeting"
+    ],
+    "k4_closed_form": {
+      "formula": "o_2(K4(t,s,s,s)) = ((3t+s)/gcd(t,s))^2",
+      "max_nonuniform_o2": 3384,
+      "nonuniform_samples_verified": 18,
+      "uniform_pairs_verified": 64
+    },
+    "lemma31_kd_repair": {
+      "K_4": {
+        "ambient_dim_correct": 4,
+        "ambient_dim_paper_typo": 7,
+        "genus_m": 3,
+        "phi_target1": 2,
+        "phi_target2": 1,
+        "rank_span": 2,
+        "syzygy_zero": true
+      },
+      "K_5": {
+        "ambient_dim_correct": 7,
+        "ambient_dim_paper_typo": 13,
+        "genus_m": 6,
+        "phi_target1": 2,
+        "phi_target2": 1,
+        "rank_span": 5,
+        "syzygy_zero": true
+      },
+      "K_6": {
+        "ambient_dim_correct": 11,
+        "ambient_dim_paper_typo": 21,
+        "genus_m": 10,
+        "phi_target1": 2,
+        "phi_target2": 1,
+        "rank_span": 9,
+        "syzygy_zero": true
+      },
+      "K_7": {
+        "ambient_dim_correct": 16,
+        "ambient_dim_paper_typo": 31,
+        "genus_m": 15,
+        "phi_target1": 2,
+        "phi_target2": 1,
+        "rank_span": 14,
+        "syzygy_zero": true
+      }
+    },
+    "overall": "ALL PASS",
+    "prop35_and_lem33": {
+      "lem33_primes_verified": [
+        2,
+        3,
+        5,
+        7,
+        11
+      ],
+      "prop35_factorization_ok": true,
+      "prop35_k5_depths_verified": 6
+    },
+    "prop45_and_doubling": {
+      "det": -8192,
+      "matrix_matches_paper": true,
+      "o1_delta0_doubling": 32,
+      "o2_cer0": 16,
+      "ord_2cer0_paper": 8,
+      "ord_2delta0_sharpened": 16,
+      "snf": [
+        1,
+        1,
+        1,
+        1,
+        4,
+        4,
+        4,
+        4,
+        32
+      ],
+      "t_vec_denom_in_N_cube": 16
+    },
+    "s4_plethysm": {
+      "S21_W_decomp": "V_2 + std + (std (x) sgn)",
+      "chi_S21_W": [
+        8,
+        0,
+        0,
+        -1,
+        0
+      ],
+      "chi_W": [
+        3,
+        -1,
+        -1,
+        0,
+        1
+      ],
+      "chi_wedge3_W": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "dim_S21_W_S4": 0,
+      "dim_wedge3_W_S4": 1
+    },
+    "s4_quartic_and_elliptic": {
+      "canonical_tangency_grid": 150,
+      "elliptic_iso_and_j_checks": 8,
+      "lmfdb_witness": "t=11/23 (u=12/23, v_11(t)=1)",
+      "special_fiber_grid": 125
+    },
+    "title": "Griffiths non-vanishing in families of triple products of curves"
+  },
+  "sha256": "7d6c9cbbb4ed5b04702a106d1684306f0a957f5c0d51b5648c771f9c0505c13d"
+}
