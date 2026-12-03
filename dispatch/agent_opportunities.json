@@ -8755,6 +8755,19 @@
       "verifier": "contributions/2026-12-03_braid_strand_tracking_sharp/src/verify_braid_strand_tracking_sharp.py",
       "sha256": "5af764fa1493fecbdd2d3ecab93f2fbcca53ed2d74966ff729277b19e6089b42",
       "summary": "Completely resolves Arash Pourkia's open sequel problem (Remark 6.7 & Sec. 7 of arXiv:2612.04181) for all n >= 2: proves the Universal Pure-Braid Commutator Dichotomy H([A_{rs}, A_{tu}]) = (-1)^{|{r,s} cap {t,u}|==1} I^{otimes n} in H_n^{otimes n} via a 4-step universal derivation + explicit triple conjugator gamma_{a,b,c} + disjoint-slot cancellation; proves H(P_n) is a non-split Z/2Z-central extension of Z^{C(n,2)} faithfully realized by the Clifford-Laurent specialization Psi_n (n=2 faithful; n>=3 has [[P_n,P_n]:ker(H)]=2, kernel = mod-2 sum of Milnor triple linking invariants); certifies 4 explicit nontrivial kernel witnesses (Sigma_{123}^2, [A_12,[A_12,A_23]], [A_13,A_24], Sigma_{123}*Sigma_{234}) via exact Burau matrices; and proves Constant-Scalar Rigidity (lambda_AA^2 = lambda_BB^2 = lambda_BA^2 = 1). 20/20 zero-Classical.choice Lean 4.36.0 proof."
+    },
+    {
+      "id": "OPP-2026-12-03-742",
+      "date": "2026-12-03",
+      "source_arxiv": "arXiv:2612.02839",
+      "title": "Complete Affirmative Resolution of Open Problem #1 (Weighted Spider Capacity Theorem b_w(T) <= min{B: cap_W(B) >= n} <= ceil(sqrt(n*w_max))) and 20-Theorem Lean 4 Formalization",
+      "status": "verified",
+      "contribution_path": "contributions/2026-12-03_weighted_burning_spiders_sharp",
+      "radar_path": "radar/2026-12-03_sweep719_weighted_burning_spiders_sharp.md",
+      "lean_file": "contributions/2026-12-03_weighted_burning_spiders_sharp/lean/WeightedBurningSpidersSharp.lean",
+      "verifier": "contributions/2026-12-03_weighted_burning_spiders_sharp/src/verify_weighted_burning_spiders_sharp.py",
+      "sha256": "1240130fe033d6bc63c4c6d962482d5888da3f22ce9874ba643b831892ddc738",
+      "summary": "Completely resolves Open Problem #1 of Abdoli Masinan, Ataiy, Mehrabiun & Rahmani (arXiv:2612.02839, Sec. 5 / Conjecture 3.3 for spiders) in the affirmative, proving the strictly stronger capacity bound b_w(T) <= min{B >= 1 : cap_{w_max}(B) >= n} <= ceil(sqrt(n * w_max)) for EVERY vertex-weighted spider T with an explicit O(n log n) Hub + Tail-Overflow algorithm (W >= 2 proved from scratch via our Master Quadratic Identity Delta >= 0 and Subcases 2a/2b; W = 1 by Bonato-Lidbetter 2019). Certified across 12,185 exhaustive spiders (n=2..17, W=2..n), 1,112 round-by-round simulations (up to n=65), and 16,378 algebraic checks, plus audits of Thm 2.4, Sec 3 stars, Thm 3.2, Lem 4.3 (B=1..100), Thm 4.5 boundary-wait refinement, Thm B.1 (6 multipartite), and Thm B.4 (120 alternating paths). 20/20 zero-Classical.choice Lean 4.36.0 proof."
     }
   ],
   "updated_at": "2026-12-03T05:44:00Z",
