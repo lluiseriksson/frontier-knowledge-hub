@@ -8729,6 +8729,19 @@
       "verifier": "contributions/2026-12-03_stanley_reisner_blsz_sharp/src/verify_stanley_reisner_blsz_sharp.py",
       "sha256": "8361b8901f55f6b41324916c4a2bc944f27b25259816083c2bd2fbc3975da5ee",
       "summary": "Unconditionally resolves Geoffrey Powell's explicit open question in Remark 5.20 of arXiv:2612.03369 (Theorem 5.18 / Proposition 5.19 hold for EVERY matroid M, EVERY field k, and EVERY LSOP theta, eliminating the extra compatibility hypothesis from Thm 2, Cor 6.8, Thm 6.13, Ex 6.14), proves the Sharp Representation Dichotomy (full LSOP on all flats iff pi represents M^perp), certifies non-representable Vamos V_8 (65 bases, 4225 basis-exchange pairs, 158 (flat,basis) pairs, 5 strict partial flats) and M_5, proves universal sharpness of Thm 9.29 Dickson triviality at k=q and Prop 9.31 Poincare shift equality char (n=1, k=q-1), derives & cross-checks exact Steinberg-Koszul Hilbert series & palindromic duality (22 grid + 6 matroid f->h + 8 direct F_p[V]/I_k audits), and catches a genuine odd-characteristic Stong-Tamagawa sign mismatch (Sec 9.6) + Remark 2.5(2) false converse; 20/20 zero-Classical.choice Lean 4.36.0 proof."
+    },
+    {
+      "id": "OPP-2026-12-03-740",
+      "date": "2026-12-03",
+      "source_arxiv": "arXiv:2612.04152",
+      "title": "First-Principles Multigraded Takayama & Weighted-Homology Audit, Universal Nguyen-Vu Disjoint-Union Closure & K_2-Linearity Collapse, and 20-Theorem Lean 4 Formalization of the Edge-Ideal Regularity Formula",
+      "status": "verified",
+      "contribution_path": "contributions/2026-12-03_edge_ideal_regularity_sharp",
+      "radar_path": "radar/2026-12-03_sweep717_edge_ideal_regularity_sharp.md",
+      "lean_file": "contributions/2026-12-03_edge_ideal_regularity_sharp/lean/EdgeIdealRegularitySharp.lean",
+      "verifier": "contributions/2026-12-03_edge_ideal_regularity_sharp/src/verify_edge_ideal_regularity_sharp.py",
+      "sha256": "18c5e4d1ce1d2db86f8a2daf1864505b66c53e03d04a25eed72d272a6ace40d3",
+      "summary": "Independent zero-float first-principles Takayama local-cohomology and weighted-homology stress-test of Dupont Garcia & Martinez-Bernal (arXiv:2612.04152), auditing all 6 regularities (reg A_q, B_q, S_q, Q_q, R_q, N_q) across 39 graph-power instances on 13 odd-cycle/multi-cycle/non-gap-free graphs (K_3, K_4, C_5, C_7, K_3 u K_3, bowtie, house, etc.), plus 81 positive-weight (Thm 4.1), 1712 mixed-weight (Thm 5.2), 3679 blocking-pattern (Lem 3.2), and 665 fractional-defect=max-flow (Lem 6.3) checks (100% PASS). Proves universal Nguyen-Vu disjoint-union closure & endpoint attainment, minimum stabilization-threshold law rho(G1 u G2)-sigma(G1 u G2)=min(rho_r-sigma_r), and instant K_2-linearity collapse reg I(G u K_2)^q = 2q + rho_K(G) for all q >= 1; 20/20 zero-Classical.choice Lean 4.36.0 proof."
     }
   ],
   "updated_at": "2026-12-03T05:44:00Z",
