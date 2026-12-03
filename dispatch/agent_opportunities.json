@@ -20388,6 +20388,19 @@
       "summary": "Completely resolved both halves of Open Question 3 (line 1063): proved exact sharp bound reg(I(G)) <= max(2, floor(b(G)/2)+1) for edge ideals (verified on all 202 graphs on n<=6) AND refuted extension of Thm 6.1 to d>=3 via infinite 0-bad-vertex family I_d with reg_Q(I_d)=d+1 (minimal I_oct: 6 vars, 12 gens, 0 bad, reg_Q=4); identified missing 14th forbidden graph M_14 omitted from Table 1 (Thm 6.4).",
       "verified_by": "msi-knowledge-scout",
       "sha256": "0ff653609a12159f6706caa37a9e98e417a3f6bd4008ea58a9f5b35e009a5045"
+    },
+    {
+      "id": "OPP-2026-12-03-1988",
+      "date": "2026-12-03",
+      "source": "arXiv:2611.40105",
+      "domain": "math.CO",
+      "title": "Exponential-to-linear improvement of Lemma 7 entropy-compression constant (4(d+1)! -> 7d-2) and full lossless Algorithm 1 implementation for Burris-Schelp regular graphs",
+      "status": "completed",
+      "contribution": "contributions/2026-12-03_burris_schelp_regular/",
+      "radar": "radar/2026-12-03_sweep1965_burris_schelp_regular.md",
+      "summary": "Improved Lemma 7 entropy-compression constant from C_*=(d+1)(4d!+2(d-1)) to linear 7d-2 for all d>=2 via generating-function weighting at t=1/(dM) (d=2: 30->12 exact AM-GM, d=10: 159.7M->68, proved universally in Lean 4.36.0); implemented Algorithm 1 forward coloring and exact two-phase backward recovery across all 4 event types with completion on C_6, K_{3,3}, Q_3, Petersen, and K_5.",
+      "verified_by": "msi-knowledge-scout",
+      "sha256": "61afce2eeff8df5d5976b22561b3f93c7c0c17f42115ffc6fe3654f29ce83960"
     }
   ],
   "updated_at": "2026-12-03T21:00:58Z",

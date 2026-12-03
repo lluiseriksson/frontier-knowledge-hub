@@ -1,0 +1,93 @@
+{
+  "sha256": "61afce2eeff8df5d5976b22561b3f93c7c0c17f42115ffc6fe3654f29ce83960",
+  "elapsed_ms": 28,
+  "payload": {
+    "paper": "arXiv:2611.40105",
+    "title": "An asymptotic version of the Burris-Schelp conjecture for regular graphs of fixed degree",
+    "author": "Sebastian Czerwinski",
+    "checks": {
+      "new_linear_entropy_constant": {
+        "dimensions_verified": "2..12",
+        "comparison_table": {
+          "2": {
+            "paper_C_star": 30,
+            "linear_7d_minus_2": 12,
+            "exact_gf_at_1_over_d": "12",
+            "best_rational_gf": "12"
+          },
+          "3": {
+            "paper_C_star": 112,
+            "linear_7d_minus_2": 19,
+            "exact_gf_at_1_over_d": "47/3",
+            "best_rational_gf": "367/25"
+          },
+          "4": {
+            "paper_C_star": 510,
+            "linear_7d_minus_2": 26,
+            "exact_gf_at_1_over_d": "35/2",
+            "best_rational_gf": "149/9"
+          },
+          "5": {
+            "paper_C_star": 2928,
+            "linear_7d_minus_2": 33,
+            "exact_gf_at_1_over_d": "2371/125",
+            "best_rational_gf": "500/27"
+          },
+          "6": {
+            "paper_C_star": 20230,
+            "linear_7d_minus_2": 40,
+            "exact_gf_at_1_over_d": "559/27",
+            "best_rational_gf": "559/27"
+          },
+          "10": {
+            "paper_C_star": 159667398,
+            "linear_7d_minus_2": 68,
+            "exact_gf_at_1_over_d": "4798693/156250",
+            "best_rational_gf": "7730787/262144"
+          }
+        }
+      },
+      "algorithm1_recovery_and_line_graph": {
+        "line_graph_dist2_stats": {
+          "C6": {
+            "max_dist2": 4,
+            "bound_2d_dm1": 4
+          },
+          "K33": {
+            "max_dist2": 8,
+            "bound_2d_dm1": 12
+          },
+          "Q3": {
+            "max_dist2": 10,
+            "bound_2d_dm1": 12
+          },
+          "Petersen": {
+            "max_dist2": 12,
+            "bound_2d_dm1": 12
+          },
+          "K5": {
+            "max_dist2": 9,
+            "bound_2d_dm1": 24
+          }
+        },
+        "lossless_recovery_all_4_types": {
+          "success": 52,
+          "type1": 19,
+          "type2_b0": 5,
+          "type2_b1": 7
+        },
+        "completed_vd_colorings": [
+          "C6",
+          "K33",
+          "Q3",
+          "Petersen",
+          "K5"
+        ]
+      },
+      "algebraic_invariants": {
+        "algebraic_invariant_checks": 5827
+      }
+    },
+    "overall": "ALL PASS"
+  }
+}
