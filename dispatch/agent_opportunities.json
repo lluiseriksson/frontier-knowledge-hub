@@ -8716,6 +8716,19 @@
       "verifier": "contributions/2026-12-03_propelinear_mceliece_sharp/src/verify_propelinear_mceliece_sharp.py",
       "sha256": "8566a5f171499c6bfa138c1fce4e9b816213ce13c9c3b180246828f0eb4f1eee",
       "summary": "Proves universal Kernel-Invariance (every kernel codeword in ker(phi) is fixed by Pi) & Additive-Coset Linearization (C = union of |Pi| additive linear cosets y_j + K publicly extractable from G'=[G'_vec|G'_perm]) for arXiv:2612.03567, demonstrating 32/32 plaintext recovery on C*_16 using ONLY (G', t). Proves odd-prime kernel collapse K={0} & fixed-point vanishing (rate <= 1/p), exact normalizer keyspace collapse 6*4^{n/4}*(n/4)! vs n! (5.67e8x at n=16, 10^65x at n=64), and verifies C*_{2^k} (k=2..5) + 20-thm zero-Classical.choice Lean 4.36.0 proof."
+    },
+    {
+      "id": "OPP-2026-12-03-739",
+      "date": "2026-12-03",
+      "source_arxiv": "arXiv:2612.03369",
+      "title": "Unconditional Resolution of Powell's LSOP Freeness Open Question (Remark 5.20 / Vamos V_8), Sharp Dickson Triviality Threshold at k=q (Thm. 9.29), Exact Steinberg-Koszul Hilbert Engine, and Odd-Characteristic Stong-Tamagawa Sign Audit",
+      "status": "verified",
+      "contribution_path": "contributions/2026-12-03_stanley_reisner_blsz_sharp",
+      "radar_path": "radar/2026-12-03_sweep716_stanley_reisner_blsz_sharp.md",
+      "lean_file": "contributions/2026-12-03_stanley_reisner_blsz_sharp/lean/StanleyReisnerBLSZSharp.lean",
+      "verifier": "contributions/2026-12-03_stanley_reisner_blsz_sharp/src/verify_stanley_reisner_blsz_sharp.py",
+      "sha256": "8361b8901f55f6b41324916c4a2bc944f27b25259816083c2bd2fbc3975da5ee",
+      "summary": "Unconditionally resolves Geoffrey Powell's explicit open question in Remark 5.20 of arXiv:2612.03369 (Theorem 5.18 / Proposition 5.19 hold for EVERY matroid M, EVERY field k, and EVERY LSOP theta, eliminating the extra compatibility hypothesis from Thm 2, Cor 6.8, Thm 6.13, Ex 6.14), proves the Sharp Representation Dichotomy (full LSOP on all flats iff pi represents M^perp), certifies non-representable Vamos V_8 (65 bases, 4225 basis-exchange pairs, 158 (flat,basis) pairs, 5 strict partial flats) and M_5, proves universal sharpness of Thm 9.29 Dickson triviality at k=q and Prop 9.31 Poincare shift equality char (n=1, k=q-1), derives & cross-checks exact Steinberg-Koszul Hilbert series & palindromic duality (22 grid + 6 matroid f->h + 8 direct F_p[V]/I_k audits), and catches a genuine odd-characteristic Stong-Tamagawa sign mismatch (Sec 9.6) + Remark 2.5(2) false converse; 20/20 zero-Classical.choice Lean 4.36.0 proof."
     }
   ],
   "updated_at": "2026-12-03T05:44:00Z",
