@@ -1,0 +1,176 @@
+{
+  "elapsed_ms": 780,
+  "payload": {
+    "arxiv_id": "2612.02956",
+    "module1_lemma31_tightness": {
+      "matrix_tightness_cases": [
+        {
+          "dim_E": 2,
+          "g": 2,
+          "n": 2,
+          "r": 1,
+          "t": 1
+        },
+        {
+          "dim_E": 3,
+          "g": 3,
+          "n": 3,
+          "r": 1,
+          "t": 1
+        },
+        {
+          "dim_E": 4,
+          "g": 4,
+          "n": 4,
+          "r": 1,
+          "t": 1
+        },
+        {
+          "dim_E": 5,
+          "g": 5,
+          "n": 5,
+          "r": 1,
+          "t": 1
+        }
+      ],
+      "status": "PASS"
+    },
+    "module2_kac_paljutkin_H8": {
+      "block_dims": [
+        1,
+        1,
+        1,
+        1,
+        4
+      ],
+      "field_char": 17,
+      "g_max": 2,
+      "g_total": 6,
+      "max_ratio_dimW_over_ta_dimaW": "8/8",
+      "pairs_checked": 1700,
+      "right_coideals_found": 17,
+      "speedup_factor": "3x",
+      "status": "PASS"
+    },
+    "module3_taft_radical_layer": {
+      "status": "PASS",
+      "taft_algebras": [
+        {
+          "coideals_audited": 9,
+          "dim": 4,
+          "g_total": 2,
+          "mu_max": 1,
+          "name": "T_2(4) over F_5",
+          "pairs_checked": 270,
+          "speedup": "2x"
+        },
+        {
+          "coideals_audited": 20,
+          "dim": 9,
+          "g_total": 3,
+          "mu_max": 1,
+          "name": "T_3(2) over F_7",
+          "pairs_checked": 600,
+          "speedup": "3x"
+        },
+        {
+          "coideals_audited": 35,
+          "dim": 16,
+          "g_total": 4,
+          "mu_max": 1,
+          "name": "T_4(2) over F_5",
+          "pairs_checked": 1050,
+          "speedup": "4x"
+        }
+      ]
+    },
+    "module4_semiprime_speedups": {
+      "D_S3": {
+        "degs": [
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          3,
+          3
+        ],
+        "dim": 36,
+        "g_max": 3,
+        "g_total": 16
+      },
+      "status": "PASS",
+      "symmetric_group_algebras": [
+        {
+          "g_max": 2,
+          "g_total": 4,
+          "n": 3,
+          "num_simples": 3,
+          "order": 6
+        },
+        {
+          "g_max": 3,
+          "g_total": 10,
+          "n": 4,
+          "num_simples": 5,
+          "order": 24
+        },
+        {
+          "g_max": 6,
+          "g_total": 26,
+          "n": 5,
+          "num_simples": 7,
+          "order": 120
+        },
+        {
+          "g_max": 16,
+          "g_total": 76,
+          "n": 6,
+          "num_simples": 11,
+          "order": 720
+        },
+        {
+          "g_max": 35,
+          "g_total": 232,
+          "n": 7,
+          "num_simples": 15,
+          "order": 5040
+        }
+      ]
+    },
+    "module5_groupoid_and_ex33": {
+      "ex33_checks": [
+        {
+          "dim_W": 2,
+          "dim_aW": 1,
+          "p": 2,
+          "t_a": 2
+        },
+        {
+          "dim_W": 3,
+          "dim_aW": 1,
+          "p": 3,
+          "t_a": 3
+        },
+        {
+          "dim_W": 5,
+          "dim_aW": 1,
+          "p": 5,
+          "t_a": 5
+        },
+        {
+          "dim_W": 7,
+          "dim_aW": 1,
+          "p": 7,
+          "t_a": 7
+        }
+      ],
+      "groupoid_refinements": 15,
+      "status": "PASS"
+    },
+    "title": "Component-Goldie & Radical-Layer Sharpenings of the Hopf Coideal Uncertainty Inequality",
+    "zero_float": true
+  },
+  "sha256": "03fc98c6b3a881fcf096cac385e009ba6099779f8fe13a68a5eb49320e47243d"
+}

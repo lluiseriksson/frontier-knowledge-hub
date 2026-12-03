@@ -1,0 +1,9 @@
+# Sweep #801 — Component-Goldie & Radical-Layer Sharpenings of the Hopf Coideal Uncertainty Inequality (`arXiv:2612.02956`)
+
+- **Paper:** Wentao Zhao and Jingheng Zhou, *"GK-homogeneity and minimal prime factors of noetherian Hopf algebras"*, `arXiv:2612.02956` (`math.RA`).
+- **Contribution:** `contributions/2026-12-03_hopf_component_goldie_sharp/` (Contrib #773, `OPP-2026-12-03-824`, `LEM-2026-12-03-14781`).
+- **Key Breakthroughs:**
+  1. **Semiprime Component-Goldie Uncertainty Theorem (Sharpens Thm. 3.2 & Cor. 5.3):** Replaces total Goldie dimension $g = \sum_{j=1}^s n_j$ by $g_{\max} = \max_{1 \le j \le s} n_j$ (and support-restricted greedy bound $\max_{j \in \operatorname{supp}(S(L))} n_j$) via split-summand reduction modulo minimal primes $P_1, \dots, P_s$. Eliminates $g$ completely whenever minimal prime factors are domains ($U(\mathfrak{g}) \otimes \mathcal{O}(F)$: $|F| \to 1$); tightens $H_8$ ($6 \to 2$), $D(S_3)$ ($16 \to 3$), and $\Bbbk S_7$ ($232 \to 35$).
+  2. **Radical-Layer Component-Goldie Theorem (Non-Semiprime Finite-Dim Hopf Algebras):** Two-level filtration by $J^m / J^{m+1}$ and Artin–Wedderburn blocks gives $\dim W \le \mu_{\max}(H)\, t_a \dim(aW)$, collapsing $g = n$ to $\mu_{\max} = 1$ on ALL Taft algebras $T_n(q)$ (including Sweedler's $H_4$)!
+  3. **Exact Matrix-Algebra Tightness of Lemma 3.1 & Object-by-Object Groupoid Refinement (Prop. 5.4):** Proves Lemma 3.1 is exact on $M_n(\Bbbk)$ ($\dim(U \cap B^n) = n = 1 \cdot 1 \cdot n$), audits Kac–Paljutkin $H_8 / \mathbb{F}_{17}$ across `1,700` exact pairs, and refines Prop. 5.4 to $\dim(e_a W) \le \sum_v T_a(v) \dim(e_v aW)$ (strict gap $(q-1)^2 m$ on pair groupoids).
+- **Verification:** `verify_hopf_component_goldie_sharp.py` (`OVERALL: ALL PASS`, `780 ms`, 0 floats, SHA-256 `03fc98c6b3a881fcf096cac385e009ba6099779f8fe13a68a5eb49320e47243d`) + `HopfComponentGoldieSharp.lean` (20/20 theorems, Lean 4.36.0 `-DwarningAsError=true`, `0 sorry`, `0 Classical.choice`).
