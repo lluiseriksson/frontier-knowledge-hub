@@ -1,0 +1,209 @@
+{
+  "elapsed_ms": 35340,
+  "payload": {
+    "author": "Sora Miyashita",
+    "check_1_char_independence_crossval": {
+      "cases": 6,
+      "cross_validations": 24,
+      "primes": [
+        2,
+        3,
+        5,
+        101
+      ],
+      "status": "PASS"
+    },
+    "check_2_example24_fiber_products": {
+      "all_nearly_gorenstein": true,
+      "all_non_gorenstein": true,
+      "pairs_tested": 36,
+      "range": "2 <= a, b <= 7",
+      "status": "PASS"
+    },
+    "check_3_maximal_and_ci_powers": {
+      "all_ci_equal_Ik1_mod_Ik": true,
+      "ci_power_checks": 19,
+      "maximal_power_checks": 9,
+      "status": "PASS"
+    },
+    "check_4_height2_sharp_bound_exhaustive": {
+      "ideals_2var_ge_m5": 131,
+      "ideals_3var_non_ci": 10,
+      "k2_a_ge_2_all_non_ng": 122,
+      "k2_ng_ideals_count": 1,
+      "k3_ng_count": 0,
+      "status": "PASS",
+      "strictly_beats_thmB_count": 244,
+      "total_2var_powers": 262,
+      "total_3var_powers": 20
+    },
+    "check_5_char_p_nonmonomial_conjecture33": {
+      "all_non_ng": true,
+      "all_satisfy_a_times_k_minus_1": true,
+      "ideals_tested": 4,
+      "primes": [
+        2,
+        3,
+        5,
+        101
+      ],
+      "status": "PASS",
+      "summary": [
+        {
+          "a_times_k_minus_1": 4,
+          "dimR": 64,
+          "ideal": "NonCI4=(x^2+y^2,y^2+z^2,xy,xz+yz)",
+          "max_deg": 6,
+          "min_tr_deg": 5,
+          "nearly_gorenstein": false,
+          "p": 2
+        },
+        {
+          "a_times_k_minus_1": 4,
+          "dimR": 64,
+          "ideal": "NonCI4=(x^2+y^2,y^2+z^2,xy,xz+yz)",
+          "max_deg": 6,
+          "min_tr_deg": 5,
+          "nearly_gorenstein": false,
+          "p": 3
+        },
+        {
+          "a_times_k_minus_1": 4,
+          "dimR": 64,
+          "ideal": "NonCI4=(x^2+y^2,y^2+z^2,xy,xz+yz)",
+          "max_deg": 6,
+          "min_tr_deg": 5,
+          "nearly_gorenstein": false,
+          "p": 5
+        },
+        {
+          "a_times_k_minus_1": 4,
+          "dimR": 64,
+          "ideal": "NonCI4=(x^2+y^2,y^2+z^2,xy,xz+yz)",
+          "max_deg": 6,
+          "min_tr_deg": 5,
+          "nearly_gorenstein": false,
+          "p": 101
+        },
+        {
+          "a_times_k_minus_1": 2,
+          "dimR": 34,
+          "ideal": "MixDeg=(x+y,x^2+z^2,y^2+xz,z^2)",
+          "max_deg": 5,
+          "min_tr_deg": 3,
+          "nearly_gorenstein": false,
+          "p": 2
+        },
+        {
+          "a_times_k_minus_1": 2,
+          "dimR": 34,
+          "ideal": "MixDeg=(x+y,x^2+z^2,y^2+xz,z^2)",
+          "max_deg": 5,
+          "min_tr_deg": 3,
+          "nearly_gorenstein": false,
+          "p": 3
+        },
+        {
+          "a_times_k_minus_1": 2,
+          "dimR": 34,
+          "ideal": "MixDeg=(x+y,x^2+z^2,y^2+xz,z^2)",
+          "max_deg": 5,
+          "min_tr_deg": 3,
+          "nearly_gorenstein": false,
+          "p": 5
+        },
+        {
+          "a_times_k_minus_1": 2,
+          "dimR": 34,
+          "ideal": "MixDeg=(x+y,x^2+z^2,y^2+xz,z^2)",
+          "max_deg": 5,
+          "min_tr_deg": 3,
+          "nearly_gorenstein": false,
+          "p": 101
+        },
+        {
+          "a_times_k_minus_1": 4,
+          "dimR": 80,
+          "ideal": "ArtCI3=(x^2+xy+y^2,y^2+yz+z^2,z^2)",
+          "max_deg": 7,
+          "min_tr_deg": 4,
+          "nearly_gorenstein": false,
+          "p": 2
+        },
+        {
+          "a_times_k_minus_1": 4,
+          "dimR": 80,
+          "ideal": "ArtCI3=(x^2+xy+y^2,y^2+yz+z^2,z^2)",
+          "max_deg": 7,
+          "min_tr_deg": 4,
+          "nearly_gorenstein": false,
+          "p": 3
+        },
+        {
+          "a_times_k_minus_1": 4,
+          "dimR": 80,
+          "ideal": "ArtCI3=(x^2+xy+y^2,y^2+yz+z^2,z^2)",
+          "max_deg": 7,
+          "min_tr_deg": 4,
+          "nearly_gorenstein": false,
+          "p": 5
+        },
+        {
+          "a_times_k_minus_1": 4,
+          "dimR": 80,
+          "ideal": "ArtCI3=(x^2+xy+y^2,y^2+yz+z^2,z^2)",
+          "max_deg": 7,
+          "min_tr_deg": 4,
+          "nearly_gorenstein": false,
+          "p": 101
+        },
+        {
+          "a_times_k_minus_1": 4,
+          "dimR": 59,
+          "ideal": "Quad5=(x^2+yz,y^2+xz,z^2,xy,xz+yz)",
+          "max_deg": 6,
+          "min_tr_deg": 5,
+          "nearly_gorenstein": false,
+          "p": 2
+        },
+        {
+          "a_times_k_minus_1": 4,
+          "dimR": 59,
+          "ideal": "Quad5=(x^2+yz,y^2+xz,z^2,xy,xz+yz)",
+          "max_deg": 6,
+          "min_tr_deg": 5,
+          "nearly_gorenstein": false,
+          "p": 3
+        },
+        {
+          "a_times_k_minus_1": 4,
+          "dimR": 59,
+          "ideal": "Quad5=(x^2+yz,y^2+xz,z^2,xy,xz+yz)",
+          "max_deg": 6,
+          "min_tr_deg": 5,
+          "nearly_gorenstein": false,
+          "p": 5
+        },
+        {
+          "a_times_k_minus_1": 4,
+          "dimR": 59,
+          "ideal": "Quad5=(x^2+yz,y^2+xz,z^2,xy,xz+yz)",
+          "max_deg": 6,
+          "min_tr_deg": 5,
+          "nearly_gorenstein": false,
+          "p": 101
+        }
+      ],
+      "total_char_p_runs": 16
+    },
+    "check_6_height1_proposition31": {
+      "height1_cases": 4,
+      "power_checks": 16,
+      "status": "PASS"
+    },
+    "overall": "ALL PASS",
+    "paper": "arXiv:2611.41456",
+    "title": "Ideals Defining Nearly Gorenstein Rings Are (Still Almost) Never Products"
+  },
+  "sha256": "0d7eb9b2be6c9bc979244e43e5af0dffc528d35941bf4199eea8f784b3818d8e"
+}

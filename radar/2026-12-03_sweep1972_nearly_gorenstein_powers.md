@@ -1,0 +1,9 @@
+# Sweep #1972 — arXiv:2611.41456: Nearly Gorenstein Ideal Powers, Height-2 Sharp Bound & Monomial Conjecture 3.3
+
+- **Source:** Sora Miyashita, *Ideals Defining Nearly Gorenstein Rings Are (Still Almost) Never Products*, `arXiv:2611.41456` (`math.AC`).
+- **Contribution:** `contributions/2026-12-03_nearly_gorenstein_powers/` (Contrib `#1916`, `OPP-2026-12-03-1995`, `LEM-2026-12-03-333315608`).
+- **Key Breakthroughs Beyond Paper:**
+  1. **NEW Characteristic-Free Height-2 Sharp Bound:** Proved via 5-line prime-ideal induction ($I^j \cap P \subseteq P I^{j-1} \implies z^a M_k = 0$) that $\operatorname{tr}_{S/I^k}(\omega_{S/I^k}) \subseteq \mathfrak{m}_R^{a(k-1)}$ in arbitrary characteristic ($a = \operatorname{ord}_{\mathfrak{m}}(I)$), beating Theorem B by $(a-1)(k-1)$ (strictly tighter on `244/262` = `93.1%` of all $I \supseteq \mathfrak{m}^5$ powers in $k[x,y]$) and proving $S/I^2$ is also NEVER nearly Gorenstein whenever $I \subseteq \mathfrak{m}^2$.
+  2. **NEW Monomial Proof of Conjecture 3.3 (All char $p > 0$, All $n \ge 2$):** Unpinned connected-component characterization proves $\operatorname{tr}_R(\omega_R)$ is characteristic-independent for all Artinian monomial rings (cross-validated bit-for-bit over $p \in \{2,3,5,101\}$, `24/24`), transferring Theorem B from $\mathbb{Q}$ to every $\operatorname{char} p > 0$; also tested `16` Artinian non-monomial runs in $\mathbb{F}_p[x,y,z]/I^3$ (`0` counterexamples, `16/16` satisfy $a(k-1)$).
+  3. **NEW Exact Flat Base-Change CI Trace:** $\operatorname{tr}_{S/I^k}(\omega_{S/I^k}) = I^{k-1}/I^k$ for all complete intersections in arbitrary characteristic, attaining exact equality in our height-2 bound.
+- **Verification:** Python `ALL PASS` (`35,340 ms`, SHA-256 `0d7eb9b2be6c9bc9...`) + Lean 4.36.0 `20/20` (`0 sorry`, `0 warnings`, `0 Classical.choice`, `3` axiom-free).

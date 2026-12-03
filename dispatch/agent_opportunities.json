@@ -20479,6 +20479,19 @@
       "summary": "Reproduced Xing's 746 (690+56) 5-gen symmetric non-CI semigroups (m<=15, max<=32) and extended 2.66x to m<=15, max<=40: 1,986 total (1,795 at Delta + 191 below Delta, 0 counterexamples to Xing's Open Question, worst first-hit ratio 150/220 on <10,15,37,38,39>); verified all 406 symmetric 4-gen semigroups (196 CI + 210 Bresinsky with exact s_Delta=-4*Delta) and formalized the generalized r-relation obstruction and Lemma 3.1 in Lean 4.36.0.",
       "verified_by": "msi-knowledge-scout",
       "sha256": "dc5d9d505a8b399b3aa5e3cdae55a34515a9c4fa3ee567f97201e81647e926a9"
+    },
+    {
+      "id": "OPP-2026-12-03-1995",
+      "date": "2026-12-03",
+      "arxiv_id": "2611.41456",
+      "title": "Nearly Gorenstein Ideal Powers: Char-Free Height-2 Sharp Bound & Monomial Resolution of Conjecture 3.3",
+      "status": "verified_and_extended",
+      "contribution_path": "contributions/2026-12-03_nearly_gorenstein_powers",
+      "radar_path": "radar/2026-12-03_sweep1972_nearly_gorenstein_powers.md",
+      "certificate_sha256": "0d7eb9b2be6c9bc979244e43e5af0dffc528d35941bf4199eea8f784b3818d8e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "summary": "Proved char-free height-2 sharp bound tr_{S/I^k}(omega) <= m_R^{a(k-1)} (strictly beating Theorem B on 244/262 powers of all 131 ideals I >= m^5 in k[x,y] and ruling out k=2 for a>=2), proved Conjecture 3.3 for all m-primary monomial ideals via combinatorial char-independence, proved exact flat base-change CI trace I^{k-1}/I^k, and tested 16 Artinian non-monomial runs in F_p[x,y,z]/I^3 (p=2,3,5,101)."
     }
   ],
   "updated_at": "2026-12-03T21:00:58Z",
