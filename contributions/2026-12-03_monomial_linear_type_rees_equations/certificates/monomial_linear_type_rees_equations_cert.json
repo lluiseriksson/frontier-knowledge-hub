@@ -1,0 +1,171 @@
+{
+  "elapsed_ms": 259,
+  "payload": {
+    "author": "Neeraj Kumar",
+    "check_1_new_Id_sharp_family": {
+      "d=3": {
+        "E_d_nonzero": true,
+        "E_s_zero_below_d": {
+          "2": true
+        },
+        "annihilated_by_all_vars": true,
+        "fiber_size_at_M0_d": 2,
+        "r": 4
+      },
+      "d=3_higher_s_zero": {
+        "4": true,
+        "5": true,
+        "6": true
+      },
+      "d=4": {
+        "E_d_nonzero": true,
+        "E_s_zero_below_d": {
+          "2": true,
+          "3": true
+        },
+        "annihilated_by_all_vars": true,
+        "fiber_size_at_M0_d": 2,
+        "r": 5
+      },
+      "d=5": {
+        "E_d_nonzero": true,
+        "E_s_zero_below_d": {
+          "2": true,
+          "3": true,
+          "4": true
+        },
+        "annihilated_by_all_vars": true,
+        "fiber_size_at_M0_d": 2,
+        "r": 6
+      },
+      "d=6_indispensable_and_ann_m": true
+    },
+    "check_2_three_generators": {
+      "corollary_3_4_sharpness": {
+        "n=2": 1,
+        "n=3": 1,
+        "n=4": 2,
+        "n=5": 2,
+        "n=6": 3,
+        "n=7": 3
+      },
+      "example_3_5": {
+        "d=2": {
+          "C2_is_m": true,
+          "indispensable_degrees": [
+            2
+          ]
+        },
+        "d=3": {
+          "C2_is_m": true,
+          "indispensable_degrees": [
+            2,
+            3
+          ]
+        },
+        "d=4": {
+          "C2_is_m": true,
+          "indispensable_degrees": [
+            2,
+            3,
+            4
+          ]
+        },
+        "d=5": {
+          "C2_is_m": true,
+          "indispensable_degrees": [
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "d=6": {
+          "C2_is_m": true,
+          "indispensable_degrees": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      },
+      "linear_type_count": 184,
+      "non_linear_type_count": 56,
+      "thm31_exhaustive_3gen_tested": 240
+    },
+    "check_3_d_sequences": {
+      "example_3_13_K4_cover_linear_type_s2_s4": true,
+      "example_3_13_d_seq_failure_verified": true,
+      "remark_3_10_gcd_essential_verified": true,
+      "remark_3_12_r4_ht3_linear_type_witness": "I'=(x1*x4, x2*x4, x3, x1*x2)",
+      "triangle_d_seq_verified": true
+    },
+    "check_4_cactus_and_remark410": {
+      "example_4_7_cactus_indisp_C4_C6": true,
+      "example_4_7_walk_deg5_in_J": true,
+      "remark_4_10_pair_124_356_indisp_h": true,
+      "remark_4_10_pairs_killing_QC": 44,
+      "remark_4_10_pairs_killing_QC_all_fail_at_s2": 44,
+      "remark_4_10_pairs_tested": 1128,
+      "remark_4_10_singles_killing_QC": [
+        "128",
+        "134",
+        "456",
+        "678"
+      ],
+      "remark_4_10_singles_tested": 52,
+      "remark_4_9_K4_non_cactus_linear_type_s2_s4": true
+    },
+    "check_5_complete_bipartite": {
+      "example_5_6_K33": {
+        "d_cols": 2,
+        "d_rows": 3,
+        "indisp_cubic_fiber_size": 2,
+        "indisp_quad_count": 9
+      },
+      "example_5_7_K23": {
+        "d=0": {
+          "E_3_zero": true,
+          "indispensable_count": 3,
+          "minimal_fiber_sizes": [
+            2,
+            2,
+            2
+          ],
+          "mu_2": 3
+        },
+        "d=1": {
+          "E_3_zero": true,
+          "indispensable_count": 2,
+          "minimal_fiber_sizes": [
+            2,
+            2
+          ],
+          "mu_2": 2
+        },
+        "d=2": {
+          "E_3_zero": true,
+          "indispensable_count": 1,
+          "minimal_fiber_sizes": [
+            2
+          ],
+          "mu_2": 1
+        },
+        "d=3": {
+          "E_3_zero": true,
+          "indispensable_count": 0,
+          "minimal_fiber_sizes": [
+            4
+          ],
+          "mu_2": 1
+        }
+      }
+    },
+    "overall": "ALL PASS",
+    "paper": "arXiv:2611.38752",
+    "title": "Linear type and Rees equations of monomial ideals"
+  },
+  "sha256": "6dc8827bad34dddbd28f111046b3e255e15ef8f840261ebff33da8e55e9924a5"
+}
