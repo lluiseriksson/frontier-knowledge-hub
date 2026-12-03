@@ -1,0 +1,75 @@
+{
+  "elapsed_ms": 706,
+  "payload": {
+    "checks": {
+      "base_parity_obstruction": {
+        "coboundary_checks": 5760,
+        "even_bases_verified": 10,
+        "odd_bases_verified": 10,
+        "odd_prime_denom_obstructions": 25,
+        "pass": true,
+        "reflection_factorization_checks": 143
+      },
+      "dh_finite_simple_audit": {
+        "A5_involution_plus_id": 16,
+        "A5_max_nonid_centralizer": 5,
+        "A5_min_moved_flip": 44,
+        "A5_min_moved_nonflip": 55,
+        "A5_order": 60,
+        "Aut_A5_order": 120,
+        "Aut_cap_D_equals_Inn": true,
+        "D8_involution_plus_id": 6,
+        "D_A5_Aut_A5_order": 14400,
+        "D_A5_order": 7200,
+        "Inn_A5_order": 60,
+        "Out_A5_index": 2,
+        "pass": true
+      },
+      "diagonal_rigidity_and_bkt_homology": {
+        "bkt_positive_S_h1_mod": 0,
+        "bkt_signed_S_h1_mod": 2,
+        "monomial_rigidity_checks": 14,
+        "pass": true
+      },
+      "galois_rigidity_number_fields": {
+        "Q_cbrt2_roots_in_box": 1,
+        "Q_sqrt2_equivariance_samples": 625,
+        "Q_sqrt2_sqrt3_gal_order": 4,
+        "Q_zeta5_element_orders": [
+          1,
+          2,
+          4,
+          4
+        ],
+        "pass": true
+      },
+      "isotropy_crt_law": {
+        "composite_obstruction_n15_ord": 4,
+        "odd_n_checked": 250,
+        "pass": true,
+        "primes_3_5_mod8_all_minus": 49,
+        "primes_7_mod8_all_plus": 25,
+        "smallest_1mod8_minus": [
+          17,
+          41,
+          97,
+          113,
+          137
+        ],
+        "smallest_1mod8_plus": [
+          73,
+          89,
+          233,
+          337
+        ],
+        "type_minus_count": 101,
+        "type_plus_count": 149
+      }
+    },
+    "overall": "ALL PASS",
+    "slug": "topological_full_group_outer_aut_rigidity",
+    "target": "arXiv:2612.03189",
+    "title": "Every countable group is the outer automorphism group of a topological full group (Bruce & Takeishi)"
+  },
+  "sha256": "04a00760c608b512ec2516e133ae0ccc2c70203cc6a346f41d21ff9124881972"
+}
