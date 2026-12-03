@@ -1,0 +1,99 @@
+{
+  "sha256": "9b66d52f09c204031cf74e80c6402ce84361c81bf25a4911634231d2af3daa2c",
+  "elapsed_ms": 2541,
+  "results": {
+    "paper": "arXiv:2612.02504",
+    "title": "Extremal cacti for the number of connected sets",
+    "authors": "Audace A. V. Dossou-Olory, Ahmed Alghafri, J. Leon Gnonlonfoun",
+    "check1_exhaustive_cacti_and_open_problem2": {
+      "oeis_A000083_n1_to_8": [
+        1,
+        1,
+        2,
+        4,
+        9,
+        23,
+        63,
+        188
+      ],
+      "total_cacti_verified": 291,
+      "n_d_pairs_verified": 19,
+      "second_max_unique_exact_n6_to_8": {
+        "n=6,d=1": {
+          "max": 38,
+          "second_max": 36,
+          "unique": true
+        },
+        "n=6,d=2": {
+          "max": 39,
+          "second_max": 37,
+          "unique": true
+        },
+        "n=7,d=1": {
+          "max": 71,
+          "second_max": 65,
+          "unique": true
+        },
+        "n=7,d=2": {
+          "max": 72,
+          "second_max": 66,
+          "unique": true
+        },
+        "n=7,d=3": {
+          "max": 73,
+          "second_max": 55,
+          "unique": true
+        },
+        "n=8,d=1": {
+          "max": 136,
+          "second_max": 122,
+          "unique": true
+        },
+        "n=8,d=2": {
+          "max": 137,
+          "second_max": 123,
+          "unique": true
+        },
+        "n=8,d=3": {
+          "max": 138,
+          "second_max": 124,
+          "unique": true
+        }
+      },
+      "two_cut_dominance_checks_n6_to_21": 24680,
+      "pass": true
+    },
+    "check2_table1_remark10_and_lemmas": {
+      "table1_entries_verified": 54,
+      "remark10_all_three_exact": true,
+      "lemma9_chains_verified_m1_to_10": 2046,
+      "cor11_mono_checks": 209,
+      "prop13_W_vs_T2": {
+        "W": [
+          8,
+          14
+        ],
+        "T2": [
+          10,
+          12
+        ]
+      },
+      "pass": true
+    },
+    "check3_theta_and_three_cycles": {
+      "theta_graphs_verified": 16,
+      "remark15_values_n4_to_7": [
+        14,
+        26,
+        42,
+        73
+      ],
+      "A4_rooted_counts_deg2_deg3": [
+        7,
+        8
+      ],
+      "pass": true
+    },
+    "overall": "ALL PASS"
+  }
+}

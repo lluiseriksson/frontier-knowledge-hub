@@ -20427,6 +20427,19 @@
       "summary": "Proved sharpened closed-form bound 4(D^2+1)m(m+1) <= (2D TR(G)-(D-1))^2 + (D^2+1)(D^2-1) via exact completion of the square on eq.(2), strictly beating Yoshida Thm. 1.3 for all D>=2, 4n>D^2+D+2 (113/380 pairs, 97.9% exact discrete capacity match, automatically yielding TR(Gamma_3)>=14); independently verified all 26 five-edge graphs, 5 (5,6) graphs, 5,540 copies of T in K_9-2K_2, Z_3^2 rook graph, and Hall's Gamma_3 characterization.",
       "verified_by": "msi-knowledge-scout",
       "sha256": "f3c0b08565ad68c493ec887a5beac69ec3a0b9e7db68fba509228d043aac1708"
+    },
+    {
+      "id": "OPP-2026-12-03-1991",
+      "date": "2026-12-03",
+      "source": "arXiv:2612.02504",
+      "domain": "math.CO",
+      "title": "Complete resolution of the second-largest half of Open Problem 2 on C_{n,d} (B_4(n,d) for n>=2d+2 and G_{T^2} for n=2d+1) plus exhaustive zero-float cactus & theta-graph audit",
+      "status": "completed",
+      "contribution": "contributions/2026-12-03_extremal_cacti_connected_sets/",
+      "radar": "radar/2026-12-03_sweep1968_extremal_cacti_connected_sets.md",
+      "summary": "Resolved the second-largest half of Open Problem 2 for all d>=1, n>=6: unique 2nd-largest on C_{n,d} is 7*2^{n-4}+n+d+1 via B_4(n,d) when n>=2d+2, and 5*2^{2d-3}+3d+6 via G_{T^2} when n=2d+1, d>=3 (proved universally via zero-exception branch replacement & 2-cut convexity in Lean 4.36.0 and verified exhaustively across all 291 cacti for n<=8); verified Table 1 (54 entries), Remark 10, Lemma 9 (2,046 chains), Cor. 11, Prop. 13, Thm. 14, and Remark 15.",
+      "verified_by": "msi-knowledge-scout",
+      "sha256": "9b66d52f09c204031cf74e80c6402ce84361c81bf25a4911634231d2af3daa2c"
     }
   ],
   "updated_at": "2026-12-03T21:00:58Z",
