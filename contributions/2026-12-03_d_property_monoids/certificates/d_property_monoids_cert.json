@@ -1,0 +1,56 @@
+{
+  "elapsed_ms": 275,
+  "payload": {
+    "authors": [
+      "Mingyang Cen",
+      "Felix Gotti",
+      "Eric Guo",
+      "Patrek Ragnarsson"
+    ],
+    "check_1_monoid_M3_and_general_Mk_hierarchy": {
+      "hierarchy": {
+        "M_3": {
+          "allowed_supports": 17,
+          "fails_PSP_k_inf_MCDs": true,
+          "nonrealizable_obstructions_checked": 2,
+          "prim_tuples_checked": 9,
+          "rank": 7,
+          "satisfies_PSP_k_minus_1": true
+        },
+        "M_4": {
+          "allowed_supports": 34,
+          "fails_PSP_k_inf_MCDs": true,
+          "nonrealizable_obstructions_checked": 4,
+          "prim_tuples_checked": 918,
+          "rank": 9,
+          "satisfies_PSP_k_minus_1": true
+        },
+        "M_5": {
+          "allowed_supports": 67,
+          "fails_PSP_k_inf_MCDs": true,
+          "nonrealizable_obstructions_checked": 8,
+          "prim_tuples_checked": 170,
+          "rank": 11,
+          "satisfies_PSP_k_minus_1": true
+        }
+      },
+      "status": "PASS"
+    },
+    "check_2_example38_puiseux_d_not_preschreier": {
+      "dyadic_divisibility_samples": 5,
+      "dyadic_splits_checked": 1025,
+      "non_primal_witness": "1 | 4/3 + 4/3",
+      "status": "PASS"
+    },
+    "check_3_example56_pullback_and_valuation_puiseux": {
+      "example56_cases_verified": 2,
+      "fc_rescaling_verified": true,
+      "non_valuation_D_failure_witness": "X^2 | X^3 * X^3 in F[<2, 3>]",
+      "status": "PASS"
+    },
+    "overall": "ALL PASS",
+    "paper": "arXiv:2611.41221",
+    "title": "The D-property in domains and monoids"
+  },
+  "sha256": "8462fe74cb08f13751a102d0a3a4ff33cfeb9a10e94d9561308635c1f51365e1"
+}
