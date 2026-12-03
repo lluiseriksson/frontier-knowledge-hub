@@ -1,0 +1,195 @@
+{
+  "paper": "arXiv:2612.02949",
+  "authors": "Collier Gaiser and Mykyta Zavhorodko",
+  "title": "Off-diagonal Rado numbers for equations with unit fractions",
+  "arithmetic_mode": "100% exact integer / Fraction arithmetic (zero float)",
+  "pillar1_sharp_2kl_upper_bound": {
+    "sharp_bound": "f(L_k, U_l) <= 2*k*l (33% sharper than Thm 4.4's 3*k*l)",
+    "sharp_threshold": "l >= max(4*k, k^2 - k + 2) for all k >= 4",
+    "case2_fits_inside_kp1_l": true,
+    "parametric_pairs_verified": 592
+  },
+  "pillar2_theorem33_threshold_bug_and_cubic_repair": {
+    "alpha_exact_l2_to_l6": {
+      "2": "1",
+      "3": "1/2",
+      "4": "1/6",
+      "5": "1/12",
+      "6": "1/60"
+    },
+    "theorem33_threshold_audit": {
+      "3": {
+        "alpha": "1/2",
+        "K_lem": 3,
+        "paper_K_prime": 12,
+        "corrected_cubic_K_prime": 40,
+        "case1_mult_at_K_paper": -3,
+        "worst_case3_b1_failure": null,
+        "worst_case3_b2_failure": {
+          "k": 29,
+          "alpha2": 21,
+          "beta2": 10,
+          "mult": -2
+        }
+      },
+      "4": {
+        "alpha": "1/6",
+        "K_lem": 6,
+        "paper_K_prime": 24,
+        "corrected_cubic_K_prime": 90,
+        "case1_mult_at_K_paper": -4,
+        "worst_case3_b1_failure": {
+          "k": 39,
+          "alpha1": 32,
+          "beta1": 10,
+          "mult": -3
+        },
+        "worst_case3_b2_failure": {
+          "k": 71,
+          "alpha2": 56,
+          "beta2": 18,
+          "mult": -3
+        }
+      },
+      "5": {
+        "alpha": "1/12",
+        "K_lem": 12,
+        "paper_K_prime": 40,
+        "corrected_cubic_K_prime": 168,
+        "case1_mult_at_K_paper": -5,
+        "worst_case3_b1_failure": {
+          "k": 89,
+          "alpha1": 75,
+          "beta1": 18,
+          "mult": -4
+        },
+        "worst_case3_b2_failure": {
+          "k": 139,
+          "alpha2": 115,
+          "beta2": 28,
+          "mult": -4
+        }
+      },
+      "6": {
+        "alpha": "1/60",
+        "K_lem": 60,
+        "paper_K_prime": 60,
+        "corrected_cubic_K_prime": 280,
+        "case1_mult_at_K_paper": -6,
+        "worst_case3_b1_failure": {
+          "k": 167,
+          "alpha1": 144,
+          "beta1": 28,
+          "mult": -5
+        },
+        "worst_case3_b2_failure": {
+          "k": 239,
+          "alpha2": 204,
+          "beta2": 40,
+          "mult": -5
+        }
+      }
+    }
+  },
+  "pillar3_identities_audit": {
+    "lemma24_and_theorem32_identities_verified": true
+  },
+  "pillar4_16_table_certs_and_new_f_L2_U11_eq_25": {
+    "certified_LU_table_entries": 13,
+    "certified_UU_table_entries": 3,
+    "new_exact_value_f_L2_U11": {
+      "exact_value": 25,
+      "remark42_prime_bound_2l_plus_3": 25,
+      "open_problem_51_bound_3l": 33,
+      "avoiding_coloring_on_1_to_24": "RBRBRBRBRBBBBBBBBBBRBRBR",
+      "unsat_nodes_on_1_to_25": 11566
+    },
+    "LU_certificates": {
+      "L2_U2": {
+        "exact_value": 10,
+        "avoiding_coloring_on_f_minus_1": "RBBRBRBBR",
+        "unsat_nodes": 34
+      },
+      "L3_U2": {
+        "exact_value": 12,
+        "avoiding_coloring_on_f_minus_1": "BRRRRBBBBBB",
+        "unsat_nodes": 41
+      },
+      "L4_U2": {
+        "exact_value": 16,
+        "avoiding_coloring_on_f_minus_1": "BRRRRRRBBBBBBBB",
+        "unsat_nodes": 128
+      },
+      "L5_U2": {
+        "exact_value": 20,
+        "avoiding_coloring_on_f_minus_1": "BRRRRRRRRBBBBBBBBBB",
+        "unsat_nodes": 431
+      },
+      "L2_U3": {
+        "exact_value": 15,
+        "avoiding_coloring_on_f_minus_1": "BRRBBBRRBBBRRB",
+        "unsat_nodes": 88
+      },
+      "L2_U4": {
+        "exact_value": 12,
+        "avoiding_coloring_on_f_minus_1": "RBBBBRBRBRB",
+        "unsat_nodes": 58
+      },
+      "L2_U5": {
+        "exact_value": 20,
+        "avoiding_coloring_on_f_minus_1": "RBRBBBBBBRBRBRBRBRB",
+        "unsat_nodes": 154
+      },
+      "L2_U6": {
+        "exact_value": 16,
+        "avoiding_coloring_on_f_minus_1": "RBBRBBRBRBBRBBR",
+        "unsat_nodes": 323
+      },
+      "L2_U7": {
+        "exact_value": 20,
+        "avoiding_coloring_on_f_minus_1": "RBRBBBBBBRBRBRBRBRB",
+        "unsat_nodes": 541
+      },
+      "L2_U8": {
+        "exact_value": 21,
+        "avoiding_coloring_on_f_minus_1": "RBRBRBRBBBBBBBBRBRBR",
+        "unsat_nodes": 1383
+      },
+      "L2_U9": {
+        "exact_value": 21,
+        "avoiding_coloring_on_f_minus_1": "RBRBRBRBBBBBBBBRBRBR",
+        "unsat_nodes": 2738
+      },
+      "L3_U6": {
+        "exact_value": 20,
+        "avoiding_coloring_on_f_minus_1": "RRBBBBRBBBBRRBBBBRR",
+        "unsat_nodes": 1025
+      },
+      "L3_U7": {
+        "exact_value": 24,
+        "avoiding_coloring_on_f_minus_1": "RRBBBBBRRBBBBRRBBBBBRRB",
+        "unsat_nodes": 1540
+      }
+    },
+    "UU_certificates": {
+      "U3_U2": {
+        "exact_value": 24,
+        "avoiding_coloring_on_f_minus_1": "RBBRRRRRRRRBRRBBRBRBBRR",
+        "unsat_nodes": 4310
+      },
+      "U4_U2": {
+        "exact_value": 16,
+        "avoiding_coloring_on_f_minus_1": "BRRRRRRBBBRBRBB",
+        "unsat_nodes": 260
+      },
+      "U5_U2": {
+        "exact_value": 24,
+        "avoiding_coloring_on_f_minus_1": "BRRBRRRRRBRBRBBBRBRRBRR",
+        "unsat_nodes": 1238
+      }
+    }
+  },
+  "status": "ALL PASS",
+  "sha256": "2e760d2c69cd1c42c1a9ef75892413562a7d10a183099ad09b0db9029a12a04d",
+  "elapsed_sec": 14.172
+}

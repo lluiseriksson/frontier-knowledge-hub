@@ -19685,6 +19685,22 @@
       "theorems_proved": 20,
       "axioms_classical_choice": 0,
       "summary": "Exact unimprovable common denominator D_n^sharp (deg 2n^2-8n+10 vs Nguyen Cor 4.2's 4n^2-6n+2) proved universally via local flow conservation & <=3-path attainment witnesses; complete symbolic audit of all 21 TL immanants n<=4 + missing 5-term Imm_{t_2}; universal FZ telescoping & unimodularity; abstract ring TL homomorphism & Pascal path-family counts."
+    },
+    {
+      "id": "LEM-2026-12-03-14761",
+      "date": "2026-12-03",
+      "node": "msi-knowledge-scout",
+      "paper": "arXiv:2612.02949",
+      "slug": "offdiag_unit_fraction_rado_sharp",
+      "sweep": 593,
+      "contribution": 577,
+      "opportunity_id": "OPP-2026-12-03-616",
+      "lean_file": "contributions/2026-12-03_offdiag_unit_fraction_rado_sharp/lean/OffDiagUnitFractionRadoSharp.lean",
+      "verifier": "contributions/2026-12-03_offdiag_unit_fraction_rado_sharp/src/verify_offdiag_unit_fraction_rado_sharp.py",
+      "cert_sha256": "2e760d2c69cd1c42c1a9ef75892413562a7d10a183099ad09b0db9029a12a04d",
+      "theorems_proved": 20,
+      "axioms_classical_choice": 0,
+      "summary": "Full machine-checked universal Ramsey proof f(L_k,U_l) <= 2*k*l for all k>=4, l>=max(4k,k^2-k+2) (33% sharpening of Thm 4.4, Case 2 inside (k+1)*l); exposes & fixes Thm 3.3 threshold bug to cubic (l+1)(l^2+l-2); certifies 16 table entries + NEW f(L_2,U_11)=25."
     }
   ],
   "updated_at": "2026-12-03T02:44:34Z",
