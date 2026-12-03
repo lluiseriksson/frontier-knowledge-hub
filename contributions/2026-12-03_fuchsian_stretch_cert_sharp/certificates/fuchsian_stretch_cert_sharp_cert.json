@@ -1,0 +1,40 @@
+{
+  "appendix_7_1_audit": {
+    "P6_positive_words": 162,
+    "P6_total_words": 972,
+    "beta_eps_u_mu1_1e18": 444569027009503775,
+    "beta_eps_u_raw_1e18": 970000356112175432,
+    "l1_ab_interval_1e18": [
+      4480045269435544432,
+      4480045269435544442
+    ],
+    "l2_ab_interval_1e18": [
+      5774541900715241366,
+      5774541900715241378
+    ],
+    "max_betaP_word": "abABab",
+    "table_words_verified": 17
+  },
+  "authors": "Aaron Benda, Joseph Hummel, Kaius Noble, and Prajith Velicheti",
+  "combinatorial_repairs": {
+    "def_5_1_slice_fix": "g_{[i, i+n+k-1]} for 0 <= i <= m-k-1 (was g_{[i, i+n+k]} for i <= m-k, out-of-bounds by 2)",
+    "def_5_2_xi_range_fix": "0 <= i <= m-1 (was i <= m-k, undercounting by k-1 per shortened block for k >= 2)",
+    "sec_2_4_thurston_ratio_fix": "log(Lambda_2)/log(Lambda_1) (missing log in eq. display)",
+    "thm_5_4_sum_fix": "sum Xi >= j*m (inequality, not equality = j*m, due to unshortened copies)"
+  },
+  "elapsed_ms": 2480,
+  "paper": "arXiv:2612.02643",
+  "sha256": "24bce613596a7672632f0803adb5291435791a6b180072b6188c9aa9062b8e2e",
+  "sharp_potential_certification": {
+    "automaton_edges": 992,
+    "automaton_vertices": 332,
+    "mu1_beta_eps_certified_margin_1e18": 230000000000000000,
+    "paper_groupings_G7_6": 708588,
+    "pi_0_sha256": "f29b6d8c21bac65b2ea53be29f4c6463463c3d5a234e685cd83ca95a9b8efd8c",
+    "pi_1_sha256": "7c69ee72458b3508dafecbf46833ea086b17631ec550e7bc9aa7c53c6c8627bf",
+    "raw_beta_eps_certified_margin_1e18": 150000000000000000,
+    "state_reduction_factor": "714x (992 edges vs 708,588 groupings; eliminates exponential m)"
+  },
+  "status": "ALL PASS",
+  "title": "Certifying the maximal stretch ratio for a pair of convex cocompact Fuchsian free group representations"
+}
