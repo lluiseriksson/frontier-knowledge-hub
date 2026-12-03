@@ -9114,6 +9114,19 @@
       "verifier": "contributions/2026-12-03_triangular_wasserstein_sharp/src/verify_triangular_wasserstein_sharp.py",
       "sha256": "1a00e2dccaa248f169f2fee97e014c01f27a2627b771352544efa08a380ff35b",
       "summary": "Delivers 4 sharp advances on Huang & Kim (arXiv:2612.03176): (1) Negative resolution of Sec. 8 open variational question via exact 2nd-order finite-difference pivots (+/-1/12) showing NO C^2 separable Frechet potential sum_i w_i phi(X, A_i) exists on T_n (n >= 2), plus exact Jordan-block witnesses proving neither R(X) (n >= 2) nor R_K(X) (n >= 3, U_3 witness DK[E_11]_13 = 15/64) can be a Riemannian gradient grad_g Psi for any metric g; (2) Exact attained supremum rho_P <= ((sqrt(beta)-sqrt(alpha))/(sqrt(beta)+sqrt(alpha)))^2 < 1 - sqrt(alpha/beta) (4.5x tighter on [0.5, 2], 4x asymptotically) via pure-algebraic envelope + miracle cancellation + AM-GM; (3) Two-Bands-Per-Sweep Acceleration cutting Prop. proj:finite in half (S_{ceil((n-1)/2)} = X* on E_{D*}, S_{ceil(n/2)} = X* for arbitrary S_0, 1 step on U_3/CP_3); (4) Sharp Picard bounds [alpha/(alpha+beta), beta/(alpha+beta)], symmetry-duality laws, extreme m=1 separation, and 100% zero-float audit of all 11 paper modules + 20/20 zero-Classical.choice Lean 4.36.0 proof."
+    },
+    {
+      "id": "OPP-2026-12-03-781",
+      "date": "2026-12-03",
+      "source_arxiv": "arXiv:2612.04145",
+      "title": "Hodge-Simplicial Unification, Proposition 5.2 Complementation-Coset Proof Repair (Aut_sw = S_n), Poincare-Hodge Duality, and Exact n-Independent Blue/Red Edge Laws for Twisted Johnson Graphs",
+      "status": "verified",
+      "contribution_path": "contributions/2026-12-03_twisted_johnson_hodge_sharp",
+      "radar_path": "radar/2026-12-03_sweep758_twisted_johnson_hodge_sharp.md",
+      "lean_file": "contributions/2026-12-03_twisted_johnson_hodge_sharp/lean/TwistedJohnsonHodgeSharp.lean",
+      "verifier": "contributions/2026-12-03_twisted_johnson_hodge_sharp/src/verify_twisted_johnson_hodge_sharp.py",
+      "sha256": "ccd8506fbc808fa69518e2d67b7a491388977dfd6eeac80eb39f09dc3538cecf",
+      "summary": "Repairs a genuine logical gap in Proposition 5.2 of Digjoy Paul (arXiv:2612.04145) at n = 2k (where only bare complementation psi was ruled out, leaving the entire coset S_{2k}*psi unchecked) via the switching-invariant Triangle Sign Dichotomy (Type-I triangles = +1, Type-II triangles = -1), proving balanced <=> k = 1, antibalanced <=> k = n - 1, NO element of S_{2k}*psi is even a switching automorphism, and Aut_sw(J~(n,k)) = S_n. Establishes the exact Hodge-simplicial identification A(J~(n,k)) = d_{k-1}*partial_k - k*I = (n-k)*I - partial_{k+1}*d_k (unifying Thms 4.2-4.4), Poincare-Hodge star duality star*A(n,k)*star^{-1} = -A(n,n-k), and the exact n-independent Blue/Red edge law (E^+ - E^-)/E = 1/(2*floor(k/2)+1). Full zero-float audit of Thms 3.1-3.7 (including 18 exact character-vs-combinatorial |B_{n,lam}| checks), 4.1-4.4, and 5.4-5.7 + 20/20 zero-Classical.choice Lean 4.36.0 proof."
     }
   ],
   "updated_at": "2026-12-03T07:03:07Z",
