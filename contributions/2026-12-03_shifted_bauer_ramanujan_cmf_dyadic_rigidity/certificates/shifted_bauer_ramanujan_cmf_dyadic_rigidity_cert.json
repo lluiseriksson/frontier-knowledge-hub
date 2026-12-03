@@ -1,0 +1,51 @@
+{
+  "elapsed_ms": 396,
+  "payload": {
+    "checks": {
+      "cmf_and_harmonic_deformations": {
+        "pass": true,
+        "rank2_cmf_checks": 176,
+        "rank4_cmf_checks": 176,
+        "rank4_path_harmonic_checks": 35,
+        "rank6_jet2_cmf_checks": 48,
+        "wz_checks": 176
+      },
+      "dyadic_integrality_theorem": {
+        "all_Ftilde_dyadic": true,
+        "n0_kummer_exact_checks": 31,
+        "n_le_2_all_F_dyadic": true,
+        "pairs_verified": 496,
+        "pass": true,
+        "sharp_odd_threshold_n": 3,
+        "super_legendre_checks": 5525
+      },
+      "pade_and_stahl_rate": {
+        "n0_q_odd_lcm_bits_M1_to_M6": [
+          3,
+          10,
+          31,
+          57,
+          91,
+          133
+        ],
+        "n0_reduced_denom_bits_M1_to_M6": [
+          10,
+          23,
+          51,
+          84,
+          124,
+          173
+        ],
+        "pade_m1_exact": "363/563",
+        "pass": true,
+        "stahl_pell_powers_verified": 12,
+        "table_entries_verified": 20
+      }
+    },
+    "overall": "ALL PASS",
+    "slug": "shifted_bauer_ramanujan_cmf_dyadic_rigidity",
+    "target": "arXiv:2612.02537",
+    "title": "Parametric CMFs and Pade Acceleration for Shifted Bauer-Ramanujan Series (Adegoke & Mueller)"
+  },
+  "sha256": "bcb1e4f687f6a041cf5fbadd69ab1a3518c005f31b3be1da732998ac3cf2a90e"
+}
