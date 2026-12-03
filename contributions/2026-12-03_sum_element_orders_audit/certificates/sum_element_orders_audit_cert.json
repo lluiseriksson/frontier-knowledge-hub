@@ -1,0 +1,74 @@
+{
+  "author": "Marius Tarnauceanu",
+  "cert_sha256": "0d7bd17f80fae307a2cbb283d6618e2626badde17f8bb7ae9bf2ceee73c3a781",
+  "paper": "arXiv:2612.03420",
+  "pillar1_M2n_bug_f3_typo_and_repairs": {
+    "M2n_bug_table": {
+      "4": {
+        "order": 16,
+        "paper_false_psi2_M": "1/16",
+        "ratio_true_over_paper": "87/16",
+        "true_psi2_M": "87/256"
+      },
+      "5": {
+        "order": 32,
+        "paper_false_psi2_M": "1/32",
+        "ratio_true_over_paper": "343/32",
+        "true_psi2_M": "343/1024"
+      },
+      "6": {
+        "order": 64,
+        "paper_false_psi2_M": "1/64",
+        "ratio_true_over_paper": "1367/64",
+        "true_psi2_M": "1367/4096"
+      },
+      "7": {
+        "order": 128,
+        "paper_false_psi2_M": "1/128",
+        "ratio_true_over_paper": "5463/128",
+        "true_psi2_M": "5463/16384"
+      },
+      "8": {
+        "order": 256,
+        "paper_false_psi2_M": "1/256",
+        "ratio_true_over_paper": "21847/256",
+        "true_psi2_M": "21847/65536"
+      }
+    },
+    "f3_typo_found": {
+      "bound_still_holds": true,
+      "exact_value": "25/61",
+      "paper_claimed": "13/61"
+    },
+    "parts_a_b_c_e_repaired_and_verified": true
+  },
+  "pillar2_odd_parity_law_refuting_L79_L154": {
+    "all_odd_num_and_odd_denom": true,
+    "genuine_odd_odd_examples_for_211_3600": [
+      "(C_2^2)xC_n -> 211/1575",
+      "A_4xC_n -> 211/775"
+    ],
+    "line154_Q8xCm_repaired_via_even_numerator": "124/243",
+    "line155_S3xCk_repaired_via_even_denominator": "31/52",
+    "line79_S3xCn_refuted_zero_solutions": "211/1300 has even denom 1300",
+    "odd_m_checked_up_to": 999
+  },
+  "pillar3_part_d_fatal_gaps_and_counterexamples": {
+    "counterexamples_lines_154_156": {
+      "C5xC2^3_congruence_mod25": "psi(G)=315==15 != psi(P)=21 != 5^1+1=6",
+      "C5xC3^2_idx3": "7/27 (v_5=0)",
+      "C5xF21_nonabelian_idx3": "17/105 (v_5=1<2)",
+      "C7xC3xC2^2_idx2": "43/144 (v_7=0)",
+      "C7xC3xC2^3_idx4": "215/1344 (v_7=1<2)"
+    },
+    "fatal_gap_A_C22xCm_target": "31/63 (both odd, unbounded-prime Diophantine barrier)",
+    "part_d_case1_nonsupersolvable_airtight": true
+  },
+  "pillar4_dihedral_diophantine_and_search": {
+    "dihedral_diophantine_no_solutions_all_odd_p_ge_3": true,
+    "odd_m_lt_100000_hits_for_31_63": 0
+  },
+  "status": "ALL PASS",
+  "title": "On a problem regarding the sum of element orders of finite non-cyclic groups",
+  "zero_floats": true
+}
