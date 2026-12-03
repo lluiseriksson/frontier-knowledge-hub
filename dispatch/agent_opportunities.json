@@ -12358,6 +12358,28 @@
       "source_paper": "arXiv:2612.03982",
       "contribution": "contributions/2026-12-03_floating-body-shallow-water-lean",
       "summary": "Formalizes universal parabolic wetted-surface symmetry and midpoint convexity, vertical-heave Hamiltonian energy coercivity, and a zero-axiom [] heave kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1120",
+      "date": "2026-12-03",
+      "sweep": 1097,
+      "contribution": 1062,
+      "arxiv_id": "2612.00674",
+      "domain": "math.NT",
+      "title": "Leading digits of primes: arbitrary-base b>=2 all-order recursion, pure-integer divergence tau_{d,b}!=0, & RH equivalence core (3,300/3,300 milestone)",
+      "status": "verified",
+      "priority": "high",
+      "artifacts": {
+        "note": "contributions/2026-12-03_prime_leading_digits_all_orders_rh/NOTE.md",
+        "verifier": "contributions/2026-12-03_prime_leading_digits_all_orders_rh/src/verify_prime_leading_digits_all_orders_rh.py",
+        "certificate": "contributions/2026-12-03_prime_leading_digits_all_orders_rh/certificates/prime_leading_digits_all_orders_rh_cert.json",
+        "lean": "contributions/2026-12-03_prime_leading_digits_all_orders_rh/lean/PrimeLeadingDigitsAllOrdersRH.lean",
+        "radar": "radar/2026-12-03_sweep1097_prime_leading_digits_all_orders_rh.md"
+      },
+      "certificate_sha256": "aed7d442e225571ddcf12d9c882b6ce9542cab00042d148028a3bc74e055b8b3",
+      "lean_theorems": 20,
+      "lean_classical_choice": 0,
+      "summary": "Generalized Hyman's two-scale sawtooth, second-order GBL identity Eq. (4.3), and T_n(1)=(n-1)!/(ln b)^n cancellation to all bases b>=2; proved universal divergence tau_{d,b}!=0 for all b>=3 via pure integer coprimality + 2^{b-1}>b; verified all 9 decimal digits to order 3 + kappa zero-float; certified RH block pinning & Schoenfeld S_9 < 4.85 (342,225 < 342,250). Milestone 3,300/3,300 Lean 4.36.0 theorems."
     }
   ],
   "updated_at": "2026-12-03T13:00:05Z",
