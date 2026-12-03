@@ -8309,6 +8309,19 @@
       "sha256": "7d9490447ab391cc81662d816f4600a8b1d924687b39f54c69549194a61e8318",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-03-696",
+      "date": "2026-12-03",
+      "source_arxiv": "arXiv:2612.03027",
+      "title": "Sharp l <= 7 Minimal Generation Theorem (5.3x Max-Prime Reduction), Complete 96-Row Finite-Field Audit, and Bykovskii Steinberg Homology Verification for U_3(8) & U_3(9) Galois Realizations",
+      "status": "verified",
+      "contribution_path": "contributions/2026-12-03_u3_galois_sharp",
+      "radar_path": "radar/2026-12-03_sweep673_u3_galois_sharp.md",
+      "lean_file": "contributions/2026-12-03_u3_galois_sharp/lean/U3GaloisSharp.lean",
+      "verifier": "contributions/2026-12-03_u3_galois_sharp/src/verify_u3_galois_sharp.py",
+      "sha256": "86de4f0cf29d91f2c1d324199cfb843c11704bd831c6044171a17c331439fda2",
+      "summary": "Generalizes Cor. 2.3 of arXiv:2612.03027 to arbitrary orders not dividing 57 (U_3(8)) or 219 (U_3(9)), certifying all 4 Galois realizations using exclusively Hecke primes l <= 7 (max witness prime 37 -> 7, 5.3x reduction; 18.5x on phi_281), auditing 96/96 table rows + from-scratch N=223 bitmask F_4 Steinberg homology (dim 41) + 20-theorem zero-Classical.choice Lean 4.36.0 proof."
     }
   ],
   "updated_at": "2026-12-03T04:38:59Z",
