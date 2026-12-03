@@ -1,0 +1,71 @@
+{
+  "sha256": "f3c0b08565ad68c493ec887a5beac69ec3a0b9e7db68fba509228d043aac1708",
+  "elapsed_ms": 21241,
+  "results": {
+    "paper": "arXiv:2612.02508",
+    "title": "Smallest Counterexamples for Target Ramsey Numbers",
+    "author": "Naoki Yoshida",
+    "check1_new_sharpened_bound": {
+      "identity_checks": 272,
+      "gamma3_yoshida_vs_new": {
+        "yoshida": 13,
+        "sharp_new": 14,
+        "exact_cap": 14
+      },
+      "grid_strict_improvements_t2_12": 6,
+      "ladder_strict_improvements_t3_20": 3,
+      "general_scan_D2_6_m5_80": {
+        "total_pairs": 380,
+        "strict_wins_over_thm13": 113,
+        "matches_exact_discrete_cap": 372
+      },
+      "pass": true
+    },
+    "check2_bowtie_and_T_count": {
+      "bowtie_5edge_subgraphs_verified": 6,
+      "copies_of_T_in_K9": 7560,
+      "copies_of_T_in_K9_minus_2K2": 5540,
+      "pass": true
+    },
+    "check3_enumerations_and_rook": {
+      "isolate_free_counts_e1_to_e5": {
+        "1": 1,
+        "2": 2,
+        "3": 5,
+        "4": 11,
+        "5": 26
+      },
+      "classes_v5_e6": 5,
+      "non_bowtie_all_contain_banner": true,
+      "rook_graph_self_complementary": true,
+      "rook_graph_K23_free_both_colors": true,
+      "pass": true
+    },
+    "check4_gamma3_and_hall": {
+      "gamma3_deg_seq": [
+        4,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2
+      ],
+      "gamma3_incident_edge_profile_k_r": {
+        "0": 0,
+        "1": 4,
+        "2": 6,
+        "3": 9,
+        "4": 12,
+        "5": 12
+      },
+      "hall_positive_on_gamma3": true,
+      "hall_negative_on_all_12_deletions": true,
+      "K11_avoiding_coloring_verified_both_colors": true,
+      "pass": true
+    },
+    "overall": "ALL PASS"
+  }
+}
