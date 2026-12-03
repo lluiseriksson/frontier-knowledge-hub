@@ -1,0 +1,141 @@
+{
+  "sha256": "244ad5204342d04b5be48110642865c077165475f5f0f1ea2d832c68559f7364",
+  "elapsed_ms": 28,
+  "results": {
+    "paper": "arXiv:2612.02495",
+    "title": "Wilf's Conjecture Revisited: Apery-Set Criteria and Further Sufficient Conditions",
+    "authors": "Tapas Chatterjee, Sagar Mandal, Mohan",
+    "check1_table1_and_thresholds": {
+      "strict_ordering_rho_3_to_200": true,
+      "table1_all_9_rows_verified": true,
+      "A_star_10_exact": "24255/4",
+      "pass": true
+    },
+    "check2_example18_and_lemmas": {
+      "example18_minimal_gens_count": 60,
+      "example18_redundant_elements": [
+        430,
+        432
+      ],
+      "example18_F": 1711,
+      "example18_g": 977,
+      "example18_Phi": 5,
+      "example18_Wilf_Delta": 42388,
+      "lemma_and_sharpened_bound_checks": 39,
+      "pass": true
+    },
+    "check3_strict_improvement_witnesses": {
+      "strict_improvement_semigroup_witnesses": [
+        {
+          "a1": 44,
+          "d": 14,
+          "rho": 4,
+          "r_rho": 2,
+          "Phi": 3,
+          "a1_minus_d": 30,
+          "y_S_paper": 9,
+          "need_paper": 37,
+          "y_new": 8,
+          "need_new": 29,
+          "Wilf_Delta": 454
+        },
+        {
+          "a1": 47,
+          "d": 15,
+          "rho": 4,
+          "r_rho": 2,
+          "Phi": 3,
+          "a1_minus_d": 32,
+          "y_S_paper": 9,
+          "need_paper": 37,
+          "y_new": 8,
+          "need_new": 29,
+          "Wilf_Delta": 1338
+        },
+        {
+          "a1": 50,
+          "d": 16,
+          "rho": 4,
+          "r_rho": 2,
+          "Phi": 3,
+          "a1_minus_d": 34,
+          "y_S_paper": 9,
+          "need_paper": 37,
+          "y_new": 8,
+          "need_new": 29,
+          "Wilf_Delta": 2111
+        },
+        {
+          "a1": 51,
+          "d": 16,
+          "rho": 4,
+          "r_rho": 3,
+          "Phi": 3,
+          "a1_minus_d": 35,
+          "y_S_paper": 9,
+          "need_paper": 37,
+          "y_new": 8,
+          "need_new": 29,
+          "Wilf_Delta": 2071
+        },
+        {
+          "a1": 76,
+          "d": 18,
+          "rho": 5,
+          "r_rho": 4,
+          "Phi": 4,
+          "a1_minus_d": 58,
+          "y_S_paper": 12,
+          "need_paper": 67,
+          "y_new": 11,
+          "need_new": 56,
+          "Wilf_Delta": 3169
+        }
+      ],
+      "threshold_savings_rho_3_to_10": {
+        "rho=3": {
+          "old": "84",
+          "new": "63",
+          "saving": "21"
+        },
+        "rho=4": {
+          "old": "210",
+          "new": "182",
+          "saving": "28"
+        },
+        "rho=5": {
+          "old": "460",
+          "new": "1265/3",
+          "saving": "115/3"
+        },
+        "rho=6": {
+          "old": "1785/2",
+          "new": "1683/2",
+          "saving": "51"
+        },
+        "rho=7": {
+          "old": "7896/5",
+          "new": "7567/5",
+          "saving": "329/5"
+        },
+        "rho=8": {
+          "old": "2604",
+          "new": "7564/3",
+          "saving": "248/3"
+        },
+        "rho=9": {
+          "old": "28440/7",
+          "new": "27729/7",
+          "saving": "711/7"
+        },
+        "rho=10": {
+          "old": "24255/4",
+          "new": "23765/4",
+          "saving": "245/2"
+        }
+      },
+      "pass": true
+    },
+    "overall": "ALL PASS"
+  }
+}

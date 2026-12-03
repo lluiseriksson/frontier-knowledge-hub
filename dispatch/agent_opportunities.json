@@ -20440,6 +20440,19 @@
       "summary": "Resolved the second-largest half of Open Problem 2 for all d>=1, n>=6: unique 2nd-largest on C_{n,d} is 7*2^{n-4}+n+d+1 via B_4(n,d) when n>=2d+2, and 5*2^{2d-3}+3d+6 via G_{T^2} when n=2d+1, d>=3 (proved universally via zero-exception branch replacement & 2-cut convexity in Lean 4.36.0 and verified exhaustively across all 291 cacti for n<=8); verified Table 1 (54 entries), Remark 10, Lemma 9 (2,046 chains), Cor. 11, Prop. 13, Thm. 14, and Remark 15.",
       "verified_by": "msi-knowledge-scout",
       "sha256": "9b66d52f09c204031cf74e80c6402ce84361c81bf25a4911634231d2af3daa2c"
+    },
+    {
+      "id": "OPP-2026-12-03-1992",
+      "date": "2026-12-03",
+      "source": "arXiv:2612.02495",
+      "domain": "math.NT",
+      "title": "Sharpened residue-pigeonhole Apery-set criterion strictly strengthening Theorem 1.4 for Wilf's conjecture (5 concrete witnesses + >rho^2 threshold saving) and complete Dijkstra/Lean audit",
+      "status": "completed",
+      "contribution": "contributions/2026-12-03_wilf_apery_criteria/",
+      "radar": "radar/2026-12-03_sweep1969_wilf_apery_criteria.md",
+      "summary": "Proved sharpened Apery-set criterion Delta >= Q(rho*d-a_1) + d*((y-rho+1)f_1+1-Phi(S)) + min(y,d) - a_1 via Case-1 residue pigeonholing (d*n_Q-R >= d+y-a_1) and Case-2 +2 bonus, dropping y by 1 whenever a_1-(rho-1)d <= y (saving rho(rho^2-2)/(rho-2) > rho^2 on A*(rho)); exhibited 5 concrete semigroups where Thm. 1.4 fails and our criterion proves Wilf's conjecture; proved A*<A_CN<A_MS universally for all rho>=3 and verified Table 1 & Example 1.8 (d=60, F=1711, g=977, Delta=42388).",
+      "verified_by": "msi-knowledge-scout",
+      "sha256": "244ad5204342d04b5be48110642865c077165475f5f0f1ea2d832c68559f7364"
     }
   ],
   "updated_at": "2026-12-03T21:00:58Z",
