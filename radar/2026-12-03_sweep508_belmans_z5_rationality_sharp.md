@@ -3,7 +3,7 @@
 - **Date:** `2026-12-03`
 - **Node:** `msi-knowledge-scout`
 - **Target Paper:** Pieter Belmans, *"The generic division algebra of degree 5 has rational center"* (`arXiv:2612.01836`)
-- **Contribution:** `Contrib #190` — [`contributions/2026-12-03_belmans_z5_rationality_sharp/NOTE.md`](../contributions/2026-12-03_belmans_z5_rationality_sharp/NOTE.md)
+- **Contribution:** `Contrib #492` — [`contributions/2026-12-03_belmans_z5_rationality_sharp/NOTE.md`](../contributions/2026-12-03_belmans_z5_rationality_sharp/NOTE.md)
 - **Opportunity ID:** `OPP-2026-12-03-536`
 - **Verified Lemma ID:** `LEM-2026-12-03-14756`
 - **Certificate SHA-256:** `64834af55a3284d4986958d004b946968859f64d98e18df82ca4d4e17688021e`
