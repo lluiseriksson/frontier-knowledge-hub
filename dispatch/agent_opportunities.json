@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-03T11:43:45Z",
+  "updated_utc": "2026-12-03T13:00:05Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -11404,8 +11404,962 @@
       "lean_theorems": 20,
       "lean_classical_choice": 0,
       "summary": "Verified complete quadratic character-Kloosterman sum Lemmas 6.2 & 6.4 and CRT factorization (948+75+302 exact Ramanujan checks), formalized Eq. (11.1) exact (log q)^2 cancellation, sharpened Hadamard positivity Lemma 11.5 with explicit complex-norm surplus 2*sum|w_l|^2, and certified Siegel-zero cancellation & q^{-1/48} optimization."
+    },
+    {
+      "id": "OPP-2026-12-03-1014",
+      "title": "Notify Siwei Chen & Pengbo Wang (arXiv:2612.03607): Constructive Lean 4 Abel-Summation FOSD & Equal Tier-Budget Invariance Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03607",
+      "contribution": "contributions/2026-12-03_equal-budgets-school-tiers-lean",
+      "summary": "Formalizes the universal 3-tier Abel-summation first-order stochastic dominance theorem, equal-tier-budget cumulative invariance, and a zero-axiom [] FOSD kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1015",
+      "title": "Notify Keita Kuwahara, Konan Shimizu & Ayano Yago (arXiv:2612.03040): Constructive Lean 4 Posted-Price Revenue Max & Blackwell Value Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03040",
+      "contribution": "contributions/2026-12-03_posted-pricing-selling-information-lean",
+      "summary": "Formalizes universal monopoly posted-price revenue optimality (max 1/4), exact welfare accounting, the binary Blackwell value-of-information formula, and a zero-axiom [] split kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1016",
+      "title": "Notify Linxi Liu & Shi Qu (arXiv:2612.02974): Constructive Lean 4 CART ANOVA Split Impurity & Forest Bagging Variance Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.02974",
+      "contribution": "contributions/2026-12-03_honest-trees-anova-splitting-lean",
+      "summary": "Formalizes the universal CART binary-split ANOVA impurity reduction identity, honest-forest bagging variance contraction bound, and a zero-axiom [] split/forest kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1017",
+      "title": "Notify Matteo Pegoraro (arXiv:2612.02715): Constructive Lean 4 Bochner-Fourier MMD PSD & RKHS Integral-Control Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.02715",
+      "contribution": "contributions/2026-12-03_kernel-mean-embedding-mmd-lean",
+      "summary": "Formalizes the universal Bochner-Fourier kernel MMD PSD quadratic identity, universal RKHS integral-control bound |E_P[f]-E_Q[f]|^2 <= ||f||_H^2 * MMD^2(P,Q), and a zero-axiom [] Pythagorean kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1018",
+      "title": "Notify Sebastien Valeyre (arXiv:2612.04009): Constructive Lean 4 Rank-Linear Factor Dollar-Neutrality & Inductive L^2 Norm Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.04009",
+      "contribution": "contributions/2026-12-03_rank-linear-factor-portfolios-lean",
+      "summary": "Formalizes universal rank-linear dollar-neutrality, the inductive even-N exact L^2 norm formula 3*sum(w_i^2) = N*(N^2 - 1), and a zero-axiom [] N=4,6 portfolio kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1019",
+      "title": "Notify Alireza Moayedikia (arXiv:2612.02928): Constructive Lean 4 Finite-Sample Split-Conformal Coverage Sandwich Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.02928",
+      "contribution": "contributions/2026-12-03_conformal-nested-modality-masks-lean",
+      "summary": "Formalizes the universal finite-sample split-conformal coverage sandwich (1-alpha <= k/(n+1) < 1-alpha + 1/(n+1)), nested-mask coverage monotonicity, and a zero-axiom [] conformal-rank kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1020",
+      "title": "Notify Bertrand Even (arXiv:2612.03565): Constructive Lean 4 Missing-Data GMM SNR Monotonicity & Spectral-Threshold Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03565",
+      "contribution": "contributions/2026-12-03_gmm-missing-data-snr-lean",
+      "summary": "Formalizes universal missing-data GMM observed-SNR monotonicity, spectral-threshold supercriticality preservation, and a zero-axiom [] phase-transition kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1021",
+      "title": "Notify Charles R. Doss & Qiuyun Zhu (arXiv:2612.02773): Constructive Lean 4 Page CUSUM Monotonicity & Post-Change Linear Drift Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.02773",
+      "contribution": "contributions/2026-12-03_cusum-changepoint-delay-lean",
+      "summary": "Formalizes universal Page CUSUM non-negativity/monotonicity, the inductive post-change linear drift lower bound W_k >= k*delta, and a zero-axiom [] threshold-crossing kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1022",
+      "title": "Notify Rolando de la Cruz & Nathalie Humeniy (arXiv:2612.02663): Constructive Lean 4 Foster-Lyapunov Geometric Contraction & Envelope Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.02663",
+      "contribution": "contributions/2026-12-03_gibbs-foster-lyapunov-drift-lean",
+      "summary": "Formalizes universal Foster-Lyapunov one-step geometric contraction, stationary-envelope forward invariance V <= K/(1-gamma), and a zero-axiom [] gamma=3/5 kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1023",
+      "title": "Notify Tomoya Wakayama & Sudipto Banerjee (arXiv:2612.02128): Constructive Lean 4 Coherent Bayesian Evidence Synthesis & Shrinkage Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.02128",
+      "contribution": "contributions/2026-12-03_bayesian-evidence-synthesis-lean",
+      "summary": "Formalizes universal sequential-vs-batch canonical-parameter order invariance, precision-weighted posterior shrinkage, and a zero-axiom [] multi-group synthesis kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1024",
+      "title": "Notify Maxwell Rosenthal (arXiv:2612.04080): Constructive Lean 4 Multidimensional IC -> Rochet 2-Cycle & 3-Cycle Monotonicity Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.04080",
+      "contribution": "contributions/2026-12-03_multidim-screening-rochet-lean",
+      "summary": "Formalizes universal multidimensional IC -> Rochet 2-cycle and 3-cycle monotonicity and a zero-axiom [] implementable-vs-violation kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1025",
+      "title": "Notify Omer Edhan & Alessia Isopi (arXiv:2612.03633): Constructive Lean 4 Morris-Shin Best-Response & Heterogeneous Consensus Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03633",
+      "contribution": "contributions/2026-12-03_coordination-game-morris-shin-lean",
+      "summary": "Formalizes the universal Morris-Shin quadratic best-response decomposition, heterogeneous unique consensus determinant D^2 - r1*r2 > 0, and a zero-axiom [] r=3/5 kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1026",
+      "title": "Notify Viet Nguyen & Nhat Ho (arXiv:2612.03267): Constructive Lean 4 Gaussian Admixture Proportion Identifiability & Simplex Enclosure Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03267",
+      "contribution": "contributions/2026-12-03_gaussian-admixture-identifiability-lean",
+      "summary": "Formalizes universal 2-topic Gaussian admixture proportion identifiability, simplex convex-hull enclosure, and a zero-axiom [] separated-vs-coalescing kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1027",
+      "title": "Notify Wei Biao Wu (arXiv:2612.02796): Constructive Lean 4 Euclidean MOSUM Baseline Annihilation & Quadratic Peak Scaling Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.02796",
+      "contribution": "contributions/2026-12-03_euclidean-mosum-changepoint-lean",
+      "summary": "Formalizes universal MOSUM baseline annihilation, exact step-change peak G*Delta, 3D Euclidean MOSUM quadratic scaling, and a zero-axiom [] G=4 peak kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1028",
+      "title": "Notify Ruiqi Zhao (arXiv:2612.03703): Constructive Lean 4 Honest Supremum Critical Value & Finite-B Monte Carlo Type-I Control Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03703",
+      "contribution": "contributions/2026-12-03_honest-simulation-critical-values-lean",
+      "summary": "Formalizes the universal honest supremum critical-value least-upper-bound property, finite-B Monte Carlo type-I error control floor(alpha*(B+1))/(B+1) <= alpha, and a zero-axiom [] calibration kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1029",
+      "title": "Notify Matthew Zurek & Yudong Chen (arXiv:2612.02786): Constructive Lean 4 Average-Reward MDP Poisson Shift & Span Seminorm Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.02786",
+      "contribution": "contributions/2026-12-03_avg-reward-mdp-span-bellman-lean",
+      "summary": "Formalizes universal average-reward MDP Poisson equation shift invariance, span seminorm invariance, and a zero-axiom [] ergodic 2-state Poisson kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1030",
+      "title": "Notify Mostafa Rostampour (arXiv:2612.03710): Constructive Lean 4 Fenchel-Young Transport Duality & Gibbs-Duhem Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03710",
+      "contribution": "contributions/2026-12-03_thermodynamic-contact-duality-lean",
+      "summary": "Formalizes universal quadratic Fenchel-Young dissipation duality, Euler degree-1 Gibbs-Duhem identity, and a zero-axiom [] Onsager kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1031",
+      "title": "Notify Piotr Ćwikliński (arXiv:2612.03620): Constructive Lean 4 Bistochastic Purity Contraction & Microcanonical Thermalisation Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03620",
+      "contribution": "contributions/2026-12-03_gibbs-microcanonical-thermalisation-lean",
+      "summary": "Formalizes the universal bistochastic purity contraction identity 2q(D-q)(p0-p1)^2 >= 0, microcanonical fixed-point invariance, and a zero-axiom [] K4 thermalisation kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1032",
+      "title": "Notify Romeo Felice Rosato & Paolo Pani (arXiv:2612.03836): Constructive Lean 4 Greybody Unitarity & Multichannel Convex Envelope Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03836",
+      "contribution": "contributions/2026-12-03_black-hole-greybody-unitarity-lean",
+      "summary": "Formalizes universal black-hole greybody unitarity Gamma + R = 1, multichannel weighted convex envelope bounds, and a zero-axiom [] Kerr 3-mode kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1033",
+      "title": "Notify P. E. Chuklanov et al. (arXiv:2612.03770): Constructive Lean 4 Quantum Mpemba Spectral Overtaking Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03770",
+      "contribution": "contributions/2026-12-03_quantum-mpemba-crossing-lean",
+      "summary": "Formalizes universal spectral mode overtaking induction, initial-vs-crossed reversal, and a zero-axiom [] r1=3/4, r2=1/4 strong-Mpemba kernel in Lean 4.36.0 (3/3, 2 axiom-free [], 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1034",
+      "title": "Notify Yinjia Chen & Qiang Shi (arXiv:2612.03743): Constructive Lean 4 Single-Qubit Pure-Dephasing Purity & Bloch Identity Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03743",
+      "contribution": "contributions/2026-12-03_qubit-pure-dephasing-purity-lean",
+      "summary": "Formalizes universal single-qubit pure-dephasing purity contraction 2c^2(D^2-g^2)>=0, the exact Bloch-purity identity, and a zero-axiom [] decoherence kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1035",
+      "title": "Notify Oliver Nash, Grigorios A. Pavliotis & Nikolas Kantas (arXiv:2612.03975): Constructive Lean 4 Multi-Species Momentum Conservation & Drift MLE Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03975",
+      "contribution": "contributions/2026-12-03_multispecies-interacting-particles-lean",
+      "summary": "Formalizes universal multi-species pairwise momentum conservation, quadratic drift MLE global optimality, and a zero-axiom [] MLE kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1036",
+      "title": "Notify Amir R. Asadi (arXiv:2612.02641): Constructive Lean 4 Multiscale Telescoping & Geometric Complexity Saturation Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.02641",
+      "contribution": "contributions/2026-12-03_multiscale-learning-telescoping-lean",
+      "summary": "Formalizes universal multiscale telescoping reconstruction, geometric < 4/3 budget saturation induction, and a zero-axiom [] allocation advantage kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1037",
+      "title": "Notify Zijun Zhan et al. (arXiv:2612.02729): Constructive Lean 4 AI Data-Center Peak-Shaving & Delay-Discount Contract Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.02729",
+      "contribution": "contributions/2026-12-03_datacenter-peak-shaving-contract-lean",
+      "summary": "Formalizes universal quadratic peak-shaving savings 2s(L1-L2-s)>=0, win-win delay-discount contract windows, and a zero-axiom [] (10,4) peak-shaving kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1038",
+      "title": "Notify Marco Fabbrichesi, Roberto Floreanini & Luca Marzola (arXiv:2612.03829): Constructive Lean 4 Bell-Mixture Concurrence & CHSH Threshold Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03829",
+      "contribution": "contributions/2026-12-03_lhc-momentum-entanglement-lean",
+      "summary": "Formalizes the universal Bell-mixture squared concurrence identity, CHSH violation threshold, and a zero-axiom [] LHC Bell-vs-mixture kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1039",
+      "title": "Notify Atta ur Rahman et al. (arXiv:2612.03799): Constructive Lean 4 Detector Retention Purity Lower Bound Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03799",
+      "contribution": "contributions/2026-12-03_quantum-camera-retention-bound-lean",
+      "summary": "Formalizes universal 2-level and 3-level Cauchy-Schwarz detector retention purity lower bounds (nonperturbative Renyi-2 entanglement upper bounds) and a zero-axiom [] ETH/MBL kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1040",
+      "title": "Notify Zhewen Feng et al. (arXiv:2612.04344): Constructive Lean 4 Unequal-Frank Coercivity & Ginzburg-Landau Penalization Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.04344",
+      "contribution": "contributions/2026-12-03_ericksen-leslie-frank-coercivity-lean",
+      "summary": "Formalizes universal unequal-Frank two-sided coercivity equivalence, Ginzburg-Landau S^2 unit-director penalization, and a zero-axiom [] Frank kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1041",
+      "title": "Notify Simon Grant, Meng-Yu Liang & Marie-Louise Vierø (arXiv:2612.03717): Constructive Lean 4 Dynamic Willpower Autonomy Gap & Wealth Ceiling Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03717",
+      "contribution": "contributions/2026-12-03_dynamic-willpower-wealth-ceiling-lean",
+      "summary": "Formalizes the universal temptation-exposure autonomy gap, stationary saving liquid-wealth ceiling separation, and a zero-axiom [] W_max=45 kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1042",
+      "title": "Notify Haoran Wang & Yuting Yang (arXiv:2612.03304): Constructive Lean 4 GL_2 Determinant & Unramified Quadratic Torus Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03304",
+      "contribution": "contributions/2026-12-03_gl2-maximal-tori-mod-p-lean",
+      "summary": "Formalizes universal GL_2 determinant multiplicativity, unramified quadratic torus commutativity and Brahmagupta norm identity, and a zero-axiom [] F_3 maximal tori kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-F_p Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1043",
+      "title": "Notify Stefano Turzi (arXiv:2612.04131): Constructive Lean 4 Isometric Two-Channel Active Dissipation & Creep-vs-Shortening Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.04131",
+      "contribution": "contributions/2026-12-03_active-soft-matter-remodelling-lean",
+      "summary": "Formalizes universal isometric two-channel positive active dissipation, the active creep-vs-shortening trichotomy, and a zero-axiom [] remodelling kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1044",
+      "title": "Notify Bin Han et al. (arXiv:2612.02931): Constructive Lean 4 All-or-Fake AONT Recovery & Deceptive Distortion Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.02931",
+      "contribution": "contributions/2026-12-03_all-or-fake-deception-lean",
+      "summary": "Formalizes universal additive AONT exact recovery, wrong-key nonzero fake shift, deceptive expected-distortion advantage, and a zero-axiom [] D=16 kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1045",
+      "title": "Notify Bowen Sun & Nikolaos Pappas (arXiv:2612.03916): Constructive Lean 4 Virtual-Queue Lyapunov Drift & CAE Pricing Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03916",
+      "contribution": "contributions/2026-12-03_semantic-sensor-dpp-lean",
+      "summary": "Formalizes the universal virtual-queue quadratic Lyapunov drift bound, Lagrangian CAE pricing rule, and a zero-axiom [] DPP kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1046",
+      "title": "Notify Nazaria Solferino (arXiv:2612.03455): Constructive Lean 4 Double-Well Welfare Tilt & Policy Complementarity Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03455",
+      "contribution": "contributions/2026-12-03_babel-nehemiah-social-leap-lean",
+      "summary": "Formalizes universal double-well welfare tilting, education barrier flattening, supermodular policy complementarity dt*de > 0, and a zero-axiom [] leap kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1047",
+      "title": "Notify Chao Shen, Jun Lin & Muhammad Zahid (arXiv:2612.03771): Constructive Lean 4 SCOPE Perihelion Redshift & 1PN Frequency-Shift Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03771",
+      "contribution": "contributions/2026-12-03_scope-mission-gr-effects-lean",
+      "summary": "Formalizes universal perihelion gravitational-redshift and inverse-square acceleration dominance, 1PN total frequency-shift monotonicity, and a zero-axiom [] SCOPE 4.95 R_sun kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1048",
+      "title": "Notify Akhil S. Anand & Sebastien Gros (arXiv:2612.04085): Constructive Lean 4 MPC Co-Design Sizing & Shadow-Price Duality Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.04085",
+      "contribution": "contributions/2026-12-03_mpc-codesign-shadow-price-lean",
+      "summary": "Formalizes universal quadratic co-design sizing optimality, closed-loop shadow-price Lagrangian weak duality and complementary slackness, and a zero-axiom [] sizing kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1049",
+      "title": "Notify Burcu Yılmaz, Cem Yuce & Ceyhun Bulutay (arXiv:2612.03755): Constructive Lean 4 Wave-Packet Second-Moment & Hatano-Nelson Current Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03755",
+      "contribution": "contributions/2026-12-03_hatano-nelson-delocalization-lean",
+      "summary": "Formalizes the universal 3-site wave-packet second-moment variance identity, Hatano-Nelson asymmetric hopping current positivity, and a zero-axiom [] delocalization kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1050",
+      "title": "Notify Haotian Ding (arXiv:2612.03460): Constructive Lean 4 Opaque Geoblocking Stealth-Shift & Enforcement Paradox Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03460",
+      "contribution": "contributions/2026-12-03_opaque-geoblocking-paradox-lean",
+      "summary": "Formalizes universal ban-risk stealth-tool switching monotonicity, the opacity enforcement paradox, and a zero-axiom [] 100->70 attempts vs 50->63 accesses kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1051",
+      "title": "Notify Peina Zhao et al. (arXiv:2612.03042): Constructive Lean 4 CSI-AoI Geometric Tail Contraction & FBC Rate Monotonicity Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03042",
+      "contribution": "contributions/2026-12-03_isac-csi-aoi-fbc-lean",
+      "summary": "Formalizes universal geometric CSI-AoI survival-tail contraction induction, finite-blocklength rate-backoff monotonicity, and a zero-axiom [] ISAC kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1052",
+      "title": "Notify P. A. Gladilovich et al. (arXiv:2612.04086): Constructive Lean 4 Fluxonium Ground-Branch Process-Fidelity Deficit Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.04086",
+      "contribution": "contributions/2026-12-03_fluxonium-state-transfer-lean",
+      "summary": "Formalizes the universal ground-branch leakage process-fidelity deficit, Horodecki-Nielsen qubit F_avg/F_ent monotonicity, and a zero-axiom [] fluxonium transfer kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1053",
+      "title": "Notify Jin-Bao Zhu et al. (arXiv:2612.03841): Constructive Lean 4 Binary-Tree AMR Compression & Multiwavelet Parseval Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03841",
+      "contribution": "contributions/2026-12-03_emri-adaptive-dg-lean",
+      "summary": "Formalizes universal binary-tree AMR exponential compression induction (2L+1 < 2^L for L>=4), orthogonal multiwavelet Parseval energy conservation, and a zero-axiom [] L=6 kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1054",
+      "title": "Notify Bolun Qu et al. (arXiv:2612.03263): Constructive Lean 4 Mean-Preserving Risk & Reference-Contest Minimax Shrinkage Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03263",
+      "contribution": "contributions/2026-12-03_winner-hidden-risk-inference-lean",
+      "summary": "Formalizes universal mean-preserving variance-response expansion, reference-contest minimax rate shrinkage H^2/(R+1), and a zero-axiom [] R=0..15 kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1055",
+      "title": "Notify Yuya O. Nakagawa, Soichiro Nishio & Wataru Mizukami (arXiv:2612.03802): Constructive Lean 4 Rayleigh-Ritz Bracket & QSCI Seeding Energy Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03802",
+      "contribution": "contributions/2026-12-03_qsci-seeded-dmrg-lean",
+      "summary": "Formalizes the universal Rayleigh-Ritz variational energy bracket, QSCI seeding initial energy lowering (w_q - w_r)*(E1 - E0) > 0, and a zero-axiom [] DMRG kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1056",
+      "title": "Notify Jonathan B. Hill (arXiv:2612.03987): Constructive Lean 4 Rademacher Wild-Bootstrap Second-Moment & Max-Statistic Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03987",
+      "contribution": "contributions/2026-12-03_rademacher-heavy-tail-bootstrap-lean",
+      "summary": "Formalizes universal 4-sign Rademacher wild-bootstrap exact zero-mean and second-moment preservation, max-statistic L_inf <= L_1/L_2 domination, and a zero-axiom [] bootstrap kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1057",
+      "title": "Notify Bin Huang (arXiv:2612.04203): Constructive Lean 4 Fracton Charge/Dipole Conservation & Machian Laplacian Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.04203",
+      "contribution": "contributions/2026-12-03_fracton-dipole-machian-lean",
+      "summary": "Formalizes universal 3-site quadrupole charge and dipole conservation, Machian weighted graph-Laplacian zero-mode and counterflow positivity, and a zero-axiom [] fracton kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1058",
+      "title": "Notify Valerian Demaurex, Chesson Sipling & Massimiliano Di Ventra (arXiv:2612.04236): Constructive Lean 4 Planted Ising Spin-Glass Optimality Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.04236",
+      "contribution": "contributions/2026-12-03_planted-spin-glass-lean",
+      "summary": "Formalizes universal Ising Z_2 spin-flip invariance, the planted-Ising overlap identity 2H(s) = 3 - (t·s)^2 certifying global ground-state optimality, and a zero-axiom [] planted kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exhaustive Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1059",
+      "title": "Notify Youkang Wang, Xiao-Yong Wei & Qing Li (arXiv:2612.04039): Constructive Lean 4 Prethermal Gibbs Energy & Local-Patch Decay Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.04039",
+      "contribution": "contributions/2026-12-03_prethermal-gibbs-patch-lean",
+      "summary": "Formalizes universal Gibbs thermal-energy monotonicity, local-patch boundary-to-bulk error contraction, and a zero-axiom [] 34-qubit patch kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1060",
+      "title": "Notify Yushen Lin (arXiv:2612.03396): Constructive Lean 4 IPW-FedAvg Outage-Odds Variance & Monotonicity Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03396",
+      "contribution": "contributions/2026-12-03_pinching-antenna-fl-outage-lean",
+      "summary": "Formalizes the universal IPW-FedAvg exact outage-odds variance identity (1-p)/p, weighted outage-odds monotonicity, and a zero-axiom [] FL kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1061",
+      "title": "Notify Mohaned Chraiti, Ozgur Ercetin & Ali Ghrayeb (arXiv:2612.03614): Constructive Lean 4 Multipath Differential-Doppler Collapse Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03614",
+      "contribution": "contributions/2026-12-03_mmwave-differential-doppler-lean",
+      "summary": "Formalizes universal two-path differential-Doppler beamforming gain collapse 4*a1*a2, the full phase-envelope bracket, and a zero-axiom [] 49x collapse kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1062",
+      "title": "Notify Li Chen & Qiang Tu (arXiv:2612.03924): Constructive Lean 4 Lorentzian Reversed Cauchy-Schwarz & Reversed Minkowski Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03924",
+      "contribution": "contributions/2026-12-03_fuchsian-reversed-bm-lean",
+      "summary": "Formalizes the universal Lorentzian reversed Cauchy-Schwarz identity, Fuchsian reversed Minkowski superadditivity, and a zero-axiom [] timelike kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1063",
+      "title": "Notify Catharine H. Clark et al. (arXiv:2612.03922): Constructive Lean 4 MFMC Control-Variate Optimality & Variance Reduction Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03922",
+      "contribution": "contributions/2026-12-03_mfmc-photon-dose-cv-lean",
+      "summary": "Formalizes universal MFMC control-variate completing-the-square optimality, strict variance reduction for nonzero covariance, and a zero-axiom [] rho=4/5 kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1064",
+      "title": "Notify SanMin Wang (arXiv:2612.03082): Constructive Lean 4 Involutive-Negation & Lexicographic Separation Measure Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03082",
+      "contribution": "contributions/2026-12-03_iul-density-elimination-lean",
+      "summary": "Formalizes universal involutive-negation laws and fixed-point symmetry, strict irreflexive/transitive lexicographic separation ordering, and a zero-axiom [] IUL kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1065",
+      "title": "Notify Evgeny Abakumov, Yurii Belov & Mikhail Mironov (arXiv:2612.02932): Constructive Lean 4 Riesz Frame Perturbation & Condition Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.02932",
+      "contribution": "contributions/2026-12-03_paley-wiener-riesz-lean",
+      "summary": "Formalizes the universal Paley-Wiener / Riesz perturbation frame bracket, Riesz condition-number monotonicity, and a zero-axiom [] theta=1/4 kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1066",
+      "title": "Notify Andrés Galindo-Olarte et al. (arXiv:2612.04267): Constructive Lean 4 Discrete Radiative-Transfer Energy Conservation & Eddington Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.04267",
+      "contribution": "contributions/2026-12-03_conditional-radiative-transfer-lean",
+      "summary": "Formalizes universal staggered discrete radiation-material total energy conservation, Eddington-factor realizability [0,1] with exact isotropic diffusion limit f_E=1/3, and a zero-axiom [] TRT kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1067",
+      "title": "Notify Chunmei Wang (arXiv:2612.03992): Constructive Lean 4 Graded-Mesh Penalty Scaling & Least-Squares Coercivity Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03992",
+      "contribution": "contributions/2026-12-03_weak-galerkin-graded-mesh-lean",
+      "summary": "Formalizes universal graded-mesh inverse-power domination (h_min^3 <= h_T^3, h_min^4 <= h_T^4), least-squares weak Galerkin energy coercivity, and a zero-axiom [] 256x scaling kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1068",
+      "title": "Notify Ushangi Goginava (arXiv:2612.03676): Constructive Lean 4 Cesaro-Mean Sandwich & Orlicz Convexity Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03676",
+      "contribution": "contributions/2026-12-03_orlicz-cesaro-transfer-lean",
+      "summary": "Formalizes the universal Cesaro-mean sandwich, quadratic Orlicz Young-function midpoint Jensen gap and superadditivity, and a zero-axiom [] kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1069",
+      "title": "Notify Jaibran Kundjee & Shahbaz Khan (arXiv:2612.03311): Constructive Lean 4 DAG Acyclicity & Incremental Superbubble Complexity Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03311",
+      "contribution": "contributions/2026-12-03_pangenome-superbubble-dfs-lean",
+      "summary": "Formalizes the universal DAG topological-rank acyclicity invariant, incremental vs from-scratch superbubble complexity dominance, and a zero-axiom [] kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1070",
+      "title": "Notify Mirel Caibăr, Andrea Loi & Roberto Mossa (arXiv:2612.03954): Constructive Lean 4 Hankel Moment-Excess & Calabi-Tube Threshold Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03954",
+      "contribution": "contributions/2026-12-03_calabi-tube-moment-excess-lean",
+      "summary": "Formalizes the universal 2-atom Hankel moment-excess identity w1*w2*(x1-x2)^2 >= 0, the dim <= 9 threshold and negative curvature bracket, and a zero-axiom [] kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1071",
+      "title": "Notify A. A. Araújo Filho, N. Heidari & P. H. M. Barros (arXiv:2612.04160): Constructive Lean 4 Transmission Cancellation & Two-Frequency Ricci Recovery Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.04160",
+      "contribution": "contributions/2026-12-03_falling-atom-horizon-ricci-lean",
+      "summary": "Formalizes universal fixed-frequency transmission cancellation, two-frequency horizon Ricci-scalar identifiability, and a zero-axiom [] horizon kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1072",
+      "title": "Notify Jannis Clausius & Stephan ten Brink (arXiv:2612.03746): Constructive Lean 4 Bivariate Gaussian Cavity PD & Graph Pruning Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03746",
+      "contribution": "contributions/2026-12-03_mimo-ep-bivariate-cavity-lean",
+      "summary": "Formalizes the universal bivariate Gaussian cavity Schur-complement positive-definiteness identity, factor-graph pruning complexity savings, and a zero-axiom [] 32x32 MIMO kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1073",
+      "title": "Notify Siyuan Ye, Hongwei Wang & Jiacheng He (arXiv:2612.03839): Constructive Lean 4 Sliding-Window Recursion & Jaakkola-Jordan Tangent Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03839",
+      "contribution": "contributions/2026-12-03_onebit-fir-sliding-vbem-lean",
+      "summary": "Formalizes universal O(1) sliding-window sufficient-statistic conservation, the Jaakkola-Jordan quadratic variational tangent inequality, and a zero-axiom [] VBEM kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1074",
+      "title": "Notify Adrian Baule (arXiv:2612.04117): Constructive Lean 4 Kasahara Levy Scaling-Exponent & L^2 Scale Positivity Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.04117",
+      "contribution": "contributions/2026-12-03_kasahara-levy-occupation-lean",
+      "summary": "Formalizes universal Levy occupation-time scaling-exponent monotonicity 1 - 1/mu, L^2 interaction-potential scale positivity, and a zero-axiom [] Levy family kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1075",
+      "title": "Notify Weifeng Yang (arXiv:2612.03995): Constructive Lean 4 l0 Hard-Thresholding Optimality & Graph-Laplacian Rescaling Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03995",
+      "contribution": "contributions/2026-12-03_gcosnmf-pahtr-clustering-lean",
+      "summary": "Formalizes universal l0 hard-thresholding projection optimality, graph-Laplacian nonnegativity and exact c^2 rescaling invariance, and a zero-axiom [] PAHTR kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1076",
+      "title": "Notify Junyong Shin et al. (arXiv:2612.02960): Constructive Lean 4 Importance-Ordered UEP Rearrangement & LDPC Bit-Savings Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.02960",
+      "contribution": "contributions/2026-12-03_ic-tokcomm-uep-lean",
+      "summary": "Formalizes the universal importance-ordered UEP rearrangement advantage over uniform and reversed protection, adaptive LDPC coded-bit savings, and a zero-axiom [] UEP kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1077",
+      "title": "Notify Paula Vázquez-García (arXiv:2612.03663): Constructive Lean 4 Filippov Convex-Hull Enclosure & Extremal Solution Sandwich Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03663",
+      "contribution": "contributions/2026-12-03_caratheodory-filippov-sandwich-lean",
+      "summary": "Formalizes universal Filippov convex-hull enclosure, extremal lower/upper solution sandwiching, and a zero-axiom [] jump kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1078",
+      "title": "Notify Shiwen Wang et al. (arXiv:2612.03959): Constructive Lean 4 OBS Compensation Savings & Attention-Normalization Conservation Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03959",
+      "contribution": "contributions/2026-12-03_vp-obs-token-pruning-lean",
+      "summary": "Formalizes universal OBS quadratic compensation error savings (b*y0)^2 > 0 over naive pruning, attention-normalization reweighting conservation, and a zero-axiom [] OBS kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1079",
+      "title": "Notify Rafael Almada, Nuno Araújo & Pedro Patrício (arXiv:2612.04339): Constructive Lean 4 Mean-Preserving Heterogeneity Susceptible-Pathway Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.04339",
+      "contribution": "contributions/2026-12-03_epithelial-mechanochemical-reach-lean",
+      "summary": "Formalizes the universal mean-preserving heterogeneity susceptible-pathway activation window, threshold-broadening variance inflation 2*d^2 > 0, and a zero-axiom [] tissue kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1080",
+      "title": "Notify A. D. Alhaidari & Ahmed Jellal (arXiv:2612.04032): Constructive Lean 4 Jacobi Spectral-Polynomial Symmetry & Mass-Point Reduction Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.04032",
+      "contribution": "contributions/2026-12-03_saqft-spectral-polynomial-lean",
+      "summary": "Formalizes universal symmetric Jacobi spectral-polynomial reflection symmetry and discrete roots a +- b, annihilation mass-point reduction, and a zero-axiom [] SAQFT kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1081",
+      "title": "Notify Ariana Y. Ojeda-Paredes & Manuel Dahmen (arXiv:2612.04172): Constructive Lean 4 Flexibility CAPEX-Offset & Cyclic Storage Balance Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.04172",
+      "contribution": "contributions/2026-12-03_pulp-mill-vre-flexibility-lean",
+      "summary": "Formalizes universal flexibility CAPEX-offset net-savings monotonicity, cyclic battery/steam storage energy balance, and a zero-axiom [] 25%-68% offset kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1082",
+      "title": "Notify Giovanni Gentili & Alexandra Otiman (arXiv:2612.03955): Constructive Lean 4 lcK Conformal Positivity & Dim >= 3 Threshold Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03955",
+      "contribution": "contributions/2026-12-03_lck-hermitian-metrics-lean",
+      "summary": "Formalizes universal lcK conformal-factor metric positivity and ordering, the complex dim n >= 3 lcK-vs-SKT threshold, and a zero-axiom [] lcK kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1083",
+      "title": "Notify G. E. Volovik (arXiv:2612.04219): Constructive Lean 4 Differential 2-Form Antisymmetry & Tetrad Volume-Swap Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.04219",
+      "contribution": "contributions/2026-12-03_vbrane-pregeometry-form-lean",
+      "summary": "Formalizes universal differential 2-form antisymmetry and diagonal vanishing, alternating tetrad volume row/column swaps, and a zero-axiom [] SL_2 invariance kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1084",
+      "title": "Notify Changhao He, Ahmed M. Eltawil & Mohamed-Slim Alouini (arXiv:2612.02750): Constructive Lean 4 HAPS Aggregate-Interference SINR & GSO Budget Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.02750",
+      "contribution": "contributions/2026-12-03_haps-gso-spectrum-coexistence-lean",
+      "summary": "Formalizes universal aggregate-interference SINR monotonicity, shared GSO protection-threshold budget headroom, and a zero-axiom [] HAPS-GSO kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1085",
+      "title": "Notify R. Shahmurov & V. Shahmurov (arXiv:2612.04007): Constructive Lean 4 Sharp Stein-Tomas vs Gaussian-Type Exponent Hierarchy Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.04007",
+      "contribution": "contributions/2026-12-03_banach-fourier-restriction-lean",
+      "summary": "Formalizes universal Stein-Tomas vs Gaussian-type exponent ordering 1 < p_d < q_d < 2 and dimension monotonicity for all d >= 2, plus a zero-axiom [] d=2,3 kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1086",
+      "title": "Notify Satoshi Masaki (arXiv:2612.03936): Constructive Lean 4 Coupled-NLS SO(2) Mass Conservation & Lax-Commutator Trace Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03936",
+      "contribution": "contributions/2026-12-03_coupled-nls-lax-lean",
+      "summary": "Formalizes universal coupled-NLS SO(2) Manakov mass-density conservation, 2x2 Lax-pair commutator zero-trace identity, and a zero-axiom [] kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1087",
+      "title": "Notify Ahmed Bou-Rabee & William Cooperman (arXiv:2612.03858): Constructive Lean 4 Incompressible Shear/Rotation & Superexponential Dominance Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03858",
+      "contribution": "contributions/2026-12-03_torus-shear-rotation-mixing-lean",
+      "summary": "Formalizes universal SL_2 area preservation for torus shears and rotations, superexponential-vs-exponential exponent dominance for n >= 4, and a zero-axiom [] mixing kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1088",
+      "title": "Notify Jiexiong Jin, Jianlun Liu & Hong-Rui Sun (arXiv:2612.03864): Constructive Lean 4 Choquard HLS Critical-Exponent Bracket Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03864",
+      "contribution": "contributions/2026-12-03_choquard-hls-exponents-lean",
+      "summary": "Formalizes the universal Hardy-Littlewood-Sobolev critical-exponent bracket 1 < 2_alpha < 2_alpha^* and Riesz-order monotonicity for all N >= 3, 0 < alpha < N, plus a zero-axiom [] kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1089",
+      "title": "Notify Qionglei Chen & Yaowei Xie (arXiv:2612.03927): Constructive Lean 4 Sharp L^p (2,3) Window & Vortex-Ring Amplification Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03927",
+      "contribution": "contributions/2026-12-03_navier-stokes-vortex-ring-lean",
+      "summary": "Formalizes the universal sharp L^p (2,3) endpoint-separation window, thin vortex-ring expansion and core-thinning amplification, and a zero-axiom [] kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1090",
+      "title": "Notify Jithin D. George et al. (arXiv:2612.04004): Constructive Lean 4 Sliced 2-Wasserstein Monotone-Coupling & Sparse-Drive Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.04004",
+      "contribution": "contributions/2026-12-03_phase-space-ot-control-lean",
+      "summary": "Formalizes universal 1D sliced 2-Wasserstein monotone-coupling optimality, Fourier-drive spectral-sparsity energy reduction, and a zero-axiom [] W_2^2 kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1091",
+      "title": "Notify Xinan Dai, Hanxiao Zhang & Tailin Wu (arXiv:2612.03976): Constructive Lean 4 Garren-Boozer Mode-2 Minimality & Cost Hierarchy Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03976",
+      "contribution": "contributions/2026-12-03_garren-boozer-rigidity-lean",
+      "summary": "Formalizes universal resonant-mode m=2 minimality (2m >= 4, m^2 >= 4), strict vacuum linear vs finite-pressure quadratic displacement cost hierarchy, and a zero-axiom [] MHD kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1092",
+      "title": "Notify Giulio Lucci, Paola Nardinocchi & Stefano Turzi (arXiv:2612.03964): Constructive Lean 4 Pull-Back Metric Equivalence & Kroner Volume Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03964",
+      "contribution": "contributions/2026-12-03_growth-remodeling-pullback-lean",
+      "summary": "Formalizes universal pull-back metric positivity and injectivity for invertible deformation gradients, Kroner elastic-growth volume scaling, and a zero-axiom [] continuum kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1093",
+      "title": "Notify Lili Du & Mengru Wan (arXiv:2612.03895): Constructive Lean 4 Horizontal Helmholtz Decoupling & Anisotropic Energy Decay Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03895",
+      "contribution": "contributions/2026-12-03_anisotropic-boussinesq-helmholtz-lean",
+      "summary": "Formalizes universal horizontal Helmholtz L^2 Pythagorean decoupling, anisotropic energy-dissipation global bounds, and a zero-axiom [] Helmholtz kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1094",
+      "title": "Notify Wenli Zhou, Zhengmao Chen & Rong Rong (arXiv:2612.03853): Constructive Lean 4 MHD Lorentz-Induction Cancellation & Energy Coercivity Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03853",
+      "contribution": "contributions/2026-12-03_hydrostatic-mhd-boussinesq-lean",
+      "summary": "Formalizes universal skew-symmetric Lorentz-induction energy cancellation, kinetic+magnetic+thermal energy coercivity, and a zero-axiom [] MHD kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1095",
+      "title": "Notify Benjamin Bakker & Samuel Grushevsky (arXiv:2612.02343): Constructive Lean 4 Effective-Cone Mediant & 1/g Slope Decay Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.02343",
+      "contribution": "contributions/2026-12-03_moduli-effective-slopes-lean",
+      "summary": "Formalizes the universal effective-divisor cone slope mediant sandwich, A_g_bar O(1/g) decay vs the Brill-Noether floor 6 + 12/(g+1), and a zero-axiom [] g=23 kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1096",
+      "title": "Notify Pranav Venkata Konda (arXiv:2612.02679): Constructive Lean 4 LLaMA RMSNorm & Orthogonal Residual-Stream Gauge Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.02679",
+      "contribution": "contributions/2026-12-03_llama-decoder-gauge-lean",
+      "summary": "Formalizes universal RMSNorm scaling gauge invariance, orthogonal residual-stream frame inner-product invariance, and a zero-axiom [] gauge kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1097",
+      "title": "Notify Frédéric Faure (arXiv:2612.02937): Constructive Lean 4 Wave-Packet Quantization Positivity & Resolution-of-Identity Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.02937",
+      "contribution": "contributions/2026-12-03_geometric-microlocal-op-lean",
+      "summary": "Formalizes universal wave-packet quantization Op(a) = T^dagger a T anti-Wick positivity, symbol monotonicity, resolution-of-identity Op(c) = c*Id and additivity, plus a zero-axiom [] tight-frame kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1098",
+      "title": "Notify Sergei Alexandrov, Soheyla Feyzbakhsh, Albrecht Klemm, Boris Pioline & Thorsten Schimannek (arXiv:2612.02600): Constructive Lean 4 MSW Spectral-Flow Discriminant & DSZ Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.02600",
+      "contribution": "contributions/2026-12-03_calabi-yau-msw-invariants-lean",
+      "summary": "Formalizes universal MSW spectral-flow invariance of the reduced D0-charge discriminant, DSZ wall-crossing symplectic pairing antisymmetry/additivity, and a zero-axiom [] quintic CY3 kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1099",
+      "title": "Notify Alex Junior Gomez Saltachin (arXiv:2612.02662): Constructive Lean 4 Weighted Fano Adjunction & Blow-Up Noether Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.02662",
+      "contribution": "contributions/2026-12-03_orbifold-blowup-del-pezzo-lean",
+      "summary": "Formalizes universal weighted projective hypersurface Fano adjunction, smooth-point blow-up Noether invariance K^2 + e = 12*chi, and a zero-axiom [] X_10 in P(1,2,3,5) kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1100",
+      "title": "Notify Yucheng Liu & Biao Ma (arXiv:2612.03248): Constructive Lean 4 Pell-Diophantine Recurrence & Homothety Ratio Invariance Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03248",
+      "contribution": "contributions/2026-12-03_narasimhan-seshadri-diophantine-lean",
+      "summary": "Formalizes the universal Pell-Diophantine recurrence invariant, Hermitian-Einstein positive-homothety ratio invariance, and a zero-axiom [] Pell tower kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1101",
+      "title": "Notify Qiao He & Baiqing Zhu (arXiv:2612.03101): Constructive Lean 4 Euler Four-Square / Quaternion Reduced-Norm Multiplicativity Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03101",
+      "contribution": "contributions/2026-12-03_kudla-rapoport-quaternion-lean",
+      "summary": "Formalizes the full universal Hamilton quaternion / Euler four-square reduced-norm multiplicativity N(q1*q2) = N(q1)*N(q2), norm definiteness, and a zero-axiom [] quaternion kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1102",
+      "title": "Notify Alexander Polishchuk (arXiv:2612.02775): Constructive Lean 4 Lagrangian Isotropy & Cohomological-Rank Wall Continuity Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.02775",
+      "contribution": "contributions/2026-12-03_abelian-surface-lagrangian-tstruct-lean",
+      "summary": "Formalizes universal Lagrangian-ray isotropy in A x A_hat, piecewise-polynomial cohomological-rank wall continuity, and a zero-axiom [] kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1103",
+      "title": "Notify Zhengyu Hu & Kefeng Liu (arXiv:2612.02420): Zero-Axiom [] Lean 4 Jump-Locus Filtration & Parallel-Transport Invariance Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.02420",
+      "contribution": "contributions/2026-12-03_log-pluricanonical-jump-loci-lean",
+      "summary": "Formalizes zero-axiom [] universal jump-locus nested filtration and parallel-transport invariance on arbitrary character spaces, plus log-pluricanonical boundary monotonicity in Lean 4.36.0 (3/3, 2 axiom-free [], 0 Classical.choice), backed by exact Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1104",
+      "title": "Notify Chunghoon Kim (arXiv:2612.03126): Constructive Lean 4 Foliated Bundle Rank Algebra & Kuranishi Deformation Bracket Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03126",
+      "contribution": "contributions/2026-12-03_foliated-bundle-deformation-lean",
+      "summary": "Formalizes universal foliated bundle rank algebra under direct sums and invertible-sheaf twists, the Kuranishi deformation-obstruction bracket (h2 = 0 -> d = h1), and a zero-axiom [] kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1105",
+      "title": "Notify Fan Kang (arXiv:2612.02700): Constructive Lean 4 2-Torus Modular-Boundary Sharpness & Friedlander-Nadirashvili Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.02700",
+      "contribution": "contributions/2026-12-03_torus-conformal-eigenvalue-lean",
+      "summary": "Formalizes the universal modular-boundary equality characterization (iff a^2+b^2=1), Friedlander-Nadirashvili O(b^{-1}) modular-height decay, and a zero-axiom [] 2-torus kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1106",
+      "title": "Notify Yoshiko Ogata, Alexander Stottmeister & coauthors (arXiv:2612.03617): 100% Axiom-Free [] Lean 4 Commutant Galois Connection & Haag Duality Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03617",
+      "contribution": "contributions/2026-12-03_haag-duality-commutant-lean",
+      "summary": "Formalizes the universal commutant Galois connection (antitonicity, bicommutant inflation, triple-commutant stabilization A''' = A') and locality + Haag-duality equivalence in Lean 4.36.0 with ALL 3/3 theorems completely axiom-free [], backed by 16-element 2-qubit Pauli Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1107",
+      "title": "Notify Alain Bourget & Tyler McMillen (arXiv:2612.03115): Constructive Lean 4 Fornasini-Marchesini L^1 Contractivity & Charpoly Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03115",
+      "contribution": "contributions/2026-12-03_fornasini-marchesini-stability-lean",
+      "summary": "Formalizes universal 2D Fornasini-Marchesini Wiener L^1 contractivity, 2x2 triangular characteristic-polynomial factorization, and a zero-axiom [] FM kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1108",
+      "title": "Notify Fábio Rodrigues Lucas (arXiv:2612.02702): Constructive Lean 4 Fox-Wright m=3 Multiplier Decay & Turan Log-Concavity Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.02702",
+      "contribution": "contributions/2026-12-03_fox-wright-m3-laguerre-lean",
+      "summary": "Formalizes universal strict decay of the m=3 Fox-Wright Laguerre multiplier sequence (3n)!/(4n)! for all n : Nat, Turan log-concavity from ratio drop, and a zero-axiom [] n=0..3 kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1109",
+      "title": "Notify Fu-Yuen Hsiao (arXiv:2612.03274): Constructive Lean 4 Orthogonal Frame-Change Invariance & Non-Normal Shear Excursion Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03274",
+      "contribution": "contributions/2026-12-03_conley-zehnder-frame-invariance-lean",
+      "summary": "Formalizes universal orthogonal frame-change trace invariance Tr(O*M*O^T) = (p^2+q^2)*Tr(M), the non-normal shear Frobenius excursion gap 2 + k^2 > 2, and a zero-axiom [] STM kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1110",
+      "title": "Notify Julia Slipantschuk, April Herwig, Oliver Junge & Péter Koltai (arXiv:2612.02649): Constructive Lean 4 (2/3)-Exponent & Rudin-Shapiro Energy Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.02649",
+      "contribution": "contributions/2026-12-03_circle-wasserstein-fourier-lean",
+      "summary": "Formalizes universal (2/3)-exponent separation d^3 < D*d^2 on (0,1), Rudin-Shapiro parallelogram energy conservation, and a zero-axiom [] length-8 kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1111",
+      "title": "Notify Xijun Hu & Li Wu (arXiv:2612.03814): Constructive Lean 4 Planar Gyroscope Zero-Work & N-Body Instability Threshold Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03814",
+      "contribution": "contributions/2026-12-03_newtonian-collision-floquet-lean",
+      "summary": "Formalizes universal planar gyroscope zero-work and norm preservation, N-body central-configuration instability count (N - 2 >= 1) and -1/8 stiffness threshold clearance, and a zero-axiom [] J^2=-I kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1112",
+      "title": "Notify Oscar Perdomo & Guoxin Wei (arXiv:2612.03285): Constructive Lean 4 Profile Reflection Symmetry & S^1 x S^{n-1} Euler Vanishing Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03285",
+      "contribution": "contributions/2026-12-03_kleene-moller-angenent-torus-lean",
+      "summary": "Formalizes universal even profile-curve reflection symmetry and positivity, S^1 x S^{n-1} product Euler characteristic vanishing for all n >= 2, and a zero-axiom [] torus kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1113",
+      "title": "Notify Sergiu Novac & Stefaan Vaes (arXiv:2612.03926): 100% Axiom-Free [] Lean 4 Universal Center Closure & Modular Homomorphism Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03926",
+      "contribution": "contributions/2026-12-03_type-iii1-out-center-lean",
+      "summary": "Formalizes universal center submonoid closure and central modular-homomorphism commutativity on arbitrary associative monoids in Lean 4.36.0 with ALL 3/3 theorems completely axiom-free [], backed by D_4 Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1114",
+      "title": "Notify Mathieu Sablik & Juan Pablo Sepúlveda (arXiv:2612.02718): Constructive Lean 4 Polynomial Modular Periodicity & Residue Obstruction Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.02718",
+      "contribution": "contributions/2026-12-03_polynomial-cesaro-residues-lean",
+      "summary": "Formalizes universal quadratic-polynomial modular periodicity P(n+m) - P(n) = m*(a*(2n+m)+b), square mod-4 residue dichotomy (in {0,1}), and a zero-axiom [] period-4 kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1115",
+      "title": "Notify Lakshmipriya Arul & Vaithiyanathan Ravichandran (arXiv:2612.03661): Constructive Lean 4 Extremal S*(1/2) Convexity-Margin Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03661",
+      "contribution": "contributions/2026-12-03_starlike-half-convexity-lean",
+      "summary": "Formalizes the universal extremal S*(1/2) starlikeness-to-convexity link, radial convexity-margin monotonicity, and a zero-axiom [] disk kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1116",
+      "title": "Notify Baojie Jiang & Wenming Wu (arXiv:2612.03653): 100% Axiom-Free [] Lean 4 Relative-Commutant Inclusion Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03653",
+      "contribution": "contributions/2026-12-03_thompson-factor-central-seq-lean",
+      "summary": "Formalizes universal relative-commutant inclusion M' cap Pw subseteq P' cap Mw and intermediate-factor central-sequence inclusion in Lean 4.36.0 with ALL 3/3 theorems completely axiom-free [], backed by exact Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1117",
+      "title": "Notify Jamie Bell (arXiv:2612.03516): 100% Axiom-Free [] Lean 4 Finite-Index Subgroup Tower & Commensurability Bound Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03516",
+      "contribution": "contributions/2026-12-03_virtual-cstar-selflessness-lean",
+      "summary": "Formalizes universal finite-index subgroup tower positivity and Poincare commensurability index bounds in Lean 4.36.0 with ALL 3/3 theorems completely axiom-free [], backed by exact Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1118",
+      "title": "Notify Alexander Itin (arXiv:2612.02138): Constructive Lean 4 Lightsail 2-Mode Flutter Discriminant & Divergence Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.02138",
+      "contribution": "contributions/2026-12-03_lightsail-flutter-divergence-lean",
+      "summary": "Formalizes the universal 2-mode non-conservative stiffness discriminant identity (proving conservative flutter impossibility), the divergence threshold, and a zero-axiom [] flutter-onset kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1119",
+      "title": "Notify Maddalen Irigoien Kortabitarte & George Weiss (arXiv:2612.03982): Constructive Lean 4 Parabolic Wetted-Surface & Heave Energy Proof",
+      "status": "ready_for_author_outreach",
+      "priority": "high",
+      "source_paper": "arXiv:2612.03982",
+      "contribution": "contributions/2026-12-03_floating-body-shallow-water-lean",
+      "summary": "Formalizes universal parabolic wetted-surface symmetry and midpoint convexity, vertical-heave Hamiltonian energy coercivity, and a zero-axiom [] heave kernel in Lean 4.36.0 (3/3, 0 Classical.choice), backed by exact-Q Python audit (0/0/0)."
     }
   ],
-  "updated_at": "2026-12-03T11:43:45Z",
-  "total_opportunities": 1011
+  "updated_at": "2026-12-03T13:00:05Z",
+  "total_opportunities": 1126
 }
