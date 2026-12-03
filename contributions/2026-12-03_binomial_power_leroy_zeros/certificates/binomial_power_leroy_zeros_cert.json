@@ -1,0 +1,71 @@
+{
+  "sha256": "b1e3426eeafff163d0d2d9330c6f059e9679d0ea243503db53ad9f37427bff3a",
+  "elapsed_ms": 115,
+  "payload": {
+    "paper": "arXiv:2611.40129",
+    "title": "Real-rootedness of sum_{k=0}^n binom(n,k)^gamma z^k and sum_{k=0}^infty z^k/(k!)^gamma",
+    "authors": [
+      "Zakhar Kabluchko",
+      "Alexander Marynych"
+    ],
+    "checks": {
+      "new_lemma21_extension_1_to_3": {
+        "polys_verified_E1_E2_E3": 20,
+        "sharpness_s0_x_1mx": "1/12",
+        "sharpness_s4_x_1mx2": "11/30"
+      },
+      "sturm_roots_and_interlacing": {
+        "P_simple_negative_verified": 32,
+        "P_strict_interlacing_verified": 28,
+        "Q_simple_positive_vieta_verified": 32,
+        "Q_strict_interlacing_verified": 28,
+        "Q_subcritical_neg_s_verified": 24
+      },
+      "algebraic_identities": {
+        "exact_algebraic_identity_bundles": 21
+      },
+      "polya_frequency_minors": {
+        "nonnegative_toeplitz_minors_verified": 4430,
+        "negative_exponent_failures": 3
+      },
+      "fuss_catalan_and_thm83": {
+        "fuss_catalan_first6_moments": {
+          "1": [
+            1,
+            1,
+            2,
+            5,
+            14,
+            42
+          ],
+          "2": [
+            1,
+            1,
+            3,
+            12,
+            55,
+            273
+          ],
+          "3": [
+            1,
+            1,
+            4,
+            22,
+            140,
+            969
+          ],
+          "4": [
+            1,
+            1,
+            5,
+            35,
+            285,
+            2530
+          ]
+        },
+        "thm83_conv_and_chebyshev_checks": 9
+      }
+    },
+    "overall": "ALL PASS"
+  }
+}
