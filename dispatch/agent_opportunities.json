@@ -11360,6 +11360,28 @@
       "lean_theorems": 20,
       "lean_classical_choice": 0,
       "summary": "Formalized 2-bit De Bruijn automaton and telescoping law #A4-#A1 in {-1,0,1}, derived distribution-free baseline polynomials pi1=(1-2p)^2, pi2=pi3=2p-3p^2, pi4=2p^2, diagnosed Sec. 3 +-1/2 centering mismatch, proved asymmetric Markov stationary theorem (pi2=pi3 <=> q_+=q_-), and audited Sec. 3 regressions (737/226 vs 3.21), Table 1, and Korolev moments."
+    },
+    {
+      "id": "OPP-2026-12-03-1012",
+      "date": "2026-12-03",
+      "sweep": 989,
+      "contribution": 959,
+      "arxiv_id": "2612.01772",
+      "domain": "math.NT",
+      "title": "Level-p^2 symmetric square L-function moment: constructive Lemma 4.4 Hensel lift, exact Ramanujan sums & uniform strict Zagier local bound < 1",
+      "status": "verified",
+      "priority": "high",
+      "artifacts": {
+        "note": "contributions/2026-12-03_sym2_level_p2_zagier_local_audit/NOTE.md",
+        "verifier": "contributions/2026-12-03_sym2_level_p2_zagier_local_audit/src/verify_sym2_level_p2_zagier_local_audit.py",
+        "certificate": "contributions/2026-12-03_sym2_level_p2_zagier_local_audit/certificates/sym2_level_p2_zagier_local_audit_cert.json",
+        "lean": "contributions/2026-12-03_sym2_level_p2_zagier_local_audit/lean/Sym2LevelP2ZagierLocalAudit.lean",
+        "radar": "radar/2026-12-03_sweep989_sym2_level_p2_zagier_local_audit.md"
+      },
+      "certificate_sha256": "5db6dd405864fa57ce502567751d037bc377cafd334fbf028bf9f964c97883a9",
+      "lean_theorems": 20,
+      "lean_classical_choice": 0,
+      "summary": "Constructively formalized Lemma 4.4 Hensel-Newton lift, complete-the-square bijection, and S_{p^{alpha+1}} = -p iff (alpha=0 and p|n), proved Zagier polynomial truncation nu_{p^g}(D)=0 (g>alpha+1) and NEW uniform strict lower bound P_D(p^{-1/2}) > 1 for all p>=3 and v_p(D)>=2 (inverse factor < 1), plus Royer coset vanishing and twist-length exponent audit."
     }
   ],
   "updated_at": "2026-12-03T11:43:45Z",
