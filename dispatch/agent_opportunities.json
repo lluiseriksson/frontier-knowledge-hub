@@ -16312,6 +16312,28 @@
       "source_paper": "arXiv:2612.02549",
       "contribution": "contributions/2026-12-03_onchain-labs-acct-lean",
       "summary": "Constructive Lean 4.36.0 formalization (4/4, 0 Classical.choice, 0 sorry) and exact-Q Python audit (0/0/0, eebc60048a4d6647) of Universal Inductive AI-Agent Spending-Cap Transition Invariant & Strict-Majority Quorum Overlap for arXiv:2612.02549."
+    },
+    {
+      "id": "OPP-2026-12-03-1542",
+      "date": "2026-12-03",
+      "sweep": 1519,
+      "contribution": 1472,
+      "arxiv_id": "2612.00336",
+      "domain": "math.AG",
+      "title": "Tropical modified diagonal cycles via semistable reduction: NEW Universal Exact Doubling Law o1=2*o2, 3 manuscript fixes (Prop. 10.1/10.2, Lem. 12.1) & non-uniform B_3 formula",
+      "status": "verified",
+      "priority": "high",
+      "artifacts": {
+        "note": "contributions/2026-12-03_tropical_modified_diagonal_semistable/NOTE.md",
+        "verifier": "contributions/2026-12-03_tropical_modified_diagonal_semistable/src/verify_tropical_modified_diagonal_semistable.py",
+        "certificate": "contributions/2026-12-03_tropical_modified_diagonal_semistable/certificates/tropical_modified_diagonal_semistable_cert.json",
+        "lean": "contributions/2026-12-03_tropical_modified_diagonal_semistable/lean/TropicalModifiedDiagonal.lean",
+        "radar": "radar/2026-12-03_sweep1519_tropical_modified_diagonal_semistable.md"
+      },
+      "certificate_sha256": "5a5404792ac387c7fd64c4dcf950645c4a43e46802dec7ed7b1c9c8df7a0cae2",
+      "lean_theorems": 20,
+      "lean_classical_choice": 0,
+      "summary": "Verified & sharpened Shnidman-Sweeting (arXiv:2612.00336): proved NEW Universal Exact Doubling Law o1(Delta_flat)=2*o2(Cer_flat) for ALL connected metric graphs g>=1 (strictly sharpening Prop. 10.1 o2|o1|2*o2, audited on 50 graphs via exact diagonal/off-diagonal rational preimage splitting); caught & proved 3 exact algebraic corrections (Prop. 10.1 missing +2 N(a)(x)N(a) -> metric-independent b+2p_s; Prop. 10.2 S_alpha uses p_s not p_t; Lem. 12.1 sign order); proved NEW non-uniform B_3(l1,l2,l3) closed form (125/125 triples); verified Thm. 11.2 Legendre Phi_2 tower & Prop. 12.2 Picard quartic C_t + Bl_3 P^2 normal bundle (20/20 Lean 4.36.0, 0 Classical.choice, 4 axiom-free [])."
     }
   ],
   "updated_at": "2026-12-03T17:03:52Z",

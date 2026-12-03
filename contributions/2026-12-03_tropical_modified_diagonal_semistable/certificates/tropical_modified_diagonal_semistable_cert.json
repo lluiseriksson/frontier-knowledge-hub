@@ -1,0 +1,230 @@
+{
+  "elapsed_ms": 5640,
+  "payload": {
+    "arxiv_id": "2612.00336",
+    "authors": [
+      "Ari Shnidman",
+      "Naomi Sweeting"
+    ],
+    "overall": "ALL PASS",
+    "section1_symbolic_tensor_audit": {
+      "claim9_1_verified": true,
+      "m_range": [
+        1,
+        25
+      ],
+      "prop10_1_corrected_vector": "b_alpha + 2 * p_{s(alpha)}",
+      "prop10_1_missing_term": "2 * N(a_alpha) (x) N(a_alpha)",
+      "prop10_2_corrected_S_alpha": "p_{s(alpha)} (x) N(a_alpha) + N(a_alpha) (x) p_{s(alpha)}",
+      "status": "PASS",
+      "thm8_5_eq1841_verified": true
+    },
+    "section2_inverse_and_equivariance": {
+      "checked_genera": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "PASS"
+    },
+    "section3_universal_doubling_law": {
+      "canonical_graphs": {
+        "B_2": {
+          "g": 1,
+          "o1": 2,
+          "o2": 1
+        },
+        "B_3": {
+          "g": 2,
+          "o1": 6,
+          "o2": 3
+        },
+        "B_4": {
+          "g": 3,
+          "o1": 8,
+          "o2": 4
+        },
+        "B_5": {
+          "g": 4,
+          "o1": 10,
+          "o2": 5
+        },
+        "B_6": {
+          "g": 5,
+          "o1": 12,
+          "o2": 6
+        },
+        "B_7": {
+          "g": 6,
+          "o1": 14,
+          "o2": 7
+        },
+        "C2_wedge_C2": {
+          "g": 2,
+          "o1": 2,
+          "o2": 1
+        },
+        "C3_plus_chord_v0": {
+          "g": 2,
+          "o1": 10,
+          "o2": 5
+        },
+        "C3_plus_chord_v1": {
+          "g": 2,
+          "o1": 2,
+          "o2": 1
+        },
+        "Doubled_C3": {
+          "g": 4,
+          "o1": 24,
+          "o2": 12
+        },
+        "K_2_3_v0": {
+          "g": 2,
+          "o1": 6,
+          "o2": 3
+        },
+        "K_2_3_v2": {
+          "g": 2,
+          "o1": 2,
+          "o2": 1
+        },
+        "K_4_unit": {
+          "g": 3,
+          "o1": 32,
+          "o2": 16
+        },
+        "K_4_w123456": {
+          "g": 3,
+          "o1": 1142,
+          "o2": 571
+        },
+        "Triangular_prism": {
+          "g": 4,
+          "o1": 150,
+          "o2": 75
+        }
+      },
+      "exact_doubling_matches": 50,
+      "max_random_o1": 27546,
+      "random_graphs_verified": 35,
+      "status": "PASS",
+      "total_graphs_verified": 50
+    },
+    "section4_banana_families": {
+      "nonuniform_B3_formula": "o2 = (l1*l2 + l2*l3 + l3*l1) / gcd(l1*l2, l2*l3, l3*l1); o1 = 2*o2",
+      "nonuniform_B3_triples_checked": 125,
+      "status": "PASS",
+      "uniform_B2_to_B7": {
+        "B_2": {
+          "o1": 2,
+          "o2": 1
+        },
+        "B_3": {
+          "o1": 6,
+          "o2": 3
+        },
+        "B_4": {
+          "o1": 8,
+          "o2": 4
+        },
+        "B_5": {
+          "o1": 10,
+          "o2": 5
+        },
+        "B_6": {
+          "o1": 12,
+          "o2": 6
+        },
+        "B_7": {
+          "o1": 14,
+          "o2": 7
+        }
+      }
+    },
+    "section5_scaling_and_subdivision": {
+      "cases": {
+        "B_3_123": {
+          "o1": 22,
+          "o2": 11,
+          "subdivided_edges": 6,
+          "subdivided_vertices": 5
+        },
+        "B_3_235": {
+          "o1": 62,
+          "o2": 31,
+          "subdivided_edges": 10,
+          "subdivided_vertices": 9
+        },
+        "C3_chord_1232": {
+          "o1": 14,
+          "o2": 7,
+          "subdivided_edges": 8,
+          "subdivided_vertices": 7
+        },
+        "K_4_w111112": {
+          "o1": 48,
+          "o2": 24,
+          "subdivided_edges": 7,
+          "subdivided_vertices": 5
+        }
+      },
+      "status": "PASS"
+    },
+    "section6_infinite_griffiths_application": {
+      "explicit_witnesses": [
+        {
+          "p": 5,
+          "q": 3,
+          "t": "6/11"
+        },
+        {
+          "p": 7,
+          "q": 3,
+          "t": "15/8"
+        },
+        {
+          "p": 17,
+          "q": 3,
+          "t": "21/4"
+        }
+      ],
+      "nonres_primes_count": 24,
+      "phi2_samples_verified": 6,
+      "primes_5_to_199_checked": 44,
+      "status": "PASS"
+    },
+    "section7_picard_torsion_family": {
+      "discriminant_formula": "-27 * (t^2 - 512)^2",
+      "discriminant_t_checked": 51,
+      "dual_graph_B3": {
+        "g": 2,
+        "o1": 6,
+        "o2": 3
+      },
+      "smooth_special_fiber_primes": [
+        7,
+        17,
+        23,
+        31,
+        41,
+        47
+      ],
+      "status": "PASS"
+    },
+    "section8_blowup_normal_bundles": {
+      "N_ttt_class": [
+        -2,
+        1,
+        1,
+        1
+      ],
+      "N_ttt_self_intersection": 1,
+      "six_minus1_curves_verified": 6,
+      "status": "PASS"
+    },
+    "title": "Nonvanishing of modified diagonal classes via semistable reduction"
+  },
+  "sha256": "5a5404792ac387c7fd64c4dcf950645c4a43e46802dec7ed7b1c9c8df7a0cae2"
+}
