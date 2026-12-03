@@ -1,0 +1,13 @@
+# Sweep #842 — Universal $\hbar$-Valuation, Critical KZJ $R$-Matrix Tensor-Eigenvalue Law, and Rigid-Subgraph CSM Evaluation (`arXiv:2612.03952`)
+
+- **Date:** 2026-12-03
+- **Target:** Moriah Elkin, *Four formulas for CSM classes of open quiver loci in arbitrary orientation* (`arXiv:2612.03952`, FPSAC 2027) — strictly complementary deep equivariant-CSM extension beyond Sweep #833's $A_2$ orbit-dimension arithmetic.
+- **Contribution:** `contributions/2026-12-03_quiver_csm_critical_valuation_sharp` (Contrib #1)
+- **Opportunity ID:** `OPP-2026-12-03-865` | **Lemma ID:** `LEM-2026-12-03-14783`
+- **Verification:** `verify_quiver_csm_critical_valuation_sharp.py` (`ALL PASS`, `1,881 ms`, 0 floats, SHA-256 `6f4df80e51078947`) + `QuiverCsmCriticalValuationSharp.lean` (`20/20` theorems, `3.42s`, `0 sorry`, `0 Classical.choice`)
+
+## Key Advances Beyond `arXiv:2612.03952`
+1. **Universal Orientation-Invariant $\hbar$-Valuation & Forest Torus-Orbit Lowest-$\hbar$ Formula:** Flux conservation (`#(j)-#(r)=rank(w)`) + L-shape single-intersection rigidity proves `val_h(csm(B_mp w B_pm)) = rank(w)` and `[h^rank(w)] = prod_{w_ij=0}(x_i - y_j)`. Combined with Elkin's Component Formula (Thm. 17) and orbit-stabilizer count `|S(L)| = prod d_i! / prod s_{pq}!`, this proves unconditionally that `val_h(csm(Omega_s^circ)) = R(s) = sum r_i` (strictly orientation-invariant!), `dim(Omega_s^circ) >= R(s)`, and arrow reversal flips `[h^R]` by `(-1)^{sum_{a in F} (d_{s(a)} d_{t(a)} - r_a)}`.
+2. **Critical KZJ $R$-Matrix Tensor-Eigenvalue Theorem:** Formalized constructively in Lean 4.36.0 (`kzjRow_diffTensor_eigenvalue` for all `q >= 0`): at `x_i - y_j = -h`, `T_q(x)((e_{a_1}-e_0) (x) ... (x) (e_{a_q}-e_0)) = (-1)^q (...)` independently of `x`, proving `Phi(csm(B_- w B_+)) = (-1)^{mn-rk} h^{mn} 1_{supp(w) subset D_BR(m,n)}` and `Phi(csm(B_+ w B_-)) = (-1)^{mn-rk} h^{mn} 1_{supp(w) subset D_TL(m,n)}`.
+3. **Direct $O(\sum d_i)$ Rigid Generic Lacing Diagram `G_crit(Q,V) = L_Hom(Q,V)` & Critical Subgraph-Count Law:** Order-preservation proves `Ext^1_Q(M_{G_crit}, M_{G_crit}) = 0` (`18,688` exhaustive $A_3$–$A_5$ checks, `0` failures) and `Phi_Q(csm(Omega_s^circ)) = (-1)^{D-R(s)} h^D mu_Q(s)`, characterizing exact critical vanishing (`s` not a path-splitting of `L_Hom`), binomial rank-layer counts, and sharp `RR` vs `RL` orientation separation on `V = (C^1, C^2, C^1)`.
+4. **Center-Torus Matrix Identities & Paper Audit:** Verified square sub-top ratio `P_{n,n,n-1} = n (u/h) P_{n,n,n}` (`n=1..5`), full-rank Verdier palindromicity `P_{m,n,k}(h,-u-h) = (-1)^{mn-k} P_{m,n,k}(h,u)` (`16` cases), Ex. 7/11/16/18 exact match, and Ex. 3 dimension-vector erratum (`(4,3,2,2,1)` vs printed `C^2` at vertex 4).
