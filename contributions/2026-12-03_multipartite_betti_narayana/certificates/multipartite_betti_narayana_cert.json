@@ -1,0 +1,733 @@
+{
+  "elapsed_ms": 209,
+  "payload": {
+    "arxiv_id": "2612.03473",
+    "module1_stokes_and_narayana_integral": {
+      "integral_narayana_checks": 21,
+      "status": "PASS",
+      "stokes_identities_verified": 42
+    },
+    "module2_hilbert_multiplicity_extrapolation": {
+      "graphs_verified": 13,
+      "rows": [
+        {
+          "N": 4,
+          "e_FG": 1,
+          "hilbert_deg": 4,
+          "narayana_e": 1,
+          "parts": [
+            2,
+            1,
+            1
+          ]
+        },
+        {
+          "N": 5,
+          "e_FG": 1,
+          "hilbert_deg": 6,
+          "narayana_e": 1,
+          "parts": [
+            3,
+            1,
+            1
+          ]
+        },
+        {
+          "N": 6,
+          "e_FG": 1,
+          "hilbert_deg": 8,
+          "narayana_e": 1,
+          "parts": [
+            4,
+            1,
+            1
+          ]
+        },
+        {
+          "N": 5,
+          "e_FG": 3,
+          "hilbert_deg": 6,
+          "narayana_e": 3,
+          "parts": [
+            2,
+            2,
+            1
+          ]
+        },
+        {
+          "N": 6,
+          "e_FG": 6,
+          "hilbert_deg": 8,
+          "narayana_e": 6,
+          "parts": [
+            3,
+            2,
+            1
+          ]
+        },
+        {
+          "N": 6,
+          "e_FG": 11,
+          "hilbert_deg": 8,
+          "narayana_e": 11,
+          "parts": [
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "N": 7,
+          "e_FG": 29,
+          "hilbert_deg": 10,
+          "narayana_e": 29,
+          "parts": [
+            3,
+            2,
+            2
+          ]
+        },
+        {
+          "N": 6,
+          "e_FG": 12,
+          "hilbert_deg": 8,
+          "narayana_e": 12,
+          "parts": [
+            2,
+            2,
+            1,
+            1
+          ]
+        },
+        {
+          "N": 7,
+          "e_FG": 39,
+          "hilbert_deg": 10,
+          "narayana_e": 39,
+          "parts": [
+            2,
+            2,
+            2,
+            1
+          ]
+        },
+        {
+          "N": 8,
+          "e_FG": 128,
+          "hilbert_deg": 12,
+          "narayana_e": 128,
+          "parts": [
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "N": 8,
+          "e_FG": 99,
+          "hilbert_deg": 12,
+          "narayana_e": 99,
+          "parts": [
+            3,
+            3,
+            2
+          ]
+        },
+        {
+          "N": 8,
+          "e_FG": 64,
+          "hilbert_deg": 12,
+          "narayana_e": 64,
+          "parts": [
+            4,
+            2,
+            2
+          ]
+        },
+        {
+          "N": 9,
+          "e_FG": 363,
+          "hilbert_deg": 14,
+          "narayana_e": 363,
+          "parts": [
+            3,
+            3,
+            3
+          ]
+        }
+      ],
+      "status": "PASS"
+    },
+    "module3_ie_vs_bruteforce": {
+      "checked": [
+        {
+          "beta": 5,
+          "parts": [
+            2,
+            1,
+            1
+          ],
+          "t": 5,
+          "theta": 4
+        },
+        {
+          "beta": 15,
+          "parts": [
+            2,
+            1,
+            1
+          ],
+          "t": 6,
+          "theta": 4
+        },
+        {
+          "beta": 35,
+          "parts": [
+            2,
+            1,
+            1
+          ],
+          "t": 7,
+          "theta": 4
+        },
+        {
+          "beta": 7,
+          "parts": [
+            3,
+            1,
+            1
+          ],
+          "t": 5,
+          "theta": 4
+        },
+        {
+          "beta": 28,
+          "parts": [
+            3,
+            1,
+            1
+          ],
+          "t": 6,
+          "theta": 4
+        },
+        {
+          "beta": 0,
+          "parts": [
+            2,
+            2,
+            1
+          ],
+          "t": 5,
+          "theta": 6
+        },
+        {
+          "beta": 9,
+          "parts": [
+            2,
+            2,
+            1
+          ],
+          "t": 6,
+          "theta": 6
+        },
+        {
+          "beta": 56,
+          "parts": [
+            2,
+            2,
+            1
+          ],
+          "t": 7,
+          "theta": 6
+        },
+        {
+          "beta": 18,
+          "parts": [
+            3,
+            2,
+            1
+          ],
+          "t": 6,
+          "theta": 6
+        },
+        {
+          "beta": 146,
+          "parts": [
+            3,
+            2,
+            1
+          ],
+          "t": 7,
+          "theta": 6
+        },
+        {
+          "beta": 0,
+          "parts": [
+            2,
+            2,
+            2
+          ],
+          "t": 5,
+          "theta": 8
+        },
+        {
+          "beta": 0,
+          "parts": [
+            2,
+            2,
+            2
+          ],
+          "t": 6,
+          "theta": 8
+        },
+        {
+          "beta": 0,
+          "parts": [
+            2,
+            2,
+            2
+          ],
+          "t": 7,
+          "theta": 8
+        },
+        {
+          "beta": 615,
+          "parts": [
+            2,
+            2,
+            2
+          ],
+          "t": 8,
+          "theta": 8
+        },
+        {
+          "beta": 2370,
+          "parts": [
+            3,
+            2,
+            2
+          ],
+          "t": 8,
+          "theta": 8
+        },
+        {
+          "beta": 25,
+          "parts": [
+            2,
+            2,
+            1,
+            1
+          ],
+          "t": 5,
+          "theta": 4
+        },
+        {
+          "beta": 225,
+          "parts": [
+            2,
+            2,
+            1,
+            1
+          ],
+          "t": 6,
+          "theta": 4
+        },
+        {
+          "beta": 35,
+          "parts": [
+            3,
+            2,
+            1,
+            1
+          ],
+          "t": 5,
+          "theta": 4
+        },
+        {
+          "beta": 420,
+          "parts": [
+            3,
+            2,
+            1,
+            1
+          ],
+          "t": 6,
+          "theta": 4
+        },
+        {
+          "beta": 8,
+          "parts": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "t": 5,
+          "theta": 5
+        },
+        {
+          "beta": 324,
+          "parts": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "t": 6,
+          "theta": 5
+        },
+        {
+          "beta": 0,
+          "parts": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "t": 5,
+          "theta": 6
+        },
+        {
+          "beta": 406,
+          "parts": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "t": 6,
+          "theta": 6
+        }
+      ],
+      "pairs_verified": 23,
+      "status": "PASS"
+    },
+    "module4_threshold_closed_forms": {
+      "regimes": {
+        "regime_3_2_theta6": [
+          {
+            "beta": 9,
+            "parts": [
+              2,
+              2,
+              1
+            ]
+          },
+          {
+            "beta": 18,
+            "parts": [
+              3,
+              2,
+              1
+            ]
+          },
+          {
+            "beta": 30,
+            "parts": [
+              4,
+              2,
+              1
+            ]
+          },
+          {
+            "beta": 36,
+            "parts": [
+              3,
+              3,
+              1
+            ]
+          },
+          {
+            "beta": 60,
+            "parts": [
+              4,
+              3,
+              1
+            ]
+          },
+          {
+            "beta": 150,
+            "parts": [
+              5,
+              4,
+              1
+            ]
+          }
+        ],
+        "regime_3_3_theta8": [
+          {
+            "beta": 615,
+            "parts": [
+              2,
+              2,
+              2
+            ]
+          },
+          {
+            "beta": 2370,
+            "parts": [
+              3,
+              2,
+              2
+            ]
+          },
+          {
+            "beta": 6440,
+            "parts": [
+              4,
+              2,
+              2
+            ]
+          },
+          {
+            "beta": 9126,
+            "parts": [
+              3,
+              3,
+              2
+            ]
+          },
+          {
+            "beta": 35316,
+            "parts": [
+              3,
+              3,
+              3
+            ]
+          },
+          {
+            "beta": 24780,
+            "parts": [
+              4,
+              3,
+              2
+            ]
+          },
+          {
+            "beta": 581550,
+            "parts": [
+              5,
+              4,
+              3
+            ]
+          }
+        ],
+        "regime_4_4_theta6": [
+          {
+            "beta": 406,
+            "parts": [
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          {
+            "beta": 867,
+            "parts": [
+              3,
+              2,
+              2,
+              2
+            ]
+          },
+          {
+            "beta": 1854,
+            "parts": [
+              3,
+              3,
+              2,
+              2
+            ]
+          },
+          {
+            "beta": 3210,
+            "parts": [
+              4,
+              3,
+              2,
+              2
+            ]
+          },
+          {
+            "beta": 8505,
+            "parts": [
+              3,
+              3,
+              3,
+              3
+            ]
+          }
+        ],
+        "regime_6_6_theta5": [
+          {
+            "beta": 320,
+            "parts": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          {
+            "beta": 480,
+            "parts": [
+              3,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          {
+            "beta": 720,
+            "parts": [
+              3,
+              3,
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          {
+            "beta": 960,
+            "parts": [
+              4,
+              3,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        ],
+        "regime_theta4": [
+          {
+            "beta": 1,
+            "parts": [
+              2,
+              1,
+              1
+            ],
+            "r_minus_s": 2
+          },
+          {
+            "beta": 1,
+            "parts": [
+              3,
+              1,
+              1
+            ],
+            "r_minus_s": 2
+          },
+          {
+            "beta": 1,
+            "parts": [
+              4,
+              1,
+              1
+            ],
+            "r_minus_s": 2
+          },
+          {
+            "beta": 6,
+            "parts": [
+              2,
+              1,
+              1,
+              1
+            ],
+            "r_minus_s": 3
+          },
+          {
+            "beta": 6,
+            "parts": [
+              3,
+              1,
+              1,
+              1
+            ],
+            "r_minus_s": 3
+          },
+          {
+            "beta": 1,
+            "parts": [
+              2,
+              2,
+              1,
+              1
+            ],
+            "r_minus_s": 2
+          },
+          {
+            "beta": 1,
+            "parts": [
+              3,
+              2,
+              1,
+              1
+            ],
+            "r_minus_s": 2
+          },
+          {
+            "beta": 6,
+            "parts": [
+              2,
+              2,
+              1,
+              1,
+              1
+            ],
+            "r_minus_s": 3
+          }
+        ]
+      },
+      "status": "PASS"
+    },
+    "module5_positivity_and_poly_ring": {
+      "e_eq_1_characterization_verified": 12,
+      "e_eq_1_examples": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          4,
+          1,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          6,
+          1,
+          1
+        ]
+      ],
+      "status": "PASS",
+      "total_multipartite_graphs_audited": 444
+    },
+    "title": "Narayana-Catalan Multiplicity Theorem, 2-Term Schur Inclusion-Exclusion, and Exact Threshold Critical Betti Polynomials for Complete Multipartite Binomial Edge Ideals",
+    "zero_float": true
+  },
+  "sha256": "170adfcdb02fffea7167e21b0a31ff745497acf30a3af9b3084101432db386cd"
+}
