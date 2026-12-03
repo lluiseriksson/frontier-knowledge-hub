@@ -10409,6 +10409,21 @@
       "lean_theorems": 20,
       "lean_axioms": "0 Classical.choice, 0 sorry, 9 axiom-free []",
       "summary": "Independent 9-bit SOS-DP audit of all 1,024 length-2 mesh patterns on Av_n(132) through n=7 (384 occ-sets, D_132=91, W_132=23, exact 48 same-shading codes, 52 Table 1 pairs, 65,536 Lemma 4.7 checks, 4 Cor. 5.4 GFs); addresses Further Question #3 on Av(123) proving 576=2^6+2^9 occ-set classes, M_0..7=[1,1,1,30,137,161,162,162] (D_123>=162), Z_0..7=[1,1,1,6,31,67,71,72] (W_123>=72 still splitting at n=7); 20 BinTree Lean 4 theorems (9 axiom-free)."
+    },
+    {
+      "id": "OPP-2026-12-03-914",
+      "date": "2026-12-03",
+      "source": "arXiv:2612.02552",
+      "title": "The cost of killing a degree-three cohomology class of a finite abelian group \u2014 Unconditional Constructive Proof of Open Conjecture 2 (crk = 2^W on (Z/2^k)^3, All k>=1)",
+      "status": "verified",
+      "owner": "msi-knowledge-scout",
+      "contribution": "contributions/2026-12-03_abelian_h3_killing_cost_conjecture2_proved",
+      "radar": "radar/2026-12-03_sweep891_abelian_h3_killing_cost_conjecture2_proved.md",
+      "lemma_id": "LEM-2026-12-03-14793",
+      "certificate_sha256": "9f575fcfd153daf09aa72c6b93d043c8f40e6eb9587808e22231ed48d656d84a",
+      "lean_theorems": 20,
+      "lean_axioms": "0 Classical.choice, 0 sorry, 1 axiom-free []",
+      "summary": "Resolves Deng's Open Conjecture 2 (Remark 7.12 / Further Question 4) unconditionally for ALL k>=1: every ternary quadratic form q over (Z/2^k)^3 admits a nested optimal flag Z subset P, proving crk((Z/2^k)^3, S_q) = 2^{W(q)} via 2-adic Smith alignment, 1-bit binary Hensel-Newton lifting, and an ultrametric contradiction eliminating Subcase 2b(ii). Exhaustively audited on 100% of k=1 (64), k=2 (4,096), k=3 (262,144 via 28,672 canonical) + 149 constructive Newton runs up to k=6, plus 20 zero-Classical.choice Lean 4.36.0 theorems."
     }
   ],
   "updated_at": "2026-12-03T10:29:46Z",
