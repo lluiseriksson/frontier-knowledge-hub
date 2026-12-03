@@ -1,0 +1,80 @@
+{
+  "sha256": "9c34252986450797b5e73d23ecd1c13e72c4dadfc8af1c019ca31efed94b3713",
+  "elapsed_ms": 3287,
+  "payload": {
+    "paper": "arXiv:2611.40176",
+    "title": "More on even graph cohomology cancellations",
+    "authors": [
+      "Andrija Tomorad",
+      "Marko Zivkovic"
+    ],
+    "checks": {
+      "signed_graph_complex": {
+        "loop_survival_3_to_8": {
+          "3": false,
+          "4": false,
+          "5": true,
+          "6": false,
+          "7": false,
+          "8": false
+        },
+        "appendix_B_L5_to_T_coeff": "10",
+        "lemma6_intertwine_checks": 6,
+        "cor6_conjugation_verified": true
+      },
+      "mc_and_decorated_lemmas": {
+        "mc_pairs_verified": 105,
+        "lemma1_checks": 182,
+        "lemma2_checks": 24
+      },
+      "prop5_edge_complex_and_homotopy": {
+        "d2_zero_words": 252,
+        "betti_all_4_endpoints": {
+          "(+,+)": {
+            "2": 1,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0,
+            "7": 0
+          },
+          "(+,-)": {
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0,
+            "7": 0
+          },
+          "(-,+)": {
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0,
+            "7": 0
+          },
+          "(-,-)": {
+            "2": 1,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0,
+            "7": 0
+          }
+        },
+        "new_contracting_homotopy_words": 1004
+      },
+      "thm7_grading_and_table1_audit": {
+        "grading_checks": 5400,
+        "table1_arrows_verified": 16,
+        "all_arrows_even_page": true,
+        "table1_row_b0_missing_degrees": [
+          17
+        ]
+      }
+    },
+    "errata_catalogued": 7,
+    "overall": "ALL PASS"
+  }
+}
