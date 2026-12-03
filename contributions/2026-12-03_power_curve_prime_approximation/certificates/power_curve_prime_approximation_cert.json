@@ -1,0 +1,79 @@
+{
+  "certificate_sha256": "b04135b6f175108c50ac96eac11c7df84c26c80897cec3576d823da9b966dd5e",
+  "elapsed_ms": 186,
+  "payload": {
+    "arxiv_id": "2612.00696",
+    "author": "Zirui Jiang",
+    "checks": {
+      "check1_selberg_sieve_and_sharp_bound": {
+        "Y_tested": 40,
+        "max_abs_lambda_d": "1",
+        "max_l1_over_Y": "1",
+        "new_sharp_kappa_exponents": [
+          20,
+          22
+        ],
+        "paper_kappa_exponents": [
+          24,
+          28
+        ],
+        "quadratic_form_diagonalization_exact_up_to_Y": 25,
+        "status": "PASS"
+      },
+      "check2_sec2_sec3_exact_exponents": {
+        "crossover_gap_value": "3/11",
+        "crossover_theta_star": "4/11",
+        "dyadic_K_sum_exponents": [
+          "13/2",
+          "3/2",
+          "5/8",
+          "57/8",
+          "11/8"
+        ],
+        "status": "PASS",
+        "vitali_area_constant": "3/32"
+      },
+      "check3_dh_mellin_and_wds_exponents": {
+        "general_zero_density_a_checked": [
+          2,
+          "5/2",
+          3,
+          4
+        ],
+        "prop62_constants": [
+          "1/64",
+          "1/128",
+          "1/1024"
+        ],
+        "status": "PASS",
+        "wds_and_cor13_exponents_verified": true,
+        "weighted_holder_3_checked": 3
+      },
+      "check4_zero_float_prime_triple_witnesses": {
+        "cor13_all_3_prime_strict_p_neg_1_4": [
+          [
+            2791,
+            3319,
+            3947
+          ]
+        ],
+        "point": "x = 2^(1/4), tau = 2 (x^tau = sqrt(2))",
+        "status": "PASS",
+        "thm11_pq_prime_r_int_strict_p_neg_1_3": [
+          [
+            191,
+            227,
+            270
+          ],
+          [
+            9133,
+            10861,
+            12916
+          ]
+        ]
+      }
+    },
+    "overall": "ALL PASS",
+    "title": "Metric Diophantine Approximation on Power Curves"
+  }
+}
