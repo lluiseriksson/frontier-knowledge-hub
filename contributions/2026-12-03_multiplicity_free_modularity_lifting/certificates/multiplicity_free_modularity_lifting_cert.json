@@ -1,0 +1,73 @@
+{
+  "certificate_sha256": "4c029e99513026b419ab8058bbb8b08648650b9c32ce8d45d1bb79707ad523a1",
+  "elapsed_ms": 772,
+  "payload": {
+    "arxiv_id": "2612.01949",
+    "author": "Luis Dieulefait",
+    "checks": {
+      "check1_exhaustive_prop51_sufficiency_and_necessity": {
+        "f1_exhaustive": {
+          "p=11": {
+            "mf_no_st": 35,
+            "total_tested": 121
+          },
+          "p=13": {
+            "mf_no_st": 48,
+            "total_tested": 169
+          },
+          "p=5": {
+            "mf_no_st": 8,
+            "total_tested": 25
+          },
+          "p=7": {
+            "mf_no_st": 15,
+            "total_tested": 49
+          }
+        },
+        "f2_exhaustive": {
+          "p=5": {
+            "mf_no_st": 148,
+            "total_tested": 625
+          },
+          "p=7": {
+            "mf_no_st": 465,
+            "total_tested": 2401
+          }
+        },
+        "f3_p5_grid_mf_no_st": 117,
+        "f3_p5_grid_tested": 729,
+        "status": "PASS",
+        "zero_exceptions_to_necessity": true
+      },
+      "check2_sec53_examples_and_corollaries": {
+        "beyond_p2_plus_1_p5_f2_k0_eq_2_good_k1": [
+          27,
+          28,
+          29,
+          30,
+          32,
+          33,
+          34,
+          35
+        ],
+        "line165_f2_bound_sharp_verified": true,
+        "p23_f2_k47_distinct_and_total_jh": [
+          6,
+          13
+        ],
+        "p23_f2_k47_mult_histogram": {
+          "1": 1,
+          "2": 4,
+          "4": 1
+        },
+        "status": "PASS"
+      },
+      "check3_steinberg_resolution_identities": {
+        "matrix_tuples_verified": 216,
+        "status": "PASS"
+      }
+    },
+    "overall": "ALL PASS",
+    "title": "A modularity lifting theorem for crystalline representations of multiplicity-free weight"
+  }
+}
