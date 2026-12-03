@@ -1,0 +1,144 @@
+{
+  "elapsed_ms": 191,
+  "payload": {
+    "authors": [
+      "Toshinori Kobayashi",
+      "Naoyuki Matsuoka"
+    ],
+    "check_1_paper_benchmark_examples": {
+      "examples": {
+        "H1_3_8_13": {
+          "D_h": 1,
+          "D_hp": 6,
+          "PF": [
+            5,
+            10
+          ],
+          "alpha": 5,
+          "common_divs": 1,
+          "h": 0,
+          "h_plus": 15,
+          "mt_apery_uf": true
+        },
+        "H2_4_7_9": {
+          "D_h": 1,
+          "D_hp": 6,
+          "PF": [
+            5,
+            10
+          ],
+          "alpha": 5,
+          "common_divs": 1,
+          "h": 0,
+          "h_plus": 15,
+          "mt_apery_uf": true
+        },
+        "H_12_14_15_17": {
+          "D_h": 4,
+          "D_hp": 6,
+          "PF": [
+            33,
+            35,
+            37
+          ],
+          "alpha": 2,
+          "common_divs": 1,
+          "h": 31,
+          "h_plus": 39,
+          "mt_apery_uf": false
+        }
+      },
+      "status": "PASS"
+    },
+    "check_2_exhaustive_n4_theorem14": {
+      "ap_semigroups": 110,
+      "failing_murai_takahashi_apery": 2,
+      "h_positive_count": 99,
+      "lemma31_verified_count": 25,
+      "range": "n=4, m<=14, max<=24",
+      "status": "PASS",
+      "uf_and_pp_and_cramer_verified": 110
+    },
+    "check_3_open_n5_frontier_scan": {
+      "ap_semigroups": 32,
+      "counterexamples": 0,
+      "genuinely_open_non_mt_examples_count": 3,
+      "h_positive_count": 25,
+      "mult_gt_2n_minus_2_count": 19,
+      "range": "OPEN n=5, m<=12, max<=24",
+      "sample_open_non_mt": [
+        {
+          "D_h": 2,
+          "D_hp": 4,
+          "PF": [
+            13,
+            15,
+            17,
+            19
+          ],
+          "alpha": 2,
+          "gens": [
+            9,
+            11,
+            12,
+            14,
+            16
+          ],
+          "h": 11,
+          "h_plus": 21
+        },
+        {
+          "D_h": 2,
+          "D_hp": 6,
+          "PF": [
+            17,
+            21,
+            25,
+            29
+          ],
+          "alpha": 4,
+          "gens": [
+            9,
+            13,
+            15,
+            19,
+            23
+          ],
+          "h": 13,
+          "h_plus": 33
+        },
+        {
+          "D_h": 3,
+          "D_hp": 4,
+          "PF": [
+            23,
+            24,
+            25,
+            26
+          ],
+          "alpha": 1,
+          "gens": [
+            10,
+            11,
+            17,
+            18,
+            19
+          ],
+          "h": 22,
+          "h_plus": 27
+        }
+      ],
+      "status": "PASS",
+      "uf_and_pp_and_cramer_verified": 32
+    },
+    "check_4_lemma54_3gen_type_obstruction": {
+      "max_type_observed": 2,
+      "status": "PASS",
+      "three_gen_semigroups_checked": 384
+    },
+    "overall": "ALL PASS",
+    "paper": "arXiv:2611.39469",
+    "title": "Arithmetic pseudo-Frobenius numbers and Koszul homology in numerical semigroup rings"
+  },
+  "sha256": "6b45771bf9c4a658279da959d3a3a99348f8ca275101ad2eeac9b0395460a4d0"
+}
