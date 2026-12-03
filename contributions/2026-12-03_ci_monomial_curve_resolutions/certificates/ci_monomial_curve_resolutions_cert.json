@@ -1,0 +1,65 @@
+{
+  "elapsed_ms": 4512,
+  "payload": {
+    "authors": [
+      "Feza Arslan",
+      "Ozgur Ince"
+    ],
+    "check_1_theorem31_exact_symbolic": {
+      "betti": [
+        1,
+        10,
+        23,
+        20,
+        6
+      ],
+      "minors_verified_per_pair": 9,
+      "param_pairs_verified": 4,
+      "status": "PASS"
+    },
+    "check_2_general_r_resolution_theorem": {
+      "betti_formula": "(1, r+4, 3r+5, 3r+2, r)",
+      "count": 8,
+      "r_range": "1..8",
+      "status": "PASS"
+    },
+    "check_3_remark25_erratum_and_example28": {
+      "ex28_cm_and_gamma": true,
+      "ex28_p_in_Ap_4_5": true,
+      "rem24_cm": false,
+      "rem24_cm_failure_witness": [
+        15,
+        1,
+        1,
+        3
+      ],
+      "rem24_literal_gamma_box": true,
+      "status": "PASS"
+    },
+    "check_4_question27_exhaustive_verification": {
+      "cm_pass": 1742,
+      "counterexamples": 0,
+      "gamma_rect_pass": 1742,
+      "nice_gluings_with_p_in_Ap": 1742,
+      "status": "PASS",
+      "unique_S1": 166
+    },
+    "check_5_arslan_sipahi_sahin_flip_and_quadratic_gluings": {
+      "base_pairs_checked": 8,
+      "quadratic_gluings_verified": 4,
+      "status": "PASS",
+      "strict_flip_r_values": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        7
+      ]
+    },
+    "overall": "ALL PASS",
+    "paper": "arXiv:2611.40032",
+    "title": "Complete intersection monomial curves and free resolutions"
+  },
+  "sha256": "750be061188c3cbf82ec4db5cf5949c23f0d825393e0fd86ab213714efd1920d"
+}
