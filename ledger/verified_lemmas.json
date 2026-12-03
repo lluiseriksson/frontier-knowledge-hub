@@ -27988,6 +27988,20 @@
       "classical_choice_count": 0,
       "sorry_count": 0,
       "statement": "In S_N = Q[x,y,z]/(x^N,y^N,z^N) with L=x+y+z, the N-dimensional Lefschetz kernel G_N = ker(L^N : (S_N)_{N-1} -> (S_N)_{2N-1}) equals ker(F_tot) (h=N-1 uniquely) and admits an explicit z-degree-triangular Clebsch-Gordan basis g_0^{(N)},...,g_{N-1}^{(N)} with characteristic-free Z[x,y,z] syzygy for g_0^{(N)}; formalized with sl_2 commutators, iterated raising-lowering identity, C(N+1,2)-C(N,2)=N, jet scalar-linearity, local bound q>=N, no-finite-envelope contradiction, and Fourier box counts."
+    },
+    {
+      "id": "LEM-2026-12-03-14797",
+      "date": "2026-12-03",
+      "source": "arXiv:2612.00929",
+      "opportunity_id": "OPP-2026-12-03-1008",
+      "contribution": "contributions/2026-12-03_unbounded_denominators_quantitative",
+      "lean_file": "contributions/2026-12-03_unbounded_denominators_quantitative/lean/UnboundedDenominatorsQuantitative.lean",
+      "python_verifier": "contributions/2026-12-03_unbounded_denominators_quantitative/src/verify_unbounded_denominators_quantitative.py",
+      "certificate_sha256": "5d94a1668835d62183c98d3158bf3292ff6d03579e29d2ee243684c6354b793e",
+      "theorem_count": 20,
+      "classical_choice_count": 0,
+      "sorry_count": 0,
+      "statement": "Formalizes the dynamic-box filtration jump sum >= K(K-1)/2, holonomy bound rearrangement, halving threshold Delta >= zeta(3)/(8 N^2 P^2), Lehmer dilation scaling invariance, exact rational bounds zeta(3) > 2035/1728 > 9/8, pi^2 < (355/113)^2 < 10, 3840 < 2^12, sharpened Kraus-Roth factor (1+r)/(r(1-r)) <= 3/(1-r) (C=27 -> 26), subpolynomial domination 320 ln 2 < 222 < 256, Chebyshev prime pigeonhole, Ihara 2^k doubling, congruence degree, and (1-lambda)^{1/p} root-divisibility/Legendre valuation bounds."
     }
   ],
   "updated_at": "2026-12-03T11:43:45Z",

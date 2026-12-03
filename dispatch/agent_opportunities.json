@@ -11279,6 +11279,21 @@
       "lean_theorems": 20,
       "lean_axioms": "0 Classical.choice, 0 sorry, 2 axiom-free []",
       "summary": "Replaces abstract sl_2 existence in Zeng Section 3 with exact kernel identity G_N = ker(F_tot) and explicit z-degree-triangular Clebsch-Gordan basis {g_0^{(N)},...,g_{N-1}^{(N)}} (54 explicit 4-term polynomial syzygies verified for N=2..10), proves characteristic-free Z[x,y,z] syzygy for g_0^{(N)}, audits 21 RREF injectivity levels & 6 full kernel equalities, and formalizes 20 zero-Classical.choice Lean 4 theorems (2 axiom-free)."
+    },
+    {
+      "id": "OPP-2026-12-03-1008",
+      "date": "2026-12-03",
+      "source": "arXiv:2612.00929",
+      "title": "Quantitativity in the Unbounded Denominators Conjecture \u2014 Subpolynomial Sharpening, Kraus\u2013Roth C=27->26 & Zero-Float Modular Lambda Audit",
+      "status": "verified",
+      "owner": "msi-knowledge-scout",
+      "contribution": "contributions/2026-12-03_unbounded_denominators_quantitative",
+      "radar": "radar/2026-12-03_sweep985_unbounded_denominators_quantitative.md",
+      "lemma_id": "LEM-2026-12-03-14797",
+      "certificate_sha256": "5d94a1668835d62183c98d3158bf3292ff6d03579e29d2ee243684c6354b793e",
+      "lean_theorems": 20,
+      "lean_axioms": "0 Classical.choice, 0 sorry, 4 axiom-free []",
+      "summary": "Sharpens Guo's quantitative Unbounded Denominators bound from c(eps)*N(f)^{-2-eps} to the parameter-free subpolynomial bound (zeta(3)/(1152 N(f)^2))*exp(-2*(13+log_2 x)*log x) (>e^34 tighter even at x=256) and tightens Kraus-Roth factor 4/(1-r) -> 3/(1-r) (C=27 -> 26); zero-float rational interval audit of all constants, 99 congruence degrees, 7 Rosser-Schoenfeld prime products, 8 admissible-prime levels, and (1-lambda)^{1/p} Legendre denominator growth (p=3,5,7 vs integral 1/8); 20 zero-Classical.choice Lean 4 theorems (4 axiom-free)."
     }
   ],
   "updated_at": "2026-12-03T11:43:45Z",

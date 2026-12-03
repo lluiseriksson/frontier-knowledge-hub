@@ -1,0 +1,101 @@
+{
+  "elapsed_ms": 785,
+  "payload": {
+    "author": "Enoch Guo",
+    "chebyshev_and_admissible_primes": {
+      "levels_audited": {
+        "10000": {
+          "k": 20,
+          "max_chosen_prime": 79,
+          "two_ln_P_ceil": 136,
+          "x": 256
+        },
+        "12": {
+          "k": 20,
+          "max_chosen_prime": 79,
+          "two_ln_P_ceil": 137,
+          "x": 256
+        },
+        "120": {
+          "k": 20,
+          "max_chosen_prime": 83,
+          "two_ln_P_ceil": 143,
+          "x": 256
+        },
+        "2310": {
+          "k": 20,
+          "max_chosen_prime": 97,
+          "two_ln_P_ceil": 152,
+          "x": 256
+        },
+        "24": {
+          "k": 20,
+          "max_chosen_prime": 79,
+          "two_ln_P_ceil": 137,
+          "x": 256
+        },
+        "36": {
+          "k": 20,
+          "max_chosen_prime": 79,
+          "two_ln_P_ceil": 137,
+          "x": 256
+        },
+        "60": {
+          "k": 20,
+          "max_chosen_prime": 83,
+          "two_ln_P_ceil": 143,
+          "x": 256
+        },
+        "840": {
+          "k": 20,
+          "max_chosen_prime": 89,
+          "two_ln_P_ceil": 148,
+          "x": 256
+        }
+      },
+      "rs_points_verified": 7
+    },
+    "constants_and_sharpening": {
+      "C_guo_lt_27": true,
+      "C_sharp_lt_26": true,
+      "congruence_deg_checks": 99,
+      "subpoly_margin_at_256_gt": 34,
+      "thresh_guo": 3840,
+      "zeta3_4term": "2035/1728"
+    },
+    "modular_lambda_and_noncongruence_audit": {
+      "congruence_8th_root_integral_deg": 32,
+      "lambda_div_16_first8": [
+        0,
+        1,
+        -8,
+        44,
+        -192,
+        718,
+        -2400,
+        7352
+      ],
+      "noncongruence_fp_audit": {
+        "p3": {
+          "deg_checked": 24,
+          "legendre_exact_match": true,
+          "vp_lcm_at_24": 34
+        },
+        "p5": {
+          "deg_checked": 24,
+          "legendre_exact_match": true,
+          "vp_lcm_at_24": 28
+        },
+        "p7": {
+          "deg_checked": 24,
+          "legendre_exact_match": true,
+          "vp_lcm_at_24": 27
+        }
+      }
+    },
+    "overall": "ALL PASS",
+    "paper": "arXiv:2612.00929",
+    "title": "Quantitativity in the Unbounded Denominators Conjecture"
+  },
+  "sha256": "5d94a1668835d62183c98d3158bf3292ff6d03579e29d2ee243684c6354b793e"
+}
