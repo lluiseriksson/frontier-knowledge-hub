@@ -12490,6 +12490,28 @@
       "lean_theorems": 20,
       "lean_classical_choice": 0,
       "summary": "Constructed NEW universal surjective matrix homomorphism family phi_m: G(2,3,m) ->> SL(2, Z/mZ) for all odd m>=3 (constructively certifying non-annihilability for G(2,3,7) -> PSL(2,7) [order 168] & PSL(2,13) [order 1092] and all Brieskorn spheres Sigma(2,3,6k+/-1)), proved NEW complete signed perfectness dichotomy for G(m,n,p) (ONLY (2,3,5) and (2,3,7) over ALL |m|,|n|,|p|>=2; |det|>=4 whenever any entry negative) vs infinite quadratic perfect family H(p+1, p^2+p+/-1, p) with explicit PSL(2,q) quotients, verified all spherical orders via Felsch TC, and formalized Props 3.2, 3.4, 3.5, Lemma 4.4, Prop 5.1, Thm 6.13, Cor 6.9."
+    },
+    {
+      "id": "OPP-2026-12-03-1126",
+      "date": "2026-12-03",
+      "sweep": 1103,
+      "contribution": 1068,
+      "arxiv_id": "2612.00523",
+      "domain": "math.GR",
+      "title": "Linearity and finite stature for primitive graphs of free abelian groups: exact 36x36 Q[u] Prop. 3.1 embedding, sharp Mobius threshold & axiom-free Prop. 4.2 filtration",
+      "status": "verified",
+      "priority": "high",
+      "artifacts": {
+        "note": "contributions/2026-12-03_primitive_free_abelian_linearity_stature/NOTE.md",
+        "verifier": "contributions/2026-12-03_primitive_free_abelian_linearity_stature/src/verify_primitive_free_abelian_linearity_stature.py",
+        "certificate": "contributions/2026-12-03_primitive_free_abelian_linearity_stature/certificates/primitive_free_abelian_linearity_stature_cert.json",
+        "lean": "contributions/2026-12-03_primitive_free_abelian_linearity_stature/lean/PrimitiveFreeAbelianLinearityStature.lean",
+        "radar": "radar/2026-12-03_sweep1103_primitive_free_abelian_linearity_stature.md"
+      },
+      "certificate_sha256": "1a10e5b4da28e3b5e21d3e489160c0b60346b8ce552e5a9a361c4f51148a2530",
+      "lean_theorems": 20,
+      "lean_classical_choice": 0,
+      "summary": "Realized Wise's Prop. 3.1 SL_N(Q[u]) embedding end-to-end as exact 36x36 Q[u] matrices on <a,b,t|[a,b]=1, t^-1 a t=b> (verifying X_t X_{t^-1}=I, HNN relation, Eq. (6) pinch detection, and Shalen degree k=1..4 with lead_nnz=4), proved NEW sharp rank-2 Mobius positivity threshold q>=max(2,k) and dim V = q(3q^2-kq+k-2), axiom-free formalized Prop. 4.2 rank-tangent filtration Y(F_j)<=F_{j+1} + centralizer invariance (verified on 4x4 Jordan blocks yielding UT_4 class-3 nilpotency), formalized Congruence Lemma 5.1 (mod 3 + Wedge^2 + sharp mod-2 counterexample diag(1,-1)), and axiom-free Lemma 2.1 purity + Prop. 7.7 strictly ascending loop index obstruction."
     }
   ],
   "updated_at": "2026-12-03T13:00:05Z",
