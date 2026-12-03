@@ -8742,6 +8742,19 @@
       "verifier": "contributions/2026-12-03_edge_ideal_regularity_sharp/src/verify_edge_ideal_regularity_sharp.py",
       "sha256": "18c5e4d1ce1d2db86f8a2daf1864505b66c53e03d04a25eed72d272a6ace40d3",
       "summary": "Independent zero-float first-principles Takayama local-cohomology and weighted-homology stress-test of Dupont Garcia & Martinez-Bernal (arXiv:2612.04152), auditing all 6 regularities (reg A_q, B_q, S_q, Q_q, R_q, N_q) across 39 graph-power instances on 13 odd-cycle/multi-cycle/non-gap-free graphs (K_3, K_4, C_5, C_7, K_3 u K_3, bowtie, house, etc.), plus 81 positive-weight (Thm 4.1), 1712 mixed-weight (Thm 5.2), 3679 blocking-pattern (Lem 3.2), and 665 fractional-defect=max-flow (Lem 6.3) checks (100% PASS). Proves universal Nguyen-Vu disjoint-union closure & endpoint attainment, minimum stabilization-threshold law rho(G1 u G2)-sigma(G1 u G2)=min(rho_r-sigma_r), and instant K_2-linearity collapse reg I(G u K_2)^q = 2q + rho_K(G) for all q >= 1; 20/20 zero-Classical.choice Lean 4.36.0 proof."
+    },
+    {
+      "id": "OPP-2026-12-03-741",
+      "date": "2026-12-03",
+      "source_arxiv": "arXiv:2612.04181",
+      "title": "Complete Image, Index-2 Milnor-Parity Kernel, Clifford-Laurent Faithfulness Equivalence, and Constant-Scalar Rigidity Classification of Pourkia's Strand-Tracking Braid Representation",
+      "status": "verified",
+      "contribution_path": "contributions/2026-12-03_braid_strand_tracking_sharp",
+      "radar_path": "radar/2026-12-03_sweep718_braid_strand_tracking_sharp.md",
+      "lean_file": "contributions/2026-12-03_braid_strand_tracking_sharp/lean/BraidStrandTrackingSharp.lean",
+      "verifier": "contributions/2026-12-03_braid_strand_tracking_sharp/src/verify_braid_strand_tracking_sharp.py",
+      "sha256": "5af764fa1493fecbdd2d3ecab93f2fbcca53ed2d74966ff729277b19e6089b42",
+      "summary": "Completely resolves Arash Pourkia's open sequel problem (Remark 6.7 & Sec. 7 of arXiv:2612.04181) for all n >= 2: proves the Universal Pure-Braid Commutator Dichotomy H([A_{rs}, A_{tu}]) = (-1)^{|{r,s} cap {t,u}|==1} I^{otimes n} in H_n^{otimes n} via a 4-step universal derivation + explicit triple conjugator gamma_{a,b,c} + disjoint-slot cancellation; proves H(P_n) is a non-split Z/2Z-central extension of Z^{C(n,2)} faithfully realized by the Clifford-Laurent specialization Psi_n (n=2 faithful; n>=3 has [[P_n,P_n]:ker(H)]=2, kernel = mod-2 sum of Milnor triple linking invariants); certifies 4 explicit nontrivial kernel witnesses (Sigma_{123}^2, [A_12,[A_12,A_23]], [A_13,A_24], Sigma_{123}*Sigma_{234}) via exact Burau matrices; and proves Constant-Scalar Rigidity (lambda_AA^2 = lambda_BB^2 = lambda_BA^2 = 1). 20/20 zero-Classical.choice Lean 4.36.0 proof."
     }
   ],
   "updated_at": "2026-12-03T05:44:00Z",

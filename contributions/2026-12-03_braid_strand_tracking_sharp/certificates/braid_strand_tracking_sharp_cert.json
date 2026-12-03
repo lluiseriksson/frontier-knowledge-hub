@@ -1,0 +1,58 @@
+{
+  "elapsed_ms": 40,
+  "payload": {
+    "arxiv_id": "2612.04181",
+    "author": "Arash Pourkia",
+    "overall": "ALL PASS",
+    "part1_examples_and_relations": {
+      "borromean_sign": -1,
+      "braid_relations_n4_verified": true,
+      "section6_examples_verified": 6,
+      "sigma1_neg_sigma2_sign": [
+        -1,
+        1
+      ]
+    },
+    "part2_universal_conjugator_and_commutators": {
+      "pure_generator_commutators_verified": {
+        "n=3": 3,
+        "n=4": 15,
+        "n=5": 45
+      },
+      "pure_gens_disjoint_slot_checked": 19,
+      "universal_conjugator_triples_verified": 15
+    },
+    "part3_kernel_and_linking": {
+      "kernel_witnesses": {
+        "Sigma_123 * Sigma_234 (n=4)": {
+          "in_ker_H": true,
+          "nontrivial_in_Bn_via_Burau_t2": true,
+          "word_len": 12
+        },
+        "Sigma_123^2 (n=3)": {
+          "in_ker_H": true,
+          "nontrivial_in_Bn_via_Burau_t2": true,
+          "word_len": 12
+        },
+        "[A_12, [A_12, A_23]] (n=3)": {
+          "in_ker_H": true,
+          "nontrivial_in_Bn_via_Burau_t2": true,
+          "word_len": 20
+        },
+        "[A_13, A_24] (n=4)": {
+          "in_ker_H": true,
+          "nontrivial_in_Bn_via_Burau_t2": true,
+          "word_len": 16
+        },
+        "[[A_12, A_23], A_34] (n=4)": {
+          "in_ker_H": true,
+          "nontrivial_in_Bn_via_Burau_t2": true,
+          "word_len": 20
+        }
+      },
+      "linking_number_recovery_n4_exact": true
+    },
+    "title": "A Strand-Tracking Representation for the Braid Group"
+  },
+  "sha256": "5af764fa1493fecbdd2d3ecab93f2fbcca53ed2d74966ff729277b19e6089b42"
+}
