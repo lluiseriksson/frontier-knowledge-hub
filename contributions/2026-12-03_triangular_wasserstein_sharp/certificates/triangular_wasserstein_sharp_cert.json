@@ -1,0 +1,146 @@
+{
+  "elapsed_ms": 635,
+  "payload": {
+    "authors": [
+      "Huajun Huang",
+      "Sejong Kim"
+    ],
+    "overall": "ALL PASS",
+    "paper": "arXiv:2612.03176",
+    "section_1_variational_impossibility": {
+      "finite_diff_pivot_a2": "1/12",
+      "finite_diff_pivot_as": "1/12",
+      "pass": true,
+      "picard_jordan_tau_witnesses": 4,
+      "projection_jordan_U3_DK_E11_13": "15/64",
+      "stencil_grid_points_checked": 18
+    },
+    "section_2_sharp_spectral_bounds": {
+      "duality_law_checks": 720,
+      "envelope_checks": 900,
+      "extreme_m1_separation": [
+        [
+          2,
+          "4/5"
+        ],
+        [
+          5,
+          "25/26"
+        ],
+        [
+          10,
+          "100/101"
+        ],
+        [
+          100,
+          "10000/10001"
+        ]
+      ],
+      "miracle_identity_checks": 100,
+      "multi_input_tuple_checks": 240,
+      "pass": true,
+      "r2_sharp_vs_paper": {
+        "improvement_factor": "9/2",
+        "paper": "1/2",
+        "sharp": "1/9"
+      }
+    },
+    "section_3_two_bands_per_sweep_acceleration": {
+      "acceleration_cases_verified": 12,
+      "pass": true,
+      "records": [
+        {
+          "family": "U_2",
+          "n": 2,
+          "steps_fiber": 1,
+          "steps_general": 1
+        },
+        {
+          "family": "U_3",
+          "n": 3,
+          "steps_fiber": 1,
+          "steps_general": 2
+        },
+        {
+          "family": "U_4",
+          "n": 4,
+          "steps_fiber": 2,
+          "steps_general": 2
+        },
+        {
+          "family": "U_5",
+          "n": 5,
+          "steps_fiber": 2,
+          "steps_general": 3
+        },
+        {
+          "family": "U_6",
+          "n": 6,
+          "steps_fiber": 3,
+          "steps_general": 3
+        },
+        {
+          "family": "U_7",
+          "n": 7,
+          "steps_fiber": 3,
+          "steps_general": 4
+        },
+        {
+          "family": "U_8",
+          "n": 8,
+          "steps_fiber": 4,
+          "steps_general": 4
+        },
+        {
+          "family": "PropDiag_3",
+          "n": 3,
+          "steps_fiber": 1,
+          "steps_general": 2
+        },
+        {
+          "family": "PropDiag_4",
+          "n": 4,
+          "steps_fiber": 2,
+          "steps_general": 2
+        },
+        {
+          "family": "PropDiag_5",
+          "n": 5,
+          "steps_fiber": 2,
+          "steps_general": 3
+        },
+        {
+          "family": "PropDiag_6",
+          "n": 6,
+          "steps_fiber": 3,
+          "steps_general": 3
+        },
+        {
+          "family": "PropDiag_7",
+          "n": 7,
+          "steps_fiber": 3,
+          "steps_general": 4
+        }
+      ],
+      "u3_covariance_cases_verified": 3
+    },
+    "section_4_paper_examples_and_theorems": {
+      "binary_curve_barycenter_verified": true,
+      "block_recursion_verified": true,
+      "cubic_linsolve_verified": true,
+      "dyadic_3x3_benchmark_verified": true,
+      "exact_backward_error_reconstruction_verified": true,
+      "finite_correction_both_schedules_verified": true,
+      "left_covariance_counterexample_verified": true,
+      "pass": true,
+      "rational_certificate_1_over_998_verified": true,
+      "slow_example_5_steps_verified": true,
+      "tensor_and_CP_reduction_verified": true,
+      "worked_example_verified": true
+    },
+    "slug": "triangular_wasserstein_sharp",
+    "title": "Computing the Algebraic Wasserstein Mean on Upper Triangular Matrices",
+    "zero_float_exact_Q": true
+  },
+  "sha256": "1a00e2dccaa248f169f2fee97e014c01f27a2627b771352544efa08a380ff35b"
+}
