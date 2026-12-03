@@ -1,0 +1,30 @@
+{
+  "authors": "Peter Burton and Kate Juschenko",
+  "elapsed_ms": 405,
+  "paper": "arXiv:2612.02968",
+  "pillar_1_matrix_group": {
+    "all_8x8_identities_and_normalization_verified": true,
+    "tested_orders_d": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      12
+    ]
+  },
+  "pillar_2_order_obstruction": {
+    "m2_escaping_countermodel_verified": true,
+    "m3_valid_triples_exhaustively_covered": 518,
+    "m4_m5_generalized_tuples_covered": 3240,
+    "quantitative_sofic_lower_bound": "3*eps_D + 2*eps_Y + eps_ret >= 1 => max >= 1/6"
+  },
+  "pillar_3_jacobi_embedding": {
+    "jacobi_J5_homomorphism_exact": true,
+    "symplectic_omega_preserved": true
+  },
+  "sha256": "9bc4fae321055161ee2d9e638f23d2e74258a8a567a616c08a38a6e119078e34",
+  "status": "ALL PASS",
+  "title": "The dyadic de Cornulier--Thom group is hyperlinear and nonsofic"
+}
