@@ -11338,6 +11338,28 @@
       "lean_theorems": 20,
       "lean_classical_choice": 0,
       "summary": "Sharpened Askianakis Lemma 2 carry-free base from B>2L(d-1) to B>(2L-1)(d-1) for L>=2, proved universal 4-digit collision family at B=(L+1)(d-1) (100% sharp at L=1,2), formalized both Z/nZ orbit bounds, Lemma 1, common-host logic, and caught exact 8,197,645-2,292=8,195,353 Sec. 7.1 identity."
+    },
+    {
+      "id": "OPP-2026-12-03-1011",
+      "date": "2026-12-03",
+      "sweep": 988,
+      "contribution": 958,
+      "arxiv_id": "2612.01871",
+      "domain": "math.NT",
+      "title": "Anchor Gram symbolic dynamics: De Bruijn conservation law, distribution-free baseline closed form, centering audit & asymmetric Markov theorem",
+      "status": "verified",
+      "priority": "high",
+      "artifacts": {
+        "note": "contributions/2026-12-03_anchor_gram_symbolic_dynamics_audit/NOTE.md",
+        "verifier": "contributions/2026-12-03_anchor_gram_symbolic_dynamics_audit/src/verify_anchor_gram_symbolic_dynamics_audit.py",
+        "certificate": "contributions/2026-12-03_anchor_gram_symbolic_dynamics_audit/certificates/anchor_gram_symbolic_dynamics_audit_cert.json",
+        "lean": "contributions/2026-12-03_anchor_gram_symbolic_dynamics_audit/lean/AnchorGramSymbolicDynamicsAudit.lean",
+        "radar": "radar/2026-12-03_sweep988_anchor_gram_symbolic_dynamics_audit.md"
+      },
+      "certificate_sha256": "c544667cfe7d23795d56d0009a91d9006a1cc7e1822707ec8b2e812790415fa2",
+      "lean_theorems": 20,
+      "lean_classical_choice": 0,
+      "summary": "Formalized 2-bit De Bruijn automaton and telescoping law #A4-#A1 in {-1,0,1}, derived distribution-free baseline polynomials pi1=(1-2p)^2, pi2=pi3=2p-3p^2, pi4=2p^2, diagnosed Sec. 3 +-1/2 centering mismatch, proved asymmetric Markov stationary theorem (pi2=pi3 <=> q_+=q_-), and audited Sec. 3 regressions (737/226 vs 3.21), Table 1, and Korolev moments."
     }
   ],
   "updated_at": "2026-12-03T11:43:45Z",
