@@ -1,0 +1,115 @@
+{
+  "elapsed_ms": 286,
+  "payload": {
+    "authors": [
+      "Neeraj Kumar",
+      "Aniruddha Saha"
+    ],
+    "check_1_double_complex_tail_and_euler": {
+      "application31_ranks": {
+        "B3": 10,
+        "H3": 0,
+        "Sym": 0,
+        "Z1": 5,
+        "Z2": 10,
+        "Z3": 10,
+        "coker_sigma1": 4,
+        "im_i": 6
+      },
+      "n_range": "5..30",
+      "status": "PASS"
+    },
+    "check_2_concrete_application31_koszul": {
+      "H0_by_deg": {
+        "0": 1,
+        "1": 2,
+        "2": 3,
+        "3": 4
+      },
+      "H3_by_deg": {
+        "15": 4,
+        "16": 3,
+        "17": 2,
+        "18": 1
+      },
+      "H3_is_reversed_H0": true,
+      "H_totals": [
+        10,
+        30,
+        30,
+        10,
+        0,
+        0,
+        0
+      ],
+      "ideal": "((x, y)^4, z) in F_31[x, y, z]",
+      "status": "PASS"
+    },
+    "check_3_concrete_class_I_strict_colons_and_lemma21": {
+      "all_Ht_exact_quotient_by_h": true,
+      "lemma21_degrees_verified": 15,
+      "status": "PASS",
+      "strict_colon_chain": [
+        [
+          [
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    "check_4_errata_phantom_koszul_verification": {
+      "errata_count": 3,
+      "erroneous_euler_shift": 5,
+      "phantom_K2_at_l0": 15,
+      "phantom_K3_at_l1": 20,
+      "status": "PASS"
+    },
+    "overall": "ALL PASS",
+    "paper": "arXiv:2611.39499",
+    "title": "Free resolutions of symmetric algebras of a class of ideals of deviation three"
+  },
+  "sha256": "a581401e377a2d9a4c5ab029dee5cf97e6855ee40d50f2c484ffc7461d70af85"
+}
