@@ -1,0 +1,123 @@
+{
+  "overall": "ALL PASS",
+  "paper": "arXiv:2611.40011",
+  "pillar1_odd_powers_p1_to_p7_open_resolved": {
+    "cases": {
+      "p=1": {
+        "a": 18,
+        "bm_order_x17_mod1": 5,
+        "d_m": 5,
+        "det_H_x17_mod_1000000007": 945293776,
+        "det_H_x23_mod_998244353": 378181443,
+        "m": 1
+      },
+      "p=3": {
+        "a": 26,
+        "bm_order_x17_mod1": 41,
+        "d_m": 41,
+        "det_H_x17_mod_1000000007": 503118073,
+        "det_H_x23_mod_998244353": 38960299,
+        "m": 2
+      },
+      "p=5": {
+        "a": 34,
+        "bm_order_x17_mod1": 257,
+        "d_m": 257,
+        "det_H_x17_mod_1000000007": 504544247,
+        "det_H_x23_mod_998244353": 185119540,
+        "m": 3
+      },
+      "p=7": {
+        "a": 42,
+        "bm_order_x17_mod1": 1337,
+        "d_m": 1337,
+        "det_H_x17_mod_1000000007": 167802009,
+        "det_H_x23_mod_998244353": 236820145,
+        "m": 4
+      }
+    },
+    "status": "PASS"
+  },
+  "pillar2_3_singular_x0_3x_collapse_and_factors": {
+    "A3_0_exact_Z_verified_n1_n2": true,
+    "A5_0_deg86_verified_two_primes_n1_to_59": true,
+    "status": "PASS",
+    "x0_3x_collapse_cases": {
+      "p=1": {
+        "a": 8,
+        "bm_order_mod1": 2,
+        "d_m_generic": 5,
+        "d_m_x0": 2,
+        "det_H0_mod_1000000007": 999983623,
+        "det_H0_mod_998244353": 998227969,
+        "ratio_check_3d0_minus_1": 5
+      },
+      "p=3": {
+        "a": 12,
+        "bm_order_mod1": 14,
+        "d_m_generic": 41,
+        "d_m_x0": 14,
+        "det_H0_mod_1000000007": 890216190,
+        "det_H0_mod_998244353": 195040400,
+        "ratio_check_3d0_minus_1": 41
+      },
+      "p=5": {
+        "a": 16,
+        "bm_order_mod1": 86,
+        "d_m_generic": 257,
+        "d_m_x0": 86,
+        "det_H0_mod_1000000007": 931333912,
+        "det_H0_mod_998244353": 641716001,
+        "ratio_check_3d0_minus_1": 257
+      },
+      "p=7": {
+        "a": 20,
+        "bm_order_mod1": 446,
+        "d_m_generic": 1337,
+        "d_m_x0": 446,
+        "det_H0_mod_1000000007": 159249735,
+        "det_H0_mod_998244353": 430829588,
+        "ratio_check_3d0_minus_1": 1337
+      }
+    }
+  },
+  "pillar4_discriminant_locus_order_drops": {
+    "p1_x_half_closed_form_verified_n0_to_15": true,
+    "p1_x_half_hankel_4x4": "1/1048576",
+    "p3_discriminant_drops": {
+      "x=-1/4_z=-1_double_root": {
+        "collapsed_order": 30,
+        "det_H_mod_1000000007": 173900343,
+        "det_H_mod_998244353": 516164069,
+        "generic_order": 41
+      },
+      "x=1/12_double_y_root": {
+        "collapsed_order": 27,
+        "det_H_mod_1000000007": 723939437,
+        "det_H_mod_998244353": 326706520,
+        "generic_order": 41
+      }
+    },
+    "status": "PASS"
+  },
+  "pillar5_p1_quintic_and_even_powers": {
+    "even_power_orders": {
+      "p=2": {
+        "det_H_mod_1000000007": 648250283,
+        "order": 10
+      },
+      "p=4": {
+        "det_H_mod_1000000007": 339016566,
+        "order": 26
+      },
+      "p=6": {
+        "det_H_mod_1000000007": 330452006,
+        "order": 50
+      }
+    },
+    "p1_quintic_exact_Z_grid_x_m3_to_7_n5_to_11": true,
+    "status": "PASS"
+  },
+  "sha256": "f06a1ab00f51fca79e589b4f2c242dddbe0b31bd6b394116101e8eef3eafcf8a",
+  "title": "Dodgson Condensation and Vaporisation: Recurrences for Structured Determinants (Alekseyev & Khomovsky)"
+}

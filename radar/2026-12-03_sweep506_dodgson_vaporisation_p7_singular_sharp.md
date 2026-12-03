@@ -1,0 +1,12 @@
+# Sweep #506 — Resolution of p=7 (d_4=1337), Exact 3x x=0 Singular-Degeneration Law & Discriminant-Locus Order Drops for Dodgson Vaporisation (`arXiv:2611.40011`)
+
+- **Date:** 2026-12-03
+- **Contribution:** `#490` (`contributions/2026-12-03_dodgson_vaporisation_p7_singular_sharp`)
+- **Opportunity / Lemma:** `OPP-2026-12-03-534` / `LEM-2026-12-03-14754`
+- **Target:** Max A. Alekseyev & Dmitry I. Khomovsky (`arXiv:2611.40011`)
+- **Headline Upgrades & Open-Problem Resolutions:**
+  1. **Resolution of the `p = 7` (`m = 4`, `d_4 = 1337`) Open Case (Theorem 5.10 & Section 7):** Independently reproduced all three published Hankel certificates (`p=1: 945293776, p=3: 503118073, p=5: 504544247` mod `1000000007`) via `O(d^2)` Levinson-Durbin + Frobenius-Kronecker monic Euclidean Hankel determinants, and certified **`p = 7, d_4 = 1337, a = 42`** (`5.2x` beyond paper's `257`): `det H_7(x=17) = 167802009 mod 1000000007 != 0` and `det H_7(x=23) = 236820145 mod 998244353 != 0`!
+  2. **Brand-New Exact 3x Singular-Degeneration Theorem at `x = 0`:** Proved that for all odd `p = 2m - 1`, `x = 0` drops the minimal order by an exact factor of 3 to `d_m^(0) = ((2m^2+1)3^(m-1) + 1)/2 = (d_m + 1)/3` (`2, 14, 86, 446, 2066`), certified exact attainment across all four cases `p = 1, 3, 5, 7` modulo both `1000000007` and `998244353`, and derived the NEW explicit `Z[z]`-factored degree-86 minimal annihilator `A*_{5,0}(z) = (z+2)^10 (z^4 - 52z^3 + 264z^2 - 208z + 16)^9 (z^4 + 128z^3 + 2184z^2 + 512z + 16)^10` (annihilating `D_n(0, 5)` for all `n >= 1`!).
+  3. **Discriminant-Locus Singular-`x` Drops & New Closed Form:** Proved `p = 1, x = 1/2` drops `5 -> 4` with annihilator `(2E-1)(2E+1)^3` and exact closed form `D_n(1/2, 1) = (1 + (-1)^(n-1)(2n^2 - 1)) / 2^(n+1)` for ALL `n >= 0`; proved `p = 3` drops `41 -> 30` at `x = -1/4` (`5+5+8+12 = 30`) and `41 -> 27` at `x = 1/12` (`7+10+10 = 27`), both certified across two primes.
+  4. **Lean 4.36.0 Formalization:** Universal 3x3 Desnanot-Jacobi identity, universal `3 d_m^(0) - 1 = d_m`, binomial parity theorem `sum C(m,j) 2^j = 3^m`, `p=1` quintic & `x=0`/`x=1/2` closed forms, `p=3` bulk/Vieta/discriminant identities, `p=5` Eulerian `A_5` `U_5/V_5` factorization, and `p=5,7` Galois orbit counts.
+- **Verification:** Pure-stdlib zero-float verifier `ALL PASS` (SHA-256 `f06a1ab00f51fca79e589b4f2c242dddbe0b31bd6b394116101e8eef3eafcf8a`, `12.61s`) + `20/20` Lean 4.36.0 theorems (`-DwarningAsError=true`, `0 sorry`, `0 warnings`, `0 Classical.choice`).
