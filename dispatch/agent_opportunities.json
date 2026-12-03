@@ -8322,6 +8322,19 @@
       "verifier": "contributions/2026-12-03_u3_galois_sharp/src/verify_u3_galois_sharp.py",
       "sha256": "86de4f0cf29d91f2c1d324199cfb843c11704bd831c6044171a17c331439fda2",
       "summary": "Generalizes Cor. 2.3 of arXiv:2612.03027 to arbitrary orders not dividing 57 (U_3(8)) or 219 (U_3(9)), certifying all 4 Galois realizations using exclusively Hecke primes l <= 7 (max witness prime 37 -> 7, 5.3x reduction; 18.5x on phi_281), auditing 96/96 table rows + from-scratch N=223 bitmask F_4 Steinberg homology (dim 41) + 20-theorem zero-Classical.choice Lean 4.36.0 proof."
+    },
+    {
+      "id": "OPP-2026-12-03-697",
+      "date": "2026-12-03",
+      "source_arxiv": "arXiv:2612.02554",
+      "title": "Sharp Exponential Recovery Tightening (9^h -> 3^h, 4^r -> 3^{r-1}), Universal K-Scale (<= 9/16) & Piecewise-Convex (d=a) Optimality, and Complete Three-Part Exact-Q / Lean 4 Audit for Sine Sums, Circle/Divisor (295/949), & Translation Surfaces",
+      "status": "verified",
+      "contribution_path": "contributions/2026-12-03_power_improvements_sharp",
+      "radar_path": "radar/2026-12-03_sweep674_power_improvements_sharp.md",
+      "lean_file": "contributions/2026-12-03_power_improvements_sharp/lean/PowerImprovementsSharp.lean",
+      "verifier": "contributions/2026-12-03_power_improvements_sharp/src/verify_power_improvements_sharp.py",
+      "sha256": "469baae13bdc55e5202a39ba9aea25d034ca04c8c4d8df6bd8db83bd0cdc93b9",
+      "summary": "Audits all 3 parts of arXiv:2612.02554 (Xiyu Hu): (I) tightens Prop 6.1 finite Taylor recovery norm 9^h -> 3^h and eq (6.6) 4^r -> 3^{r-1} universally + 5-var LP duality for N^{4/7}/(log N)^{9/7}; (II) proves universal K-scale recursion optimality e_1^{(K)} <= 9/16 for all K>=3 + piecewise-linear convex optimality of d=a (slopes -9/64, +15/64) + complete exact-Q & Lean-kernel audit of 34/109 & 295/949; (III) proves translation-surface transfer LP optimality min(b,2k/3,1) + strict feasibility + k-fold unfolding Cauchy-Schwarz. 20-thm zero-Classical.choice Lean 4.36.0 proof."
     }
   ],
   "updated_at": "2026-12-03T04:38:59Z",

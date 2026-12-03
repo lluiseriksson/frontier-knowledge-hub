@@ -1,0 +1,57 @@
+{
+  "author": "Xiyu Hu",
+  "elapsed_ms": 78,
+  "paper": "arXiv:2612.02554",
+  "pillar_1_sine_sharp": {
+    "coeff_cost_3_pow_r_minus_1_cases_verified": 8855,
+    "exponential_base_reduction": "9^h -> 3^h (and 4^r -> 3^{r-1})",
+    "log_lp_optimum": {
+      "a": "-9/7",
+      "b": "3/7",
+      "dual_multipliers": [
+        4,
+        1,
+        1,
+        2,
+        9
+      ]
+    },
+    "power_optimum": {
+      "alpha": "1/7",
+      "delta": "1/14",
+      "sine_power": "4/7"
+    },
+    "recovery_3_pow_h_cases_verified": 28105
+  },
+  "pillar_2_circle_divisor_audit": {
+    "k_scale_optimality_K1_to_K10": {
+      "10": "9/16",
+      "3": "9/16",
+      "4": "9/16",
+      "5": "9/16",
+      "6": "9/16",
+      "7": "9/16",
+      "8": "9/16",
+      "9": "9/16"
+    },
+    "piecewise_convex_slopes_at_d_eq_a": {
+      "left_slope": "-9/64",
+      "right_slope": "15/64"
+    },
+    "theorem_barrier": "34/109 (11/11 trapezoid minima + 4/4 Watt checks PASS)",
+    "theorem_main": "295/949 (all 9 CGZZ + Sargos 6068/19553 + Watt + std12/std8 + 9/928 + 3796/1125 PASS)",
+    "unique_greedy_optimum": "e_1 = 9/16 at (1/6, 5/18, 1/3)"
+  },
+  "pillar_3_flat_transfer_lp": {
+    "exact_variance_optimum": "min(b, 2*kappa/3, 1)",
+    "genus2_example_cross_products": {
+      "near_parallel_det12": "1552596/17017",
+      "transverse_det13": "72728556/17017"
+    },
+    "pointwise_borel_cantelli_bound": "delta < eta / 3",
+    "transfer_lp_feasible_cases_verified": 48
+  },
+  "sha256": "469baae13bdc55e5202a39ba9aea25d034ca04c8c4d8df6bd8db83bd0cdc93b9",
+  "status": "ALL PASS",
+  "title": "Power Improvements: Maxima of Sine Sums, the Circle and Divisor Problems, and Point-to-Point Geodesic Counting on Translation Surfaces"
+}
