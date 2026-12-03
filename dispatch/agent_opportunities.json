@@ -8703,6 +8703,19 @@
       "verifier": "contributions/2026-12-03_cornulier_thom_nonsofic_sharp/src/verify_cornulier_thom_nonsofic_sharp.py",
       "sha256": "9bc4fae321055161ee2d9e638f23d2e74258a8a567a616c08a38a6e119078e34",
       "summary": "Formalizes & sharpens arXiv:2612.02968 (Burton-Juschenko, hyperlinear nonsofic dyadic de Cornulier-Thom group & rational Jacobi quotients P_n, n>=5): proves explicit quantitative lower bound 3*eps_D + 2*eps_Y + eps_ret >= 1 (max >= 1/6), generalizes Thm B to arbitrary composite order d>=2 & prime-power valuation r>=1, proves sharp m=3 factor minimality via m=2 diagonal countermodel + m=4 step-2 characterization, and certifies exact 8x8 K_0(Z[1/d]) relations (d in {2,3,4,5,6,7,12}) & Sp_10(Q) x| H(Q^10) embedding in zero-float Python + 20-thm zero-Classical.choice Lean 4.36.0 proof."
+    },
+    {
+      "id": "OPP-2026-12-03-738",
+      "date": "2026-12-03",
+      "source_arxiv": "arXiv:2612.03567",
+      "title": "Kernel-Invariance & Public-Key Coset-Linearization Attack (32/32 Recovery), Odd-Prime Kernel Collapse (K={0}), Normalizer Keyspace Collapse (10^65x at n=64), and Complete Lean 4 Formalization for Propelinear McEliece",
+      "status": "verified",
+      "contribution_path": "contributions/2026-12-03_propelinear_mceliece_sharp",
+      "radar_path": "radar/2026-12-03_sweep715_propelinear_mceliece_sharp.md",
+      "lean_file": "contributions/2026-12-03_propelinear_mceliece_sharp/lean/PropelinearMcElieceSharp.lean",
+      "verifier": "contributions/2026-12-03_propelinear_mceliece_sharp/src/verify_propelinear_mceliece_sharp.py",
+      "sha256": "8566a5f171499c6bfa138c1fce4e9b816213ce13c9c3b180246828f0eb4f1eee",
+      "summary": "Proves universal Kernel-Invariance (every kernel codeword in ker(phi) is fixed by Pi) & Additive-Coset Linearization (C = union of |Pi| additive linear cosets y_j + K publicly extractable from G'=[G'_vec|G'_perm]) for arXiv:2612.03567, demonstrating 32/32 plaintext recovery on C*_16 using ONLY (G', t). Proves odd-prime kernel collapse K={0} & fixed-point vanishing (rate <= 1/p), exact normalizer keyspace collapse 6*4^{n/4}*(n/4)! vs n! (5.67e8x at n=16, 10^65x at n=64), and verifies C*_{2^k} (k=2..5) + 20-thm zero-Classical.choice Lean 4.36.0 proof."
     }
   ],
   "updated_at": "2026-12-03T05:44:00Z",
