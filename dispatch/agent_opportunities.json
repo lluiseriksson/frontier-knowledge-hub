@@ -13546,6 +13546,28 @@
       "lean_theorems": 20,
       "lean_classical_choice": 0,
       "summary": "Verified Burungale-Sangiovanni Vincentelli (arXiv:2612.00677): exact Z[i] (p=5) & Z[omega] (p=7) partial CM theta q-expansions up to q^120/q^90 (unit injectivity Eq. 1.1.0.a, inert a_ell=0, U_p eigenvalues, |G|^2=5 in Q(zeta_5), Lemma A.2.6 |W(chi)|^2=1); exact Q(zeta_N) Siegel-unit / Kato Eisenstein identity -q d/dq log g = F (N=3..6, m<=24) & 24|(c^2-1) smoothing; Thm. 1.5.1 Coleman-Voloch valuation bound k(p-1)>=-(p-2) => k>=0 (sharpness without varpi); Thm. 1.5.2 inertia idempotent e_+ & exceptional P=aI-sigma_0 algebra."
+    },
+    {
+      "id": "OPP-2026-12-03-1239",
+      "date": "2026-12-03",
+      "sweep": 1216,
+      "contribution": 1174,
+      "arxiv_id": "2612.00501",
+      "domain": "math.GR",
+      "title": "Complete existentially closed groups at successor cardinals: universal Lean formalization of Brescia's five-subgroup rigidity (Lem. 4.6), Lem. 4.2 4,096-pair audit & Prop. 5.3 completeness",
+      "status": "verified",
+      "priority": "high",
+      "artifacts": {
+        "note": "contributions/2026-12-03_complete_ec_groups_five_subgroup_rigidity/NOTE.md",
+        "verifier": "contributions/2026-12-03_complete_ec_groups_five_subgroup_rigidity/src/verify_complete_ec_groups_five_subgroup_rigidity.py",
+        "certificate": "contributions/2026-12-03_complete_ec_groups_five_subgroup_rigidity/certificates/complete_ec_groups_five_subgroup_rigidity_cert.json",
+        "lean": "contributions/2026-12-03_complete_ec_groups_five_subgroup_rigidity/lean/CompleteEcGroupsFiveSubgroupRigidity.lean",
+        "radar": "radar/2026-12-03_sweep1216_complete_ec_groups_five_subgroup_rigidity.md"
+      },
+      "certificate_sha256": "f90bb84476c2f3e0e3c9a8a2057f419895be9603463b94320d3e3e6b802b1833",
+      "lean_theorems": 20,
+      "lean_classical_choice": 0,
+      "summary": "Universally formalized Brescia's five-subgroup rigidity breakthrough (arXiv:2612.00501, Lemma 4.6): zero-cancellation expansion of D_4 into P=D_1*D_2, exact characterization D_4 cap (D_1\\{1})(D_2\\{1}) = {x_i y_i} (936/936 rank-3 words checked), D_5 commutator order detection via pi_{alpha,beta}, Nat order-preserving bijection rigidity, axiom-free Step C rigidity (f=id_H), and 5-subgroup necessity sharpness witnesses; exhaustively verified 4,096 pairs in Z_4*F(c,d) for Lem. 4.2 (48 sharpness witnesses); proved Prop. 4.7 5-tuple uniqueness & Prop. 5.3 completeness criterion (13/20 completely axiom-free [])."
     }
   ],
   "updated_at": "2026-12-03T14:18:33Z",

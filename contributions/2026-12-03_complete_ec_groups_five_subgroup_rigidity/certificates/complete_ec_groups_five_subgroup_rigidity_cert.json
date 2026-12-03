@@ -1,0 +1,45 @@
+{
+  "certificate_sha256": "f90bb84476c2f3e0e3c9a8a2057f419895be9603463b94320d3e3e6b802b1833",
+  "elapsed_ms": 54,
+  "payload": {
+    "arxiv_id": "2612.00501",
+    "title": "Complete Existentially Closed Groups at Successor Cardinals",
+    "author": "Mattia Brescia",
+    "checks": {
+      "check1_lemma42_pair_normal_form_and_lemma43_escape": true,
+      "check2_lemma46_five_subgroup_rigidity_and_sharpness": true,
+      "check3_prop47_and_prop53_completeness_coherence": true
+    },
+    "lemma42_exhaustive_Z4": {
+      "pairs_checked": 4096,
+      "exact_matches": 16,
+      "sharpness_only_uv_counterexamples": 48
+    },
+    "lemma46_five_subgroup_audit": {
+      "d4_reduced_words_checked_len1_4": 936,
+      "d4_zero_cancellations": true,
+      "d4_unique_D1_D2_products": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "d5_rank4_perms_tested": 24,
+      "d5_order_preserving_perms": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "d3_y0_disjoint_words_checked": 52,
+      "sharpness_all_5_subgroups_witnessed": true
+    }
+  }
+}
