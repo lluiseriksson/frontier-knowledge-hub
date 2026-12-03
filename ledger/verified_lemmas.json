@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-03T02:07:05Z",
+  "updated_utc": "2026-12-03T02:24:27Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -18870,8 +18870,21 @@
       "classical_choice": 0,
       "cert_sha256": "d2630b978e99e2e8c535f93d7a0f20425d33e1fe8249e89935f2308cc99a6a6a",
       "verified_by": "msi-knowledge-scout"
+    },
+    {
+      "id": "LEM-2026-12-03-14758",
+      "date": "2026-12-03",
+      "opportunity_id": "OPP-2026-12-03-578",
+      "source": "arXiv:2612.02891",
+      "statement": "Exhaustively certified Coll's Theorem 1.2 (arXiv:2612.02891) across 707 posets via an O(n^3) signed-peeling algorithm recovering B(P) identically to 2^n brute force; proved the exact IFF characterization 2*B(P)-z_P=|P| <=> P in L_eq (series-suspension posets); proved universally for all n>=4 that the chain-plus-fork poset F_n (cut r=floor(n/2)) attains maximum Frobenius height h=n-2 with B(F_n)=1 and ind g_A(F_n)=0 (unique up to duality certified for 4<=n<=14); proved char-2 invariance for full g(P) (0/407 jumps over GF(2^8)) and the universal +2 modular Frobenius jump ind_{F_p} g_A(P)=2 whenever p | |P| (certified on C_2, F_4, F_6 vs non-jumping C_3, B_4; 20/20 Lean 4.36.0, 0 Classical.choice).",
+      "verifier": "contributions/2026-12-03_typea_lie_poset_index_sharp/src/verify_typea_lie_poset_index_sharp.py",
+      "lean_file": "contributions/2026-12-03_typea_lie_poset_index_sharp/lean/TypeALiePosetIndexSharp.lean",
+      "lean_theorems": 20,
+      "classical_choice": 0,
+      "cert_sha256": "08d36c9ef739ae2601362250e6ca8fc90a2c757014af282cf56facc60e3d192b",
+      "verified_by": "msi-knowledge-scout"
     }
   ],
-  "updated_at": "2026-12-03T02:07:05Z",
-  "total_lemmas": 1278
+  "updated_at": "2026-12-03T02:24:27Z",
+  "total_lemmas": 1279
 }
