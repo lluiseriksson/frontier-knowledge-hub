@@ -1,0 +1,133 @@
+{
+  "paper": "arXiv:2612.03094",
+  "authors": "Zhuo Cheng and Deyu Yu",
+  "title": "Classification of 24-point spherical 5-designs on S^3",
+  "arithmetic_mode": "100% exact integer / Fraction / Q(sqrt(3), i) (zero float)",
+  "pillar1_spectral_energy_and_doubling": {
+    "C_k_exact": {
+      "5": "0",
+      "6": "1/24",
+      "7": "7/24",
+      "8": "43/36",
+      "9": "15/4",
+      "10": "3845/384",
+      "11": "3069/128"
+    },
+    "E_D4_exact": {
+      "5": "1608",
+      "6": "2334",
+      "7": "3426",
+      "8": "10131/2",
+      "9": "15051/2",
+      "10": "89727/8",
+      "11": "134013/8"
+    },
+    "exact_configs_verified": [
+      {
+        "name": "D4_24cell",
+        "p3_sq": "144",
+        "p3_dbl_sq": "144",
+        "E_f5": "1608",
+        "E_f6": "2334",
+        "E_f8": "10131/2"
+      },
+      {
+        "name": "X_flip_MaxToMin",
+        "p3_sq": "0",
+        "p3_dbl_sq": "144",
+        "E_f5": "1608",
+        "E_f6": "7004/3",
+        "E_f8": "91523/18"
+      },
+      {
+        "name": "Aligned_0000",
+        "p3_sq": "36",
+        "p3_dbl_sq": "144",
+        "E_f5": "1608",
+        "E_f6": "4669/2",
+        "E_f8": "30479/6"
+      },
+      {
+        "name": "Periodic_1_w_w2",
+        "p3_sq": "144",
+        "p3_dbl_sq": "144",
+        "E_f5": "1608",
+        "E_f6": "2334",
+        "E_f8": "10131/2"
+      },
+      {
+        "name": "Pyth_Generic_1",
+        "p3_sq": "35284831696031993856/1820428676364390625",
+        "p3_dbl_sq": "133380097084093482351753240736815879312/3313960565729807262163905527587890625",
+        "E_f5": "1608",
+        "E_f6": "12749792382149302604252/5461286029093171875",
+        "E_f8": "166526802204513157853219/32767716174559031250"
+      },
+      {
+        "name": "Pyth_Mixed_2",
+        "p3_sq": "4064576804388/75418890625",
+        "p3_dbl_sq": "238113358094513316400272/5688009063105712890625",
+        "E_f5": "1608",
+        "E_f6": "1056354914963767/452513343750",
+        "E_f8": "6892853304305837/1357540031250"
+      }
+    ]
+  },
+  "pillar2_pythagorean_witness_beating_D4": {
+    "pythagorean_triple": [
+      325,
+      228,
+      397
+    ],
+    "unique_smallest_c_le_500": true,
+    "gram_rank": 4,
+    "gram_psd": true,
+    "E_f8_D4": "10131/2",
+    "E_f8_Z": "7714077951364325026446395653889836771117171479/1523028743015611205103255191116947579367684",
+    "E_f8_diff_num": "-824146381253533004143516713061192169831823",
+    "E_f8_diff_den": "1523028743015611205103255191116947579367684",
+    "beats_D4_on_k": [
+      8,
+      9,
+      10
+    ]
+  },
+  "pillar3_antipodality_sharpness_and_borderline": {
+    "sharpness_d2_s_range": "1..50",
+    "odd_nonexistence_pairs_verified": 126,
+    "borderline_partial_elimination_pairs": 43,
+    "eq_threecases_N24": [
+      [
+        12,
+        5,
+        2
+      ],
+      [
+        14,
+        6,
+        2
+      ],
+      [
+        24,
+        10,
+        4
+      ]
+    ],
+    "level_set_forced_size": [
+      12
+    ]
+  },
+  "pillar4_symbolic_logF_D4_moments_and_fourier18": {
+    "symbolic_log_F_verified": {
+      "t8": "-a*b",
+      "t16_no_ae": "b^2*c",
+      "t32_no_aec": "b^4*(f - b*d)"
+    },
+    "D4_all_degree_le_5_monomials_checked": 126,
+    "F1_F2_distinct_pairs_checked": 612,
+    "cyclotomic_primes_5_to_199_checked": 44
+  },
+  "status": "ALL PASS",
+  "sha256": "d6529d44ba7775cf73daf3e52560f95604e804062a5f16acba27599c297b32ce",
+  "elapsed_sec": 1.056
+}
