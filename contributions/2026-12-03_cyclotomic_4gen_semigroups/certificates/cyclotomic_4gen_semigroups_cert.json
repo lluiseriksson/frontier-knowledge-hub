@@ -1,0 +1,59 @@
+{
+  "sha256": "dc5d9d505a8b399b3aa5e3cdae55a34515a9c4fa3ee567f97201e81647e926a9",
+  "elapsed_ms": 2584,
+  "results": {
+    "paper": "arXiv:2611.41226",
+    "title": "Cyclotomic numerical semigroups with four minimal generators",
+    "author": "Yexu Xing",
+    "check1_paper_examples": {
+      "ex_8_9_10_11": {
+        "F": 23,
+        "Delta": 61,
+        "s_Delta_K": -244,
+        "s_Delta_P": -243
+      },
+      "ex_8_12_18_27_CI_114": {
+        "Delta": 114,
+        "s_Delta_K": 0,
+        "bounded_N1_200": true
+      },
+      "ex_10_15_16_19_22": {
+        "F": 43,
+        "Delta": 125,
+        "Z_powers_125": [
+          1,
+          22,
+          33,
+          4
+        ],
+        "s_125": 0,
+        "s_73": 146
+      },
+      "pass": true
+    },
+    "check2_4gen_symmetric_theorem41": {
+      "four_gen_symmetric_CI_verified": 196,
+      "four_gen_symmetric_Bresinsky_verified": 210,
+      "all_Bresinsky_satisfy_s_Delta_eq_neg4Delta": true,
+      "pass": true
+    },
+    "check3_5gen_open_question_frontier": {
+      "paper_repro_m15_max32": {
+        "sym": 746,
+        "top_ok": 690,
+        "need_lower": 56,
+        "fail_all": 0
+      },
+      "paper_repro_worst_first_N_over_Delta": "114/175 on (10, 15, 27, 29, 31)",
+      "extended_frontier_m15_max40": {
+        "sym": 1986,
+        "top_ok": 1795,
+        "need_lower": 191,
+        "fail_all": 0
+      },
+      "extended_worst_first_N_over_Delta": "150/220 on (10, 15, 37, 38, 39)",
+      "pass": true
+    },
+    "overall": "ALL PASS"
+  }
+}

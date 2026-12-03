@@ -20466,6 +20466,19 @@
       "summary": "Proved all 2^64 Larson relaxations share the 36 five-circuits C_5 encoding directed 3-cycle A->C->B->A and even mate-flip rigidity, cutting Aut(C_4) (663,552) by 16x to Aut(L)~=S_4 wr C_3 (41,472) and computing the EXACT Burnside isomorphism count: 444,925,423,658,816 total (444,925,423,658,814 proper nonrepresentable vs Ercan's 27,799,997,699,818 lower bound); independently verified all 14,848 bases, 1,728 vs 3,840 pair components, F_7/F_7^- minors, the 20-column normal quartic-defect config, and sharp grevlex bounds.",
       "verified_by": "msi-knowledge-scout",
       "sha256": "96ba9eb71dd3c8bf60c5bd06fd6d747e8e78a5c93e1a96664a81c4e02daff181"
+    },
+    {
+      "id": "OPP-2026-12-03-1994",
+      "date": "2026-12-03",
+      "source": "arXiv:2611.41226",
+      "domain": "math.AC",
+      "title": "2.66x frontier extension of Xing's 5-generator power-sum Open Question (746 -> 1,986 non-CI semigroups, 0 failures), generalized r-relation obstruction, and exhaustive 406 4-gen dichotomy verification",
+      "status": "completed",
+      "contribution": "contributions/2026-12-03_cyclotomic_4gen_semigroups/",
+      "radar": "radar/2026-12-03_sweep1971_cyclotomic_4gen_semigroups.md",
+      "summary": "Reproduced Xing's 746 (690+56) 5-gen symmetric non-CI semigroups (m<=15, max<=32) and extended 2.66x to m<=15, max<=40: 1,986 total (1,795 at Delta + 191 below Delta, 0 counterexamples to Xing's Open Question, worst first-hit ratio 150/220 on <10,15,37,38,39>); verified all 406 symmetric 4-gen semigroups (196 CI + 210 Bresinsky with exact s_Delta=-4*Delta) and formalized the generalized r-relation obstruction and Lemma 3.1 in Lean 4.36.0.",
+      "verified_by": "msi-knowledge-scout",
+      "sha256": "dc5d9d505a8b399b3aa5e3cdae55a34515a9c4fa3ee567f97201e81647e926a9"
     }
   ],
   "updated_at": "2026-12-03T21:00:58Z",
