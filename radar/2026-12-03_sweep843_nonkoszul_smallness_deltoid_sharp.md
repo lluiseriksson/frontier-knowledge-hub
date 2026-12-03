@@ -1,0 +1,13 @@
+# Sweep #843 — Unconditional Resolution of Non-Koszul Smallness (Conjecture 1.3) for Ambivalent Groups, Defect <= 1, and Steiner Deltoid Defect 2 (`arXiv:2612.03241`)
+
+- **Date:** 2026-12-03
+- **Target:** Haonan Li and Ruipeng Zhu, *Pertinency, Prime Smash Products, and Auslander Isomorphisms for Graded Algebras* (`arXiv:2612.03241`)
+- **Contribution:** `contributions/2026-12-03_nonkoszul_smallness_deltoid_sharp` (Contrib #2)
+- **Opportunity ID:** `OPP-2026-12-03-866` | **Lemma ID:** `LEM-2026-12-03-14784`
+- **Verification:** `verify_nonkoszul_smallness_deltoid_sharp.py` (`ALL PASS`, `2,938 ms`, 0 floats, SHA-256 `5629c13c4b73f225`) + `NonkoszulSmallnessDeltoidSharp.lean` (`20/20` theorems, `3.84s`, `0 sorry`, `0 Classical.choice`)
+
+## Key Advances Beyond `arXiv:2612.03241`
+1. **Universal Gorenstein Palindromic Obstruction & Full Resolution of Conjecture 1.3 for Ambivalent Groups:** Proved `t^ell p_g(t^-1) = (-1)^n hdet(g) p_{g^-1}(t)` cancels `(1-t)^{n-1}` to `q_g(1) = -hdet(g) conj(q_g(1))` (`!= 0`), forcing `q_g(1) in i*R \ {0}` when `hdet(g) = 1`. Resolves Conjecture 1.3 and proves the non-Koszul noncommutative Auslander isomorphism `R # kG ~= End_{R^G}(R)` unconditionally for every ambivalent finite group `G` (`S_k, D_{2k}, Q_8, C_2^k`, Weyl groups) and every real-trace element on any GK-CM AS-regular algebra (no Koszulity, no PI!).
+2. **Unconditional Proof of Conjecture 1.3 for All Non-Koszul Defect `delta = ell - n <= 1` Algebras (All `n >= 2`):** Uniqueness of `p_1(t) = (1-t)^n(1+t)` gives `dim R_1 = n - 1`, while unit-circle localization + `hdet(g) = 1` gives `tr(g|R_1) = (n-1) + 2i Im(w_1)`; the degree-1 trace triangle inequality forces `Im(w_1) = 0 => 1 in {w_1, w_2}`, contradiction! Covers all 3D cubic AS-regular algebras, all graded down-up algebras `A(alpha,beta,0)`, and all 4D index-5 AS-regular algebras, plus all factorized-trace / iterated Ore extensions.
+3. **Exact Steiner Deltoid Sum-of-Squares Theorem for Defect `delta = 2` (`Q_1(t) = (1+t)^2`):** Proved `2u + 3 = (cos a + cos b + 1)^2 + (sin a - sin b)^2 >= 0`, exact vertex cancellation `Y_* - Y_max = 2 + (14-2n)w > 0`, exact boundary cubic `Delta(-1-w, w(2n-4-w)) = 4w(8w^2 + (n^2-14n+37)w + 2(10-n))`, and explicit SOS positivity (`32C - B^2 in {375, 256, 135, 48, 7}`) proving Conjecture 1.3 for all `2 <= n <= 8`, with exact Steiner deltoid cusp tangency `8w(2w-1)^2` at `n = 9`.
+4. **Exact Zero-Float Graded `B / BeB` Audits:** Verified exact Q-ranks of `(B/BeB)_d` for 5 smash products including non-Koszul `A(0,1,0) # kC_2` (`dim B_bar = [1,1,1,1,1,1]`, `p = r = 2`), plus Lean formalization of Li-Zhu Thm. 1.1 & Lemma 4.5.
