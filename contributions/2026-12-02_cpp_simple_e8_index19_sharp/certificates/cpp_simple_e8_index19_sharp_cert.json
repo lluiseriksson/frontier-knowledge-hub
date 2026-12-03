@@ -1,0 +1,178 @@
+{
+  "e8_characteristic_upgrade": {
+    "excluded_certificates_count": 216,
+    "excluded_pairs_count": 72,
+    "next_admissible_prime": 2017,
+    "paper_bound": 300,
+    "sample_certs_above_300": [
+      {
+        "n15": [
+          61
+        ],
+        "n20": [
+          43
+        ],
+        "n30": [
+          43
+        ],
+        "s": 307,
+        "t": 3
+      },
+      {
+        "n15": [
+          43
+        ],
+        "n20": [
+          13
+        ],
+        "n30": [
+          13
+        ],
+        "s": 379,
+        "t": 3
+      },
+      {
+        "n15": [
+          7
+        ],
+        "n20": [
+          7
+        ],
+        "n30": [
+          31
+        ],
+        "s": 397,
+        "t": 3
+      },
+      {
+        "n15": [
+          131
+        ],
+        "n20": [
+          11
+        ],
+        "n30": [
+          571,
+          761
+        ],
+        "s": 401,
+        "t": 5
+      },
+      {
+        "n15": [
+          13
+        ],
+        "n20": [
+          13
+        ],
+        "n30": [
+          13
+        ],
+        "s": 433,
+        "t": 3
+      },
+      {
+        "n15": [
+          31
+        ],
+        "n20": [
+          7
+        ],
+        "n30": [
+          7
+        ],
+        "s": 487,
+        "t": 3
+      },
+      {
+        "n15": [
+          617
+        ],
+        "n20": [
+          421
+        ],
+        "n30": [
+          911
+        ],
+        "s": 491,
+        "t": 7
+      }
+    ],
+    "upgraded_bound": 2000
+  },
+  "index19_sharpening": {
+    "non_x19_invariant_mod23": {
+      "allowed": [
+        1,
+        3,
+        7,
+        8,
+        10,
+        15,
+        20
+      ],
+      "witness": "3^19 = 6 mod 23; ALL 6 non-1 residues escape r23"
+    },
+    "unique_le2_residue_prime_below_1000": [
+      7,
+      [
+        1
+      ]
+    ],
+    "x19_invariant_new_moduli": {
+      "37": [
+        1,
+        5,
+        6,
+        13,
+        15,
+        17,
+        20,
+        22,
+        24,
+        31,
+        32
+      ],
+      "41": [
+        1,
+        3,
+        12,
+        13,
+        14,
+        17,
+        19,
+        22,
+        24,
+        27,
+        28,
+        29,
+        38
+      ]
+    },
+    "zero_solutions_abs_x_le_1e6": {
+      "checked": 260,
+      "hits": 0
+    }
+  },
+  "pell_new_giant_prime_pairs": {
+    "neg_pell_m14": [
+      63018038201,
+      44560482149
+    ],
+    "phi3_m8": [
+      2288805793,
+      1321442641
+    ],
+    "phi6_m9": [
+      31878952247,
+      18405321661
+    ]
+  },
+  "sha256": "52bebe29f32a5764a6c60633778004071805506938854869e8667839cfe447c1",
+  "status": "ALL PASS",
+  "target_paper": "arXiv:2612.00065 (Wujie Shi & Yong Yang)",
+  "universal_5th_power_exclusion": {
+    "phi15_30_z5": "(5 z^8 - eps z^3 - 1)^5 < 3125 Phi_15(eps z^5) < (5 z^8 - eps z^3)^5 for all z >= 2",
+    "phi20_zt_all_t_ge_4": "(z^8 - 1)^t < Phi_20(z^t) < (z^8)^t for all z >= 2"
+  }
+}
