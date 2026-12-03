@@ -1,0 +1,51 @@
+{
+  "sha256": "96ba9eb71dd3c8bf60c5bd06fd6d747e8e78a5c93e1a96664a81c4e02daff181",
+  "elapsed_ms": 457,
+  "results": {
+    "paper": "arXiv:2612.02473",
+    "title": "White's conjecture, exchange defects and sharp Grobner bounds for matroids",
+    "author": "Eren Ercan",
+    "check1_larson_and_exact_burnside": {
+      "bases_count": 14848,
+      "complementary_pairs": 5568,
+      "component_sizes": [
+        1728,
+        3840
+      ],
+      "cubic_annihilation_path_verified": true,
+      "circuit_hyperplanes": 64,
+      "ch_exchanges_all_to_3840": 2304,
+      "four_circuits": 9,
+      "five_circuits": 36,
+      "five_circuit_directed_cycle_counts": {
+        "(2, 0, 3)": 12,
+        "(3, 2, 0)": 12,
+        "(0, 3, 2)": 12
+      },
+      "Aut_L_exact_order": 41472,
+      "ercan_lower_bound": 27799997699818,
+      "new_16x_lower_bound_nonrep": 444799963197087,
+      "EXACT_iso_classes_all_2_64": 444925423658816,
+      "EXACT_iso_classes_proper_nonrep": 444925423658814,
+      "F7_and_F7_minus_minors_verified": true,
+      "pass": true
+    },
+    "check2_quartic_defect_config": {
+      "rank": 12,
+      "columns": 20,
+      "column_weight": 9,
+      "exact_quadrics_count": 10,
+      "deg6_disjoint_components": [
+        4,
+        4
+      ],
+      "deg8_w2f_path_steps_verified": 9,
+      "pass": true
+    },
+    "check3_grevlex_and_retention": {
+      "grevlex_hierarchy_and_superadditivity_checks": 767,
+      "pass": true
+    },
+    "overall": "ALL PASS"
+  }
+}
