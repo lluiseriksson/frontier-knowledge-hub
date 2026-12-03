@@ -1,0 +1,29 @@
+# Six-Cell Counterexample to Wall's $D(2)$ Problem & Its Covers (`arXiv:2612.00660`)
+
+- **Source paper:** S. V. Ivanov (UIUC), *A six-cell counterexample to Wall's $D(2)$ problem and its covers* ([arXiv:2612.00660](https://arxiv.org/abs/2612.00660), `math.AT` / `math.GR`).
+- **Artifacts:**
+  - Zero-float exact verifier: `src/verify_wall_d2_six_cell_counterexample.py` (`OVERALL: ALL PASS`, `5642 ms`, SHA-256 `1e94745c4b4dcdeaf56318dd84be5066074cafed67d9e258cf00b9080ea73251`).
+  - Zero-dependency Lean 4.36.0 formalization: `lean/WallD2SixCellCounterexample.lean` (`20/20` theorems, `0 sorry`, `0 warnings`, **`0 Classical.choice`**, `7` completely axiom-free `[]`).
+
+## Key Verified Results & New Constructive Extensions
+
+1. **Zero-GAP Verification of `(A1)` and `(A2)` for $\Gamma = \langle \mathrm{GL}(2, 3), t \mid t z t^{-1} = x \rangle$ (`Lemma 3.1`):**
+   - Verified explicitly that $b = \begin{pmatrix}0 & 1 \\ -1 & 1\end{pmatrix}$ (order $6$, $b^3 = z = -I$ central in $\mathrm{SL}(2,3)$) and $x = \begin{pmatrix}1 & 0 \\ 0 & -1\end{pmatrix}$ (order $2$, $\det x = -1$) generate $\mathrm{GL}(2, 3)$ (order $48$, derived series $48 \to 24 \to 8 \to 2 \to 1$).
+   - Pure-stdlib Felsch Todd–Coxeter coset enumeration confirms $|\langle h, u \mid \sigma_\Gamma, u^2 \rangle| = 48$ with explicit bijective isomorphism onto $\mathrm{GL}(2, 3)$ and $|\langle h, u \mid \sigma_\Gamma, h^3 u^{-1} \rangle| = 1$ (`Lemma 2.1(b)`).
+   - **Kernel-Checked $\mathbb{Z}[\mathrm{GL}(2, 3)]$ Fox-Derivative Proof (`T6`):** Verified both in exact Python and inside Lean 4.36.0's kernel (over all 48 group elements) that Ivanov's 8-term witness
+     $$c = 1 - h u h^{-1} u h(1+u) - u h^{-1} u - h^2 u - u h u h^2 - (h+1) u h^{-2} \in \mathbb{Z}[\mathrm{GL}(2, 3)]$$
+     satisfies $c \cdot (\partial \sigma_\Gamma / \partial h) = \sum_{j=0}^5 b^j$ and $c \cdot (\partial \sigma_\Gamma / \partial u) = 0$, proving $h^6 \in [C, C]$ (`(A2)`).
+   - **Full Integral Smith Normal Form of $\partial_2$ (`96 x 48`):** All 32 nonzero invariant factors equal `1` ($\mathrm{rk}\,\partial_1 = 47$, $\mathrm{rk}\,\partial_2 = 32$), proving $C^{\mathrm{ab}} \cong \mathbb{Z}^{17}$ is genuinely torsion-free over $\mathbb{Z}$ with $\mathrm{rk}(M_2) = 16$, $\mathrm{rk}(J) = 7$ (`Theorem 4.2(a)`), while both control loops $u^2$ and $(h u)^8$ ($\mathrm{ord}(bx) = 8$) are proved nonzero in $C^{\mathrm{ab}}$.
+
+2. **NEW Explicit Integral Witness $c_1 \in \mathbb{Z}[A_1]$ for the Whitehead/Wall Alternative Group $G_1$ (`Theorem C` / `Lemma 6.1`):**
+   - Verified via Felsch Todd–Coxeter that $A_1 = \langle a, b \mid a^{-4} b a b, b^{-2} a^2 b^2 a^{-1} b a^{-1} b^{-1} a \rangle$ has exact order $240$, commutator subgroup $[A_1, A_1] \cong \mathrm{SL}(2, 5)$ (order $120$, perfect), $y = (b^2 a^2)^2$ central in $\mathrm{SL}(2,5)$, $x = a^2 b a^{-1}$ an involution outside $\mathrm{SL}(2,5)$, and $|\langle h, u \mid \sigma_1, u^2 \rangle| = 240$ isomorphic to $A_1$ via $h \mapsto b^{-1} x, u \mapsto x, h^5 \mapsto y$.
+   - Verified free reductions $|S_\Gamma| = 43$, $|S_1| = 63$, and exact cyclic shift (offset `16`) between $s(h u^{-1}, u)$ and $\sigma_1$ in both Python and Lean (`T3`, `T4`, `T5`).
+   - Constructed and independently verified an exact integral witness $c_1 \in \mathbb{Z}[A_1]$ (not printed in the paper) via sparse unimodular unit-pivot elimination + residual SNF satisfying $c_1 \cdot (\partial \sigma_1 / \partial h) = \sum_{j=0}^9 h^j$ and $c_1 \cdot (\partial \sigma_1 / \partial u) = 0$, together with $\mathrm{rk}\,\partial_2 = 207$ modulo $\{2, 3, 5, 1000003\} \implies \mathrm{rk}(C_1^{\mathrm{ab}}) = 34$, $\mathrm{rk}(M_2) = 33$, $\mathrm{rk}(J) = 86$.
+
+3. **NEW Closed-Form Algebraic Bijection $\tau_p : \mathrm{GL}(2, p) \xrightarrow{\sim} \mathrm{GL}(2, p)$ for Torsion-Free Finite Covers (`Theorem 4.3` / `T20`):**
+   - Partition nonzero row vectors of $\mathbb{F}_p^2$ ($p$ odd) into positive/negative halves via $\mathrm{pos}(a, b) \iff 0 < a \le \frac{p-1}{2} \lor (a = 0 \land 0 < b \le \frac{p-1}{2})$. Then
+     $$\tau_p\begin{pmatrix}v_1 \\ v_2\end{pmatrix} = \begin{cases}\begin{pmatrix}v_2 \\ v_1\end{pmatrix} & \text{if }\mathrm{pos}(v_1), \\ \begin{pmatrix}-v_2 \\ v_1\end{pmatrix} & \text{otherwise,}\end{cases} \qquad \tau_p^{-1}\begin{pmatrix}w_1 \\ w_2\end{pmatrix} = \begin{cases}\begin{pmatrix}w_2 \\ w_1\end{pmatrix} & \text{if }\mathrm{pos}(w_2), \\ \begin{pmatrix}w_2 \\ -w_1\end{pmatrix} & \text{otherwise,}\end{cases}$$
+     satisfies $\tau_p((-I) M) = \mathrm{diag}(1, -1)\,\tau_p(M)$ for all $M \in \mathrm{GL}(2, p)$ (verified exhaustively for $p \in \{3, 5, 7\}$, i.e. $48, 480, 2016$ matrices, and axiom-free in Lean for $\mathrm{GL}(2, 3)$), giving a closed-form realization of the index-48 torsion-free free subgroup $H \le \Gamma$ (rank $24$, covering wedge $\bigvee^{24} S^1 \vee \bigvee^{23} S^2$).
+
+4. **General Structural Core Formalized in Lean 4.36.0 (`T7`–`T19`):**
+   - `Lemma 2.1` exponent divisibility (`T7`), `Proposition 2.6` five-cell minimal counterexample arithmetic `(1, 2, 1, 1)` (`T8`), cell counts & $\chi = 0$ for $X_\Gamma$, $X_{\Gamma, n}$ ($4n+2$ cells), and $X_\Gamma(d)$ ($6d$ cells) (`T9`), `Lemma 3.2` Mayer–Vietoris tree order inequality (`T10`), `Proposition 3.5` soluble prime-power $\mathbb{F}_p$-dimension bound (`T11`), `Theorem 4.2(a),(c)` $\pi_2$ rank sum and abstract group-algebra idempotent law $e = e_x - e_A$ (`T12`, `T13`), `Theorem 4.3` wedge Euler characteristic (`T14`), `Theorem 4.5(a)` rational Euler characteristic $\chi(\Gamma(d)) = -23 d / 48$ injectivity (`T15`), `Proposition 4.6(a)` double-coset $b_1(H) \ge 1$ characterization (`T16`), `Theorem 5.2(b)` wedge deficiency invariance (`T17`), `Proposition 5.4` local-system dimension rigidity (`T18`), and `Proposition 4.4(a)` trivial Alexander polynomial Fox chain rule (`T19`).

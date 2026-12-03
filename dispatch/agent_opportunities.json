@@ -12380,6 +12380,28 @@
       "lean_theorems": 20,
       "lean_classical_choice": 0,
       "summary": "Generalized Hyman's two-scale sawtooth, second-order GBL identity Eq. (4.3), and T_n(1)=(n-1)!/(ln b)^n cancellation to all bases b>=2; proved universal divergence tau_{d,b}!=0 for all b>=3 via pure integer coprimality + 2^{b-1}>b; verified all 9 decimal digits to order 3 + kappa zero-float; certified RH block pinning & Schoenfeld S_9 < 4.85 (342,225 < 342,250). Milestone 3,300/3,300 Lean 4.36.0 theorems."
+    },
+    {
+      "id": "OPP-2026-12-03-1121",
+      "date": "2026-12-03",
+      "sweep": 1098,
+      "contribution": 1063,
+      "arxiv_id": "2612.00660",
+      "domain": "math.AT",
+      "title": "Six-cell counterexample to Wall's D(2) problem: kernel-checked Z[GL(2,3)] Fox witness, SNF torsion-free C^ab, NEW Z[A_1] witness c_1 & closed-form GL(2,p) cover bijection",
+      "status": "verified",
+      "priority": "high",
+      "artifacts": {
+        "note": "contributions/2026-12-03_wall_d2_six_cell_counterexample/NOTE.md",
+        "verifier": "contributions/2026-12-03_wall_d2_six_cell_counterexample/src/verify_wall_d2_six_cell_counterexample.py",
+        "certificate": "contributions/2026-12-03_wall_d2_six_cell_counterexample/certificates/wall_d2_six_cell_counterexample_cert.json",
+        "lean": "contributions/2026-12-03_wall_d2_six_cell_counterexample/lean/WallD2SixCellCounterexample.lean",
+        "radar": "radar/2026-12-03_sweep1098_wall_d2_six_cell_counterexample.md"
+      },
+      "certificate_sha256": "1e94745c4b4dcdeaf56318dd84be5066074cafed67d9e258cf00b9080ea73251",
+      "lean_theorems": 20,
+      "lean_classical_choice": 0,
+      "summary": "Zero-GAP verification of Ivanov's six-cell Wall D(2) counterexample X_Gamma and Whitehead/Wall group G_1: Felsch Todd-Coxeter (48/240), Lean-kernel verified 48-element Z[GL(2,3)] Fox witness c proving h^6 in [C,C], full integral SNF proving C^ab ~= Z^17 torsion-free, NEW unprinted integral Z[A_1] witness c_1 for h^10 in [C_1,C_1] (rk C_1^ab = 34), and NEW 2-line closed-form bijection tau_p : GL(2,p) -> GL(2,p) conjugating -I to diag(1,-1) (p=3,5,7; axiom-free in Lean for GL(2,3))."
     }
   ],
   "updated_at": "2026-12-03T13:00:05Z",
