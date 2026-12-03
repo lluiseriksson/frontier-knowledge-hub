@@ -1,0 +1,88 @@
+{
+  "elapsed_ms": 3764,
+  "payload": {
+    "arxiv_id": "2612.03754",
+    "module1_jackson_kernel_exact": {
+      "M_values_checked": 13,
+      "sample": [
+        {
+          "A_M": 6,
+          "M": 2,
+          "S2_exact": "4/3",
+          "closed_upper_over_b": "7/3",
+          "exact_drift_over_b": "25/12",
+          "one_minus_v1": "1/3",
+          "seven_over_M": "7/2"
+        },
+        {
+          "A_M": 19,
+          "M": 3,
+          "S2_exact": "108/19",
+          "closed_upper_over_b": "67/38",
+          "exact_drift_over_b": "307/228",
+          "one_minus_v1": "3/19",
+          "seven_over_M": "7/3"
+        },
+        {
+          "A_M": 44,
+          "M": 4,
+          "S2_exact": "160/11",
+          "closed_upper_over_b": "47/33",
+          "exact_drift_over_b": "7981/7920",
+          "one_minus_v1": "1/11",
+          "seven_over_M": "7/4"
+        },
+        {
+          "A_M": 85,
+          "M": 5,
+          "S2_exact": "500/17",
+          "closed_upper_over_b": "81/68",
+          "exact_drift_over_b": "134517/166600",
+          "one_minus_v1": "1/17",
+          "seven_over_M": "7/5"
+        },
+        {
+          "A_M": 146,
+          "M": 6,
+          "S2_exact": "3780/73",
+          "closed_upper_over_b": "373/365",
+          "exact_drift_over_b": "279103/413910",
+          "one_minus_v1": "3/73",
+          "seven_over_M": "7/6"
+        }
+      ],
+      "status": "PASS"
+    },
+    "module2_prop16_sharpening": {
+      "amgm_grid_checks": 3705,
+      "s32_ratio_2n_sq": "3125/108",
+      "s32_ratio_opt_sq": "25000/729",
+      "status": "PASS"
+    },
+    "module3_greedy_B2_exact": {
+      "bs_E32": "216211/1060200",
+      "bs_first_greedy_point": "1/15",
+      "dup2_E32": "515340517/1619818200",
+      "dup3_E24": "139637/367080",
+      "status": "PASS",
+      "vdc_peaks": {
+        "1": "1/6",
+        "3": "1/4",
+        "5": "7/24",
+        "11": "17/48",
+        "21": "13/32",
+        "43": "89/192",
+        "64": "1/6"
+      },
+      "vdc_powers_of_2_all_one_sixth": true
+    },
+    "module4_chordal_and_parseval": {
+      "chordal_terms_verified": 200,
+      "partial_sum_200": "800/401",
+      "status": "PASS"
+    },
+    "title": "Log-Free O(n^{3/4}) Jackson-Kernel Bound, 4x-5.86x Sharp Lower-Bound Improvement, and Exact Rational Greedy B_2 Dynamics",
+    "zero_float": true
+  },
+  "sha256": "baa3d15d9c4a4e38795fc70d244d5a7cc144fd900d3a49d50fdd28b940ec019d"
+}

@@ -9551,6 +9551,26 @@
       "sha256": "03fc98c6b3a881fcf096cac385e009ba6099779f8fe13a68a5eb49320e47243d",
       "lean_theorems": 20,
       "lean_classical_choice": 0
+    },
+    {
+      "id": "OPP-2026-12-03-825",
+      "date": "2026-12-03",
+      "status": "verified",
+      "source": "arXiv:2612.03754",
+      "sweep": 802,
+      "contribution": 774,
+      "title": "Log-free O(n^{3/4}) Jackson-kernel bound, 4x-5.86x lower-bound sharpening & exact greedy B_2 dynamics",
+      "summary": "Replaced Fejer with Jackson kernel in Prop 6.1, proving exact 1-v_1=3/(2M^2+1), exact 2nd moment M^3(M^2-1)/(2(2M^2+1))<M^3/4, and log-free drift r_M<7b/M to remove ln n completely (E_n=O(n^{3/4})); sharpened Prop 1.6 by >4x for all s in (1,2) and 5.86x at s=3/2 via zero-calculus factorization; audited exact rational greedy B_2 dynamics.",
+      "artifacts": [
+        "contributions/2026-12-03_bernoulli_greedy_jackson_sharp/NOTE.md",
+        "contributions/2026-12-03_bernoulli_greedy_jackson_sharp/src/verify_bernoulli_greedy_jackson_sharp.py",
+        "contributions/2026-12-03_bernoulli_greedy_jackson_sharp/certificates/bernoulli_greedy_jackson_sharp_cert.json",
+        "contributions/2026-12-03_bernoulli_greedy_jackson_sharp/lean/BernoulliGreedyJacksonSharp.lean",
+        "radar/2026-12-03_sweep802_bernoulli_greedy_jackson_sharp.md"
+      ],
+      "sha256": "baa3d15d9c4a4e38795fc70d244d5a7cc144fd900d3a49d50fdd28b940ec019d",
+      "lean_theorems": 20,
+      "lean_classical_choice": 0
     }
   ],
   "updated_at": "2026-12-03T08:16:20Z",
