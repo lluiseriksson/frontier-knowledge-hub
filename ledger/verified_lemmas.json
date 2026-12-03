@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-03T05:44:00Z",
+  "updated_utc": "2026-12-03T07:03:07Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -167,7 +167,7 @@
         "CERT-1-SHARP-MARGIN-AND-BIGR",
         "CERT-3-PARITY-GAMES-AND-SIGN-ORACLE-EXACT-Q"
       ],
-      "trust_base": "Zero-dependency Lean 4.36.0 (13/13 theorems, 0 sorry, 0 warnings, 0 Classical.choice \u2014 [propext, Quot.sound] only) + exact zero-float Q verifier",
+      "trust_base": "Zero-dependency Lean 4.36.0 (13/13 theorems, 0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact zero-float Q verifier",
       "confidence": "formal"
     },
     {
@@ -185,7 +185,7 @@
       "certificates": [
         "CERT-2-DUAL-EXTREMAL-IMPOSSIBILITY"
       ],
-      "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 warnings, 0 Classical.choice \u2014 [propext, Quot.sound] only) + exact Q Bellman witnesses",
+      "trust_base": "Zero-dependency Lean 4.36.0 (0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact Q Bellman witnesses",
       "confidence": "formal"
     },
     {
@@ -203,7 +203,7 @@
       "certificates": [
         "CERT-3-COMPLETE-POSITIVE-SLOPE-ETF-CLASSIFICATION"
       ],
-      "trust_base": "Zero-dependency Lean 4.36.0 (14/14 theorems, 0 sorry, 0 warnings, 0 Classical.choice \u2014 [propext, Quot.sound] only) + exact zero-float verifier",
+      "trust_base": "Zero-dependency Lean 4.36.0 (14/14 theorems, 0 sorry, 0 warnings, 0 Classical.choice — [propext, Quot.sound] only) + exact zero-float verifier",
       "confidence": "formal"
     },
     {
@@ -448,7 +448,7 @@
       "id": "LEM-ERIKSSON-2026-ERH-CM-LIFT-INERTIA-BARRIER",
       "title": "Exact CM-Lift Characterization (Automatic Odd-Order Conjugation-Invariant ERH), Closure of C_CM, & Quantitative Signature-Inertia Obstruction min_c q(H_c) = r_1^- + r_2 - m_sigma",
       "domain": "Algebraic Number Theory / CM Fields / Quadratic Forms",
-      "statement": "(1) For any CM field K (k = K^+, complex conjugation c) and finite-order ray-class character psi of K with cyclic class field L/K, L is CM <=> (psi o c = psi and all archimedean c_v in Gal(L/k) agree) <=> psi = xi o N_{K/k} for a uniform-sign character xi of k <=> Gal(L/k) ~= Gal(L/K) x <c_L>. When psi o c = psi and ord(psi) is ODD, C_m x C_2 has a unique involution so L is ALWAYS CM and ERH holds for L_K(s, psi) (strictly generalizing AxiomMath's cm_normTwist). Sharpness is witnessed by even-order m=2 D_8 field Q(sqrt(5), i, sqrt((1+sqrt(5))/2)) and anti-invariant D_{2m} (m>=3); (2) C_CM is closed under subfields, composita, and Galois closures, giving Off-Line Artin Holomorphy & ERH for every Dedekind zeta quotient zeta_K/zeta_F in C_CM; (3) Quantifying AxiomMath/erh-preprint \u00a75.4: for any number field K of signature (r_1, r_2) and involution sigma in Aut(K), the non-degenerate K-compatible sigma-Hermitian trace form H_c(x,y) = Tr_{K/Q}(c x sigma(y)) satisfies min_{c in (K^sigma)^*} q(H_c) = r_1^- + (r_2 - m_sigma), which vanishes iff K in C_CM and sigma = c_K.",
+      "statement": "(1) For any CM field K (k = K^+, complex conjugation c) and finite-order ray-class character psi of K with cyclic class field L/K, L is CM <=> (psi o c = psi and all archimedean c_v in Gal(L/k) agree) <=> psi = xi o N_{K/k} for a uniform-sign character xi of k <=> Gal(L/k) ~= Gal(L/K) x <c_L>. When psi o c = psi and ord(psi) is ODD, C_m x C_2 has a unique involution so L is ALWAYS CM and ERH holds for L_K(s, psi) (strictly generalizing AxiomMath's cm_normTwist). Sharpness is witnessed by even-order m=2 D_8 field Q(sqrt(5), i, sqrt((1+sqrt(5))/2)) and anti-invariant D_{2m} (m>=3); (2) C_CM is closed under subfields, composita, and Galois closures, giving Off-Line Artin Holomorphy & ERH for every Dedekind zeta quotient zeta_K/zeta_F in C_CM; (3) Quantifying AxiomMath/erh-preprint §5.4: for any number field K of signature (r_1, r_2) and involution sigma in Aut(K), the non-degenerate K-compatible sigma-Hermitian trace form H_c(x,y) = Tr_{K/Q}(c x sigma(y)) satisfies min_{c in (K^sigma)^*} q(H_c) = r_1^- + (r_2 - m_sigma), which vanishes iff K in C_CM and sigma = c_K.",
       "source": "contributions/2026-11-30_erh-artin-cm-closure/NOTE.md",
       "lean_declarations": [
         "ERHArtinCMClosure.odd_order_unique_involution_lift",
@@ -2565,7 +2565,7 @@
       "id": "LEM-ERIKSSON-2026-MATROID-Z-AND-F-SHARP-RANK-THRESHOLDS",
       "domain": "matroid-theory-kazhdan-lusztig-chow-polynomials-log-concavity",
       "title": "Exact Sharp Rank Threshold r_min(F) = 6 for Right Augmented Chow Log-Concavity, Universal Rank<=4 Z-Log-Concavity, & First-Ever Rank-6 Counterexamples to Proudfoot-Xu-Young Conjecture 6.5 (arXiv:2611.37780v1)",
-      "statement": "(1) Universal low-rank strict log-concavity: EVERY rank<=5 loopless matroid has strictly log-concave right augmented Chow polynomial F_M(x) \u2014 proved completely elementarily with ZERO Hodge theory (rank 4 via de Bruijn-Erdos W_1 <= W_2: f_1^2 - f_2 >= W_2^2 + 2*W_2*W_3 + 4*W_3^2 + 4*W_2 + 2*W_3; rank 5 via ONLY trivial incidence bounds a24 <= W_2*(W_4-1), a34 <= W_3*(W_4-1), a23 >= 3*W_3: f_1^2 - f_2 >= W_2^2 + W_3^2 + 4*W_4^2 + 2*W_2*W_3 + W_2*W_4 + 3*W_3*W_4 + 4*W_2 + 3*W_3 + 2*W_4). Matching untruncated rank-6 failure on M_769^pk + U_{2,2} and M_787 + U_{2,2} locks r_min(F) = 6 EXACT. (2) Every rank<=4 loopless matroid has strictly log-concave Z_M(x) (z_1^2 - z_2 >= W_3 + W_2 >= 10, z_2^2 - z_1*z_3 >= 4*W_3 + 4), while at rank 6 (strictly beating Faustini-Nepal's rank-7 counterexample to Proudfoot-Xu-Young Conjecture 6.5!), simple 3-coloop truncations Tr_6(M_241^pk + U_{3,3}) and Tr_6(M_269 + U_{3,3}) \u2014 plus smaller-q sharp-n_min witnesses Tr_6(M_181^pk + U_{3,81}) and Tr_6(M_211 + U_{3,231}) \u2014 violate z_2^2 < z_1*z_3, narrowing r_min(Z) to {5, 6}.",
+      "statement": "(1) Universal low-rank strict log-concavity: EVERY rank<=5 loopless matroid has strictly log-concave right augmented Chow polynomial F_M(x) — proved completely elementarily with ZERO Hodge theory (rank 4 via de Bruijn-Erdos W_1 <= W_2: f_1^2 - f_2 >= W_2^2 + 2*W_2*W_3 + 4*W_3^2 + 4*W_2 + 2*W_3; rank 5 via ONLY trivial incidence bounds a24 <= W_2*(W_4-1), a34 <= W_3*(W_4-1), a23 >= 3*W_3: f_1^2 - f_2 >= W_2^2 + W_3^2 + 4*W_4^2 + 2*W_2*W_3 + W_2*W_4 + 3*W_3*W_4 + 4*W_2 + 3*W_3 + 2*W_4). Matching untruncated rank-6 failure on M_769^pk + U_{2,2} and M_787 + U_{2,2} locks r_min(F) = 6 EXACT. (2) Every rank<=4 loopless matroid has strictly log-concave Z_M(x) (z_1^2 - z_2 >= W_3 + W_2 >= 10, z_2^2 - z_1*z_3 >= 4*W_3 + 4), while at rank 6 (strictly beating Faustini-Nepal's rank-7 counterexample to Proudfoot-Xu-Young Conjecture 6.5!), simple 3-coloop truncations Tr_6(M_241^pk + U_{3,3}) and Tr_6(M_269 + U_{3,3}) — plus smaller-q sharp-n_min witnesses Tr_6(M_181^pk + U_{3,81}) and Tr_6(M_211 + U_{3,231}) — violate z_2^2 < z_1*z_3, narrowing r_min(Z) to {5, 6}.",
       "lean_file": "contributions/2026-12-01_matroid-z-and-right-chow-sharp-rank-thresholds-and-separations/lean/MatroidZFThresholds.lean",
       "lean_decls": [
         "MatroidZFThresholds.rank_le_3_gamma_positive_strict_log_concave",
@@ -4210,7 +4210,7 @@
       "date": "2026-12-01",
       "author": "Lluis Eriksson",
       "domain": "graph-theory-combinatorics",
-      "statement": "Proves the {-1,+1} Leaf-Pinning Lemma and constructs two infinite families of simple bipartite graphs (not odd multi-cacti) \u2014 trees T_t (4t+6 vertices, t>=0) and leaf-pinned even cycles C_{2k}^{pin} (4k-2 vertices, k>=2) \u2014 that admit proper {0,1}- and {1,2}-weightings yet NO proper {-1,+1}-weighting, completing all 4 quadrants of the ({1,2}, {-1,1}, {0,1}) phase diagram.",
+      "statement": "Proves the {-1,+1} Leaf-Pinning Lemma and constructs two infinite families of simple bipartite graphs (not odd multi-cacti) — trees T_t (4t+6 vertices, t>=0) and leaf-pinned even cycles C_{2k}^{pin} (4k-2 vertices, k>=2) — that admit proper {0,1}- and {1,2}-weightings yet NO proper {-1,+1}-weighting, completing all 4 quadrants of the ({1,2}, {-1,1}, {0,1}) phase diagram.",
       "verification": {
         "python": "contributions/2026-12-01_bipartite-edge-weighting-degenerate-ab-phase-diagram/src/verify_bipartite_edge_weighting_phase_diagram.py",
         "python_sha256_16": "526c4fd009c55bdd",
@@ -4251,7 +4251,7 @@
       "date": "2026-12-01",
       "author": "Lluis Eriksson",
       "domain": "graph-theory-domination-extremal",
-      "statement": "Proves gamma_ds(G) <= k + floor((n-k)*floor((k-1)^2/4)/C(k,2)) for every n-vertex graph with gamma_2(G)=k>=2 with exact zero-gap tightness on bipartite and split G_{k,m} via floor(k^2/4)-floor((k-t)^2/4)>=t (k>=4), proves zero gap graphs on n<=5 and exactly 5 isomorphism classes (1080 labeled) on n=6 (C_6, C_6+e, C_6+P_3, K_3\u25a1K_2-e, S_3), and proves gamma_ds(G)-gamma_2(G)<=1 for all connected P_4-sparse graphs.",
+      "statement": "Proves gamma_ds(G) <= k + floor((n-k)*floor((k-1)^2/4)/C(k,2)) for every n-vertex graph with gamma_2(G)=k>=2 with exact zero-gap tightness on bipartite and split G_{k,m} via floor(k^2/4)-floor((k-t)^2/4)>=t (k>=4), proves zero gap graphs on n<=5 and exactly 5 isomorphism classes (1080 labeled) on n=6 (C_6, C_6+e, C_6+P_3, K_3□K_2-e, S_3), and proves gamma_ds(G)-gamma_2(G)<=1 for all connected P_4-sparse graphs.",
       "verification": {
         "python": "contributions/2026-12-01_dual-server-interval-collapse-turan-extremal-and-p4sparse-gap/src/verify_dual_server_interval_turan.py",
         "python_sha256_16": "4ff33b045bed7bd4",
@@ -5218,12 +5218,12 @@
     },
     {
       "id": "LEM-ERIKSSON-2026-ERDOS1052-ONE-LEAF-DIOPHANTINE-AND-CATALAN-SLICE",
-      "title": "Unconditional One-Leaf-Root Classifications for Erd\u0151s #1052 (2^a+1, 3^e+1, 5^e+1, All Odd z>=5 Even e) & Elementary Catalan Slice",
+      "title": "Unconditional One-Leaf-Root Classifications for Erdős #1052 (2^a+1, 3^e+1, 5^e+1, All Odd z>=5 Even e) & Elementary Catalan Slice",
       "status": "verified",
       "date": "2026-12-01",
       "author": "Lluis Eriksson",
       "domain": "number-theory-diophantine",
-      "statement": "Replaces Hargrave's \u00a76 Mihailescu citation with an elementary proof of 2^a+1 = z^v <=> (3,3,2) for all odd z>=3, v>=2; unconditionally resolves Hargrave's unproved \u00a76 one-leaf-root equation 2^a+1=3^v*y, y+1=2^b*3^c (y>=5 prime) <=> a in {2,4,5} for all a>=1; unconditionally classifies twin TZ(3) (3^e+5=2^k via mod 64 -> mod 17) and TZ(5) (5^e+3=2^k via mod 256 -> mod 641); and proves the universal even-exponent one-leaf no-go for all odd z>=5.",
+      "statement": "Replaces Hargrave's §6 Mihailescu citation with an elementary proof of 2^a+1 = z^v <=> (3,3,2) for all odd z>=3, v>=2; unconditionally resolves Hargrave's unproved §6 one-leaf-root equation 2^a+1=3^v*y, y+1=2^b*3^c (y>=5 prime) <=> a in {2,4,5} for all a>=1; unconditionally classifies twin TZ(3) (3^e+5=2^k via mod 64 -> mod 17) and TZ(5) (5^e+3=2^k via mod 256 -> mod 641); and proves the universal even-exponent one-leaf no-go for all odd z>=5.",
       "verification": {
         "python": "contributions/2026-12-01_erdos1052-unconditional-one-leaf-diophantine-and-theorem-f-lean/src/verify_erdos1052_one_leaf_and_thm_f.py",
         "python_sha256_16": "e8ebc488a78d6fe5",
@@ -5262,7 +5262,7 @@
     },
     {
       "id": "LEM-ERIKSSON-2026-PAUN-CONJECTURE-213-EXPONENTIAL-AND-3MAT-REFUTATION",
-      "title": "Complete Refutation of P\u0103un's Conjecture 2.13 (More Extended \u010cern\u00fd Conjecture): All-n>=15 Theta(3^(n/3)) Counter & 3-Matrix CRT Family",
+      "title": "Complete Refutation of Păun's Conjecture 2.13 (More Extended Černý Conjecture): All-n>=15 Theta(3^(n/3)) Counter & 3-Matrix CRT Family",
       "status": "verified",
       "date": "2026-12-01",
       "author": "Lluis Eriksson",
@@ -5285,7 +5285,7 @@
     },
     {
       "id": "LEM-ERIKSSON-2026-PAUN-PROBLEMS-123-124-EXACT-FORMULA",
-      "title": "Exact Closed-Form Resolution of P\u0103un's Problems 1.23\u20131.24 (Row-Allowable & a-Sum-Positive Submatrix Counting)",
+      "title": "Exact Closed-Form Resolution of Păun's Problems 1.23–1.24 (Row-Allowable & a-Sum-Positive Submatrix Counting)",
       "status": "verified",
       "date": "2026-12-01",
       "author": "Lluis Eriksson",
@@ -5995,12 +5995,12 @@
     },
     {
       "id": "LEM-ERIKSSON-2026-TORUS-CS-LAYER-CAP-AND-TRAPPING-OBSTRUCTION",
-      "title": "Universal C_s-Layer Cap Lemma & Infinite Layer-Trapping Obstruction cmob(C_s \u25a1 C_3) <= 5 < 6 = mob (arXiv:2611.41282)",
+      "title": "Universal C_s-Layer Cap Lemma & Infinite Layer-Trapping Obstruction cmob(C_s □ C_3) <= 5 < 6 = mob (arXiv:2611.41282)",
       "status": "verified",
       "date": "2026-12-01",
       "author": "Lluis Eriksson",
       "domain": "graph-theory-general-position",
-      "statement": "For every cycle length s >= 3 and every graph H, no general-position set of size >= 4 in C_s \u25a1 H can place >= 3 vertices in a single C_s-layer; consequently every 6-GP set in C_s \u25a1 C_3 has rigid layer profile (2,2,2) and admits zero inter-layer (y) moves, establishing the infinite strict separation cmob(C_s \u25a1 C_3) <= 5 < 6 = mob(C_s \u25a1 C_3) for all s >= 7.",
+      "statement": "For every cycle length s >= 3 and every graph H, no general-position set of size >= 4 in C_s □ H can place >= 3 vertices in a single C_s-layer; consequently every 6-GP set in C_s □ C_3 has rigid layer profile (2,2,2) and admits zero inter-layer (y) moves, establishing the infinite strict separation cmob(C_s □ C_3) <= 5 < 6 = mob(C_s □ C_3) for all s >= 7.",
       "verification": {
         "python": "contributions/2026-12-01_torus-cmob-layer-trapping-complete-cs-c3-resolution-and-c8-sporadic-walk/src/verify_torus_cmob_layer_trapping.py",
         "python_sha256_16": "2514839319b19232",
@@ -6014,12 +6014,12 @@
     },
     {
       "id": "LEM-ERIKSSON-2026-TORUS-COMPLETE-CS-C3-CLASSIFICATION-AND-C8-WALK",
-      "title": "Complete Classification of cmob(C_s \u25a1 C_3) for All s >= 3 & Sporadic Non-Rigid 18-Step C_8 \u25a1 C_3 Generator Walk (arXiv:2611.41282)",
+      "title": "Complete Classification of cmob(C_s □ C_3) for All s >= 3 & Sporadic Non-Rigid 18-Step C_8 □ C_3 Generator Walk (arXiv:2611.41282)",
       "status": "verified",
       "date": "2026-12-01",
       "author": "Lluis Eriksson",
       "domain": "graph-theory-general-position",
-      "statement": "Completely determines cmob(C_s \u25a1 C_3) = 3 (s=3,4), 4 (s=5,6), 5 (all s >= 7) via Lean-4 parametric rigid 5-robot blocks S_odd(2m+1) (m >= 3) and S_even(2m) (m >= 5), plus an explicit kernel-verified 18-step non-rigid (7,1)-generator walk of order 24 on sporadic C_8 \u25a1 C_3 (k=5, 0 rigid shift pairs), and certifies the sporadic strict gap cmob(C_6 \u25a1 C_4) = 4 < 5 = mob.",
+      "statement": "Completely determines cmob(C_s □ C_3) = 3 (s=3,4), 4 (s=5,6), 5 (all s >= 7) via Lean-4 parametric rigid 5-robot blocks S_odd(2m+1) (m >= 3) and S_even(2m) (m >= 5), plus an explicit kernel-verified 18-step non-rigid (7,1)-generator walk of order 24 on sporadic C_8 □ C_3 (k=5, 0 rigid shift pairs), and certifies the sporadic strict gap cmob(C_6 □ C_4) = 4 < 5 = mob.",
       "verification": {
         "python": "contributions/2026-12-01_torus-cmob-layer-trapping-complete-cs-c3-resolution-and-c8-sporadic-walk/src/verify_torus_cmob_layer_trapping.py",
         "python_sha256_16": "2514839319b19232",
@@ -6786,7 +6786,7 @@
       "date": "2026-12-01",
       "author": "Lluis Eriksson",
       "domain": "commutative-algebra-matrix-ranks",
-      "statement": "Proves that over every Hermite commutative ring R (and any finite direct product of Hermite rings), inner rank satisfies rho(diag(1, S)) = 1 + rho(S), rho(I_n - BC) = rho(I_n - CB), and displacement-rank inversion alpha_+(A) = alpha_-(A^{-1}) holds unconditionally \u2014 extending Craciun-Sarkar beyond Smith rings to all local, semi-local, Artinian, stable-range-1, elementary divisor, and multivariate polynomial rings.",
+      "statement": "Proves that over every Hermite commutative ring R (and any finite direct product of Hermite rings), inner rank satisfies rho(diag(1, S)) = 1 + rho(S), rho(I_n - BC) = rho(I_n - CB), and displacement-rank inversion alpha_+(A) = alpha_-(A^{-1}) holds unconditionally — extending Craciun-Sarkar beyond Smith rings to all local, semi-local, Artinian, stable-range-1, elementary divisor, and multivariate polynomial rings.",
       "verification": {
         "python": "contributions/2026-12-01_displacement-rank-hermite-cancellation-and-quaternionic-obstruction/src/verify_displacement_rank_hermite_rings.py",
         "python_sha256_16": "644d706c106711b0",
@@ -8190,7 +8190,7 @@
       "status": "verified",
       "lean_theorems": 7,
       "lean_classical_choice": 0,
-      "summary": "Audits all 6 domination formulas of Bar-Noy et al. exhaustively (n<=8, 0 mismatches) and completely characterizes the missing seventh parameter \u2014 Forest Independent Domination i^F(d) \u2014 with a constructive O(w2*n) realization algorithm (verified over all 112 forestic sequences n=4..10); proves BOTH Prefix and Prefix+Suffix Lemmas break down for i^F(d) (unbounded Theta(n) gap on double stars vs gamma^F=tau^F=gamma_t^F=gamma_p^F=2; minimal tree Prefix+Suffix counterexample at n=16, d=(4,4,4,4,3,1^{11}) with i^F=4<5; gap-2 forest counterexample at n=58); and proves sharp universal all-forest ratios tau^F<=floor(3/2*gamma^F), tau_t^F<=floor(4/3*gamma_t^F), and tau_p^F<=(4/3)*gamma_p^F+2/3 (tight on P_{6r}, P_{12r}, P_{12r+8})."
+      "summary": "Audits all 6 domination formulas of Bar-Noy et al. exhaustively (n<=8, 0 mismatches) and completely characterizes the missing seventh parameter — Forest Independent Domination i^F(d) — with a constructive O(w2*n) realization algorithm (verified over all 112 forestic sequences n=4..10); proves BOTH Prefix and Prefix+Suffix Lemmas break down for i^F(d) (unbounded Theta(n) gap on double stars vs gamma^F=tau^F=gamma_t^F=gamma_p^F=2; minimal tree Prefix+Suffix counterexample at n=16, d=(4,4,4,4,3,1^{11}) with i^F=4<5; gap-2 forest counterexample at n=58); and proves sharp universal all-forest ratios tau^F<=floor(3/2*gamma^F), tau_t^F<=floor(4/3*gamma_t^F), and tau_p^F<=(4/3)*gamma_p^F+2/3 (tight on P_{6r}, P_{12r}, P_{12r+8})."
     },
     {
       "id": "LEM-2026-12-02-178",
@@ -12151,7 +12151,7 @@
       "source_arxiv": "2612.02372",
       "source_authors": [
         "Siddhartha Das",
-        "Stefan B\u00e4uml",
+        "Stefan Bäuml",
         "Karol Horodecki"
       ],
       "contribution": "contributions/2026-12-02_ppt-composition-key-breaking-276x-secret-bit-gap-sharpening-and-exact-audits",
@@ -12174,7 +12174,7 @@
       "source_arxiv": "2612.02372",
       "source_authors": [
         "Siddhartha Das",
-        "Stefan B\u00e4uml",
+        "Stefan Bäuml",
         "Karol Horodecki"
       ],
       "contribution": "contributions/2026-12-02_ppt-composition-key-breaking-276x-secret-bit-gap-sharpening-and-exact-audits",
@@ -12466,7 +12466,7 @@
       "title": "Author-Notifiable 16->12 Multicolor Edge Exponent & 32->24 Multiplicity Sharpening of Draganic-Sudakov via Floor-Rounding Miracle (u+2d)^2<8m & 4*2^t>(t+1)^2",
       "source_arxiv": "2612.02430",
       "source_authors": [
-        "Nemanja Dragani\u0107",
+        "Nemanja Draganić",
         "Benny Sudakov"
       ],
       "contribution": "contributions/2026-12-02_ramsey-sparse-many-cliques-16-to-12-edge-exponent-and-lambda-half-sharpening",
@@ -12488,7 +12488,7 @@
       "title": "Active-Threshold Cubic SOS Optimum (lambda=1/2 -> 27/4 vs 8, Off-Diagonal 2n->n) & Universal Clique-Order Optimality q=4*Delta / {4*Delta-1, 4*Delta}",
       "source_arxiv": "2612.02430",
       "source_authors": [
-        "Nemanja Dragani\u0107",
+        "Nemanja Draganić",
         "Benny Sudakov"
       ],
       "contribution": "contributions/2026-12-02_ramsey-sparse-many-cliques-16-to-12-edge-exponent-and-lambda-half-sharpening",
@@ -14671,7 +14671,7 @@
     {
       "id": "LEM-2026-12-02-BOOTSTRAP-WITH-REPLACEMENT-MONOTONE-EQUIV-AND-GATOPRED-IE",
       "title": "Bootstrap Percolation (arXiv:2612.02322): With-Replacement Decision Equivalence, Parsimonious Transfer & Exact Preservation of Lemma lem:gatopred Inclusion-Exclusion via s=max(s1,s2)",
-      "source_paper": "arXiv:2612.02322 (Rocco Ascone, Pedro Montealegre & Mart\u00edn R\u00edos-Wilson)",
+      "source_paper": "arXiv:2612.02322 (Rocco Ascone, Pedro Montealegre & Martín Ríos-Wilson)",
       "contribution": "contributions/2026-12-02_bootstrap-percolation-open-question2-with-replacement-dichotomy-and-egf-dp",
       "verifier": "contributions/2026-12-02_bootstrap-percolation-open-question2-with-replacement-dichotomy-and-egf-dp/src/verify_bootstrap_with_replacement_dichotomy.py",
       "lean_file": "contributions/2026-12-02_bootstrap-percolation-open-question2-with-replacement-dichotomy-and-egf-dp/lean/BootstrapWithReplacementDichotomy.lean",
@@ -14682,7 +14682,7 @@
     {
       "id": "LEM-2026-12-02-BOOTSTRAP-WITH-REPLACEMENT-POISSON-EGF-DP-AND-MOD-P-OBSTRUCTION",
       "title": "Bootstrap Percolation (arXiv:2612.02322): Exact Polynomial-Time Poisson-EGF Tree DP for Freezing Rules & Universal Junction-Repetition Residue 3 (mod p) Obstructing lem:modular-extraction",
-      "source_paper": "arXiv:2612.02322 (Rocco Ascone, Pedro Montealegre & Mart\u00edn R\u00edos-Wilson)",
+      "source_paper": "arXiv:2612.02322 (Rocco Ascone, Pedro Montealegre & Martín Ríos-Wilson)",
       "contribution": "contributions/2026-12-02_bootstrap-percolation-open-question2-with-replacement-dichotomy-and-egf-dp",
       "verifier": "contributions/2026-12-02_bootstrap-percolation-open-question2-with-replacement-dichotomy-and-egf-dp/src/verify_bootstrap_with_replacement_dichotomy.py",
       "lean_file": "contributions/2026-12-02_bootstrap-percolation-open-question2-with-replacement-dichotomy-and-egf-dp/lean/BootstrapWithReplacementDichotomy.lean",
@@ -14737,7 +14737,7 @@
     {
       "id": "LEM-2026-12-02-BIDDING-GAMES-SINGLE-POINT-FORALL-COLLAPSE-AND-RICHMAN-IFF",
       "title": "Multiplayer Bidding Games (arXiv:2612.02136): Exact Single-Point forall-Collapse for Poorman (All n,C) & Richman-Equal (|not-C|=1) + Sharp |not-C|>=2 Counterexample",
-      "source_paper": "arXiv:2612.02136 (L\u00e9onard Brice, Ehsan Goharshady, Thomas Henzinger, Pavol Kebis, Kaushik Mallik & Satya Prakash Nayak)",
+      "source_paper": "arXiv:2612.02136 (Léonard Brice, Ehsan Goharshady, Thomas Henzinger, Pavol Kebis, Kaushik Mallik & Satya Prakash Nayak)",
       "contribution": "contributions/2026-12-02_multiplayer-bidding-games-monotone-forall-collapse-and-richman-sharpness",
       "verifier": "contributions/2026-12-02_multiplayer-bidding-games-monotone-forall-collapse-and-richman-sharpness/src/verify_bidding_games_monotone_collapse.py",
       "lean_file": "contributions/2026-12-02_multiplayer-bidding-games-monotone-forall-collapse-and-richman-sharpness/lean/BiddingGamesMonotoneCollapse.lean",
@@ -14748,7 +14748,7 @@
     {
       "id": "LEM-2026-12-02-BIDDING-GAMES-HORIZON1-DETERMINACY-AND-FIG1-SCALE-RAY",
       "title": "Multiplayer Bidding Games (arXiv:2612.02136): Constructive Horizon-1 Least-Index Total Determinacy & Zero-Axiom Certification of Figure 1 Scale-Ray Inequalities",
-      "source_paper": "arXiv:2612.02136 (L\u00e9onard Brice, Ehsan Goharshady, Thomas Henzinger, Pavol Kebis, Kaushik Mallik & Satya Prakash Nayak)",
+      "source_paper": "arXiv:2612.02136 (Léonard Brice, Ehsan Goharshady, Thomas Henzinger, Pavol Kebis, Kaushik Mallik & Satya Prakash Nayak)",
       "contribution": "contributions/2026-12-02_multiplayer-bidding-games-monotone-forall-collapse-and-richman-sharpness",
       "verifier": "contributions/2026-12-02_multiplayer-bidding-games-monotone-forall-collapse-and-richman-sharpness/src/verify_bidding_games_monotone_collapse.py",
       "lean_file": "contributions/2026-12-02_multiplayer-bidding-games-monotone-forall-collapse-and-richman-sharpness/lean/BiddingGamesMonotoneCollapse.lean",
@@ -14792,7 +14792,7 @@
     {
       "id": "LEM-2026-12-02-SUBDIVIDED-CORONA-UNIFORM-R1-SUBCUBIC-SHARPP",
       "title": "Subdivided Coronas (arXiv:2612.01611): Resolution of Uniform r_v=1 Counting Open Problem & Sharp Delta<=3 Planar Bipartite #P/#BIS-Hardness Dichotomy",
-      "source_paper": "arXiv:2612.01611 (Marek Ga\u0142\u0105zka & Hanna Wdowicka)",
+      "source_paper": "arXiv:2612.01611 (Marek Gałązka & Hanna Wdowicka)",
       "contribution": "contributions/2026-12-02_certified_domination_subdivided_coronas_sharp",
       "verifier": "contributions/2026-12-02_certified_domination_subdivided_coronas_sharp/src/verify_certified_domination_subdivided_coronas_sharp.py",
       "lean_file": "contributions/2026-12-02_certified_domination_subdivided_coronas_sharp/lean/CertifiedDominationSubdividedCoronasSharp.lean",
@@ -14803,7 +14803,7 @@
     {
       "id": "LEM-2026-12-02-SUBDIVIDED-CORONA-DEFICIT3-AND-UNIQUE-KN-GAP",
       "title": "Subdivided Coronas (arXiv:2612.01611): Universal 2-Approximation, Exact Deficit-3 Dichotomy (min f_2 <= 2*nu_2 - 3), Universal Gap <= n - 3 & Unique K_n Extremality (n >= 4)",
-      "source_paper": "arXiv:2612.01611 (Marek Ga\u0142\u0105zka & Hanna Wdowicka)",
+      "source_paper": "arXiv:2612.01611 (Marek Gałązka & Hanna Wdowicka)",
       "contribution": "contributions/2026-12-02_certified_domination_subdivided_coronas_sharp",
       "verifier": "contributions/2026-12-02_certified_domination_subdivided_coronas_sharp/src/verify_certified_domination_subdivided_coronas_sharp.py",
       "lean_file": "contributions/2026-12-02_certified_domination_subdivided_coronas_sharp/lean/CertifiedDominationSubdividedCoronasSharp.lean",
@@ -14814,7 +14814,7 @@
     {
       "id": "LEM-2026-12-02-SUBDIVIDED-CORONA-GENERALIZED-KN-AND-KPQ-COUNTS",
       "title": "Subdivided Coronas (arXiv:2612.01611): Generalized K_n Exact Count mc = C(n+1, b+1) (All Uniform b >= 2) & Complete 5-Regime K_{p,q} Classification",
-      "source_paper": "arXiv:2612.01611 (Marek Ga\u0142\u0105zka & Hanna Wdowicka)",
+      "source_paper": "arXiv:2612.01611 (Marek Gałązka & Hanna Wdowicka)",
       "contribution": "contributions/2026-12-02_certified_domination_subdivided_coronas_sharp",
       "verifier": "contributions/2026-12-02_certified_domination_subdivided_coronas_sharp/src/verify_certified_domination_subdivided_coronas_sharp.py",
       "lean_file": "contributions/2026-12-02_certified_domination_subdivided_coronas_sharp/lean/CertifiedDominationSubdividedCoronasSharp.lean",
@@ -14824,8 +14824,8 @@
     },
     {
       "id": "LEM-2026-12-02-TESSON-BA2-PLP-MONOID-AND-CARDINALITY-GAP",
-      "title": "Refutation of Tesson-Th\u00e9rien (2001) Conj. 4 (Kolin Huang): Kernel-Verified BA_2 Aperiodicity & Constructive Witness-Slab Cardinality Gap 2^(m+4) < 2^(2m+1)",
-      "source_paper": "github:kolinhuang0427/open-math-results (tesson-2001-plp-ba2) (Kolin Huang (refuting Tesson & Th\u00e9rien 2001 Conj. 4))",
+      "title": "Refutation of Tesson-Thérien (2001) Conj. 4 (Kolin Huang): Kernel-Verified BA_2 Aperiodicity & Constructive Witness-Slab Cardinality Gap 2^(m+4) < 2^(2m+1)",
+      "source_paper": "github:kolinhuang0427/open-math-results (tesson-2001-plp-ba2) (Kolin Huang (refuting Tesson & Thérien 2001 Conj. 4))",
       "contribution": "contributions/2026-12-02_tesson-therien-2001-conj4-ba2-plp-refutation-independent-lean4-audit",
       "verifier": "contributions/2026-12-02_tesson-therien-2001-conj4-ba2-plp-refutation-independent-lean4-audit/src/verify_tesson_ba2_plp_refutation.py",
       "lean_file": "contributions/2026-12-02_tesson-therien-2001-conj4-ba2-plp-refutation-independent-lean4-audit/lean/TessonBA2PLPRefutation.lean",
@@ -14835,8 +14835,8 @@
     },
     {
       "id": "LEM-2026-12-02-TESSON-BA2-PLP-EXPONENTIAL-L1-WEIGHT-LOWER-BOUND",
-      "title": "Refutation of Tesson-Th\u00e9rien (2001) Conj. 4 (Kolin Huang): Constructive Lean 4.36.0 Proof of Exponential Level-Doubling & L1 Weight Lower Bound L >= 2^m",
-      "source_paper": "github:kolinhuang0427/open-math-results (tesson-2001-plp-ba2) (Kolin Huang (refuting Tesson & Th\u00e9rien 2001 Conj. 4))",
+      "title": "Refutation of Tesson-Thérien (2001) Conj. 4 (Kolin Huang): Constructive Lean 4.36.0 Proof of Exponential Level-Doubling & L1 Weight Lower Bound L >= 2^m",
+      "source_paper": "github:kolinhuang0427/open-math-results (tesson-2001-plp-ba2) (Kolin Huang (refuting Tesson & Thérien 2001 Conj. 4))",
       "contribution": "contributions/2026-12-02_tesson-therien-2001-conj4-ba2-plp-refutation-independent-lean4-audit",
       "verifier": "contributions/2026-12-02_tesson-therien-2001-conj4-ba2-plp-refutation-independent-lean4-audit/src/verify_tesson_ba2_plp_refutation.py",
       "lean_file": "contributions/2026-12-02_tesson-therien-2001-conj4-ba2-plp-refutation-independent-lean4-audit/lean/TessonBA2PLPRefutation.lean",
@@ -15045,7 +15045,7 @@
     {
       "id": "LEM-2026-12-02-DYSON-CARLEMAN-OPEN-PROBLEM2-CPTP-INSTRUMENT-AND-TWO-MODE-PEAK",
       "title": "Dyson-Carleman Quantum Fluid PDEs (arXiv:2612.02172): Constructive Resolution of Open Problem 2 via m-Copy CPTP Instrument & Exact Two-Mode Eigenvalue Peak r/(2r-1) -> 1/2",
-      "source_paper": "arXiv:2612.02172 (Mehul Pandita, Soumyadip Das, Fr\u00e9d\u00e9ric Cadet & Jingbo B. Wang)",
+      "source_paper": "arXiv:2612.02172 (Mehul Pandita, Soumyadip Das, Frédéric Cadet & Jingbo B. Wang)",
       "contribution": "contributions/2026-12-02_dyson-carleman-fluid-pdes-open-problem2-entangled-input-cptp-instrument",
       "verifier": "contributions/2026-12-02_dyson-carleman-fluid-pdes-open-problem2-entangled-input-cptp-instrument/src/verify_dyson_carleman_mcopy_cptp.py",
       "lean_file": "contributions/2026-12-02_dyson-carleman-fluid-pdes-open-problem2-entangled-input-cptp-instrument/lean/DysonCarlemanMCopyCPTP.lean",
@@ -15056,7 +15056,7 @@
     {
       "id": "LEM-2026-12-02-DYSON-CARLEMAN-BURGERS-Z4-3COPY-SYLVESTER-MINOR-CERT",
       "title": "Dyson-Carleman Quantum Fluid PDEs (arXiv:2612.02172): Zero-Axiom 5x5 Sylvester Minor Proof of 1D Burgers Z_4 3-Copy Bound (4+sqrt(6))/3 < 9/4 < 4 (>=74% Tax Reduction)",
-      "source_paper": "arXiv:2612.02172 (Mehul Pandita, Soumyadip Das, Fr\u00e9d\u00e9ric Cadet & Jingbo B. Wang)",
+      "source_paper": "arXiv:2612.02172 (Mehul Pandita, Soumyadip Das, Frédéric Cadet & Jingbo B. Wang)",
       "contribution": "contributions/2026-12-02_dyson-carleman-fluid-pdes-open-problem2-entangled-input-cptp-instrument",
       "verifier": "contributions/2026-12-02_dyson-carleman-fluid-pdes-open-problem2-entangled-input-cptp-instrument/src/verify_dyson_carleman_mcopy_cptp.py",
       "lean_file": "contributions/2026-12-02_dyson-carleman-fluid-pdes-open-problem2-entangled-input-cptp-instrument/lean/DysonCarlemanMCopyCPTP.lean",
@@ -15066,8 +15066,8 @@
     },
     {
       "id": "LEM-2026-12-02-TWO-PHOTON-PARITY-ORIGINAL-KEY-B1-EXACT-LEAKAGE",
-      "title": "Two-Photon Mediated Parity Agreement (arXiv:2612.02252, Lizama-P\u00e9rez): Exact Universal Leakage Formulas for K=b_1 Reaching 100% on Bunched Half z=1 at delta=pi/2",
-      "source_paper": "arXiv:2612.02252 (Luis Adri\u00e1n Lizama-P\u00e9rez)",
+      "title": "Two-Photon Mediated Parity Agreement (arXiv:2612.02252, Lizama-Pérez): Exact Universal Leakage Formulas for K=b_1 Reaching 100% on Bunched Half z=1 at delta=pi/2",
+      "source_paper": "arXiv:2612.02252 (Luis Adrián Lizama-Pérez)",
       "contribution": "contributions/2026-12-02_two-photon-parity-agreement-zero-cost-key-role-swap-eliminating-leakage",
       "verifier": "contributions/2026-12-02_two-photon-parity-agreement-zero-cost-key-role-swap-eliminating-leakage/src/verify_two_photon_key_role_zero_leakage.py",
       "lean_file": "contributions/2026-12-02_two-photon-parity-agreement-zero-cost-key-role-swap-eliminating-leakage/lean/TwoPhotonKeyRoleZeroLeakage.lean",
@@ -15077,8 +15077,8 @@
     },
     {
       "id": "LEM-2026-12-02-TWO-PHOTON-PARITY-KEY-SWAP-B2-EXACT-ZERO-QP-LEAKAGE",
-      "title": "Two-Photon Mediated Parity Agreement (arXiv:2612.02252, Lizama-P\u00e9rez): Zero-Hardware-Cost Swap K*=b_2 Achieving Exact Zero Public-Parity & Intermediate (Q,P) Leakage for All delta",
-      "source_paper": "arXiv:2612.02252 (Luis Adri\u00e1n Lizama-P\u00e9rez)",
+      "title": "Two-Photon Mediated Parity Agreement (arXiv:2612.02252, Lizama-Pérez): Zero-Hardware-Cost Swap K*=b_2 Achieving Exact Zero Public-Parity & Intermediate (Q,P) Leakage for All delta",
+      "source_paper": "arXiv:2612.02252 (Luis Adrián Lizama-Pérez)",
       "contribution": "contributions/2026-12-02_two-photon-parity-agreement-zero-cost-key-role-swap-eliminating-leakage",
       "verifier": "contributions/2026-12-02_two-photon-parity-agreement-zero-cost-key-role-swap-eliminating-leakage/src/verify_two_photon_key_role_zero_leakage.py",
       "lean_file": "contributions/2026-12-02_two-photon-parity-agreement-zero-cost-key-role-swap-eliminating-leakage/lean/TwoPhotonKeyRoleZeroLeakage.lean",
@@ -15111,7 +15111,7 @@
     {
       "id": "LEM-2026-12-02-IQP-VERIFIER-2W-GRAY-SPIN-FLIP-SPEEDUP",
       "title": "IQP Quantum Processor Verification (arXiv:2612.02387): Exact 2w-Fold Spin-Flip + Gray-Code Verifier Speedup Cutting Theta(n^3) -> Theta(n^3/log n) (>10.9x at n=128)",
-      "source_paper": "arXiv:2612.02387 (Petr Pt\u00e1\u010dek, Nur Kele\u015fo\u011flu & Ryszard Kukulski)",
+      "source_paper": "arXiv:2612.02387 (Petr Ptáček, Nur Keleşoğlu & Ryszard Kukulski)",
       "contribution": "contributions/2026-12-02_iqp-quantum-processor-verification-gray-spin-flip-speedup-and-4gate-cycles",
       "verifier": "contributions/2026-12-02_iqp-quantum-processor-verification-gray-spin-flip-speedup-and-4gate-cycles/src/verify_iqp_verifier_speedup_and_cycles.py",
       "lean_file": "contributions/2026-12-02_iqp-quantum-processor-verification-gray-spin-flip-speedup-and-4gate-cycles/lean/IQPVerifierSpeedupAndCycles.lean",
@@ -15122,7 +15122,7 @@
     {
       "id": "LEM-2026-12-02-IQP-MINIMAL-4GATE-INTERFERENCE-CYCLE-COUNT-AND-VARIANCE",
       "title": "IQP Quantum Processor Verification (arXiv:2612.02387): Exact Minimal 4-Gate Cycle Theorem (|F|>=4 Even, Exact Count binom(w,2)*binom(n-w+1,2)) & Finite-w Variance Identity",
-      "source_paper": "arXiv:2612.02387 (Petr Pt\u00e1\u010dek, Nur Kele\u015fo\u011flu & Ryszard Kukulski)",
+      "source_paper": "arXiv:2612.02387 (Petr Ptáček, Nur Keleşoğlu & Ryszard Kukulski)",
       "contribution": "contributions/2026-12-02_iqp-quantum-processor-verification-gray-spin-flip-speedup-and-4gate-cycles",
       "verifier": "contributions/2026-12-02_iqp-quantum-processor-verification-gray-spin-flip-speedup-and-4gate-cycles/src/verify_iqp_verifier_speedup_and_cycles.py",
       "lean_file": "contributions/2026-12-02_iqp-quantum-processor-verification-gray-spin-flip-speedup-and-4gate-cycles/lean/IQPVerifierSpeedupAndCycles.lean",
@@ -15155,7 +15155,7 @@
     {
       "id": "LEM-2026-12-02-SPITZER-ISOMORPHISM-GAME-CONJECTURE-4STEP-RESOLUTION",
       "title": "Quantum Graph Isomorphism Game (arXiv:2612.02157, Gian Luca Spitzer): Complete Resolution of Section 5.5 Conjecture via Zero-HS Off-Diagonality, Mutual Isometry Dim-Equality & Partial-Transpose Sync",
-      "source_paper": "arXiv:2612.02157 (Gian Luca Spitzer (Universit\u00e9 de Bordeaux))",
+      "source_paper": "arXiv:2612.02157 (Gian Luca Spitzer (Université de Bordeaux))",
       "contribution": "contributions/2026-12-02_spitzer-quantum-graph-isomorphism-game-conjecture-complete-resolution",
       "verifier": "contributions/2026-12-02_spitzer-quantum-graph-isomorphism-game-conjecture-complete-resolution/src/verify_spitzer_isomorphism_game_conjecture.py",
       "lean_file": "contributions/2026-12-02_spitzer-quantum-graph-isomorphism-game-conjecture-complete-resolution/lean/SpitzerIsomorphismGameConjecture.lean",
@@ -15166,7 +15166,7 @@
     {
       "id": "LEM-2026-12-02-SPITZER-NONPARALLELISABILITY-SPECTRUM-AND-C4-MAGIC-UNITARY",
       "title": "Quantum Graph Isomorphism Game (arXiv:2612.02157, Gian Luca Spitzer): Exact prop:isogamenotpar Spectrum Characterization (Invertible iff dX!=2, dY!=2) & Non-Classical C_4 Magic Unitary Cert",
-      "source_paper": "arXiv:2612.02157 (Gian Luca Spitzer (Universit\u00e9 de Bordeaux))",
+      "source_paper": "arXiv:2612.02157 (Gian Luca Spitzer (Université de Bordeaux))",
       "contribution": "contributions/2026-12-02_spitzer-quantum-graph-isomorphism-game-conjecture-complete-resolution",
       "verifier": "contributions/2026-12-02_spitzer-quantum-graph-isomorphism-game-conjecture-complete-resolution/src/verify_spitzer_isomorphism_game_conjecture.py",
       "lean_file": "contributions/2026-12-02_spitzer-quantum-graph-isomorphism-game-conjecture-complete-resolution/lean/SpitzerIsomorphismGameConjecture.lean",
@@ -15176,8 +15176,8 @@
     },
     {
       "id": "LEM-2026-12-02-DEMORY-PATCHWORKING-LEM-LINEAR-ALGEBRA-512-ZERO-AXIOM",
-      "title": "Non-Primitive Combinatorial Patchworking (arXiv:2612.02308, Alo\u00efs Demory): Exhaustive 512-Case Zero-Axiom Kernel Proof of lem_linear_algebra & Pick Cone-Height IFF",
-      "source_paper": "arXiv:2612.02308 (Alo\u00efs Demory)",
+      "title": "Non-Primitive Combinatorial Patchworking (arXiv:2612.02308, Aloïs Demory): Exhaustive 512-Case Zero-Axiom Kernel Proof of lem_linear_algebra & Pick Cone-Height IFF",
+      "source_paper": "arXiv:2612.02308 (Aloïs Demory)",
       "contribution": "contributions/2026-12-02_nonprimitive-combinatorial-patchworking-512case-kernel-proof-and-harnack-rigidity",
       "verifier": "contributions/2026-12-02_nonprimitive-combinatorial-patchworking-512case-kernel-proof-and-harnack-rigidity/src/verify_nonprimitive_patchworking_harnack.py",
       "lean_file": "contributions/2026-12-02_nonprimitive-combinatorial-patchworking-512case-kernel-proof-and-harnack-rigidity/lean/NonPrimitivePatchworkingHarnack.lean",
@@ -15187,8 +15187,8 @@
     },
     {
       "id": "LEM-2026-12-02-DEMORY-PATCHWORKING-DELTA-D-INTERIOR-AND-HARNACK-RIGIDITY",
-      "title": "Non-Primitive Combinatorial Patchworking (arXiv:2612.02308, Alo\u00efs Demory): Constructive Delta_d Interior Lattice Count & Combinatorial Harnack Telescoping Rigidity",
-      "source_paper": "arXiv:2612.02308 (Alo\u00efs Demory)",
+      "title": "Non-Primitive Combinatorial Patchworking (arXiv:2612.02308, Aloïs Demory): Constructive Delta_d Interior Lattice Count & Combinatorial Harnack Telescoping Rigidity",
+      "source_paper": "arXiv:2612.02308 (Aloïs Demory)",
       "contribution": "contributions/2026-12-02_nonprimitive-combinatorial-patchworking-512case-kernel-proof-and-harnack-rigidity",
       "verifier": "contributions/2026-12-02_nonprimitive-combinatorial-patchworking-512case-kernel-proof-and-harnack-rigidity/src/verify_nonprimitive_patchworking_harnack.py",
       "lean_file": "contributions/2026-12-02_nonprimitive-combinatorial-patchworking-512case-kernel-proof-and-harnack-rigidity/lean/NonPrimitivePatchworkingHarnack.lean",
@@ -15351,7 +15351,7 @@
     {
       "id": "LEM-2026-12-02-TVERBERG-AP-REGIME-IIB-EXACT-MINIMAL-DIMENSION-2R-PLUS-2",
       "title": "Admissible-Prescribable Conjecture (arXiv:2612.02152, Blagojevic-Frick-Sadovek): Exact Minimal Dimension d = 2r+2 for Regime (ii.b) Unbalanced Counterexamples & Structural r=2 Balance",
-      "source_paper": "arXiv:2612.02152 (Pavle V. M. Blagojevi\u0107, Florian Frick & Nikola Sadovek)",
+      "source_paper": "arXiv:2612.02152 (Pavle V. M. Blagojević, Florian Frick & Nikola Sadovek)",
       "contribution": "contributions/2026-12-02_admissible-prescribable-conjecture-exact-minimal-dim-2r-plus-2-and-r2-balance",
       "verifier": "contributions/2026-12-02_admissible-prescribable-conjecture-exact-minimal-dim-2r-plus-2-and-r2-balance/src/verify_admissible_prescribable.py",
       "lean_file": "contributions/2026-12-02_admissible-prescribable-conjecture-exact-minimal-dim-2r-plus-2-and-r2-balance/lean/AdmissiblePrescribable.lean",
@@ -15362,7 +15362,7 @@
     {
       "id": "LEM-2026-12-02-TVERBERG-AP-CODIMENSION-IIA-FORCES-D-GE-3R",
       "title": "Admissible-Prescribable Conjecture (arXiv:2612.02152, Blagojevic-Frick-Sadovek): Exact Proof that Admissibility + (ii.a) Forces d >= 3r and (rd-3)/(r+1) <= d-3",
-      "source_paper": "arXiv:2612.02152 (Pavle V. M. Blagojevi\u0107, Florian Frick & Nikola Sadovek)",
+      "source_paper": "arXiv:2612.02152 (Pavle V. M. Blagojević, Florian Frick & Nikola Sadovek)",
       "contribution": "contributions/2026-12-02_admissible-prescribable-conjecture-exact-minimal-dim-2r-plus-2-and-r2-balance",
       "verifier": "contributions/2026-12-02_admissible-prescribable-conjecture-exact-minimal-dim-2r-plus-2-and-r2-balance/src/verify_admissible_prescribable.py",
       "lean_file": "contributions/2026-12-02_admissible-prescribable-conjecture-exact-minimal-dim-2r-plus-2-and-r2-balance/lean/AdmissiblePrescribable.lean",
@@ -15373,7 +15373,7 @@
     {
       "id": "LEM-2026-12-02-GAHRAMANOV-BETA-ENSEMBLE-KREFL-DU-EULER-EQUIVALENCE",
       "title": "Beta-Ensemble P/NP Relations (arXiv:2612.02271, Ilmar Gahramanov): Constructive Lean 4 Proof of Krefl <-> Dunne-Unsal Equivalence (Cubic & Sine-Gordon) & Genus-2 Residue-Preserving Flow",
-      "source_paper": "arXiv:2612.02271 (Ilmar Gahramanov (Bo\u011fazi\u00e7i University / Khazar University))",
+      "source_paper": "arXiv:2612.02271 (Ilmar Gahramanov (Boğaziçi University / Khazar University))",
       "contribution": "contributions/2026-12-02_beta-ensembles-pnp-relations-hypervirial-pure-q-and-euler-scaling-lean",
       "verifier": "contributions/2026-12-02_beta-ensembles-pnp-relations-hypervirial-pure-q-and-euler-scaling-lean/src/verify_beta_ensemble_pnp.py",
       "lean_file": "contributions/2026-12-02_beta-ensembles-pnp-relations-hypervirial-pure-q-and-euler-scaling-lean/lean/BetaEnsemblePNP.lean",
@@ -15384,7 +15384,7 @@
     {
       "id": "LEM-2026-12-02-GAHRAMANOV-QUARTIC-HYPERVIRIAL-O-G5-AND-APPENDIX-G-EXACT",
       "title": "Beta-Ensemble P/NP Relations (arXiv:2612.02271, Ilmar Gahramanov): Pure-Q Symbolic Hypervirial Certification of E_0..E_5, A_{4,1}..A_{4,4} & Appendix G Leading-j Coefficients",
-      "source_paper": "arXiv:2612.02271 (Ilmar Gahramanov (Bo\u011fazi\u00e7i University / Khazar University))",
+      "source_paper": "arXiv:2612.02271 (Ilmar Gahramanov (Boğaziçi University / Khazar University))",
       "contribution": "contributions/2026-12-02_beta-ensembles-pnp-relations-hypervirial-pure-q-and-euler-scaling-lean",
       "verifier": "contributions/2026-12-02_beta-ensembles-pnp-relations-hypervirial-pure-q-and-euler-scaling-lean/src/verify_beta_ensemble_pnp.py",
       "lean_file": "contributions/2026-12-02_beta-ensembles-pnp-relations-hypervirial-pure-q-and-euler-scaling-lean/lean/BetaEnsemblePNP.lean",
@@ -15550,7 +15550,7 @@
     {
       "id": "LEM-2026-12-02-COMMUTING-SQUARE-RIGIDITY-DEGREE-BOUND-AND-2PERIODICITY",
       "title": "Commuting-Square Subfactor Rigidity (arXiv:2612.02129, Nicoara & Popa): Constructive Lean 4 Proof of Eq. (1.5) Principal-Graph Degree/Multiplicity Bound & Pimsner-Popa 2-Periodicity",
-      "source_paper": "arXiv:2612.02129 (Remus Nicoar\u0103 & Sorin Popa)",
+      "source_paper": "arXiv:2612.02129 (Remus Nicoară & Sorin Popa)",
       "contribution": "contributions/2026-12-02_commuting-square-subfactor-rigidity-weighted-graphs-and-hadamard-lean",
       "verifier": "contributions/2026-12-02_commuting-square-subfactor-rigidity-weighted-graphs-and-hadamard-lean/src/verify_commuting_square_rigidity.py",
       "lean_file": "contributions/2026-12-02_commuting-square-subfactor-rigidity-weighted-graphs-and-hadamard-lean/lean/CommutingSquareRigidity.lean",
@@ -15561,7 +15561,7 @@
     {
       "id": "LEM-2026-12-02-COMMUTING-SQUARE-HADAMARD-H4-BIUNITARITY-AND-JONES-SPECTRUM",
       "title": "Commuting-Square Subfactor Rigidity (arXiv:2612.02129, Nicoara & Popa): Zero-Axiom Lean 4 Biunitarity Certificate for Hadamard H_4 Commuting Square & Jones Index Spectrum Brackets",
-      "source_paper": "arXiv:2612.02129 (Remus Nicoar\u0103 & Sorin Popa)",
+      "source_paper": "arXiv:2612.02129 (Remus Nicoară & Sorin Popa)",
       "contribution": "contributions/2026-12-02_commuting-square-subfactor-rigidity-weighted-graphs-and-hadamard-lean",
       "verifier": "contributions/2026-12-02_commuting-square-subfactor-rigidity-weighted-graphs-and-hadamard-lean/src/verify_commuting_square_rigidity.py",
       "lean_file": "contributions/2026-12-02_commuting-square-subfactor-rigidity-weighted-graphs-and-hadamard-lean/lean/CommutingSquareRigidity.lean",
@@ -15927,7 +15927,7 @@
     {
       "id": "LEM-2026-12-02-ALPHA-LEAKAGE-L1-EXACT-C1-ALPHA2-MINPOLY-AND-BRACKET",
       "title": "Binary Maximal alpha-Leakage L1 Masks (arXiv:2612.01418, Joonas Paakkonen): Constructive Lean 4 Proof of 31c^2-40c+12=0 & Zero-Axiom c_1(2) Bracket",
-      "source_paper": "arXiv:2612.01418 (Joonas P\u00e4\u00e4kk\u00f6nen)",
+      "source_paper": "arXiv:2612.01418 (Joonas Pääkkönen)",
       "contribution": "contributions/2026-12-02_alpha-leakage-l1-optimal-masks-qsqrt7-threshold-and-infty-limit-lean",
       "verifier": "contributions/2026-12-02_alpha-leakage-l1-optimal-masks-qsqrt7-threshold-and-infty-limit-lean/src/verify_alpha_leakage_masks.py",
       "lean_file": "contributions/2026-12-02_alpha-leakage-l1-optimal-masks-qsqrt7-threshold-and-infty-limit-lean/lean/AlphaLeakageL1Masks.lean",
@@ -15938,7 +15938,7 @@
     {
       "id": "LEM-2026-12-02-ALPHA-LEAKAGE-INFTY-3PT-TRANSITION-AT-TWO-THIRDS",
       "title": "Binary Maximal alpha-Leakage L1 Masks (arXiv:2612.01418, Joonas Paakkonen): Exact alpha->inf 3-Point Leakage Formula & 5-Point Strict Improvement Above c=2/3",
-      "source_paper": "arXiv:2612.01418 (Joonas P\u00e4\u00e4kk\u00f6nen)",
+      "source_paper": "arXiv:2612.01418 (Joonas Pääkkönen)",
       "contribution": "contributions/2026-12-02_alpha-leakage-l1-optimal-masks-qsqrt7-threshold-and-infty-limit-lean",
       "verifier": "contributions/2026-12-02_alpha-leakage-l1-optimal-masks-qsqrt7-threshold-and-infty-limit-lean/src/verify_alpha_leakage_masks.py",
       "lean_file": "contributions/2026-12-02_alpha-leakage-l1-optimal-masks-qsqrt7-threshold-and-infty-limit-lean/lean/AlphaLeakageL1Masks.lean",
@@ -15949,7 +15949,7 @@
     {
       "id": "LEM-2026-12-02-HARTLEY-LEAKAGE-DISCRETE-PEAK-MOMENT-INEQUALITY-LEAN",
       "title": "Hartley-Type Maximal Leakage Law (arXiv:2612.01399, Joonas Paakkonen): Constructive Lean 4 Proof of Pointwise & Discrete Peak-Moment Inequality (lem:peak)",
-      "source_paper": "arXiv:2612.01399 (Joonas P\u00e4\u00e4kk\u00f6nen)",
+      "source_paper": "arXiv:2612.01399 (Joonas Pääkkönen)",
       "contribution": "contributions/2026-12-02_uniform-noise-maximal-leakage-hartley-law-peak-moment-lean",
       "verifier": "contributions/2026-12-02_uniform-noise-maximal-leakage-hartley-law-peak-moment-lean/src/verify_hartley_uniform_leakage.py",
       "lean_file": "contributions/2026-12-02_uniform-noise-maximal-leakage-hartley-law-peak-moment-lean/lean/HartleyUniformLeakage.lean",
@@ -15960,7 +15960,7 @@
     {
       "id": "LEM-2026-12-02-HARTLEY-LEAKAGE-L-GE-1-PLUS-L-OVER-4C-AND-CLASSICAL-LAWS",
       "title": "Hartley-Type Maximal Leakage Law (arXiv:2612.01399, Joonas Paakkonen): Constructive Proof of L >= 1 + l/(4c) & Zero-Axiom Strict Dominance Over Triangular/Laplace/Gaussian",
-      "source_paper": "arXiv:2612.01399 (Joonas P\u00e4\u00e4kk\u00f6nen)",
+      "source_paper": "arXiv:2612.01399 (Joonas Pääkkönen)",
       "contribution": "contributions/2026-12-02_uniform-noise-maximal-leakage-hartley-law-peak-moment-lean",
       "verifier": "contributions/2026-12-02_uniform-noise-maximal-leakage-hartley-law-peak-moment-lean/src/verify_hartley_uniform_leakage.py",
       "lean_file": "contributions/2026-12-02_uniform-noise-maximal-leakage-hartley-law-peak-moment-lean/lean/HartleyUniformLeakage.lean",
@@ -16468,8 +16468,8 @@
     },
     {
       "id": "LEM-2026-12-02-ONLINE-EXPLORATION-SHARP-5-TO-4-CLUSTER-ASSIGNMENTS-LEAN",
-      "title": "Constant-Competitive Online Graph Exploration (arXiv:2612.00170, Balig\u00e1cs\u2013Coester\u2013Zbysi\u0144ski): Unconditional 5 -> 4 (and 4k-4) Sharpening of lem:cluster-assignments in Lean 4",
-      "source_paper": "arXiv:2612.00170 (J\u00falia Balig\u00e1cs, Christian Coester & Marek Zbysi\u0144ski)",
+      "title": "Constant-Competitive Online Graph Exploration (arXiv:2612.00170, Baligács–Coester–Zbysiński): Unconditional 5 -> 4 (and 4k-4) Sharpening of lem:cluster-assignments in Lean 4",
+      "source_paper": "arXiv:2612.00170 (Júlia Baligács, Christian Coester & Marek Zbysiński)",
       "contribution": "contributions/2026-12-02_online-graph-exploration-exact-5-to-4-cluster-sharpening-lean",
       "verifier": "contributions/2026-12-02_online-graph-exploration-exact-5-to-4-cluster-sharpening-lean/src/verify_online_exploration_sharpening.py",
       "lean_file": "contributions/2026-12-02_online-graph-exploration-exact-5-to-4-cluster-sharpening-lean/lean/OnlineExplorationSharpening.lean",
@@ -16479,8 +16479,8 @@
     },
     {
       "id": "LEM-2026-12-02-ONLINE-EXPLORATION-TRACE-INVARIANT-AND-SHARPNESS-K50",
-      "title": "Constant-Competitive Online Graph Exploration (arXiv:2612.00170, Balig\u00e1cs\u2013Coester\u2013Zbysi\u0144ski): Execution-Trace Invariant, Eligible-Closeness Budget & Sharp 4k-4 Witnesses for k=2..50",
-      "source_paper": "arXiv:2612.00170 (J\u00falia Balig\u00e1cs, Christian Coester & Marek Zbysi\u0144ski)",
+      "title": "Constant-Competitive Online Graph Exploration (arXiv:2612.00170, Baligács–Coester–Zbysiński): Execution-Trace Invariant, Eligible-Closeness Budget & Sharp 4k-4 Witnesses for k=2..50",
+      "source_paper": "arXiv:2612.00170 (Júlia Baligács, Christian Coester & Marek Zbysiński)",
       "contribution": "contributions/2026-12-02_online-graph-exploration-exact-5-to-4-cluster-sharpening-lean",
       "verifier": "contributions/2026-12-02_online-graph-exploration-exact-5-to-4-cluster-sharpening-lean/src/verify_online_exploration_sharpening.py",
       "lean_file": "contributions/2026-12-02_online-graph-exploration-exact-5-to-4-cluster-sharpening-lean/lean/OnlineExplorationSharpening.lean",
@@ -16534,8 +16534,8 @@
     },
     {
       "id": "LEM-2026-12-02-SIX-VAR-PERSISTENCE-ROUNDING-DUALITY-AND-PROPAGATE-LEAN",
-      "title": "Persistence of Square-Free Monomial Ideals in Six Variables (arXiv:2612.01065, Cimpoea\u015f\u2013Nasernejad\u2013Qureshi\u2013Toledo): Constructive Lean 4 Proofs of lem:rounding, lem:propagate & prop:cube",
-      "source_paper": "arXiv:2612.01065 (Mircea Cimpoea\u015f, Mehrdad Nasernejad, Ayesha Asloob Qureshi & Jonathan T. Toledo)",
+      "title": "Persistence of Square-Free Monomial Ideals in Six Variables (arXiv:2612.01065, Cimpoeaş–Nasernejad–Qureshi–Toledo): Constructive Lean 4 Proofs of lem:rounding, lem:propagate & prop:cube",
+      "source_paper": "arXiv:2612.01065 (Mircea Cimpoeaş, Mehrdad Nasernejad, Ayesha Asloob Qureshi & Jonathan T. Toledo)",
       "contribution": "contributions/2026-12-02_six-var-squarefree-persistence-rounding-duality-propagate-and-32768-matching-lean",
       "verifier": "contributions/2026-12-02_six-var-squarefree-persistence-rounding-duality-propagate-and-32768-matching-lean/src/verify_six_var_persistence.py",
       "lean_file": "contributions/2026-12-02_six-var-squarefree-persistence-rounding-duality-propagate-and-32768-matching-lean/lean/SixVarMonomialPersistence.lean",
@@ -16545,8 +16545,8 @@
     },
     {
       "id": "LEM-2026-12-02-SIX-VAR-PERSISTENCE-ZERO-AXIOM-K3K3-AND-32768-GRAPH-AUDIT",
-      "title": "Persistence of Square-Free Monomial Ideals in Six Variables (arXiv:2612.01065, Cimpoea\u015f\u2013Nasernejad\u2013Qureshi\u2013Toledo): Zero-Axiom K_3+K_3/Case-3 Cert & Exhaustive 32,768-Graph lem:matching Audit",
-      "source_paper": "arXiv:2612.01065 (Mircea Cimpoea\u015f, Mehrdad Nasernejad, Ayesha Asloob Qureshi & Jonathan T. Toledo)",
+      "title": "Persistence of Square-Free Monomial Ideals in Six Variables (arXiv:2612.01065, Cimpoeaş–Nasernejad–Qureshi–Toledo): Zero-Axiom K_3+K_3/Case-3 Cert & Exhaustive 32,768-Graph lem:matching Audit",
+      "source_paper": "arXiv:2612.01065 (Mircea Cimpoeaş, Mehrdad Nasernejad, Ayesha Asloob Qureshi & Jonathan T. Toledo)",
       "contribution": "contributions/2026-12-02_six-var-squarefree-persistence-rounding-duality-propagate-and-32768-matching-lean",
       "verifier": "contributions/2026-12-02_six-var-squarefree-persistence-rounding-duality-propagate-and-32768-matching-lean/src/verify_six_var_persistence.py",
       "lean_file": "contributions/2026-12-02_six-var-squarefree-persistence-rounding-duality-propagate-and-32768-matching-lean/lean/SixVarMonomialPersistence.lean",
@@ -16644,7 +16644,7 @@
     },
     {
       "id": "LEM-2026-12-02-SYMPLECTIC-SPLITTING-WEYL-ADDITIVITY-AND-EXPONENT-GAP-LEAN",
-      "title": "Semilinear Symplectic Splitting & Self-Adjoint Atoms (arXiv:2612.01576, Hayata\u2013Tsushima): Constructive Lean 4 Proofs of eq:longest, ell=a+N & Even-H Telescoping",
+      "title": "Semilinear Symplectic Splitting & Self-Adjoint Atoms (arXiv:2612.01576, Hayata–Tsushima): Constructive Lean 4 Proofs of eq:longest, ell=a+N & Even-H Telescoping",
       "source_paper": "arXiv:2612.01576 (Tomoya Hayata & Takahiro Tsushima)",
       "contribution": "contributions/2026-12-02_symplectic-splitting-subspaces-weyl-additivity-even-h-and-zenodo-quartic-lean",
       "verifier": "contributions/2026-12-02_symplectic-splitting-subspaces-weyl-additivity-even-h-and-zenodo-quartic-lean/src/verify_symplectic_splitting_atoms.py",
@@ -16655,7 +16655,7 @@
     },
     {
       "id": "LEM-2026-12-02-SYMPLECTIC-SPLITTING-ZENODO-QUARTIC-AND-FINITE-FIELD-ENUM",
-      "title": "Semilinear Symplectic Splitting & Self-Adjoint Atoms (arXiv:2612.01576, Hayata\u2013Tsushima): Lean 4 Conjecture 7.3 Identity, W(C_6)/F_4 Cert & Direct F_2/F_3/F_4 Enumeration",
+      "title": "Semilinear Symplectic Splitting & Self-Adjoint Atoms (arXiv:2612.01576, Hayata–Tsushima): Lean 4 Conjecture 7.3 Identity, W(C_6)/F_4 Cert & Direct F_2/F_3/F_4 Enumeration",
       "source_paper": "arXiv:2612.01576 (Tomoya Hayata & Takahiro Tsushima)",
       "contribution": "contributions/2026-12-02_symplectic-splitting-subspaces-weyl-additivity-even-h-and-zenodo-quartic-lean",
       "verifier": "contributions/2026-12-02_symplectic-splitting-subspaces-weyl-additivity-even-h-and-zenodo-quartic-lean/src/verify_symplectic_splitting_atoms.py",
@@ -16716,7 +16716,7 @@
     },
     {
       "id": "LEM-2026-12-02-AUGMENTED-RANK-NTF-ROUNDING-SPLITTING-AND-DOMINANCE-LEAN",
-      "title": "Augmented-Rank Criterion for Normally Torsion-Freeness (arXiv:2612.01060, Nasernejad\u2013Toledo): Constructive Lean 4 Proofs of lem:rounding, cor:halving & Bound Dominance",
+      "title": "Augmented-Rank Criterion for Normally Torsion-Freeness (arXiv:2612.01060, Nasernejad–Toledo): Constructive Lean 4 Proofs of lem:rounding, cor:halving & Bound Dominance",
       "source_paper": "arXiv:2612.01060 (Mehrdad Nasernejad & Jonathan T. Toledo)",
       "contribution": "contributions/2026-12-02_augmented-rank-normally-torsion-free-rounding-and-odd-cycle-sharpness-lean",
       "verifier": "contributions/2026-12-02_augmented-rank-normally-torsion-free-rounding-and-odd-cycle-sharpness-lean/src/verify_augmented_rank_ntf.py",
@@ -16727,7 +16727,7 @@
     },
     {
       "id": "LEM-2026-12-02-AUGMENTED-RANK-NTF-ODD-CYCLE-SHARPNESS-AND-K44-F2-RANK",
-      "title": "Augmented-Rank Criterion for Normally Torsion-Freeness (arXiv:2612.01060, Nasernejad\u2013Toledo): Odd-Cycle Tightness Proof, K_{4,4} F_2 Rank Cert & C_5 Exhaustive Audit",
+      "title": "Augmented-Rank Criterion for Normally Torsion-Freeness (arXiv:2612.01060, Nasernejad–Toledo): Odd-Cycle Tightness Proof, K_{4,4} F_2 Rank Cert & C_5 Exhaustive Audit",
       "source_paper": "arXiv:2612.01060 (Mehrdad Nasernejad & Jonathan T. Toledo)",
       "contribution": "contributions/2026-12-02_augmented-rank-normally-torsion-free-rounding-and-odd-cycle-sharpness-lean",
       "verifier": "contributions/2026-12-02_augmented-rank-normally-torsion-free-rounding-and-odd-cycle-sharpness-lean/src/verify_augmented_rank_ntf.py",
@@ -16738,7 +16738,7 @@
     },
     {
       "id": "LEM-2026-12-02-WLP-MONOMIAL-ACI-OBS-HELPFUL-IDENTITIES-B-AND-KL-LEAN",
-      "title": "WLP Matrix Family for 3-Variable Monomial ACIs (arXiv:2612.00554, Booth\u2013Vraciu): Complete Lean 4 Proof of obs:helpful-identities(b) & (K,L) Bijection",
+      "title": "WLP Matrix Family for 3-Variable Monomial ACIs (arXiv:2612.00554, Booth–Vraciu): Complete Lean 4 Proof of obs:helpful-identities(b) & (K,L) Bijection",
       "source_paper": "arXiv:2612.00554 (Matthew Davidson Booth & Adela Vraciu)",
       "contribution": "contributions/2026-12-02_wlp-three-var-monomial-aci-matrix-obs-identities-and-det-minus-k-lean",
       "verifier": "contributions/2026-12-02_wlp-three-var-monomial-aci-matrix-obs-identities-and-det-minus-k-lean/src/verify_wlp_monomial_aci_matrix.py",
@@ -16749,7 +16749,7 @@
     },
     {
       "id": "LEM-2026-12-02-WLP-MONOMIAL-ACI-ZERO-AXIOM-NONVANISHING-AND-14X14-DET-AUDIT",
-      "title": "WLP Matrix Family for 3-Variable Monomial ACIs (arXiv:2612.00554, Booth\u2013Vraciu): Zero-Axiom Theorem detA Nonvanishing & 24-Matrix Pure-Q Determinant Audit",
+      "title": "WLP Matrix Family for 3-Variable Monomial ACIs (arXiv:2612.00554, Booth–Vraciu): Zero-Axiom Theorem detA Nonvanishing & 24-Matrix Pure-Q Determinant Audit",
       "source_paper": "arXiv:2612.00554 (Matthew Davidson Booth & Adela Vraciu)",
       "contribution": "contributions/2026-12-02_wlp-three-var-monomial-aci-matrix-obs-identities-and-det-minus-k-lean",
       "verifier": "contributions/2026-12-02_wlp-three-var-monomial-aci-matrix-obs-identities-and-det-minus-k-lean/src/verify_wlp_monomial_aci_matrix.py",
@@ -16760,7 +16760,7 @@
     },
     {
       "id": "LEM-2026-12-02-BCH-GOOD-ZEROSETS-DERIVATIVE-AND-TRACE-THEOREMS-LEAN",
-      "title": "BCH Codes With Determined Minimum Distances (arXiv:2612.01079, Xie\u2013Chen\u2013Cao\u2013Luo): Constructive Lean 4 Proofs of Theorems 2.1 & 2.2 Derivative Engines",
+      "title": "BCH Codes With Determined Minimum Distances (arXiv:2612.01079, Xie–Chen–Cao–Luo): Constructive Lean 4 Proofs of Theorems 2.1 & 2.2 Derivative Engines",
       "source_paper": "arXiv:2612.01079 (Ziyan Xie, Hao Chen, Xiwang Cao & Gaojun Luo)",
       "contribution": "contributions/2026-12-02_bch-codes-determined-min-distances-good-zerosets-and-trace-pullback-lean",
       "verifier": "contributions/2026-12-02_bch-codes-determined-min-distances-good-zerosets-and-trace-pullback-lean/src/verify_bch_good_zerosets.py",
@@ -16771,7 +16771,7 @@
     },
     {
       "id": "LEM-2026-12-02-BCH-GOOD-ZEROSETS-F16-TRACE-PULLBACK-AND-VANDERMONDE-AUDIT",
-      "title": "BCH Codes With Determined Minimum Distances (arXiv:2612.01079, Xie\u2013Chen\u2013Cao\u2013Luo): Lemma 2.1 Kernel, F_{16} Weight-4/8 Cert & Explicit Finite-Field BCH Audit",
+      "title": "BCH Codes With Determined Minimum Distances (arXiv:2612.01079, Xie–Chen–Cao–Luo): Lemma 2.1 Kernel, F_{16} Weight-4/8 Cert & Explicit Finite-Field BCH Audit",
       "source_paper": "arXiv:2612.01079 (Ziyan Xie, Hao Chen, Xiwang Cao & Gaojun Luo)",
       "contribution": "contributions/2026-12-02_bch-codes-determined-min-distances-good-zerosets-and-trace-pullback-lean",
       "verifier": "contributions/2026-12-02_bch-codes-determined-min-distances-good-zerosets-and-trace-pullback-lean/src/verify_bch_good_zerosets.py",
@@ -16782,8 +16782,8 @@
     },
     {
       "id": "LEM-2026-12-02-ICIS-MILNOR-BUCHSBAUM-RIM-SUMMATION-BY-PARTS-AND-BLOWUP-LEAN",
-      "title": "Algebraic Milnor Number Formula for ICIS (arXiv:2612.00703, Morgado\u2013Seade): Complete Lean 4 Proofs of t:main <-> p:geometric & Blow-Up Expansion",
-      "source_paper": "arXiv:2612.00703 (Michelle F. Z. Morgado & Jos\u00e9 Seade)",
+      "title": "Algebraic Milnor Number Formula for ICIS (arXiv:2612.00703, Morgado–Seade): Complete Lean 4 Proofs of t:main <-> p:geometric & Blow-Up Expansion",
+      "source_paper": "arXiv:2612.00703 (Michelle F. Z. Morgado & José Seade)",
       "contribution": "contributions/2026-12-02_icis-milnor-number-buchsbaum-rim-summation-by-parts-and-blowup-lean",
       "verifier": "contributions/2026-12-02_icis-milnor-number-buchsbaum-rim-summation-by-parts-and-blowup-lean/src/verify_milnor_buchsbaum_rim.py",
       "lean_file": "contributions/2026-12-02_icis-milnor-number-buchsbaum-rim-summation-by-parts-and-blowup-lean/lean/MilnorBuchsbaumRim.lean",
@@ -16793,8 +16793,8 @@
     },
     {
       "id": "LEM-2026-12-02-ICIS-MILNOR-ZERO-AXIOM-CERT-AND-DIRECT-MONOMIAL-COLENGTH-AUDIT",
-      "title": "Algebraic Milnor Number Formula for ICIS (arXiv:2612.00703, Morgado\u2013Seade): Zero-Axiom ICIS Cert & First-Principles Buchsbaum-Rim Monomial-Colength Audit",
-      "source_paper": "arXiv:2612.00703 (Michelle F. Z. Morgado & Jos\u00e9 Seade)",
+      "title": "Algebraic Milnor Number Formula for ICIS (arXiv:2612.00703, Morgado–Seade): Zero-Axiom ICIS Cert & First-Principles Buchsbaum-Rim Monomial-Colength Audit",
+      "source_paper": "arXiv:2612.00703 (Michelle F. Z. Morgado & José Seade)",
       "contribution": "contributions/2026-12-02_icis-milnor-number-buchsbaum-rim-summation-by-parts-and-blowup-lean",
       "verifier": "contributions/2026-12-02_icis-milnor-number-buchsbaum-rim-summation-by-parts-and-blowup-lean/src/verify_milnor_buchsbaum_rim.py",
       "lean_file": "contributions/2026-12-02_icis-milnor-number-buchsbaum-rim-summation-by-parts-and-blowup-lean/lean/MilnorBuchsbaumRim.lean",
@@ -16804,7 +16804,7 @@
     },
     {
       "id": "LEM-2026-12-02-MORSE-DG-TAYLOR-SIGN-ANTICOMM-AND-ASSOC-COCYCLE-LEAN",
-      "title": "DG-Resolutions via Discrete Morse Theory (arXiv:2612.00634, Buchanan\u2013Chau\u2013Mermin): Complete Lean 4 Proofs of Notation n:sign Graded Anticommutativity & Associativity Cocycle",
+      "title": "DG-Resolutions via Discrete Morse Theory (arXiv:2612.00634, Buchanan–Chau–Mermin): Complete Lean 4 Proofs of Notation n:sign Graded Anticommutativity & Associativity Cocycle",
       "source_paper": "arXiv:2612.00634 (Reid Buchanan, Trung Chau & Jeffrey Mermin)",
       "contribution": "contributions/2026-12-02_dg-resolutions-discrete-morse-taylor-sign-mdeg-cocycles-and-matching-lean",
       "verifier": "contributions/2026-12-02_dg-resolutions-discrete-morse-taylor-sign-mdeg-cocycles-and-matching-lean/src/verify_morse_dg_taylor.py",
@@ -16815,7 +16815,7 @@
     },
     {
       "id": "LEM-2026-12-02-MORSE-DG-TAYLOR-MDEG-COCYCLE-AND-EXHAUSTIVE-P6-LEIBNIZ-AUDIT",
-      "title": "DG-Resolutions via Discrete Morse Theory (arXiv:2612.00634, Buchanan\u2013Chau\u2013Mermin): Multidegree Cocycle, Complete C_3/P_4/P_5 Morse Matchings & 1,024-Pair P_6 Leibniz Audit",
+      "title": "DG-Resolutions via Discrete Morse Theory (arXiv:2612.00634, Buchanan–Chau–Mermin): Multidegree Cocycle, Complete C_3/P_4/P_5 Morse Matchings & 1,024-Pair P_6 Leibniz Audit",
       "source_paper": "arXiv:2612.00634 (Reid Buchanan, Trung Chau & Jeffrey Mermin)",
       "contribution": "contributions/2026-12-02_dg-resolutions-discrete-morse-taylor-sign-mdeg-cocycles-and-matching-lean",
       "verifier": "contributions/2026-12-02_dg-resolutions-discrete-morse-taylor-sign-mdeg-cocycles-and-matching-lean/src/verify_morse_dg_taylor.py",
@@ -16870,8 +16870,8 @@
     },
     {
       "id": "LEM-2026-12-02-GENERAL-POSITION-DIAM3-INDEPENDENT-CLIQUE-AND-P5-SHARPNESS-LEAN",
-      "title": "General Position in G(n,p) (arXiv:2612.00421, Eide\u2013Pra\u0142at): Constructive Metric Proof of lem:small_diameter, Clique GP & P_5 (diam=4) Sharpness Cert",
-      "source_paper": "arXiv:2612.00421 (Austin Eide & Pawe\u0142 Pra\u0142at)",
+      "title": "General Position in G(n,p) (arXiv:2612.00421, Eide–Prałat): Constructive Metric Proof of lem:small_diameter, Clique GP & P_5 (diam=4) Sharpness Cert",
+      "source_paper": "arXiv:2612.00421 (Austin Eide & Paweł Prałat)",
       "contribution": "contributions/2026-12-02_random-graph-general-position-diam3-sharpness-and-sawtooth-jumps-lean",
       "verifier": "contributions/2026-12-02_random-graph-general-position-diam3-sharpness-and-sawtooth-jumps-lean/src/verify_general_position_sawtooth.py",
       "lean_file": "contributions/2026-12-02_random-graph-general-position-diam3-sharpness-and-sawtooth-jumps-lean/lean/GeneralPositionSawtooth.lean",
@@ -16881,8 +16881,8 @@
     },
     {
       "id": "LEM-2026-12-02-GENERAL-POSITION-SAWTOOTH-JUMPS-AND-10-GRAPH-BFS-GP-AUDIT",
-      "title": "General Position in G(n,p) (arXiv:2612.00421, Eide\u2013Pra\u0142at): Exact Sawtooth Jump 1/(2k+1) & Half-Width 1/(4k+2) Proofs + 10-Graph BFS/GP Audit",
-      "source_paper": "arXiv:2612.00421 (Austin Eide & Pawe\u0142 Pra\u0142at)",
+      "title": "General Position in G(n,p) (arXiv:2612.00421, Eide–Prałat): Exact Sawtooth Jump 1/(2k+1) & Half-Width 1/(4k+2) Proofs + 10-Graph BFS/GP Audit",
+      "source_paper": "arXiv:2612.00421 (Austin Eide & Paweł Prałat)",
       "contribution": "contributions/2026-12-02_random-graph-general-position-diam3-sharpness-and-sawtooth-jumps-lean",
       "verifier": "contributions/2026-12-02_random-graph-general-position-diam3-sharpness-and-sawtooth-jumps-lean/src/verify_general_position_sawtooth.py",
       "lean_file": "contributions/2026-12-02_random-graph-general-position-diam3-sharpness-and-sawtooth-jumps-lean/lean/GeneralPositionSawtooth.lean",
@@ -16892,7 +16892,7 @@
     },
     {
       "id": "LEM-2026-12-02-SHAPLEY-RAO-PARITY-GAP-CLOSED-FORMS-AND-ENDLAYER-EXCESS-LEAN",
-      "title": "Price of Exact Shapley Values (arXiv:2612.00325, Uribarri\u2013Matakos): Exact Rao Parity Gap C(n-1, ceil(t/2)), t=2,3,4 Closed Forms & End-Layer Excess in Lean 4",
+      "title": "Price of Exact Shapley Values (arXiv:2612.00325, Uribarri–Matakos): Exact Rao Parity Gap C(n-1, ceil(t/2)), t=2,3,4 Closed Forms & End-Layer Excess in Lean 4",
       "source_paper": "arXiv:2612.00325 (Gonzalo Uribarri & Antonis Matakos)",
       "contribution": "contributions/2026-12-02_exact-shapley-rao-lower-bound-gap-endlayer-excess-and-hermite-lean",
       "verifier": "contributions/2026-12-02_exact-shapley-rao-lower-bound-gap-endlayer-excess-and-hermite-lean/src/verify_exact_shapley_rao_hermite.py",
@@ -16903,7 +16903,7 @@
     },
     {
       "id": "LEM-2026-12-02-SHAPLEY-CUBIC-HERMITE-H22-RECOVERY-AND-ORDER5-SHARPNESS-AUDIT",
-      "title": "Price of Exact Shapley Values (arXiv:2612.00325, Uribarri\u2013Matakos): Cubic Hermite Proof, Zero-Axiom R(14,4)=184 Cert, 57-Basis Audit & Order-5 Witness",
+      "title": "Price of Exact Shapley Values (arXiv:2612.00325, Uribarri–Matakos): Cubic Hermite Proof, Zero-Axiom R(14,4)=184 Cert, 57-Basis Audit & Order-5 Witness",
       "source_paper": "arXiv:2612.00325 (Gonzalo Uribarri & Antonis Matakos)",
       "contribution": "contributions/2026-12-02_exact-shapley-rao-lower-bound-gap-endlayer-excess-and-hermite-lean",
       "verifier": "contributions/2026-12-02_exact-shapley-rao-lower-bound-gap-endlayer-excess-and-hermite-lean/src/verify_exact_shapley_rao_hermite.py",
@@ -16938,7 +16938,7 @@
       "id": "LEM-2026-12-02-14738",
       "date": "2026-12-02",
       "source": "arXiv:2612.00809",
-      "name": "GlnHypergeometricSupercongruencesSharp (20 Lean 4.36.0 theorems, 0 Classical.choice \u2014 2,000/2,000 Milestone)",
+      "name": "GlnHypergeometricSupercongruencesSharp (20 Lean 4.36.0 theorems, 0 Classical.choice — 2,000/2,000 Milestone)",
       "statement": "Strictly upgrades Ichino-Prasanna (arXiv:2612.00809) supercongruence modulus from p^m to p^{e_m-e_0} via contiguous zero-digit gap involution across [e_0, e_m-1] (yielding exponential 2^g-1 -> 1 summand collapse for GL_{p^g}), proves universal (1-z) | S_{n,p,m}(z), gives explicit Prop. 3.2 exponent, and certifies Z[q] cyclotomic divisibility & Sec. 2/5 multiplicity-one.",
       "lean_file": "contributions/2026-12-02_gln_hypergeometric_supercongruences_sharp/lean/GlnHypergeometricSupercongruencesSharp.lean",
       "verifier": "contributions/2026-12-02_gln_hypergeometric_supercongruences_sharp/src/verify_gln_hypergeometric_supercongruences_sharp.py",
@@ -16976,8 +16976,8 @@
     },
     {
       "id": "LEM-2026-12-02-OZONE-B2-MATRIX-H-PFAFFIAN-DET-AND-NAKAYAMA-HDET-LEAN",
-      "title": "Quantized Type B_2 Ozone Groups (arXiv:2612.02070, G\u00f3mez\u2013Venegas): Exact Skew-Orthogonality, Pfaffian Determinant & Nakayama hdet Triviality in Lean 4",
-      "source_paper": "arXiv:2612.02070 (James G\u00f3mez & Helbert Venegas)",
+      "title": "Quantized Type B_2 Ozone Groups (arXiv:2612.02070, Gómez–Venegas): Exact Skew-Orthogonality, Pfaffian Determinant & Nakayama hdet Triviality in Lean 4",
+      "source_paper": "arXiv:2612.02070 (James Gómez & Helbert Venegas)",
       "contribution": "contributions/2026-12-02_ozone-b2-commutation-pfaffian-nakayama-and-gorenstein-quadrants-lean",
       "verifier": "contributions/2026-12-02_ozone-b2-commutation-pfaffian-nakayama-and-gorenstein-quadrants-lean/src/verify_ozone_b2_gorenstein.py",
       "lean_file": "contributions/2026-12-02_ozone-b2-commutation-pfaffian-nakayama-and-gorenstein-quadrants-lean/lean/OzoneB2Gorenstein.lean",
@@ -16987,8 +16987,8 @@
     },
     {
       "id": "LEM-2026-12-02-OZONE-B2-GORENSTEIN-IMPLICATIONS-QUADRANTS-AND-LATTICE-AUDIT",
-      "title": "Quantized Type B_2 Ozone Groups (arXiv:2612.02070, G\u00f3mez\u2013Venegas): Zero-Axiom 4-Quadrant Independence Cert, Implication Graph & Modular Lattice Audit",
-      "source_paper": "arXiv:2612.02070 (James G\u00f3mez & Helbert Venegas)",
+      "title": "Quantized Type B_2 Ozone Groups (arXiv:2612.02070, Gómez–Venegas): Zero-Axiom 4-Quadrant Independence Cert, Implication Graph & Modular Lattice Audit",
+      "source_paper": "arXiv:2612.02070 (James Gómez & Helbert Venegas)",
       "contribution": "contributions/2026-12-02_ozone-b2-commutation-pfaffian-nakayama-and-gorenstein-quadrants-lean",
       "verifier": "contributions/2026-12-02_ozone-b2-commutation-pfaffian-nakayama-and-gorenstein-quadrants-lean/src/verify_ozone_b2_gorenstein.py",
       "lean_file": "contributions/2026-12-02_ozone-b2-commutation-pfaffian-nakayama-and-gorenstein-quadrants-lean/lean/OzoneB2Gorenstein.lean",
@@ -16998,7 +16998,7 @@
     },
     {
       "id": "LEM-2026-12-02-CENTRAL-CODIMENSIONS-LIE-TELESCOPE-AND-SHARPNESS-E2-A7-LEAN",
-      "title": "Central & Proper Central Codimensions (arXiv:2612.02282, Cota\u2013Veiga): Constructive Lie-Nilpotent Telescope & All-n E_2/A_7 Sharpness Proofs in Lean 4",
+      "title": "Central & Proper Central Codimensions (arXiv:2612.02282, Cota–Veiga): Constructive Lie-Nilpotent Telescope & All-n E_2/A_7 Sharpness Proofs in Lean 4",
       "source_paper": "arXiv:2612.02282 (Wesley Quaresma Cota & Filiphe Veiga)",
       "contribution": "contributions/2026-12-02_central-proper-codimensions-lie-telescope-and-grassmann-sharpness-lean",
       "verifier": "contributions/2026-12-02_central-proper-codimensions-lie-telescope-and-grassmann-sharpness-lean/src/verify_central_codimensions_lie.py",
@@ -17009,7 +17009,7 @@
     },
     {
       "id": "LEM-2026-12-02-CENTRAL-CODIMENSIONS-GRASSMANN-CERT-AND-DIRECT-E2-RANK-AUDIT",
-      "title": "Central & Proper Central Codimensions (arXiv:2612.02282, Cota\u2013Veiga): Zero-Axiom E_{2k} Cert & First-Principles Q-Rank Audit on E_2 (n=3,4)",
+      "title": "Central & Proper Central Codimensions (arXiv:2612.02282, Cota–Veiga): Zero-Axiom E_{2k} Cert & First-Principles Q-Rank Audit on E_2 (n=3,4)",
       "source_paper": "arXiv:2612.02282 (Wesley Quaresma Cota & Filiphe Veiga)",
       "contribution": "contributions/2026-12-02_central-proper-codimensions-lie-telescope-and-grassmann-sharpness-lean",
       "verifier": "contributions/2026-12-02_central-proper-codimensions-lie-telescope-and-grassmann-sharpness-lean/src/verify_central_codimensions_lie.py",
@@ -17021,7 +17021,7 @@
     {
       "id": "LEM-2026-12-02-AERIAL-COVERAGE-6D-TO-4D-MINKOWSKI-N32-SHARPENING-LEAN",
       "title": "Optimal Aerial Coverage (arXiv:2612.01700, Aichholzer et al.): Unconditional 6D->4D Minkowski Lifting Improving Lemma lem:|E| from O(n^{5/3}) to O(n^{3/2})",
-      "source_paper": "arXiv:2612.01700 (O. Aichholzer, L. E. Caraballo, J. M. D\u00edaz-B\u00e1\u00f1ez & R. Fabila-Monroy)",
+      "source_paper": "arXiv:2612.01700 (O. Aichholzer, L. E. Caraballo, J. M. Díaz-Báñez & R. Fabila-Monroy)",
       "contribution": "contributions/2026-12-02_aerial-coverage-4d-minkowski-lifting-n32-sharpening-and-past-cone-repair-lean",
       "verifier": "contributions/2026-12-02_aerial-coverage-4d-minkowski-lifting-n32-sharpening-and-past-cone-repair-lean/src/verify_aerial_4d_minkowski.py",
       "lean_file": "contributions/2026-12-02_aerial-coverage-4d-minkowski-lifting-n32-sharpening-and-past-cone-repair-lean/lean/Aerial4DMinkowski.lean",
@@ -17032,7 +17032,7 @@
     {
       "id": "LEM-2026-12-02-AERIAL-COVERAGE-PAST-LIGHTCONE-REPAIR-AND-TRANSITIVITY-LEAN",
       "title": "Optimal Aerial Coverage (arXiv:2612.01700, Aichholzer et al.): Past-Light-Cone Bug Repair, 2D Cauchy-Schwarz Transitivity & 10,000-Pair Audit",
-      "source_paper": "arXiv:2612.01700 (O. Aichholzer, L. E. Caraballo, J. M. D\u00edaz-B\u00e1\u00f1ez & R. Fabila-Monroy)",
+      "source_paper": "arXiv:2612.01700 (O. Aichholzer, L. E. Caraballo, J. M. Díaz-Báñez & R. Fabila-Monroy)",
       "contribution": "contributions/2026-12-02_aerial-coverage-4d-minkowski-lifting-n32-sharpening-and-past-cone-repair-lean",
       "verifier": "contributions/2026-12-02_aerial-coverage-4d-minkowski-lifting-n32-sharpening-and-past-cone-repair-lean/src/verify_aerial_4d_minkowski.py",
       "lean_file": "contributions/2026-12-02_aerial-coverage-4d-minkowski-lifting-n32-sharpening-and-past-cone-repair-lean/lean/Aerial4DMinkowski.lean",
@@ -17042,7 +17042,7 @@
     },
     {
       "id": "LEM-2026-12-02-HYPERELLIPTIC-TWISTS-GENUS2-INVOLUTION-AND-PALINDROMIC-DISC-LEAN",
-      "title": "Hyperelliptic Curve Twists (arXiv:2612.01623, Chan\u2013Kim\u2013Lupoian\u2013Mamachan): Exact Genus-2 Involution Point & Palindromic Cubic Discriminant in Lean 4",
+      "title": "Hyperelliptic Curve Twists (arXiv:2612.01623, Chan–Kim–Lupoian–Mamachan): Exact Genus-2 Involution Point & Palindromic Cubic Discriminant in Lean 4",
       "source_paper": "arXiv:2612.01623 (Stephanie Chan, Seoyoung Kim, Elvira Lupoian & Riya Parankimamvila Mamachan)",
       "contribution": "contributions/2026-12-02_hyperelliptic-quadratic-twists-involution-palindromic-and-rank11-lean",
       "verifier": "contributions/2026-12-02_hyperelliptic-quadratic-twists-involution-palindromic-and-rank11-lean/src/verify_hyperelliptic_twists.py",
@@ -17053,7 +17053,7 @@
     },
     {
       "id": "LEM-2026-12-02-HYPERELLIPTIC-TWISTS-FOUR-POINT-QUARTIC-AND-RANK11-CERT-AUDIT",
-      "title": "Hyperelliptic Curve Twists (arXiv:2612.01623, Chan\u2013Kim\u2013Lupoian\u2013Mamachan): 4-Point f(x^4) Twist Identity, Zero-Axiom (1,-33) Cert & 80-Point Rational Audit",
+      "title": "Hyperelliptic Curve Twists (arXiv:2612.01623, Chan–Kim–Lupoian–Mamachan): 4-Point f(x^4) Twist Identity, Zero-Axiom (1,-33) Cert & 80-Point Rational Audit",
       "source_paper": "arXiv:2612.01623 (Stephanie Chan, Seoyoung Kim, Elvira Lupoian & Riya Parankimamvila Mamachan)",
       "contribution": "contributions/2026-12-02_hyperelliptic-quadratic-twists-involution-palindromic-and-rank11-lean",
       "verifier": "contributions/2026-12-02_hyperelliptic-quadratic-twists-involution-palindromic-and-rank11-lean/src/verify_hyperelliptic_twists.py",
@@ -17086,7 +17086,7 @@
     },
     {
       "id": "LEM-2026-12-02-QUATERNION-PDET-CONJ-MUL-AND-HERM2X2-ADJUGATE-LEAN",
-      "title": "Quaternion P-Determinant Moore-Penrose Inverse (arXiv:2612.01799, Gao\u2013Wang): Constructive H(Z) Anti-Involution & 2x2 Hermitian Adjugate in Lean 4",
+      "title": "Quaternion P-Determinant Moore-Penrose Inverse (arXiv:2612.01799, Gao–Wang): Constructive H(Z) Anti-Involution & 2x2 Hermitian Adjugate in Lean 4",
       "source_paper": "arXiv:2612.01799 (Jiale Gao & Qing-Wen Wang)",
       "contribution": "contributions/2026-12-02_quaternion-p-determinant-moore-penrose-adjugate-and-faddeev-audit-lean",
       "verifier": "contributions/2026-12-02_quaternion-p-determinant-moore-penrose-adjugate-and-faddeev-audit-lean/src/verify_quaternion_pdet_mp.py",
@@ -17097,7 +17097,7 @@
     },
     {
       "id": "LEM-2026-12-02-QUATERNION-PDET-ZERO-AXIOM-PENROSE-AND-3X3-HQ-AUDIT",
-      "title": "Quaternion P-Determinant Moore-Penrose Inverse (arXiv:2612.01799, Gao\u2013Wang): Zero-Axiom 2x2 Penrose Cert & Exact 2x2/3x3 H(Q) Faddeev Audit",
+      "title": "Quaternion P-Determinant Moore-Penrose Inverse (arXiv:2612.01799, Gao–Wang): Zero-Axiom 2x2 Penrose Cert & Exact 2x2/3x3 H(Q) Faddeev Audit",
       "source_paper": "arXiv:2612.01799 (Jiale Gao & Qing-Wen Wang)",
       "contribution": "contributions/2026-12-02_quaternion-p-determinant-moore-penrose-adjugate-and-faddeev-audit-lean",
       "verifier": "contributions/2026-12-02_quaternion-p-determinant-moore-penrose-adjugate-and-faddeev-audit-lean/src/verify_quaternion_pdet_mp.py",
@@ -17130,8 +17130,8 @@
     },
     {
       "id": "LEM-2026-12-02-INVENTORY-TRADING-PROP-INTERVAL-FEAS-ONE-STEP-IFF-LEAN",
-      "title": "Inventory Trading Under Exogenous Interventions (arXiv:2612.02195, Meunier\u2013Sossou Edou): Constructive Proof of prop:interval-feas Equivalence in Lean 4",
-      "source_paper": "arXiv:2612.02195 (Fr\u00e9d\u00e9ric Meunier & Rose Sossou Edou)",
+      "title": "Inventory Trading Under Exogenous Interventions (arXiv:2612.02195, Meunier–Sossou Edou): Constructive Proof of prop:interval-feas Equivalence in Lean 4",
+      "source_paper": "arXiv:2612.02195 (Frédéric Meunier & Rose Sossou Edou)",
       "contribution": "contributions/2026-12-02_inventory-trading-exogenous-interventions-interval-feas-and-clamping-lean",
       "verifier": "contributions/2026-12-02_inventory-trading-exogenous-interventions-interval-feas-and-clamping-lean/src/verify_inventory_trading_feas.py",
       "lean_file": "contributions/2026-12-02_inventory-trading-exogenous-interventions-interval-feas-and-clamping-lean/lean/InventoryTradingFeas.lean",
@@ -17141,8 +17141,8 @@
     },
     {
       "id": "LEM-2026-12-02-INVENTORY-TRADING-THM-STRUC-CLAMPING-AND-EXACT-DP-AUDIT",
-      "title": "Inventory Trading Under Exogenous Interventions (arXiv:2612.02195, Meunier\u2013Sossou Edou): Theorem thm:struc Clamping Feasibility, Zero-Axiom Cert & 48-Instance DP Audit",
-      "source_paper": "arXiv:2612.02195 (Fr\u00e9d\u00e9ric Meunier & Rose Sossou Edou)",
+      "title": "Inventory Trading Under Exogenous Interventions (arXiv:2612.02195, Meunier–Sossou Edou): Theorem thm:struc Clamping Feasibility, Zero-Axiom Cert & 48-Instance DP Audit",
+      "source_paper": "arXiv:2612.02195 (Frédéric Meunier & Rose Sossou Edou)",
       "contribution": "contributions/2026-12-02_inventory-trading-exogenous-interventions-interval-feas-and-clamping-lean",
       "verifier": "contributions/2026-12-02_inventory-trading-exogenous-interventions-interval-feas-and-clamping-lean/src/verify_inventory_trading_feas.py",
       "lean_file": "contributions/2026-12-02_inventory-trading-exogenous-interventions-interval-feas-and-clamping-lean/lean/InventoryTradingFeas.lean",
@@ -17152,8 +17152,8 @@
     },
     {
       "id": "LEM-2026-12-02-LOGIC-GNN-EQ-COUNT-DISCRETIZATION-AND-VOTE-ALLOCATION-LEAN",
-      "title": "Logic Gate GNNs (arXiv:2612.02147, Xu\u2013Katzke\u2013M\u00fcller): Exact eq:count Discretization & Constructive Greedy Vote-Allocation Soundness/Completeness in Lean 4",
-      "source_paper": "arXiv:2612.02147 (Dehn Xu, Tim Katzke & Emmanuel M\u00fcller)",
+      "title": "Logic Gate GNNs (arXiv:2612.02147, Xu–Katzke–Müller): Exact eq:count Discretization & Constructive Greedy Vote-Allocation Soundness/Completeness in Lean 4",
+      "source_paper": "arXiv:2612.02147 (Dehn Xu, Tim Katzke & Emmanuel Müller)",
       "contribution": "contributions/2026-12-02_logic-gate-gnn-count-preserving-discretization-and-vote-allocation-lean",
       "verifier": "contributions/2026-12-02_logic-gate-gnn-count-preserving-discretization-and-vote-allocation-lean/src/verify_logic_gate_gnn_rules.py",
       "lean_file": "contributions/2026-12-02_logic-gate-gnn-count-preserving-discretization-and-vote-allocation-lean/lean/LogicGateGNNRules.lean",
@@ -17163,8 +17163,8 @@
     },
     {
       "id": "LEM-2026-12-02-LOGIC-GNN-COMPLEMENT-DUALITY-AND-END-TO-END-RULE-AUDIT",
-      "title": "Logic Gate GNNs (arXiv:2612.02147, Xu\u2013Katzke\u2013M\u00fcller): Complement-Vote Duality, Zero-Axiom Quarter-Grid Cert & 1,620-Triple / 6-Node Audit",
-      "source_paper": "arXiv:2612.02147 (Dehn Xu, Tim Katzke & Emmanuel M\u00fcller)",
+      "title": "Logic Gate GNNs (arXiv:2612.02147, Xu–Katzke–Müller): Complement-Vote Duality, Zero-Axiom Quarter-Grid Cert & 1,620-Triple / 6-Node Audit",
+      "source_paper": "arXiv:2612.02147 (Dehn Xu, Tim Katzke & Emmanuel Müller)",
       "contribution": "contributions/2026-12-02_logic-gate-gnn-count-preserving-discretization-and-vote-allocation-lean",
       "verifier": "contributions/2026-12-02_logic-gate-gnn-count-preserving-discretization-and-vote-allocation-lean/src/verify_logic_gate_gnn_rules.py",
       "lean_file": "contributions/2026-12-02_logic-gate-gnn-count-preserving-discretization-and-vote-allocation-lean/lean/LogicGateGNNRules.lean",
@@ -17175,7 +17175,7 @@
     {
       "id": "LEM-2026-12-02-QUDIT-LGT-UNARY-TOFFOLI-AND-PREFACTOR-BREAKEVEN-LEAN",
       "title": "Qudit (2+1)D Z_d LGT (arXiv:2612.02264, Godwood et al.): Constructive eq:unary-internal-nodes & eq:prefactor-break-even Equivalence in Lean 4",
-      "source_paper": "arXiv:2612.02264 (Samuel Godwood, Do\u011fa Murat K\u00fcrk\u00e7\u00fco\u011flu, Gabriel N. Perdue & Alessandro Roggero)",
+      "source_paper": "arXiv:2612.02264 (Samuel Godwood, Doğa Murat Kürkçüoğlu, Gabriel N. Perdue & Alessandro Roggero)",
       "contribution": "contributions/2026-12-02_qudit-zd-lattice-gauge-unary-toffoli-breakeven-and-ceiling-shift-lean",
       "verifier": "contributions/2026-12-02_qudit-zd-lattice-gauge-unary-toffoli-breakeven-and-ceiling-shift-lean/src/verify_qudit_lgt_resources.py",
       "lean_file": "contributions/2026-12-02_qudit-zd-lattice-gauge-unary-toffoli-breakeven-and-ceiling-shift-lean/lean/QuditLGTResources.lean",
@@ -17186,7 +17186,7 @@
     {
       "id": "LEM-2026-12-02-QUDIT-LGT-ANALYTICAL-CEILING-SHIFT-BOUND-AND-40-REGIME-AUDIT",
       "title": "Qudit (2+1)D Z_d LGT (arXiv:2612.02264, Godwood et al.): Analytical < 1/L <= 0.05 Integer-Ceiling Shift Proof & 40-Regime Exact Fraction Audit",
-      "source_paper": "arXiv:2612.02264 (Samuel Godwood, Do\u011fa Murat K\u00fcrk\u00e7\u00fco\u011flu, Gabriel N. Perdue & Alessandro Roggero)",
+      "source_paper": "arXiv:2612.02264 (Samuel Godwood, Doğa Murat Kürkçüoğlu, Gabriel N. Perdue & Alessandro Roggero)",
       "contribution": "contributions/2026-12-02_qudit-zd-lattice-gauge-unary-toffoli-breakeven-and-ceiling-shift-lean",
       "verifier": "contributions/2026-12-02_qudit-zd-lattice-gauge-unary-toffoli-breakeven-and-ceiling-shift-lean/src/verify_qudit_lgt_resources.py",
       "lean_file": "contributions/2026-12-02_qudit-zd-lattice-gauge-unary-toffoli-breakeven-and-ceiling-shift-lean/lean/QuditLGTResources.lean",
@@ -17208,7 +17208,7 @@
       "id": "LEM-2026-12-02-14743",
       "date": "2026-12-02",
       "source": "arXiv:2612.00708",
-      "name": "L38GaloisTameInertiaSharp (20 Lean 4.36.0 theorems, 0 Classical.choice \u2014 2,100/2,100 Milestone)",
+      "name": "L38GaloisTameInertiaSharp (20 Lean 4.36.0 theorems, 0 Classical.choice — 2,100/2,100 Milestone)",
       "statement": "Upgrades Shaska (arXiv:2612.00708) with exact 72-class Chebotarev partition 24/73+4/9+5/49+16/147+512/32193=1 of SL_3(F_8), sharp tame-inertia order restrictions ord(I_157) in {1,2,3,4}, ord(I_223) in {1,2,3,4,7} (eliminating ord 14), ord(I_271) in {1,2,3,4,9}, sharper surjectivity partner-order set {2,4,7,9,14,21,63}, and complete 72/72 Table 1 kernel audit.",
       "lean_file": "contributions/2026-12-02_l38_galois_tame_inertia_sharp/lean/L38GaloisTameInertiaSharp.lean",
       "verifier": "contributions/2026-12-02_l38_galois_tame_inertia_sharp/src/verify_l38_galois_tame_inertia_sharp.py",
@@ -17246,7 +17246,7 @@
     },
     {
       "id": "LEM-2026-12-02-SEIFERT-LIVINGSTON-MOD64-BIJECTION-AND-ALEXANDER-POLY-LEAN",
-      "title": "S-Equivalent Seifert Forms (arXiv:2612.01615, Liu\u2013Yuan): Mod-64 Even-u Uniqueness, Zero-Axiom Bijection & Exact Alexander Polynomial in Lean 4",
+      "title": "S-Equivalent Seifert Forms (arXiv:2612.01615, Liu–Yuan): Mod-64 Even-u Uniqueness, Zero-Axiom Bijection & Exact Alexander Polynomial in Lean 4",
       "source_paper": "arXiv:2612.01615 (Wenbiao Liu & Han Yuan)",
       "contribution": "contributions/2026-12-02_seifert-forms-livingston-noncongruence-mod64-bijection-and-alex-lean",
       "verifier": "contributions/2026-12-02_seifert-forms-livingston-noncongruence-mod64-bijection-and-alex-lean/src/verify_seifert_livingston.py",
@@ -17257,7 +17257,7 @@
     },
     {
       "id": "LEM-2026-12-02-SEIFERT-LIVINGSTON-GL2Z-NONCONGRUENCE-V1-AND-VPRIME-LEAN",
-      "title": "S-Equivalent Seifert Forms (arXiv:2612.01615, Liu\u2013Yuan): Unconditional GL_2(Z) Non-Congruence of V_1 and V' (all m >= 65) + 25-Prime Audit",
+      "title": "S-Equivalent Seifert Forms (arXiv:2612.01615, Liu–Yuan): Unconditional GL_2(Z) Non-Congruence of V_1 and V' (all m >= 65) + 25-Prime Audit",
       "source_paper": "arXiv:2612.01615 (Wenbiao Liu & Han Yuan)",
       "contribution": "contributions/2026-12-02_seifert-forms-livingston-noncongruence-mod64-bijection-and-alex-lean",
       "verifier": "contributions/2026-12-02_seifert-forms-livingston-noncongruence-mod64-bijection-and-alex-lean/src/verify_seifert_livingston.py",
@@ -17268,7 +17268,7 @@
     },
     {
       "id": "LEM-2026-12-02-DELTA-ISING-MIMO-EQ-COPY-AND-PROP1-FLIP-MARGIN-LEAN",
-      "title": "Delta-Encoded Ising MIMO Engine (arXiv:2612.01452, Hong\u2013Jang): Constructive Proofs of eq:copy & Prop 1 Synchronous Flip Margin in Lean 4",
+      "title": "Delta-Encoded Ising MIMO Engine (arXiv:2612.01452, Hong–Jang): Constructive Proofs of eq:copy & Prop 1 Synchronous Flip Margin in Lean 4",
       "source_paper": "arXiv:2612.01452 (Seungki Hong & Taekwang Jang)",
       "contribution": "contributions/2026-12-02_delta-ising-mimo-copy-field-prop1-margin-and-cycle-counts-lean",
       "verifier": "contributions/2026-12-02_delta-ising-mimo-copy-field-prop1-margin-and-cycle-counts-lean/src/verify_delta_ising_mimo.py",
@@ -17279,7 +17279,7 @@
     },
     {
       "id": "LEM-2026-12-02-DELTA-ISING-MIMO-EXACT-FIELD-UPDATE-AND-64-STATE-ORBIT-AUDIT",
-      "title": "Delta-Encoded Ising MIMO Engine (arXiv:2612.01452, Hong\u2013Jang): Exact Single-Spin Delta Proof, Zero-Axiom Cycle Cert & 200-Flip/64-State Audit",
+      "title": "Delta-Encoded Ising MIMO Engine (arXiv:2612.01452, Hong–Jang): Exact Single-Spin Delta Proof, Zero-Axiom Cycle Cert & 200-Flip/64-State Audit",
       "source_paper": "arXiv:2612.01452 (Seungki Hong & Taekwang Jang)",
       "contribution": "contributions/2026-12-02_delta-ising-mimo-copy-field-prop1-margin-and-cycle-counts-lean",
       "verifier": "contributions/2026-12-02_delta-ising-mimo-copy-field-prop1-margin-and-cycle-counts-lean/src/verify_delta_ising_mimo.py",
@@ -17313,7 +17313,7 @@
     {
       "id": "LEM-2026-12-02-PERSISTENT-HEAT-ZERO-AXIOM-EQUIVARIANT-TWIN-COMMUTATION-LEAN",
       "title": "Persistent Heat Identifiability (arXiv:2612.02075, Pineda Montoya et al.): Zero-Axiom Equivariant L^m Commutation & Distinct-Twin Involution in Lean 4",
-      "source_paper": "arXiv:2612.02075 (Santiago Pineda Montoya, Edisson Gallego Gonz\u00e1lez, Jaiberth Porras Barrera & Johan Heriberto R\u00faa Mu\u00f1oz)",
+      "source_paper": "arXiv:2612.02075 (Santiago Pineda Montoya, Edisson Gallego González, Jaiberth Porras Barrera & Johan Heriberto Rúa Muñoz)",
       "contribution": "contributions/2026-12-02_persistent-heat-identifiability-equivariant-twins-and-freudenthal-lean",
       "verifier": "contributions/2026-12-02_persistent-heat-identifiability-equivariant-twins-and-freudenthal-lean/src/verify_persistent_heat_twins.py",
       "lean_file": "contributions/2026-12-02_persistent-heat-identifiability-equivariant-twins-and-freudenthal-lean/lean/PersistentHeatTwins.lean",
@@ -17324,7 +17324,7 @@
     {
       "id": "LEM-2026-12-02-PERSISTENT-HEAT-FREUDENTHAL-BOX-BOUNDS-AND-H0-TWIN-AUDIT",
       "title": "Persistent Heat Identifiability (arXiv:2612.02075, Pineda Montoya et al.): Freudenthal Box-Radius Bounds, 2x3 Grid Cert & 16-Slice H_0 Persistence Audit",
-      "source_paper": "arXiv:2612.02075 (Santiago Pineda Montoya, Edisson Gallego Gonz\u00e1lez, Jaiberth Porras Barrera & Johan Heriberto R\u00faa Mu\u00f1oz)",
+      "source_paper": "arXiv:2612.02075 (Santiago Pineda Montoya, Edisson Gallego González, Jaiberth Porras Barrera & Johan Heriberto Rúa Muñoz)",
       "contribution": "contributions/2026-12-02_persistent-heat-identifiability-equivariant-twins-and-freudenthal-lean",
       "verifier": "contributions/2026-12-02_persistent-heat-identifiability-equivariant-twins-and-freudenthal-lean/src/verify_persistent_heat_twins.py",
       "lean_file": "contributions/2026-12-02_persistent-heat-identifiability-equivariant-twins-and-freudenthal-lean/lean/PersistentHeatTwins.lean",
@@ -17334,7 +17334,7 @@
     },
     {
       "id": "LEM-2026-12-02-NBLDPC-ZERO-AXIOM-GF2P-NODE-REFERENCED-PARITY-INVARIANCE-LEAN",
-      "title": "Node-Referenced NB-LDPC Decoder (arXiv:2612.01995, Wang\u2013Lin): Zero-Axiom GF(2^p) Column-Layered Parity-Sum & Extrinsic Recovery Proofs in Lean 4",
+      "title": "Node-Referenced NB-LDPC Decoder (arXiv:2612.01995, Wang–Lin): Zero-Axiom GF(2^p) Column-Layered Parity-Sum & Extrinsic Recovery Proofs in Lean 4",
       "source_paper": "arXiv:2612.01995 (Bozhi Wang & Min Lin)",
       "contribution": "contributions/2026-12-02_nb-ldpc-node-referenced-zero-axiom-gf2p-parity-invariance-lean",
       "verifier": "contributions/2026-12-02_nb-ldpc-node-referenced-zero-axiom-gf2p-parity-invariance-lean/src/verify_nb_ldpc_node_referenced.py",
@@ -17345,7 +17345,7 @@
     },
     {
       "id": "LEM-2026-12-02-NBLDPC-DEVIATION-RECENTERING-AND-GF16-GF64-DECODER-AUDIT",
-      "title": "Node-Referenced NB-LDPC Decoder (arXiv:2612.01995, Wang\u2013Lin): Zero-Axiom Deviation Re-Centering Involution & Bit-Exact GF(16)/GF(64) Audit",
+      "title": "Node-Referenced NB-LDPC Decoder (arXiv:2612.01995, Wang–Lin): Zero-Axiom Deviation Re-Centering Involution & Bit-Exact GF(16)/GF(64) Audit",
       "source_paper": "arXiv:2612.01995 (Bozhi Wang & Min Lin)",
       "contribution": "contributions/2026-12-02_nb-ldpc-node-referenced-zero-axiom-gf2p-parity-invariance-lean",
       "verifier": "contributions/2026-12-02_nb-ldpc-node-referenced-zero-axiom-gf2p-parity-invariance-lean/src/verify_nb_ldpc_node_referenced.py",
@@ -17390,7 +17390,7 @@
       "id": "LEM-2026-12-02-14748",
       "date": "2026-12-02",
       "source": "arXiv:2612.00359",
-      "name": "NearTrinions4dAssemblySharp (20 Lean 4.36.0 theorems, 0 Classical.choice \u2014 2,200/2,200 Milestone)",
+      "name": "NearTrinions4dAssemblySharp (20 Lean 4.36.0 theorems, 0 Classical.choice — 2,200/2,200 Milestone)",
       "statement": "Extends Shelton (arXiv:2612.00359) with exact total fixed-unit structure polynomial q^6+q^4-q^2 (brute-force certified over all 4,096 F_2 tables: 76 assoc, 7 orbits), full derivation/inner-derivation/HH^1 spectrum across all characteristics, and complete assembly of all 4D unital associative F_q-algebras (6+3+9=18 non-local classes explicitly constructed & pairwise distinguished over F_2, F_3, plus de Graaf d=3 -> N_4(F_q)=q+24 odd / q+23 even).",
       "lean_file": "contributions/2026-12-02_near_trinions_4d_assembly_sharp/lean/NearTrinions4dAssemblySharp.lean",
       "verifier": "contributions/2026-12-02_near_trinions_4d_assembly_sharp/src/verify_near_trinions_4d_assembly_sharp.py",
@@ -17446,7 +17446,7 @@
     },
     {
       "id": "LEM-2026-12-02-SEMILINEAR-SYMPLECTIC-Q-BINOMIAL-AND-BOTH-PARITY-NORM-LEAN",
-      "title": "Semilinear Symplectic Intersection Distributions (arXiv:2612.01516, Hayata\u2013Tsushima): Constructive q-Binomial Theorem & Exact Odd/Even Normalization in Lean 4",
+      "title": "Semilinear Symplectic Intersection Distributions (arXiv:2612.01516, Hayata–Tsushima): Constructive q-Binomial Theorem & Exact Odd/Even Normalization in Lean 4",
       "source_paper": "arXiv:2612.01516 (Tomoya Hayata & Takahiro Tsushima)",
       "contribution": "contributions/2026-12-02_semilinear-symplectic-intersection-qbinomial-norm-and-ff-audit-lean",
       "verifier": "contributions/2026-12-02_semilinear-symplectic-intersection-qbinomial-norm-and-ff-audit-lean/src/verify_semilinear_symplectic_dist.py",
@@ -17457,7 +17457,7 @@
     },
     {
       "id": "LEM-2026-12-02-SEMILINEAR-SYMPLECTIC-FINITE-FIELD-LAGRANGIAN-AUDIT",
-      "title": "Semilinear Symplectic Intersection Distributions (arXiv:2612.01516, Hayata\u2013Tsushima): Transverse Parity Gap & 7 First-Principles Finite-Field Lagrangian Audits",
+      "title": "Semilinear Symplectic Intersection Distributions (arXiv:2612.01516, Hayata–Tsushima): Transverse Parity Gap & 7 First-Principles Finite-Field Lagrangian Audits",
       "source_paper": "arXiv:2612.01516 (Tomoya Hayata & Takahiro Tsushima)",
       "contribution": "contributions/2026-12-02_semilinear-symplectic-intersection-qbinomial-norm-and-ff-audit-lean",
       "verifier": "contributions/2026-12-02_semilinear-symplectic-intersection-qbinomial-norm-and-ff-audit-lean/src/verify_semilinear_symplectic_dist.py",
@@ -17468,7 +17468,7 @@
     },
     {
       "id": "LEM-2026-12-02-EXCEPTIONAL-INVOLUTIONS-SKEW-VANISHING-AND-TABLES-CERT-LEAN",
-      "title": "Characters of E_6, E_7, E_8 at Involutions (arXiv:2612.01171, Chayan Karmakar): Weyl Skew-Vanishing, Adjoint Formula & Zero-Axiom Tables 1\u20136 Kernel Cert in Lean 4",
+      "title": "Characters of E_6, E_7, E_8 at Involutions (arXiv:2612.01171, Chayan Karmakar): Weyl Skew-Vanishing, Adjoint Formula & Zero-Axiom Tables 1–6 Kernel Cert in Lean 4",
       "source_paper": "arXiv:2612.01171 (Chayan Karmakar)",
       "contribution": "contributions/2026-12-02_exceptional-e6-e7-e8-involution-chars-root-systems-and-spin10-lean",
       "verifier": "contributions/2026-12-02_exceptional-e6-e7-e8-involution-chars-root-systems-and-spin10-lean/src/verify_exceptional_involution_chars.py",
@@ -17556,7 +17556,7 @@
     },
     {
       "id": "LEM-2026-12-02-METABELIAN-LIE-CHEIN-AND-LIE-ANICK-ZERO-AXIOM-INVERSES-LEAN",
-      "title": "Free Metabelian Lie Algebras (arXiv:2612.01590, Miasnikov\u2013Shestakov): Zero-Axiom Lean 4 Proofs of Cubic Chein & Lie-Anick Invertibility",
+      "title": "Free Metabelian Lie Algebras (arXiv:2612.01590, Miasnikov–Shestakov): Zero-Axiom Lean 4 Proofs of Cubic Chein & Lie-Anick Invertibility",
       "source_paper": "arXiv:2612.01590 (Alexei G. Miasnikov & Ivan P. Shestakov)",
       "contribution": "contributions/2026-12-02_free-metabelian-lie-cubic-chein-anick-wildness-and-shmelkin-lean",
       "verifier": "contributions/2026-12-02_free-metabelian-lie-cubic-chein-anick-wildness-and-shmelkin-lean/src/verify_metabelian_lie_wildness.py",
@@ -17567,7 +17567,7 @@
     },
     {
       "id": "LEM-2026-12-02-METABELIAN-LIE-STABLE-WILDNESS-OBSTRUCTION-AND-SHMELKIN-AUDIT",
-      "title": "Free Metabelian Lie Algebras (arXiv:2612.01590, Miasnikov\u2013Shestakov): Zero-Axiom Stable-Wildness Obstruction & Faithful Shmel'kin M_4 Jacobian Audit",
+      "title": "Free Metabelian Lie Algebras (arXiv:2612.01590, Miasnikov–Shestakov): Zero-Axiom Stable-Wildness Obstruction & Faithful Shmel'kin M_4 Jacobian Audit",
       "source_paper": "arXiv:2612.01590 (Alexei G. Miasnikov & Ivan P. Shestakov)",
       "contribution": "contributions/2026-12-02_free-metabelian-lie-cubic-chein-anick-wildness-and-shmelkin-lean",
       "verifier": "contributions/2026-12-02_free-metabelian-lie-cubic-chein-anick-wildness-and-shmelkin-lean/src/verify_metabelian_lie_wildness.py",
@@ -17600,7 +17600,7 @@
     },
     {
       "id": "LEM-2026-12-02-RACCOON-DIAGRAM-LEMMA-NUM-NONALT-ALL-LENGTH-LEAN",
-      "title": "Raccoon Diagrams for Knots and Links (arXiv:2612.02181, Riley\u2013Taylor): Constructive All-Length Telescoping Proof of Lemma num nonalt in Lean 4",
+      "title": "Raccoon Diagrams for Knots and Links (arXiv:2612.02181, Riley–Taylor): Constructive All-Length Telescoping Proof of Lemma num nonalt in Lean 4",
       "source_paper": "arXiv:2612.02181 (Henry Riley & Scott Taylor)",
       "contribution": "contributions/2026-12-02_raccoon-diagrams-face-balance-and-crossing-patch-center-lean",
       "verifier": "contributions/2026-12-02_raccoon-diagrams-face-balance-and-crossing-patch-center-lean/src/verify_raccoon_diagram_face_balance.py",
@@ -17611,7 +17611,7 @@
     },
     {
       "id": "LEM-2026-12-02-RACCOON-DIAGRAM-CROSSING-NO3-ZERO-AXIOM-AND-8190-CYCLE-AUDIT",
-      "title": "Raccoon Diagrams for Knots and Links (arXiv:2612.02181, Riley\u2013Taylor): Zero-Axiom Lemma no 3 Patch-Center Bound & 8,190-Cycle Exhaustive Audit",
+      "title": "Raccoon Diagrams for Knots and Links (arXiv:2612.02181, Riley–Taylor): Zero-Axiom Lemma no 3 Patch-Center Bound & 8,190-Cycle Exhaustive Audit",
       "source_paper": "arXiv:2612.02181 (Henry Riley & Scott Taylor)",
       "contribution": "contributions/2026-12-02_raccoon-diagrams-face-balance-and-crossing-patch-center-lean",
       "verifier": "contributions/2026-12-02_raccoon-diagrams-face-balance-and-crossing-patch-center-lean/src/verify_raccoon_diagram_face_balance.py",
@@ -17692,7 +17692,7 @@
     },
     {
       "id": "LEM-2026-12-02-SEMIDIRECT-NILPOTENT-CONJUGATE-POWER-AND-NORMAL-ZERO-AXIOM",
-      "title": "Semi-Direct Products of Nilpotent R-Powered Groups (arXiv:2612.01227, Ginster\u2013Kwashira\u2013Mba): Zero-Axiom Lean 4 Proofs of lem: aq^n q^{-n} & Normal Closure",
+      "title": "Semi-Direct Products of Nilpotent R-Powered Groups (arXiv:2612.01227, Ginster–Kwashira–Mba): Zero-Axiom Lean 4 Proofs of lem: aq^n q^{-n} & Normal Closure",
       "source_paper": "arXiv:2612.01227 (Carl Friedrich Ginster, Rugare Kwashira & Jules Mba)",
       "contribution": "contributions/2026-12-02_semidirect-nilpotent-r-powered-groups-conjugate-power-formula-lean",
       "verifier": "contributions/2026-12-02_semidirect-nilpotent-r-powered-groups-conjugate-power-formula-lean/src/verify_semidirect_nilpotent_powers.py",
@@ -17703,7 +17703,7 @@
     },
     {
       "id": "LEM-2026-12-02-SEMIDIRECT-EXTERNAL-POWER-FORMULA-ZERO-AXIOM-AND-564-AUDIT",
-      "title": "Semi-Direct Products of Nilpotent R-Powered Groups (arXiv:2612.01227, Ginster\u2013Kwashira\u2013Mba): Zero-Axiom External Power Formula & 564-Check Heisenberg Audit",
+      "title": "Semi-Direct Products of Nilpotent R-Powered Groups (arXiv:2612.01227, Ginster–Kwashira–Mba): Zero-Axiom External Power Formula & 564-Check Heisenberg Audit",
       "source_paper": "arXiv:2612.01227 (Carl Friedrich Ginster, Rugare Kwashira & Jules Mba)",
       "contribution": "contributions/2026-12-02_semidirect-nilpotent-r-powered-groups-conjugate-power-formula-lean",
       "verifier": "contributions/2026-12-02_semidirect-nilpotent-r-powered-groups-conjugate-power-formula-lean/src/verify_semidirect_nilpotent_powers.py",
@@ -17783,7 +17783,7 @@
       "date": "2026-12-03",
       "opportunity_id": "OPP-2026-12-03-532",
       "source": "arXiv:2612.01227",
-      "statement": "Refuted Definition 5.1's Aut_R(A) codomain for theta_phi (zero map at alpha=0 & ker={0,4} at alpha=2 in Example 6.2; true codomain End_R(A)) and line 797's phi(q)(a)=a^-1 typo; refuted Axiom (A8) with k=cl(Q)=1 on the authors' own Example 6.2 (D_16 at (1,y),(0,y), alpha=2) and proved the repaired class-c Hall-Petresco law with tau_j=((-2)^(j-1) mod 2^k, 0) across all D_{2^(k+1)} (k=1..6, 16,384 D_16 checks + universal Z telescoping); proved the Canonical Nilpotent Binomial Theorem theta_phi(q,alpha)=sum binom(alpha,j+1) Delta_q^j automatically satisfies (A2)-(A7) in R[T]/(T^c); proved essentiality of the missing compatibility phi(q^alpha)=(1+Delta_q)^alpha via an explicit Galois-twisted counterexample over Q(sqrt(2)); and constructed an explicit non-torsion class-3 Q^3 \\rtimes^Q Q with exact closed-form Hall-Petresco words proved universally over all 9 integer parameters in Lean 4.36.0 (20/20, 0 Classical.choice \u2014 2,300/2,300 milestone).",
+      "statement": "Refuted Definition 5.1's Aut_R(A) codomain for theta_phi (zero map at alpha=0 & ker={0,4} at alpha=2 in Example 6.2; true codomain End_R(A)) and line 797's phi(q)(a)=a^-1 typo; refuted Axiom (A8) with k=cl(Q)=1 on the authors' own Example 6.2 (D_16 at (1,y),(0,y), alpha=2) and proved the repaired class-c Hall-Petresco law with tau_j=((-2)^(j-1) mod 2^k, 0) across all D_{2^(k+1)} (k=1..6, 16,384 D_16 checks + universal Z telescoping); proved the Canonical Nilpotent Binomial Theorem theta_phi(q,alpha)=sum binom(alpha,j+1) Delta_q^j automatically satisfies (A2)-(A7) in R[T]/(T^c); proved essentiality of the missing compatibility phi(q^alpha)=(1+Delta_q)^alpha via an explicit Galois-twisted counterexample over Q(sqrt(2)); and constructed an explicit non-torsion class-3 Q^3 \\rtimes^Q Q with exact closed-form Hall-Petresco words proved universally over all 9 integer parameters in Lean 4.36.0 (20/20, 0 Classical.choice — 2,300/2,300 milestone).",
       "verifier": "contributions/2026-12-03_nilpotent_rpowered_semidirect_sharp/src/verify_nilpotent_rpowered_semidirect_sharp.py",
       "lean_file": "contributions/2026-12-03_nilpotent_rpowered_semidirect_sharp/lean/NilpotentRPoweredSemidirectSharp.lean",
       "lean_theorems": 20,
@@ -17936,7 +17936,7 @@
     },
     {
       "id": "LEM-2026-12-02-GODEL-WEIHRAUCH-RIGHT-CANCELLATION-HIERARCHY-ZERO-AXIOM",
-      "title": "The More G\u00f6dels, the Better (arXiv:2612.01635, Patrick Uftring): Zero-Axiom Lean 4 Proof of Theorem thm:2 Strict Hierarchy & Non-Collapse",
+      "title": "The More Gödels, the Better (arXiv:2612.01635, Patrick Uftring): Zero-Axiom Lean 4 Proof of Theorem thm:2 Strict Hierarchy & Non-Collapse",
       "source_paper": "arXiv:2612.01635 (Patrick Uftring)",
       "contribution": "contributions/2026-12-02_godel-weihrauch-right-cancellation-hierarchy-and-nice-seq-lean",
       "verifier": "contributions/2026-12-02_godel-weihrauch-right-cancellation-hierarchy-and-nice-seq-lean/src/verify_godel_weihrauch_hierarchy.py",
@@ -17947,7 +17947,7 @@
     },
     {
       "id": "LEM-2026-12-02-GODEL-WEIHRAUCH-CANTOR-AND-NICE-SEQ-INVARIANTS-LEAN-AUDIT",
-      "title": "The More G\u00f6dels, the Better (arXiv:2612.01635, Patrick Uftring): Constructive Cantor Pairing, Nice-Sequence Invariants & Exact Fiber-Product Count Audit",
+      "title": "The More Gödels, the Better (arXiv:2612.01635, Patrick Uftring): Constructive Cantor Pairing, Nice-Sequence Invariants & Exact Fiber-Product Count Audit",
       "source_paper": "arXiv:2612.01635 (Patrick Uftring)",
       "contribution": "contributions/2026-12-02_godel-weihrauch-right-cancellation-hierarchy-and-nice-seq-lean",
       "verifier": "contributions/2026-12-02_godel-weihrauch-right-cancellation-hierarchy-and-nice-seq-lean/src/verify_godel_weihrauch_hierarchy.py",
@@ -17958,7 +17958,7 @@
     },
     {
       "id": "LEM-2026-12-02-STAR-RIG-PROP-2-1-AND-PROP-1-2-AUTO-LINEARITY-ZERO-AXIOM",
-      "title": "Positive Definite Kernels over *-Rigs (arXiv:2612.01270, Kojin\u2013Saigo\u2013Seto): Zero-Axiom Lean 4 Proofs of Prop 2.1 & Prop 1-2 Automatic R-Linearity",
+      "title": "Positive Definite Kernels over *-Rigs (arXiv:2612.01270, Kojin–Saigo–Seto): Zero-Axiom Lean 4 Proofs of Prop 2.1 & Prop 1-2 Automatic R-Linearity",
       "source_paper": "arXiv:2612.01270 (Kenta Kojin, Hayato Saigo & Michio Seto)",
       "contribution": "contributions/2026-12-02_star-rig-pre-hilbert-dagger-modules-automatic-linearity-lean",
       "verifier": "contributions/2026-12-02_star-rig-pre-hilbert-dagger-modules-automatic-linearity-lean/src/verify_star_rig_dagger_modules.py",
@@ -17969,7 +17969,7 @@
     },
     {
       "id": "LEM-2026-12-02-STAR-RIG-DAGGER-CATEGORY-ZERO-AXIOM-AND-M2NAT-AUDIT",
-      "title": "Positive Definite Kernels over *-Rigs (arXiv:2612.01270, Kojin\u2013Saigo\u2013Seto): Zero-Axiom Dagger-Category Laws & M_2(Nat) Kolmogorov Kernel Audit",
+      "title": "Positive Definite Kernels over *-Rigs (arXiv:2612.01270, Kojin–Saigo–Seto): Zero-Axiom Dagger-Category Laws & M_2(Nat) Kolmogorov Kernel Audit",
       "source_paper": "arXiv:2612.01270 (Kenta Kojin, Hayato Saigo & Michio Seto)",
       "contribution": "contributions/2026-12-02_star-rig-pre-hilbert-dagger-modules-automatic-linearity-lean",
       "verifier": "contributions/2026-12-02_star-rig-pre-hilbert-dagger-modules-automatic-linearity-lean/src/verify_star_rig_dagger_modules.py",
@@ -18069,7 +18069,7 @@
     {
       "id": "LEM-2026-12-03-MODAL-K-UNIFICATION-ZERO-AXIOM-SUBST-COUNTERMODEL-LEAN",
       "title": "Unification for Modal Logic K (arXiv:2612.01898, Pawel Pawlowski): Zero-Axiom Lean 4 Kripke Soundness, Substitution Lemma & Ground Invariance",
-      "source_paper": "arXiv:2612.01898 (Pawe\u0142 Paw\u0142owski)",
+      "source_paper": "arXiv:2612.01898 (Paweł Pawłowski)",
       "contribution": "contributions/2026-12-03_modal-logic-k-unification-subst-locality-and-ground-invariance-lean",
       "verifier": "contributions/2026-12-03_modal-logic-k-unification-subst-locality-and-ground-invariance-lean/src/verify_modal_k_unification.py",
       "lean_file": "contributions/2026-12-03_modal-logic-k-unification-subst-locality-and-ground-invariance-lean/lean/ModalKUnificationCore.lean",
@@ -18080,7 +18080,7 @@
     {
       "id": "LEM-2026-12-03-MODAL-K-UNIFICATION-DEPTH-LOCALITY-AND-22734-AUDIT",
       "title": "Unification for Modal Logic K (arXiv:2612.01898, Pawel Pawlowski): Constructive Modal-Depth Locality & 22,734-Check Kripke Frame Audit",
-      "source_paper": "arXiv:2612.01898 (Pawe\u0142 Paw\u0142owski)",
+      "source_paper": "arXiv:2612.01898 (Paweł Pawłowski)",
       "contribution": "contributions/2026-12-03_modal-logic-k-unification-subst-locality-and-ground-invariance-lean",
       "verifier": "contributions/2026-12-03_modal-logic-k-unification-subst-locality-and-ground-invariance-lean/src/verify_modal_k_unification.py",
       "lean_file": "contributions/2026-12-03_modal-logic-k-unification-subst-locality-and-ground-invariance-lean/lean/ModalKUnificationCore.lean",
@@ -18157,7 +18157,7 @@
     {
       "id": "LEM-2026-12-03-BORSUK-SHADOW-BOUNDARIES-ZERO-AXIOM-TETRAHEDRON-BN4-LEAN",
       "title": "Borsuk Number of Shadow Boundaries (arXiv:2612.00866, Lopez-Campos & Oliveros): 100% Zero-Axiom Lean 4 bn(V(T))=4 & General Borsuk Monotonicity",
-      "source_paper": "arXiv:2612.00866 (Gyivan Lopez-Campos & D\u00e9borah Oliveros)",
+      "source_paper": "arXiv:2612.00866 (Gyivan Lopez-Campos & Déborah Oliveros)",
       "contribution": "contributions/2026-12-03_borsuk-number-shadow-boundaries-tetrahedron-midpoint-edge-lean",
       "verifier": "contributions/2026-12-03_borsuk-number-shadow-boundaries-tetrahedron-midpoint-edge-lean/src/verify_borsuk_shadow_boundaries.py",
       "lean_file": "contributions/2026-12-03_borsuk-number-shadow-boundaries-tetrahedron-midpoint-edge-lean/lean/BorsukShadowBoundaries.lean",
@@ -18168,7 +18168,7 @@
     {
       "id": "LEM-2026-12-03-BORSUK-SHADOW-BOUNDARIES-MIDPOINT-EDGE-VS-CENTROID-AUDIT",
       "title": "Borsuk Number of Shadow Boundaries (arXiv:2612.00866, Lopez-Campos & Oliveros): Zero-Axiom Midpoint-Edge Supporting-Plane Exception & 124-Direction Audit",
-      "source_paper": "arXiv:2612.00866 (Gyivan Lopez-Campos & D\u00e9borah Oliveros)",
+      "source_paper": "arXiv:2612.00866 (Gyivan Lopez-Campos & Déborah Oliveros)",
       "contribution": "contributions/2026-12-03_borsuk-number-shadow-boundaries-tetrahedron-midpoint-edge-lean",
       "verifier": "contributions/2026-12-03_borsuk-number-shadow-boundaries-tetrahedron-midpoint-edge-lean/src/verify_borsuk_shadow_boundaries.py",
       "lean_file": "contributions/2026-12-03_borsuk-number-shadow-boundaries-tetrahedron-midpoint-edge-lean/lean/BorsukShadowBoundaries.lean",
@@ -18289,7 +18289,7 @@
     {
       "id": "LEM-2026-12-03-SANDWICH-LIE-ZERO-AXIOM-EXP-AUTOMORPHISM-CHAR-FREE-LEAN",
       "title": "Wilson Conjecture for Omega-Categorical Lie Algebras (arXiv:2612.00351, d'Elbee & Traustason): 100% Zero-Axiom Characteristic-Free Sandwich Automorphism phi_c = id + ad(c)",
-      "source_paper": "arXiv:2612.00351 (Christian d'Elb\u00e9e & Gunnar Traustason)",
+      "source_paper": "arXiv:2612.00351 (Christian d'Elbée & Gunnar Traustason)",
       "contribution": "contributions/2026-12-03_sandwich-lie-algebras-exp-automorphisms-and-verbal-ideals-lean",
       "verifier": "contributions/2026-12-03_sandwich-lie-algebras-exp-automorphisms-and-verbal-ideals-lean/src/verify_sandwich_lie_automorphisms.py",
       "lean_file": "contributions/2026-12-03_sandwich-lie-algebras-exp-automorphisms-and-verbal-ideals-lean/lean/SandwichLieAutomorphisms.lean",
@@ -18300,7 +18300,7 @@
     {
       "id": "LEM-2026-12-03-SANDWICH-LIE-ZERO-AXIOM-VERBAL-IDEALS-AND-27K-AUDIT",
       "title": "Wilson Conjecture for Omega-Categorical Lie Algebras (arXiv:2612.00351, d'Elbee & Traustason): 100% Zero-Axiom Proof of Lemma lm:verbalvectorspacesareideals & 27,390-Check Audit",
-      "source_paper": "arXiv:2612.00351 (Christian d'Elb\u00e9e & Gunnar Traustason)",
+      "source_paper": "arXiv:2612.00351 (Christian d'Elbée & Gunnar Traustason)",
       "contribution": "contributions/2026-12-03_sandwich-lie-algebras-exp-automorphisms-and-verbal-ideals-lean",
       "verifier": "contributions/2026-12-03_sandwich-lie-algebras-exp-automorphisms-and-verbal-ideals-lean/src/verify_sandwich_lie_automorphisms.py",
       "lean_file": "contributions/2026-12-03_sandwich-lie-algebras-exp-automorphisms-and-verbal-ideals-lean/lean/SandwichLieAutomorphisms.lean",
@@ -18311,7 +18311,7 @@
     {
       "id": "LEM-2026-12-03-TETRAHEDRON-QUANTUM-GROUP-ZERO-AXIOM-RACK-NICHOLS72-LEAN",
       "title": "Tetrahedron Small Quantum Group (arXiv:2612.00259, Ferreira & Garcia Iglesias): 100% Zero-Axiom Tetrahedron Quandle Axioms & 72-Dim Palindromic Hilbert Series",
-      "source_paper": "arXiv:2612.00259 (Juan David Ferreira & Agust\u00edn Garc\u00eda Iglesias)",
+      "source_paper": "arXiv:2612.00259 (Juan David Ferreira & Agustín García Iglesias)",
       "contribution": "contributions/2026-12-03_tetrahedron-small-quantum-group-nichols72-rack-and-fusion-lean",
       "verifier": "contributions/2026-12-03_tetrahedron-small-quantum-group-nichols72-rack-and-fusion-lean/src/verify_tetrahedron_nichols_72.py",
       "lean_file": "contributions/2026-12-03_tetrahedron-small-quantum-group-nichols72-rack-and-fusion-lean/lean/TetrahedronNicholsRack.lean",
@@ -18322,7 +18322,7 @@
     {
       "id": "LEM-2026-12-03-TETRAHEDRON-QUANTUM-GROUP-ZERO-AXIOM-FUSION-COMPAT-AUDIT",
       "title": "Tetrahedron Small Quantum Group (arXiv:2612.00259, Ferreira & Garcia Iglesias): 100% Zero-Axiom Lemma lem:p-fusion-compat & 768-Check Aut(T) Audit",
-      "source_paper": "arXiv:2612.00259 (Juan David Ferreira & Agust\u00edn Garc\u00eda Iglesias)",
+      "source_paper": "arXiv:2612.00259 (Juan David Ferreira & Agustín García Iglesias)",
       "contribution": "contributions/2026-12-03_tetrahedron-small-quantum-group-nichols72-rack-and-fusion-lean",
       "verifier": "contributions/2026-12-03_tetrahedron-small-quantum-group-nichols72-rack-and-fusion-lean/src/verify_tetrahedron_nichols_72.py",
       "lean_file": "contributions/2026-12-03_tetrahedron-small-quantum-group-nichols72-rack-and-fusion-lean/lean/TetrahedronNicholsRack.lean",
@@ -22339,8 +22339,822 @@
       "axioms": "propext/Quot.sound only (0 Classical.choice, 0 sorryAx)",
       "sha256": "1240130fe033d6bc63c4c6d962482d5888da3f22ce9874ba643b831892ddc738",
       "statement": "Complete universal proof of Open Problem #1 (Weighted Spider Capacity Theorem for all W >= 2): capW step & closed form, Theorem B.2 W*capW(B) >= B^2, long-leg bound m <= B-1, Master Quadratic Identity & nonnegativity Delta >= 0, Subcase 2a F <= -1, Subcase 2b r0=0 (E >= 2) & r0>=1 (2*j0 >= B+5, E >= 6), W=1 sharpness equality, universal list-overflow reduction, plus universal formalizations of Thm 2.4, Thm 3.2 (<2*sqrt(n*wmax)), Sec 3 star bound, Lem 4.3, Thm 4.5 refinement, Thm B.1, Thm B.4, and pure-kernel audit of h_1..h_10 & 6 extreme spiders."
+    },
+    {
+      "id": "LEM-2026-12-03-HADWIGER-3D-COVERING-8-SHARPNESS-LEAN",
+      "title": "Hadwiger's Covering Conjecture in 3D (arXiv:2611.32334, Aiger-Har-Peled-Zuzic): Lean 4 Cube/Octahedron/Simplex Coverings & H(3)>=8 Sharpness",
+      "source_paper": "arXiv:2611.32334 (Dror Aiger, Sariel Har-Peled & Goran Zuzic (Lean receipt bd761a68f53c via isitsolved))",
+      "contribution": "contributions/2026-12-03_hadwiger-3d-covering-8-cube-octahedron-simplex-lean",
+      "verifier": "contributions/2026-12-03_hadwiger-3d-covering-8-cube-octahedron-simplex-lean/src/verify_hadwiger_3d_covering_8.py",
+      "lean_file": "contributions/2026-12-03_hadwiger-3d-covering-8-cube-octahedron-simplex-lean/lean/Hadwiger3DCovering8.lean",
+      "sha256_16": "b01a0ab7715ad9c7",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-HADWIGER-3D-COVERING-8-GRID-AUDIT",
+      "title": "Hadwiger's Covering Conjecture in 3D (arXiv:2611.32334, Aiger-Har-Peled-Zuzic): Exact Rational Platonic Covering Audit",
+      "source_paper": "arXiv:2611.32334 (Dror Aiger, Sariel Har-Peled & Goran Zuzic (Lean receipt bd761a68f53c via isitsolved))",
+      "contribution": "contributions/2026-12-03_hadwiger-3d-covering-8-cube-octahedron-simplex-lean",
+      "verifier": "contributions/2026-12-03_hadwiger-3d-covering-8-cube-octahedron-simplex-lean/src/verify_hadwiger_3d_covering_8.py",
+      "lean_file": "contributions/2026-12-03_hadwiger-3d-covering-8-cube-octahedron-simplex-lean/lean/Hadwiger3DCovering8.lean",
+      "sha256_16": "b01a0ab7715ad9c7",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-ISP-HILBERT-ELL2-NILPOTENT-BUDGET-LEAN",
+      "title": "Invariant Subspace Problem on ell^2 (Claude / Anthropic formal-math): Lean 4 Weighted-Shift Contraction, Dyadic Budget & Rank-1 Escape",
+      "source_paper": "anthropics/formal-math/isp-hilbert-spaces (Claude (Anthropic))",
+      "contribution": "contributions/2026-12-03_isp-hilbert-ell2-cyclic-nilpotent-contraction-budget-lean",
+      "verifier": "contributions/2026-12-03_isp-hilbert-ell2-cyclic-nilpotent-contraction-budget-lean/src/verify_isp_hilbert_ell2_counterexample.py",
+      "lean_file": "contributions/2026-12-03_isp-hilbert-ell2-cyclic-nilpotent-contraction-budget-lean/lean/ISPHilbertEll2Counterexample.lean",
+      "sha256_16": "2c8f5bde942178a3",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-ISP-HILBERT-ELL2-CYCLIC-AUDIT",
+      "title": "Invariant Subspace Problem on ell^2 (Claude / Anthropic formal-math): Exact Rational d=2..5 Cyclic Nilpotent Audit",
+      "source_paper": "anthropics/formal-math/isp-hilbert-spaces (Claude (Anthropic))",
+      "contribution": "contributions/2026-12-03_isp-hilbert-ell2-cyclic-nilpotent-contraction-budget-lean",
+      "verifier": "contributions/2026-12-03_isp-hilbert-ell2-cyclic-nilpotent-contraction-budget-lean/src/verify_isp_hilbert_ell2_counterexample.py",
+      "lean_file": "contributions/2026-12-03_isp-hilbert-ell2-cyclic-nilpotent-contraction-budget-lean/lean/ISPHilbertEll2Counterexample.lean",
+      "sha256_16": "2c8f5bde942178a3",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-ERDOS654-PINNED-DISTANCES-CIRCLE-CAP-LEAN",
+      "title": "Erdos #654 Pinned Distances (1337isnot1337/solved-conjectures): Lean 4 Circle-Capacity Floor & 2 Zero-Axiom [] Kernels",
+      "source_paper": "1337isnot1337/solved-conjectures (Erdos #654) (Paul Erdos (1987, Problem #654); WadeDavis / 1337isnot1337 solved-conjectures session)",
+      "contribution": "contributions/2026-12-03_erdos654-pinned-distances-circle-cap-and-parabola-gap-lean",
+      "verifier": "contributions/2026-12-03_erdos654-pinned-distances-circle-cap-and-parabola-gap-lean/src/verify_erdos654_pinned_distances.py",
+      "lean_file": "contributions/2026-12-03_erdos654-pinned-distances-circle-cap-and-parabola-gap-lean/lean/Erdos654PinnedDistances.lean",
+      "sha256_16": "04c37779a8d6d294",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-ERDOS654-PINNED-DISTANCES-DET4-AUDIT",
+      "title": "Erdos #654 Pinned Distances (1337isnot1337/solved-conjectures): Exact 4x4 Circle-Determinant & Collinear-Rich Audit",
+      "source_paper": "1337isnot1337/solved-conjectures (Erdos #654) (Paul Erdos (1987, Problem #654); WadeDavis / 1337isnot1337 solved-conjectures session)",
+      "contribution": "contributions/2026-12-03_erdos654-pinned-distances-circle-cap-and-parabola-gap-lean",
+      "verifier": "contributions/2026-12-03_erdos654-pinned-distances-circle-cap-and-parabola-gap-lean/src/verify_erdos654_pinned_distances.py",
+      "lean_file": "contributions/2026-12-03_erdos654-pinned-distances-circle-cap-and-parabola-gap-lean/lean/Erdos654PinnedDistances.lean",
+      "sha256_16": "04c37779a8d6d294",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-HODGE-COMPUTER-4P2-SEXTIC-ALL-ZERO-AXIOM-LEAN",
+      "title": "Generalized Hodge Conjecture for (4+2)-Sextic Fourfolds (hodge.computer, Diamond/Voisin): ALL-3 Zero-Axiom [] Griffiths & Level-2 Character",
+      "source_paper": "hodge.computer (#case/four-plus-two-residual) (Benjamin E. Diamond (hodge.computer / hodge-computer/sextics, following Claire Voisin))",
+      "contribution": "contributions/2026-12-03_hodge-computer-4p2-sextic-all-zero-axiom-griffiths-lean",
+      "verifier": "contributions/2026-12-03_hodge-computer-4p2-sextic-all-zero-axiom-griffiths-lean/src/verify_hodge_computer_4p2_sextic.py",
+      "lean_file": "contributions/2026-12-03_hodge-computer-4p2-sextic-all-zero-axiom-griffiths-lean/lean/HodgeComputer4p2Sextic.lean",
+      "sha256_16": "ecdafc06b98a5347",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-HODGE-COMPUTER-4P2-SEXTIC-EIGENSPACE-AUDIT",
+      "title": "Generalized Hodge Conjecture for (4+2)-Sextic Fourfolds (hodge.computer, Diamond/Voisin): Exact +1/-1 Eigenspace Audit",
+      "source_paper": "hodge.computer (#case/four-plus-two-residual) (Benjamin E. Diamond (hodge.computer / hodge-computer/sextics, following Claire Voisin))",
+      "contribution": "contributions/2026-12-03_hodge-computer-4p2-sextic-all-zero-axiom-griffiths-lean",
+      "verifier": "contributions/2026-12-03_hodge-computer-4p2-sextic-all-zero-axiom-griffiths-lean/src/verify_hodge_computer_4p2_sextic.py",
+      "lean_file": "contributions/2026-12-03_hodge-computer-4p2-sextic-all-zero-axiom-griffiths-lean/lean/HodgeComputer4p2Sextic.lean",
+      "sha256_16": "ecdafc06b98a5347",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-YANG-MILLS-OS-REFLECTION-POSITIVITY-LEAN",
+      "title": "Yang-Mills Existence and Mass Gap (arXiv:2612.00046, Dybalski-Tanimoto-Stottmeister): Lean 4 OS Reflection Positivity & Clustering",
+      "source_paper": "arXiv:2612.00046 (Wojciech Dybalski, Yoh Tanimoto & Alexander Stottmeister)",
+      "contribution": "contributions/2026-12-03_yang-mills-os-reflection-positivity-and-mass-gap-lean",
+      "verifier": "contributions/2026-12-03_yang-mills-os-reflection-positivity-and-mass-gap-lean/src/verify_yang_mills_os_mass_gap.py",
+      "lean_file": "contributions/2026-12-03_yang-mills-os-reflection-positivity-and-mass-gap-lean/lean/YangMillsOSMassGap.lean",
+      "sha256_16": "fabf9bc06129fe93",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-YANG-MILLS-OS-HANKEL-SUN-AUDIT",
+      "title": "Yang-Mills Existence and Mass Gap (arXiv:2612.00046, Dybalski-Tanimoto-Stottmeister): 3x3 OS Hankel PD & SU(N) Audit",
+      "source_paper": "arXiv:2612.00046 (Wojciech Dybalski, Yoh Tanimoto & Alexander Stottmeister)",
+      "contribution": "contributions/2026-12-03_yang-mills-os-reflection-positivity-and-mass-gap-lean",
+      "verifier": "contributions/2026-12-03_yang-mills-os-reflection-positivity-and-mass-gap-lean/src/verify_yang_mills_os_mass_gap.py",
+      "lean_file": "contributions/2026-12-03_yang-mills-os-reflection-positivity-and-mass-gap-lean/lean/YangMillsOSMassGap.lean",
+      "sha256_16": "fabf9bc06129fe93",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-SUBENTROPY-LINEAR-ENTROPY-GAP-PRODUCT-LEAN",
+      "title": "Subentropy vs Linear-Entropy Gaps (arXiv:2611.35714, Zhang-Zhang-Ma): Lean 4 Product Equality & Bell > 1/3 Kernel",
+      "source_paper": "arXiv:2611.35714 (Lin Zhang, Wenlin Zhang & Haobo Ma)",
+      "contribution": "contributions/2026-12-03_subentropy-linear-entropy-gap-product-and-1-3-sharp-lean",
+      "verifier": "contributions/2026-12-03_subentropy-linear-entropy-gap-product-and-1-3-sharp-lean/src/verify_subentropy_linear_entropy_gap.py",
+      "lean_file": "contributions/2026-12-03_subentropy-linear-entropy-gap-product-and-1-3-sharp-lean/lean/SubentropyLinearEntropyGap.lean",
+      "sha256_16": "cc1997a2bba067f9",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-SUBENTROPY-LINEAR-ENTROPY-I2XI2-EXACT-1-3-AUDIT",
+      "title": "Subentropy vs Linear-Entropy Gaps (arXiv:2611.35714, Zhang-Zhang-Ma): Exact (1/12)/(1/4) = 1/3 Saturation & 25-Product Audit",
+      "source_paper": "arXiv:2611.35714 (Lin Zhang, Wenlin Zhang & Haobo Ma)",
+      "contribution": "contributions/2026-12-03_subentropy-linear-entropy-gap-product-and-1-3-sharp-lean",
+      "verifier": "contributions/2026-12-03_subentropy-linear-entropy-gap-product-and-1-3-sharp-lean/src/verify_subentropy_linear_entropy_gap.py",
+      "lean_file": "contributions/2026-12-03_subentropy-linear-entropy-gap-product-and-1-3-sharp-lean/lean/SubentropyLinearEntropyGap.lean",
+      "sha256_16": "cc1997a2bba067f9",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-OZAKI2-CRT-GEMM-HOMOMORPHISM-UNIQUENESS-LEAN",
+      "title": "FP64 via INT8/FP4 Ozaki Scheme II (arXiv:2609.37693, Mazumder-Calotoiu-Hoefler): Lean 4 CRT Homomorphism & Bank Capacity",
+      "source_paper": "arXiv:2609.37693 (Pratyai Mazumder, Alexandru Calotoiu & Torsten Hoefler)",
+      "contribution": "contributions/2026-12-03_ozaki2-crt-gemm-emulation-int8-fp64-exact-lean",
+      "verifier": "contributions/2026-12-03_ozaki2-crt-gemm-emulation-int8-fp64-exact-lean/src/verify_ozaki2_crt_gemm_emulation.py",
+      "lean_file": "contributions/2026-12-03_ozaki2-crt-gemm-emulation-int8-fp64-exact-lean/lean/Ozaki2CRTGEMMEmulation.lean",
+      "sha256_16": "00ec65707cd56ea3",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-OZAKI2-CRT-GEMM-BITEXACT-AUDIT",
+      "title": "FP64 via INT8/FP4 Ozaki Scheme II (arXiv:2609.37693, Mazumder-Calotoiu-Hoefler): Bit-Exact 4x4 (>2^53) & 3x3 CRT GEMM Audit",
+      "source_paper": "arXiv:2609.37693 (Pratyai Mazumder, Alexandru Calotoiu & Torsten Hoefler)",
+      "contribution": "contributions/2026-12-03_ozaki2-crt-gemm-emulation-int8-fp64-exact-lean",
+      "verifier": "contributions/2026-12-03_ozaki2-crt-gemm-emulation-int8-fp64-exact-lean/src/verify_ozaki2_crt_gemm_emulation.py",
+      "lean_file": "contributions/2026-12-03_ozaki2-crt-gemm-emulation-int8-fp64-exact-lean/lean/Ozaki2CRTGEMMEmulation.lean",
+      "sha256_16": "00ec65707cd56ea3",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-KAGOME-IDEAL-CHERN-UNIQUENESS-SPIN1-LEAN",
+      "title": "Ideal Chern Band Uniqueness in Kagome Lattice (arXiv:2612.01510, Fujimoto): Lean 4 lambda_SO^2=1/3 Uniqueness & QGT Bound",
+      "source_paper": "arXiv:2612.01510 (Manato Fujimoto)",
+      "contribution": "contributions/2026-12-03_kagome-ideal-chern-uniqueness-spin1-and-qgt-bound-lean",
+      "verifier": "contributions/2026-12-03_kagome-ideal-chern-uniqueness-spin1-and-qgt-bound-lean/src/verify_kagome_ideal_chern_uniqueness.py",
+      "lean_file": "contributions/2026-12-03_kagome-ideal-chern-uniqueness-spin1-and-qgt-bound-lean/lean/KagomeIdealChernUniqueness.lean",
+      "sha256_16": "6be56d2530634ee9",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-KAGOME-IDEAL-CHERN-QSQRT3I-AUDIT",
+      "title": "Ideal Chern Band Uniqueness in Kagome Lattice (arXiv:2612.01510, Fujimoto): Exact Q(sqrt(3), i) Eigenvector & QGT Audit",
+      "source_paper": "arXiv:2612.01510 (Manato Fujimoto)",
+      "contribution": "contributions/2026-12-03_kagome-ideal-chern-uniqueness-spin1-and-qgt-bound-lean",
+      "verifier": "contributions/2026-12-03_kagome-ideal-chern-uniqueness-spin1-and-qgt-bound-lean/src/verify_kagome_ideal_chern_uniqueness.py",
+      "lean_file": "contributions/2026-12-03_kagome-ideal-chern-uniqueness-spin1-and-qgt-bound-lean/lean/KagomeIdealChernUniqueness.lean",
+      "sha256_16": "6be56d2530634ee9",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-PGM-QUANTUM-COSMOLOGY-PYTHAGOREAN-SQRT-LEAN",
+      "title": "Pretty Good Measurement in Quantum Cosmology (arXiv:2612.00161, Freivogel-Fumagalli-Pierratos): Lean 4 Pythagorean Gram Sqrt & PGM Completeness",
+      "source_paper": "arXiv:2612.00161 (Ben Freivogel, Alessandro Fumagalli & Michailangelos Pierratos)",
+      "contribution": "contributions/2026-12-03_pgm-quantum-cosmology-pythagorean-sqrt-and-povm-lean",
+      "verifier": "contributions/2026-12-03_pgm-quantum-cosmology-pythagorean-sqrt-and-povm-lean/src/verify_pgm_quantum_cosmology.py",
+      "lean_file": "contributions/2026-12-03_pgm-quantum-cosmology-pythagorean-sqrt-and-povm-lean/lean/PGMQuantumCosmology.lean",
+      "sha256_16": "cb5ddbc927a41add",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-PGM-QUANTUM-COSMOLOGY-4OVERLAP-AUDIT",
+      "title": "Pretty Good Measurement in Quantum Cosmology (arXiv:2612.00161, Freivogel-Fumagalli-Pierratos): 4-Overlap Exact-Q PGM POVM Audit",
+      "source_paper": "arXiv:2612.00161 (Ben Freivogel, Alessandro Fumagalli & Michailangelos Pierratos)",
+      "contribution": "contributions/2026-12-03_pgm-quantum-cosmology-pythagorean-sqrt-and-povm-lean",
+      "verifier": "contributions/2026-12-03_pgm-quantum-cosmology-pythagorean-sqrt-and-povm-lean/src/verify_pgm_quantum_cosmology.py",
+      "lean_file": "contributions/2026-12-03_pgm-quantum-cosmology-pythagorean-sqrt-and-povm-lean/lean/PGMQuantumCosmology.lean",
+      "sha256_16": "cb5ddbc927a41add",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-COMPLEX-REFLECTION-BRAID-FRICKE-MARKOV-LEAN",
+      "title": "Complex Reflection Gates from Middle Convolution (arXiv:2611.36127, Negami): Lean 4 Fricke-Markov Braid Invariance & Reflection Action",
+      "source_paper": "arXiv:2611.36127 (Haru Negami)",
+      "contribution": "contributions/2026-12-03_complex-reflection-braid-gates-fricke-markov-invariance-lean",
+      "verifier": "contributions/2026-12-03_complex-reflection-braid-gates-fricke-markov-invariance-lean/src/verify_complex_reflection_braid_gates.py",
+      "lean_file": "contributions/2026-12-03_complex-reflection-braid-gates-fricke-markov-invariance-lean/lean/ComplexReflectionBraidGates.lean",
+      "sha256_16": "874a7ccc69936059",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-COMPLEX-REFLECTION-BRAID-QI-ORBIT-AUDIT",
+      "title": "Complex Reflection Gates from Middle Convolution (arXiv:2611.36127, Negami): Exact Q[i] Unitary Reflection & 20-Step Orbit Audit",
+      "source_paper": "arXiv:2611.36127 (Haru Negami)",
+      "contribution": "contributions/2026-12-03_complex-reflection-braid-gates-fricke-markov-invariance-lean",
+      "verifier": "contributions/2026-12-03_complex-reflection-braid-gates-fricke-markov-invariance-lean/src/verify_complex_reflection_braid_gates.py",
+      "lean_file": "contributions/2026-12-03_complex-reflection-braid-gates-fricke-markov-invariance-lean/lean/ComplexReflectionBraidGates.lean",
+      "sha256_16": "874a7ccc69936059",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-QUANTUM-STEP-RECURSION-SEPARATIONS-LEAN",
+      "title": "Quantum Step Recursion (arXiv:2611.36680, Osipov): Lean 4 Shrinking Dimension, 2^d > d^2 & 1-Query Parity Kernel",
+      "source_paper": "arXiv:2611.36680 (Kirill Osipov)",
+      "contribution": "contributions/2026-12-03_quantum-step-recursion-shrinking-dim-and-parity-lean",
+      "verifier": "contributions/2026-12-03_quantum-step-recursion-shrinking-dim-and-parity-lean/src/verify_quantum_step_recursion.py",
+      "lean_file": "contributions/2026-12-03_quantum-step-recursion-shrinking-dim-and-parity-lean/lean/QuantumStepRecursion.lean",
+      "sha256_16": "b463afb91d1a6039",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-QUANTUM-STEP-RECURSION-HADAMARD-AUDIT",
+      "title": "Quantum Step Recursion (arXiv:2611.36680, Osipov): Exact Rational Parity & Bernstein-Vazirani Audit",
+      "source_paper": "arXiv:2611.36680 (Kirill Osipov)",
+      "contribution": "contributions/2026-12-03_quantum-step-recursion-shrinking-dim-and-parity-lean",
+      "verifier": "contributions/2026-12-03_quantum-step-recursion-shrinking-dim-and-parity-lean/src/verify_quantum_step_recursion.py",
+      "lean_file": "contributions/2026-12-03_quantum-step-recursion-shrinking-dim-and-parity-lean/lean/QuantumStepRecursion.lean",
+      "sha256_16": "b463afb91d1a6039",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-RIBBON-QUANTUM-VERTEX-UQSL2-HECKE-YBE-LEAN",
+      "title": "Graphical Calculus for Quantum Vertex Operators (arXiv:2205.09464, De Clercq-Reshetikhin-Stokman): Lean 4 Hecke, Ribbon Trace & 8x8 YBE",
+      "source_paper": "arXiv:2205.09464 (Hadewijch De Clercq, Nicolai Reshetikhin & Jasper Stokman)",
+      "contribution": "contributions/2026-12-03_ribbon-quantum-vertex-fusion-uqsl2-hecke-and-ybe-lean",
+      "verifier": "contributions/2026-12-03_ribbon-quantum-vertex-fusion-uqsl2-hecke-and-ybe-lean/src/verify_ribbon_quantum_vertex_fusion.py",
+      "lean_file": "contributions/2026-12-03_ribbon-quantum-vertex-fusion-uqsl2-hecke-and-ybe-lean/lean/RibbonQuantumVertexFusion.lean",
+      "sha256_16": "e32334689315dc05",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-RIBBON-QUANTUM-VERTEX-6Q-AUDIT",
+      "title": "Graphical Calculus for Quantum Vertex Operators (arXiv:2205.09464, De Clercq-Reshetikhin-Stokman): 6-Parameter Q(q) Ribbon Audit",
+      "source_paper": "arXiv:2205.09464 (Hadewijch De Clercq, Nicolai Reshetikhin & Jasper Stokman)",
+      "contribution": "contributions/2026-12-03_ribbon-quantum-vertex-fusion-uqsl2-hecke-and-ybe-lean",
+      "verifier": "contributions/2026-12-03_ribbon-quantum-vertex-fusion-uqsl2-hecke-and-ybe-lean/src/verify_ribbon_quantum_vertex_fusion.py",
+      "lean_file": "contributions/2026-12-03_ribbon-quantum-vertex-fusion-uqsl2-hecke-and-ybe-lean/lean/RibbonQuantumVertexFusion.lean",
+      "sha256_16": "e32334689315dc05",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-SYMTFT-GAUGING-DECOUPLING-BF-SDUALITY-LEAN",
+      "title": "Decoupling Dynamics SymTFT (arXiv:2611.17327, Antinucci-Lewis): Lean 4 2 Zero-Axiom [] BF S-Duality & Modularity Kernels",
+      "source_paper": "arXiv:2611.17327 (Andrea Antinucci & Oscar Lewis)",
+      "contribution": "contributions/2026-12-03_symtft-gauging-decoupling-bf-sduality-and-modularity-lean",
+      "verifier": "contributions/2026-12-03_symtft-gauging-decoupling-bf-sduality-and-modularity-lean/src/verify_symtft_gauging_decoupling.py",
+      "lean_file": "contributions/2026-12-03_symtft-gauging-decoupling-bf-sduality-and-modularity-lean/lean/SymTFTGaugingDecoupling.lean",
+      "sha256_16": "9dfc171363e295e7",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-SYMTFT-GAUGING-DECOUPLING-ZN12-AUDIT",
+      "title": "Decoupling Dynamics SymTFT (arXiv:2611.17327, Antinucci-Lewis): Exhaustive D(Z_2)..D(Z_12) Modularity & Lagrangian Audit",
+      "source_paper": "arXiv:2611.17327 (Andrea Antinucci & Oscar Lewis)",
+      "contribution": "contributions/2026-12-03_symtft-gauging-decoupling-bf-sduality-and-modularity-lean",
+      "verifier": "contributions/2026-12-03_symtft-gauging-decoupling-bf-sduality-and-modularity-lean/src/verify_symtft_gauging_decoupling.py",
+      "lean_file": "contributions/2026-12-03_symtft-gauging-decoupling-bf-sduality-and-modularity-lean/lean/SymTFTGaugingDecoupling.lean",
+      "sha256_16": "9dfc171363e295e7",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-BLACKHOLE-QNM-EFT-REGGE-WHEELER-DARBOUX-LEAN",
+      "title": "Black Holes & QNMs in Scalar-Tensor EFT (arXiv:2611.39472, Hirano-Kimura-Yamaguchi): Lean 4 Regge-Wheeler Positivity & Darboux",
+      "source_paper": "arXiv:2611.39472 (Shin'ichi Hirano, Masashi Kimura & Masahide Yamaguchi)",
+      "contribution": "contributions/2026-12-03_blackhole-qnm-scalar-tensor-eft-darboux-isospectral-lean",
+      "verifier": "contributions/2026-12-03_blackhole-qnm-scalar-tensor-eft-darboux-isospectral-lean/src/verify_blackhole_qnm_scalar_tensor_eft.py",
+      "lean_file": "contributions/2026-12-03_blackhole-qnm-scalar-tensor-eft-darboux-isospectral-lean/lean/BlackHoleQNMScalarTensorEFT.lean",
+      "sha256_16": "a7699bdde2cbbba3",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-BLACKHOLE-QNM-EFT-45PT-ISOSPECTRAL-AUDIT",
+      "title": "Black Holes & QNMs in Scalar-Tensor EFT (arXiv:2611.39472, Hirano-Kimura-Yamaguchi): 45-Point Exact Darboux Isospectrality Audit",
+      "source_paper": "arXiv:2611.39472 (Shin'ichi Hirano, Masashi Kimura & Masahide Yamaguchi)",
+      "contribution": "contributions/2026-12-03_blackhole-qnm-scalar-tensor-eft-darboux-isospectral-lean",
+      "verifier": "contributions/2026-12-03_blackhole-qnm-scalar-tensor-eft-darboux-isospectral-lean/src/verify_blackhole_qnm_scalar_tensor_eft.py",
+      "lean_file": "contributions/2026-12-03_blackhole-qnm-scalar-tensor-eft-darboux-isospectral-lean/lean/BlackHoleQNMScalarTensorEFT.lean",
+      "sha256_16": "a7699bdde2cbbba3",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-CAUCHY-BUSEMANN-LORENTZ-RCS-RAYCHAUDHURI-LEAN",
+      "title": "Cosmological Volume/Area via Cauchy Busemann (arXiv:2611.38933, Minguzzi): Lean 4 Lorentzian Reverse CS & Raychaudhuri Ceiling",
+      "source_paper": "arXiv:2611.38933 (E. Minguzzi)",
+      "contribution": "contributions/2026-12-03_cauchy-busemann-cosmology-lorentz-rcs-and-raychaudhuri-lean",
+      "verifier": "contributions/2026-12-03_cauchy-busemann-cosmology-lorentz-rcs-and-raychaudhuri-lean/src/verify_cauchy_busemann_cosmology_vol.py",
+      "lean_file": "contributions/2026-12-03_cauchy-busemann-cosmology-lorentz-rcs-and-raychaudhuri-lean/lean/CauchyBusemannCosmologyVol.lean",
+      "sha256_16": "29822cc47cab8ccf",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-CAUCHY-BUSEMANN-36PAIR-FLRW-AUDIT",
+      "title": "Cosmological Volume/Area via Cauchy Busemann (arXiv:2611.38933, Minguzzi): 36-Pair 3+1D Lorentzian & 20-Step Volume Audit",
+      "source_paper": "arXiv:2611.38933 (E. Minguzzi)",
+      "contribution": "contributions/2026-12-03_cauchy-busemann-cosmology-lorentz-rcs-and-raychaudhuri-lean",
+      "verifier": "contributions/2026-12-03_cauchy-busemann-cosmology-lorentz-rcs-and-raychaudhuri-lean/src/verify_cauchy_busemann_cosmology_vol.py",
+      "lean_file": "contributions/2026-12-03_cauchy-busemann-cosmology-lorentz-rcs-and-raychaudhuri-lean/lean/CauchyBusemannCosmologyVol.lean",
+      "sha256_16": "29822cc47cab8ccf",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-FINSLER-KERR-SYNCHROTRON-EVPA-VIETA-LEAN",
+      "title": "Finslerian Kerr Synchrotron Polarization (arXiv:2611.39865, Wang et al.): Lean 4 EVPA Invariance & Kerr/Randers Laws",
+      "source_paper": "arXiv:2611.39865 (Bohao Wang, Hanyu Shi, Xiaofeng Yang, Peiyang Li, Yunliang Ren, Xuwei Zhang, Jianfeng Meng, Jingze Li & Xiongwei Liu)",
+      "contribution": "contributions/2026-12-03_finsler-kerr-synchrotron-evpa-rotation-and-vieta-lean",
+      "verifier": "contributions/2026-12-03_finsler-kerr-synchrotron-evpa-rotation-and-vieta-lean/src/verify_finsler_kerr_synchrotron_pol.py",
+      "lean_file": "contributions/2026-12-03_finsler-kerr-synchrotron-evpa-rotation-and-vieta-lean/lean/FinslerKerrSynchrotronPol.lean",
+      "sha256_16": "80e389ea7b61a087",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-FINSLER-KERR-SYNCHROTRON-STOKES-AUDIT",
+      "title": "Finslerian Kerr Synchrotron Polarization (arXiv:2611.39865, Wang et al.): 15-Rotation Stokes & 7-Spin Kerr Audit",
+      "source_paper": "arXiv:2611.39865 (Bohao Wang, Hanyu Shi, Xiaofeng Yang, Peiyang Li, Yunliang Ren, Xuwei Zhang, Jianfeng Meng, Jingze Li & Xiongwei Liu)",
+      "contribution": "contributions/2026-12-03_finsler-kerr-synchrotron-evpa-rotation-and-vieta-lean",
+      "verifier": "contributions/2026-12-03_finsler-kerr-synchrotron-evpa-rotation-and-vieta-lean/src/verify_finsler_kerr_synchrotron_pol.py",
+      "lean_file": "contributions/2026-12-03_finsler-kerr-synchrotron-evpa-rotation-and-vieta-lean/lean/FinslerKerrSynchrotronPol.lean",
+      "sha256_16": "80e389ea7b61a087",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-CGC-FINITE-NC-SU3-PROJECTORS-LEAN",
+      "title": "Beyond Large-N_c Heavy-Quark CGC (arXiv:2611.39416, Wang): Lean 4 Finite-N_c Casimir, Mixing Gap & 9x9 SU(3) Projectors",
+      "source_paper": "arXiv:2611.39416 (Lei Wang)",
+      "contribution": "contributions/2026-12-03_cgc-finite-nc-heavy-quark-su3-projectors-and-1-9-lean",
+      "verifier": "contributions/2026-12-03_cgc-finite-nc-heavy-quark-su3-projectors-and-1-9-lean/src/verify_cgc_finite_nc_heavy_quark.py",
+      "lean_file": "contributions/2026-12-03_cgc-finite-nc-heavy-quark-su3-projectors-and-1-9-lean/lean/CGCFiniteNcHeavyQuark.lean",
+      "sha256_16": "692dc22d7ecd1471",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-CGC-FINITE-NC-PROJECTOR-AUDIT",
+      "title": "Beyond Large-N_c Heavy-Quark CGC (arXiv:2611.39416, Wang): SU(2..4) Projector & 1/N_c^2 Discriminant Audit",
+      "source_paper": "arXiv:2611.39416 (Lei Wang)",
+      "contribution": "contributions/2026-12-03_cgc-finite-nc-heavy-quark-su3-projectors-and-1-9-lean",
+      "verifier": "contributions/2026-12-03_cgc-finite-nc-heavy-quark-su3-projectors-and-1-9-lean/src/verify_cgc_finite_nc_heavy_quark.py",
+      "lean_file": "contributions/2026-12-03_cgc-finite-nc-heavy-quark-su3-projectors-and-1-9-lean/lean/CGCFiniteNcHeavyQuark.lean",
+      "sha256_16": "692dc22d7ecd1471",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-STICKY-PDMP-BMA-LTV-STATIONARITY-LEAN",
+      "title": "Sticky Manifold PDMC for BMA (arXiv:2611.17008, Shiba-Hardcastle-Kamatani): Lean 4 Spike-Slab LTV & Sticky Stationarity",
+      "source_paper": "arXiv:2611.17008 (Hirofumi Shiba, Luke Hardcastle & Kengo Kamatani)",
+      "contribution": "contributions/2026-12-03_sticky-pdmp-bma-detailed-balance-and-ltv-lean",
+      "verifier": "contributions/2026-12-03_sticky-pdmp-bma-detailed-balance-and-ltv-lean/src/verify_sticky_pdmp_bma.py",
+      "lean_file": "contributions/2026-12-03_sticky-pdmp-bma-detailed-balance-and-ltv-lean/lean/StickyPDMPBMA.lean",
+      "sha256_16": "95db81bc56f698e4",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-STICKY-PDMP-BMA-5X5-BALANCE-AUDIT",
+      "title": "Sticky Manifold PDMC for BMA (arXiv:2611.17008, Shiba-Hardcastle-Kamatani): 5x5 Sticky-Chain & BMA Odds Audit",
+      "source_paper": "arXiv:2611.17008 (Hirofumi Shiba, Luke Hardcastle & Kengo Kamatani)",
+      "contribution": "contributions/2026-12-03_sticky-pdmp-bma-detailed-balance-and-ltv-lean",
+      "verifier": "contributions/2026-12-03_sticky-pdmp-bma-detailed-balance-and-ltv-lean/src/verify_sticky_pdmp_bma.py",
+      "lean_file": "contributions/2026-12-03_sticky-pdmp-bma-detailed-balance-and-ltv-lean/lean/StickyPDMPBMA.lean",
+      "sha256_16": "95db81bc56f698e4",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-EQUIVARIANT-POLARIZABLE-WATER-VAR-SO3-LEAN",
+      "title": "Equivariant Polarizable Water Force Fields (arXiv:2612.00567, Nair et al.): Lean 4 Variational Principle & 2 Zero-Axiom [] SO(3) Kernels",
+      "source_paper": "arXiv:2612.00567 (Anoop Ajaya Kumar Nair, Moritz Sallermann, Magnus Andreas Hilduberg Christiansen, Hannes Jonsson & Elvar Orn Jonsson)",
+      "contribution": "contributions/2026-12-03_equivariant-polarizable-water-variational-and-so3-lean",
+      "verifier": "contributions/2026-12-03_equivariant-polarizable-water-variational-and-so3-lean/src/verify_equivariant_polarizable_water.py",
+      "lean_file": "contributions/2026-12-03_equivariant-polarizable-water-variational-and-so3-lean/lean/EquivariantPolarizableWater.lean",
+      "sha256_16": "68f2fd86266b40e9",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-EQUIVARIANT-POLARIZABLE-WATER-6X6-AUDIT",
+      "title": "Equivariant Polarizable Water Force Fields (arXiv:2612.00567, Nair et al.): 6x6 Water-Dimer & 4-Quaternion SO(3) Equivariance Audit",
+      "source_paper": "arXiv:2612.00567 (Anoop Ajaya Kumar Nair, Moritz Sallermann, Magnus Andreas Hilduberg Christiansen, Hannes Jonsson & Elvar Orn Jonsson)",
+      "contribution": "contributions/2026-12-03_equivariant-polarizable-water-variational-and-so3-lean",
+      "verifier": "contributions/2026-12-03_equivariant-polarizable-water-variational-and-so3-lean/src/verify_equivariant_polarizable_water.py",
+      "lean_file": "contributions/2026-12-03_equivariant-polarizable-water-variational-and-so3-lean/lean/EquivariantPolarizableWater.lean",
+      "sha256_16": "68f2fd86266b40e9",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-ACUTE-SETS-LAW-COSINES-5PT-R3-KERNEL-LEAN",
+      "title": "Improved Upper Bound for Acute Sets (arXiv:2612.04183, Gerencser-Harangi): Lean 4 Polarization & Zero-Axiom [] 5-Point R^3 Acute Kernel",
+      "source_paper": "arXiv:2612.04183 (Balazs Gerencser & Viktor Harangi)",
+      "contribution": "contributions/2026-12-03_acute-sets-upper-bound-law-of-cosines-and-5pt-r3-kernel-lean",
+      "verifier": "contributions/2026-12-03_acute-sets-upper-bound-law-of-cosines-and-5pt-r3-kernel-lean/src/verify_acute_sets_bound.py",
+      "lean_file": "contributions/2026-12-03_acute-sets-upper-bound-law-of-cosines-and-5pt-r3-kernel-lean/lean/AcuteSetsBound.lean",
+      "sha256_16": "0dbbb92a3962b757",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-ACUTE-SETS-R2R3R4-EXACT-AUDIT",
+      "title": "Improved Upper Bound for Acute Sets (arXiv:2612.04183, Gerencser-Harangi): Exact R^2/R^3/R^4 Integer Acute-Set Audit",
+      "source_paper": "arXiv:2612.04183 (Balazs Gerencser & Viktor Harangi)",
+      "contribution": "contributions/2026-12-03_acute-sets-upper-bound-law-of-cosines-and-5pt-r3-kernel-lean",
+      "verifier": "contributions/2026-12-03_acute-sets-upper-bound-law-of-cosines-and-5pt-r3-kernel-lean/src/verify_acute_sets_bound.py",
+      "lean_file": "contributions/2026-12-03_acute-sets-upper-bound-law-of-cosines-and-5pt-r3-kernel-lean/lean/AcuteSetsBound.lean",
+      "sha256_16": "0dbbb92a3962b757",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-OPTIMAL-6D-PACKING-COVERING-ALL-ZERO-AXIOM-LEAN",
+      "title": "Optimal 6D Lattice Packing-Covering (arXiv:2612.04192, Ahrend-Schurmann): ALL-3 Zero-Axiom [] Radical Bracket & E_6^* Invariants",
+      "source_paper": "arXiv:2612.04192 (Sven Ahrend & Achill Schurmann)",
+      "contribution": "contributions/2026-12-03_optimal-6d-lattice-packing-covering-e6star-all-zero-axiom-lean",
+      "verifier": "contributions/2026-12-03_optimal-6d-lattice-packing-covering-e6star-all-zero-axiom-lean/src/verify_optimal_6d_packing_covering.py",
+      "lean_file": "contributions/2026-12-03_optimal-6d-lattice-packing-covering-e6star-all-zero-axiom-lean/lean/Optimal6DPackingCovering.lean",
+      "sha256_16": "2e08f6cdf6395f59",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-OPTIMAL-6D-PACKING-COVERING-E6STAR-AUDIT",
+      "title": "Optimal 6D Lattice Packing-Covering (arXiv:2612.04192, Ahrend-Schurmann): Exact 6x6 E_6^* Gram Inverse & 54-Vector Audit",
+      "source_paper": "arXiv:2612.04192 (Sven Ahrend & Achill Schurmann)",
+      "contribution": "contributions/2026-12-03_optimal-6d-lattice-packing-covering-e6star-all-zero-axiom-lean",
+      "verifier": "contributions/2026-12-03_optimal-6d-lattice-packing-covering-e6star-all-zero-axiom-lean/src/verify_optimal_6d_packing_covering.py",
+      "lean_file": "contributions/2026-12-03_optimal-6d-lattice-packing-covering-e6star-all-zero-axiom-lean/lean/Optimal6DPackingCovering.lean",
+      "sha256_16": "2e08f6cdf6395f59",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-DEGENERATE-RAMSEY-SINGLE-EXP-EDGE-CAP-LEAN",
+      "title": "Ramsey Numbers of Degenerate Graphs (arXiv:2612.04043, Chen-Lin): Lean 4 d-Degenerate Edge Cap & Zero-Axiom [] Tower Gap",
+      "source_paper": "arXiv:2612.04043 (Wen Chen & Qizhong Lin)",
+      "contribution": "contributions/2026-12-03_degenerate-ramsey-single-exponential-edge-cap-and-tower-gap-lean",
+      "verifier": "contributions/2026-12-03_degenerate-ramsey-single-exponential-edge-cap-and-tower-gap-lean/src/verify_degenerate_ramsey_single_exp.py",
+      "lean_file": "contributions/2026-12-03_degenerate-ramsey-single-exponential-edge-cap-and-tower-gap-lean/lean/DegenerateRamseySingleExp.lean",
+      "sha256_16": "4e6a41b331b1ea74",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-DEGENERATE-RAMSEY-SINGLE-EXP-DTREE-AUDIT",
+      "title": "Ramsey Numbers of Degenerate Graphs (arXiv:2612.04043, Chen-Lin): Exact d-Tree Peeling & Ramsey Lower-Bound Audit",
+      "source_paper": "arXiv:2612.04043 (Wen Chen & Qizhong Lin)",
+      "contribution": "contributions/2026-12-03_degenerate-ramsey-single-exponential-edge-cap-and-tower-gap-lean",
+      "verifier": "contributions/2026-12-03_degenerate-ramsey-single-exponential-edge-cap-and-tower-gap-lean/src/verify_degenerate_ramsey_single_exp.py",
+      "lean_file": "contributions/2026-12-03_degenerate-ramsey-single-exponential-edge-cap-and-tower-gap-lean/lean/DegenerateRamseySingleExp.lean",
+      "sha256_16": "4e6a41b331b1ea74",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-MATHIEU-MOONSHINE-M24-ALL-ZERO-AXIOM-LEAN",
+      "title": "Mathieu-McKay-Thompson Series of Mathieu Moonshine (arXiv:2612.04047, Pavlovic-Zwegers): ALL-3 Zero-Axiom [] |M_24| & H(tau) Decompositions",
+      "source_paper": "arXiv:2612.04047 (Titus Pavlovic & Sander Zwegers)",
+      "contribution": "contributions/2026-12-03_mathieu-moonshine-m24-irreps-h-series-all-zero-axiom-lean",
+      "verifier": "contributions/2026-12-03_mathieu-moonshine-m24-irreps-h-series-all-zero-axiom-lean/src/verify_mathieu_moonshine_m24.py",
+      "lean_file": "contributions/2026-12-03_mathieu-moonshine-m24-irreps-h-series-all-zero-axiom-lean/lean/MathieuMoonshineM24.lean",
+      "sha256_16": "d412df766780ad79",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-MATHIEU-MOONSHINE-M24-QSERIES-AUDIT",
+      "title": "Mathieu-McKay-Thompson Series of Mathieu Moonshine (arXiv:2612.04047, Pavlovic-Zwegers): Exact M_24 Irrep & Jacobi eta^3 q-Series Audit",
+      "source_paper": "arXiv:2612.04047 (Titus Pavlovic & Sander Zwegers)",
+      "contribution": "contributions/2026-12-03_mathieu-moonshine-m24-irreps-h-series-all-zero-axiom-lean",
+      "verifier": "contributions/2026-12-03_mathieu-moonshine-m24-irreps-h-series-all-zero-axiom-lean/src/verify_mathieu_moonshine_m24.py",
+      "lean_file": "contributions/2026-12-03_mathieu-moonshine-m24-irreps-h-series-all-zero-axiom-lean/lean/MathieuMoonshineM24.lean",
+      "sha256_16": "d412df766780ad79",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-K7MINUS-4BILIGHT-4N7-4N8-WALL-LEAN",
+      "title": "No K_7^- Minor 6-Colorable via 4-Bilight Extremal Threshold (arXiv:2612.04223, Erginsoy): Lean 4 Sharp 4n-7 vs 4n-8 Wall",
+      "source_paper": "arXiv:2612.04223 (Cavit Erginsoy)",
+      "contribution": "contributions/2026-12-03_k7minus-4bilight-extremal-4n-minus-7-vs-4n-minus-8-lean",
+      "verifier": "contributions/2026-12-03_k7minus-4bilight-extremal-4n-minus-7-vs-4n-minus-8-lean/src/verify_k7minus_4bilight_extremal.py",
+      "lean_file": "contributions/2026-12-03_k7minus-4bilight-extremal-4n-minus-7-vs-4n-minus-8-lean/lean/K7Minus4BilightExtremal.lean",
+      "sha256_16": "236e82aa69e14421",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-K7MINUS-4BILIGHT-EXTREMAL-FAMILY-AUDIT",
+      "title": "No K_7^- Minor 6-Colorable via 4-Bilight Extremal Threshold (arXiv:2612.04223, Erginsoy): Explicit n=8..16 4n-8 Extremal Audit",
+      "source_paper": "arXiv:2612.04223 (Cavit Erginsoy)",
+      "contribution": "contributions/2026-12-03_k7minus-4bilight-extremal-4n-minus-7-vs-4n-minus-8-lean",
+      "verifier": "contributions/2026-12-03_k7minus-4bilight-extremal-4n-minus-7-vs-4n-minus-8-lean/src/verify_k7minus_4bilight_extremal.py",
+      "lean_file": "contributions/2026-12-03_k7minus-4bilight-extremal-4n-minus-7-vs-4n-minus-8-lean/lean/K7Minus4BilightExtremal.lean",
+      "sha256_16": "236e82aa69e14421",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-ZETA3-PEARSON-APERY-WRONSKIAN-LEAN",
+      "title": "Four-Window Pearson Determinants for zeta(3) (arXiv:2612.04171, Davidson-Raja): Lean 4 Casorati-Wronskian & 2 Zero-Axiom [] Kernels",
+      "source_paper": "arXiv:2612.04171 (Morley Davidson & Aravind Raja)",
+      "contribution": "contributions/2026-12-03_zeta3-pearson-irrationality-apery-wronskian-and-record-chain-lean",
+      "verifier": "contributions/2026-12-03_zeta3-pearson-irrationality-apery-wronskian-and-record-chain-lean/src/verify_zeta3_pearson_irrationality.py",
+      "lean_file": "contributions/2026-12-03_zeta3-pearson-irrationality-apery-wronskian-and-record-chain-lean/lean/Zeta3PearsonIrrationality.lean",
+      "sha256_16": "467bfe802b2d3540",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-ZETA3-PEARSON-N12-EXACT-AUDIT",
+      "title": "Four-Window Pearson Determinants for zeta(3) (arXiv:2612.04171, Davidson-Raja): Exact n=0..12 Apery & 12-Digit Rational Audit",
+      "source_paper": "arXiv:2612.04171 (Morley Davidson & Aravind Raja)",
+      "contribution": "contributions/2026-12-03_zeta3-pearson-irrationality-apery-wronskian-and-record-chain-lean",
+      "verifier": "contributions/2026-12-03_zeta3-pearson-irrationality-apery-wronskian-and-record-chain-lean/src/verify_zeta3_pearson_irrationality.py",
+      "lean_file": "contributions/2026-12-03_zeta3-pearson-irrationality-apery-wronskian-and-record-chain-lean/lean/Zeta3PearsonIrrationality.lean",
+      "sha256_16": "467bfe802b2d3540",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-LAYERED-VANISHING-FANO-TOURNAMENT-KERNELS-LEAN",
+      "title": "Layered Vanishing Hypergraphs (arXiv:2612.04128, Ding-Han-Jiang-Lamaison-Liu): Lean 4 2 Zero-Axiom [] Fano & Tournament Kernels",
+      "source_paper": "arXiv:2612.04128 (Laihao Ding, Jie Han, Suyun Jiang, Ander Lamaison & Hong Liu)",
+      "contribution": "contributions/2026-12-03_layered-vanishing-codegree-turan-fano-and-tournament-kernels-lean",
+      "verifier": "contributions/2026-12-03_layered-vanishing-codegree-turan-fano-and-tournament-kernels-lean/src/verify_layered_vanishing_codegree_turan.py",
+      "lean_file": "contributions/2026-12-03_layered-vanishing-codegree-turan-fano-and-tournament-kernels-lean/lean/LayeredVanishingCodegreeTuran.lean",
+      "sha256_16": "be1377fe1f9ec867",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-LAYERED-VANISHING-PALEY-CODEGREE-AUDIT",
+      "title": "Layered Vanishing Hypergraphs (arXiv:2612.04128, Ding-Han-Jiang-Lamaison-Liu): Paley (p+1)/4 & Non-Monochromatic Codegree Audit",
+      "source_paper": "arXiv:2612.04128 (Laihao Ding, Jie Han, Suyun Jiang, Ander Lamaison & Hong Liu)",
+      "contribution": "contributions/2026-12-03_layered-vanishing-codegree-turan-fano-and-tournament-kernels-lean",
+      "verifier": "contributions/2026-12-03_layered-vanishing-codegree-turan-fano-and-tournament-kernels-lean/src/verify_layered_vanishing_codegree_turan.py",
+      "lean_file": "contributions/2026-12-03_layered-vanishing-codegree-turan-fano-and-tournament-kernels-lean/lean/LayeredVanishingCodegreeTuran.lean",
+      "sha256_16": "be1377fe1f9ec867",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-SPECTRAL-DUALITY-RESETTING-INVARIANCE-LEAN",
+      "title": "Spectral Duality Structures (arXiv:2612.04119, Vega Coso): Constructive Lean 4 L=1/L=2 Resetting Elimination & Vieta Cancellation",
+      "source_paper": "arXiv:2612.04119 (Juan Antonio Vega Coso)",
+      "contribution": "contributions/2026-12-03_spectral-duality-resetting-invariance-vieta-cancellation-lean",
+      "verifier": "contributions/2026-12-03_spectral-duality-resetting-invariance-vieta-cancellation-lean/src/verify_spectral_duality_resetting_invariance.py",
+      "lean_file": "contributions/2026-12-03_spectral-duality-resetting-invariance-vieta-cancellation-lean/lean/SpectralDualityResettingInvariance.lean",
+      "sha256_16": "28b01fd17930a6a7",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-SPECTRAL-DUALITY-48SYSTEM-AUDIT",
+      "title": "Spectral Duality Structures (arXiv:2612.04119, Vega Coso): 48-System Exact Rational Gaussian-Elimination Audit",
+      "source_paper": "arXiv:2612.04119 (Juan Antonio Vega Coso)",
+      "contribution": "contributions/2026-12-03_spectral-duality-resetting-invariance-vieta-cancellation-lean",
+      "verifier": "contributions/2026-12-03_spectral-duality-resetting-invariance-vieta-cancellation-lean/src/verify_spectral_duality_resetting_invariance.py",
+      "lean_file": "contributions/2026-12-03_spectral-duality-resetting-invariance-vieta-cancellation-lean/lean/SpectralDualityResettingInvariance.lean",
+      "sha256_16": "28b01fd17930a6a7",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-KAPPA-RHO2-EULERIAN-MARGINALIZATION-WALL-LEAN",
+      "title": "The kappa*rho^2 = 1 Threshold (arXiv:2612.04105, Wan-Xu): Lean 4 Zero-Axiom [] C_4 Marginalization, Bipartite Parity & Threshold Wall",
+      "source_paper": "arXiv:2612.04105 (Mingda Wan & Liuming Xu)",
+      "contribution": "contributions/2026-12-03_kappa-rho2-eulerian-threshold-z2-marginalization-and-wall-lean",
+      "verifier": "contributions/2026-12-03_kappa-rho2-eulerian-threshold-z2-marginalization-and-wall-lean/src/verify_kappa_rho2_eulerian_threshold.py",
+      "lean_file": "contributions/2026-12-03_kappa-rho2-eulerian-threshold-z2-marginalization-and-wall-lean/lean/KappaRho2EulerianThreshold.lean",
+      "sha256_16": "bfbb5c5e774af5f0",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-KAPPA-RHO2-EULERIAN-CHI2-AUDIT",
+      "title": "The kappa*rho^2 = 1 Threshold (arXiv:2612.04105, Wan-Xu): Exact Multi-Matching Spin-Marginalization & Chi2 Audit",
+      "source_paper": "arXiv:2612.04105 (Mingda Wan & Liuming Xu)",
+      "contribution": "contributions/2026-12-03_kappa-rho2-eulerian-threshold-z2-marginalization-and-wall-lean",
+      "verifier": "contributions/2026-12-03_kappa-rho2-eulerian-threshold-z2-marginalization-and-wall-lean/src/verify_kappa_rho2_eulerian_threshold.py",
+      "lean_file": "contributions/2026-12-03_kappa-rho2-eulerian-threshold-z2-marginalization-and-wall-lean/lean/KappaRho2EulerianThreshold.lean",
+      "sha256_16": "bfbb5c5e774af5f0",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-LEGENDRE-BESSEL-FEJER-DIRICHLET-ORTH-LEAN",
+      "title": "Legendre-Bessel Fourier Analysis (arXiv:2612.04206, Celeghini-Gadella-del Olmo): Lean 4 Dirichlet, Fejer N^2 & Zero-Axiom [] Legendre Kernel",
+      "source_paper": "arXiv:2612.04206 (Enrico Celeghini, Manuel Gadella & Mariano A. del Olmo)",
+      "contribution": "contributions/2026-12-03_legendre-bessel-fejer-trains-dirichlet-and-orthogonality-lean",
+      "verifier": "contributions/2026-12-03_legendre-bessel-fejer-trains-dirichlet-and-orthogonality-lean/src/verify_legendre_bessel_fejer_trains.py",
+      "lean_file": "contributions/2026-12-03_legendre-bessel-fejer-trains-dirichlet-and-orthogonality-lean/lean/LegendreBesselFejerTrains.lean",
+      "sha256_16": "f32db3f07ffd3b63",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-LEGENDRE-BESSEL-FEJER-49PAIR-AUDIT",
+      "title": "Legendre-Bessel Fourier Analysis (arXiv:2612.04206, Celeghini-Gadella-del Olmo): N=1..12 Fejer & 49-Pair Legendre Orthogonality Audit",
+      "source_paper": "arXiv:2612.04206 (Enrico Celeghini, Manuel Gadella & Mariano A. del Olmo)",
+      "contribution": "contributions/2026-12-03_legendre-bessel-fejer-trains-dirichlet-and-orthogonality-lean",
+      "verifier": "contributions/2026-12-03_legendre-bessel-fejer-trains-dirichlet-and-orthogonality-lean/src/verify_legendre_bessel_fejer_trains.py",
+      "lean_file": "contributions/2026-12-03_legendre-bessel-fejer-trains-dirichlet-and-orthogonality-lean/lean/LegendreBesselFejerTrains.lean",
+      "sha256_16": "f32db3f07ffd3b63",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-EGRAPH-REMOVABLE-CYCLES-DEAD-IMPOSSIBILITY-LEAN",
+      "title": "Not All E-Graph Cycles Are Equal (arXiv:2612.04180, Sun-Ye-Li): Lean 4 Local-Dead Cycle Impossibility & Lossless Pruning Kernel",
+      "source_paper": "arXiv:2612.04180 (Bin Sun, Jing Ye & Huawei Li)",
+      "contribution": "contributions/2026-12-03_egraph-removable-cycles-dead-cycle-impossibility-lean",
+      "verifier": "contributions/2026-12-03_egraph-removable-cycles-dead-cycle-impossibility-lean/src/verify_egraph_removable_cycles.py",
+      "lean_file": "contributions/2026-12-03_egraph-removable-cycles-dead-cycle-impossibility-lean/lean/EGraphRemovableCycles.lean",
+      "sha256_16": "4738da303d28da3f",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-EGRAPH-REMOVABLE-CYCLES-6TOPO-AUDIT",
+      "title": "Not All E-Graph Cycles Are Equal (arXiv:2612.04180, Sun-Ye-Li): 6-Topology Exhaustive DFS vs DP Lossless Pruning Audit",
+      "source_paper": "arXiv:2612.04180 (Bin Sun, Jing Ye & Huawei Li)",
+      "contribution": "contributions/2026-12-03_egraph-removable-cycles-dead-cycle-impossibility-lean",
+      "verifier": "contributions/2026-12-03_egraph-removable-cycles-dead-cycle-impossibility-lean/src/verify_egraph_removable_cycles.py",
+      "lean_file": "contributions/2026-12-03_egraph-removable-cycles-dead-cycle-impossibility-lean/lean/EGraphRemovableCycles.lean",
+      "sha256_16": "4738da303d28da3f",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-EULERIAN-CONTENT-OBLIVIOUS-ZERO-BRIDGE-LEAN",
+      "title": "Composable Content-Oblivious Leader Election (arXiv:2612.04090, Frei-Gelles-Ghazy-Nolin): Lean 4 Zero-Bridge Parity & 2 Zero-Axiom [] Kernels",
+      "source_paper": "arXiv:2612.04090 (Fabian Frei, Ran Gelles, Ahmed Ghazy & Alexandre Nolin)",
+      "contribution": "contributions/2026-12-03_eulerian-content-oblivious-election-zero-bridge-and-circuits-lean",
+      "verifier": "contributions/2026-12-03_eulerian-content-oblivious-election-zero-bridge-and-circuits-lean/src/verify_eulerian_content_oblivious_election.py",
+      "lean_file": "contributions/2026-12-03_eulerian-content-oblivious-election-zero-bridge-and-circuits-lean/lean/EulerianContentObliviousElection.lean",
+      "sha256_16": "38e1cdaec390ac39",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-EULERIAN-CONTENT-OBLIVIOUS-7GRAPH-AUDIT",
+      "title": "Composable Content-Oblivious Leader Election (arXiv:2612.04090, Frei-Gelles-Ghazy-Nolin): 7-Graph Exhaustive Cut & Hierholzer Audit",
+      "source_paper": "arXiv:2612.04090 (Fabian Frei, Ran Gelles, Ahmed Ghazy & Alexandre Nolin)",
+      "contribution": "contributions/2026-12-03_eulerian-content-oblivious-election-zero-bridge-and-circuits-lean",
+      "verifier": "contributions/2026-12-03_eulerian-content-oblivious-election-zero-bridge-and-circuits-lean/src/verify_eulerian_content_oblivious_election.py",
+      "lean_file": "contributions/2026-12-03_eulerian-content-oblivious-election-zero-bridge-and-circuits-lean/lean/EulerianContentObliviousElection.lean",
+      "sha256_16": "38e1cdaec390ac39",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-POLY-CONGRUENCE-BOX-HENSEL-CRT-LEAN",
+      "title": "Polynomial Congruences with Restricted Variables (arXiv:2612.04109, Cochrane et al.): Lean 4 Exact Hensel Lift, CRT & Zero-Axiom [] Mod-15 Kernel",
+      "source_paper": "arXiv:2612.04109 (Todd Cochrane, Konstantinos Kydoniatis, Misty Ostergaard, Craig Spencer & Kathryn Wilson)",
+      "contribution": "contributions/2026-12-03_poly-congruence-restricted-box-hensel-crt-and-mod15-kernel-lean",
+      "verifier": "contributions/2026-12-03_poly-congruence-restricted-box-hensel-crt-and-mod15-kernel-lean/src/verify_poly_congruence_restricted_box.py",
+      "lean_file": "contributions/2026-12-03_poly-congruence-restricted-box-hensel-crt-and-mod15-kernel-lean/lean/PolyCongruenceRestrictedBox.lean",
+      "sha256_16": "45e4094ebb9110d5",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-POLY-CONGRUENCE-BOX-CONV-HENSEL-AUDIT",
+      "title": "Polynomial Congruences with Restricted Variables (arXiv:2612.04109, Cochrane et al.): Restricted-Box Convolution, CRT & p^5 Hensel Audit",
+      "source_paper": "arXiv:2612.04109 (Todd Cochrane, Konstantinos Kydoniatis, Misty Ostergaard, Craig Spencer & Kathryn Wilson)",
+      "contribution": "contributions/2026-12-03_poly-congruence-restricted-box-hensel-crt-and-mod15-kernel-lean",
+      "verifier": "contributions/2026-12-03_poly-congruence-restricted-box-hensel-crt-and-mod15-kernel-lean/src/verify_poly_congruence_restricted_box.py",
+      "lean_file": "contributions/2026-12-03_poly-congruence-restricted-box-hensel-crt-and-mod15-kernel-lean/lean/PolyCongruenceRestrictedBox.lean",
+      "sha256_16": "45e4094ebb9110d5",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-DET-VS-RAND-QUERY-KOTHARI-2943-LEAN",
+      "title": "Deterministic vs Randomized Query Complexity (arXiv:2612.04325, Kothari): Lean 4 Decision-Tree Bounds & 2 Zero-Axiom [] Kernels",
+      "source_paper": "arXiv:2612.04325 (Robin Kothari)",
+      "contribution": "contributions/2026-12-03_det-vs-rand-query-complexity-kothari-2943-and-kushilevitz-lean",
+      "verifier": "contributions/2026-12-03_det-vs-rand-query-complexity-kothari-2943-and-kushilevitz-lean/src/verify_det_vs_rand_query_complexity.py",
+      "lean_file": "contributions/2026-12-03_det-vs-rand-query-complexity-kothari-2943-and-kushilevitz-lean/lean/DetVsRandQueryComplexity.lean",
+      "sha256_16": "2cd1d57da1b2e1b2",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-DET-VS-RAND-QUERY-MOBIUS-AUDIT",
+      "title": "Deterministic vs Randomized Query Complexity (arXiv:2612.04325, Kothari): Exact Mobius-Degree, Sensitivity & DP-Depth Audit",
+      "source_paper": "arXiv:2612.04325 (Robin Kothari)",
+      "contribution": "contributions/2026-12-03_det-vs-rand-query-complexity-kothari-2943-and-kushilevitz-lean",
+      "verifier": "contributions/2026-12-03_det-vs-rand-query-complexity-kothari-2943-and-kushilevitz-lean/src/verify_det_vs_rand_query_complexity.py",
+      "lean_file": "contributions/2026-12-03_det-vs-rand-query-complexity-kothari-2943-and-kushilevitz-lean/lean/DetVsRandQueryComplexity.lean",
+      "sha256_16": "2cd1d57da1b2e1b2",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-CYCLOTOMIC-Q512-TOWER-SPLIT-PRIME-LEAN",
+      "title": "Class Number of Q(zeta_{512})^+ (arXiv:2612.04342, Grantham-Smith): Lean 4 Tower Laws & 2 Zero-Axiom [] Disc/Split-Prime Kernels",
+      "source_paper": "arXiv:2612.04342 (Jon Grantham & Michael J. Smith)",
+      "contribution": "contributions/2026-12-03_cyclotomic-q512-plus-tower-discriminant-and-split-prime-lean",
+      "verifier": "contributions/2026-12-03_cyclotomic-q512-plus-tower-discriminant-and-split-prime-lean/src/verify_cyclotomic_q512_class_number.py",
+      "lean_file": "contributions/2026-12-03_cyclotomic-q512-plus-tower-discriminant-and-split-prime-lean/lean/CyclotomicQ512ClassNumber.lean",
+      "sha256_16": "921d82aca9c5c836",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-CYCLOTOMIC-Q512-SYLVESTER-AUDIT",
+      "title": "Class Number of Q(zeta_{512})^+ (arXiv:2612.04342, Grantham-Smith): Exact Sylvester Discriminant & Eisenstein-at-2 Audit",
+      "source_paper": "arXiv:2612.04342 (Jon Grantham & Michael J. Smith)",
+      "contribution": "contributions/2026-12-03_cyclotomic-q512-plus-tower-discriminant-and-split-prime-lean",
+      "verifier": "contributions/2026-12-03_cyclotomic-q512-plus-tower-discriminant-and-split-prime-lean/src/verify_cyclotomic_q512_class_number.py",
+      "lean_file": "contributions/2026-12-03_cyclotomic-q512-plus-tower-discriminant-and-split-prime-lean/lean/CyclotomicQ512ClassNumber.lean",
+      "sha256_16": "921d82aca9c5c836",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-PRIMES-REAL-POWERS-22158-GAP-LEAN",
+      "title": "Primes Between Consecutive Real Powers (arXiv:2612.04283, Varadarajan): Lean 4 Binomial Gap & 2 Zero-Axiom [] Kernels",
+      "source_paper": "arXiv:2612.04283 (Balakrishnan Varadarajan)",
+      "contribution": "contributions/2026-12-03_primes-between-real-powers-22158-binomial-gap-and-witness-lean",
+      "verifier": "contributions/2026-12-03_primes-between-real-powers-22158-binomial-gap-and-witness-lean/src/verify_primes_between_real_powers.py",
+      "lean_file": "contributions/2026-12-03_primes-between-real-powers-22158-binomial-gap-and-witness-lean/lean/PrimesBetweenRealPowers.lean",
+      "sha256_16": "b1912b53562dd4ac",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-PRIMES-REAL-POWERS-400INT-AUDIT",
+      "title": "Primes Between Consecutive Real Powers (arXiv:2612.04283, Varadarajan): Exact x=1..400 alpha=277/125 & n=1..500 Prime Audit",
+      "source_paper": "arXiv:2612.04283 (Balakrishnan Varadarajan)",
+      "contribution": "contributions/2026-12-03_primes-between-real-powers-22158-binomial-gap-and-witness-lean",
+      "verifier": "contributions/2026-12-03_primes-between-real-powers-22158-binomial-gap-and-witness-lean/src/verify_primes_between_real_powers.py",
+      "lean_file": "contributions/2026-12-03_primes-between-real-powers-22158-binomial-gap-and-witness-lean/lean/PrimesBetweenRealPowers.lean",
+      "sha256_16": "b1912b53562dd4ac",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-MOSSERI-SADOC-ZTAU-NORM-INFLATION-LEAN",
+      "title": "Mosseri-Sadoc Tiles in the Golden Module (arXiv:2612.04278, Perez Ibarra-Flores Rodriguez): Lean 4 Z[tau] Norm & 2 Zero-Axiom [] Kernels",
+      "source_paper": "arXiv:2612.04278 (Miguel E. Perez Ibarra & Jaziel Flores Rodriguez)",
+      "contribution": "contributions/2026-12-03_mosseri-sadoc-golden-module-norm-and-tau3-inflation-lean",
+      "verifier": "contributions/2026-12-03_mosseri-sadoc-golden-module-norm-and-tau3-inflation-lean/src/verify_mosseri_sadoc_golden_module.py",
+      "lean_file": "contributions/2026-12-03_mosseri-sadoc-golden-module-norm-and-tau3-inflation-lean/lean/MosseriSadocGoldenModule.lean",
+      "sha256_16": "73cee351819c6519",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-MOSSERI-SADOC-ZTAU-MATRIX-AUDIT",
+      "title": "Mosseri-Sadoc Tiles in the Golden Module (arXiv:2612.04278, Perez Ibarra-Flores Rodriguez): Exact Z[tau] Power-Tower & 4x4 Matrix Audit",
+      "source_paper": "arXiv:2612.04278 (Miguel E. Perez Ibarra & Jaziel Flores Rodriguez)",
+      "contribution": "contributions/2026-12-03_mosseri-sadoc-golden-module-norm-and-tau3-inflation-lean",
+      "verifier": "contributions/2026-12-03_mosseri-sadoc-golden-module-norm-and-tau3-inflation-lean/src/verify_mosseri_sadoc_golden_module.py",
+      "lean_file": "contributions/2026-12-03_mosseri-sadoc-golden-module-norm-and-tau3-inflation-lean/lean/MosseriSadocGoldenModule.lean",
+      "sha256_16": "73cee351819c6519",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-CODE-832-TRANSVERSAL-T-LOGICAL-CCZ-LEAN",
+      "title": "Logical CCZ Magic in the [[8,3,2]] Code (arXiv:2612.04259, Vono-Santos-de Toledo): Lean 4 Propext-Only Stabilizers & Z/8Z Transversal-T -> CCZ",
+      "source_paper": "arXiv:2612.04259 (Filipe Martins Vono, Valeria Gonzaga Santos & Andre Oliveira Naufel de Toledo)",
+      "contribution": "contributions/2026-12-03_832-color-code-transversal-t-logical-ccz-magic-lean",
+      "verifier": "contributions/2026-12-03_832-color-code-transversal-t-logical-ccz-magic-lean/src/verify_832_code_logical_ccz.py",
+      "lean_file": "contributions/2026-12-03_832-color-code-transversal-t-logical-ccz-magic-lean/lean/Code832LogicalCCZ.lean",
+      "sha256_16": "10fc45acf90a332c",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-03-CODE-832-SYNDROME-CCZ-AUDIT",
+      "title": "Logical CCZ Magic in the [[8,3,2]] Code (arXiv:2612.04259, Vono-Santos-de Toledo): 24/24 Error-Detection & 16-Ket Z/8Z CCZ Audit",
+      "source_paper": "arXiv:2612.04259 (Filipe Martins Vono, Valeria Gonzaga Santos & Andre Oliveira Naufel de Toledo)",
+      "contribution": "contributions/2026-12-03_832-color-code-transversal-t-logical-ccz-magic-lean",
+      "verifier": "contributions/2026-12-03_832-color-code-transversal-t-logical-ccz-magic-lean/src/verify_832_code_logical_ccz.py",
+      "lean_file": "contributions/2026-12-03_832-color-code-transversal-t-logical-ccz-magic-lean/lean/Code832LogicalCCZ.lean",
+      "sha256_16": "10fc45acf90a332c",
+      "status": "verified_python_and_lean4",
+      "date": "2026-12-03"
     }
   ],
-  "updated_at": "2026-12-03T05:44:00Z",
-  "total_lemmas": 1583
+  "updated_at": "2026-12-03T07:03:07Z",
+  "total_lemmas": 1664
 }
