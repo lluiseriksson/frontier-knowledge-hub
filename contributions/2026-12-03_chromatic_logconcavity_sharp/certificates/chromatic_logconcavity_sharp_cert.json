@@ -1,0 +1,373 @@
+{
+  "authors": "Meiqiao Zhang & Fengming Dong",
+  "cert_sha256": "ecc1a70e8bddd787bbb7f217d205c8472280e94856747e3106b96bd49b2879f5",
+  "paper": "arXiv:2612.03637",
+  "pillar1_sharp_quantitative_gap": {
+    "Bipartite_K23": {
+      "k=1": {
+        "exact_equality": true,
+        "excess_E_minus_Var": "0/1",
+        "our_all_lam_bound": "15/1",
+        "paper_best_1lam": "5/2",
+        "true_gap": "15/1"
+      },
+      "k=2": {
+        "exact_equality": false,
+        "excess_E_minus_Var": "2/7",
+        "our_all_lam_bound": "63/1",
+        "paper_best_1lam": "7/1",
+        "true_gap": "65/1"
+      }
+    },
+    "Complete_K4": {
+      "k=1": {
+        "exact_equality": false,
+        "excess_E_minus_Var": "1/6",
+        "our_all_lam_bound": "18/1",
+        "paper_best_1lam": "3/1",
+        "true_gap": "19/1"
+      }
+    },
+    "Complete_K5": {
+      "k=1": {
+        "exact_equality": false,
+        "excess_E_minus_Var": "3/26",
+        "our_all_lam_bound": "52/1",
+        "paper_best_1lam": "26/5",
+        "true_gap": "55/1"
+      },
+      "k=2": {
+        "exact_equality": false,
+        "excess_E_minus_Var": "5/3",
+        "our_all_lam_bound": "420/1",
+        "paper_best_1lam": "24/1",
+        "true_gap": "460/1"
+      }
+    },
+    "Cycle_C4": {
+      "k=1": {
+        "exact_equality": true,
+        "excess_E_minus_Var": "0/1",
+        "our_all_lam_bound": "6/1",
+        "paper_best_1lam": "3/2",
+        "true_gap": "6/1"
+      }
+    },
+    "Cycle_C5": {
+      "k=1": {
+        "exact_equality": true,
+        "excess_E_minus_Var": "0/1",
+        "our_all_lam_bound": "10/1",
+        "paper_best_1lam": "2/1",
+        "true_gap": "10/1"
+      },
+      "k=2": {
+        "exact_equality": true,
+        "excess_E_minus_Var": "0/1",
+        "our_all_lam_bound": "20/1",
+        "paper_best_1lam": "2/1",
+        "true_gap": "20/1"
+      }
+    },
+    "Diamond_K4e": {
+      "k=1": {
+        "exact_equality": true,
+        "excess_E_minus_Var": "0/1",
+        "our_all_lam_bound": "12/1",
+        "paper_best_1lam": "4/1",
+        "true_gap": "12/1"
+      }
+    },
+    "Tree_K14": {
+      "k=1": {
+        "exact_equality": true,
+        "excess_E_minus_Var": "0/1",
+        "our_all_lam_bound": "6/1",
+        "paper_best_1lam": "3/2",
+        "true_gap": "6/1"
+      },
+      "k=2": {
+        "exact_equality": true,
+        "excess_E_minus_Var": "0/1",
+        "our_all_lam_bound": "6/1",
+        "paper_best_1lam": "1/1",
+        "true_gap": "6/1"
+      }
+    },
+    "Tree_P5": {
+      "k=1": {
+        "exact_equality": true,
+        "excess_E_minus_Var": "0/1",
+        "our_all_lam_bound": "6/1",
+        "paper_best_1lam": "3/2",
+        "true_gap": "6/1"
+      },
+      "k=2": {
+        "exact_equality": true,
+        "excess_E_minus_Var": "0/1",
+        "our_all_lam_bound": "6/1",
+        "paper_best_1lam": "1/1",
+        "true_gap": "6/1"
+      }
+    },
+    "Wheel_W5": {
+      "k=1": {
+        "exact_equality": false,
+        "excess_E_minus_Var": "7/85",
+        "our_all_lam_bound": "153/5",
+        "paper_best_1lam": "17/4",
+        "true_gap": "32/1"
+      },
+      "k=2": {
+        "exact_equality": false,
+        "excess_E_minus_Var": "9/14",
+        "our_all_lam_bound": "182/1",
+        "paper_best_1lam": "14/1",
+        "true_gap": "191/1"
+      }
+    }
+  },
+  "pillar2_section3_and_k1_sos": {
+    "Bipartite_K23": {
+      "R": 4,
+      "a": [
+        1,
+        6,
+        15,
+        17,
+        7
+      ],
+      "b": [
+        1,
+        5,
+        10,
+        7,
+        0
+      ],
+      "k1_sos_verified": true,
+      "m": 6,
+      "n": 5
+    },
+    "Complete_K4": {
+      "R": 3,
+      "a": [
+        1,
+        6,
+        11,
+        6
+      ],
+      "b": [
+        1,
+        5,
+        6,
+        0
+      ],
+      "k1_sos_verified": true,
+      "m": 6,
+      "n": 4
+    },
+    "Complete_K5": {
+      "R": 4,
+      "a": [
+        1,
+        10,
+        35,
+        50,
+        24
+      ],
+      "b": [
+        1,
+        9,
+        26,
+        24,
+        0
+      ],
+      "k1_sos_verified": true,
+      "m": 10,
+      "n": 5
+    },
+    "Cycle_C4": {
+      "R": 3,
+      "a": [
+        1,
+        4,
+        6,
+        3
+      ],
+      "b": [
+        1,
+        3,
+        3,
+        0
+      ],
+      "k1_sos_verified": true,
+      "m": 4,
+      "n": 4
+    },
+    "Cycle_C5": {
+      "R": 4,
+      "a": [
+        1,
+        5,
+        10,
+        10,
+        4
+      ],
+      "b": [
+        1,
+        4,
+        6,
+        4,
+        0
+      ],
+      "k1_sos_verified": true,
+      "m": 5,
+      "n": 5
+    },
+    "Diamond_K4e": {
+      "R": 3,
+      "a": [
+        1,
+        5,
+        8,
+        4
+      ],
+      "b": [
+        1,
+        4,
+        4,
+        0
+      ],
+      "k1_sos_verified": true,
+      "m": 5,
+      "n": 4
+    },
+    "Tree_K14": {
+      "R": 4,
+      "a": [
+        1,
+        4,
+        6,
+        4,
+        1
+      ],
+      "b": [
+        1,
+        3,
+        3,
+        1,
+        0
+      ],
+      "k1_sos_verified": true,
+      "m": 4,
+      "n": 5
+    },
+    "Tree_P5": {
+      "R": 4,
+      "a": [
+        1,
+        4,
+        6,
+        4,
+        1
+      ],
+      "b": [
+        1,
+        3,
+        3,
+        1,
+        0
+      ],
+      "k1_sos_verified": true,
+      "m": 4,
+      "n": 5
+    },
+    "Wheel_W5": {
+      "R": 4,
+      "a": [
+        1,
+        8,
+        24,
+        31,
+        14
+      ],
+      "b": [
+        1,
+        7,
+        17,
+        14,
+        0
+      ],
+      "k1_sos_verified": true,
+      "m": 8,
+      "n": 5
+    }
+  },
+  "pillar3_inductive_step_k2": {
+    "Complete_K5": {
+      "E_Gamma": 75,
+      "V_Gamma": 15,
+      "eq43_local_all_mu": true,
+      "eq48_aggregate_exact": true,
+      "eq49_energy_exact": true,
+      "k": 2
+    },
+    "Cycle_C5": {
+      "E_Gamma": 30,
+      "V_Gamma": 10,
+      "eq43_local_all_mu": true,
+      "eq48_aggregate_exact": true,
+      "eq49_energy_exact": true,
+      "k": 2
+    },
+    "Tree_P5": {
+      "E_Gamma": 6,
+      "V_Gamma": 4,
+      "eq43_local_all_mu": true,
+      "eq48_aggregate_exact": true,
+      "eq49_energy_exact": true,
+      "k": 2
+    },
+    "Wheel_W5": {
+      "E_Gamma": 56,
+      "V_Gamma": 13,
+      "eq43_local_all_mu": true,
+      "eq48_aggregate_exact": true,
+      "eq49_energy_exact": true,
+      "k": 2
+    }
+  },
+  "pillar4_chaiken_two_forest_laplacian": {
+    "Cycle_C4_k1": {
+      "E_hh_minus_Vh_nonneg_exact": true,
+      "V_Gamma": 6,
+      "chaiken_delta_g_eq_rho_exact": true,
+      "spanning_trees": 384,
+      "two_forests": 408
+    },
+    "Diamond_K4e_k1": {
+      "E_hh_minus_Vh_nonneg_exact": true,
+      "V_Gamma": 6,
+      "chaiken_delta_g_eq_rho_exact": true,
+      "spanning_trees": 576,
+      "two_forests": 572
+    },
+    "Tree_K14_k2": {
+      "E_hh_minus_Vh_nonneg_exact": true,
+      "V_Gamma": 4,
+      "chaiken_delta_g_eq_rho_exact": true,
+      "spanning_trees": 16,
+      "two_forests": 15
+    },
+    "Tree_P5_k2": {
+      "E_hh_minus_Vh_nonneg_exact": true,
+      "V_Gamma": 4,
+      "chaiken_delta_g_eq_rho_exact": true,
+      "spanning_trees": 16,
+      "two_forests": 15
+    }
+  },
+  "status": "ALL PASS",
+  "title": "A graph-theoretic proof of the strict log-concavity of chromatic coefficients",
+  "zero_floats": true
+}

@@ -20523,6 +20523,21 @@
       "lean_file": "contributions/2026-12-03_sum_element_orders_audit/lean/SumElementOrdersAudit.lean",
       "lean_theorems": 20,
       "lean_classical_choice": 0
+    },
+    {
+      "id": "LEM-2026-12-03-14764",
+      "date": "2026-12-03",
+      "node": "msi-knowledge-scout",
+      "source": "arXiv:2612.03637",
+      "opportunity_id": "OPP-2026-12-03-655",
+      "sweep": 632,
+      "contribution": 616,
+      "statement": "Sharpened Zhang & Dong (arXiv:2612.03637) via the pairwise Q-orthogonal all-lambda maximizer f* = alpha + sum (1/(d_lam - 1)) 1_lam = (x*(alpha), alpha), proving the exact spectral gap identity b_k^2 - b_{k-1}b_{k+1} = b_{k+1} sum T_lam/(d_lam - 1) + b_{k+1}(E(h^alpha, h^alpha) - Var_p(h^alpha)) with equality iff centered h^alpha is an eigenvalue-1 eigenvector of P^{-1} L_Gamma (100% exact on all trees, all cycles C_n, and non-uniform Diamond K_4 - e; 91%-96% exact tightness on K_4, W_5, K_5, 6x-17.5x sharper than paper's single-lambda bound), plus exact Chaiken two-forest Laplacian verification.",
+      "verifier": "contributions/2026-12-03_chromatic_logconcavity_sharp/src/verify_chromatic_logconcavity_sharp.py",
+      "cert_sha256": "ecc1a70e8bddd787bbb7f217d205c8472280e94856747e3106b96bd49b2879f5",
+      "lean_file": "contributions/2026-12-03_chromatic_logconcavity_sharp/lean/ChromaticLogConcavitySharp.lean",
+      "lean_theorems": 20,
+      "lean_classical_choice": 0
     }
   ],
   "updated_at": "2026-12-03T03:40:23Z",
