@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-03T01:06:01Z",
+  "updated_utc": "2026-12-03T01:23:32Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -17837,8 +17837,21 @@
       "classical_choice": 0,
       "cert_sha256": "f06a1ab00f51fca79e589b4f2c242dddbe0b31bd6b394116101e8eef3eafcf8a",
       "verified_by": "msi-knowledge-scout"
+    },
+    {
+      "id": "LEM-2026-12-03-14755",
+      "date": "2026-12-03",
+      "opportunity_id": "OPP-2026-12-03-535",
+      "source": "arXiv:2612.00365",
+      "statement": "Sharpened Remark rem:freegroups by 2.5x from log N_M >= (1+o(1))M/60 to log N_M >= (1+o(1))M/24 using the 2-generated non-congruence family S_4 x C_r (odd r>=3); sharpened Theorem F (prop:capacity) unconditionally to p_min(D) >> (log D * log log D)^(2/5) (and (1/3) for the level-refined invariant) by retaining 1/log p in the prime-sum inversion; completed Table 2 for p=13 (T=240236 detected at q=17 via Fix 15!=21) and p=17 (T=24504476 detected at q=19 with equal Fix 19=19) and exhaustively proved 0/303 nontrivial Lambda_13 multiples fool q=17; certified T=1350 has identical level-wise cycle types across all 5 Markoff levels of F_5^3 (proving sigma_5 strictly coarser than X_{A_5}) and gave zero-GAP S_4 & universal Lean proofs of both T=8 fixed curves (20/20 Lean 4.36.0, 0 Classical.choice).",
+      "verifier": "contributions/2026-12-03_f2byz_effective_detection_sharp/src/verify_f2byz_effective_detection_sharp.py",
+      "lean_file": "contributions/2026-12-03_f2byz_effective_detection_sharp/lean/F2ByZEffectiveDetectionSharp.lean",
+      "lean_theorems": 20,
+      "classical_choice": 0,
+      "cert_sha256": "c4871e974d3d9e2fe46979da4e4dd1c35b95159ba7026c338c5ac3cdceec185e",
+      "verified_by": "msi-knowledge-scout"
     }
   ],
-  "updated_at": "2026-12-03T01:06:01Z",
-  "total_lemmas": 1185
+  "updated_at": "2026-12-03T01:23:32Z",
+  "total_lemmas": 1186
 }

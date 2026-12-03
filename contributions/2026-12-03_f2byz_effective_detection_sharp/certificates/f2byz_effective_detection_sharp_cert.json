@@ -1,0 +1,278 @@
+{
+  "overall": "ALL PASS",
+  "paper": "arXiv:2612.00365",
+  "pillar1_s4_2gen_2p5x_sharpening": {
+    "improvement_factor": "5/2 = 2.5x",
+    "s4_times_cr_2generated_certs": {
+      "r=11": {
+        "exponent": 132,
+        "generated_size": 264,
+        "order_A5_x_Cr": 660,
+        "order_S4_x_Cr": 264
+      },
+      "r=13": {
+        "exponent": 156,
+        "generated_size": 312,
+        "order_A5_x_Cr": 780,
+        "order_S4_x_Cr": 312
+      },
+      "r=3": {
+        "exponent": 12,
+        "generated_size": 72,
+        "order_A5_x_Cr": 180,
+        "order_S4_x_Cr": 72
+      },
+      "r=5": {
+        "exponent": 60,
+        "generated_size": 120,
+        "order_A5_x_Cr": 300,
+        "order_S4_x_Cr": 120
+      },
+      "r=7": {
+        "exponent": 84,
+        "generated_size": 168,
+        "order_A5_x_Cr": 420,
+        "order_S4_x_Cr": 168
+      }
+    },
+    "status": "PASS"
+  },
+  "pillar2_markoff_levels_and_exponents": {
+    "lambda_table": {
+      "p=11": {
+        "Lambda_p": 9240,
+        "T_p": 18476
+      },
+      "p=13": {
+        "Lambda_p": 120120,
+        "T_p": 240236
+      },
+      "p=17": {
+        "Lambda_p": 12252240,
+        "T_p": 24504476
+      },
+      "p=19": {
+        "Lambda_p": 232792560,
+        "T_p": 465585116
+      },
+      "p=3": {
+        "Lambda_p": 12,
+        "T_p": 20
+      },
+      "p=5": {
+        "Lambda_p": 60,
+        "T_p": 116
+      },
+      "p=7": {
+        "Lambda_p": 840,
+        "T_p": 1676
+      }
+    },
+    "markoff_levels": {
+      "q=11": {
+        "E_q": 330,
+        "e_q": 660,
+        "max_level": 166,
+        "min_level": 78,
+        "size_k0": 89,
+        "size_k4": 122
+      },
+      "q=13": {
+        "E_q": 546,
+        "e_q": 1092,
+        "max_level": 222,
+        "min_level": 118,
+        "size_k0": 209,
+        "size_k4": 170
+      },
+      "q=3": {
+        "E_q": 6,
+        "e_q": 12,
+        "max_level": 16,
+        "min_level": 1,
+        "size_k0": 1,
+        "size_k4": 10
+      },
+      "q=5": {
+        "E_q": 30,
+        "e_q": 60,
+        "max_level": 41,
+        "min_level": 6,
+        "size_k0": 41,
+        "size_k4": 26
+      },
+      "q=7": {
+        "E_q": 84,
+        "e_q": 168,
+        "max_level": 78,
+        "min_level": 22,
+        "size_k0": 29,
+        "size_k4": 50
+      }
+    },
+    "status": "PASS"
+  },
+  "pillar3_table2_completion_and_p17_minimality": {
+    "p17_nontrivial_lambda13_multiples_checked_zero_hits": 303,
+    "status": "PASS",
+    "table2_rows_verified": {
+      "p=11_T=18476": {
+        "blind_primes": [
+          3,
+          5,
+          7,
+          11
+        ],
+        "first_detecting_prime": 13,
+        "fix_w1_at_det_q": 13,
+        "fix_w2_at_det_q": 11
+      },
+      "p=13_T=240236": {
+        "blind_primes": [
+          3,
+          5,
+          7,
+          11,
+          13
+        ],
+        "first_detecting_prime": 17,
+        "fix_w1_at_det_q": 15,
+        "fix_w2_at_det_q": 21
+      },
+      "p=17_T=24504476": {
+        "blind_primes": [
+          3,
+          5,
+          7,
+          11,
+          13,
+          17
+        ],
+        "first_detecting_prime": 19,
+        "fix_w1_at_det_q": 19,
+        "fix_w2_at_det_q": 19
+      },
+      "p=3_T=8": {
+        "blind_primes": [
+          3
+        ],
+        "first_detecting_prime": 5,
+        "fix_w1_at_det_q": 5,
+        "fix_w2_at_det_q": 5
+      },
+      "p=5_T=63": {
+        "blind_primes": [
+          3,
+          5
+        ],
+        "first_detecting_prime": 7,
+        "fix_w1_at_det_q": 5,
+        "fix_w2_at_det_q": 4
+      },
+      "p=7_T=1350": {
+        "blind_primes": [
+          3,
+          5,
+          7
+        ],
+        "first_detecting_prime": 11,
+        "fix_w1_at_det_q": 19,
+        "fix_w2_at_det_q": 19
+      }
+    }
+  },
+  "pillar4_t1350_and_t8_zero_gap_zero_singular": {
+    "status": "PASS",
+    "t1350_q5_all_5_levels_identical": true,
+    "t8_elliptic_curve_primes_7_to_43": {
+      "q=11": {
+        "FixA": 11,
+        "FixB": 13,
+        "a_q_E": -4,
+        "delta": -2
+      },
+      "q=13": {
+        "FixA": 13,
+        "FixB": 11,
+        "a_q_E": 2,
+        "delta": 2
+      },
+      "q=17": {
+        "FixA": 13,
+        "FixB": 13,
+        "a_q_E": 2,
+        "delta": 0
+      },
+      "q=19": {
+        "FixA": 19,
+        "FixB": 21,
+        "a_q_E": -4,
+        "delta": -2
+      },
+      "q=23": {
+        "FixA": 23,
+        "FixB": 17,
+        "a_q_E": 4,
+        "delta": 6
+      },
+      "q=29": {
+        "FixA": 29,
+        "FixB": 25,
+        "a_q_E": 2,
+        "delta": 4
+      },
+      "q=31": {
+        "FixA": 27,
+        "FixB": 35,
+        "a_q_E": -8,
+        "delta": -8
+      },
+      "q=37": {
+        "FixA": 37,
+        "FixB": 43,
+        "a_q_E": -6,
+        "delta": -6
+      },
+      "q=41": {
+        "FixA": 41,
+        "FixB": 43,
+        "a_q_E": -6,
+        "delta": -2
+      },
+      "q=43": {
+        "FixA": 43,
+        "FixB": 35,
+        "a_q_E": 8,
+        "delta": 8
+      },
+      "q=7": {
+        "FixA": 7,
+        "FixB": 9,
+        "a_q_E": -4,
+        "delta": -2
+      }
+    },
+    "t8_s4_cycle_types": {
+      "A": [
+        6,
+        2,
+        1
+      ],
+      "B": [
+        2,
+        2,
+        2,
+        2,
+        1
+      ]
+    },
+    "t8_s4_hom_counts": {
+      "k1_A": 216,
+      "k1_B": 216,
+      "k2_A": 744,
+      "k2_B": 888
+    }
+  },
+  "sha256": "c4871e974d3d9e2fe46979da4e4dd1c35b95159ba7026c338c5ac3cdceec185e",
+  "title": "Effective detection of F_2-by-Z groups by finite groups (Jun Ueki)"
+}
