@@ -13524,6 +13524,28 @@
       "lean_theorems": 20,
       "lean_classical_choice": 0,
       "summary": "Proved universal closed-form Tate-cycle Green's function g(i,j)=(6d^2-6Nd+N^2-1)/(12N)=(N/2)B_2(d/N)-1/(12N) (all N>=1, exact Poisson, sum=0, R_eff=d(N-d)/N), verified Prop. 2.10 across C_3..C_10, Theta_3 (arbitrary measure), K_4, asymmetric g=2, and good reduction, verified 1,149/1,149 exact Q bulk-cutoff Gamma_3 Poisson pairs (Prop. 3.15), formalized corrected Remark 2.11 measure & R_eff invariance, Lem. 3.10 telescoping, Lem. 3.13 flux pigeonhole, Thm. 3.17 h=-N_0, and flagged 3 minor typos (lines 667, 690, 1010)."
+    },
+    {
+      "id": "OPP-2026-12-03-1238",
+      "date": "2026-12-03",
+      "sweep": 1215,
+      "contribution": 1173,
+      "arxiv_id": "2612.00677",
+      "domain": "math.NT",
+      "title": "Theta classes on modular curves & Euler systems I: partial CM theta q-expansions, Q(zeta_N) Siegel/Kato Eisenstein identity, Thm. 1.5.1 denominator bound & Thm. 1.5.2 inertia projectors",
+      "status": "verified",
+      "priority": "high",
+      "artifacts": {
+        "note": "contributions/2026-12-03_theta_classes_euler_systems/NOTE.md",
+        "verifier": "contributions/2026-12-03_theta_classes_euler_systems/src/verify_theta_classes_euler_systems.py",
+        "certificate": "contributions/2026-12-03_theta_classes_euler_systems/certificates/theta_classes_euler_systems_cert.json",
+        "lean": "contributions/2026-12-03_theta_classes_euler_systems/lean/ThetaClassesEulerSystems.lean",
+        "radar": "radar/2026-12-03_sweep1215_theta_classes_euler_systems.md"
+      },
+      "certificate_sha256": "62cb9d99f1a49de6b5369e503982e09859a9ce48f67cdc048645a147f9c40898",
+      "lean_theorems": 20,
+      "lean_classical_choice": 0,
+      "summary": "Verified Burungale-Sangiovanni Vincentelli (arXiv:2612.00677): exact Z[i] (p=5) & Z[omega] (p=7) partial CM theta q-expansions up to q^120/q^90 (unit injectivity Eq. 1.1.0.a, inert a_ell=0, U_p eigenvalues, |G|^2=5 in Q(zeta_5), Lemma A.2.6 |W(chi)|^2=1); exact Q(zeta_N) Siegel-unit / Kato Eisenstein identity -q d/dq log g = F (N=3..6, m<=24) & 24|(c^2-1) smoothing; Thm. 1.5.1 Coleman-Voloch valuation bound k(p-1)>=-(p-2) => k>=0 (sharpness without varpi); Thm. 1.5.2 inertia idempotent e_+ & exceptional P=aI-sigma_0 algebra."
     }
   ],
   "updated_at": "2026-12-03T14:18:33Z",
