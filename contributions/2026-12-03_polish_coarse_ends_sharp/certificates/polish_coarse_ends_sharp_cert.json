@@ -1,0 +1,92 @@
+{
+  "elapsed_ms": 538,
+  "payload": {
+    "author": "Hussain Al-Rasheed",
+    "checks": {
+      "amalgam_exact_isometry": {
+        "counts_by_word_length": {
+          "0": 1,
+          "1": 7,
+          "2": 8,
+          "3": 12,
+          "4": 16,
+          "5": 24
+        },
+        "elements_checked_C": 2,
+        "elements_checked_non_C": 66,
+        "exact_isometry_verified": true,
+        "status": "PASS"
+      },
+      "hnn_distortion_and_collapse": {
+        "generic_hnn_elements_checked": 1825,
+        "generic_hnn_sharp_2r_plus_1_for_r0_to_3": true,
+        "semidirect_distortion_collapse_verified": true,
+        "semidirect_elements_checked": 55,
+        "status": "PASS"
+      },
+      "shell_cuts_shift_center_and_lemma43": {
+        "example_3_8_shell_cut_checks": 30,
+        "example_6_5_wreath_order_72_trivial_center": true,
+        "lemma_4_3_subadditivity_checks": 210,
+        "status": "PASS"
+      },
+      "slowly_oscillating_witness": {
+        "exact_lipschitz_checks": 5600,
+        "r_1_to_8": [
+          1,
+          2,
+          4,
+          7,
+          11,
+          16,
+          22,
+          29
+        ],
+        "status": "PASS"
+      },
+      "tree_commensuration_spheres": {
+        "status": "PASS",
+        "tree_sphere_ball_records": [
+          {
+            "R_max": 5,
+            "d": 3,
+            "spheres": [
+              1,
+              3,
+              6,
+              12,
+              24,
+              48
+            ]
+          },
+          {
+            "R_max": 4,
+            "d": 4,
+            "spheres": [
+              1,
+              4,
+              12,
+              36,
+              108
+            ]
+          },
+          {
+            "R_max": 4,
+            "d": 5,
+            "spheres": [
+              1,
+              5,
+              20,
+              80,
+              320
+            ]
+          }
+        ]
+      }
+    },
+    "overall": "ALL PASS",
+    "paper": "arXiv:2612.04289",
+    "title": "Singleton Higson Coronas and Coarse Ends of Polish Groups"
+  },
+  "sha256": "67211f2cf5aeb90b1015700c9a81c2469dd490b8e2afb3f0a1a876c7bda60a52"
+}
