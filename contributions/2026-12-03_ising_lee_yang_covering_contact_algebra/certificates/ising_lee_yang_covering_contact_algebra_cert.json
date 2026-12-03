@@ -1,0 +1,110 @@
+{
+  "elapsed_ms": 1165,
+  "payload": {
+    "author": "Yusuke Watanabe",
+    "contact_structure_theorem": {
+      "K_Cp_p3_to_9": [
+        4,
+        16,
+        48,
+        128,
+        320,
+        768,
+        1792
+      ],
+      "K_Kp_p1_to_7": [
+        1,
+        2,
+        4,
+        16,
+        80,
+        512,
+        3904
+      ],
+      "per_p": {
+        "p1": {
+          "connected": 1,
+          "max_K": 1,
+          "min_conn": 1,
+          "total": 1
+        },
+        "p2": {
+          "connected": 1,
+          "max_K": 2,
+          "min_conn": 2,
+          "total": 2
+        },
+        "p3": {
+          "connected": 4,
+          "max_K": 4,
+          "min_conn": 4,
+          "total": 8
+        },
+        "p4": {
+          "connected": 38,
+          "max_K": 16,
+          "min_conn": 8,
+          "total": 64
+        },
+        "p5": {
+          "connected": 728,
+          "max_K": 80,
+          "min_conn": 16,
+          "total": 1024
+        },
+        "p6": {
+          "connected": 26704,
+          "max_K": 512,
+          "min_conn": 32,
+          "total": 32768
+        }
+      },
+      "taylor_match_deg": 10,
+      "total_graphs_audited": 33867
+    },
+    "double_cover_and_pinned_fibre": {
+      "cycle_identities": {
+        "C2_to_C4": "48",
+        "C3_to_C6": "252",
+        "C4_to_C8": "55/2"
+      },
+      "multi_subset_and_pinned": {
+        "K4_twisted": {
+          "D_full": "1683967/90720",
+          "nonzero_D_subsets": 5,
+          "pinned_vertices_verified": 4
+        },
+        "dumbbell_twisted": {
+          "D_full": "20/27",
+          "nonzero_D_subsets": 5,
+          "pinned_vertices_verified": 4
+        }
+      },
+      "theta3_D_exact": "735/2"
+    },
+    "overall": "ALL PASS",
+    "paper": "arXiv:2612.02542",
+    "parity_lemma_audit": {
+      "parity_systems_verified": 281
+    },
+    "section12_counterexamples_exact": {
+      "ex12_1_roots_G_in_gap": 2,
+      "ex12_1_roots_H_in_gap": 0,
+      "ex12_1_signs_QH": [
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        1
+      ],
+      "ex12_2_NH_at_tG": 1,
+      "ex12_3_delta1_q7": -6,
+      "ex12_4_B9_exact": "-95056355040536231229119067/51200000000000000000000000000",
+      "ex12_4_LT0_nonneg_up_to": 50,
+      "ex12_5_switches_strictly_earlier": 18
+    },
+    "title": "A Covering Conjecture for the First Lee--Yang Zero of the Ferromagnetic Ising Model"
+  },
+  "sha256": "6d79bcf04b228525c0eb46a0846dce52b56fe9fd71afdf2cc79cfa9decfff7d8"
+}
