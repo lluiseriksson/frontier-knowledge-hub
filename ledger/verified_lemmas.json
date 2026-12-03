@@ -19701,6 +19701,21 @@
       "theorems_proved": 20,
       "axioms_classical_choice": 0,
       "summary": "Full machine-checked universal Ramsey proof f(L_k,U_l) <= 2*k*l for all k>=4, l>=max(4k,k^2-k+2) (33% sharpening of Thm 4.4, Case 2 inside (k+1)*l); exposes & fixes Thm 3.3 threshold bug to cubic (l+1)(l^2+l-2); certifies 16 table entries + NEW f(L_2,U_11)=25."
+    },
+    {
+      "id": "LEM-2026-12-03-14762",
+      "date": "2026-12-03",
+      "node": "msi-knowledge-scout",
+      "source": "arXiv:2612.02875",
+      "opportunity_id": "OPP-2026-12-03-617",
+      "sweep": 594,
+      "contribution": 578,
+      "statement": "Via labeled Bier injectivity, GL(m,R) x (R_{>0})^{2m} torus normalization (N=(m-1)^2, M=C(2m,m)-2m, deg<=m-1), Warren (1968, Thm 3), and the Generalized Truncated Link Theorem for K_{m,r,F}, Bier(K_{15,7,F_{5291}}) is an explicit nonpolytopal starshaped Bier sphere of dimension 5,304 with 10,612 vertices (4.59x smaller than K_{17,8}'s dim 24,325 / 48,654 verts), with an existential nonpolytopal Bier link of dim 13 and 30 vertices, D-5304+1 distinct types in every dim D>=5304, exact facet count C(m,r)(m-r)2^q + q(2r+1-m)2^{q-1}, and non-quasitoric toric manifold of dim_C 5,305.",
+      "verifier": "contributions/2026-12-03_nonpolytopal_bier_sphere_sharp/src/verify_nonpolytopal_bier_sphere_sharp.py",
+      "cert_sha256": "c714d0e6f21372c8e40ac6a03b7e799f81b07fd532cbecb4e9a60278e045ebfc",
+      "lean_file": "contributions/2026-12-03_nonpolytopal_bier_sphere_sharp/lean/NonpolytopalBierSphereSharp.lean",
+      "lean_theorems": 20,
+      "lean_classical_choice": 0
     }
   ],
   "updated_at": "2026-12-03T02:44:34Z",

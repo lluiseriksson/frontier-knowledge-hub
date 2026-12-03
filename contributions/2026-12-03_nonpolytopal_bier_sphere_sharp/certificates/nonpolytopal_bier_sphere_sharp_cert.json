@@ -1,0 +1,275 @@
+{
+  "authors": "Arina Ferents & Ivan Limonchenko",
+  "cert_sha256": "c714d0e6f21372c8e40ac6a03b7e799f81b07fd532cbecb4e9a60278e045ebfc",
+  "paper": "arXiv:2612.02875",
+  "pillar1_sharp_warren_torus_bounds": {
+    "e_taylor_n13_lt_2718281829e_9": true,
+    "e_taylor_n4": "87/32",
+    "paper_K17_8": {
+      "dim": 24325,
+      "link_dim": 15,
+      "link_verts": 34,
+      "verts": 48654
+    },
+    "sharp_truncated_e11_4_q5294": {
+      "dim": 5307,
+      "link_dim": 13,
+      "link_verts": 30,
+      "q": 5294,
+      "verts": 10618
+    },
+    "sharp_truncated_e3_q5319": {
+      "dim": 5332,
+      "link_dim": 13,
+      "link_verts": 30,
+      "q": 5319,
+      "verts": 10668
+    },
+    "sharp_truncated_exact_e_q5291": {
+      "dim": 5304,
+      "link_dim": 13,
+      "link_verts": 30,
+      "q": 5291,
+      "verts": 10612
+    },
+    "sharp_untruncated_K15_7": {
+      "dim": 6448,
+      "link_dim": 13,
+      "link_verts": 30,
+      "verts": 12900
+    },
+    "threshold_table": {
+      "13": {
+        "binom_m_r": 1716,
+        "full_dim": 1727,
+        "full_verts": 3458,
+        "paper_4m3": 8788,
+        "passes_paper_4m3": false,
+        "passes_torus": false,
+        "q_min_torus_exact_e": 3362,
+        "r": 6,
+        "trunc_dim": null,
+        "trunc_verts": null
+      },
+      "14": {
+        "binom_m_r": 3432,
+        "full_dim": 3444,
+        "full_verts": 6892,
+        "paper_4m3": 10976,
+        "passes_paper_4m3": false,
+        "passes_torus": false,
+        "q_min_torus_exact_e": 4252,
+        "r": 7,
+        "trunc_dim": null,
+        "trunc_verts": null
+      },
+      "15": {
+        "binom_m_r": 6435,
+        "full_dim": 6448,
+        "full_verts": 12900,
+        "paper_4m3": 13500,
+        "passes_paper_4m3": false,
+        "passes_torus": true,
+        "q_min_torus_exact_e": 5291,
+        "r": 7,
+        "trunc_dim": 5304,
+        "trunc_verts": 10612
+      },
+      "16": {
+        "binom_m_r": 12870,
+        "full_dim": 12884,
+        "full_verts": 25772,
+        "paper_4m3": 16384,
+        "passes_paper_4m3": false,
+        "passes_torus": true,
+        "q_min_torus_exact_e": 6489,
+        "r": 8,
+        "trunc_dim": 6503,
+        "trunc_verts": 13010
+      },
+      "17": {
+        "binom_m_r": 24310,
+        "full_dim": 24325,
+        "full_verts": 48654,
+        "paper_4m3": 19652,
+        "passes_paper_4m3": true,
+        "passes_torus": true,
+        "q_min_torus_exact_e": 7858,
+        "r": 8,
+        "trunc_dim": 7873,
+        "trunc_verts": 15750
+      },
+      "18": {
+        "binom_m_r": 48620,
+        "full_dim": 48636,
+        "full_verts": 97276,
+        "paper_4m3": 23328,
+        "passes_paper_4m3": true,
+        "passes_torus": true,
+        "q_min_torus_exact_e": 9409,
+        "r": 9,
+        "trunc_dim": 9425,
+        "trunc_verts": 18854
+      },
+      "19": {
+        "binom_m_r": 92378,
+        "full_dim": 92395,
+        "full_verts": 184794,
+        "paper_4m3": 27436,
+        "passes_paper_4m3": true,
+        "passes_torus": true,
+        "q_min_torus_exact_e": 11155,
+        "r": 9,
+        "trunc_dim": 11172,
+        "trunc_verts": 22348
+      },
+      "20": {
+        "binom_m_r": 184756,
+        "full_dim": 184774,
+        "full_verts": 369552,
+        "paper_4m3": 32000,
+        "passes_paper_4m3": true,
+        "passes_torus": true,
+        "q_min_torus_exact_e": 13107,
+        "r": 10,
+        "trunc_dim": 13125,
+        "trunc_verts": 26254
+      }
+    },
+    "torus_normalization_exact_Q": {
+      "4": {
+        "all_signs_preserved_up_to_detG": true,
+        "constant_minors": 8,
+        "free_vars": 9,
+        "max_minor_degree": 3,
+        "nonconstant_minors": 62,
+        "total_minors": 70
+      },
+      "5": {
+        "all_signs_preserved_up_to_detG": true,
+        "constant_minors": 10,
+        "free_vars": 16,
+        "max_minor_degree": 4,
+        "nonconstant_minors": 242,
+        "total_minors": 252
+      }
+    }
+  },
+  "pillar2_truncated_link_fvector_facets": {
+    "cases": [
+      {
+        "bier_dim": 4,
+        "bier_facets": 52,
+        "bier_verts": 12,
+        "dim_K": 3,
+        "distinct_labeled_links": 4,
+        "links_verified": 4,
+        "m": 4,
+        "n_V": 6,
+        "non_cone": true,
+        "q": 2,
+        "r": 2,
+        "total_faces_K": 40,
+        "zero_ghosts": true
+      },
+      {
+        "bier_dim": 5,
+        "bier_facets": 108,
+        "bier_verts": 14,
+        "dim_K": 4,
+        "distinct_labeled_links": 8,
+        "links_verified": 8,
+        "m": 4,
+        "n_V": 7,
+        "non_cone": true,
+        "q": 3,
+        "r": 2,
+        "total_faces_K": 76,
+        "zero_ghosts": true
+      },
+      {
+        "bier_dim": 8,
+        "bier_facets": 960,
+        "bier_verts": 20,
+        "dim_K": 6,
+        "distinct_labeled_links": 64,
+        "links_verified": 64,
+        "m": 4,
+        "n_V": 10,
+        "non_cone": true,
+        "q": 6,
+        "r": 2,
+        "total_faces_K": 512,
+        "zero_ghosts": true
+      },
+      {
+        "bier_dim": 6,
+        "bier_facets": 240,
+        "bier_verts": 16,
+        "dim_K": 4,
+        "distinct_labeled_links": 8,
+        "links_verified": 8,
+        "m": 5,
+        "n_V": 8,
+        "non_cone": true,
+        "q": 3,
+        "r": 2,
+        "total_faces_K": 116,
+        "zero_ghosts": true
+      },
+      {
+        "bier_dim": 8,
+        "bier_facets": 960,
+        "bier_verts": 20,
+        "dim_K": 6,
+        "distinct_labeled_links": 32,
+        "links_verified": 32,
+        "m": 5,
+        "n_V": 10,
+        "non_cone": true,
+        "q": 5,
+        "r": 2,
+        "total_faces_K": 432,
+        "zero_ghosts": true
+      },
+      {
+        "bier_dim": 6,
+        "bier_facets": 184,
+        "bier_verts": 16,
+        "dim_K": 5,
+        "distinct_labeled_links": 8,
+        "links_verified": 8,
+        "m": 5,
+        "n_V": 8,
+        "non_cone": true,
+        "q": 3,
+        "r": 3,
+        "total_faces_K": 196,
+        "zero_ghosts": true
+      }
+    ],
+    "cases_verified": 6
+  },
+  "pillar3_lemmas_duality_indecomposability": {
+    "K42_F2_and_ghost_extensions_indecomposable": true,
+    "alex_duality_checks": 72,
+    "cor24_suspension_checks": 18,
+    "cor26_ghost_link_checks": 18,
+    "cor26_noncone_indecomposable_checks": 9,
+    "lem25_checks": 72,
+    "m3_nonfull_complexes": 18
+  },
+  "pillar4_multidim_and_toric_manifold": {
+    "d0_paper": 24325,
+    "d0_sharp": 5304,
+    "dimensions_saved": 19021,
+    "nonpolytopal_types_at_D_24325": 19022,
+    "reduction_ratio_exact": "24325/5304",
+    "toric_manifold_complex_dim_paper": 24326,
+    "toric_manifold_complex_dim_sharp": 5305,
+    "vertices_saved": 38042
+  },
+  "status": "ALL PASS",
+  "title": "An explicit example of a nonpolytopal Bier sphere",
+  "zero_floats": true
+}
