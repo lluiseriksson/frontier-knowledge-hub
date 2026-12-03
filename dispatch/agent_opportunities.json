@@ -13502,6 +13502,28 @@
       "source_paper": "arXiv:2612.00354",
       "contribution": "contributions/2026-12-03_boolean-algebra-borel-lean",
       "summary": "Formalizes the complete Boolean algebra axioms (De Morgan, Stone involution, lattice distributivity, absorption, complements) in Lean 4.36.0 with ALL 3/3 theorems zero-axiom [] (0 Classical.choice), backed by exact 64-triple B_2 Python audit (0/0/0)."
+    },
+    {
+      "id": "OPP-2026-12-03-1237",
+      "date": "2026-12-03",
+      "sweep": 1214,
+      "contribution": 1172,
+      "arxiv_id": "2612.00727",
+      "domain": "math.NT",
+      "title": "String two-point function = Neron local height on semistable curves: universal Tate Green's function, 1,149-pair bulk cutoff Poisson audit & 3-typo manuscript check",
+      "status": "verified",
+      "priority": "high",
+      "artifacts": {
+        "note": "contributions/2026-12-03_string_two_point_neron_height/NOTE.md",
+        "verifier": "contributions/2026-12-03_string_two_point_neron_height/src/verify_string_two_point_neron_height.py",
+        "certificate": "contributions/2026-12-03_string_two_point_neron_height/certificates/string_two_point_neron_height_cert.json",
+        "lean": "contributions/2026-12-03_string_two_point_neron_height/lean/StringTwoPointNeronHeight.lean",
+        "radar": "radar/2026-12-03_sweep1214_string_two_point_neron_height.md"
+      },
+      "certificate_sha256": "bc4c4d110e214d8ce5463f3b74f83f678369056da6144562ff35282584a19e99",
+      "lean_theorems": 20,
+      "lean_classical_choice": 0,
+      "summary": "Proved universal closed-form Tate-cycle Green's function g(i,j)=(6d^2-6Nd+N^2-1)/(12N)=(N/2)B_2(d/N)-1/(12N) (all N>=1, exact Poisson, sum=0, R_eff=d(N-d)/N), verified Prop. 2.10 across C_3..C_10, Theta_3 (arbitrary measure), K_4, asymmetric g=2, and good reduction, verified 1,149/1,149 exact Q bulk-cutoff Gamma_3 Poisson pairs (Prop. 3.15), formalized corrected Remark 2.11 measure & R_eff invariance, Lem. 3.10 telescoping, Lem. 3.13 flux pigeonhole, Thm. 3.17 h=-N_0, and flagged 3 minor typos (lines 667, 690, 1010)."
     }
   ],
   "updated_at": "2026-12-03T14:18:33Z",

@@ -1,0 +1,118 @@
+{
+  "certificate_sha256": "bc4c4d110e214d8ce5463f3b74f83f678369056da6144562ff35282584a19e99",
+  "elapsed_ms": 105,
+  "payload": {
+    "arxiv_id": "2612.00727",
+    "title": "String two-point function = height function on a curve",
+    "authors": [
+      "Anindya Dey",
+      "Gabriel Herczeg",
+      "An Huang",
+      "Nicolas Jaramillo Torres",
+      "Jacob H. Swenberg"
+    ],
+    "checks": {
+      "check1_tate_closed_form_and_prop210": true,
+      "check2_remark211_measure_and_reff_invariance": true,
+      "check3_bulk_cutoff_prop315_poisson": true,
+      "check4_lem310_lem313_thm317_height_equals_neg_N0": true
+    },
+    "tate_cycle_summary": [
+      {
+        "N": 3,
+        "g_00": "2/9",
+        "g_01": "-1/9",
+        "prop210_val": "-2/3"
+      },
+      {
+        "N": 4,
+        "g_00": "5/16",
+        "g_01": "-1/16",
+        "prop210_val": "-1/2"
+      },
+      {
+        "N": 5,
+        "g_00": "2/5",
+        "g_01": "0",
+        "prop210_val": "-3/5"
+      },
+      {
+        "N": 6,
+        "g_00": "35/72",
+        "g_01": "5/72",
+        "prop210_val": "-1/2"
+      },
+      {
+        "N": 7,
+        "g_00": "4/7",
+        "g_01": "1/7",
+        "prop210_val": "-4/7"
+      },
+      {
+        "N": 8,
+        "g_00": "21/32",
+        "g_01": "7/32",
+        "prop210_val": "-1/2"
+      },
+      {
+        "N": 9,
+        "g_00": "20/27",
+        "g_01": "8/27",
+        "prop210_val": "-5/9"
+      },
+      {
+        "N": 10,
+        "g_00": "33/40",
+        "g_01": "3/8",
+        "prop210_val": "-1/2"
+      }
+    ],
+    "bulk_cutoff_reports": [
+      {
+        "graph": "Tate_C4",
+        "n_core": 4,
+        "total_verts_cutoff": 60,
+        "interior_verts": 28,
+        "poisson_pairs_verified": 784,
+        "g_mu_diag": [
+          "35/256",
+          "83/256",
+          "131/256",
+          "115/256"
+        ]
+      },
+      {
+        "graph": "Theta_3",
+        "n_core": 2,
+        "total_verts_cutoff": 30,
+        "interior_verts": 14,
+        "poisson_pairs_verified": 196,
+        "g_mu_diag": [
+          "3/25",
+          "4/75"
+        ]
+      },
+      {
+        "graph": "Good_C0",
+        "n_core": 1,
+        "total_verts_cutoff": 40,
+        "interior_verts": 13,
+        "poisson_pairs_verified": 169,
+        "g_mu_diag": [
+          "0"
+        ]
+      }
+    ],
+    "thm317_tate_C4_example": {
+      "iv_over_beta": "-2",
+      "jv_over_beta": "-1/2",
+      "h_over_beta": "-5/2",
+      "N0_over_beta": "5/2"
+    },
+    "manuscript_audit_minor_typos": [
+      "Line 667 (Rem. 2.11): missing scalar factor C(z, z) on last term -(sum m_j)(sum n_i); result = 0 unaffected.",
+      "Line 690 (Def. 3.1(2)): V(Gamma_1) = V(Gamma_0) U X(F) omits 'sm' superscript (should be X^sm(F), matching line 694).",
+      "Line 1010 (Lem. 3.13): missing absolute-value bars on LHS (h(z_{R+1}) - h(z_R)) q^R = |Delta(z_{R+1})| q^R."
+    ]
+  }
+}
