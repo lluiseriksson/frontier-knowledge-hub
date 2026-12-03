@@ -12468,6 +12468,28 @@
       "lean_theorems": 20,
       "lean_classical_choice": 0,
       "summary": "Constructively formalized all 4 steps of Dieulefait's Prop. 5.1 for arbitrary odd p and degree f>=1 (including telescopic twist sum 2(t-t')=eps_{f-1}(1-p^f) and half-period non-divisibility), proved NEW parallel count (p-1)(p+3)/4, verified 100% exhaustive Brauer-character necessity for f=1 (p=5,7,11,13) and f=2 (p=5: 148/625; p=7: 465/2401), computed exact p=23,f=2,k=47 multiplicity histogram {1:1, 2:4, 4:1}, found next p=5 beyond-p^2+1 window [32..35], and formalized Prop. 2.4 Steinberg resolution identities."
+    },
+    {
+      "id": "OPP-2026-12-03-1125",
+      "date": "2026-12-03",
+      "sweep": 1102,
+      "contribution": 1067,
+      "arxiv_id": "2612.00596",
+      "domain": "math.GT",
+      "title": "Three-manifold groups, perfect kernels & Whitehead's asphericity question: universal SL(2, Z/mZ) G(2,3,m) quotients, complete signed perfectness dichotomy & Props 3.2/3.4/3.5/5.1",
+      "status": "verified",
+      "priority": "high",
+      "artifacts": {
+        "note": "contributions/2026-12-03_three_manifold_whitehead_kernels/NOTE.md",
+        "verifier": "contributions/2026-12-03_three_manifold_whitehead_kernels/src/verify_three_manifold_whitehead_kernels.py",
+        "certificate": "contributions/2026-12-03_three_manifold_whitehead_kernels/certificates/three_manifold_whitehead_kernels_cert.json",
+        "lean": "contributions/2026-12-03_three_manifold_whitehead_kernels/lean/ThreeManifoldWhiteheadKernels.lean",
+        "radar": "radar/2026-12-03_sweep1102_three_manifold_whitehead_kernels.md"
+      },
+      "certificate_sha256": "b86296b73d2e1927d77afc9344d0b804edd24996c722ec3199508291e0ea460c",
+      "lean_theorems": 20,
+      "lean_classical_choice": 0,
+      "summary": "Constructed NEW universal surjective matrix homomorphism family phi_m: G(2,3,m) ->> SL(2, Z/mZ) for all odd m>=3 (constructively certifying non-annihilability for G(2,3,7) -> PSL(2,7) [order 168] & PSL(2,13) [order 1092] and all Brieskorn spheres Sigma(2,3,6k+/-1)), proved NEW complete signed perfectness dichotomy for G(m,n,p) (ONLY (2,3,5) and (2,3,7) over ALL |m|,|n|,|p|>=2; |det|>=4 whenever any entry negative) vs infinite quadratic perfect family H(p+1, p^2+p+/-1, p) with explicit PSL(2,q) quotients, verified all spherical orders via Felsch TC, and formalized Props 3.2, 3.4, 3.5, Lemma 4.4, Prop 5.1, Thm 6.13, Cor 6.9."
     }
   ],
   "updated_at": "2026-12-03T13:00:05Z",
