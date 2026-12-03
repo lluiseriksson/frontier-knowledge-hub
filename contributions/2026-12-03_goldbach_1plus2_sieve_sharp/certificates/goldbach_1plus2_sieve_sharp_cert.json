@@ -1,0 +1,130 @@
+{
+  "authors": "Nero Ziyu Li and Zihao Shen",
+  "elapsed_ms": 1179,
+  "paper": "arXiv:2612.02559",
+  "pillar_1_sharp_certificates_and_margin": {
+    "E_alone_decreasing_from_L": 117,
+    "M_upper_280_ppm_floor": 310,
+    "M_upper_285_ppm_floor": 431,
+    "deg12_E_R1_T33_all_13_positive": true,
+    "deg13_E_T53_all_14_positive": true,
+    "deg26_all_27_positive": true,
+    "exact_upper_positivity_L": 269,
+    "min_mid_margin_S5_ppm": 410,
+    "table_rows_S3_and_S5": [
+      {
+        "J_ppm": 424013,
+        "gain_ppm": 0,
+        "interval": [
+          90,
+          105
+        ],
+        "paper_diff_ppm": 920,
+        "paper_req_S3_ppm": 423093,
+        "sharp_diff_ppm": 920,
+        "sharp_req_S5_ppm": 423093
+      },
+      {
+        "J_ppm": 421535,
+        "gain_ppm": 86,
+        "interval": [
+          105,
+          120
+        ],
+        "paper_diff_ppm": 1107,
+        "paper_req_S3_ppm": 420428,
+        "sharp_diff_ppm": 1193,
+        "sharp_req_S5_ppm": 420342
+      },
+      {
+        "J_ppm": 419130,
+        "gain_ppm": 130,
+        "interval": [
+          120,
+          140
+        ],
+        "paper_diff_ppm": 458,
+        "paper_req_S3_ppm": 418672,
+        "sharp_diff_ppm": 588,
+        "sharp_req_S5_ppm": 418542
+      },
+      {
+        "J_ppm": 417187,
+        "gain_ppm": 101,
+        "interval": [
+          140,
+          165
+        ],
+        "paper_diff_ppm": 556,
+        "paper_req_S3_ppm": 416631,
+        "sharp_diff_ppm": 657,
+        "sharp_req_S5_ppm": 416530
+      },
+      {
+        "J_ppm": 415352,
+        "gain_ppm": 84,
+        "interval": [
+          165,
+          200
+        ],
+        "paper_diff_ppm": 872,
+        "paper_req_S3_ppm": 414480,
+        "sharp_diff_ppm": 956,
+        "sharp_req_S5_ppm": 414396
+      },
+      {
+        "J_ppm": 412488,
+        "gain_ppm": 93,
+        "interval": [
+          200,
+          285
+        ],
+        "paper_diff_ppm": 317,
+        "paper_req_S3_ppm": 412171,
+        "sharp_diff_ppm": 410,
+        "sharp_req_S5_ppm": 412078
+      }
+    ],
+    "upgraded_global_margin_floor_ppm": 352
+  },
+  "pillar_2_exact_sieve_identities_and_enclosures": {
+    "I_sing_certified_14digits": true,
+    "chen_3factor_grid_checks": 125,
+    "det_radial_exact": "-1706547/20000000",
+    "log_4e18_gt_42_83272": true,
+    "z_lower_bound_gt_55": true
+  },
+  "pillar_3_pde_single_pass_M32": {
+    "K_max": 330,
+    "checkpoints": {
+      "105": {
+        "M32_J_lower_ppm": 419987,
+        "paper_M128_J_lower_ppm": 424013
+      },
+      "120": {
+        "M32_J_lower_ppm": 417566,
+        "paper_M128_J_lower_ppm": 421535
+      },
+      "140": {
+        "M32_J_lower_ppm": 415677,
+        "paper_M128_J_lower_ppm": 419130
+      },
+      "165": {
+        "M32_J_lower_ppm": 413680,
+        "paper_M128_J_lower_ppm": 417187
+      },
+      "200": {
+        "M32_J_lower_ppm": 412216,
+        "paper_M128_J_lower_ppm": 415352
+      },
+      "285": {
+        "M32_J_lower_ppm": 409760,
+        "paper_M128_J_lower_ppm": 412488
+      }
+    },
+    "mesh": "1/32"
+  },
+  "sha256": "f8d23fa9ecee2c8cca44d9e0246fd26931fbcf2cc4e1317c0794a4440aa5db4b",
+  "status": "ALL PASS",
+  "title": "Improved sieve for the finite range of the 1+2 Goldbach problem"
+}
