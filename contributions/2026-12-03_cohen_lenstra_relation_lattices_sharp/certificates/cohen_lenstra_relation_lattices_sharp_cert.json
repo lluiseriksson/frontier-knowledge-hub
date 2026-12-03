@@ -1,0 +1,113 @@
+{
+  "elapsed_ms": 51,
+  "payload": {
+    "checks": {
+      "class_groups_and_lemma23": {
+        "empirical_avg_cl3_D500": "229/153",
+        "empirical_avg_cl5_D500": "241/153",
+        "empirical_div5_frac_D500": "22/153",
+        "first_5_torsion_disc": -47,
+        "fundamental_discriminants_up_to_500": 153,
+        "lemma23_parity_norm_checks": 1933,
+        "rank2_3torsion_witness_D4027_cl3": 9,
+        "status": "PASS"
+      },
+      "degree3_relation_lattices": {
+        "N2_achievable_dets": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "N3_achievable_dets": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "N3_beats_hadamard_11": true,
+        "N3_triplets_exhausted": 3276,
+        "N4_explicit_degree3_witnesses": [
+          11,
+          13,
+          15,
+          17
+        ],
+        "mersenne_fermat_families_checked": 18,
+        "status": "PASS"
+      },
+      "second_moment_and_cl_heuristics": {
+        "cl_moment_table": {
+          "p=11": {
+            "M1_imag": 2,
+            "M1_real": "12/11",
+            "M2_imag": 14,
+            "M2_real": "254/121",
+            "M3_imag": 268,
+            "markov_upper_imag": "1/10",
+            "paley_zygmund_lower_imag": "1/11",
+            "paley_zygmund_lower_real": "1/111"
+          },
+          "p=3": {
+            "M1_imag": 2,
+            "M1_real": "4/3",
+            "M2_imag": 6,
+            "M2_real": "22/9",
+            "M3_imag": 28,
+            "markov_upper_imag": "1/2",
+            "paley_zygmund_lower_imag": "1/3",
+            "paley_zygmund_lower_real": "1/7"
+          },
+          "p=5": {
+            "M1_imag": 2,
+            "M1_real": "6/5",
+            "M2_imag": 8,
+            "M2_real": "56/25",
+            "M3_imag": 64,
+            "markov_upper_imag": "1/4",
+            "paley_zygmund_lower_imag": "1/5",
+            "paley_zygmund_lower_real": "1/21"
+          },
+          "p=7": {
+            "M1_imag": 2,
+            "M1_real": "8/7",
+            "M2_imag": 10,
+            "M2_real": "106/49",
+            "M3_imag": 116,
+            "markov_upper_imag": "1/6",
+            "paley_zygmund_lower_imag": "1/7",
+            "paley_zygmund_lower_real": "1/43"
+          }
+        },
+        "eta_bracket_checks": {
+          "p=3": {
+            "cl_div_prob_11terms_strictly_inside": true,
+            "markov_upper": "1/2",
+            "pz_lower": "1/3"
+          },
+          "p=5": {
+            "cl_div_prob_11terms_strictly_inside": true,
+            "markov_upper": "1/4",
+            "pz_lower": "1/5"
+          }
+        },
+        "rank_decomposition_checks": 25,
+        "status": "PASS"
+      }
+    },
+    "overall": "ALL PASS",
+    "papers": [
+      "The average 5-torsion in class groups of imaginary quadratic fields (191 pp.)",
+      "The second moment of the 3-torsion in class groups of quadratic fields is bounded (70 pp.)"
+    ],
+    "source": "google-deepmind/superhuman/cohen_lenstra (Carlo Pagano, Dec 3, 2026)"
+  },
+  "sha256": "49254ed527954d51ba3ed4a8ca925e4509ed6d5b91ae5cef4ebdcd8f68605ed2"
+}
