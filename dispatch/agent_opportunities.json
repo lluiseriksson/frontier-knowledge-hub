@@ -9127,6 +9127,19 @@
       "verifier": "contributions/2026-12-03_twisted_johnson_hodge_sharp/src/verify_twisted_johnson_hodge_sharp.py",
       "sha256": "ccd8506fbc808fa69518e2d67b7a491388977dfd6eeac80eb39f09dc3538cecf",
       "summary": "Repairs a genuine logical gap in Proposition 5.2 of Digjoy Paul (arXiv:2612.04145) at n = 2k (where only bare complementation psi was ruled out, leaving the entire coset S_{2k}*psi unchecked) via the switching-invariant Triangle Sign Dichotomy (Type-I triangles = +1, Type-II triangles = -1), proving balanced <=> k = 1, antibalanced <=> k = n - 1, NO element of S_{2k}*psi is even a switching automorphism, and Aut_sw(J~(n,k)) = S_n. Establishes the exact Hodge-simplicial identification A(J~(n,k)) = d_{k-1}*partial_k - k*I = (n-k)*I - partial_{k+1}*d_k (unifying Thms 4.2-4.4), Poincare-Hodge star duality star*A(n,k)*star^{-1} = -A(n,n-k), and the exact n-independent Blue/Red edge law (E^+ - E^-)/E = 1/(2*floor(k/2)+1). Full zero-float audit of Thms 3.1-3.7 (including 18 exact character-vs-combinatorial |B_{n,lam}| checks), 4.1-4.4, and 5.4-5.7 + 20/20 zero-Classical.choice Lean 4.36.0 proof."
+    },
+    {
+      "id": "OPP-2026-12-03-782",
+      "date": "2026-12-03",
+      "source_arxiv": "arXiv:2612.02765",
+      "title": "Tropical Minimax-Maximin Duality, Exact Multiplicity-6 Threshold Theorem (e <= 5 => delta = 0 via Pure-Integer Farkas Proof), and Closed-Form Blowup Invariants for Traces of Reflexive Ideals",
+      "status": "verified",
+      "contribution_path": "contributions/2026-12-03_trace_defect_sharp",
+      "radar_path": "radar/2026-12-03_sweep759_trace_defect_sharp.md",
+      "lean_file": "contributions/2026-12-03_trace_defect_sharp/lean/TraceDefectSharp.lean",
+      "verifier": "contributions/2026-12-03_trace_defect_sharp/src/verify_trace_defect_sharp.py",
+      "sha256": "f080952b1f52ceee3fb9b1c9499b31eca4427147d16702f971e0e75953b97c74",
+      "summary": "Establishes a sharp multiplicity-6 threshold theorem beyond Xinyu Du (arXiv:2612.02765) via tropical zero-sum game duality: for M_w(v, r) = h_{w+v} - (a_{r+v} - a_r), L_w = min_r max_v M_w (minimax), L^v_w = max_v min_r M_w (maximin), and reflexivity is equivalent to target-covering by column maxima. Proves unconditionally via 7,075 pure-integer exact Farkas certificates (max mult <= 5, ZERO floats) that EVERY finite abelian group G of order <= 5 (Z/2, Z/3, V4, Z/4, and all 52 Aff(Z/5)-orbits of Z/5) has a pure-strategy saddle point (L_w = L^v_w) for all h-reflexive a \u2014 proving delta_H(I) = 0 for EVERY numerical semigroup of multiplicity e <= 5 and showing e = 6 (attained by Du Ex. 3.2, T_q, and minimal non-MED <6,7,8,10> improving LMZ <7,8,9,11>) is the exact global minimum multiplicity! Also derives exact closed-form invariants for Du Thm. 1.2 T_q (c = 23q-5, g = (29q-5)/2, h = (17q-5)/2, exact MED blowup depth r = q, Cor. 4.2 slack equality iff q = 1) + 40 Prop. 3.1 rings + 20/20 zero-Classical.choice Lean 4.36.0 proof."
     }
   ],
   "updated_at": "2026-12-03T07:03:07Z",

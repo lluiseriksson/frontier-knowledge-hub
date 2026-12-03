@@ -1,0 +1,113 @@
+{
+  "elapsed_ms": 9580,
+  "payload": {
+    "authors": [
+      "Xinyu Du"
+    ],
+    "overall": "ALL PASS",
+    "paper": "arXiv:2612.02765",
+    "section_1_tropical_minimax_and_multiplicity_6_threshold": {
+      "V4": {
+        "exact_farkas_certs": 220,
+        "max_farkas_multiplier": 2,
+        "need_uncovered_cols": 0,
+        "orbits_checked": 27
+      },
+      "Z2": {
+        "exact_farkas_certs": 0,
+        "max_farkas_multiplier": 0,
+        "need_uncovered_cols": 0,
+        "orbits_checked": 1
+      },
+      "Z3": {
+        "exact_farkas_certs": 6,
+        "max_farkas_multiplier": 1,
+        "need_uncovered_cols": 0,
+        "orbits_checked": 4
+      },
+      "Z4": {
+        "exact_farkas_certs": 469,
+        "max_farkas_multiplier": 3,
+        "need_uncovered_cols": 0,
+        "orbits_checked": 54
+      },
+      "Z5": {
+        "exact_farkas_certs": 6380,
+        "max_farkas_multiplier": 5,
+        "need_uncovered_cols": 2,
+        "orbits_checked": 52
+      },
+      "non_reflexive_e3_gap": 2,
+      "pass": true
+    },
+    "section_2_du_family_blowups_and_Tq_invariants": {
+      "Tq_family_verified": [
+        {
+          "c": 18,
+          "cor42_bound": 1,
+          "delta": 1,
+          "h": 6,
+          "loewy_length": 1,
+          "q": 1,
+          "r_blow": 1
+        },
+        {
+          "c": 110,
+          "cor42_bound": 31,
+          "delta": 5,
+          "h": 40,
+          "loewy_length": 5,
+          "q": 5,
+          "r_blow": 5
+        },
+        {
+          "c": 156,
+          "cor42_bound": 46,
+          "delta": 7,
+          "h": 57,
+          "loewy_length": 7,
+          "q": 7,
+          "r_blow": 7
+        },
+        {
+          "c": 248,
+          "cor42_bound": 76,
+          "delta": 11,
+          "h": 91,
+          "loewy_length": 11,
+          "q": 11,
+          "r_blow": 11
+        },
+        {
+          "c": 294,
+          "cor42_bound": 91,
+          "delta": 13,
+          "h": 108,
+          "loewy_length": 13,
+          "q": 13,
+          "r_blow": 13
+        }
+      ],
+      "ex32_verified": true,
+      "lmz_verified": true,
+      "minimal_non_med_ring": {
+        "c": 12,
+        "delta": 1,
+        "e": 6,
+        "gens": [
+          6,
+          7,
+          8,
+          10
+        ],
+        "h": 5
+      },
+      "pass": true,
+      "prop31_rings_verified": 40
+    },
+    "slug": "trace_defect_sharp",
+    "title": "Sharp conductor bounds for traces of reflexive ideals",
+    "zero_float_exact_Z": true
+  },
+  "sha256": "f080952b1f52ceee3fb9b1c9499b31eca4427147d16702f971e0e75953b97c74"
+}
