@@ -1,0 +1,87 @@
+{
+  "author": "Tejaswi Gowda",
+  "elapsed_ms": 1918,
+  "paper": "arXiv:2612.02719",
+  "pillar_1_binomial_checksum_and_new_oeis_10": {
+    "A000617_10_new": 4619241224480839446,
+    "A002079_10_new": 4616426173074738744,
+    "mod_2n_zero_remainder_all_0_to_10": true,
+    "ratio_n10_bracket": "(139.99, 140.01)"
+  },
+  "pillar_2_cofactor_recursion_n0_to_n6": {
+    "levels_0_to_6": {
+      "n=1": {
+        "A000609": 4,
+        "A000617": 3,
+        "A109455": 4,
+        "candidate_pairs": 3,
+        "canonical": 3,
+        "rejected_with_farkas": 0,
+        "self_dual_equals_A000609_prev": 2
+      },
+      "n=2": {
+        "A000609": 14,
+        "A000617": 6,
+        "A109455": 10,
+        "candidate_pairs": 5,
+        "canonical": 5,
+        "rejected_with_farkas": 0,
+        "self_dual_equals_A000609_prev": 4
+      },
+      "n=3": {
+        "A000609": 104,
+        "A000617": 20,
+        "A109455": 34,
+        "candidate_pairs": 10,
+        "canonical": 10,
+        "rejected_with_farkas": 0,
+        "self_dual_equals_A000609_prev": 14
+      },
+      "n=4": {
+        "A000609": 1882,
+        "A000617": 150,
+        "A109455": 178,
+        "candidate_pairs": 27,
+        "canonical": 27,
+        "rejected_with_farkas": 0,
+        "self_dual_equals_A000609_prev": 104
+      },
+      "n=5": {
+        "A000609": 94572,
+        "A000617": 3287,
+        "A109455": 1720,
+        "candidate_pairs": 119,
+        "canonical": 119,
+        "rejected_with_farkas": 0,
+        "self_dual_equals_A000609_prev": 1882
+      },
+      "n=6": {
+        "A000609": 15028134,
+        "A000617": 244158,
+        "A109455": 38456,
+        "candidate_pairs": 1173,
+        "canonical": 1113,
+        "rejected_with_farkas": 60,
+        "self_dual_equals_A000609_prev": 94572
+      }
+    },
+    "n6_farkas_certificates_verified": 60,
+    "n6_max_farkas_support_size": 14,
+    "n6_min_farkas_support_size": 4
+  },
+  "pillar_3_worked_examples_and_cascades": {
+    "n10_cofactor_fg_fh_ghij_verified": true,
+    "n5_merge_failure_verified": true,
+    "near_miss_farkas_n8_n9_verified": true,
+    "unate_cascade_2n_plus_1_verified": true,
+    "worked_examples_n7_n8_n9_n10_pis": [
+      18,
+      22,
+      41,
+      44
+    ]
+  },
+  "sha256": "7d9490447ab391cc81662d816f4600a8b1d924687b39f54c69549194a61e8318",
+  "status": "ALL PASS",
+  "title": "The Number of Threshold Functions of Ten Variables"
+}
