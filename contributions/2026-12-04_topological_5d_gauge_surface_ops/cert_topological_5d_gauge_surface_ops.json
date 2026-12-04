@@ -1,0 +1,68 @@
+{
+  "arxiv_id": "2612.04754",
+  "checks": {
+    "1_ramified_instanton_index_and_s4": {
+      "manifold_index_checks": [
+        {
+          "chi": 2,
+          "k_prime_zero_dim": "3/8",
+          "manifold": "S^4",
+          "sigma": 0
+        },
+        {
+          "chi": 3,
+          "k_prime_zero_dim": "3/4",
+          "manifold": "CP^2",
+          "sigma": 1
+        },
+        {
+          "chi": 4,
+          "k_prime_zero_dim": "3/4",
+          "manifold": "S^2 x S^2",
+          "sigma": 0
+        },
+        {
+          "chi": 24,
+          "k_prime_zero_dim": "3/2",
+          "manifold": "K3",
+          "sigma": -16
+        },
+        {
+          "chi": 0,
+          "k_prime_zero_dim": "0",
+          "manifold": "M_3 x S^1",
+          "sigma": 0
+        }
+      ],
+      "s4_all_nonzero_mod8_eq5": true,
+      "status": "PASS"
+    },
+    "2_su2_monodromy_traceless_audit": {
+      "quantized_alphas_in_0_1": [
+        "1/4",
+        "1/2",
+        "3/4"
+      ],
+      "status": "PASS",
+      "trace_without_i_lower_bound": "299/64",
+      "traceless_alphas": [
+        "1/4",
+        "3/4"
+      ],
+      "unitary_trace_at_alpha_1_4": 0
+    },
+    "3_ech_index_and_cz_conley_zehnder": {
+      "CZ_a": 7,
+      "CZ_b": 3,
+      "gluing_additive_ok": true,
+      "status": "PASS"
+    },
+    "4_zeta_hitchin_involutive_rotation": {
+      "pythagorean_angles_checked": 5,
+      "status": "PASS"
+    }
+  },
+  "cycle": 405,
+  "overall": "PASS",
+  "title": "Topological 5d N=2 Gauge Theory with Surface Operators"
+}
