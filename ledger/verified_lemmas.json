@@ -69075,6 +69075,18 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "0f427f94a2e2160c44ed3de8ed0ba00410c8489986a757f47c435f0dffa530b5"
+    },
+    {
+      "id": "LEM-2026-12-04-333315630",
+      "date": "2026-12-04",
+      "paper": "arXiv:2612.05036",
+      "name": "All-i Discrete B-Spline Formula, Vanishing Criterion & Boij-Soderberg Range Bounds for Pure Resolutions",
+      "statement": "For any pure diagram pi(d) with 0<=d_0<...<d_p and any i>=0, e_i(pi(d))=prod_{j=1}^p(d_j-d_0)*sum_{a=d_0}^{d_p-p} w_d(a)*C(a,i) with w_d(a)>0 and sum w_d=1/p!. Hence e_i(pi(d))>=0, e_i(pi(d))=0 iff d_p<=p+i-1 (i>=1), divided differences are monotone in d for ALL i>=0, and every CM module M with underline_d_0=overline_d_0>=0 satisfies e_i(pi(underline_d)) <= e_i(M)/mu(M) <= e_i(pi(overline_d)) for EVERY i>=0.",
+      "verifier": "contributions/2026-12-04_pure_res_hilbert_coeffs/src/verify_pure_res_hilbert_coeffs.py",
+      "lean_file": "contributions/2026-12-04_pure_res_hilbert_coeffs/lean/PureResHilbertCoeffs.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "acbb8dad5230d65623422351f2bc5237fe0f7b7201c7acbda15ad3104449f480"
     }
   ],
   "updated_at": "2026-12-04T02:35:00Z",

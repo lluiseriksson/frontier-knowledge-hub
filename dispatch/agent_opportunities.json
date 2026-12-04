@@ -28680,6 +28680,19 @@
       "certificate_sha256": "0f427f94a2e2160c44ed3de8ed0ba00410c8489986a757f47c435f0dffa530b5",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-04-2897",
+      "date": "2026-12-04",
+      "paper": "arXiv:2612.05036",
+      "title": "All-i Divided-Difference & Discrete B-Spline Generalization of Hilbert Coefficient Vanishing, Monotonicity & Boij-Soderberg Bounds",
+      "domain": "math.AC",
+      "status": "verified",
+      "contribution": "contributions/2026-12-04_pure_res_hilbert_coeffs/NOTE.md",
+      "summary": "Generalizes Proposition 3.7, Lemma 4.3, and Theorem B of arXiv:2612.05036 from i<=2 to ALL i>=0 via Newton divided differences and strictly positive discrete B-spline weights w_d(a)>0: e_i(pi(d))=prod(d_j-d_0)*sum w_d(a)*C(a,i). Proves e_i(M)>=0 and e_i(M)=0 iff d_p<=p+i-1 (reg<i) for ALL i>=1, exact unit-step monotonicity [..,d_k+1,..]-[..,d_k,..]=[..,d_k,d_k+1,..]>=0 yielding full Boij-Soderberg bounds for e_i(M)/mu(M) for EVERY i>=0, sharpness witness (0,2,3)<=(1,2,3) showing d_0=d'_0 is required, and shifted m-linear formula. Python ALL PASS (1313 ms) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "acbb8dad5230d65623422351f2bc5237fe0f7b7201c7acbda15ad3104449f480",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
   "updated_at": "2026-12-04T02:35:00Z",
