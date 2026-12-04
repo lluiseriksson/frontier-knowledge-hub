@@ -36937,6 +36937,19 @@
       "certificate_sha256": "6ce4f720120e68dd9ea697f90cb8094f7461d62fa75990eb87e2753acff22ccb",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-04-3806",
+      "date": "2026-12-04",
+      "paper": "arXiv:2612.06069",
+      "title": "Zero-Float Signed-Correspondence Audit & Constructive Lean 4 Formalization of Baek-Hwang-La-Yang's Area-Dinv Bijection for (q,t)-Catalan Polynomials",
+      "domain": "math.CO",
+      "status": "verified",
+      "contribution": "contributions/2026-12-04_catalan_area_dinv_bijection/NOTE.md",
+      "summary": "Independent zero-float exact verification and 20-theorem constructive Lean 4.36.0 formalization of arXiv:2612.06069 (Baek, Hwang, La & Yang, An area--dinv bijection for the (q,t)-Catalan polynomial): (1) Formalizes monomial total order g(q^a t^b x^c)=(c,a+b,b), positive & negative elementary unit correspondences, all-d finite-quotient correspondences, greedy Product Rule, Remark 7.3 universal involution I_n, and Garsia-Milne odd-length sign-parity termination; (2) Exhaustively verifies lem:reduce on all 18 partitions (m=1..5), lem:roundtrip (a)-(b) on all 3^k labels (k=1..5; kernel-certified k=1..4 axiom-free), lem:compose, lem:pole (j=1..3), and lem:transpose; (3) Audits ALL 5 Section 8 worked examples: Omega_3 (5 paths), Omega_4 (14 paths), Omega_5 4-cycle & (4,4) swap vs I_5 (4 fixed points, 19 2-cycles), 11/11 printed hook-label signs & weights in Ex. 8.2-8.4 (n=3,7,8), and Ex. 8.5 zero-valley pair (001220,{5,6}) <-> (001100,{4,6}). Python ALL PASS (5 ms) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d1209cd53f6912d6de3bbaade367bd251739f772d0d1680db499dbee98d4678b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
   "updated_at": "2026-12-04T07:18:14Z",
