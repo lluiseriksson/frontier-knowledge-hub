@@ -1,0 +1,12 @@
+# Sweep #4228 — Order-72 Semidirect Realization $E = \mathbb{F}_3^2 \rtimes D_8$, Coprime-Index Audits & Constructive Lean 4 Formalization of Vasil'ev–Vasil'eva's Local Formations & Mutually Permutable Products (`arXiv:2612.05916`)
+
+- **Date:** 2026-12-04
+- **Paper:** A. F. Vasil'ev & T. I. Vasil'eva, *Local formations and products of mutually permutable subgroups of finite groups*, `arXiv:2612.05916` (`math.GR`)
+- **Contribution:** [#4128 — `contributions/2026-12-04_local_formations_mp_products/NOTE.md`](../contributions/2026-12-04_local_formations_mp_products/NOTE.md)
+- **Opportunity ID:** `OPP-2026-12-04-4251` | **Lemma ID:** `LEM-2026-12-04-333315654`
+- **Verification:** Pure-stdlib zero-float exact verifier `OVERALL: ALL PASS` (`545 ms`, SHA-256 `10acb4065012b0725d052278707f51aedb5b5773f939d084f7408861c1814718`) + 20-theorem zero-dep constructive Lean 4.36.0 proof (`-DwarningAsError=true`, `0 sorry`, `0 warnings`, `0 Classical.choice`).
+
+## Key Contributions
+1. **Universal Group-Theoretic & Index Pillars (`T1`–`T8`):** Constructively formalizes the Dedekind modular law (`T1`), normal-subgroup permutability (`T2`), Lemma 2(2) lifting of mutual permutability across $U \le A \cap B$ (`T3`), coprime-index factorization $(|G:A|,|G:B|)=1 \implies G=AB$ (`T4`), Theorem 2 quotient & semidirect index preservation (`T5`–`T6`), total $\implies$ mutual permutability (`T7`), and explicit fullness closure $p \in \pi(F(p)) \implies \mathfrak{N}_p \mathfrak{G}_{\pi} = \mathfrak{G}_{\pi}$ for Theorem 3 (`T8`).
+2. **Minimal Order-72 Realization of Theorem 1(2)'s Semidirect-Product Proof (`T9`–`T16`):** Explicitly constructs $E = \mathbb{F}_3^2 \rtimes D_8 = (U V_1)(U V_2)$ (`72` elements): proves $D_8 \hookrightarrow \mathrm{GL}_2(\mathbb{F}_3)$ is faithful & irreducible (`0/4` invariant lines), $U = C_E(U) = \mathrm{F}_3(E)$ is the unique minimal normal subgroup ($E \notin \mathfrak{U}$), $A = U V_1$ (`36`) and $B = U V_2$ (`36`) are normal (hence mutually permutable) and **both supersoluble** (normal order-3 lines), yet **not totally permutable** ($\langle s \rangle, \langle rs \rangle$ fail to permute), separating $\mathrm{MP}$-closure from Lemma 6's totally permutable closure!
+3. **Coprime-Index Concrete Audits (`T17`–`T20`):** Exhaustively certifies $S_3 = C_3 C_2$ (MP & TP), $A_4 = V_4 C_3$ (coprime yet not MP — no order-6 subgroup), $E_{42} = \mathbb{F}_7 \rtimes C_6 = (U_7 C_2)(U_7 C_3)$ (coprime indices `3, 2` & Dedekind law), and Case I(d) subsumption under Case I(b).

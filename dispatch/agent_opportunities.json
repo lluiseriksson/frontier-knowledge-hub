@@ -40962,6 +40962,19 @@
       "source_paper": "arXiv:2612.01112",
       "contribution": "contributions/2026-12-04_visioncreator-grpo-lean",
       "summary": "Constructive Lean 4.36.0 formalization (2/2, 0 Classical.choice, 0 sorry) and exact-Q Python audit (0/0/0, bdb969ac4b42a5b1) of Universal 4-rollout GRPO centering conservation proving exact integer-scaled group-relative advantages `(4 * r1 - S) + (4 * r2 - S) + (4 * r3 - S) + (4 * r4 - S) = 0` where `S = r1 + r2 + r3 + r4` for arXiv:2612.01112."
+    },
+    {
+      "id": "OPP-2026-12-04-4251",
+      "date": "2026-12-04",
+      "paper": "arXiv:2612.05916",
+      "title": "Order-72 Semidirect Realization E = F_3^2 ⋊ D_8, Coprime-Index Audits & Constructive Lean 4 Formalization of Vasil'ev-Vasil'eva's Local Formations & MP-Products",
+      "domain": "math.GR",
+      "status": "verified",
+      "contribution": "contributions/2026-12-04_local_formations_mp_products/NOTE.md",
+      "summary": "Independent zero-float exact verification and 20-theorem constructive Lean 4.36.0 formalization of arXiv:2612.05916 (A. F. Vasil'ev & T. I. Vasil'eva, Local formations and products of mutually permutable subgroups of finite groups): (1) Formalizes universal Dedekind modular law (T1), normal permutability (T2), Lemma 2(2) lifting across U<=A cap B (T3), coprime-index factorization |G:A|,|G:B| coprime => G=AB (T4), Theorem 2 quotient/semidirect index invariance (T5-T6), TP=>MP (T7), and Theorem 3 Shemetkov fullness closure (T8); (2) Constructs and exhaustively certifies the minimal order-72 realization of Theorem 1(2)'s proof E = F_3^2 ⋊ D_8 = (U V_1)(U V_2): faithful irreducible F_3[D_8]-module U=C_E(U) is the unique minimal normal subgroup (so E not supersoluble), A=U V_1 (36) and B=U V_2 (36) are normal (hence MP) and BOTH supersoluble (invariant order-3 lines), yet NOT totally permutable (<s> and <rs> fail to permute), separating MP-closure from Lemma 6's TP-closure (T9-T16); (3) Certifies coprime-index audits on S_3=C_3*C_2, A_4=V_4*C_3 (not MP), and E_42=F_7 ⋊ C_6 (T17-T20). Python ALL PASS (545 ms) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "10acb4065012b0725d052278707f51aedb5b5773f939d084f7408861c1814718",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
   "updated_at": "2026-12-04T09:45:41Z",
