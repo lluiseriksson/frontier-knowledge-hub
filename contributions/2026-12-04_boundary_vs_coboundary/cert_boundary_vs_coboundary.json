@@ -1,0 +1,69 @@
+{
+  "arxiv_id": "2612.05618",
+  "checks": {
+    "gram_realizability": {
+      "gram_realizations_verified": 3
+    },
+    "line_separation": {
+      "line_tests": [
+        {
+          "bd_cost": 120,
+          "binom_m_3": 20,
+          "co_cost": 20,
+          "m": 6
+        },
+        {
+          "bd_cost": 525,
+          "binom_m_3": 56,
+          "co_cost": 56,
+          "m": 8
+        },
+        {
+          "bd_cost": 1512,
+          "binom_m_3": 120,
+          "co_cost": 120,
+          "m": 10
+        },
+        {
+          "bd_cost": 3465,
+          "binom_m_3": 220,
+          "co_cost": 220,
+          "m": 12
+        }
+      ],
+      "unwind_fig_chain_verified": true
+    },
+    "one_graph_and_duality": {
+      "exceptional_edge_S_strict_subset_C_verified": true,
+      "filtration_duality_checks": 8,
+      "grid3x3_positive_rips_bars": 4
+    },
+    "polygon_separation": {
+      "polygon_tests": [
+        {
+          "cech_bd_wedge_cost": 1098,
+          "cech_co_additions": 9,
+          "cech_co_weighted_add_cost": 63,
+          "expected_m2_minus_9_div_8": 9,
+          "m": 9
+        },
+        {
+          "cech_bd_wedge_cost": 2772,
+          "cech_co_additions": 14,
+          "cech_co_weighted_add_cost": 126,
+          "expected_m2_minus_9_div_8": 14,
+          "m": 11
+        },
+        {
+          "cech_bd_wedge_cost": 5850,
+          "cech_co_additions": 20,
+          "cech_co_weighted_add_cost": 220,
+          "expected_m2_minus_9_div_8": 20,
+          "m": 13
+        }
+      ]
+    }
+  },
+  "overall": "ALL PASS",
+  "title": "Boundary versus Coboundary Reduction: Geometry and Complexity"
+}
