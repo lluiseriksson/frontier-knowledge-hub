@@ -32873,6 +32873,19 @@
       "certificate_sha256": "e50278debc41b40502ea81530e2d3b6bd69f039f2b161ccc77411e31beba2d95",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-04-3358",
+      "date": "2026-12-04",
+      "paper": "arXiv:2612.05994",
+      "title": "Independent Exact Algorithmic Audit & Zero-Dependency Constructive Lean 4 Formalization of Belmans-Van den Bergh (Degree-5 Division Algebras Are Cyclic)",
+      "domain": "math.RA",
+      "status": "verified",
+      "contribution": "contributions/2026-12-04_degree5_division_algebras_cyclic/NOTE.md",
+      "summary": "Independent line-by-line audit, zero-float exact execution, and 20-theorem zero-dependency constructive Lean 4.36.0 formalization of arXiv:2612.05994 (Pieter Belmans & Michel Van den Bergh, Division algebras of degree 5 are cyclic): (1) End-to-end exact verification over Q and F_11 of odd-degree normalization Phi(M) (2h-n=1, v_ii=1, v_ij*v_ji=1, diagonal equivariance), contraction T_v|_H = Omega(p,-,-,-), trace-zero plane W = Fp+Fq, SL_2(F) Plucker invariance & basis rotation solving Tr(a*m^-1)=0, yielding s_1=s_2=s_3=s_4=0 and x^5 = Nrd(x)*I_5; (2) Explicit Mat_5(F_11) algorithmic witness X11_BVB (s1=s2=s3=s4=0, X11_BVB^5 = 7*I_5) and abstract+concrete char-5 Artin-Schreier cyclic generator step ([x,y]=1 => xz=(z+1)x in any associative ring, axiom-free T13, plus Mat_5(F_5) witness T15); (3) Characteristic-free Z-identities for s_2, Vandermonde, s_3=-T_v(a,b,b^2/a), Corollary B ed_{F_p}(PGL_5) table (p=2..31, axiom-free T16); (4) Degree-7 partial vanishings s_1=s_2=s_6=0 and Draisma-Shaw Pfaffian quadratic identity (T_v(r,-,-))^3 = Q(r)*iota_r Omega_7 (Q_base = 3 mod 13). Python ALL PASS (187 ms) + 20/20 Lean 4.36.0 (0 Classical.choice, 4 axiom-free).",
+      "certificate_sha256": "128c60de3d4c0a2ae3e97f029db159028d0189a019751e72e9625d8f4c544b5a",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
   "updated_at": "2026-12-04T04:51:44Z",
