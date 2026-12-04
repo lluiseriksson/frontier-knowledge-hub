@@ -28706,6 +28706,19 @@
       "certificate_sha256": "1fd3c90d9e0f616ca6b0938d5ceb4497904880727d0e03fe0d9e71dcd9632159",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-04-2899",
+      "date": "2026-12-04",
+      "paper": "arXiv:2612.05428",
+      "title": "Optimal Mixed-Radix Packing, Exact All-Base Israel Theorem & Sharpened Prime-Power Bounds for Prefix-Free Divisors",
+      "domain": "math.CO",
+      "status": "verified",
+      "contribution": "contributions/2026-12-04_prefix_free_divisors/NOTE.md",
+      "summary": "Strengthens arXiv:2612.05428 in three ways: (1) Optimal full-interval mixed-radix packing delta*=1/(A+1), eta*=1/(2R(A+1)) yields up to 4x wider fractional-part windows (~4^(k-1) gain in Theorem 1.1), cuts Section 5's prefix length for b=2, a=(2,1) from L=11 to L=6, and produces N=73^2*367=1,955,743 (6,280x smaller than 2203^2*2531=12,283,471,979); (2) Exact generalization of Israel's theorem to all bases b>=2: B_{b,2}={b} if b is prime and empty if b is composite (replacing O(log_b Y) with <=1); (3) Eliminating l=1 and l|t conflicts cuts the leading coefficient of B_{b,r}(Y) from r(r-1)/2 to (r-1)(r-2)/2. Python ALL PASS (564 ms) + 20/20 Lean 4.36.0 (0 Classical.choice, 4 axiom-free).",
+      "certificate_sha256": "9fcc86e90db0b3dce8837592e5ffbb1dbbc1a0fa1814b32f1ff10041668dbbfd",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
   "updated_at": "2026-12-04T02:35:00Z",

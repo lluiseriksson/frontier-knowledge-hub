@@ -1,0 +1,144 @@
+{
+  "certificate_sha256": "9fcc86e90db0b3dce8837592e5ffbb1dbbc1a0fa1814b32f1ff10041668dbbfd",
+  "elapsed_ms": 564,
+  "payload": {
+    "check1_optimal_packing_and_sec5": {
+      "L6_prefixes": [
+        "100100",
+        "101001",
+        "101101",
+        "110100",
+        "111011"
+      ],
+      "mixed_radix_vectors_verified": 15,
+      "optimal_packing_L6_N": 1955743,
+      "sec5_original_N": 12283471979,
+      "size_reduction_factor": 6280,
+      "true_min_base2_a111": [
+        2093,
+        7,
+        13,
+        23
+      ],
+      "true_min_base2_a21": [
+        539,
+        7,
+        11
+      ]
+    },
+    "check2_generalized_israel_B_b_2": {
+      "bad_primes_B_b_2": {
+        "10": [],
+        "11": [
+          11
+        ],
+        "12": [],
+        "13": [
+          13
+        ],
+        "14": [],
+        "15": [],
+        "16": [],
+        "2": [
+          2
+        ],
+        "3": [
+          3
+        ],
+        "4": [],
+        "5": [
+          5
+        ],
+        "6": [],
+        "7": [
+          7
+        ],
+        "8": [],
+        "9": []
+      },
+      "bases_tested": "2..16",
+      "primes_tested_per_base": 5133
+    },
+    "check3_sharpened_prime_power_bounds": {
+      "Y": 20000,
+      "sharpened_bounds": {
+        "b10_r3": {
+          "actual_bad_count": 0,
+          "bad_primes": [],
+          "paper_bound": 12,
+          "sharp_bound": 4
+        },
+        "b10_r4": {
+          "actual_bad_count": 0,
+          "bad_primes": [],
+          "paper_bound": 24,
+          "sharp_bound": 12
+        },
+        "b2_r3": {
+          "actual_bad_count": 3,
+          "bad_primes": [
+            2,
+            3,
+            23
+          ],
+          "paper_bound": 42,
+          "sharp_bound": 15
+        },
+        "b2_r4": {
+          "actual_bad_count": 5,
+          "bad_primes": [
+            2,
+            3,
+            13,
+            23,
+            3251
+          ],
+          "paper_bound": 84,
+          "sharp_bound": 43
+        },
+        "b3_r3": {
+          "actual_bad_count": 4,
+          "bad_primes": [
+            2,
+            3,
+            47,
+            421
+          ],
+          "paper_bound": 27,
+          "sharp_bound": 10
+        },
+        "b3_r4": {
+          "actual_bad_count": 6,
+          "bad_primes": [
+            2,
+            3,
+            13,
+            19,
+            47,
+            421
+          ],
+          "paper_bound": 54,
+          "sharp_bound": 28
+        },
+        "b6_r3": {
+          "actual_bad_count": 0,
+          "bad_primes": [],
+          "paper_bound": 16,
+          "sharp_bound": 6
+        },
+        "b6_r4": {
+          "actual_bad_count": 2,
+          "bad_primes": [
+            2,
+            11
+          ],
+          "paper_bound": 32,
+          "sharp_bound": 17
+        }
+      }
+    },
+    "paper": "arXiv:2612.05428",
+    "slug": "prefix_free_divisors",
+    "status": "ALL_PASS"
+  }
+}
