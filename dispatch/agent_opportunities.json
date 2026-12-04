@@ -41027,6 +41027,19 @@
       "certificate_sha256": "cda5a9011d161bed718a5940e65b83640928b14bbb0c10f759aa90d6d92f307c",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-04-4256",
+      "date": "2026-12-04",
+      "paper": "arXiv:2612.04921",
+      "title": "Universal Constructive Lean 4 Formalization, Suffix-Sharing Strengthening, Lemma 4.6 Repair & Concrete 2-Stage Execution of the Koethe Conjecture Counterexample",
+      "domain": "math.RA",
+      "status": "verified",
+      "contribution": "contributions/2026-12-04_koethe_counterexample_linearization/NOTE.md",
+      "summary": "Independent zero-float exact verification and 20-theorem constructive Lean 4.36.0 formalization of arXiv:2612.04921 (Nielsen & Reyes, Understanding the counterexample to Koethe's conjecture, math.RA): (1) Universal AssocRing formalization of Lam (5.10A), Remark 2.6 linearization in arbitrary dimension m+1, Section 3 BT(R) weighted shifts (Lemmas 3.4 & 3.6), Section 5 Corollary 5.2 nil left/right ideals, and Amitsur Remark 7 unimodular companion diagonalization E_L(I_2 - Ct)E_R = diag(1, 1 - b't - c't^2) (T1-T3, T5-T7, T15-T17); (2) Finding F1 — Lemma 4.6 c_safe := 1 + D_u + D_v >= 1 parameter repair avoiding c <= 0 for large k, exact integer Lemma 4.4 criterion with uniform L_0 = dn+1, d >= 2 necessity, Segre dimension inequality, and Lemma 4.7 window M+N-1 (T8-T14); (3) Finding F2 — strengthens line 604 LLM suffix-sharing 6x6 linearization on Example 2.3 to full Thm 2.5(1)-(2) via identical (1,1) powers (n=1..8) and generalized Lemma 2.4(2) prefix-branch factorization (n=7,8), proves ungraded converse g^n=0 => (Lambda')^{2n+1}=0 for 2x2 factored Lambda'_g (lines 588-595), and kernel-certifies a concrete 2-stage M_0=1|M_1=5|M_2=15 execution over Q^3\\{0} (N'_1=6, N'_2=17) (T4, T18-T20). Python ALL PASS (135 ms) + 20/20 Lean 4.36.0 (10.07 s, 0 Classical.choice, 4/20 axiom-free).",
+      "certificate_sha256": "dcfe4dd2d9f8ab367d747bcf0f53a4252c5cbf3be545dd018d9aa6218a90e9f4",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
   "updated_at": "2026-12-04T09:45:41Z",
