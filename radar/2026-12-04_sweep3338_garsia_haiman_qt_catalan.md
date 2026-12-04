@@ -1,0 +1,12 @@
+# Sweep #3338 — End-to-End Exact Certification & Zero-Dependency Lean 4 Formalization of Baek–Hwang–La–Yang's Elementary Garsia–Haiman $(q,t)$-Catalan Proof (`arXiv:2612.06061`)
+
+- **Date:** 2026-12-04
+- **Paper:** Jineon Baek, Byung-Hak Hwang, Joonhyun La & Hongseok Yang, *An elementary proof of the Garsia–Haiman formula for the $(q,t)$-Catalan polynomial*, `arXiv:2612.06061` (`math.CO`)
+- **Contribution:** [#3247 — `contributions/2026-12-04_garsia_haiman_qt_catalan/NOTE.md`](../contributions/2026-12-04_garsia_haiman_qt_catalan/NOTE.md)
+- **Opportunity ID:** `OPP-2026-12-04-3361` | **Lemma ID:** `LEM-2026-12-04-333315644`
+- **Verification:** Pure-stdlib zero-float exact verifier `OVERALL: ALL PASS` (`321 ms`, SHA-256 `7edb29e50a4db04a1480e9077041560b141f3db721b16a676d5d5810849278d7`) + 20-theorem zero-dep constructive Lean 4.36.0 proof (`-DwarningAsError=true`, `0 sorry`, `0 warnings`, `0 Classical.choice`).
+
+## Key Contributions
+1. **Complete Exact Rational Certification of the Partial-Fractions Proof ($n = 1..6$):** Audited and verified Lemmas 2.1–2.2 (permutation & subset symmetrizations up to $r, \ell = 5$), the height-data bijection across all `196` Dyck paths ($n = 1..6$), the $C_{m,r}(x)$ recursion, all `25` one-cell residue transitions (Prop. 6.3), the master identity $\widetilde P_r(\lambda) = Q_r(\lambda) = P_r(\lambda)$ & $F_{n,r}(x) = C_{n,r}(x)$ across all `29` partitions ($n = 1..6$), Main Theorem 1.1 & $q \leftrightarrow t$ symmetry, and Remark 7.1's rank-`6 < 7` linear dependence of $\{1/D_\lambda(x)\}_{\lambda \vdash 5}$.
+2. **Exhaustive Bivariate Certification of Zero-Valleys & Selected Corners (`1,028` Objects):** Implemented both Proposition 8.1's bijection $(a, Z) \mapsto (\gamma, c)$ and Proposition 8.5's selected-corner intersection $\mathcal G_S(\lambda)$, verifying exact equality of all 3 bivariate polynomials in $\mathbb{Z}[q, t]$ + Corollary 8.3's $\frac{1}{n}\binom{n+k-1}{k}\binom{2n+k}{n-1}$ count across all `20` pairs $(n, k)$ ($n + k \le 6$), plus Remark 8.4's slot-expansion contrast.
+3. **20-Theorem Constructive Lean 4.36.0 Core (`0 Classical.choice`):** Formally proves Macdonald $r = 2, 3$ & subset $\ell = 2$ symmetrizations, $n = 2$ Main Theorem & symmetry, `N_{(2,1)}`, `beta_{(1)}`, one-cell residue, Prop. 7.4 comparison, exhaustive axiom-free $(\operatorname{area}, \operatorname{dinv})$ symmetry across all `64` Dyck paths ($n = 1..5$), Corollary 8.3 binomial law, and staircase/antidiagonal identities.

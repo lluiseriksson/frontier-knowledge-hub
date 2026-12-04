@@ -32912,6 +32912,19 @@
       "certificate_sha256": "bf2f62feb292519e7b34b71e3ec2491ec4a31071b35491f455357a3ab95f0e89",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-04-3361",
+      "date": "2026-12-04",
+      "paper": "arXiv:2612.06061",
+      "title": "End-to-End Exact Certification & Zero-Dependency Constructive Lean 4 Formalization of Baek-Hwang-La-Yang's Elementary Garsia-Haiman (q,t)-Catalan Proof",
+      "domain": "math.CO",
+      "status": "verified",
+      "contribution": "contributions/2026-12-04_garsia_haiman_qt_catalan/NOTE.md",
+      "summary": "Independent zero-float exact certification and 20-theorem constructive Lean 4.36.0 formalization of arXiv:2612.06061 (Baek, Hwang, La & Yang, An elementary proof of the Garsia-Haiman formula for the (q,t)-Catalan polynomial): (1) Certifies Macdonald permutation & subset symmetrizations (Lemmas 2.1-2.2, r,l<=5), height-data bijection across all 196 Dyck paths (n=1..6), C_{m,r}(x) recursion, 25 one-cell residue identities (Prop. 6.3), master identity P~_r(lambda)=Q_r(lambda)=P_r(lambda) and F_{n,r}(x)=C_{n,r}(x) across all 29 partitions (n=1..6), Main Theorem 1.1 & q<->t symmetry, and Remark 7.1 rank-6 linear dependence of {1/D_lambda(x)} at m=5; (2) Exhaustively verifies Proposition 8.1 zero-valley bijection and Proposition 8.5 selected-corner intersection across 20 (n,k) pairs (1,028 objects) matching [x^k] C_n(q,t;x) in Z[q,t] and Corollary 8.3's closed-form count, plus Remark 8.4 slot contrast; (3) Axiom-free Lean 4 kernel proof of C_n(q,t)=C_n(t,q) across all 64 Dyck paths (n=1..5) + universal Z-identities. Python ALL PASS (321 ms) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "7edb29e50a4db04a1480e9077041560b141f3db721b16a676d5d5810849278d7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
   "updated_at": "2026-12-04T04:51:44Z",
