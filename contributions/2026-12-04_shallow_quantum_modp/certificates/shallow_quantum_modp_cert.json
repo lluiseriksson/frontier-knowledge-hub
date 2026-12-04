@@ -1,0 +1,45 @@
+{
+  "sha256": "598226a9dd02519c5d41ddbcd73b349352d679aebba23753b95606b60abe2eff",
+  "elapsed_ms": 21494,
+  "payload": {
+    "paper": "arXiv:2612.06204",
+    "title": "Shallow quantum circuits beat prime modular circuits",
+    "authors": [
+      "Michael de Oliveira",
+      "Min-Hsiu Hsieh"
+    ],
+    "verdict": "CLEAN PASS",
+    "binary_solver": {
+      "trace_checks": 12,
+      "sim_transcripts": 7488
+    },
+    "odd_prime_solvers": [
+      {
+        "p": 3,
+        "d": 2,
+        "r": 0,
+        "s": 2,
+        "weyl_checks": 81,
+        "cov_checks": 9,
+        "unitary_dim": 27,
+        "povm_losing_checks": 324,
+        "povm_winning_checks": 216
+      },
+      {
+        "p": 5,
+        "d": 2,
+        "r": 3,
+        "s": 2,
+        "weyl_checks": 625,
+        "cov_checks": 25,
+        "unitary_dim": 125,
+        "povm_losing_checks": 3750,
+        "povm_winning_checks": 2750
+      }
+    ],
+    "classical_rank_bounds": {
+      "block_checks": 8933,
+      "descent_checks": 144
+    }
+  }
+}
