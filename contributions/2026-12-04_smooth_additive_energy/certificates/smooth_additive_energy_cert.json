@@ -1,0 +1,135 @@
+{
+  "elapsed_ms": 77,
+  "payload": {
+    "arxiv_id": "2612.05935",
+    "authors": [
+      "Adam J. Harper",
+      "Lilian Matthiesen",
+      "Igor E. Shparlinski"
+    ],
+    "overall": "ALL PASS",
+    "title": "Bounding the Additive Energy of Smooth Numbers",
+    "v1_smooth_energy": {
+      "all_diagonal_trivial_cs_bounds_ok": true,
+      "x100_table": [
+        {
+          "E": 91,
+          "psi": 7,
+          "x": 100,
+          "y": 2
+        },
+        {
+          "E": 1664,
+          "psi": 20,
+          "x": 100,
+          "y": 3
+        },
+        {
+          "E": 10066,
+          "psi": 34,
+          "x": 100,
+          "y": 5
+        },
+        {
+          "E": 31198,
+          "psi": 46,
+          "x": 100,
+          "y": 7
+        },
+        {
+          "E": 61039,
+          "psi": 55,
+          "x": 100,
+          "y": 11
+        }
+      ],
+      "x5000_y7": {
+        "E": 1263153,
+        "psi": 265
+      }
+    },
+    "v2_lemma_2_3": {
+      "S5000_11_size": 394,
+      "alpha_half_k4_boundary_tight": true,
+      "lemma_2_3_pairs_checked": 1576,
+      "strict_dk_sq_gt_quot_cases": 851
+    },
+    "v3_lemma_2_4": {
+      "lemma_2_4_cases_checked": 6,
+      "sample_cases": [
+        {
+          "C_exact": 3,
+          "C_hockey": 6,
+          "k": 2,
+          "m": 2,
+          "psi_q": 7,
+          "q": 50,
+          "y": 7
+        },
+        {
+          "C_exact": 3,
+          "C_hockey": 6,
+          "k": 2,
+          "m": 2,
+          "psi_q": 9,
+          "q": 100,
+          "y": 7
+        },
+        {
+          "C_exact": 6,
+          "C_hockey": 10,
+          "k": 2,
+          "m": 3,
+          "psi_q": 16,
+          "q": 200,
+          "y": 11
+        },
+        {
+          "C_exact": 6,
+          "C_hockey": 10,
+          "k": 2,
+          "m": 3,
+          "psi_q": 22,
+          "q": 500,
+          "y": 11
+        },
+        {
+          "C_exact": 6,
+          "C_hockey": 10,
+          "k": 2,
+          "m": 3,
+          "psi_q": 10,
+          "q": 300,
+          "y": 13
+        },
+        {
+          "C_exact": 10,
+          "C_hockey": 15,
+          "k": 2,
+          "m": 4,
+          "psi_q": 40,
+          "q": 1000,
+          "y": 13
+        }
+      ]
+    },
+    "v4_section3_2_inequalities": {
+      "binomial_eq_3_5_cases_checked": 36,
+      "finding_F2_line_826_counterexample_eps": "5/6",
+      "finding_F2_safe_threshold": "4/5",
+      "log_3_2_exact_lower": "20273/50000",
+      "log_3_2_exact_upper": "40547/100000"
+    },
+    "v5_section3_3_identities": {
+      "S60_5_size": 26,
+      "harmonic_sum_lt_2_ell_pow_ell_ok": true,
+      "line_730_3_32_gt_1_11_ok": true,
+      "line_992_stray_r_refuted": true,
+      "power_mean_3_ell_minus_1_ok": true,
+      "v1_diagonal_vanishing_triples": 676,
+      "v3_ultrametric_hits_certified": 9405,
+      "zero_triples_n1_plus_n2_eq_n3": 194
+    }
+  },
+  "sha256": "305c8883ec3ea641747ddc3ece00035468a2ff1d145bac92880e906cd8595bb2"
+}

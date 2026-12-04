@@ -41040,6 +41040,19 @@
       "certificate_sha256": "dcfe4dd2d9f8ab367d747bcf0f53a4252c5cbf3be545dd018d9aa6218a90e9f4",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-04-4257",
+      "date": "2026-12-04",
+      "paper": "arXiv:2612.05935",
+      "title": "Constructive Lean 4 Audit, Line 992 & Line 826 Errata, and Four Exact Tightenings for Additive Energy of Smooth Numbers",
+      "domain": "math.NT",
+      "status": "verified",
+      "contribution": "contributions/2026-12-04_smooth_additive_energy/NOTE.md",
+      "summary": "Independent zero-float exact verification and 20-theorem constructive Lean 4.36.0 formalization of arXiv:2612.05935 (Harper, Matthiesen & Shparlinski, Bounding the Additive Energy of Smooth Numbers, math.NT): (1) Finding F1 — refutes line 992 stray 'r' in floor(log x / log y)*r breaking y^ell <= x for r >= 2, and audits the lines 902/919 n1+n2=n3 zero-singularity (194 triples in S(60,5), proving line 936 divisibility survives while V1 vanishes on n2=n3) (T12, T16); (2) Finding F2 — exposes hidden constraint eps <= 2*log(3/2) in (0.81092, 0.81094) on line 826, refuted at eps=5/6 and certified for all eps <= 4/5 (including eps=1/3 on line 833) (T9); (3) Proves four constructive tightenings: constant-free Cauchy-Schwarz (2x-1)*E(x,y) >= Psi(x,y)^4 (T1), Lemma 2.4 hockey-stick Psi_q(q,y) >= C(|P|+k, k) (T5-T6), sharper eq. (3.5) binomial threshold A >= 2(1-eps)/(c*eps)+1 (T8), 3^{ell-1} power-mean saving 3x over line 923 (T14), and universal sum_{r=1}^ell r^ell < 2*ell^ell (T17); (4) Certifies Lemma 2.3 (1,576 pairs on S(5000,11), tight alpha>=1/2, k>=4), p-adic ultrametric lift (9,405 hits on S(60,5)), and exact smooth energies up to x=5000 (x=40 kernel-certified) (T2-T4, T7, T10-T11, T13, T15, T18-T20). Python ALL PASS (77 ms) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "305c8883ec3ea641747ddc3ece00035468a2ff1d145bac92880e906cd8595bb2",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
   "updated_at": "2026-12-04T09:45:41Z",

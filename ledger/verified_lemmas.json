@@ -98695,6 +98695,18 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "dcfe4dd2d9f8ab367d747bcf0f53a4252c5cbf3be545dd018d9aa6218a90e9f4"
+    },
+    {
+      "id": "LEM-2026-12-04-333315660",
+      "date": "2026-12-04",
+      "paper": "arXiv:2612.05935",
+      "name": "Constructive Smooth Additive Energy Bounds, Line 992 & Line 826 Errata, Hockey-Stick Lemma 2.4, and 3^{ell-1} / Harmonic Power-Sum Tightenings",
+      "statement": "For Harper, Matthiesen & Shparlinski (arXiv:2612.05935): (1) Line 992 stray factor r breaks y^ell <= x for r >= 2, and line 826 requires eps <= 2*log(3/2) (refuted at eps=5/6, safe for eps <= 4/5) (T9, T12, T16); (2) Constant-free Cauchy-Schwarz (2x-1)E >= Psi^4, hockey-stick Psi_q(q,y) >= C(|P|+k,k) >= |P|^k/k! >= (|P|/k)^k, sharper eq. (3.5) binomial bound A >= 2(1-eps)/(c*eps)+1, Jensen (a+b+c)^ell <= 3^{ell-1}(a^ell+b^ell+c^ell), and sum_{r=1}^ell r^ell < 2*ell^ell hold universally (T1, T5-T6, T8, T14, T17); (3) Lemma 2.3 strict floor-half bound, p-adic ultrametric coprime lift, and exact x=40..5000 smooth energies are certified (T2-T4, T7, T10-T11, T13, T15, T18-T20).",
+      "verifier": "contributions/2026-12-04_smooth_additive_energy/src/verify_smooth_additive_energy.py",
+      "lean_file": "contributions/2026-12-04_smooth_additive_energy/lean/SmoothAdditiveEnergy.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "305c8883ec3ea641747ddc3ece00035468a2ff1d145bac92880e906cd8595bb2"
     }
   ],
   "updated_at": "2026-12-04T09:45:41Z",
