@@ -1,0 +1,76 @@
+{
+  "arxiv_id": "2611.41487",
+  "checks": {
+    "negative_part_thickening": {
+      "lem_sep_rank1": [
+        {
+          "N": 1,
+          "almost_orthonormal": false,
+          "coeff_v0": "2",
+          "coeff_v_m2": "6",
+          "max_deg": 0
+        },
+        {
+          "N": 2,
+          "almost_orthonormal": true,
+          "coeff_v0": "1",
+          "coeff_v_m2": "4",
+          "max_deg": 0
+        },
+        {
+          "N": 3,
+          "almost_orthonormal": true,
+          "coeff_v0": "1",
+          "coeff_v_m2": "3",
+          "max_deg": 0
+        },
+        {
+          "N": 4,
+          "almost_orthonormal": true,
+          "coeff_v0": "1",
+          "coeff_v_m2": "3",
+          "max_deg": 0
+        }
+      ],
+      "prop_half_checks": [
+        [
+          1,
+          -2
+        ],
+        [
+          2,
+          -4
+        ],
+        [
+          3,
+          -6
+        ]
+      ]
+    },
+    "quantum_integers": {
+      "all_bar_invariant_nonneg_int": true,
+      "max_qbinom_m": 10,
+      "spec_v1_equals_6_check": true
+    },
+    "sec51_53_sl2": {
+      "A2_H4_unique_survivor": [
+        0,
+        4,
+        0,
+        2
+      ],
+      "converse_counterexample_v_not_bar_inv": true,
+      "eq_mixed_square": true,
+      "eq_rank_one_divided": true
+    },
+    "sec52_a2_to_a4": {
+      "a2_9_terms_sum_at_v1": 31,
+      "a2_v44_module_straightening_exact": true,
+      "a4_zero_weight_commutation_exact": true,
+      "quantum_identity_4plus2_eq_3fact": true
+    }
+  },
+  "exact_arithmetic": "pure_stdlib_zero_float",
+  "overall": "ALL PASS",
+  "title": "Multiplication from comultiplication in modified quantum groups"
+}
