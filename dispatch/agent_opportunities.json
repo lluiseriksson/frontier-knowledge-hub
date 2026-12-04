@@ -54301,6 +54301,19 @@
       "source_paper": "arXiv:2612.06122",
       "contribution": "contributions/2026-12-04_drift-mon-casc-lean",
       "summary": "Constructive Lean 4.36.0 formalization (2/2, 0 Classical.choice, 0 sorry) and exact-Q Python audit (0/0/0, 16f2c5054504d0ec) of Universal Selective-Escalation Savings proving escalating to the expensive model (`cBig > cSmall`) solely on `kDrift < N` drifted queries strictly lowers inference spend `kDrift * cBig + (N - kDrift) * cSmall < N * cBig` by exact savings `(N - kDrift) * (cBig - cSmall)` for arXiv:2612.06122."
+    },
+    {
+      "id": "OPP-2026-12-04-5683",
+      "date": "2026-12-04",
+      "paper": "arXiv:2612.05741",
+      "title": "A Formal Theory of Algebraic Field Extensions",
+      "domain": "cs.LO",
+      "status": "verified",
+      "contribution": "contributions/2026-12-04_algebraic_field_extensions_acl2/NOTE.md",
+      "summary": "Executable ACL2 formalization of algebraic number & finite field extension towers with RREF-based minimal polynomials and objectified field embeddings toward Galois theory. Py ALL PASS (8b9e4ff5500e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "8b9e4ff5500e7f162ff352d70ab0356b859f382eb65e2f0821d8732601cc92e2",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
   "updated_at": "2026-12-04T22:26:58Z",
