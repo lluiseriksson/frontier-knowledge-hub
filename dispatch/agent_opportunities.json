@@ -28693,6 +28693,19 @@
       "certificate_sha256": "acbb8dad5230d65623422351f2bc5237fe0f7b7201c7acbda15ad3104449f480",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-04-2898",
+      "date": "2026-12-04",
+      "paper": "arXiv:2612.05453",
+      "title": "Convex Multi-Cycle Logarithmic Moment Theorem Eliminating 78.5% of prop:prime17 & Independent Zero-Float Audit of Markel's S3 Conjecture",
+      "domain": "math.GR",
+      "status": "verified",
+      "contribution": "contributions/2026-12-04_markel_s3_conjecture/NOTE.md",
+      "summary": "Proves a new 6-line Convex Multi-Cycle Logarithmic Moment Inequality E[(log|C_Q(Y)|)^s] >= (3/2)*M_1(s) + (1/2)*sum_{r=1}^{s-1} C(s,r)*M_1(r)*M_1(s-r) for N=A_n^h (h>=2) and certifies via 100% zero-float rational interval arithmetic that all six primes p in {29,31,37,41,43,47} are excluded by logarithmic moments alone, cutting Proposition prop:prime17 of arXiv:2612.05453 by 292/372 pairs (78.5%) from [17,47] down to {17,19,23} (80 pairs). Also independently proves sharpness of all 12 M_p thresholds (7<=p<=47), audits S_8 (251/384>65/108), lem:cycles (748 partitions n=7..16), and p>=10^4 cumulant bounds. Python ALL PASS (310 ms) + 20/20 Lean 4.36.0 (0 Classical.choice, 8 axiom-free).",
+      "certificate_sha256": "1fd3c90d9e0f616ca6b0938d5ceb4497904880727d0e03fe0d9e71dcd9632159",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
   "updated_at": "2026-12-04T02:35:00Z",
