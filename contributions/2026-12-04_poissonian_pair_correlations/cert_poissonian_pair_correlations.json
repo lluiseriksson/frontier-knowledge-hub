@@ -1,0 +1,111 @@
+{
+  "arxiv_id": "2612.05438",
+  "checks": {
+    "phase_transitions_and_subsequence": {
+      "R_kron_quarter_zero": "0",
+      "R_sub_quarter_pos": "5/9",
+      "R_sub_s1": "34/15",
+      "det_seq_N": 180,
+      "det_seq_last_aN": 31857,
+      "polynomial_theorem_param_match": true,
+      "rw_power_saving_exponents": [
+        "-1/2",
+        "-3/2",
+        "-1/2",
+        "-3/4"
+      ]
+    },
+    "preliminary_lemmas": {
+      "negative_lemma_R_equal": "1/10",
+      "negative_lemma_forbidden_band_verified": true,
+      "subsequence_sandwich_verified": [
+        "8/9",
+        "76/45",
+        "104/45"
+      ],
+      "xnyn_bound_verified": true
+    },
+    "second_moment_partitions": {
+      "exact_bernoulli_second_moment_identity": true,
+      "indicator_6part_counts": {
+        "4": {
+          "A": 6,
+          "B": 8,
+          "C": 4,
+          "D": 4,
+          "E": 8,
+          "F": 6
+        },
+        "5": {
+          "A": 30,
+          "B": 20,
+          "C": 10,
+          "D": 10,
+          "E": 20,
+          "F": 10
+        },
+        "6": {
+          "A": 90,
+          "B": 40,
+          "C": 20,
+          "D": 20,
+          "E": 40,
+          "F": 15
+        },
+        "7": {
+          "A": 210,
+          "B": 70,
+          "C": 35,
+          "D": 35,
+          "E": 70,
+          "F": 21
+        }
+      },
+      "randomwalk_6part_counts": {
+        "4": {
+          "A": 5,
+          "B": 15,
+          "C": 5,
+          "D": 5,
+          "E": 5,
+          "F": 1
+        },
+        "5": {
+          "A": 15,
+          "B": 35,
+          "C": 15,
+          "D": 15,
+          "E": 15,
+          "F": 5
+        },
+        "6": {
+          "A": 35,
+          "B": 70,
+          "C": 35,
+          "D": 35,
+          "E": 35,
+          "F": 15
+        },
+        "7": {
+          "A": 70,
+          "B": 126,
+          "C": 70,
+          "D": 70,
+          "E": 70,
+          "F": 35
+        }
+      }
+    },
+    "sqrt2_convergents_and_discrepancy": {
+      "kronecker_discrepancy_log_ok": {
+        "120": "1978336205569497777224986931800/1000000000000000000000000000000",
+        "60": "1320343559642573202533086313500/1000000000000000000000000000000"
+      },
+      "min_q_norm_ge_0_34": true,
+      "pell_steps": 15
+    }
+  },
+  "exact_arithmetic": "pure_stdlib_zero_float",
+  "overall": "ALL PASS",
+  "title": "Poissonian pair correlations of random subsequences of {n alpha}"
+}
