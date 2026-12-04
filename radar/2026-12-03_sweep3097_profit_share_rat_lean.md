@@ -1,0 +1,9 @@
+# Sweep #3097 — Inheriting the Rationality of Profit Sharing in Policy Extraction: Preservation Conditions and Implications for Geometrically Decaying Credit Assignment: Constructive Lean 4 Universal rationality-preserving credit-gap ordering proving that under positive scale `a >= 1`, scaling credits `c_sub < c_opt` preserves strict optimality ordering `a * c_sub < a * c_opt` for policy extraction (`arXiv:2612.03490`)
+
+- **Date (UTC):** 2026-12-04T04:51:01Z
+- **Original author(s):** Kazuteru Miyazaki, Naoki Kodama, Taku Harada ([arXiv:2612.03490](https://arxiv.org/abs/2612.03490))
+- **Contribution:** `contributions/2026-12-03_profit-share-rat-lean` (#3006)
+- **Verification:** Python `0/0/0` (`f9e99ebcb7254bf3`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Key verified results:**
+  - **Universal rationality-preserving credit-gap ordering proving that under positive scale `a >= 1`, scaling credits `c_sub < c_opt` preserves strict optimality ordering `a * c_sub < a * c_opt` for policy extraction (Lean 4 `2/2`, `0 Classical.choice`):** constructive formalization.
+  - **Exact-Q Rational/Integer Audit (Profit-Sharing Rationality Geometric Credit-Decay Monotonicity Bound) (`0/0/0`):** exact arithmetic audit (`f9e99ebcb7254bf3`).
