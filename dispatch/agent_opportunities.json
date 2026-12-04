@@ -36924,6 +36924,19 @@
       "certificate_sha256": "a5837c82db3b949d5a00faa7e937ada4b5b77fc0fd3819e94c2106265e4128ee",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-04-3805",
+      "date": "2026-12-04",
+      "paper": "arXiv:2612.05945",
+      "title": "Direct Z[P] Certification, Vanishing-b-Coset Law & Constructive Lean 4 Formalization of Bartholdi-Mikhailov's Twisted-Unitary Promislow Unit",
+      "domain": "math.GR",
+      "status": "verified",
+      "contribution": "contributions/2026-12-04_promislow_twisted_unitary_units/NOTE.md",
+      "summary": "Independent zero-float pure-stdlib Z[P] verification and 20-theorem constructive Lean 4.36.0 formalization of arXiv:2612.05945 (Bartholdi & Mikhailov, Twisted-unitary units in the integral group ring of the Promislow group): (1) Directly constructs kappa (20 terms, all +-1, cosets [4,6,4,6]), xi (183 terms, [43,60,44,36]), and alpha (1,087 terms, 219 coeffs +-1, max|c|=60, L1=8361, L2^2=162049) purely in Z[P] (zero Sage, zero matrices) and verifies two-sided multiplication alpha*alpha^dag = alpha^dag*alpha = 1 and alpha^* * alpha^phi = 1; (2) Discovers & proves NEW Vanishing-b-Coset Law: b*f0 + f0*b = 0 => (xi_even*xi_even^dag)_b = 0 => (xi_odd^2)_b = 0 (all 313 terms in 1-coset) => alpha_b == 0 identically (coset split [377, 308, 0, 402]); (3) Certifies mod(z-1)/mod(x-1) hand proofs and F_p[P] support spectrum (433 in F_2[P], 823, 997, 1045, 1071, 1065); (4) Proves universal group associativity, phi, dagger, tau, direct 20-term kappa divisibility & two-sided norm, intertwining, unitarity, and vanishing-b-coset theorem in Lean 4.36.0 (0 Classical.choice). Python ALL PASS (3894 ms) + 20/20 Lean 4.36.0.",
+      "certificate_sha256": "6ce4f720120e68dd9ea697f90cb8094f7461d62fa75990eb87e2753acff22ccb",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
   "updated_at": "2026-12-04T07:18:14Z",
