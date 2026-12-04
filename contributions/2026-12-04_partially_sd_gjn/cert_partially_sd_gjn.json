@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2612.05658",
+  "checks": {
+    "dm_decomposition_and_skorohod": {
+      "cumulative_idle_integrals": [
+        "1675/1276",
+        "3485/3828"
+      ],
+      "dm_events_simulated": 24,
+      "final_queue_lengths": [
+        2,
+        1
+      ],
+      "qv_polarization_and_limit_bni_ok": true
+    },
+    "jackson_routing_and_gamma_pd": {
+      "gamma_leading_principal_minors": {
+        "diamond_4": [
+          "301/96",
+          "127696277/24087040",
+          "164837205179/18691543040",
+          "5923287689379707/362615934976000"
+        ],
+        "feedback_2": [
+          "169/90",
+          "11959/3600"
+        ],
+        "loop_3": [
+          "94651/44640",
+          "64913059/20757600",
+          "144799046153/38609136000"
+        ]
+      },
+      "networks_verified": 3
+    }
+  },
+  "exact_arithmetic": "pure_stdlib_zero_float",
+  "overall": "ALL PASS",
+  "title": "Partially state-dependent generalized Jackson network and its heavy traffic limit"
+}
