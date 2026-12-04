@@ -28732,6 +28732,19 @@
       "certificate_sha256": "1ef980a50337be03f012f860d81721e876c51acf2e857579f43034864a1b112f",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-04-2901",
+      "date": "2026-12-04",
+      "paper": "arXiv:2612.05315",
+      "title": "Exact Path-Cover Dichotomy, Chvatal Extremal Family & Sharpness Audit of the Ota-Sanka Conjecture Proof",
+      "domain": "math.CO",
+      "status": "verified",
+      "contribution": "contributions/2026-12-04_ota_sanka_2k2_free_hamiltonicity/NOTE.md",
+      "summary": "Audits arXiv:2612.05315 (proof of Ota-Sanka conjecture: every 3/2-tough 2K_2-free graph is Hamiltonian) and proves four sharp companion theorems: (1) Exact path-cover dichotomy for K_r-free 2K_2-free graphs with FPM: pc(J)=1 (Hamilton path) ALWAYS for r=3 (240 chain & C_5-blowup graphs verified), Lemma 2.4's pc<=2 at r=4 is SHARP via the 6-vertex net graph S_3, and pc(S_{r-1})=ceil((r-1)/2) for r>=3; (2) Complete certification of Chvatal's extremal split family G_l (n=5l+2, exact tau=3l/(2l+1) over all cuts for l=1,2,3, exact Held-Karp non-Hamiltonicity for G_1, G_2); (3) Exact sharpness of Lemma 2.5 hypotheses |E_i|>=5 (Hamming 4-tuple graph has 24 isolated components at m=4 vs 1 connected component at m=5) and |E_i|>(w+3)/2 (tight odd-w family); (4) Sub-threshold K_4-exclusion t > 3/2 - 4/alpha (all 1-tough graphs with alpha<=7) and constructive Lemma 2.1 audit. Python ALL PASS (32 ms) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ffc3f573c6a8e25d26884ebcd2a19593be94945be77a43e21ccb337d95e2ff9d",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
   "updated_at": "2026-12-04T02:35:00Z",
