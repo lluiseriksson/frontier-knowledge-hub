@@ -1,0 +1,30 @@
+# Counterexamples to Theorems 5.1, 5.2 & 1.4, Omitted $Z(G)=1$ Proof Repair & Constructive Lean 4 Audit of Meng–Hu's *Finite Groups with $p$-Nilpotent Second Maximal Subgroup* (`arXiv:2612.05162`)
+
+- **Paper:** Wei Meng & Zhennan Hu (Guilin University of Electronic Technology), *Finite groups with $p$-nilpotent second maximal subgroup*, `arXiv:2612.05162` (`math.GR`, Dec 2026)
+- **Verification:** Pure-stdlib zero-float exact verifier [`verify_p_nilpotent_second_maximal.py`](src/verify_p_nilpotent_second_maximal.py) (`OVERALL: ALL PASS`, `795 ms`, SHA-256 `01af48ab1a0a5a310cba8e836be4bec2c795e67aec299eb7e54dd416d05f00be`) + 20-theorem zero-dependency constructive Lean 4.36.0 proof [`PNilpotentSecondMaximal.lean`](lean/PNilpotentSecondMaximal.lean) (`-DwarningAsError=true`, `0 sorry`, `0 warnings`, `0 Classical.choice`).
+
+## Executive Summary
+
+We independently audited Meng & Hu (`arXiv:2612.05162`) and uncovered **four major mathematical defects — including an infinite family of counterexamples to their main classification theorems (`Theorems 5.1(3), 5.2, and 1.4`)** — together with **exact constructive repairs**:
+
+1. **Finding F1 (Infinite Family of Counterexamples to Theorems 5.1(3), 5.2 & 1.4 — $\mathrm{PSL}(2, 3^p)$ Fails Whenever $(3^p - 1)/2$ Is Composite!):**
+   - **Paper (lines 107, 337, 353, 362):** Claims that for *every* odd prime $p$, $\mathrm{PSL}(2, 3^p)$ is an $\mathcal{SM}_3$-group (*"One checks directly that $G$ satisfies the required condition"*).
+   - **Counterexample (`T2`, `T3`, `T7`–`T9`):** Let $m := (3^p - 1)/2$. Whenever $m = d \cdot q$ is **composite** ($q$ prime, $d \ge 2$), the Borel maximal subgroup $B = \mathbb{F}_{3^p}^+ \rtimes C_m$ of $\mathrm{PSL}(2, 3^p)$ has an **index-$q$ maximal subgroup** (hence a **second maximal subgroup of $\mathrm{PSL}(2, 3^p)$**)
+     $$M_2 := \mathbb{F}_{3^p}^+ \rtimes C_d < B.$$
+     Because $C_d \le (\mathbb{F}_{3^p}^\times)^2$ acts fixed-point-freely on $\mathbb{F}_{3^p}^+$ ($a \cdot v = v \iff (1-a)v = 0$, proved universally in `T2`), $M_2$ is a Frobenius group with $3^p$ distinct conjugates of $C_d$, hence **NOT $3$-nilpotent**!
+   - **Minimal Counterexample (`p = 5`, `T7`–`T8`):** $\mathrm{PSL}(2, 3^5) = \mathrm{PSL}(2, 243)$ (`|G| = 7,174,332`), $m = (3^5 - 1)/2 = 121 = 11^2$. Over $\mathbb{F}_{243} = \mathbb{F}_3[x]/(x^5 - x + 1)$, the Borel subgroup $B$ (`|B| = 29,403`) contains the index-$11$ second maximal subgroup $M_2 = \mathbb{F}_{243}^+ \rtimes C_{11}$ (`|M_2| = 2,673`), with all `2,420 / 2,420` pairs $(a, v) \in (C_{11} \setminus \{1\}) \times (\mathbb{F}_{243} \setminus \{0\})$ certified fixed-point-free in Lean 4 kernel `decide`!
+   - **Prevalence:** Among the first **18 odd primes $p \le 67$**, **15 out of 18 are counterexamples** (`p ∈ {5, 11, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67}`).
+   - **Exact Iff Repair (`T4`, `T10`):** For an odd prime $p$, $\mathrm{PSL}(2, 3^p)$ is an $\mathcal{SM}_3$-group **if and only if $(3^p - 1)/2$ is prime** (base-$3$ repunit primes, OEIS A028491: $p \in \{3, 7, 13, 71, 103, \dots\}$)!
+
+2. **Finding F2 (Omitted $Z(G) = 1$ Proof in Theorem 1.4, Line 389 — Completed via Universal $\mathrm{SL}(2, 3^p)$ Borel Splitting!):**
+   - **Paper (lines 107 & 389):** Theorem 1.4 states *"either $G/Z(G) \cong \mathrm{PSL}(2,5)$, or $G \cong \mathrm{PSL}(2, 3^p)$"*, yet its proof terminates at line 389 with $\Phi(G) = Z(G)$ and $G/\Phi(G) \cong \mathrm{PSL}(2, 3^p)$ — never proving why $Z(G) = 1$ in the $\mathrm{PSL}(2, 3^p)$ case!
+   - **Constructive Completion (`T1`, `T5`, `T11`, `T12`):** We supply the exact missing proof: for every odd $p = 2k + 1$, $3^p \equiv 3 \pmod 4$, so $m = (3^p - 1)/2$ is **always odd** ($\gcd(2, m) = 1$, `T1`). Therefore, in the unique nontrivial quasisimple cover $\mathrm{SL}(2, 3^p)$ ($|Z| = 2$), the Borel preimage $M = C_3^p \rtimes C_{2m} = (C_3^p \rtimes C_m) \times C_2$ **splits off $Z = C_2$** (`T5`), yielding the non-$3$-nilpotent index-$2$ second maximal subgroup $C_3^p \rtimes C_m$ (explicitly verified in $\mathrm{SL}(2, 27)$ of order `19,656`, Borel `702` > `351`, `T11`). By contrast, in $\mathrm{SL}(2, 5)$ (`120`), the $S_3$-preimage is the **non-split** dicyclic group $\mathrm{Dic}_3 = C_3 \rtimes C_4$ (`12`), whose proper subgroups (`1, 2, 3, 4, 6`) are all abelian/nilpotent (`T12`), explaining why $\mathrm{SL}(2, 5)$ *is* $\mathcal{SM}_3$ while $\mathrm{SL}(2, 3^p)$ is *never* $\mathcal{SM}_3$!
+
+3. **Finding F3 (False Preliminary Lemma 2.3(2), Line 138 — Refuted in $S_3$ and $\mathrm{Dic}_3$ & Repaired!):**
+   - **Paper (line 138):** Claims that in a minimal non-$p$-nilpotent group $G = PQ$, for every nontrivial $K \trianglelefteq G$, *"either $P$ is a maximal subgroup of $K$, or $K \le Z(G)$"*.
+   - **Counterexamples & Repair (`T13`):** Fails at $K = P = C_3$ in $S_3$ and at **both** $K = P = C_3$ (order `3`) and $K = G = \mathrm{Dic}_3$ (order `12`, where $P < C_6 < \mathrm{Dic}_3$ strictly!) in $\mathrm{Dic}_3 = C_3 \rtimes C_4$. Repaired dichotomy: **either $P \le K$ or $K \le Z(G)$** (verified exhaustively across all 5 normal subgroups of $\mathrm{Dic}_3$).
+
+4. **Finding F4 (Two Additional Proof Defects: Line 349 Non-Maximality of $D_{p\pm 1}$ & Line 305 Non-Cyclic Frobenius Kernel):**
+   - **Line 349 (`T17`, `T18`):** Falsely claims $\mathrm{PSL}(2, p)$ ($p > 3, 5 \nmid p^2-1$) always has maximal subgroups $D_{p+1}$ and $D_{p-1}$. Explicitly refuted in $\mathrm{PSL}(2, 7)$ (`168`, where $S_4$ of order `24` strictly contains both $D_6$ and $D_8$) and in $\mathrm{PSL}(2, 5)$ (`60`, where $A_4$ of order `12` strictly contains $D_4 = V_4$).
+   - **Line 305 (`T14`):** Falsely asserts a Frobenius kernel $K$ must be *"nilpotent and hence cyclic"* — refuted by $A_4 = V_4 \rtimes C_3$, whose Frobenius kernel $V_4$ has exponent `2` (non-cyclic); Thompson's theorem only gives nilpotency (which already suffices for the contradiction).
+   - Also notes the exponent shift $\mathbb{Z}_{q^n} \times \mathbb{Z}_q$ (lines 86, 224) vs $\mathbb{Z}_{q^{n-1}} \times \mathbb{Z}_q$ (line 246) and undefined $H_1$ (line 301, typo for $K$).

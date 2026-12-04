@@ -1,0 +1,65 @@
+{
+  "certificate_sha256": "01af48ab1a0a5a310cba8e836be4bec2c795e67aec299eb7e54dd416d05f00be",
+  "elapsed_ms": 795,
+  "payload": {
+    "paper": "arXiv:2612.05162",
+    "authors": "Wei Meng & Zhennan Hu",
+    "title": "Finite groups with p-nilpotent second maximal subgroup",
+    "overall": "ALL PASS",
+    "checks": {
+      "check1_F1_PSL2_3p_counterexamples": {
+        "pass": true,
+        "minimal_counterexample": "PSL(2, 243) (p=5, |G|=7,174,332)",
+        "borel_order": 29403,
+        "second_maximal_M2_order": 2673,
+        "M2_index_in_borel": 11,
+        "M2_sylow11_conjugates": 243,
+        "M2_fixed_point_free_verified": true,
+        "odd_primes_le_67_total": 18,
+        "valid_SM3_primes_le_67_OEIS_A028491": [
+          3,
+          7,
+          13
+        ],
+        "counterexample_primes_le_67_count": 15
+      },
+      "check2_F2_SL2_27_vs_SL2_5": {
+        "pass": true,
+        "SL2_27_order": 19656,
+        "SL2_27_borel_order": 702,
+        "SL2_27_non_3nilp_second_max_order": 351,
+        "PSL2_27_is_SM3_ord13_of_3_is_3": true,
+        "SL2_3p_m_always_odd_verified": true,
+        "Dic3_proper_subgroup_orders_all_abelian": [
+          1,
+          2,
+          3,
+          4,
+          6
+        ]
+      },
+      "check3_F3_lemma23_refutation": {
+        "pass": true,
+        "Dic3_normal_subgroup_orders": [
+          1,
+          2,
+          3,
+          6,
+          12
+        ],
+        "Lemma23_2_failure_orders_in_Dic3": [
+          3,
+          12
+        ],
+        "repaired_dichotomy_P_le_K_or_K_le_Z_verified": true
+      },
+      "check4_F4_PSL2_7_and_A4_audits": {
+        "pass": true,
+        "PSL2_7_order": 168,
+        "PSL2_7_S4_contains_D6_and_D8": true,
+        "PSL2_5_order": 60,
+        "PSL2_5_A4_contains_noncyclic_V4": true
+      }
+    }
+  }
+}
