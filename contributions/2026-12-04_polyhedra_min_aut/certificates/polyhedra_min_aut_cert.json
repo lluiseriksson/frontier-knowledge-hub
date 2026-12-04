@@ -1,0 +1,191 @@
+{
+  "certificate_sha256": "cda5a9011d161bed718a5940e65b83640928b14bbb0c10f759aa90d6d92f307c",
+  "elapsed_ms": 11084,
+  "payload": {
+    "paper": "arXiv:2612.05817",
+    "authors": "Riccardo W. Maffucci",
+    "title": "The polyhedra with given automorphism group and minimal number of vertices",
+    "overall": "ALL PASS",
+    "checks": {
+      "check1_F1_M2n_inversion": {
+        "pass": true,
+        "cases": [
+          {
+            "n": 4,
+            "V": 10,
+            "opt1_claimed_M2n": {
+              "E": 16,
+              "min_deg": 2,
+              "3conn": false,
+              "Aut_order": 8
+            },
+            "opt3_repaired_M2n": {
+              "E": 20,
+              "F": 12,
+              "3conn": true,
+              "spherical": true,
+              "Aut_order": 4,
+              "cyclic": true
+            },
+            "gyro_bipyramid": {
+              "E": 24,
+              "Aut_order": 8
+            }
+          },
+          {
+            "n": 8,
+            "V": 18,
+            "opt1_claimed_M2n": {
+              "E": 32,
+              "min_deg": 2,
+              "3conn": false,
+              "Aut_order": 16
+            },
+            "opt3_repaired_M2n": {
+              "E": 40,
+              "F": 24,
+              "3conn": true,
+              "spherical": true,
+              "Aut_order": 8,
+              "cyclic": true
+            },
+            "gyro_bipyramid": {
+              "E": 48,
+              "Aut_order": 16
+            }
+          },
+          {
+            "n": 12,
+            "V": 26,
+            "opt1_claimed_M2n": {
+              "E": 48,
+              "min_deg": 2,
+              "3conn": false,
+              "Aut_order": 24
+            },
+            "opt3_repaired_M2n": {
+              "E": 60,
+              "F": 36,
+              "3conn": true,
+              "spherical": true,
+              "Aut_order": 12,
+              "cyclic": true
+            },
+            "gyro_bipyramid": {
+              "E": 72,
+              "Aut_order": 24
+            }
+          }
+        ]
+      },
+      "check2_F2_lemma26_refutation": {
+        "pass": true,
+        "counterexamples": [
+          {
+            "graph": "W_4 (square pyramid)",
+            "orbit_U": [
+              4
+            ],
+            "deg_in_G": 4,
+            "deg_in_U": 0,
+            "Aut_G": 8,
+            "Aut_U": 1
+          },
+          {
+            "graph": "B_5 (5-bipyramid)",
+            "orbit_U": [
+              5,
+              6
+            ],
+            "deg_in_G": 5,
+            "deg_in_U": 0,
+            "Aut_G": 20,
+            "Aut_U": 2
+          }
+        ]
+      },
+      "check3_F3_b_eq_neg_a_Q3": {
+        "pass": true,
+        "G0_is_planar_3regular_cube_Q3": true,
+        "contracted_graph_is_2regular_C4": true,
+        "c0_reflection_is_automorphism": true
+      },
+      "check4_F4_F5_table2_and_2A4": {
+        "pass": true,
+        "F4_6K2_required_for_12_verts_6_edges": true,
+        "outerplanar_counts": {
+          "4": {
+            "total_labeled": 3,
+            "by_aut": {
+              "8_D": 1,
+              "4_D": 2
+            }
+          },
+          "5": {
+            "total_labeled": 11,
+            "by_aut": {
+              "10_D": 1,
+              "2_C": 10
+            }
+          },
+          "6": {
+            "total_labeled": 45,
+            "by_aut": {
+              "12_D": 1,
+              "2_C": 24,
+              "4_D": 6,
+              "1_C": 12,
+              "6_D": 2
+            }
+          }
+        },
+        "L_n_and_M1_n": [
+          {
+            "n": 3,
+            "V": 9,
+            "E_M1": 18,
+            "Aut_L": 3,
+            "Aut_M1": 3
+          },
+          {
+            "n": 4,
+            "V": 12,
+            "E_M1": 24,
+            "Aut_L": 4,
+            "Aut_M1": 4
+          },
+          {
+            "n": 5,
+            "V": 15,
+            "E_M1": 30,
+            "Aut_L": 5,
+            "Aut_M1": 5
+          },
+          {
+            "n": 6,
+            "V": 18,
+            "E_M1": 36,
+            "Aut_L": 6,
+            "Aut_M1": 6
+          }
+        ],
+        "2A4_unique_ab": [
+          4,
+          3
+        ],
+        "2A4_xyz_solutions": [
+          [
+            6,
+            12,
+            0
+          ],
+          [
+            12,
+            0,
+            6
+          ]
+        ]
+      }
+    }
+  }
+}

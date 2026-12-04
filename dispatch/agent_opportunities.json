@@ -41014,6 +41014,19 @@
       "certificate_sha256": "01af48ab1a0a5a310cba8e836be4bec2c795e67aec299eb7e54dd416d05f00be",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-04-4255",
+      "date": "2026-12-04",
+      "paper": "arXiv:2612.05817",
+      "title": "M(2)_n Construction Inversion, False Lemma 2.6, Planar Q_3 Counterexample & Constructive Lean 4 Audit of Maffucci's Minimal-Vertex Polyhedra",
+      "domain": "math.CO",
+      "status": "verified",
+      "contribution": "contributions/2026-12-04_polyhedra_min_aut/NOTE.md",
+      "summary": "Independent zero-float exact verification and 20-theorem constructive Lean 4.36.0 formalization of arXiv:2612.05817 (Maffucci, The polyhedra with given automorphism group and minimal number of vertices, math.CO): (1) Finding F1 — Prop 4.2 line 675's M(2)_n construction is completely inverted: base graph has 3n edges (not 4n), Option 1 (claimed M(2)_n: s=1+U-cycle, U' empty) has deg(u'_i)=2 (NOT 3-connected, NOT a polyhedron!) and Aut=D_n (order 2n via reflection psi), while discarded Option 3 (s=2+U-cycle, |V|=2n+2, |E|=5n, |F|=3n) is 3-connected, admits an exact orientable genus-0 spherical embedding (2n triangles + n quads, certified for n=4,8,12), and has Aut=Z_n (true M(2)_n!) (T2-T4, T7-T10); (2) Finding F2 — Lemma 2.6 line 364 omits 'in <U>', refuted by W_4 (|Aut|=8>1) & B_5 (|Aut|=20>2) (T11); (3) Finding F3 — lines 596/656/662 falsely exclude b=-a mod n, refuted by planar 3-cube Q_3 (n=4, a=1, b=3) whose contraction is 2-regular C_4 and c=0 gives reflection psi (T5, T12); (4) Finding F4 — lines 857/859 6K_1 must be 6K_2 (T13); (5) Finding F5 — exhaustive certification of Appendix B Table 2 (3, 11, 45 outerplanar dissections), L_n, M(1)_n & 2 A_4 Diophantine uniqueness (T1, T6, T14-T20). Python ALL PASS (11084 ms) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "cda5a9011d161bed718a5940e65b83640928b14bbb0c10f759aa90d6d92f307c",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
   "updated_at": "2026-12-04T09:45:41Z",
