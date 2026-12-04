@@ -1,116 +1,288 @@
 {
-  "generated_utc": "2026-12-04T17:24:06Z",
-  "elapsed_ms": 92468,
+  "generated_utc": "2026-12-04T18:10:44Z",
+  "elapsed_ms": 87309,
   "categories_swept": 24,
-  "known_hub_ids": 4686,
-  "ov0_scanned": 387,
+  "known_hub_ids": 4695,
+  "ov0_scanned": 379,
   "rejected_noise": 12,
-  "dropped_low_signal": 278,
-  "accepted_count": 97,
+  "dropped_low_signal": 277,
+  "accepted_count": 90,
   "routing_summary": {
-    "msi-knowledge-scout": 95,
+    "msi-knowledge-scout": 89,
     "lenovo-ym": 1,
-    "pc-main": 1,
+    "pc-main": 0,
     "airr-mito": 0
   },
+  "per_node_top": {
+    "msi-knowledge-scout": [
+      {
+        "id": "2612.05799",
+        "cat": "math.FA",
+        "title": "The sharp fixed-point threshold for uniformly Lipschitzian maps on Hilbert and CAT(0) spaces",
+        "abstract_snippet": "We resolve the Goebel--Kirk problem of determining the sharp fixed-point threshold for uniformly Lipschitzian mappings in real Hilbert spaces. Every self-map $T$ of a nonempty bounded closed convex subset of such a space has a fixed point if $\\sup_{n\\geq 1}\\operatorname{Lip}(T^n)<π/2$. Baillon's fixed-point-free exampl",
+        "decision": "ACCEPT",
+        "tier": "S",
+        "score": 95,
+        "route_node": "msi-knowledge-scout",
+        "signals": [
+          "RECORD_BREAKER",
+          "CONJECTURE_OR_DISPROOF"
+        ],
+        "url": "https://arxiv.org/abs/2612.05799",
+        "tex_probe": {
+          "tex_cached": true,
+          "tex_files": [
+            "main.tex"
+          ],
+          "tex_lines": 827,
+          "theorems_declared": 8,
+          "conjectures_declared": 0
+        }
+      },
+      {
+        "id": "2612.05982",
+        "cat": "math.FA",
+        "title": "Regularized Dirichlet traces: stability of the ball and boundary corrections",
+        "abstract_snippet": "Dostanić evaluated the regularized trace of the inverse Dirichlet Laplacian on bounded convex planar domains with analytic boundary of positive curvature in terms of conformal radius. We extend his formula to every bounded planar open set and prove its analogue for the critical power \\(P_Ω^{-d/2}\\) in every dimension \\",
+        "decision": "ACCEPT",
+        "tier": "S",
+        "score": 90,
+        "route_node": "msi-knowledge-scout",
+        "signals": [
+          "RECORD_BREAKER",
+          "EXPLICIT_QUANTITATIVE",
+          "SPECTRAL_QUANTUM_GAUGE"
+        ],
+        "url": "https://arxiv.org/abs/2612.05982",
+        "tex_probe": {
+          "tex_cached": true,
+          "tex_files": [
+            "main.tex"
+          ],
+          "tex_lines": 1508,
+          "theorems_declared": 9,
+          "conjectures_declared": 0
+        }
+      },
+      {
+        "id": "2612.04961",
+        "cat": "cond-mat.stat-mech",
+        "title": "Fast Exact Local-Quench Dynamics via Toeplitz Principal Minors",
+        "abstract_snippet": "We uncover a hidden principal-minor structure in the exact determinant representation of Gaussian local-quench dynamics: the entire real-time response is encoded in the leading principal minors of a single block-Toeplitz matrix. Conventional direct-determinant approaches fail to exploit this structure and instead evalu",
+        "decision": "ACCEPT",
+        "tier": "S",
+        "score": 85,
+        "route_node": "msi-knowledge-scout",
+        "signals": [
+          "CONJECTURE_OR_DISPROOF",
+          "CORE_ALGEBRA_NT_YBE",
+          "SPECTRAL_QUANTUM_GAUGE"
+        ],
+        "url": "https://arxiv.org/abs/2612.04961",
+        "tex_probe": {
+          "tex_cached": true,
+          "tex_files": [
+            "Maintext_F7.tex"
+          ],
+          "tex_lines": 478,
+          "theorems_declared": 0,
+          "conjectures_declared": 0
+        }
+      },
+      {
+        "id": "2612.05894",
+        "cat": "cs.IT",
+        "title": "Achieving Order-Optimal Matrix Completion via Nuclear Norm Minimization",
+        "abstract_snippet": "Low-rank matrix completion seeks to recover an unknown $n\\times n$ matrix $M$ of rank $r$ from a small random sample of its entries. Exact recovery is impossible in general unless the singular spaces of $M$ are spread out across coordinates, as measured by the coherence $μ$ of its row and column spaces. For nuclear nor",
+        "decision": "ACCEPT",
+        "tier": "S",
+        "score": 85,
+        "route_node": "msi-knowledge-scout",
+        "signals": [
+          "RECORD_BREAKER",
+          "FORMAL_OR_EXACT_CERT"
+        ],
+        "url": "https://arxiv.org/abs/2612.05894",
+        "tex_probe": {
+          "tex_cached": true,
+          "tex_files": [
+            "matrix_completion_jmlr.tex"
+          ],
+          "tex_lines": 750,
+          "theorems_declared": 13,
+          "conjectures_declared": 0
+        }
+      },
+      {
+        "id": "2612.05957",
+        "cat": "math.PR",
+        "title": "Sharp Berry-Esseen bounds for weakly dependent sums under Bartlett studentization",
+        "abstract_snippet": "In this paper, we study normal approximation for sums of centered, weakly dependent random variables studentized by the Bartlett variance estimator, allowing for nonstationarity and two-sided dependence. Suppose that the third absolute moments are uniformly bounded and that the variances of block sums admit a common lo",
+        "decision": "ACCEPT",
+        "tier": "S",
+        "score": 85,
+        "route_node": "msi-knowledge-scout",
+        "signals": [
+          "RECORD_BREAKER",
+          "EXPLICIT_QUANTITATIVE"
+        ],
+        "url": "https://arxiv.org/abs/2612.05957",
+        "tex_probe": {
+          "tex_cached": true,
+          "tex_files": [
+            "main-arxiv.tex"
+          ],
+          "tex_lines": 6960,
+          "theorems_declared": 28,
+          "conjectures_declared": 0
+        }
+      },
+      {
+        "id": "2612.06240",
+        "cat": "cs.DS",
+        "title": "Algorithms and Lower Bounds for Online Demand Strip Packing",
+        "abstract_snippet": "In online demand strip packing, each arriving job has a duration and a positive demand and must immediately receive an irrevocable interval within a common time horizon. The objective is to minimize peak demand. We analyze alternating First Fit with geometric demand classes and obtain an absolute competitive ratio of \\",
+        "decision": "ACCEPT",
+        "tier": "S",
+        "score": 85,
+        "route_node": "msi-knowledge-scout",
+        "signals": [
+          "RECORD_BREAKER",
+          "EXPLICIT_QUANTITATIVE"
+        ],
+        "url": "https://arxiv.org/abs/2612.06240",
+        "tex_probe": {
+          "tex_cached": true,
+          "tex_files": [
+            "dsp-appendix-adaptive-lb.tex",
+            "dsp-appendix-github.tex",
+            "dsp-det-abs-11-3.tex",
+            "dsp-det-asymp-lb-4-3.tex",
+            "dsp-det-asymp-ub-3-2.tex",
+            "dsp-rand-abs-3.18.tex"
+          ],
+          "tex_lines": 2671,
+          "theorems_declared": 25,
+          "conjectures_declared": 0
+        }
+      },
+      {
+        "id": "2612.04559",
+        "cat": "cs.IT",
+        "title": "On the Structure and Geometry of the Ingleton Region for Pairs of Random Variables",
+        "abstract_snippet": "Investigating the Ingleton expression for four random variables is a notoriously difficult problem in information theory. When the two primary variables are fixed, the Ingleton value is, up to a constant shift, the sum of two conditional and one unconditional mutual information terms determined by the auxiliary variabl",
+        "decision": "ACCEPT",
+        "tier": "S",
+        "score": 80,
+        "route_node": "msi-knowledge-scout",
+        "signals": [
+          "RECORD_BREAKER",
+          "CONJECTURE_OR_DISPROOF"
+        ],
+        "url": "https://arxiv.org/abs/2612.04559",
+        "tex_probe": {
+          "tex_cached": true,
+          "tex_files": [
+            "paper.tex"
+          ],
+          "tex_lines": 2369,
+          "theorems_declared": 0,
+          "conjectures_declared": 0
+        }
+      },
+      {
+        "id": "2612.04977",
+        "cat": "math.NT",
+        "title": "Rational Hodge splitting and Galois uniqueness for a Hulek-Verrill threefold",
+        "abstract_snippet": "Calabi-Yau threefolds with (3,0) and (0,3) parts of the middle cohomology spanning a plane over $\\mathbb{Q}$ are special. In string theory they give rank-two attractor points, which are expected to be rare and to be governed by modular forms. In a quotient of the Hulek-Verrill family, numerical evidence singles out the",
+        "decision": "ACCEPT",
+        "tier": "S",
+        "score": 80,
+        "route_node": "msi-knowledge-scout",
+        "signals": [
+          "CONJECTURE_OR_DISPROOF",
+          "EXPLICIT_QUANTITATIVE"
+        ],
+        "url": "https://arxiv.org/abs/2612.04977",
+        "tex_probe": {
+          "tex_cached": true,
+          "tex_files": [
+            "main.tex"
+          ],
+          "tex_lines": 5613,
+          "theorems_declared": 21,
+          "conjectures_declared": 0
+        }
+      },
+      {
+        "id": "2612.05172",
+        "cat": "cs.DS",
+        "title": "Asymptotically Sharp Bounds for Zero-Cyclic Equalization of Binary Words",
+        "abstract_snippet": "We study simultaneous insertion of zeros into two binary words of equal length and Hamming weight, to make the resulting words equal up to cyclic rotation. Using cyclic $0$-gap vectors, we formulate the problem as an integral transport problem on a directed multigraph. For binary words $u, v \\in \\{0, 1\\}^n$ of common H",
+        "decision": "ACCEPT",
+        "tier": "S",
+        "score": 80,
+        "route_node": "msi-knowledge-scout",
+        "signals": [
+          "RECORD_BREAKER",
+          "EXPLICIT_QUANTITATIVE"
+        ],
+        "url": "https://arxiv.org/abs/2612.05172",
+        "tex_probe": {
+          "tex_cached": true,
+          "tex_files": [
+            "main.tex"
+          ],
+          "tex_lines": 1700,
+          "theorems_declared": 9,
+          "conjectures_declared": 0
+        }
+      },
+      {
+        "id": "2612.04427",
+        "cat": "cs.DM",
+        "title": "Deterministic Exact Matching in Subexponential Time",
+        "abstract_snippet": "In 1982 Papadimitriou and Yannakakis posed the Exact Matching problem: given a graph with red and blue edges and an integer $k$, decide whether it has a perfect matching with exactly $k$ red edges. Mulmuley, Vazirani, and Vazirani (1987) placed Exact Matching in $\\mathrm{RNC} \\subseteq \\mathrm{RP}$, yet on general $n$-",
+        "decision": "ACCEPT",
+        "tier": "A",
+        "score": 65,
+        "route_node": "msi-knowledge-scout",
+        "signals": [
+          "FORMAL_OR_EXACT_CERT",
+          "EXPLICIT_QUANTITATIVE"
+        ],
+        "url": "https://arxiv.org/abs/2612.04427",
+        "tex_probe": {
+          "tex_cached": true,
+          "tex_files": [
+            "exact_matching_short_v2.20.tex"
+          ],
+          "tex_lines": 502,
+          "theorems_declared": 6,
+          "conjectures_declared": 0
+        }
+      }
+    ],
+    "lenovo-ym": [
+      {
+        "id": "2611.35614",
+        "cat": "q-bio.BM",
+        "title": "One-phase models for chemically active droplets",
+        "abstract_snippet": "We study one-phase models for chemically active droplets arising from a Cahn--Hilliard equation with one-sided degenerate mobility. The degeneracy confines diffusion to only one of the two pure phases and in the sharp-interface limit leads to a reaction-modified one-phase Mullins--Sekerka problem. Compared with the cor",
+        "decision": "ACCEPT",
+        "tier": "B",
+        "score": 45,
+        "route_node": "lenovo-ym",
+        "signals": [
+          "RECORD_BREAKER"
+        ],
+        "url": "https://arxiv.org/abs/2611.35614"
+      }
+    ],
+    "pc-main": [],
+    "airr-mito": []
+  },
   "top_queue": [
-    {
-      "id": "2612.04863",
-      "cat": "math.NT",
-      "title": "The (1 + 1.745928) Bound in Goldbach's Problem via a Quadratic Refinement of Chen's Weight",
-      "abstract_snippet": "For every sufficiently large even integer \\(N\\), at least \\(1.98819H_N\\) primes \\(p<N\\) leave a remainder \\(N-p\\ge2\\) with at most two prime factors counted with multiplicity. At least \\((1/400000)H_N\\) prime summands admit \\(N=p+rq\\), with \\(q\\) prime, \\(r=1\\) or prime, and \\(r\\le q^{0.745928}\\). Here \\(H_N=C(N)N/(\\lo",
-      "decision": "ACCEPT",
-      "tier": "S",
-      "score": 105,
-      "route_node": "msi-knowledge-scout",
-      "signals": [
-        "FORMAL_OR_EXACT_CERT",
-        "CORE_ALGEBRA_NT_YBE",
-        "EXPLICIT_QUANTITATIVE"
-      ],
-      "url": "https://arxiv.org/abs/2612.04863",
-      "tex_probe": {
-        "tex_cached": true,
-        "tex_files": [
-          "Goldbach_1745928_V9.4_EN.tex"
-        ],
-        "tex_lines": 742,
-        "theorems_declared": 16,
-        "conjectures_declared": 0
-      }
-    },
-    {
-      "id": "2612.04734",
-      "cat": "math.NT",
-      "title": "The large sieve with power and polynomial moduli over Fq[t]: Bezout's theorem and ramification",
-      "abstract_snippet": "We study the large sieve inequality over $\\mathbb{F}_q[t]$ for the moduli $F(n)$, where $F$ is a polynomial of degree $k\\ge 2$ with coefficients in $\\mathbb{F}_q[t]$ and $n$ runs over the monic polynomials of degree at most $Q_0$. Put $Q=q^{Q_0}$, let $N$ be the number of terms of the sums that are sieved, and let $D_F",
-      "decision": "ACCEPT",
-      "tier": "S",
-      "score": 95,
-      "route_node": "msi-knowledge-scout",
-      "signals": [
-        "CONJECTURE_OR_DISPROOF",
-        "CORE_ALGEBRA_NT_YBE"
-      ],
-      "url": "https://arxiv.org/abs/2612.04734",
-      "tex_probe": {
-        "tex_cached": true,
-        "tex_files": [
-          "power_polynomial_moduli_Fq_2Dec_arxiv_v3.tex"
-        ],
-        "tex_lines": 1679,
-        "theorems_declared": 24,
-        "conjectures_declared": 1
-      }
-    },
-    {
-      "id": "2612.05587",
-      "cat": "cs.DS",
-      "title": "Refuting the Set Cover Conjecture via Decision Sparsification",
-      "abstract_snippet": "In \\textup{\\textsc{Set Cover}} we are given a universe of $n$ elements, a family of $m$ sets, and a budget $t$, and we must decide whether at most $t$ sets cover the universe. We study instances in which every set has at most $k$ elements. Our main tool is a \\emph{decision sparsifier}. Fix one minimum cover $\\mathcal{C",
-      "decision": "ACCEPT",
-      "tier": "S",
-      "score": 95,
-      "route_node": "msi-knowledge-scout",
-      "signals": [
-        "CONJECTURE_OR_DISPROOF",
-        "EXPLICIT_QUANTITATIVE"
-      ],
-      "url": "https://arxiv.org/abs/2612.05587",
-      "tex_probe": {
-        "tex_cached": true,
-        "tex_files": [
-          "main.tex"
-        ],
-        "tex_lines": 1015,
-        "theorems_declared": 23,
-        "conjectures_declared": 2
-      }
-    },
-    {
-      "id": "2612.05761",
-      "cat": "math.CO",
-      "title": "Sharp quadratic and cubic Turan thresholds for regular partitions",
-      "abstract_snippet": "We determine the sharp log-concavity threshold for $k$-regular partitions for every $k\\ge10$, and the sharp third-order Turán threshold for every $k\\ge6$. Together with earlier work this gives both thresholds for every $k\\ge2$. They agree permanently with the ordinary partition thresholds $26$ and $95$ starting at $k=3",
-      "decision": "ACCEPT",
-      "tier": "S",
-      "score": 95,
-      "route_node": "pc-main",
-      "signals": [
-        "RECORD_BREAKER",
-        "CONJECTURE_OR_DISPROOF"
-      ],
-      "url": "https://arxiv.org/abs/2612.05761",
-      "tex_probe": {
-        "tex_cached": true,
-        "tex_files": [
-          "Regular_Partitions_Turan.tex"
-        ],
-        "tex_lines": 404,
-        "theorems_declared": 4,
-        "conjectures_declared": 3
-      }
-    },
     {
       "id": "2612.05799",
       "cat": "math.FA",
@@ -132,30 +304,6 @@
         ],
         "tex_lines": 827,
         "theorems_declared": 8,
-        "conjectures_declared": 0
-      }
-    },
-    {
-      "id": "2612.05838",
-      "cat": "math.CO",
-      "title": "Sharp Leaf Bounds and Intrinsic Distances for Merge Trees",
-      "abstract_snippet": "The interleaving distance $d_I$ on merge trees is intrinsic, but the paths that realize it may pass through trees with many more leaves than their endpoints. For finite merge trees $T,S$ and an integer $k$ at least the number of leaves of either endpoint, let $d_k(T,S)$ be the infimum of the $d_I$-lengths of paths from",
-      "decision": "ACCEPT",
-      "tier": "S",
-      "score": 90,
-      "route_node": "msi-knowledge-scout",
-      "signals": [
-        "RECORD_BREAKER",
-        "CONJECTURE_OR_DISPROOF"
-      ],
-      "url": "https://arxiv.org/abs/2612.05838",
-      "tex_probe": {
-        "tex_cached": true,
-        "tex_files": [
-          "Sharp_Leaf_Bounds_Merge_Trees.tex"
-        ],
-        "tex_lines": 1130,
-        "theorems_declared": 31,
         "conjectures_declared": 0
       }
     },
@@ -210,30 +358,6 @@
       }
     },
     {
-      "id": "2612.05763",
-      "cat": "math.CO",
-      "title": "Mahonian pattern functions, nonnegative and integral representations",
-      "abstract_snippet": "We study representations of Mahonian permutation statistics as real linear combinations of vincular patterns. We show that every Mahonian function having a nonnegative real open d-expression has a nonnegative integral open d-expression, where open patterns can begin and end anywhere in a permutation. Thus the fourteen ",
-      "decision": "ACCEPT",
-      "tier": "S",
-      "score": 85,
-      "route_node": "msi-knowledge-scout",
-      "signals": [
-        "RECORD_BREAKER",
-        "FORMAL_OR_EXACT_CERT"
-      ],
-      "url": "https://arxiv.org/abs/2612.05763",
-      "tex_probe": {
-        "tex_cached": true,
-        "tex_files": [
-          "mahonian-pattern-functions-final.tex"
-        ],
-        "tex_lines": 2490,
-        "theorems_declared": 24,
-        "conjectures_declared": 0
-      }
-    },
-    {
       "id": "2612.05894",
       "cat": "cs.IT",
       "title": "Achieving Order-Optimal Matrix Completion via Nuclear Norm Minimization",
@@ -254,6 +378,59 @@
         ],
         "tex_lines": 750,
         "theorems_declared": 13,
+        "conjectures_declared": 0
+      }
+    },
+    {
+      "id": "2612.05957",
+      "cat": "math.PR",
+      "title": "Sharp Berry-Esseen bounds for weakly dependent sums under Bartlett studentization",
+      "abstract_snippet": "In this paper, we study normal approximation for sums of centered, weakly dependent random variables studentized by the Bartlett variance estimator, allowing for nonstationarity and two-sided dependence. Suppose that the third absolute moments are uniformly bounded and that the variances of block sums admit a common lo",
+      "decision": "ACCEPT",
+      "tier": "S",
+      "score": 85,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "RECORD_BREAKER",
+        "EXPLICIT_QUANTITATIVE"
+      ],
+      "url": "https://arxiv.org/abs/2612.05957",
+      "tex_probe": {
+        "tex_cached": true,
+        "tex_files": [
+          "main-arxiv.tex"
+        ],
+        "tex_lines": 6960,
+        "theorems_declared": 28,
+        "conjectures_declared": 0
+      }
+    },
+    {
+      "id": "2612.06240",
+      "cat": "cs.DS",
+      "title": "Algorithms and Lower Bounds for Online Demand Strip Packing",
+      "abstract_snippet": "In online demand strip packing, each arriving job has a duration and a positive demand and must immediately receive an irrevocable interval within a common time horizon. The objective is to minimize peak demand. We analyze alternating First Fit with geometric demand classes and obtain an absolute competitive ratio of \\",
+      "decision": "ACCEPT",
+      "tier": "S",
+      "score": 85,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "RECORD_BREAKER",
+        "EXPLICIT_QUANTITATIVE"
+      ],
+      "url": "https://arxiv.org/abs/2612.06240",
+      "tex_probe": {
+        "tex_cached": true,
+        "tex_files": [
+          "dsp-appendix-adaptive-lb.tex",
+          "dsp-appendix-github.tex",
+          "dsp-det-abs-11-3.tex",
+          "dsp-det-asymp-lb-4-3.tex",
+          "dsp-det-asymp-ub-3-2.tex",
+          "dsp-rand-abs-3.18.tex"
+        ],
+        "tex_lines": 2671,
+        "theorems_declared": 25,
         "conjectures_declared": 0
       }
     },
@@ -282,58 +459,52 @@
       }
     },
     {
-      "id": "2612.04412",
-      "cat": "cs.DM",
-      "title": "Small Ramsey numbers in Lean",
-      "abstract_snippet": "We present a Lean 4 development, built on Mathlib, that proves the small two-colour Ramsey numbers $R(3,3)=6$, $R(3,4)=9$, $R(3,5)=14$, $R(4,4)=18$ and $R(3,3,3)=17$ from the definition, together with $R(3,6)=18$, which to our knowledge had not been formalized before - its upper bound is proved without any computer sea",
+      "id": "2612.04977",
+      "cat": "math.NT",
+      "title": "Rational Hodge splitting and Galois uniqueness for a Hulek-Verrill threefold",
+      "abstract_snippet": "Calabi-Yau threefolds with (3,0) and (0,3) parts of the middle cohomology spanning a plane over $\\mathbb{Q}$ are special. In string theory they give rank-two attractor points, which are expected to be rare and to be governed by modular forms. In a quotient of the Hulek-Verrill family, numerical evidence singles out the",
       "decision": "ACCEPT",
-      "tier": "A",
-      "score": 70,
+      "tier": "S",
+      "score": 80,
       "route_node": "msi-knowledge-scout",
       "signals": [
-        "FORMAL_OR_EXACT_CERT",
-        "CORE_ALGEBRA_NT_YBE"
+        "CONJECTURE_OR_DISPROOF",
+        "EXPLICIT_QUANTITATIVE"
       ],
-      "url": "https://arxiv.org/abs/2612.04412",
+      "url": "https://arxiv.org/abs/2612.04977",
       "tex_probe": {
         "tex_cached": true,
         "tex_files": [
           "main.tex"
         ],
-        "tex_lines": 1119,
-        "theorems_declared": 6,
+        "tex_lines": 5613,
+        "theorems_declared": 21,
         "conjectures_declared": 0
       }
     },
     {
-      "id": "2612.05957",
-      "cat": "math.PR",
-      "title": "Sharp Berry-Esseen bounds for weakly dependent sums under Bartlett studentization",
-      "abstract_snippet": "In this paper, we study normal approximation for sums of centered, weakly dependent random variables studentized by the Bartlett variance estimator, allowing for nonstationarity and two-sided dependence. Suppose that the third absolute moments are uniformly bounded and that the variances of block sums admit a common lo",
-      "decision": "ACCEPT",
-      "tier": "A",
-      "score": 70,
-      "route_node": "msi-knowledge-scout",
-      "signals": [
-        "RECORD_BREAKER",
-        "EXPLICIT_QUANTITATIVE"
-      ],
-      "url": "https://arxiv.org/abs/2612.05957"
-    },
-    {
-      "id": "2612.06240",
+      "id": "2612.05172",
       "cat": "cs.DS",
-      "title": "Algorithms and Lower Bounds for Online Demand Strip Packing",
-      "abstract_snippet": "In online demand strip packing, each arriving job has a duration and a positive demand and must immediately receive an irrevocable interval within a common time horizon. The objective is to minimize peak demand. We analyze alternating First Fit with geometric demand classes and obtain an absolute competitive ratio of \\",
+      "title": "Asymptotically Sharp Bounds for Zero-Cyclic Equalization of Binary Words",
+      "abstract_snippet": "We study simultaneous insertion of zeros into two binary words of equal length and Hamming weight, to make the resulting words equal up to cyclic rotation. Using cyclic $0$-gap vectors, we formulate the problem as an integral transport problem on a directed multigraph. For binary words $u, v \\in \\{0, 1\\}^n$ of common H",
       "decision": "ACCEPT",
-      "tier": "A",
-      "score": 70,
+      "tier": "S",
+      "score": 80,
       "route_node": "msi-knowledge-scout",
       "signals": [
         "RECORD_BREAKER",
         "EXPLICIT_QUANTITATIVE"
       ],
-      "url": "https://arxiv.org/abs/2612.06240"
+      "url": "https://arxiv.org/abs/2612.05172",
+      "tex_probe": {
+        "tex_cached": true,
+        "tex_files": [
+          "main.tex"
+        ],
+        "tex_lines": 1700,
+        "theorems_declared": 9,
+        "conjectures_declared": 0
+      }
     },
     {
       "id": "2612.04427",
@@ -348,7 +519,16 @@
         "FORMAL_OR_EXACT_CERT",
         "EXPLICIT_QUANTITATIVE"
       ],
-      "url": "https://arxiv.org/abs/2612.04427"
+      "url": "https://arxiv.org/abs/2612.04427",
+      "tex_probe": {
+        "tex_cached": true,
+        "tex_files": [
+          "exact_matching_short_v2.20.tex"
+        ],
+        "tex_lines": 502,
+        "theorems_declared": 6,
+        "conjectures_declared": 0
+      }
     },
     {
       "id": "2612.04693",
@@ -363,37 +543,16 @@
         "CONJECTURE_OR_DISPROOF",
         "FORMAL_OR_EXACT_CERT"
       ],
-      "url": "https://arxiv.org/abs/2612.04693"
-    },
-    {
-      "id": "2612.04977",
-      "cat": "math.NT",
-      "title": "Rational Hodge splitting and Galois uniqueness for a Hulek-Verrill threefold",
-      "abstract_snippet": "Calabi-Yau threefolds with (3,0) and (0,3) parts of the middle cohomology spanning a plane over $\\mathbb{Q}$ are special. In string theory they give rank-two attractor points, which are expected to be rare and to be governed by modular forms. In a quotient of the Hulek-Verrill family, numerical evidence singles out the",
-      "decision": "ACCEPT",
-      "tier": "A",
-      "score": 65,
-      "route_node": "msi-knowledge-scout",
-      "signals": [
-        "CONJECTURE_OR_DISPROOF",
-        "EXPLICIT_QUANTITATIVE"
-      ],
-      "url": "https://arxiv.org/abs/2612.04977"
-    },
-    {
-      "id": "2612.05172",
-      "cat": "cs.DS",
-      "title": "Asymptotically Sharp Bounds for Zero-Cyclic Equalization of Binary Words",
-      "abstract_snippet": "We study simultaneous insertion of zeros into two binary words of equal length and Hamming weight, to make the resulting words equal up to cyclic rotation. Using cyclic $0$-gap vectors, we formulate the problem as an integral transport problem on a directed multigraph. For binary words $u, v \\in \\{0, 1\\}^n$ of common H",
-      "decision": "ACCEPT",
-      "tier": "A",
-      "score": 65,
-      "route_node": "msi-knowledge-scout",
-      "signals": [
-        "RECORD_BREAKER",
-        "EXPLICIT_QUANTITATIVE"
-      ],
-      "url": "https://arxiv.org/abs/2612.05172"
+      "url": "https://arxiv.org/abs/2612.04693",
+      "tex_probe": {
+        "tex_cached": true,
+        "tex_files": [
+          "main.tex"
+        ],
+        "tex_lines": 614,
+        "theorems_declared": 7,
+        "conjectures_declared": 0
+      }
     },
     {
       "id": "2612.05568",
@@ -408,7 +567,16 @@
         "CONJECTURE_OR_DISPROOF",
         "CORE_ALGEBRA_NT_YBE"
       ],
-      "url": "https://arxiv.org/abs/2612.05568"
+      "url": "https://arxiv.org/abs/2612.05568",
+      "tex_probe": {
+        "tex_cached": true,
+        "tex_files": [
+          "LMV.tex"
+        ],
+        "tex_lines": 2546,
+        "theorems_declared": 0,
+        "conjectures_declared": 0
+      }
     },
     {
       "id": "2612.05731",
@@ -649,6 +817,107 @@
         "SPECTRAL_QUANTUM_GAUGE"
       ],
       "url": "https://arxiv.org/abs/2612.05713"
+    },
+    {
+      "id": "2612.06224",
+      "cat": "math-ph",
+      "title": "General theory and precision limits of quasi-Hermitian quantum sensors",
+      "abstract_snippet": "Quasi-Hermitian Hamiltonians, which are self-adjoint with respect to a positive-definite metric, have been proposed for quantum sensing. In this work, we show that two laboratory realizations compatible with a given quasi-Hermitian Hamiltonian and metric operator can differ in estimation precision because their physica",
+      "decision": "ACCEPT",
+      "tier": "A",
+      "score": 55,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "CONJECTURE_OR_DISPROOF",
+        "SPECTRAL_QUANTUM_GAUGE"
+      ],
+      "url": "https://arxiv.org/abs/2612.06224"
+    },
+    {
+      "id": "2612.04924",
+      "cat": "math.FA",
+      "title": "Sharp Herz conditions and optimal weight dependence for Fourier multipliers on matrix-weighted Besov spaces",
+      "abstract_snippet": "We establish boundedness of Fourier multipliers $T_m\\vec f=(m\\widehat{\\vec f})^\\vee$, with bounded scalar symbols $m$, on homogeneous matrix-weighted Besov spaces $\\dot B_p^{α,q}(W)$, where $0<p<\\infty$, $0<q\\leq\\infty$, $α\\in\\mathbb R$ and $W\\in\\mathcal A_p$. Our conditions measure the localized inverse Fourier transf",
+      "decision": "ACCEPT",
+      "tier": "B",
+      "score": 50,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "RECORD_BREAKER"
+      ],
+      "url": "https://arxiv.org/abs/2612.04924"
+    },
+    {
+      "id": "2612.05630",
+      "cat": "math.FA",
+      "title": "Bergman kernel estimates and boundary densities for nonradial exponential Bergman spaces on the unit ball",
+      "abstract_snippet": "We establish Bergman kernel estimates and sharp necessary density conditions for weighted Bergman spaces on the unit ball \\(\\mathbb B_n\\), allowing nonradial potentials with only \\(C^2\\) regularity. For any fixed \\(β>0\\), let \\(φ_β(z)=(1-|z|^2)^{-β}\\). We assume \\(mH_{φ_β}\\leq H_ψ\\leq MH_{φ_β}\\) with \\(0<m\\leq M<\\infty",
+      "decision": "ACCEPT",
+      "tier": "B",
+      "score": 50,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "RECORD_BREAKER"
+      ],
+      "url": "https://arxiv.org/abs/2612.05630"
+    },
+    {
+      "id": "2612.05927",
+      "cat": "cs.DS",
+      "title": "Subexponential-Time Algorithms for $k$-Set Cover and Hamiltonicity via Containers",
+      "abstract_snippet": "We give subexponential-time algorithms for $k$-Set Cover and Hamiltonicity. Given a family of sets of size at most $k$ on an $n$-element universe, we compute the minimum size of a set cover in $2^{O\\left(kn(\\log\\log n)/\\sqrt{\\log n}\\right)}$ time. This refutes the Set Cover Conjecture of Cygan et al. [ACM Trans. Algori",
+      "decision": "ACCEPT",
+      "tier": "B",
+      "score": 50,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "CONJECTURE_OR_DISPROOF",
+        "SPECTRAL_QUANTUM_GAUGE"
+      ],
+      "url": "https://arxiv.org/abs/2612.05927"
+    },
+    {
+      "id": "2612.06010",
+      "cat": "math-ph",
+      "title": "Odd PT-symmetric oscillators: counting and reality of the spectrum through cross-ratios",
+      "abstract_snippet": "We study the non-self-adjoint operator $P_n = -\\partial_x^2 + i\\,x^{2n+1}$ on $L^2(\\mathbb{R})$. K. C. Shin showed that its eigenvalues are real. We prove that they are algebraically simple, and that the argument of a cross-ratio of Sibuya's solutions counts them exactly. As a consequence, the $j$-th eigenvalue, number",
+      "decision": "ACCEPT",
+      "tier": "B",
+      "score": 50,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "EXPLICIT_QUANTITATIVE",
+        "SPECTRAL_QUANTUM_GAUGE"
+      ],
+      "url": "https://arxiv.org/abs/2612.06010"
+    },
+    {
+      "id": "2611.35614",
+      "cat": "q-bio.BM",
+      "title": "One-phase models for chemically active droplets",
+      "abstract_snippet": "We study one-phase models for chemically active droplets arising from a Cahn--Hilliard equation with one-sided degenerate mobility. The degeneracy confines diffusion to only one of the two pure phases and in the sharp-interface limit leads to a reaction-modified one-phase Mullins--Sekerka problem. Compared with the cor",
+      "decision": "ACCEPT",
+      "tier": "B",
+      "score": 45,
+      "route_node": "lenovo-ym",
+      "signals": [
+        "RECORD_BREAKER"
+      ],
+      "url": "https://arxiv.org/abs/2611.35614"
+    },
+    {
+      "id": "2612.04883",
+      "cat": "math.NT",
+      "title": "High moments of character sums and zeta sums with multiplicative weights",
+      "abstract_snippet": "We investigate high moments of character sums and zeta sums with multiplicative weights. Under suitable hypotheses, we establish sharp upper bounds depending on the length of the sums. We also obtain unconditional lower bounds beyond the square-root length. Analogous results are established for weighted quadratic chara",
+      "decision": "ACCEPT",
+      "tier": "B",
+      "score": 45,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "RECORD_BREAKER"
+      ],
+      "url": "https://arxiv.org/abs/2612.04883"
     }
   ]
 }
