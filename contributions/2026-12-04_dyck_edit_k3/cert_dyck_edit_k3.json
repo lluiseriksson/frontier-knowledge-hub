@@ -1,0 +1,45 @@
+{
+  "arxiv_id": "2612.06163",
+  "checks": {
+    "1_cost_and_4tuple_lemma": {
+      "four_tuples_checked": 256,
+      "pairs_checked": 16,
+      "status": "PASS"
+    },
+    "2_endpoint_monotonicity_and_zero_suffix": {
+      "frontier_checks": 11300,
+      "mono_checks": 614,
+      "status": "PASS",
+      "strings": 18,
+      "zero_suffix_hits": 248
+    },
+    "3_safe_completion_and_split_identity": {
+      "split_completion_tests": 1384,
+      "status": "PASS"
+    },
+    "4_conditional_optimality_exponent": {
+      "exponent_checks": [
+        {
+          "eps": "1/4",
+          "t_min": 22
+        },
+        {
+          "eps": "1/2",
+          "t_min": 10
+        },
+        {
+          "eps": "1",
+          "t_min": 4
+        },
+        {
+          "eps": "3/2",
+          "t_min": 2
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  "cycle": 402,
+  "overall": "PASS",
+  "title": "Deterministic Combinatorial k-Dyck Edit Distance in O(n) + O~(k^3) Time"
+}

@@ -119213,6 +119213,18 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "9c0c936979aba88ab9df78dbcc734bc3e5be9e00dcc199b7d4e5c18b89de7570"
+    },
+    {
+      "id": "LEM-2026-12-04-333315762",
+      "date": "2026-12-04",
+      "paper": "arXiv:2612.06163",
+      "name": "dyck_edit_height_normalized_monotone_surrogate",
+      "statement": "For multi-type parenthesis string S, R(i,j) = 2D(i,j)+H(i)-H(j) in [0,4k] is nondecreasing in j along parity classes while L(i,j) = 2D(i,j)+H(j)-H(i) is nonincreasing in i; monotone capped bucket profiles A_m(i), B_m(j) in [0,5k+2] reconstruct D(i,m)+D(m,j) exactly whenever at most k via (H(i)+H(j)+A_m(i)+B_m(j)-2H(m))/2.",
+      "verifier": "contributions/2026-12-04_dyck_edit_k3/verify_dyck_edit_k3.py",
+      "lean_file": "contributions/2026-12-04_dyck_edit_k3/DyckEditK3.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "945b5752dfbb6f6c41f4e320287919df52ef8dec4feb77618d849aaa7e1c6acd"
     }
   ],
   "updated_at": "2026-12-04T19:00:38Z",
