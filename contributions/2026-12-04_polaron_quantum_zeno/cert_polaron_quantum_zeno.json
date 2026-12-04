@@ -1,0 +1,72 @@
+{
+  "arxiv_id": "2612.06317",
+  "checks": {
+    "1_displacement_qubit_encoding_algebra": {
+      "det_even": "3",
+      "newton_traces": [
+        "4",
+        "12",
+        "60",
+        "324",
+        "1764"
+      ],
+      "status": "PASS",
+      "tr_even": "6"
+    },
+    "2_einselection_density_matrix_and_purity": {
+      "overlap_rows": [
+        {
+          "S2_bits": 0,
+          "local_overlap_r": "1",
+          "purity_Tr_rho2": "1"
+        },
+        {
+          "S2_bits": null,
+          "local_overlap_r": "1/2",
+          "purity_Tr_rho2": "7/16"
+        },
+        {
+          "S2_bits": null,
+          "local_overlap_r": "1/4",
+          "purity_Tr_rho2": "19/64"
+        },
+        {
+          "S2_bits": 2,
+          "local_overlap_r": "0",
+          "purity_Tr_rho2": "1/4"
+        }
+      ],
+      "seven_site_diagonal_purity": "11/64",
+      "status": "PASS"
+    },
+    "3_cdw_vs_dimer_structure_factors": {
+      "cdw_init_S_CDW": "6",
+      "cdw_init_S_spin": "0",
+      "dimer_init_S_spin": "1/2",
+      "status": "PASS"
+    },
+    "4_lang_firsov_mott_cdw_crossover": {
+      "lf_rows": [
+        {
+          "U": 2,
+          "u_eff_at_g_hi": "0",
+          "u_eff_at_g_lo": "0"
+        },
+        {
+          "U": 4,
+          "u_eff_at_g_hi": "-1/2",
+          "u_eff_at_g_lo": "2/25"
+        },
+        {
+          "U": 6,
+          "u_eff_at_g_hi": "-12/25",
+          "u_eff_at_g_lo": "11/50"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  "cycle": 413,
+  "overall": "PASS",
+  "title": "Polaron quantum Zeno effect and many-body entanglement dynamics on a monitored Hubbard-Holstein quantum simulator"
+}
