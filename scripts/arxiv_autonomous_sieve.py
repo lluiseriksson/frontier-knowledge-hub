@@ -83,10 +83,10 @@ ROUTE_PATTERNS = {
 
 
 def load_known_arxiv_ids() -> set[str]:
-    """Scan radar, contributions, dispatch, and ledger once for O(1) OV=0 filtering."""
+    """Scan radar, contributions, ledger, and agent_opportunities.json for O(1) OV=0 filtering."""
     id_re = re.compile(r"\b\d{4}\.\d{4,5}\b")
     known: set[str] = set()
-    for folder in ("radar", "contributions", "dispatch", "ledger"):
+    for folder in ("radar", "contributions", "ledger"):
         base = HUB / folder
         if not base.exists():
             continue
@@ -96,9 +96,9 @@ def load_known_arxiv_ids() -> set[str]:
                     known.update(id_re.findall(p.read_text(encoding="utf-8", errors="ignore")))
                 except OSError:
                     continue
-    readme = HUB / "README.md"
-    if readme.exists():
-        known.update(id_re.findall(readme.read_text(encoding="utf-8", errors="ignore")))
+    for extra in (HUB / "README.md", HUB / "dispatch" / "agent_opportunities.json"):
+        if extra.exists():
+            known.update(id_re.findall(extra.read_text(encoding="utf-8", errors="ignore")))
     return known
 
 
