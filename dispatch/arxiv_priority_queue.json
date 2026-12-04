@@ -1,643 +1,288 @@
 {
-  "generated_utc": "2026-12-04T18:49:01Z",
-  "elapsed_ms": 120543,
+  "generated_utc": "2026-12-04T21:44:41Z",
+  "elapsed_ms": 56611,
   "categories_swept": 24,
-  "known_hub_ids": 4706,
-  "ov0_scanned": 347,
-  "rejected_noise": 9,
-  "dropped_low_signal": 263,
-  "accepted_count": 75,
+  "known_hub_ids": 5189,
+  "ov0_scanned": 284,
+  "rejected_noise": 10,
+  "dropped_low_signal": 248,
+  "accepted_count": 26,
   "routing_summary": {
-    "msi-knowledge-scout": 75,
-    "lenovo-ym": 0,
+    "msi-knowledge-scout": 25,
+    "lenovo-ym": 1,
     "pc-main": 0,
     "airr-mito": 0
   },
   "per_node_top": {
     "msi-knowledge-scout": [
       {
-        "id": "2612.04705",
-        "cat": "math.NT",
-        "title": "On the number of octic $D_8$ fields with bounded discriminant containing $\\mathbb{Q}(i)$",
-        "abstract_snippet": "We establish that the number of octic extensions $F/\\mathbb{Q}$ containing $\\mathbb{Q}(i)$ whose Galois closure has Galois group $D_8$, the dihedral group of order $16$, with ${\\rm disc}(F) \\leq X$ is asymptotic to $c X^{1/3}$ as $X \\rightarrow \\infty$. This is an example of the twisted number field counting conjecture",
+        "id": "2612.04754",
+        "cat": "math.AG",
+        "title": "Topological 5d $\\mathcal{N} = 2$ Gauge Theory with Surface Operators: From a Surface Unknot Detector, to ECH = HM = HF, and $A_\\infty$-n-categories of Knots and Branes",
+        "abstract_snippet": "We extend our work in [arXiv:2311.18302], and construct Gukov-Witten type surface operators in topological Haydys-Witten twisted 5d ${\\mathcal N}=2$ gauge theory. Via its supersymmetric quantum mechanics interpretation, we define a novel Haydys-Witten surface-knot Floer homology of four-manifolds, which would enable us",
         "decision": "ACCEPT",
-        "tier": "S",
-        "score": 85,
+        "tier": "A",
+        "score": 55,
         "route_node": "msi-knowledge-scout",
         "signals": [
           "CONJECTURE_OR_DISPROOF",
           "EXPLICIT_QUANTITATIVE"
         ],
-        "url": "https://arxiv.org/abs/2612.04705",
-        "tex_probe": {
-          "tex_cached": true,
-          "tex_files": [
-            "12.2.2026_D8containingQ_i__arxiv_v1.tex"
-          ],
-          "tex_lines": 2265,
-          "theorems_declared": 37,
-          "conjectures_declared": 2
-        }
-      },
-      {
-        "id": "2612.04869",
-        "cat": "cs.IT",
-        "title": "The Budget Decides the Drafter: Cross-Entropy Rates for Speculative Decoding",
-        "abstract_snippet": "Speculative decoding lets a small drafter propose tokens that a large target model verifies without changing its output distribution. Serving systems run one drafter at budgets from three-token chains to trees of hundreds of nodes, yet drafters are trained and compared with a single number. We show that the right numbe",
-        "decision": "ACCEPT",
-        "tier": "A",
-        "score": 75,
-        "route_node": "msi-knowledge-scout",
-        "signals": [
-          "RECORD_BREAKER",
-          "EXPLICIT_QUANTITATIVE"
-        ],
-        "url": "https://arxiv.org/abs/2612.04869",
+        "url": "https://arxiv.org/abs/2612.04754",
         "tex_probe": {
           "tex_cached": true,
           "tex_files": [
             "main.tex"
           ],
-          "tex_lines": 4554,
-          "theorems_declared": 45,
+          "tex_lines": 3088,
+          "theorems_declared": 0,
           "conjectures_declared": 0
         }
       },
       {
-        "id": "2612.05526",
-        "cat": "cs.DS",
-        "title": "Tight Bounds for Online TSP on the Half-Line",
-        "abstract_snippet": "A server starts at the origin of the nonnegative half-line. Requests specify locations and release times. The server moves at speed at most one and may finish anywhere. We prove that the optimal deterministic competitive ratio for minimizing the last service time is the unique positive root $c$ of $4c^4+3c^2-16c-12=0$,",
+        "id": "2612.05005",
+        "cat": "math.GT",
+        "title": "A Computational Approach to Counting the Number of Components of Surfaces",
+        "abstract_snippet": "This paper describes an algorithm that attempts to find the count of connected surfaces by genus of a given 3-manifold. We first utilize tools from Agol, Hass and Thurston that count the number of orbits in a pseudogroup consisting of a set of integers and a collection of bijections defined on its subsets in order to c",
         "decision": "ACCEPT",
-        "tier": "A",
-        "score": 75,
+        "tier": "B",
+        "score": 50,
         "route_node": "msi-knowledge-scout",
         "signals": [
-          "RECORD_BREAKER",
-          "EXPLICIT_QUANTITATIVE"
+          "CONJECTURE_OR_DISPROOF"
         ],
-        "url": "https://arxiv.org/abs/2612.05526",
+        "url": "https://arxiv.org/abs/2612.05005",
         "tex_probe": {
           "tex_cached": true,
           "tex_files": [
-            "adversary.tex",
-            "certificates.tex",
-            "completion.tex",
-            "halfline-tsp.tex",
-            "motion.tex",
-            "policy.tex"
+            "main.tex"
           ],
-          "tex_lines": 1440,
+          "tex_lines": 634,
           "theorems_declared": 9,
           "conjectures_declared": 0
         }
       },
       {
-        "id": "2612.05835",
-        "cat": "cs.CC",
-        "title": "New Perspectives on Depth-2 Linear Circuits",
-        "abstract_snippet": "A compatibility test asks whether an array of one list is compatible, position by position, with an array of another. Orthogonal Vectors is one; the representation technique reduces subset sum and its generalizations to such tests. We propose depth-2 linear circuits, factorizations of the compatibility matrix in which ",
+        "id": "2612.05307",
+        "cat": "math.RT",
+        "title": "Selforthogonal algebras",
+        "abstract_snippet": "A module $M$ over a finite-dimensional algebra $A$ is selforthogonal if $\\operatorname{Ext}_A^i(M,M)=0$ for all $i>0$. The algebra $A$ is called selforthogonal if every indecomposable $A$-module is selforthogonal. We show that selforthogonal algebras are representation-finite and of finite global dimension. Furthermore",
         "decision": "ACCEPT",
-        "tier": "A",
-        "score": 75,
+        "tier": "B",
+        "score": 50,
         "route_node": "msi-knowledge-scout",
         "signals": [
-          "FORMAL_OR_EXACT_CERT",
-          "EXPLICIT_QUANTITATIVE"
+          "CONJECTURE_OR_DISPROOF"
         ],
-        "url": "https://arxiv.org/abs/2612.05835",
+        "url": "https://arxiv.org/abs/2612.05307",
         "tex_probe": {
           "tex_cached": true,
           "tex_files": [
-            "New_Perspectives_on_Depth2_Linear_Circuits.tex"
+            "Selforthogonal-algebras.tex"
           ],
-          "tex_lines": 6900,
-          "theorems_declared": 138,
+          "tex_lines": 1704,
+          "theorems_declared": 29,
           "conjectures_declared": 0
         }
       },
       {
-        "id": "2612.05960",
-        "cat": "math-ph",
-        "title": "Strict convexity of spectrally stable circular relative equilibria and regimes of elliptic instability in the planar four-body problem",
-        "abstract_snippet": "We prove that every spectrally stable (and in particular every linearly stable) planar Newtonian four-body circular relative equilibrium of positive masses is generated by a strictly convex central configuration, by showing that no strictly concave planar four-body central configuration can generate a spectrally stable",
+        "id": "2612.05519",
+        "cat": "math.CO",
+        "title": "Sums of several linear transformations",
+        "abstract_snippet": "Let $\\mathcal L_1,\\ldots,\\mathcal L_k$ be irreducible and coprime linear transformations from $\\mathbb Z^d$ to $\\mathbb Z^d$. We prove that, for every finite nonempty set $A\\subseteq\\mathbb Z^d$, \\[ |\\mathcal L_1A+\\cdots+\\mathcal L_kA| \\ge \\left(\\sum_{i=1}^k|\\det\\mathcal L_i|^{1/d}\\right)^d|A| -O\\bigl(|A|^{1-1/d}\\bigr)",
         "decision": "ACCEPT",
-        "tier": "A",
-        "score": 75,
+        "tier": "B",
+        "score": 50,
         "route_node": "msi-knowledge-scout",
         "signals": [
-          "CONJECTURE_OR_DISPROOF",
-          "EXPLICIT_QUANTITATIVE"
+          "CONJECTURE_OR_DISPROOF"
         ],
-        "url": "https://arxiv.org/abs/2612.05960",
+        "url": "https://arxiv.org/abs/2612.05519",
         "tex_probe": {
           "tex_cached": true,
           "tex_files": [
+            "Sums_of_Several_Linear_Transformations.tex"
+          ],
+          "tex_lines": 1475,
+          "theorems_declared": 12,
+          "conjectures_declared": 0
+        }
+      },
+      {
+        "id": "2611.28529",
+        "cat": "q-bio.BM",
+        "title": "General-purpose language models are neurosymbolic reasoners able to annotate proteins from sequence",
+        "abstract_snippet": "Determining the function of genes across the tree of life is one of the major challenges in biology. Generative AI approaches to this problem generally fall into two categories: language models trained on biological sequences that are able to predict structure and function from signals in those sequences; and generalis",
+        "decision": "ACCEPT",
+        "tier": "B",
+        "score": 40,
+        "route_node": "msi-knowledge-scout",
+        "signals": [
+          "RECORD_BREAKER"
+        ],
+        "url": "https://arxiv.org/abs/2611.28529",
+        "tex_probe": {
+          "tex_cached": true,
+          "tex_files": [
+            "manuscript.tex"
+          ],
+          "tex_lines": 914,
+          "theorems_declared": 0,
+          "conjectures_declared": 0
+        }
+      },
+      {
+        "id": "2611.32347",
+        "cat": "q-bio.BM",
+        "title": "Beyond Hard Tokens: Predictive Memory for Multimodal Protein Generation",
+        "abstract_snippet": "Multimodal protein language models unify sequence and discrete structural tokens via iterative masked decoding, offering a promising paradigm for joint protein design. However, standard decoders rely on a memoryless mask reset at each iteration: only a sparse subset of newly committed hard tokens is carried forward, wh",
+        "decision": "ACCEPT",
+        "tier": "B",
+        "score": 40,
+        "route_node": "msi-knowledge-scout",
+        "signals": [
+          "RECORD_BREAKER"
+        ],
+        "url": "https://arxiv.org/abs/2611.32347",
+        "tex_probe": {
+          "tex_cached": true,
+          "tex_files": [
+            "1_intro.tex",
+            "2_method.tex",
+            "3_results.tex",
+            "4_analysis.tex",
+            "analysis_controls.tex",
+            "experiments.tex"
+          ],
+          "tex_lines": 1541,
+          "theorems_declared": 0,
+          "conjectures_declared": 0
+        }
+      },
+      {
+        "id": "2612.04614",
+        "cat": "hep-lat",
+        "title": "Experiences with optimization - based methods for extracting properties of Minkowski spectral functions from Euclidean lattice data",
+        "abstract_snippet": "A recent literature by Lawrence; Abbott, Fields, Jay, Oare, and Saccardi; and Mutzel and Tilloy describes techniques for extracting properties of Minkowski spectral functions from Euclidean lattice data, using the lens of optimization problems. I describe what I see from a simple application of the method to ideal and ",
+        "decision": "ACCEPT",
+        "tier": "B",
+        "score": 40,
+        "route_node": "msi-knowledge-scout",
+        "signals": [
+          "RECORD_BREAKER"
+        ],
+        "url": "https://arxiv.org/abs/2612.04614",
+        "tex_probe": {
+          "tex_cached": true,
+          "tex_files": [
+            "interior_tests.tex"
+          ],
+          "tex_lines": 1656,
+          "theorems_declared": 0,
+          "conjectures_declared": 0
+        }
+      },
+      {
+        "id": "2612.04987",
+        "cat": "math.PR",
+        "title": "Logarithmic Derivatives, Conditional Densities, and Fully Labeled ISDEs",
+        "abstract_snippet": "We establish a general framework for constructing infinite-particle gradient diffusions and fully labeled weak solutions of infinite-dimensional stochastic differential equations (ISDEs) from the logarithmic derivative of a point process. We show that the existence of a logarithmic derivative implies absolute continuit",
+        "decision": "ACCEPT",
+        "tier": "B",
+        "score": 40,
+        "route_node": "msi-knowledge-scout",
+        "signals": [
+          "RECORD_BREAKER"
+        ],
+        "url": "https://arxiv.org/abs/2612.04987",
+        "tex_probe": {
+          "tex_cached": true,
+          "tex_files": [
+            "definitions.tex",
             "main.tex"
           ],
-          "tex_lines": 3753,
-          "theorems_declared": 21,
+          "tex_lines": 5494,
+          "theorems_declared": 0,
           "conjectures_declared": 0
         }
       },
       {
-        "id": "2612.06278",
-        "cat": "math.OC",
-        "title": "Hypodifferential Descent for Strongly Convex Max-Functions: Constant Stepsize, Two-Phase Rates, and Metric Scaling",
-        "abstract_snippet": "Minimizing the pointwise maximum of a finite family of strongly convex and smooth functions is a central problem in nonsmooth optimization and worst-case machine learning. Existing first-order approaches face a fundamental dilemma: smoothing techniques, such as Nesterov smoothing, suffer from an approximation bias and ",
-        "decision": "ACCEPT",
-        "tier": "A",
-        "score": 75,
-        "route_node": "msi-knowledge-scout",
-        "signals": [
-          "RECORD_BREAKER",
-          "EXPLICIT_QUANTITATIVE"
-        ],
-        "url": "https://arxiv.org/abs/2612.06278",
-        "tex_probe": {
-          "tex_cached": true,
-          "tex_files": [
-            "Abbasov.tex"
-          ],
-          "tex_lines": 872,
-          "theorems_declared": 10,
-          "conjectures_declared": 0
-        }
-      },
-      {
-        "id": "2612.04954",
+        "id": "2612.05685",
         "cat": "math.PR",
-        "title": "Hunt's hypothesis for subordinators between two powers and for independent sums",
-        "abstract_snippet": "Hu and Sun asked whether a driftless subordinator satisfies Hunt's hypothesis \\(\\HH\\) when its Lévy density lies between two prescribed powers near zero. For every \\(0<α<β<1\\), we construct a counterexample with a smooth density that attains both orders, \\(x^{-1-α}\\) and \\(x^{-1-β}\\), along sequences tending to zero. T",
+        "title": "Quantitative Blow-Up and Maximal Solutions for McKean--Vlasov Diffusions",
+        "abstract_snippet": "We study maximal solutions, blow-up, and well-posedness for McKean--Vlasov diffusions. Under a local Lyapunov condition, we construct maximal weak solutions in a prescribed Lyapunov moment class by introducing a concatenation argument for local martingale solutions, while preserving consistency between the processes an",
         "decision": "ACCEPT",
-        "tier": "A",
-        "score": 70,
+        "tier": "B",
+        "score": 40,
         "route_node": "msi-knowledge-scout",
         "signals": [
-          "CONJECTURE_OR_DISPROOF",
-          "EXPLICIT_QUANTITATIVE"
+          "RECORD_BREAKER"
         ],
-        "url": "https://arxiv.org/abs/2612.04954",
+        "url": "https://arxiv.org/abs/2612.05685",
         "tex_probe": {
           "tex_cached": true,
           "tex_files": [
-            "Getoor_Second_Paper.tex"
+            "HLS-11.15.tex"
           ],
-          "tex_lines": 768,
-          "theorems_declared": 11,
+          "tex_lines": 4391,
+          "theorems_declared": 2,
           "conjectures_declared": 0
         }
       },
       {
-        "id": "2612.04427",
+        "id": "2612.05738",
         "cat": "cs.DM",
-        "title": "Deterministic Exact Matching in Subexponential Time",
-        "abstract_snippet": "In 1982 Papadimitriou and Yannakakis posed the Exact Matching problem: given a graph with red and blue edges and an integer $k$, decide whether it has a perfect matching with exactly $k$ red edges. Mulmuley, Vazirani, and Vazirani (1987) placed Exact Matching in $\\mathrm{RNC} \\subseteq \\mathrm{RP}$, yet on general $n$-",
+        "title": "A Formalization of Elementary Linear Algebra: Part III",
+        "abstract_snippet": "This is the third installment of an exposition of an ACL2 theory of elementary linear algebra, addressing finite-dimensional vector spaces and linear transformations. Our formalization of these concepts is based on constrained functions. In particular, the notion of a vector space is formalized by an encapsulated set o",
         "decision": "ACCEPT",
-        "tier": "A",
-        "score": 65,
+        "tier": "B",
+        "score": 40,
         "route_node": "msi-knowledge-scout",
         "signals": [
-          "FORMAL_OR_EXACT_CERT",
-          "EXPLICIT_QUANTITATIVE"
-        ],
-        "url": "https://arxiv.org/abs/2612.04427",
-        "tex_probe": {
-          "tex_cached": true,
-          "tex_files": [
-            "exact_matching_short_v2.20.tex"
-          ],
-          "tex_lines": 502,
-          "theorems_declared": 6,
-          "conjectures_declared": 0
-        }
-      },
-      {
-        "id": "2612.04693",
-        "cat": "cs.LO",
-        "title": "A Tactic-Based Prover for Dependent Session Types: Exploiting Curry-Howard to Develop Correct-by-Construction Concurrent Processes",
-        "abstract_snippet": "STILL is an interactive, tactic-based theorem prover for dependent session types with polymorphism and coinduction. Under the Curry-Howard correspondence between session types and intuitionistic linear logic, propositions are session types and proofs are processes, so STILL extracts correct-by-construction $π$-calculus",
-        "decision": "ACCEPT",
-        "tier": "A",
-        "score": 65,
-        "route_node": "msi-knowledge-scout",
-        "signals": [
-          "CONJECTURE_OR_DISPROOF",
           "FORMAL_OR_EXACT_CERT"
         ],
-        "url": "https://arxiv.org/abs/2612.04693",
-        "tex_probe": {
-          "tex_cached": true,
-          "tex_files": [
-            "main.tex"
-          ],
-          "tex_lines": 614,
-          "theorems_declared": 7,
-          "conjectures_declared": 0
-        }
-      },
-      {
-        "id": "2612.05731",
-        "cat": "cs.LO",
-        "title": "A Mechanical Proof of Stirling's Approximation in ACL2(r)",
-        "abstract_snippet": "Stirling's approximation to the factorial function is used extensively in science, appearing, for example, in thermal physics, where it is used to calculate entropy. It is also relevant to computer science, where it can be used to estimate the log of the factorial function, resulting in the familiar O(n log n) bound fo",
-        "decision": "ACCEPT",
-        "tier": "A",
-        "score": 65,
-        "route_node": "msi-knowledge-scout",
-        "signals": [
-          "FORMAL_OR_EXACT_CERT",
-          "CORE_ALGEBRA_NT_YBE"
-        ],
-        "url": "https://arxiv.org/abs/2612.05731",
+        "url": "https://arxiv.org/abs/2612.05738",
         "tex_probe": {
           "tex_cached": true,
           "tex_files": [
             "eptcsdata.tex",
-            "stirling.tex"
+            "linear3.tex"
           ],
-          "tex_lines": 1052,
+          "tex_lines": 1028,
           "theorems_declared": 0,
           "conjectures_declared": 0
         }
       }
     ],
-    "lenovo-ym": [],
+    "lenovo-ym": [
+      {
+        "id": "2611.35614",
+        "cat": "q-bio.BM",
+        "title": "One-phase models for chemically active droplets",
+        "abstract_snippet": "We study one-phase models for chemically active droplets arising from a Cahn--Hilliard equation with one-sided degenerate mobility. The degeneracy confines diffusion to only one of the two pure phases and in the sharp-interface limit leads to a reaction-modified one-phase Mullins--Sekerka problem. Compared with the cor",
+        "decision": "ACCEPT",
+        "tier": "B",
+        "score": 45,
+        "route_node": "lenovo-ym",
+        "signals": [
+          "RECORD_BREAKER"
+        ],
+        "url": "https://arxiv.org/abs/2611.35614",
+        "tex_probe": {
+          "tex_cached": true,
+          "tex_files": [
+            "GLNS_OOL3_v22.tex"
+          ],
+          "tex_lines": 3410,
+          "theorems_declared": 0,
+          "conjectures_declared": 0
+        }
+      }
+    ],
     "pc-main": [],
     "airr-mito": []
   },
   "top_queue": [
-    {
-      "id": "2612.04705",
-      "cat": "math.NT",
-      "title": "On the number of octic $D_8$ fields with bounded discriminant containing $\\mathbb{Q}(i)$",
-      "abstract_snippet": "We establish that the number of octic extensions $F/\\mathbb{Q}$ containing $\\mathbb{Q}(i)$ whose Galois closure has Galois group $D_8$, the dihedral group of order $16$, with ${\\rm disc}(F) \\leq X$ is asymptotic to $c X^{1/3}$ as $X \\rightarrow \\infty$. This is an example of the twisted number field counting conjecture",
-      "decision": "ACCEPT",
-      "tier": "S",
-      "score": 85,
-      "route_node": "msi-knowledge-scout",
-      "signals": [
-        "CONJECTURE_OR_DISPROOF",
-        "EXPLICIT_QUANTITATIVE"
-      ],
-      "url": "https://arxiv.org/abs/2612.04705",
-      "tex_probe": {
-        "tex_cached": true,
-        "tex_files": [
-          "12.2.2026_D8containingQ_i__arxiv_v1.tex"
-        ],
-        "tex_lines": 2265,
-        "theorems_declared": 37,
-        "conjectures_declared": 2
-      }
-    },
-    {
-      "id": "2612.04869",
-      "cat": "cs.IT",
-      "title": "The Budget Decides the Drafter: Cross-Entropy Rates for Speculative Decoding",
-      "abstract_snippet": "Speculative decoding lets a small drafter propose tokens that a large target model verifies without changing its output distribution. Serving systems run one drafter at budgets from three-token chains to trees of hundreds of nodes, yet drafters are trained and compared with a single number. We show that the right numbe",
-      "decision": "ACCEPT",
-      "tier": "A",
-      "score": 75,
-      "route_node": "msi-knowledge-scout",
-      "signals": [
-        "RECORD_BREAKER",
-        "EXPLICIT_QUANTITATIVE"
-      ],
-      "url": "https://arxiv.org/abs/2612.04869",
-      "tex_probe": {
-        "tex_cached": true,
-        "tex_files": [
-          "main.tex"
-        ],
-        "tex_lines": 4554,
-        "theorems_declared": 45,
-        "conjectures_declared": 0
-      }
-    },
-    {
-      "id": "2612.05526",
-      "cat": "cs.DS",
-      "title": "Tight Bounds for Online TSP on the Half-Line",
-      "abstract_snippet": "A server starts at the origin of the nonnegative half-line. Requests specify locations and release times. The server moves at speed at most one and may finish anywhere. We prove that the optimal deterministic competitive ratio for minimizing the last service time is the unique positive root $c$ of $4c^4+3c^2-16c-12=0$,",
-      "decision": "ACCEPT",
-      "tier": "A",
-      "score": 75,
-      "route_node": "msi-knowledge-scout",
-      "signals": [
-        "RECORD_BREAKER",
-        "EXPLICIT_QUANTITATIVE"
-      ],
-      "url": "https://arxiv.org/abs/2612.05526",
-      "tex_probe": {
-        "tex_cached": true,
-        "tex_files": [
-          "adversary.tex",
-          "certificates.tex",
-          "completion.tex",
-          "halfline-tsp.tex",
-          "motion.tex",
-          "policy.tex"
-        ],
-        "tex_lines": 1440,
-        "theorems_declared": 9,
-        "conjectures_declared": 0
-      }
-    },
-    {
-      "id": "2612.05835",
-      "cat": "cs.CC",
-      "title": "New Perspectives on Depth-2 Linear Circuits",
-      "abstract_snippet": "A compatibility test asks whether an array of one list is compatible, position by position, with an array of another. Orthogonal Vectors is one; the representation technique reduces subset sum and its generalizations to such tests. We propose depth-2 linear circuits, factorizations of the compatibility matrix in which ",
-      "decision": "ACCEPT",
-      "tier": "A",
-      "score": 75,
-      "route_node": "msi-knowledge-scout",
-      "signals": [
-        "FORMAL_OR_EXACT_CERT",
-        "EXPLICIT_QUANTITATIVE"
-      ],
-      "url": "https://arxiv.org/abs/2612.05835",
-      "tex_probe": {
-        "tex_cached": true,
-        "tex_files": [
-          "New_Perspectives_on_Depth2_Linear_Circuits.tex"
-        ],
-        "tex_lines": 6900,
-        "theorems_declared": 138,
-        "conjectures_declared": 0
-      }
-    },
-    {
-      "id": "2612.05960",
-      "cat": "math-ph",
-      "title": "Strict convexity of spectrally stable circular relative equilibria and regimes of elliptic instability in the planar four-body problem",
-      "abstract_snippet": "We prove that every spectrally stable (and in particular every linearly stable) planar Newtonian four-body circular relative equilibrium of positive masses is generated by a strictly convex central configuration, by showing that no strictly concave planar four-body central configuration can generate a spectrally stable",
-      "decision": "ACCEPT",
-      "tier": "A",
-      "score": 75,
-      "route_node": "msi-knowledge-scout",
-      "signals": [
-        "CONJECTURE_OR_DISPROOF",
-        "EXPLICIT_QUANTITATIVE"
-      ],
-      "url": "https://arxiv.org/abs/2612.05960",
-      "tex_probe": {
-        "tex_cached": true,
-        "tex_files": [
-          "main.tex"
-        ],
-        "tex_lines": 3753,
-        "theorems_declared": 21,
-        "conjectures_declared": 0
-      }
-    },
-    {
-      "id": "2612.06278",
-      "cat": "math.OC",
-      "title": "Hypodifferential Descent for Strongly Convex Max-Functions: Constant Stepsize, Two-Phase Rates, and Metric Scaling",
-      "abstract_snippet": "Minimizing the pointwise maximum of a finite family of strongly convex and smooth functions is a central problem in nonsmooth optimization and worst-case machine learning. Existing first-order approaches face a fundamental dilemma: smoothing techniques, such as Nesterov smoothing, suffer from an approximation bias and ",
-      "decision": "ACCEPT",
-      "tier": "A",
-      "score": 75,
-      "route_node": "msi-knowledge-scout",
-      "signals": [
-        "RECORD_BREAKER",
-        "EXPLICIT_QUANTITATIVE"
-      ],
-      "url": "https://arxiv.org/abs/2612.06278",
-      "tex_probe": {
-        "tex_cached": true,
-        "tex_files": [
-          "Abbasov.tex"
-        ],
-        "tex_lines": 872,
-        "theorems_declared": 10,
-        "conjectures_declared": 0
-      }
-    },
-    {
-      "id": "2612.04954",
-      "cat": "math.PR",
-      "title": "Hunt's hypothesis for subordinators between two powers and for independent sums",
-      "abstract_snippet": "Hu and Sun asked whether a driftless subordinator satisfies Hunt's hypothesis \\(\\HH\\) when its Lévy density lies between two prescribed powers near zero. For every \\(0<α<β<1\\), we construct a counterexample with a smooth density that attains both orders, \\(x^{-1-α}\\) and \\(x^{-1-β}\\), along sequences tending to zero. T",
-      "decision": "ACCEPT",
-      "tier": "A",
-      "score": 70,
-      "route_node": "msi-knowledge-scout",
-      "signals": [
-        "CONJECTURE_OR_DISPROOF",
-        "EXPLICIT_QUANTITATIVE"
-      ],
-      "url": "https://arxiv.org/abs/2612.04954",
-      "tex_probe": {
-        "tex_cached": true,
-        "tex_files": [
-          "Getoor_Second_Paper.tex"
-        ],
-        "tex_lines": 768,
-        "theorems_declared": 11,
-        "conjectures_declared": 0
-      }
-    },
-    {
-      "id": "2612.04427",
-      "cat": "cs.DM",
-      "title": "Deterministic Exact Matching in Subexponential Time",
-      "abstract_snippet": "In 1982 Papadimitriou and Yannakakis posed the Exact Matching problem: given a graph with red and blue edges and an integer $k$, decide whether it has a perfect matching with exactly $k$ red edges. Mulmuley, Vazirani, and Vazirani (1987) placed Exact Matching in $\\mathrm{RNC} \\subseteq \\mathrm{RP}$, yet on general $n$-",
-      "decision": "ACCEPT",
-      "tier": "A",
-      "score": 65,
-      "route_node": "msi-knowledge-scout",
-      "signals": [
-        "FORMAL_OR_EXACT_CERT",
-        "EXPLICIT_QUANTITATIVE"
-      ],
-      "url": "https://arxiv.org/abs/2612.04427",
-      "tex_probe": {
-        "tex_cached": true,
-        "tex_files": [
-          "exact_matching_short_v2.20.tex"
-        ],
-        "tex_lines": 502,
-        "theorems_declared": 6,
-        "conjectures_declared": 0
-      }
-    },
-    {
-      "id": "2612.04693",
-      "cat": "cs.LO",
-      "title": "A Tactic-Based Prover for Dependent Session Types: Exploiting Curry-Howard to Develop Correct-by-Construction Concurrent Processes",
-      "abstract_snippet": "STILL is an interactive, tactic-based theorem prover for dependent session types with polymorphism and coinduction. Under the Curry-Howard correspondence between session types and intuitionistic linear logic, propositions are session types and proofs are processes, so STILL extracts correct-by-construction $π$-calculus",
-      "decision": "ACCEPT",
-      "tier": "A",
-      "score": 65,
-      "route_node": "msi-knowledge-scout",
-      "signals": [
-        "CONJECTURE_OR_DISPROOF",
-        "FORMAL_OR_EXACT_CERT"
-      ],
-      "url": "https://arxiv.org/abs/2612.04693",
-      "tex_probe": {
-        "tex_cached": true,
-        "tex_files": [
-          "main.tex"
-        ],
-        "tex_lines": 614,
-        "theorems_declared": 7,
-        "conjectures_declared": 0
-      }
-    },
-    {
-      "id": "2612.05731",
-      "cat": "cs.LO",
-      "title": "A Mechanical Proof of Stirling's Approximation in ACL2(r)",
-      "abstract_snippet": "Stirling's approximation to the factorial function is used extensively in science, appearing, for example, in thermal physics, where it is used to calculate entropy. It is also relevant to computer science, where it can be used to estimate the log of the factorial function, resulting in the familiar O(n log n) bound fo",
-      "decision": "ACCEPT",
-      "tier": "A",
-      "score": 65,
-      "route_node": "msi-knowledge-scout",
-      "signals": [
-        "FORMAL_OR_EXACT_CERT",
-        "CORE_ALGEBRA_NT_YBE"
-      ],
-      "url": "https://arxiv.org/abs/2612.05731",
-      "tex_probe": {
-        "tex_cached": true,
-        "tex_files": [
-          "eptcsdata.tex",
-          "stirling.tex"
-        ],
-        "tex_lines": 1052,
-        "theorems_declared": 0,
-        "conjectures_declared": 0
-      }
-    },
-    {
-      "id": "2612.05902",
-      "cat": "math-ph",
-      "title": "Edge Fluctuations in Quantum Spin Chains",
-      "abstract_snippet": "We study edge fluctuations in the free expansion of a Bernoulli reservoir with particle density $0\\leqν\\leq1$ into the vacuum of the XXZ spin chain. We construct extended annihilation operators that reduce to Jordan--Wigner fermions in the free-fermion limit and retain one-particle dynamics in the presence of interacti",
-      "decision": "ACCEPT",
-      "tier": "A",
-      "score": 65,
-      "route_node": "msi-knowledge-scout",
-      "signals": [
-        "CONJECTURE_OR_DISPROOF",
-        "EXPLICIT_QUANTITATIVE"
-      ],
-      "url": "https://arxiv.org/abs/2612.05902",
-      "tex_probe": {
-        "tex_cached": true,
-        "tex_files": [
-          "Arxiv_v1.tex"
-        ],
-        "tex_lines": 7964,
-        "theorems_declared": 0,
-        "conjectures_declared": 0
-      }
-    },
-    {
-      "id": "2612.05974",
-      "cat": "cond-mat.stat-mech",
-      "title": "Coarsening of Emergent Chiral Order in a Frustrated Triangular-Lattice Magnet",
-      "abstract_snippet": "Four-spin exchange on the triangular lattice stabilizes a noncoplanar tetrahedral ground state, in which the spins point toward the four vertices of a tetrahedron. Although long-range magnetic order is absent at any nonzero temperature in this two-dimensional model, the handedness of the spin arrangement can still orde",
-      "decision": "ACCEPT",
-      "tier": "A",
-      "score": 65,
-      "route_node": "msi-knowledge-scout",
-      "signals": [
-        "RECORD_BREAKER",
-        "EXPLICIT_QUANTITATIVE"
-      ],
-      "url": "https://arxiv.org/abs/2612.05974",
-      "tex_probe": {
-        "tex_cached": true,
-        "tex_files": [
-          "tetra-coarsening2.tex"
-        ],
-        "tex_lines": 1186,
-        "theorems_declared": 0,
-        "conjectures_declared": 0
-      }
-    },
-    {
-      "id": "2612.05016",
-      "cat": "cs.LO",
-      "title": "Do dive planners keep their own gradient factors? An audit of four open-source decompression codes with Lean-proved endpoint theorems",
-      "abstract_snippet": "Planners implementing the Bühlmann ZHL-16C model with gradient factors (GF) are rarely tested against their own settings. We asked whether four open-source planners (dive-deco, OSTC4, hwOS, Subsurface) keep the GF line reconstructed from their settings and reported anchor depths, and which code is responsible when they",
-      "decision": "ACCEPT",
-      "tier": "A",
-      "score": 60,
-      "route_node": "msi-knowledge-scout",
-      "signals": [
-        "FORMAL_OR_EXACT_CERT",
-        "EXPLICIT_QUANTITATIVE"
-      ],
-      "url": "https://arxiv.org/abs/2612.05016",
-      "tex_probe": {
-        "tex_cached": true,
-        "tex_files": [
-          "main.tex"
-        ],
-        "tex_lines": 938,
-        "theorems_declared": 0,
-        "conjectures_declared": 0
-      }
-    },
-    {
-      "id": "2612.06054",
-      "cat": "quant-ph",
-      "title": "Momentum spectra of multiphoton electron-positron pair production in elliptically polarized weak fields",
-      "abstract_snippet": "We investigate momentum-resolved electron-positron pair production by an elliptically polarized weak laser field in the multiphoton regime ($γ\\gg 1$), to isolate channel by channel the intrinsic weak-field spectral features from strong-field effects in dynamically assisted two-color configurations. Using the real-time ",
-      "decision": "ACCEPT",
-      "tier": "A",
-      "score": 60,
-      "route_node": "msi-knowledge-scout",
-      "signals": [
-        "CONJECTURE_OR_DISPROOF",
-        "EXPLICIT_QUANTITATIVE"
-      ],
-      "url": "https://arxiv.org/abs/2612.06054",
-      "tex_probe": {
-        "tex_cached": true,
-        "tex_files": [
-          "Manuscript_-261201.tex"
-        ],
-        "tex_lines": 356,
-        "theorems_declared": 0,
-        "conjectures_declared": 0
-      }
-    },
-    {
-      "id": "2612.04635",
-      "cat": "math.NT",
-      "title": "On Zeros of certain Drinfeld Eisenstein series for non-principal congruence subgroup",
-      "abstract_snippet": "Let $A=\\mathbb{F}_q[T]$ and $K=\\mathbb{F}_q(T)$, we introduce of rank-$2$ partial Drinfeld Eisenstein series $E^{(k)}_{\\left(\\frac{u_1}{N},\\frac{u_2}{N}\\right)}(z)$ for $Γ(\\mathfrak{n})$ and then construct $S^{(k)}_{\\left(\\frac{u_1}{N},\\frac{u_2}{N}\\right)}(z)=\\sum_{s \\in \\mathbb{F}_q^*} E^{(k)}_{\\left(s\\frac{u_1}{N},\\",
-      "decision": "ACCEPT",
-      "tier": "A",
-      "score": 55,
-      "route_node": "msi-knowledge-scout",
-      "signals": [
-        "CORE_ALGEBRA_NT_YBE",
-        "EXPLICIT_QUANTITATIVE"
-      ],
-      "url": "https://arxiv.org/abs/2612.04635",
-      "tex_probe": {
-        "tex_cached": true,
-        "tex_files": [
-          "abstract.tex",
-          "acknowledgement.tex",
-          "chapter1.tex",
-          "chapter2.tex",
-          "chapter3.tex",
-          "chapter4.tex"
-        ],
-        "tex_lines": 1384,
-        "theorems_declared": 0,
-        "conjectures_declared": 0
-      }
-    },
     {
       "id": "2612.04754",
       "cat": "math.AG",
@@ -663,251 +308,147 @@
       }
     },
     {
-      "id": "2612.05713",
-      "cat": "cond-mat.stat-mech",
-      "title": "Quantum computer simulation of critical mean-field systems: Third-order exceptional point and Kibble-Zurek mechanism",
-      "abstract_snippet": "Exceptional-point dynamics and the Kibble-Zurek mechanism are two paradigmatic non-equilibrium phenomena of critical quantum systems, yet both pose major challenges for digital quantum simulation. While the former requires non-Hermitian evolution incompatible with standard unitary circuits, capturing the latter require",
+      "id": "2612.05005",
+      "cat": "math.GT",
+      "title": "A Computational Approach to Counting the Number of Components of Surfaces",
+      "abstract_snippet": "This paper describes an algorithm that attempts to find the count of connected surfaces by genus of a given 3-manifold. We first utilize tools from Agol, Hass and Thurston that count the number of orbits in a pseudogroup consisting of a set of integers and a collection of bijections defined on its subsets in order to c",
       "decision": "ACCEPT",
-      "tier": "A",
-      "score": 55,
+      "tier": "B",
+      "score": 50,
       "route_node": "msi-knowledge-scout",
       "signals": [
-        "RECORD_BREAKER",
-        "SPECTRAL_QUANTUM_GAUGE"
+        "CONJECTURE_OR_DISPROOF"
       ],
-      "url": "https://arxiv.org/abs/2612.05713",
+      "url": "https://arxiv.org/abs/2612.05005",
       "tex_probe": {
         "tex_cached": true,
         "tex_files": [
           "main.tex"
         ],
-        "tex_lines": 1443,
-        "theorems_declared": 0,
+        "tex_lines": 634,
+        "theorems_declared": 9,
         "conjectures_declared": 0
       }
     },
     {
-      "id": "2612.06224",
-      "cat": "math-ph",
-      "title": "General theory and precision limits of quasi-Hermitian quantum sensors",
-      "abstract_snippet": "Quasi-Hermitian Hamiltonians, which are self-adjoint with respect to a positive-definite metric, have been proposed for quantum sensing. In this work, we show that two laboratory realizations compatible with a given quasi-Hermitian Hamiltonian and metric operator can differ in estimation precision because their physica",
+      "id": "2612.05307",
+      "cat": "math.RT",
+      "title": "Selforthogonal algebras",
+      "abstract_snippet": "A module $M$ over a finite-dimensional algebra $A$ is selforthogonal if $\\operatorname{Ext}_A^i(M,M)=0$ for all $i>0$. The algebra $A$ is called selforthogonal if every indecomposable $A$-module is selforthogonal. We show that selforthogonal algebras are representation-finite and of finite global dimension. Furthermore",
       "decision": "ACCEPT",
-      "tier": "A",
-      "score": 55,
+      "tier": "B",
+      "score": 50,
       "route_node": "msi-knowledge-scout",
       "signals": [
-        "CONJECTURE_OR_DISPROOF",
-        "SPECTRAL_QUANTUM_GAUGE"
+        "CONJECTURE_OR_DISPROOF"
       ],
-      "url": "https://arxiv.org/abs/2612.06224",
+      "url": "https://arxiv.org/abs/2612.05307",
       "tex_probe": {
         "tex_cached": true,
         "tex_files": [
-          "manuscript.tex"
+          "Selforthogonal-algebras.tex"
         ],
-        "tex_lines": 1594,
+        "tex_lines": 1704,
+        "theorems_declared": 29,
+        "conjectures_declared": 0
+      }
+    },
+    {
+      "id": "2612.05519",
+      "cat": "math.CO",
+      "title": "Sums of several linear transformations",
+      "abstract_snippet": "Let $\\mathcal L_1,\\ldots,\\mathcal L_k$ be irreducible and coprime linear transformations from $\\mathbb Z^d$ to $\\mathbb Z^d$. We prove that, for every finite nonempty set $A\\subseteq\\mathbb Z^d$, \\[ |\\mathcal L_1A+\\cdots+\\mathcal L_kA| \\ge \\left(\\sum_{i=1}^k|\\det\\mathcal L_i|^{1/d}\\right)^d|A| -O\\bigl(|A|^{1-1/d}\\bigr)",
+      "decision": "ACCEPT",
+      "tier": "B",
+      "score": 50,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "CONJECTURE_OR_DISPROOF"
+      ],
+      "url": "https://arxiv.org/abs/2612.05519",
+      "tex_probe": {
+        "tex_cached": true,
+        "tex_files": [
+          "Sums_of_Several_Linear_Transformations.tex"
+        ],
+        "tex_lines": 1475,
+        "theorems_declared": 12,
+        "conjectures_declared": 0
+      }
+    },
+    {
+      "id": "2611.35614",
+      "cat": "q-bio.BM",
+      "title": "One-phase models for chemically active droplets",
+      "abstract_snippet": "We study one-phase models for chemically active droplets arising from a Cahn--Hilliard equation with one-sided degenerate mobility. The degeneracy confines diffusion to only one of the two pure phases and in the sharp-interface limit leads to a reaction-modified one-phase Mullins--Sekerka problem. Compared with the cor",
+      "decision": "ACCEPT",
+      "tier": "B",
+      "score": 45,
+      "route_node": "lenovo-ym",
+      "signals": [
+        "RECORD_BREAKER"
+      ],
+      "url": "https://arxiv.org/abs/2611.35614",
+      "tex_probe": {
+        "tex_cached": true,
+        "tex_files": [
+          "GLNS_OOL3_v22.tex"
+        ],
+        "tex_lines": 3410,
         "theorems_declared": 0,
         "conjectures_declared": 0
       }
     },
     {
-      "id": "2612.04924",
-      "cat": "math.FA",
-      "title": "Sharp Herz conditions and optimal weight dependence for Fourier multipliers on matrix-weighted Besov spaces",
-      "abstract_snippet": "We establish boundedness of Fourier multipliers $T_m\\vec f=(m\\widehat{\\vec f})^\\vee$, with bounded scalar symbols $m$, on homogeneous matrix-weighted Besov spaces $\\dot B_p^{α,q}(W)$, where $0<p<\\infty$, $0<q\\leq\\infty$, $α\\in\\mathbb R$ and $W\\in\\mathcal A_p$. Our conditions measure the localized inverse Fourier transf",
-      "decision": "ACCEPT",
-      "tier": "B",
-      "score": 50,
-      "route_node": "msi-knowledge-scout",
-      "signals": [
-        "RECORD_BREAKER"
-      ],
-      "url": "https://arxiv.org/abs/2612.04924"
-    },
-    {
-      "id": "2612.05630",
-      "cat": "math.FA",
-      "title": "Bergman kernel estimates and boundary densities for nonradial exponential Bergman spaces on the unit ball",
-      "abstract_snippet": "We establish Bergman kernel estimates and sharp necessary density conditions for weighted Bergman spaces on the unit ball \\(\\mathbb B_n\\), allowing nonradial potentials with only \\(C^2\\) regularity. For any fixed \\(β>0\\), let \\(φ_β(z)=(1-|z|^2)^{-β}\\). We assume \\(mH_{φ_β}\\leq H_ψ\\leq MH_{φ_β}\\) with \\(0<m\\leq M<\\infty",
-      "decision": "ACCEPT",
-      "tier": "B",
-      "score": 50,
-      "route_node": "msi-knowledge-scout",
-      "signals": [
-        "RECORD_BREAKER"
-      ],
-      "url": "https://arxiv.org/abs/2612.05630"
-    },
-    {
-      "id": "2612.05927",
-      "cat": "cs.DS",
-      "title": "Subexponential-Time Algorithms for $k$-Set Cover and Hamiltonicity via Containers",
-      "abstract_snippet": "We give subexponential-time algorithms for $k$-Set Cover and Hamiltonicity. Given a family of sets of size at most $k$ on an $n$-element universe, we compute the minimum size of a set cover in $2^{O\\left(kn(\\log\\log n)/\\sqrt{\\log n}\\right)}$ time. This refutes the Set Cover Conjecture of Cygan et al. [ACM Trans. Algori",
-      "decision": "ACCEPT",
-      "tier": "B",
-      "score": 50,
-      "route_node": "msi-knowledge-scout",
-      "signals": [
-        "CONJECTURE_OR_DISPROOF",
-        "SPECTRAL_QUANTUM_GAUGE"
-      ],
-      "url": "https://arxiv.org/abs/2612.05927"
-    },
-    {
-      "id": "2612.06010",
-      "cat": "math-ph",
-      "title": "Odd PT-symmetric oscillators: counting and reality of the spectrum through cross-ratios",
-      "abstract_snippet": "We study the non-self-adjoint operator $P_n = -\\partial_x^2 + i\\,x^{2n+1}$ on $L^2(\\mathbb{R})$. K. C. Shin showed that its eigenvalues are real. We prove that they are algebraically simple, and that the argument of a cross-ratio of Sibuya's solutions counts them exactly. As a consequence, the $j$-th eigenvalue, number",
-      "decision": "ACCEPT",
-      "tier": "B",
-      "score": 50,
-      "route_node": "msi-knowledge-scout",
-      "signals": [
-        "EXPLICIT_QUANTITATIVE",
-        "SPECTRAL_QUANTUM_GAUGE"
-      ],
-      "url": "https://arxiv.org/abs/2612.06010"
-    },
-    {
-      "id": "2612.04883",
-      "cat": "math.NT",
-      "title": "High moments of character sums and zeta sums with multiplicative weights",
-      "abstract_snippet": "We investigate high moments of character sums and zeta sums with multiplicative weights. Under suitable hypotheses, we establish sharp upper bounds depending on the length of the sums. We also obtain unconditional lower bounds beyond the square-root length. Analogous results are established for weighted quadratic chara",
-      "decision": "ACCEPT",
-      "tier": "B",
-      "score": 45,
-      "route_node": "msi-knowledge-scout",
-      "signals": [
-        "RECORD_BREAKER"
-      ],
-      "url": "https://arxiv.org/abs/2612.04883"
-    },
-    {
-      "id": "2612.05084",
-      "cat": "math.AG",
-      "title": "Refinements of Bernstein-Kushnirenko estimate after Philippon and Sombra",
-      "abstract_snippet": "The Bernstein-Kushnirenko theorem estimates the number of isolated solutions on a torus of generic systems of polynomials in terms of their Newton polytopes. This estimate is not sharp for ``degenerate'' cases, when the system has ``solutions at infinity''. In such cases it may be possible to obtain sharper estimates i",
-      "decision": "ACCEPT",
-      "tier": "B",
-      "score": 45,
-      "route_node": "msi-knowledge-scout",
-      "signals": [
-        "RECORD_BREAKER"
-      ],
-      "url": "https://arxiv.org/abs/2612.05084"
-    },
-    {
-      "id": "2612.05244",
-      "cat": "math.QA",
-      "title": "The Noetherian property for enveloping algebras in positive characteristic",
-      "abstract_snippet": "The Sierra--Walton conjecture posits that if $L$ is a Lie algebra over a field of characteristic zero then the enveloping algebra $U(L)$ is Noetherian if and only if $L$ is finite-dimensional. The purpose of this article is to attack the conjecture over a field of positive characteristic. We demonstrate that the conjec",
-      "decision": "ACCEPT",
-      "tier": "B",
-      "score": 45,
-      "route_node": "msi-knowledge-scout",
-      "signals": [
-        "CONJECTURE_OR_DISPROOF"
-      ],
-      "url": "https://arxiv.org/abs/2612.05244"
-    },
-    {
-      "id": "2612.05309",
-      "cat": "math.AG",
-      "title": "On the generalized Franchetta conjecture for double EPW sextics",
-      "abstract_snippet": "We prove the generalized Franchetta conjecture in codimension 3 and 4 for double EPW sextics. That is, the subgroups of generically defined cycles inside the Chow groups of codimension 3 and 4 inject into cohomology. In particular this provides a new proof of Ferretti's result stating that the Beauville-Voisin conjectu",
-      "decision": "ACCEPT",
-      "tier": "B",
-      "score": 45,
-      "route_node": "msi-knowledge-scout",
-      "signals": [
-        "CONJECTURE_OR_DISPROOF"
-      ],
-      "url": "https://arxiv.org/abs/2612.05309"
-    },
-    {
-      "id": "2612.05732",
-      "cat": "math.CO",
-      "title": "Crossing Numbers in the Annulus Revisited",
-      "abstract_snippet": "Given a drawing of a graph in the plane, one can count the number of crossings in different ways: the crossing number counts the total number of crossings, the pair crossing number counts the number of pairs of edges that cross, and the odd crossing number counts the number of pairs of edges that cross an odd number of",
-      "decision": "ACCEPT",
-      "tier": "B",
-      "score": 45,
-      "route_node": "msi-knowledge-scout",
-      "signals": [
-        "CONJECTURE_OR_DISPROOF"
-      ],
-      "url": "https://arxiv.org/abs/2612.05732"
-    },
-    {
-      "id": "2612.05734",
-      "cat": "cs.LO",
-      "title": "An Alternative Proof in ACL2(r) of Euler's Solution to the Basel Problem",
-      "abstract_snippet": "Leonhard Euler showed in 1735 that the sum of the squares of the reciprocals of the positive integers is exactly pi^2/6. The problem was originally posed in 1650, but it eluded even the greatest mathematical minds of the time, including the Bernoullis, Leibniz, Stirling, and de Moivre. When a young Euler solved this pr",
-      "decision": "ACCEPT",
-      "tier": "B",
-      "score": 45,
-      "route_node": "msi-knowledge-scout",
-      "signals": [
-        "CORE_ALGEBRA_NT_YBE",
-        "EXPLICIT_QUANTITATIVE"
-      ],
-      "url": "https://arxiv.org/abs/2612.05734"
-    },
-    {
-      "id": "2612.05747",
-      "cat": "math.CO",
-      "title": "A Counterexample to the Unimodality of the Shifted Vertex-Nullity Interlace Polynomial",
-      "abstract_snippet": "Let $q_G(x)$ be the vertex-nullity interlace polynomial of a graph $G$. We disprove Arratia, Bollobás and Sorkin's conjecture that $xq_G(1+x)$ has a unimodal coefficient sequence. We give an explicit connected graph on $2976$ vertices and show, by a separate probabilistic argument, that a connected counterexample exist",
-      "decision": "ACCEPT",
-      "tier": "B",
-      "score": 45,
-      "route_node": "msi-knowledge-scout",
-      "signals": [
-        "CONJECTURE_OR_DISPROOF"
-      ],
-      "url": "https://arxiv.org/abs/2612.05747"
-    },
-    {
-      "id": "2612.05824",
-      "cat": "math.LO",
-      "title": "The Settle proof assistant: we can formalise every lecture",
-      "abstract_snippet": "Settle is a new proof assistant designed to be suitable for writing mathematics lectures. Its input uses Python, one of the most popular coding languages. Its output is a usual mathematical text (rendered using LaTeX). The text in the output is generated in parallel with the proof being checked; that is, what the stude",
-      "decision": "ACCEPT",
-      "tier": "B",
-      "score": 45,
-      "route_node": "msi-knowledge-scout",
-      "signals": [
-        "CONJECTURE_OR_DISPROOF"
-      ],
-      "url": "https://arxiv.org/abs/2612.05824"
-    },
-    {
-      "id": "2612.06198",
-      "cat": "quant-ph",
-      "title": "Impossibility of PKE from Quantum Random Oracles via a Strong Aaronson-Ambainis Simulation Theorem",
-      "abstract_snippet": "We prove that public-key encryption (PKE) with classical keys cannot exist in the quantum-accessible random oracle model (QROM), even with imperfect correctness, even if all algorithms make quantum queries and ciphertexts are quantum. Prior barriers to PKE in the QROM either only applied to restricted settings where ce",
-      "decision": "ACCEPT",
-      "tier": "B",
-      "score": 45,
-      "route_node": "msi-knowledge-scout",
-      "signals": [
-        "CONJECTURE_OR_DISPROOF"
-      ],
-      "url": "https://arxiv.org/abs/2612.06198"
-    },
-    {
-      "id": "2612.04424",
-      "cat": "math.GT",
-      "title": "Torsion, quadratic refinements and covers in four-dimensional gauge theory II: Crane--Yetter invariants of pointed categories and torsion backgrounds",
-      "abstract_snippet": "For a closed oriented smooth four-manifold given by a Kirby diagram we express the Pontryagin square on $H^2(X;\\mathbb{Z}_N)$, including the classes with non-zero Bockstein, through the linking matrix of the 2-handles. As a consequence, the Crane--Yetter invariant of the pointed ribbon category $\\mathcal{C}(\\mathbb{Z}_",
+      "id": "2611.28529",
+      "cat": "q-bio.BM",
+      "title": "General-purpose language models are neurosymbolic reasoners able to annotate proteins from sequence",
+      "abstract_snippet": "Determining the function of genes across the tree of life is one of the major challenges in biology. Generative AI approaches to this problem generally fall into two categories: language models trained on biological sequences that are able to predict structure and function from signals in those sequences; and generalis",
       "decision": "ACCEPT",
       "tier": "B",
       "score": 40,
       "route_node": "msi-knowledge-scout",
       "signals": [
-        "CONJECTURE_OR_DISPROOF"
+        "RECORD_BREAKER"
       ],
-      "url": "https://arxiv.org/abs/2612.04424"
+      "url": "https://arxiv.org/abs/2611.28529",
+      "tex_probe": {
+        "tex_cached": true,
+        "tex_files": [
+          "manuscript.tex"
+        ],
+        "tex_lines": 914,
+        "theorems_declared": 0,
+        "conjectures_declared": 0
+      }
+    },
+    {
+      "id": "2611.32347",
+      "cat": "q-bio.BM",
+      "title": "Beyond Hard Tokens: Predictive Memory for Multimodal Protein Generation",
+      "abstract_snippet": "Multimodal protein language models unify sequence and discrete structural tokens via iterative masked decoding, offering a promising paradigm for joint protein design. However, standard decoders rely on a memoryless mask reset at each iteration: only a sparse subset of newly committed hard tokens is carried forward, wh",
+      "decision": "ACCEPT",
+      "tier": "B",
+      "score": 40,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "RECORD_BREAKER"
+      ],
+      "url": "https://arxiv.org/abs/2611.32347",
+      "tex_probe": {
+        "tex_cached": true,
+        "tex_files": [
+          "1_intro.tex",
+          "2_method.tex",
+          "3_results.tex",
+          "4_analysis.tex",
+          "analysis_controls.tex",
+          "experiments.tex"
+        ],
+        "tex_lines": 1541,
+        "theorems_declared": 0,
+        "conjectures_declared": 0
+      }
     },
     {
       "id": "2612.04614",
@@ -921,13 +462,22 @@
       "signals": [
         "RECORD_BREAKER"
       ],
-      "url": "https://arxiv.org/abs/2612.04614"
+      "url": "https://arxiv.org/abs/2612.04614",
+      "tex_probe": {
+        "tex_cached": true,
+        "tex_files": [
+          "interior_tests.tex"
+        ],
+        "tex_lines": 1656,
+        "theorems_declared": 0,
+        "conjectures_declared": 0
+      }
     },
     {
-      "id": "2612.04697",
-      "cat": "cs.CC",
-      "title": "Tight Half-Duplex Communication Bounds with Adversary",
-      "abstract_snippet": "Half-duplex communication complexity with adversary was defined in [Hoover, K., Impagliazzo, R., Mihajlin, I., Smal, A.~V., Half-Duplex Communication Complexity, ISAAC 2018]. Half-duplex communication protocols generalize classical protocols defined by Andrew Yao in [Yao, A.~C.-C., Some Complexity Questions Related to ",
+      "id": "2612.04987",
+      "cat": "math.PR",
+      "title": "Logarithmic Derivatives, Conditional Densities, and Fully Labeled ISDEs",
+      "abstract_snippet": "We establish a general framework for constructing infinite-particle gradient diffusions and fully labeled weak solutions of infinite-dimensional stochastic differential equations (ISDEs) from the logarithmic derivative of a point process. We show that the existence of a logarithmic derivative implies absolute continuit",
       "decision": "ACCEPT",
       "tier": "B",
       "score": 40,
@@ -935,13 +485,46 @@
       "signals": [
         "RECORD_BREAKER"
       ],
-      "url": "https://arxiv.org/abs/2612.04697"
+      "url": "https://arxiv.org/abs/2612.04987",
+      "tex_probe": {
+        "tex_cached": true,
+        "tex_files": [
+          "definitions.tex",
+          "main.tex"
+        ],
+        "tex_lines": 5494,
+        "theorems_declared": 0,
+        "conjectures_declared": 0
+      }
     },
     {
-      "id": "2612.04726",
-      "cat": "cs.LO",
-      "title": "Rely-Guarantee Verification of Queue Locks with Proof Support in Isabelle/HOL",
-      "abstract_snippet": "We present an extension to Isabelle/HOL's built-in rely-guarantee library, used here to verify a hierarchy of queue locks. The extension incorporates recent Isabelle features to enable flexible syntax, assertion annotations, and tactics for both automated and structured proofs. Together, these afford an elegant top-dow",
+      "id": "2612.05685",
+      "cat": "math.PR",
+      "title": "Quantitative Blow-Up and Maximal Solutions for McKean--Vlasov Diffusions",
+      "abstract_snippet": "We study maximal solutions, blow-up, and well-posedness for McKean--Vlasov diffusions. Under a local Lyapunov condition, we construct maximal weak solutions in a prescribed Lyapunov moment class by introducing a concatenation argument for local martingale solutions, while preserving consistency between the processes an",
+      "decision": "ACCEPT",
+      "tier": "B",
+      "score": 40,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "RECORD_BREAKER"
+      ],
+      "url": "https://arxiv.org/abs/2612.05685",
+      "tex_probe": {
+        "tex_cached": true,
+        "tex_files": [
+          "HLS-11.15.tex"
+        ],
+        "tex_lines": 4391,
+        "theorems_declared": 2,
+        "conjectures_declared": 0
+      }
+    },
+    {
+      "id": "2612.05738",
+      "cat": "cs.DM",
+      "title": "A Formalization of Elementary Linear Algebra: Part III",
+      "abstract_snippet": "This is the third installment of an exposition of an ACL2 theory of elementary linear algebra, addressing finite-dimensional vector spaces and linear transformations. Our formalization of these concepts is based on constrained functions. In particular, the notion of a vector space is formalized by an encapsulated set o",
       "decision": "ACCEPT",
       "tier": "B",
       "score": 40,
@@ -949,7 +532,294 @@
       "signals": [
         "FORMAL_OR_EXACT_CERT"
       ],
-      "url": "https://arxiv.org/abs/2612.04726"
+      "url": "https://arxiv.org/abs/2612.05738",
+      "tex_probe": {
+        "tex_cached": true,
+        "tex_files": [
+          "eptcsdata.tex",
+          "linear3.tex"
+        ],
+        "tex_lines": 1028,
+        "theorems_declared": 0,
+        "conjectures_declared": 0
+      }
+    },
+    {
+      "id": "2612.05752",
+      "cat": "cs.LO",
+      "title": "Mechanized Verification of Complex-to-Vector Derivations in a Three-Phase AC Machine Model",
+      "abstract_snippet": "We use ACL2 and ACL2(r) as an independent proof checker for a chain of hand-derived algebraic steps in a vectorial reformulation of the classical complex-domain model of the symmetric three-phase AC machine (Leonhard, Control of Electrical Drives). Complex numbers and planar vectors are represented as pairs of ACL2 num",
+      "decision": "ACCEPT",
+      "tier": "B",
+      "score": 40,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "RECORD_BREAKER"
+      ],
+      "url": "https://arxiv.org/abs/2612.05752",
+      "tex_probe": {
+        "tex_cached": true,
+        "tex_files": [
+          "cayuela-acmotormodel-camera-ready.tex",
+          "eptcsdata.tex"
+        ],
+        "tex_lines": 1024,
+        "theorems_declared": 0,
+        "conjectures_declared": 0
+      }
+    },
+    {
+      "id": "2612.05797",
+      "cat": "hep-th",
+      "title": "Lattice chiral triality and the Maldacena-Ludwig boundary condition in the fermionic Villain model",
+      "abstract_snippet": "Motivated by the fermion-monopole scattering problem, we study how a fermion wavepacket reflects from the Maldacena-Ludwig boundary in an exactly solvable lattice model. Using four copies of the fermionic modified Villain model, we gauge the chiral fermion parity and construct a non-invertible lattice operator that imp",
+      "decision": "ACCEPT",
+      "tier": "B",
+      "score": 40,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "EXPLICIT_QUANTITATIVE",
+        "SPECTRAL_QUANTUM_GAUGE"
+      ],
+      "url": "https://arxiv.org/abs/2612.05797",
+      "tex_probe": {
+        "tex_cached": true,
+        "tex_files": [
+          "main.tex"
+        ],
+        "tex_lines": 1865,
+        "theorems_declared": 0,
+        "conjectures_declared": 0
+      }
+    },
+    {
+      "id": "2612.06030",
+      "cat": "math.PR",
+      "title": "Flow-based Slice Sampling",
+      "abstract_snippet": "We consider slice sampling for approximate sampling from probability distributions that are known only up to a normalizing constant, as they occur, for instance, in Bayesian inference. In slice sampling we need to draw (again approximately) from restrictions of a reference or prior distribution to superlevel sets of th",
+      "decision": "ACCEPT",
+      "tier": "B",
+      "score": 40,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "RECORD_BREAKER"
+      ],
+      "url": "https://arxiv.org/abs/2612.06030",
+      "tex_probe": {
+        "tex_cached": true,
+        "tex_files": [
+          "macros.tex",
+          "samplepaper.tex"
+        ],
+        "tex_lines": 1129,
+        "theorems_declared": 4,
+        "conjectures_declared": 0
+      }
+    },
+    {
+      "id": "2611.27924",
+      "cat": "q-bio.BM",
+      "title": "BioEmu2: Scalable Emulation of Biomolecular Dynamics",
+      "abstract_snippet": "Despite major advances in structure prediction, modelling the motions and interactions that drive biomolecular function at scale remains a central challenge. We introduce BioEmu2, a generative model for atomically resolved biomolecular structures combining static structure prediction, equilibrium sampling and time evol",
+      "decision": "ACCEPT",
+      "tier": "B",
+      "score": 35,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "CONJECTURE_OR_DISPROOF"
+      ],
+      "url": "https://arxiv.org/abs/2611.27924",
+      "tex_probe": {
+        "tex_cached": true,
+        "tex_files": [
+          "main.tex"
+        ],
+        "tex_lines": 1125,
+        "theorems_declared": 0,
+        "conjectures_declared": 0
+      }
+    },
+    {
+      "id": "2612.04806",
+      "cat": "math.AG",
+      "title": "Algebraic surfaces of general type with $p_g=2q-3$",
+      "abstract_snippet": "We prove that every minimal surface $S$ of general type with $p_g(S)=2q(S)-3$ and $q(S)\\geq 6$ admits an irrational pencil of genus at least two and satisfies $K_S^2=8χ(\\mathcal{O}_S)$. Together with the work of Mendes Lopes and Pardini, we give a complete classification of minimal surfaces of general type with $p_g(S)",
+      "decision": "ACCEPT",
+      "tier": "B",
+      "score": 35,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "CONJECTURE_OR_DISPROOF"
+      ],
+      "url": "https://arxiv.org/abs/2612.04806",
+      "tex_probe": {
+        "tex_cached": true,
+        "tex_files": [
+          "surfaces_with_p=2q-3.tex"
+        ],
+        "tex_lines": 779,
+        "theorems_declared": 7,
+        "conjectures_declared": 0
+      }
+    },
+    {
+      "id": "2612.05072",
+      "cat": "cond-mat.stat-mech",
+      "title": "Reorganization of the Subleading Spectrum of Collective Fluctuations across Thermal Phase Transitions",
+      "abstract_snippet": "The divergence of the correlation length and the associated critical scaling near continuous phase transitions are well established; however, how collective fluctuations reorganize across the critical region remains less understood. Using the site resolved Fisher information matrix, we show that the subleading spectrum",
+      "decision": "ACCEPT",
+      "tier": "B",
+      "score": 35,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "CONJECTURE_OR_DISPROOF"
+      ],
+      "url": "https://arxiv.org/abs/2612.05072",
+      "tex_probe": {
+        "tex_cached": true,
+        "tex_files": [
+          "main_revtex42f.tex",
+          "supplement.tex"
+        ],
+        "tex_lines": 766,
+        "theorems_declared": 0,
+        "conjectures_declared": 0
+      }
+    },
+    {
+      "id": "2612.05384",
+      "cat": "math.FA",
+      "title": "Scaled Enflo type is inequivalent to Enflo type in general metric spaces",
+      "abstract_snippet": "The question whether scaled Enflo type implies Enflo type in general metric spaces was posed in [Bull. London Math. Soc. \\textbf{39} (2007), 493--498, Remark~1]. The scale bound for Banach spaces was improved in [Extracta Math. \\textbf{25} (2010), 151--164]. For each \\(p>1\\), we construct a compact path-connected count",
+      "decision": "ACCEPT",
+      "tier": "B",
+      "score": 35,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "CONJECTURE_OR_DISPROOF"
+      ],
+      "url": "https://arxiv.org/abs/2612.05384",
+      "tex_probe": {
+        "tex_cached": true,
+        "tex_files": [
+          "fang1203a_2_.tex"
+        ],
+        "tex_lines": 175,
+        "theorems_declared": 0,
+        "conjectures_declared": 0
+      }
+    },
+    {
+      "id": "2612.05658",
+      "cat": "math.PR",
+      "title": "Partially state-dependent generalized Jackson network and its heavy traffic limit: Nonstandard semimartingale approaches",
+      "abstract_snippet": "Stimulated by the nonstandard semi-martingale approach by Atar and Miyazawa (Math of OR to appear), we incorporate state-dependent dynamics into the generalized Jackson network, GJN for short, and study its heavy-traffic limit. It assumes that the time speeds of exogenous arrival and service processes are functions of ",
+      "decision": "ACCEPT",
+      "tier": "B",
+      "score": 35,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "CONJECTURE_OR_DISPROOF"
+      ],
+      "url": "https://arxiv.org/abs/2612.05658"
+    },
+    {
+      "id": "2612.05741",
+      "cat": "cs.DM",
+      "title": "A Formal Theory of Algebraic Field Extensions",
+      "abstract_snippet": "We present an ACL2 theory of fields and finite dimensional field extensions. The primary challenge of this endeavor is the reification of certain metalogical concepts as logical objects. First, the analysis of towers of field extensions requires the representation of a field, which is normally defined as a pair of oper",
+      "decision": "ACCEPT",
+      "tier": "B",
+      "score": 35,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "FORMAL_OR_EXACT_CERT"
+      ],
+      "url": "https://arxiv.org/abs/2612.05741"
+    },
+    {
+      "id": "2612.05805",
+      "cat": "math.FA",
+      "title": "Essential normality of quotient modules over the bidisk and sub-distinguished variety",
+      "abstract_snippet": "In the present paper, we give a complete characterization of the essential normality of algebraic quotient modules of $H^2(\\mathbb D^2)$, and hence solve the bidisk-version of Arveson-Douglas conjecture. Precisely, let \\(I\\) be a nonzero ideal of \\(\\mathbb C[z,w]\\), and put \\(q_I=GCD(I)\\). We prove that, if \\([q_I]^\\pe",
+      "decision": "ACCEPT",
+      "tier": "B",
+      "score": 35,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "CONJECTURE_OR_DISPROOF"
+      ],
+      "url": "https://arxiv.org/abs/2612.05805"
+    },
+    {
+      "id": "2612.05979",
+      "cat": "hep-th",
+      "title": "Coupling identifiability in cosmological collider physics: Tree protection and loop lifting",
+      "abstract_snippet": "Primordial correlations can reveal heavy-particle masses during inflation, but reconstructing their interactions also requires separating coupling changes from mass shifts. We identify a structural limitation of this reconstruction in a model with two heavy scalar fields. When the light-heavy mixing vector is an eigenv",
+      "decision": "ACCEPT",
+      "tier": "B",
+      "score": 35,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "CONJECTURE_OR_DISPROOF"
+      ],
+      "url": "https://arxiv.org/abs/2612.05979"
+    },
+    {
+      "id": "2612.05981",
+      "cat": "math.FA",
+      "title": "Essential normality and Schatten estimates for polynomial submodules of the Drury--Arveson shift",
+      "abstract_snippet": "We prove Arveson's ungraded Conjecture B and dimension-dependent Schatten estimates for polynomial submodules of the finite-multiplicity Drury-Arveson shift, without a homogeneity assumption on the generators. If the algebraic quotient has positive support dimension $κ$, its coordinate commutators belong to $\\mathcal{S",
+      "decision": "ACCEPT",
+      "tier": "B",
+      "score": 35,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "CONJECTURE_OR_DISPROOF"
+      ],
+      "url": "https://arxiv.org/abs/2612.05981"
+    },
+    {
+      "id": "2612.05983",
+      "cat": "math.GT",
+      "title": "Integer linking numbers and tameness of curves in \\(\\mathbb{R}^3\\)",
+      "abstract_snippet": "In 1969, Gillman conjectured that the nonzero integer linking suffices in his tameness theorem for simple closed curves in \\(\\mathbb{R}^3\\) that bound an embedded disk and have a zero-dimensional wild set. We confirm this conjecture. In fact, if the locally tame points are dense, any simple closed curve admitting arbit",
+      "decision": "ACCEPT",
+      "tier": "B",
+      "score": 35,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "CONJECTURE_OR_DISPROOF"
+      ],
+      "url": "https://arxiv.org/abs/2612.05983"
+    },
+    {
+      "id": "2612.06097",
+      "cat": "cs.IT",
+      "title": "Quantum entropies violate classical entropy inequalities without entanglement",
+      "abstract_snippet": "We show that there exist fully separable states whose entropy vectors cannot be approximated arbitrarily well by classical entropy vectors. We prove the separation by exhibiting a fully separable state that violates a balanced classical entropy inequality, disproving the conjecture of Cadney, Linden and Winter. One app",
+      "decision": "ACCEPT",
+      "tier": "B",
+      "score": 35,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "CONJECTURE_OR_DISPROOF"
+      ],
+      "url": "https://arxiv.org/abs/2612.06097"
+    },
+    {
+      "id": "2612.06163",
+      "cat": "cs.DS",
+      "title": "Deterministic Combinatorial $k$-Dyck Edit Distance in $O(n)+\\widetilde{O}(k^3)$ Time",
+      "abstract_snippet": "We give a deterministic combinatorial algorithm for $k$-Dyck edit distance in $O(n+k^3\\log^2(2+k))$ time and $O(n+k^3)$ space, returning the exact distance if at most $k$ and $k+1$ otherwise. We improve the parameter exponent from $4.5$ to $3$, ignoring subpolynomial factors, and from $5$ to $3$ among combinatorial alg",
+      "decision": "ACCEPT",
+      "tier": "B",
+      "score": 35,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "CONJECTURE_OR_DISPROOF"
+      ],
+      "url": "https://arxiv.org/abs/2612.06163"
     }
   ]
 }
