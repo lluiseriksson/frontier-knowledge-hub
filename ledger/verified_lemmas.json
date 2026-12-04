@@ -129103,6 +129103,18 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "cbd38f4111a3c84be5270809ddcf95fb0889fcd488a3aa18dfe8e49d750713f9"
+    },
+    {
+      "id": "LEM-2026-12-04-333315774",
+      "date": "2026-12-04",
+      "paper": "arXiv:2611.37642",
+      "name": "convex_symm_bernstein_cauchy_binet_bound",
+      "statement": "For any convex symmetric class F subset B(D), Cauchy-Binet minor bounding yields e_{8n-1}^det(S,F) <= 32n * b_{4n-1}(F) while randomized algorithms satisfy e_n^ran(S,F) >= b_{4n-1}(F)/(700n) for n>=50, proving e_{8n-1}^det(S,F) <= 22400*n^2 * e_n^ran(S,F).",
+      "verifier": "contributions/2026-12-04_convex_symm_opt_gap/verify_convex_symm_opt_gap.py",
+      "lean_file": "contributions/2026-12-04_convex_symm_opt_gap/ConvexSymmOptGap.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "40a7af8b9312dca9aedc605e61919ac42c4bda5f7b2106d3f0fcd928b47da817"
     }
   ],
   "updated_at": "2026-12-04T22:26:58Z",
