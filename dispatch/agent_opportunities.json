@@ -32808,6 +32808,19 @@
       "certificate_sha256": "d95c1180a79f92574b12d9fc0304fb789aa8cf4bcca3980ada624da408c3a912",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-04-3353",
+      "date": "2026-12-04",
+      "paper": "arXiv:2611.39954",
+      "title": "Complete Resolution of Regular 5-Dimensional Alternative Clifford Centers in Characteristic 2",
+      "domain": "math.RA",
+      "status": "verified",
+      "contribution": "contributions/2026-12-04_alternative_clifford_char2_dim5/NOTE.md",
+      "summary": "Completely resolves the open problem in Section 1 (p. 3) of arXiv:2611.39954 (regular 5-dim forms q = q_0 perp <a> in char 2): (1) Constructs the explicit global polynomial presentation R_q = R_{q0}[X1,Y1,X2,Y2,s3]/I_5 (4 linear syzygies + 1 quadratic equation p12*X2*Y2 + p34*X1*Y1 + (1+c)*X2*Y1 + c*X1*Y2 + s3^2 + a3 = 0) via exact partition of unity B(F1,F4)+B(F2,F3)=1 on V_1^perp, symbolically verified + all 15 Plucker relations checked across 100 GF(32) frames & all GF(2) points; (2) Proves R_q is a normal (R_1+S_2), geometrically integral domain of pure dim 6, NOT smooth (codim-2 smooth A_1 singular locus isomorphic to Spec(R_{q0})), so O_q is always semiprime while A(q) is semiprime iff a not in F^2; (3) Proves exact F_{2^k} point counts #X_4=Q^4+Q^2 (Arf-independent) and #X_5=Q^6+Q^4 (dim C^{oct}=8(Q^6+Q^4)), plus audits odd char p=3,5,7 and Section 8.1 pi(c')=-8*omega. Python ALL PASS (59 ms) + 20/20 Lean 4.36.0 (0 Classical.choice, 13 axiom-free).",
+      "certificate_sha256": "0ce696d02558d474af6fb0c772301716265451b82311270bafaf71719dda1336",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
   "updated_at": "2026-12-04T04:51:44Z",

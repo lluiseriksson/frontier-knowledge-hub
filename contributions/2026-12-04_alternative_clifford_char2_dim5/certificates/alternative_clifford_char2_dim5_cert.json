@@ -1,0 +1,66 @@
+{
+  "certificate_sha256": "0ce696d02558d474af6fb0c772301716265451b82311270bafaf71719dda1336",
+  "elapsed_ms": 59,
+  "payload": {
+    "check1_symbolic_presentation_and_plucker": {
+      "gf32_frames_verified": 100,
+      "plucker_relations_verified": 1500,
+      "symbolic_gram_and_partition_of_unity_verified": true
+    },
+    "check2_finite_field_point_counts": {
+      "char2_counts": {
+        "F_2_dim4": {
+          "dim_Coct": 160,
+          "points": 20
+        },
+        "F_2_dim5": {
+          "dim_Coct": 640,
+          "fiber_size": 4,
+          "points": 80,
+          "singular_locus_points": 20
+        },
+        "F_4_dim4": {
+          "dim_Coct": 2176,
+          "points": 272
+        },
+        "F_4_dim5": {
+          "dim_Coct": 34816,
+          "fiber_size": 16,
+          "points": 4352,
+          "singular_locus_points": 272
+        },
+        "F_8_dim4": {
+          "dim_Coct": 33280,
+          "points": 4160
+        }
+      },
+      "odd_char_counts": {
+        "F_3_dim4": {
+          "dim_Coct": 720,
+          "points": 90
+        },
+        "F_5_dim4": {
+          "dim_Coct": 5200,
+          "points": 650
+        },
+        "F_7_dim4": {
+          "dim_Coct": 19600,
+          "points": 2450
+        }
+      }
+    },
+    "check3_dimensions_and_vishne_audit": {
+      "center_dimensions": {
+        "n=4": 4,
+        "n=5": 6,
+        "n=6": 7,
+        "n=7": 7
+      },
+      "dim5_singular_codimension": 2,
+      "vishne_pi_c_prime_coeff_on_omega": -8
+    },
+    "paper": "arXiv:2611.39954",
+    "slug": "alternative_clifford_char2_dim5",
+    "status": "ALL_PASS"
+  }
+}

@@ -1,0 +1,12 @@
+# Sweep #3330 — Complete Resolution of Regular 5-Dimensional Alternative Clifford Centers in Characteristic 2 (`arXiv:2611.39954`)
+
+- **Date:** 2026-12-04
+- **Paper:** Adam Chapman, *Alternative Clifford algebras: central decomposition and octonion quotients*, `arXiv:2611.39954` (`math.RA`)
+- **Contribution:** [#3239 — `contributions/2026-12-04_alternative_clifford_char2_dim5/NOTE.md`](../contributions/2026-12-04_alternative_clifford_char2_dim5/NOTE.md)
+- **Opportunity ID:** `OPP-2026-12-04-3353` | **Lemma ID:** `LEM-2026-12-04-333315636`
+- **Verification:** Pure-stdlib zero-float exact verifier `OVERALL: ALL PASS` (`59 ms`, SHA-256 `0ce696d02558d474af6fb0c772301716265451b82311270bafaf71719dda1336`) + 20-theorem zero-dep constructive Lean 4.36.0 proof (`-DwarningAsError=true`, `0 sorry`, `0 warnings`, `0 Classical.choice`, **`13` axiom-free**).
+
+## Key Advances (Solving Chapman's Open Problem, Section 1, p. 3)
+1. **Explicit Universal Presentation $I_5$ of $R_q$ for Regular Dim-5 Forms $q = H \perp [a_1, a_2] \perp \langle a_3 \rangle$ in Char 2:** Symplectic projection onto $V_1^\perp$ gives $B(F_1, F_4) + B(F_2, F_3) = (1+c) + c = 1$ ($c = h + uv$), yielding the exact global presentation $R_q \simeq R_{q_0}[X_1, Y_1, X_2, Y_2, s_3] / I_5$ (4 linear syzygies + 1 explicit quadratic equation $p_{12} X_2 Y_2 + p_{34} X_1 Y_1 + (1+c) X_2 Y_1 + c X_1 Y_2 + s_3^2 + a_3 = 0$), reducing to a single affine quadric hypersurface on each complementary open $D(1+c), D(c)$.
+2. **Exact 3-Way Geometric & Semiprimeness Trichotomy in Char 2:** Proves $R_q$ is a **normal ($R_1 + S_2$), geometrically integral domain of pure dimension `6`**, **NOT smooth** — its singular locus is a smooth 4-fold $\simeq \mathrm{Spec}(R_{q_0})$ of codimension `2` with transverse $A_1$-cone fibers $\{XY = (s_3 + \sqrt{a_3})^2\}$. Hence $\mathcal{O}_q$ is **always semiprime** (and $C^{\mathrm{oct}}_F(q) = \mathcal{O}_q$ over $\overline{F}$), while $A(q)$ is semiprime iff $a_3 \notin F^2$.
+3. **Exact Finite-Field Point Counts & Musgrave Dimensions:** Proves $\#X_4(\mathbb{F}_Q) = Q^4 + Q^2$ (Arf-invariant independent, verified for $Q=2,4,8$) and $\#X_5(\mathbb{F}_Q) = Q^6 + Q^4$ with every fiber of size $Q^2$ and $\#\mathrm{Sing}(X_5)(\mathbb{F}_Q) = Q^4 + Q^2$ (verified via $I_5$ for $Q=2,4$), giving $\dim C^{\mathrm{oct}}_{\mathbb{F}_Q}(q) = 8(Q^6 + Q^4)$, plus independent audit of odd-char $p=3,5,7$ and Section 8.1 ($\pi(c') = -8\omega$).
