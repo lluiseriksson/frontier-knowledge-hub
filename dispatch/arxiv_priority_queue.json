@@ -1,0 +1,654 @@
+{
+  "generated_utc": "2026-12-04T17:24:06Z",
+  "elapsed_ms": 92468,
+  "categories_swept": 24,
+  "known_hub_ids": 4686,
+  "ov0_scanned": 387,
+  "rejected_noise": 12,
+  "dropped_low_signal": 278,
+  "accepted_count": 97,
+  "routing_summary": {
+    "msi-knowledge-scout": 95,
+    "lenovo-ym": 1,
+    "pc-main": 1,
+    "airr-mito": 0
+  },
+  "top_queue": [
+    {
+      "id": "2612.04863",
+      "cat": "math.NT",
+      "title": "The (1 + 1.745928) Bound in Goldbach's Problem via a Quadratic Refinement of Chen's Weight",
+      "abstract_snippet": "For every sufficiently large even integer \\(N\\), at least \\(1.98819H_N\\) primes \\(p<N\\) leave a remainder \\(N-p\\ge2\\) with at most two prime factors counted with multiplicity. At least \\((1/400000)H_N\\) prime summands admit \\(N=p+rq\\), with \\(q\\) prime, \\(r=1\\) or prime, and \\(r\\le q^{0.745928}\\). Here \\(H_N=C(N)N/(\\lo",
+      "decision": "ACCEPT",
+      "tier": "S",
+      "score": 105,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "FORMAL_OR_EXACT_CERT",
+        "CORE_ALGEBRA_NT_YBE",
+        "EXPLICIT_QUANTITATIVE"
+      ],
+      "url": "https://arxiv.org/abs/2612.04863",
+      "tex_probe": {
+        "tex_cached": true,
+        "tex_files": [
+          "Goldbach_1745928_V9.4_EN.tex"
+        ],
+        "tex_lines": 742,
+        "theorems_declared": 16,
+        "conjectures_declared": 0
+      }
+    },
+    {
+      "id": "2612.04734",
+      "cat": "math.NT",
+      "title": "The large sieve with power and polynomial moduli over Fq[t]: Bezout's theorem and ramification",
+      "abstract_snippet": "We study the large sieve inequality over $\\mathbb{F}_q[t]$ for the moduli $F(n)$, where $F$ is a polynomial of degree $k\\ge 2$ with coefficients in $\\mathbb{F}_q[t]$ and $n$ runs over the monic polynomials of degree at most $Q_0$. Put $Q=q^{Q_0}$, let $N$ be the number of terms of the sums that are sieved, and let $D_F",
+      "decision": "ACCEPT",
+      "tier": "S",
+      "score": 95,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "CONJECTURE_OR_DISPROOF",
+        "CORE_ALGEBRA_NT_YBE"
+      ],
+      "url": "https://arxiv.org/abs/2612.04734",
+      "tex_probe": {
+        "tex_cached": true,
+        "tex_files": [
+          "power_polynomial_moduli_Fq_2Dec_arxiv_v3.tex"
+        ],
+        "tex_lines": 1679,
+        "theorems_declared": 24,
+        "conjectures_declared": 1
+      }
+    },
+    {
+      "id": "2612.05587",
+      "cat": "cs.DS",
+      "title": "Refuting the Set Cover Conjecture via Decision Sparsification",
+      "abstract_snippet": "In \\textup{\\textsc{Set Cover}} we are given a universe of $n$ elements, a family of $m$ sets, and a budget $t$, and we must decide whether at most $t$ sets cover the universe. We study instances in which every set has at most $k$ elements. Our main tool is a \\emph{decision sparsifier}. Fix one minimum cover $\\mathcal{C",
+      "decision": "ACCEPT",
+      "tier": "S",
+      "score": 95,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "CONJECTURE_OR_DISPROOF",
+        "EXPLICIT_QUANTITATIVE"
+      ],
+      "url": "https://arxiv.org/abs/2612.05587",
+      "tex_probe": {
+        "tex_cached": true,
+        "tex_files": [
+          "main.tex"
+        ],
+        "tex_lines": 1015,
+        "theorems_declared": 23,
+        "conjectures_declared": 2
+      }
+    },
+    {
+      "id": "2612.05761",
+      "cat": "math.CO",
+      "title": "Sharp quadratic and cubic Turan thresholds for regular partitions",
+      "abstract_snippet": "We determine the sharp log-concavity threshold for $k$-regular partitions for every $k\\ge10$, and the sharp third-order Turán threshold for every $k\\ge6$. Together with earlier work this gives both thresholds for every $k\\ge2$. They agree permanently with the ordinary partition thresholds $26$ and $95$ starting at $k=3",
+      "decision": "ACCEPT",
+      "tier": "S",
+      "score": 95,
+      "route_node": "pc-main",
+      "signals": [
+        "RECORD_BREAKER",
+        "CONJECTURE_OR_DISPROOF"
+      ],
+      "url": "https://arxiv.org/abs/2612.05761",
+      "tex_probe": {
+        "tex_cached": true,
+        "tex_files": [
+          "Regular_Partitions_Turan.tex"
+        ],
+        "tex_lines": 404,
+        "theorems_declared": 4,
+        "conjectures_declared": 3
+      }
+    },
+    {
+      "id": "2612.05799",
+      "cat": "math.FA",
+      "title": "The sharp fixed-point threshold for uniformly Lipschitzian maps on Hilbert and CAT(0) spaces",
+      "abstract_snippet": "We resolve the Goebel--Kirk problem of determining the sharp fixed-point threshold for uniformly Lipschitzian mappings in real Hilbert spaces. Every self-map $T$ of a nonempty bounded closed convex subset of such a space has a fixed point if $\\sup_{n\\geq 1}\\operatorname{Lip}(T^n)<π/2$. Baillon's fixed-point-free exampl",
+      "decision": "ACCEPT",
+      "tier": "S",
+      "score": 95,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "RECORD_BREAKER",
+        "CONJECTURE_OR_DISPROOF"
+      ],
+      "url": "https://arxiv.org/abs/2612.05799",
+      "tex_probe": {
+        "tex_cached": true,
+        "tex_files": [
+          "main.tex"
+        ],
+        "tex_lines": 827,
+        "theorems_declared": 8,
+        "conjectures_declared": 0
+      }
+    },
+    {
+      "id": "2612.05838",
+      "cat": "math.CO",
+      "title": "Sharp Leaf Bounds and Intrinsic Distances for Merge Trees",
+      "abstract_snippet": "The interleaving distance $d_I$ on merge trees is intrinsic, but the paths that realize it may pass through trees with many more leaves than their endpoints. For finite merge trees $T,S$ and an integer $k$ at least the number of leaves of either endpoint, let $d_k(T,S)$ be the infimum of the $d_I$-lengths of paths from",
+      "decision": "ACCEPT",
+      "tier": "S",
+      "score": 90,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "RECORD_BREAKER",
+        "CONJECTURE_OR_DISPROOF"
+      ],
+      "url": "https://arxiv.org/abs/2612.05838",
+      "tex_probe": {
+        "tex_cached": true,
+        "tex_files": [
+          "Sharp_Leaf_Bounds_Merge_Trees.tex"
+        ],
+        "tex_lines": 1130,
+        "theorems_declared": 31,
+        "conjectures_declared": 0
+      }
+    },
+    {
+      "id": "2612.05982",
+      "cat": "math.FA",
+      "title": "Regularized Dirichlet traces: stability of the ball and boundary corrections",
+      "abstract_snippet": "Dostanić evaluated the regularized trace of the inverse Dirichlet Laplacian on bounded convex planar domains with analytic boundary of positive curvature in terms of conformal radius. We extend his formula to every bounded planar open set and prove its analogue for the critical power \\(P_Ω^{-d/2}\\) in every dimension \\",
+      "decision": "ACCEPT",
+      "tier": "S",
+      "score": 90,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "RECORD_BREAKER",
+        "EXPLICIT_QUANTITATIVE",
+        "SPECTRAL_QUANTUM_GAUGE"
+      ],
+      "url": "https://arxiv.org/abs/2612.05982",
+      "tex_probe": {
+        "tex_cached": true,
+        "tex_files": [
+          "main.tex"
+        ],
+        "tex_lines": 1508,
+        "theorems_declared": 9,
+        "conjectures_declared": 0
+      }
+    },
+    {
+      "id": "2612.04961",
+      "cat": "cond-mat.stat-mech",
+      "title": "Fast Exact Local-Quench Dynamics via Toeplitz Principal Minors",
+      "abstract_snippet": "We uncover a hidden principal-minor structure in the exact determinant representation of Gaussian local-quench dynamics: the entire real-time response is encoded in the leading principal minors of a single block-Toeplitz matrix. Conventional direct-determinant approaches fail to exploit this structure and instead evalu",
+      "decision": "ACCEPT",
+      "tier": "S",
+      "score": 85,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "CONJECTURE_OR_DISPROOF",
+        "CORE_ALGEBRA_NT_YBE",
+        "SPECTRAL_QUANTUM_GAUGE"
+      ],
+      "url": "https://arxiv.org/abs/2612.04961",
+      "tex_probe": {
+        "tex_cached": true,
+        "tex_files": [
+          "Maintext_F7.tex"
+        ],
+        "tex_lines": 478,
+        "theorems_declared": 0,
+        "conjectures_declared": 0
+      }
+    },
+    {
+      "id": "2612.05763",
+      "cat": "math.CO",
+      "title": "Mahonian pattern functions, nonnegative and integral representations",
+      "abstract_snippet": "We study representations of Mahonian permutation statistics as real linear combinations of vincular patterns. We show that every Mahonian function having a nonnegative real open d-expression has a nonnegative integral open d-expression, where open patterns can begin and end anywhere in a permutation. Thus the fourteen ",
+      "decision": "ACCEPT",
+      "tier": "S",
+      "score": 85,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "RECORD_BREAKER",
+        "FORMAL_OR_EXACT_CERT"
+      ],
+      "url": "https://arxiv.org/abs/2612.05763",
+      "tex_probe": {
+        "tex_cached": true,
+        "tex_files": [
+          "mahonian-pattern-functions-final.tex"
+        ],
+        "tex_lines": 2490,
+        "theorems_declared": 24,
+        "conjectures_declared": 0
+      }
+    },
+    {
+      "id": "2612.05894",
+      "cat": "cs.IT",
+      "title": "Achieving Order-Optimal Matrix Completion via Nuclear Norm Minimization",
+      "abstract_snippet": "Low-rank matrix completion seeks to recover an unknown $n\\times n$ matrix $M$ of rank $r$ from a small random sample of its entries. Exact recovery is impossible in general unless the singular spaces of $M$ are spread out across coordinates, as measured by the coherence $μ$ of its row and column spaces. For nuclear nor",
+      "decision": "ACCEPT",
+      "tier": "S",
+      "score": 85,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "RECORD_BREAKER",
+        "FORMAL_OR_EXACT_CERT"
+      ],
+      "url": "https://arxiv.org/abs/2612.05894",
+      "tex_probe": {
+        "tex_cached": true,
+        "tex_files": [
+          "matrix_completion_jmlr.tex"
+        ],
+        "tex_lines": 750,
+        "theorems_declared": 13,
+        "conjectures_declared": 0
+      }
+    },
+    {
+      "id": "2612.04559",
+      "cat": "cs.IT",
+      "title": "On the Structure and Geometry of the Ingleton Region for Pairs of Random Variables",
+      "abstract_snippet": "Investigating the Ingleton expression for four random variables is a notoriously difficult problem in information theory. When the two primary variables are fixed, the Ingleton value is, up to a constant shift, the sum of two conditional and one unconditional mutual information terms determined by the auxiliary variabl",
+      "decision": "ACCEPT",
+      "tier": "S",
+      "score": 80,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "RECORD_BREAKER",
+        "CONJECTURE_OR_DISPROOF"
+      ],
+      "url": "https://arxiv.org/abs/2612.04559",
+      "tex_probe": {
+        "tex_cached": true,
+        "tex_files": [
+          "paper.tex"
+        ],
+        "tex_lines": 2369,
+        "theorems_declared": 0,
+        "conjectures_declared": 0
+      }
+    },
+    {
+      "id": "2612.04412",
+      "cat": "cs.DM",
+      "title": "Small Ramsey numbers in Lean",
+      "abstract_snippet": "We present a Lean 4 development, built on Mathlib, that proves the small two-colour Ramsey numbers $R(3,3)=6$, $R(3,4)=9$, $R(3,5)=14$, $R(4,4)=18$ and $R(3,3,3)=17$ from the definition, together with $R(3,6)=18$, which to our knowledge had not been formalized before - its upper bound is proved without any computer sea",
+      "decision": "ACCEPT",
+      "tier": "A",
+      "score": 70,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "FORMAL_OR_EXACT_CERT",
+        "CORE_ALGEBRA_NT_YBE"
+      ],
+      "url": "https://arxiv.org/abs/2612.04412",
+      "tex_probe": {
+        "tex_cached": true,
+        "tex_files": [
+          "main.tex"
+        ],
+        "tex_lines": 1119,
+        "theorems_declared": 6,
+        "conjectures_declared": 0
+      }
+    },
+    {
+      "id": "2612.05957",
+      "cat": "math.PR",
+      "title": "Sharp Berry-Esseen bounds for weakly dependent sums under Bartlett studentization",
+      "abstract_snippet": "In this paper, we study normal approximation for sums of centered, weakly dependent random variables studentized by the Bartlett variance estimator, allowing for nonstationarity and two-sided dependence. Suppose that the third absolute moments are uniformly bounded and that the variances of block sums admit a common lo",
+      "decision": "ACCEPT",
+      "tier": "A",
+      "score": 70,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "RECORD_BREAKER",
+        "EXPLICIT_QUANTITATIVE"
+      ],
+      "url": "https://arxiv.org/abs/2612.05957"
+    },
+    {
+      "id": "2612.06240",
+      "cat": "cs.DS",
+      "title": "Algorithms and Lower Bounds for Online Demand Strip Packing",
+      "abstract_snippet": "In online demand strip packing, each arriving job has a duration and a positive demand and must immediately receive an irrevocable interval within a common time horizon. The objective is to minimize peak demand. We analyze alternating First Fit with geometric demand classes and obtain an absolute competitive ratio of \\",
+      "decision": "ACCEPT",
+      "tier": "A",
+      "score": 70,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "RECORD_BREAKER",
+        "EXPLICIT_QUANTITATIVE"
+      ],
+      "url": "https://arxiv.org/abs/2612.06240"
+    },
+    {
+      "id": "2612.04427",
+      "cat": "cs.DM",
+      "title": "Deterministic Exact Matching in Subexponential Time",
+      "abstract_snippet": "In 1982 Papadimitriou and Yannakakis posed the Exact Matching problem: given a graph with red and blue edges and an integer $k$, decide whether it has a perfect matching with exactly $k$ red edges. Mulmuley, Vazirani, and Vazirani (1987) placed Exact Matching in $\\mathrm{RNC} \\subseteq \\mathrm{RP}$, yet on general $n$-",
+      "decision": "ACCEPT",
+      "tier": "A",
+      "score": 65,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "FORMAL_OR_EXACT_CERT",
+        "EXPLICIT_QUANTITATIVE"
+      ],
+      "url": "https://arxiv.org/abs/2612.04427"
+    },
+    {
+      "id": "2612.04693",
+      "cat": "cs.LO",
+      "title": "A Tactic-Based Prover for Dependent Session Types: Exploiting Curry-Howard to Develop Correct-by-Construction Concurrent Processes",
+      "abstract_snippet": "STILL is an interactive, tactic-based theorem prover for dependent session types with polymorphism and coinduction. Under the Curry-Howard correspondence between session types and intuitionistic linear logic, propositions are session types and proofs are processes, so STILL extracts correct-by-construction $π$-calculus",
+      "decision": "ACCEPT",
+      "tier": "A",
+      "score": 65,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "CONJECTURE_OR_DISPROOF",
+        "FORMAL_OR_EXACT_CERT"
+      ],
+      "url": "https://arxiv.org/abs/2612.04693"
+    },
+    {
+      "id": "2612.04977",
+      "cat": "math.NT",
+      "title": "Rational Hodge splitting and Galois uniqueness for a Hulek-Verrill threefold",
+      "abstract_snippet": "Calabi-Yau threefolds with (3,0) and (0,3) parts of the middle cohomology spanning a plane over $\\mathbb{Q}$ are special. In string theory they give rank-two attractor points, which are expected to be rare and to be governed by modular forms. In a quotient of the Hulek-Verrill family, numerical evidence singles out the",
+      "decision": "ACCEPT",
+      "tier": "A",
+      "score": 65,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "CONJECTURE_OR_DISPROOF",
+        "EXPLICIT_QUANTITATIVE"
+      ],
+      "url": "https://arxiv.org/abs/2612.04977"
+    },
+    {
+      "id": "2612.05172",
+      "cat": "cs.DS",
+      "title": "Asymptotically Sharp Bounds for Zero-Cyclic Equalization of Binary Words",
+      "abstract_snippet": "We study simultaneous insertion of zeros into two binary words of equal length and Hamming weight, to make the resulting words equal up to cyclic rotation. Using cyclic $0$-gap vectors, we formulate the problem as an integral transport problem on a directed multigraph. For binary words $u, v \\in \\{0, 1\\}^n$ of common H",
+      "decision": "ACCEPT",
+      "tier": "A",
+      "score": 65,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "RECORD_BREAKER",
+        "EXPLICIT_QUANTITATIVE"
+      ],
+      "url": "https://arxiv.org/abs/2612.05172"
+    },
+    {
+      "id": "2612.05568",
+      "cat": "math.CO",
+      "title": "Strong uniformity of integral representation zeta functions of forest quivers",
+      "abstract_snippet": "We compute integral representation zeta functions of forest quivers, i.e. quivers whose underlying undirected graphs are forests, defined over global and local number rings. We prove that global such zeta functions are strongly uniform: their local Euler factors are given by a single rational function, independent of t",
+      "decision": "ACCEPT",
+      "tier": "A",
+      "score": 65,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "CONJECTURE_OR_DISPROOF",
+        "CORE_ALGEBRA_NT_YBE"
+      ],
+      "url": "https://arxiv.org/abs/2612.05568"
+    },
+    {
+      "id": "2612.05731",
+      "cat": "cs.LO",
+      "title": "A Mechanical Proof of Stirling's Approximation in ACL2(r)",
+      "abstract_snippet": "Stirling's approximation to the factorial function is used extensively in science, appearing, for example, in thermal physics, where it is used to calculate entropy. It is also relevant to computer science, where it can be used to estimate the log of the factorial function, resulting in the familiar O(n log n) bound fo",
+      "decision": "ACCEPT",
+      "tier": "A",
+      "score": 65,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "FORMAL_OR_EXACT_CERT",
+        "CORE_ALGEBRA_NT_YBE"
+      ],
+      "url": "https://arxiv.org/abs/2612.05731"
+    },
+    {
+      "id": "2612.05902",
+      "cat": "math-ph",
+      "title": "Edge Fluctuations in Quantum Spin Chains",
+      "abstract_snippet": "We study edge fluctuations in the free expansion of a Bernoulli reservoir with particle density $0\\leqν\\leq1$ into the vacuum of the XXZ spin chain. We construct extended annihilation operators that reduce to Jordan--Wigner fermions in the free-fermion limit and retain one-particle dynamics in the presence of interacti",
+      "decision": "ACCEPT",
+      "tier": "A",
+      "score": 65,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "CONJECTURE_OR_DISPROOF",
+        "EXPLICIT_QUANTITATIVE"
+      ],
+      "url": "https://arxiv.org/abs/2612.05902"
+    },
+    {
+      "id": "2612.05974",
+      "cat": "cond-mat.stat-mech",
+      "title": "Coarsening of Emergent Chiral Order in a Frustrated Triangular-Lattice Magnet",
+      "abstract_snippet": "Four-spin exchange on the triangular lattice stabilizes a noncoplanar tetrahedral ground state, in which the spins point toward the four vertices of a tetrahedron. Although long-range magnetic order is absent at any nonzero temperature in this two-dimensional model, the handedness of the spin arrangement can still orde",
+      "decision": "ACCEPT",
+      "tier": "A",
+      "score": 65,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "RECORD_BREAKER",
+        "EXPLICIT_QUANTITATIVE"
+      ],
+      "url": "https://arxiv.org/abs/2612.05974"
+    },
+    {
+      "id": "2611.33985",
+      "cat": "q-bio.BM",
+      "title": "MolGPAO: Molecular Generative Pre-trained Autoregressive Octrees with Seamless Speculative Decoding",
+      "abstract_snippet": "Autoregressive generation over adaptive three-dimensional octrees offers an intrinsic $\\mathcal{O}(N \\log N)$ spatial sparsity advantage over dense $\\mathcal{O}(N^2)$ diffusion and flow-matching models on large drug-like molecules. In practice, however, unbonded octree autoregressive models have trailed explicit-bond f",
+      "decision": "ACCEPT",
+      "tier": "A",
+      "score": 60,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "RECORD_BREAKER",
+        "EXPLICIT_QUANTITATIVE"
+      ],
+      "url": "https://arxiv.org/abs/2611.33985"
+    },
+    {
+      "id": "2612.04705",
+      "cat": "math.NT",
+      "title": "On the number of octic $D_8$ fields with bounded discriminant containing $\\mathbb{Q}(i)$",
+      "abstract_snippet": "We establish that the number of octic extensions $F/\\mathbb{Q}$ containing $\\mathbb{Q}(i)$ whose Galois closure has Galois group $D_8$, the dihedral group of order $16$, with ${\\rm disc}(F) \\leq X$ is asymptotic to $c X^{1/3}$ as $X \\rightarrow \\infty$. This is an example of the twisted number field counting conjecture",
+      "decision": "ACCEPT",
+      "tier": "A",
+      "score": 60,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "CONJECTURE_OR_DISPROOF",
+        "EXPLICIT_QUANTITATIVE"
+      ],
+      "url": "https://arxiv.org/abs/2612.04705"
+    },
+    {
+      "id": "2612.04869",
+      "cat": "cs.IT",
+      "title": "The Budget Decides the Drafter: Cross-Entropy Rates for Speculative Decoding",
+      "abstract_snippet": "Speculative decoding lets a small drafter propose tokens that a large target model verifies without changing its output distribution. Serving systems run one drafter at budgets from three-token chains to trees of hundreds of nodes, yet drafters are trained and compared with a single number. We show that the right numbe",
+      "decision": "ACCEPT",
+      "tier": "A",
+      "score": 60,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "RECORD_BREAKER",
+        "EXPLICIT_QUANTITATIVE"
+      ],
+      "url": "https://arxiv.org/abs/2612.04869"
+    },
+    {
+      "id": "2612.05016",
+      "cat": "cs.LO",
+      "title": "Do dive planners keep their own gradient factors? An audit of four open-source decompression codes with Lean-proved endpoint theorems",
+      "abstract_snippet": "Planners implementing the Bühlmann ZHL-16C model with gradient factors (GF) are rarely tested against their own settings. We asked whether four open-source planners (dive-deco, OSTC4, hwOS, Subsurface) keep the GF line reconstructed from their settings and reported anchor depths, and which code is responsible when they",
+      "decision": "ACCEPT",
+      "tier": "A",
+      "score": 60,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "FORMAL_OR_EXACT_CERT",
+        "EXPLICIT_QUANTITATIVE"
+      ],
+      "url": "https://arxiv.org/abs/2612.05016"
+    },
+    {
+      "id": "2612.05526",
+      "cat": "cs.DS",
+      "title": "Tight Bounds for Online TSP on the Half-Line",
+      "abstract_snippet": "A server starts at the origin of the nonnegative half-line. Requests specify locations and release times. The server moves at speed at most one and may finish anywhere. We prove that the optimal deterministic competitive ratio for minimizing the last service time is the unique positive root $c$ of $4c^4+3c^2-16c-12=0$,",
+      "decision": "ACCEPT",
+      "tier": "A",
+      "score": 60,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "RECORD_BREAKER",
+        "EXPLICIT_QUANTITATIVE"
+      ],
+      "url": "https://arxiv.org/abs/2612.05526"
+    },
+    {
+      "id": "2612.05835",
+      "cat": "cs.CC",
+      "title": "New Perspectives on Depth-2 Linear Circuits",
+      "abstract_snippet": "A compatibility test asks whether an array of one list is compatible, position by position, with an array of another. Orthogonal Vectors is one; the representation technique reduces subset sum and its generalizations to such tests. We propose depth-2 linear circuits, factorizations of the compatibility matrix in which ",
+      "decision": "ACCEPT",
+      "tier": "A",
+      "score": 60,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "FORMAL_OR_EXACT_CERT",
+        "EXPLICIT_QUANTITATIVE"
+      ],
+      "url": "https://arxiv.org/abs/2612.05835"
+    },
+    {
+      "id": "2612.05960",
+      "cat": "math-ph",
+      "title": "Strict convexity of spectrally stable circular relative equilibria and regimes of elliptic instability in the planar four-body problem",
+      "abstract_snippet": "We prove that every spectrally stable (and in particular every linearly stable) planar Newtonian four-body circular relative equilibrium of positive masses is generated by a strictly convex central configuration, by showing that no strictly concave planar four-body central configuration can generate a spectrally stable",
+      "decision": "ACCEPT",
+      "tier": "A",
+      "score": 60,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "CONJECTURE_OR_DISPROOF",
+        "EXPLICIT_QUANTITATIVE"
+      ],
+      "url": "https://arxiv.org/abs/2612.05960"
+    },
+    {
+      "id": "2612.06054",
+      "cat": "quant-ph",
+      "title": "Momentum spectra of multiphoton electron-positron pair production in elliptically polarized weak fields",
+      "abstract_snippet": "We investigate momentum-resolved electron-positron pair production by an elliptically polarized weak laser field in the multiphoton regime ($γ\\gg 1$), to isolate channel by channel the intrinsic weak-field spectral features from strong-field effects in dynamically assisted two-color configurations. Using the real-time ",
+      "decision": "ACCEPT",
+      "tier": "A",
+      "score": 60,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "CONJECTURE_OR_DISPROOF",
+        "EXPLICIT_QUANTITATIVE"
+      ],
+      "url": "https://arxiv.org/abs/2612.06054"
+    },
+    {
+      "id": "2612.06278",
+      "cat": "math.OC",
+      "title": "Hypodifferential Descent for Strongly Convex Max-Functions: Constant Stepsize, Two-Phase Rates, and Metric Scaling",
+      "abstract_snippet": "Minimizing the pointwise maximum of a finite family of strongly convex and smooth functions is a central problem in nonsmooth optimization and worst-case machine learning. Existing first-order approaches face a fundamental dilemma: smoothing techniques, such as Nesterov smoothing, suffer from an approximation bias and ",
+      "decision": "ACCEPT",
+      "tier": "A",
+      "score": 60,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "RECORD_BREAKER",
+        "EXPLICIT_QUANTITATIVE"
+      ],
+      "url": "https://arxiv.org/abs/2612.06278"
+    },
+    {
+      "id": "2612.04635",
+      "cat": "math.NT",
+      "title": "On Zeros of certain Drinfeld Eisenstein series for non-principal congruence subgroup",
+      "abstract_snippet": "Let $A=\\mathbb{F}_q[T]$ and $K=\\mathbb{F}_q(T)$, we introduce of rank-$2$ partial Drinfeld Eisenstein series $E^{(k)}_{\\left(\\frac{u_1}{N},\\frac{u_2}{N}\\right)}(z)$ for $Γ(\\mathfrak{n})$ and then construct $S^{(k)}_{\\left(\\frac{u_1}{N},\\frac{u_2}{N}\\right)}(z)=\\sum_{s \\in \\mathbb{F}_q^*} E^{(k)}_{\\left(s\\frac{u_1}{N},\\",
+      "decision": "ACCEPT",
+      "tier": "A",
+      "score": 55,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "CORE_ALGEBRA_NT_YBE",
+        "EXPLICIT_QUANTITATIVE"
+      ],
+      "url": "https://arxiv.org/abs/2612.04635"
+    },
+    {
+      "id": "2612.04754",
+      "cat": "math.AG",
+      "title": "Topological 5d $\\mathcal{N} = 2$ Gauge Theory with Surface Operators: From a Surface Unknot Detector, to ECH = HM = HF, and $A_\\infty$-n-categories of Knots and Branes",
+      "abstract_snippet": "We extend our work in [arXiv:2311.18302], and construct Gukov-Witten type surface operators in topological Haydys-Witten twisted 5d ${\\mathcal N}=2$ gauge theory. Via its supersymmetric quantum mechanics interpretation, we define a novel Haydys-Witten surface-knot Floer homology of four-manifolds, which would enable us",
+      "decision": "ACCEPT",
+      "tier": "A",
+      "score": 55,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "CONJECTURE_OR_DISPROOF",
+        "EXPLICIT_QUANTITATIVE"
+      ],
+      "url": "https://arxiv.org/abs/2612.04754"
+    },
+    {
+      "id": "2612.04954",
+      "cat": "math.PR",
+      "title": "Hunt's hypothesis for subordinators between two powers and for independent sums",
+      "abstract_snippet": "Hu and Sun asked whether a driftless subordinator satisfies Hunt's hypothesis \\(\\HH\\) when its Lévy density lies between two prescribed powers near zero. For every \\(0<α<β<1\\), we construct a counterexample with a smooth density that attains both orders, \\(x^{-1-α}\\) and \\(x^{-1-β}\\), along sequences tending to zero. T",
+      "decision": "ACCEPT",
+      "tier": "A",
+      "score": 55,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "CONJECTURE_OR_DISPROOF",
+        "EXPLICIT_QUANTITATIVE"
+      ],
+      "url": "https://arxiv.org/abs/2612.04954"
+    },
+    {
+      "id": "2612.05713",
+      "cat": "cond-mat.stat-mech",
+      "title": "Quantum computer simulation of critical mean-field systems: Third-order exceptional point and Kibble-Zurek mechanism",
+      "abstract_snippet": "Exceptional-point dynamics and the Kibble-Zurek mechanism are two paradigmatic non-equilibrium phenomena of critical quantum systems, yet both pose major challenges for digital quantum simulation. While the former requires non-Hermitian evolution incompatible with standard unitary circuits, capturing the latter require",
+      "decision": "ACCEPT",
+      "tier": "A",
+      "score": 55,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "RECORD_BREAKER",
+        "SPECTRAL_QUANTUM_GAUGE"
+      ],
+      "url": "https://arxiv.org/abs/2612.05713"
+    }
+  ]
+}
