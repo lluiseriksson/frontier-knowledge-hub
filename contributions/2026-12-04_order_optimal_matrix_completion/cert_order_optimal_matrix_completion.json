@@ -1,0 +1,91 @@
+{
+  "arxiv_id": "2612.05894",
+  "title": "Achieving Order-Optimal Matrix Completion via Nuclear Norm Minimization",
+  "permutation_batch_7fact": {
+    "k=1": {
+      "b": 7,
+      "falling_m_k": 7,
+      "batch_prob_ratio": "1",
+      "exact_telescoping": true,
+      "exact_5040_perm_match": true
+    },
+    "k=2": {
+      "b": 3,
+      "falling_m_k": 42,
+      "batch_prob_ratio": "3/14",
+      "exact_telescoping": true,
+      "exact_5040_perm_match": true
+    },
+    "k=3": {
+      "b": 2,
+      "falling_m_k": 210,
+      "batch_prob_ratio": "4/105",
+      "exact_telescoping": true,
+      "exact_5040_perm_match": true
+    }
+  },
+  "norm_and_leverage": {
+    "block_sharpness_cases": [
+      {
+        "n": 6,
+        "r": 2,
+        "ell": 3,
+        "dual_bound": "3/8"
+      },
+      {
+        "n": 6,
+        "r": 3,
+        "ell": 2,
+        "dual_bound": "3/8"
+      },
+      {
+        "n": 8,
+        "r": 2,
+        "ell": 4,
+        "dual_bound": "35/96"
+      },
+      {
+        "n": 9,
+        "r": 3,
+        "ell": 3,
+        "dual_bound": "13/36"
+      },
+      {
+        "n": 12,
+        "r": 4,
+        "ell": 3,
+        "dual_bound": "17/48"
+      }
+    ]
+  },
+  "finite_field_algebra": {
+    "field_rank_loss_checks": [
+      {
+        "p": 2,
+        "n": 9,
+        "r": 3,
+        "L": 3,
+        "rank_loss_ok": true
+      },
+      {
+        "p": 3,
+        "n": 9,
+        "r": 3,
+        "L": 3,
+        "rank_loss_ok": true
+      },
+      {
+        "p": 5,
+        "n": 9,
+        "r": 3,
+        "L": 3,
+        "rank_loss_ok": true
+      }
+    ],
+    "ronyai_realized_supports": 5,
+    "ronyai_binom_bound": 15,
+    "witness_cost_cases_checked": 60
+  },
+  "overall": "ALL PASS",
+  "cert_sha256": "bd6b4d508d08c4da8bf61cbb14673f3d968806ce44367d7992f7cd5b595ef236"
+}
