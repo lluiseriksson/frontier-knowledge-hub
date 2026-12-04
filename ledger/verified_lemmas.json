@@ -108423,6 +108423,18 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "792c2463bbef7d762f40c594b97ea2538bf8f545a3893ef9831ad57d2fcb1670"
+    },
+    {
+      "id": "LEM-2026-12-04-333315664",
+      "date": "2026-12-04",
+      "paper": "arXiv:2612.05905",
+      "name": "Martingale Diffusion Convexity Lem 2.5 Doob Repair, Cor 2.7 Fix, Moreau Square Completion & Ordered-Volatility Convex Order",
+      "statement": "For Backhoff-Ley-Unterberger (arXiv:2612.05905): (1) F1 Lem 2.5 p=1 Doob blowup repaired by 2|u|<=1+u^2 -> p'=2 (T1-T3); (2) F2 Cor 2.7 line 504 concave failure for c(t)>1 & line 505 stray mu factor repaired (T4-T6); (3) F3 Prop 3.4 line 1407 T^2 horizon scaling & line 570 lam>rho/2 guard (T7-T9); (4) Bernoulli amplification, Erlang variance, Moreau completion (1+lam*mu), separable ratio cancellation, Remark 3.5 Ito identity & quadratic/abs convex-order monotonicity (T10-T20).",
+      "verifier": "contributions/2026-12-04_martingale_diffusion_convexity/src/verify_martingale_diffusion_convexity.py",
+      "lean_file": "contributions/2026-12-04_martingale_diffusion_convexity/lean/MartingaleDiffusionConvexity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e787fb300e88242e821a33f91090a4b784dd0684f33952ca5833c02fc0b0bc1f"
     }
   ],
   "updated_at": "2026-12-04T12:06:53Z",
