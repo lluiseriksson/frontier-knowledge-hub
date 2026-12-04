@@ -1,0 +1,78 @@
+{
+  "elapsed_ms": 34,
+  "payload": {
+    "authors": "Attila Berczes, Lajos Hajdu, Florian Luca, Istvan Pink, Laszlo Szalay",
+    "check_1_sharpened_lemma3_and_identities": {
+      "exact_lucas_fibonacci_U_identity_pairs": 3240,
+      "lemma3_sharp_even_n_hits": 123,
+      "lemma3_sharpened_2m_ge_n_plus_6_verified_n4_to_250": true
+    },
+    "check_2_sharpened_abc_threshold": {
+      "improvement_factor": 2,
+      "our_sharpened_abc_limit": "1/3",
+      "paper_asymptotic_abc_limit": "1/6",
+      "paper_line261_exact": "4/125",
+      "single_term_taylor_exponent_at_theta_3_10": "-1/5",
+      "threshold_samples": {
+        "1/4": {
+          "our_gap_at_eps_1e-3": "197/1600",
+          "our_positive": true,
+          "paper_positive": false
+        },
+        "3/10": {
+          "our_gap_at_eps_1e-3": "961/20000",
+          "our_positive": true,
+          "paper_positive": false
+        },
+        "3/20": {
+          "our_gap_at_eps_1e-3": "10931/40000",
+          "our_positive": true,
+          "paper_positive": true
+        },
+        "33/100": {
+          "our_gap_at_eps_1e-3": "601/200000",
+          "our_positive": true,
+          "paper_positive": false
+        }
+      }
+    },
+    "check_3_lemma4_S1_and_Hprime_audit": {
+      "H_prime_full_i_le_j_size": 95,
+      "H_prime_strict_i_lt_j_size": 92,
+      "H_star_size": 24,
+      "S1_all_4_sign_pairs_match_25_terms": true,
+      "lemma4_global_bounds_still_valid": true,
+      "missing_diagonal_pairs": [
+        [
+          5,
+          -6
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          11,
+          0
+        ]
+      ]
+    },
+    "check_4_case_C0_all_34_polynomials": {
+      "completely_squarefree_gcd_1": 34,
+      "coprime_pairs_1_le_A1_lt_B1_le_7": 17,
+      "proven_non_square_over_C": 34,
+      "total_F_polynomials_checked": 34
+    },
+    "check_5_direct_fibonacci_triangle_search": {
+      "even_Fm_pairs_checked": 10292,
+      "exhaustive_pairs_1_le_m_lt_n_le_250": 31125,
+      "isosceles_m_lt_n_solutions_found": 0,
+      "odd_Fm_mod4_obstruction_checked": 1200,
+      "unique_known_5_5_8_area": 12
+    },
+    "overall": "ALL PASS",
+    "paper": "arXiv:2612.04719",
+    "title": "On Fibonacci triangles"
+  },
+  "sha256": "dd50fd621ea0f66d833ef9054bc723ad1e9149c55a6fd09c183f885f8877c4f3"
+}

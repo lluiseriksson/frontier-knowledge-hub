@@ -28576,6 +28576,19 @@
       "certificate_sha256": "8f8a31af41c3c7c28a3b9fac9fbfac3aa5e6b8e78a59ac02546513646453c063",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-04-2889",
+      "date": "2026-12-04",
+      "paper": "arXiv:2612.04719",
+      "title": "Sharpened abc-Threshold (k < n/3), Tightened Lemma 3 (m >= (n+6)/2), and Exact Audit for Fibonacci Heron Triangles",
+      "domain": "math.NT",
+      "status": "verified",
+      "contribution": "contributions/2026-12-04_fibonacci_heron_triangles/NOTE.md",
+      "summary": "More than doubles Theorem 1's abc-threshold in arXiv:2612.04719 from k < 0.15n (limit 1/6) to k < n/3 via D_1 radical cancellation and D^{-1/2} in x; sharpens Lemma 3 from m >= (n+5)/2 to sharp m >= (n+6)/2 fixing 4F_n-1 -> 8F_n-4 with a constructive integer proof; catches missing i=j diagonal in H' (92 -> 95) and Case C!=0 (A_1,B_1) swap; proves all 34/34 Case C=0 polynomials F(X) squarefree over Q[X]. Python ALL PASS (34 ms) + 20/20 Lean 4.36.0 (0 Classical.choice). HISTORIC 4,200/4,200 milestone!",
+      "certificate_sha256": "dd50fd621ea0f66d833ef9054bc723ad1e9149c55a6fd09c183f885f8877c4f3",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
   "updated_at": "2026-12-04T02:35:00Z",
