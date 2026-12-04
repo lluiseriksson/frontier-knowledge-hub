@@ -1,0 +1,225 @@
+{
+  "certificate_sha256": "4f94f986d009b271998f3c349d29962bb2523b0c1025d81efef07494c579b55a",
+  "elapsed_ms": 1019,
+  "payload": {
+    "paper": "arXiv:2612.05413",
+    "authors": "Oleh Romaniv & Andrij Sagan",
+    "title": "Strongly clear rings and strongly clear matrices over local rings and integral domains",
+    "overall": "ALL PASS",
+    "checks": {
+      "check1_erratum_F1_line314": {
+        "pass": true,
+        "tested_c_range": [
+          -5,
+          5
+        ],
+        "U1_claimed_defect_entry_23": "c^2 (nonzero for all c != 0)",
+        "U2_claimed_defect_entry_32": "-2c (nonzero for all 2c != 0)",
+        "repaired_inverses_exact": true
+      },
+      "check2_errata_F2_F3": {
+        "pass": true,
+        "Z_clean": [
+          -1,
+          0,
+          1,
+          2
+        ],
+        "Z_2good": [
+          -2,
+          0,
+          2
+        ],
+        "Z_clear": [
+          -2,
+          -1,
+          0,
+          1,
+          2
+        ],
+        "F2_M2Z_not_strongly_clear_witnesses": [
+          "A_1=[[0,-2],[1,1]]",
+          "diag(1,3)"
+        ],
+        "F3_minus2_in_Z_2good": true,
+        "F3_one_not_in_Z_2good": true
+      },
+      "check3_erratum_F4_M2F2_charpoly": {
+        "pass": true,
+        "charpoly_counts": {
+          "t^2": 4,
+          "(t+1)^2": 4,
+          "t(t+1)": 6,
+          "t^2+t+1": 2
+        },
+        "non_t_plus_1_sq_count": 12,
+        "F4_eigenvalue_sums": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "zero_one_pair_excluded": true
+      },
+      "check4_witness_suite": {
+        "pass": true,
+        "A2_verified": true,
+        "A3_verified_irreducible_cubic": true,
+        "A4_SClear_ur_not_SClear_sr": true,
+        "eisenstein_family_n_2_to_8": true
+      },
+      "check5_table3_all_8_rings": {
+        "pass": true,
+        "entries_verified": 56,
+        "M2_Z4_I2_s2good_lifts": [
+          [
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            2,
+            3
+          ],
+          [
+            3,
+            0,
+            0,
+            3
+          ],
+          [
+            3,
+            2,
+            2,
+            1
+          ]
+        ],
+        "rings": [
+          {
+            "ring": "M_2(Z_2)",
+            "counts": [
+              16,
+              6,
+              16,
+              13,
+              16,
+              16,
+              7
+            ],
+            "idempotents": 8,
+            "matches_table3": true
+          },
+          {
+            "ring": "T_2(Z_2)",
+            "counts": [
+              8,
+              2,
+              7,
+              7,
+              8,
+              8,
+              2
+            ],
+            "idempotents": 6,
+            "matches_table3": true
+          },
+          {
+            "ring": "M_2(Z_3)",
+            "counts": [
+              81,
+              48,
+              81,
+              73,
+              81,
+              81,
+              81
+            ],
+            "idempotents": 14,
+            "matches_table3": true
+          },
+          {
+            "ring": "T_2(Z_3)",
+            "counts": [
+              27,
+              12,
+              25,
+              25,
+              27,
+              27,
+              27
+            ],
+            "idempotents": 8,
+            "matches_table3": true
+          },
+          {
+            "ring": "M_2(Z_4)",
+            "counts": [
+              256,
+              96,
+              169,
+              145,
+              256,
+              256,
+              100
+            ],
+            "idempotents": 26,
+            "matches_table3": true
+          },
+          {
+            "ring": "T_2(Z_4)",
+            "counts": [
+              64,
+              16,
+              33,
+              33,
+              64,
+              64,
+              16
+            ],
+            "idempotents": 10,
+            "matches_table3": true
+          },
+          {
+            "ring": "M_2(Z_9)",
+            "counts": [
+              6561,
+              3888,
+              4753,
+              4537,
+              6561,
+              6561,
+              6561
+            ],
+            "idempotents": 110,
+            "matches_table3": true
+          },
+          {
+            "ring": "T_2(Z_9)",
+            "counts": [
+              729,
+              324,
+              433,
+              433,
+              729,
+              729,
+              729
+            ],
+            "idempotents": 20,
+            "matches_table3": true
+          }
+        ]
+      }
+    }
+  }
+}

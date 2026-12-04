@@ -40988,6 +40988,19 @@
       "certificate_sha256": "e2fef74d4a1d909bb34f326a0a69e8754efaa8da6d7e5b01b145b29be5ecf7bc",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-04-4253",
+      "date": "2026-12-04",
+      "paper": "arXiv:2612.05413",
+      "title": "Four Exact Errata, All-56 Table 3 Certification & Constructive Lean 4 Core for Romaniv-Sagan's Strongly Clear Rings and Matrices",
+      "domain": "math.RA",
+      "status": "verified",
+      "contribution": "contributions/2026-12-04_strongly_clear_matrices/NOTE.md",
+      "summary": "Independent zero-float exact verification and 20-theorem constructive Lean 4.36.0 formalization of arXiv:2612.05413 (Romaniv & Sagan, Strongly clear rings and strongly clear matrices, math.RA): (1) Constructively formalizes universal noncommutative ring core over arbitrary AssocRing R: r# in comm^2(r), Thm 1 (1)<->(2)<->(3), Pierce Thm 2, Prop 1(1) abelian U_reg=S_reg + local center invariance, Lemma 1 T_2 group inverse, Thm 4 bidirectional Sylvester criterion, and Thm 5(2) 2x2 & repaired 3x3 scalar decompositions (T1-T7); (2) Refutes & repairs 4 concrete errata: F1 line 314 BOTH 3x3 inverses wrong (U_1*U1c = I_3 + c^2 E_23, U_2*U2c = I_3 - 2c E_32), F2 Prop 1(3) witness M_2(Z) is not strongly clear (A_1 & diag(1,3) fail SClear_ur), F3 Cor 2(2) line 290 -2=(-1)+(-1) IS 2-good in Z (only 1 fails 2-goodness), F4 line 227 12!=6 matrices in M_2(F_2) lack charpoly (t+1)^2 (T8-T11); (3) Certifies A_1-A_6, diag(1,3,3), Eisenstein family & ALL 56 counts of Table 3 across M_2/T_2(Z_m) for m in {2,3,4,9} (T12-T20). Python ALL PASS (1019 ms) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "4f94f986d009b271998f3c349d29962bb2523b0c1025d81efef07494c579b55a",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
   "updated_at": "2026-12-04T09:45:41Z",
