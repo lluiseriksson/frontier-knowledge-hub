@@ -45130,6 +45130,19 @@
       "certificate_sha256": "453cf896c0ab893ea398c1cd1a97d067dd4dead5a261bd8b0d3efcd2745b6f85",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-04-4707",
+      "date": "2026-12-04",
+      "paper": "arXiv:2612.06113",
+      "title": "On Gabriel's Convexity Theorem and Zeros in the Extended Selberg Class: Theorem 2 Liminf Counterexample, Inverted Abscissa Domain Repairs & Projective Convexity",
+      "domain": "math.NT",
+      "status": "verified",
+      "contribution": "contributions/2026-12-04_gabriel_convexity_selberg_zeros/NOTE.md",
+      "summary": "Independent zero-float exact verification and 20-theorem constructive Lean 4.36.0 formalization of arXiv:2612.06113 (Kevin Smith, math.NT/math.CV, Cycle #310): identified 3 quantitative findings (F1 line 177 inverted mu(a)/p vs mu(a)*p; F2 line 500 alpha>1 vs alpha>0; F3 lines 917-920 Theorem 2 liminf-subsequence gap proved via explicit monotone epoch counterexample F(1/alpha)=1/2 < F(1/gamma)=1 while liminf=0 on (alpha,gamma)), plus projective g(1/p) <-> p*g(p) convexity, Binet/Wendel kernel bounds & Selberg FE symmetry. Python ALL PASS (4 ms) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "594c6ddd4adbf337455ed22588a0cb5af0fea775c8450f7497e800fc6ccecf72",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
   "updated_at": "2026-12-04T12:06:53Z",
