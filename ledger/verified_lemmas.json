@@ -119153,6 +119153,18 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "3238de3ca001ac3f75ad4d67d359a27ad36bbd8a15fa164182dbe585c3a06ef3"
+    },
+    {
+      "id": "LEM-2026-12-04-333315757",
+      "date": "2026-12-04",
+      "paper": "arXiv:2612.05685",
+      "name": "mckean_vlasov_svgd_noise_accelerated_blowup",
+      "statement": "For generalized bilinear-kernel SVGD (lam0=0, lam1>0, sigma!=0), the second-moment generator equals 2*lam1*Tr(S_mu^2) + sigma^2*d >= (2*lam1/d)*m^2 + sigma^2*d; in d=1, the Case 3 blow-up lifetime upper bound (1/sqrt(2*lam1*sigma^2))*arctan(sqrt(2*lam1)/(sigma*m0)) is strictly below Case 1's 1/(2*lam1*m0) for all positive parameters, and D_p test-function norms satisfy [|x|^p]_{p,Lip} <= p.",
+      "verifier": "contributions/2026-12-04_mckean_vlasov_blowup/verify_mckean_vlasov_blowup.py",
+      "lean_file": "contributions/2026-12-04_mckean_vlasov_blowup/McKeanVlasovBlowup.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "116d7cd736c8ba26c26e118f8b489ba39dd6022c0626a9da8f3b41badb424f58"
     }
   ],
   "updated_at": "2026-12-04T19:00:38Z",
