@@ -1,0 +1,44 @@
+{
+  "elapsed_ms": 40,
+  "payload": {
+    "all_pass": true,
+    "authors": [
+      "Markus B. Frob",
+      "Gandalf Lechner"
+    ],
+    "checks": {
+      "comparison_region_geometry": {
+        "kernel_checks": 72,
+        "minkowski_hull_vertices": 8,
+        "pass": true
+      },
+      "example33_fidelity_separation": {
+        "pass": true,
+        "strict_separation_witnesses": 9
+      },
+      "finding_F1_state_exchange_sign": {
+        "pass": true,
+        "state_exchange_checks": 16
+      },
+      "finding_F2_Un_dimension_and_ucp": {
+        "max_n": 6,
+        "pass": true,
+        "ucp_checks": 54
+      },
+      "minimality_and_bounds": {
+        "pass": true,
+        "prop44_checks": 9
+      },
+      "thm36_petz_vs_integral_gap": {
+        "certified_gap_lower_bound": "728021/79200000",
+        "delta_eps_D_chi2_upper_bound": "220363/2400000",
+        "delta_eps_S_chi2": "10/99",
+        "eps": "1/10",
+        "pass": true
+      }
+    },
+    "paper": "arXiv:2612.05431",
+    "title": "IRIS: State distinguishability on von Neumann algebras and axiomatic characterisations of relative entropy"
+  },
+  "sha256": "792c2463bbef7d762f40c594b97ea2538bf8f545a3893ef9831ad57d2fcb1670"
+}
