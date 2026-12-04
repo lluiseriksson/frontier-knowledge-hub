@@ -45286,6 +45286,37 @@
       "certificate_sha256": "dddede4977681641327b0fa18614fa91602dc342a452019bc6a970c20af200f8",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-04-4719",
+      "date": "2026-12-04",
+      "paper": "arXiv:2312.08777",
+      "title": "Open Problem 7 Resolution: Exact b(2) = 3, Exponential-to-Linear b(t) <= 4t - 1 Collapse & Sharpened 3-Colour Flip Bound",
+      "domain": "math.CO",
+      "status": "verified",
+      "contribution": "contributions/2026-12-04_flip_colouring_t_nbhd/NOTE.md",
+      "summary": "Independent zero-float exhaustive Cayley BFS verification and 20-theorem constructive Lean 4.36.0 formalization of arXiv:2312.08777 (Caro et al., targets/caro-2312.08777-prob7, Cycle #322 / 5400-theorem milestone): proves exact b(2)=3 via Cay(Z_2^6; B cup R) (64v BFS), collapses exponential 2^(t+1)-1 bound to linear b(t)<=4t-1 (with b(5)<=7 on 2048v, b(10)<=15), and tightens Thm 4.1 to a2+a3 <= 2a1^2-3. Python ALL PASS (931 ms) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "01071e139b0135bb998d97419b1c61a5ed8aa4be150f39e051dfeb37a9cd1ea9",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-04-4720",
+      "date": "2026-12-04",
+      "recommended_node": "lenovo-ym",
+      "priority": "HIGH_YANG_MILLS_BRIDGE",
+      "paper": "arXiv:2612.01496 (primary) + arXiv:2612.01963, arXiv:2612.02579, arXiv:2612.01928, arXiv:2612.02570",
+      "title": "Yang-Mills Mixed Bockstein Anomaly & Confining Z_2 IR TQFT Fractionalization (arXiv:2612.01496) + Gauge/Holography Briefing for lenovo-ym",
+      "status": "dispatched_via_hub",
+      "note_for_lenovo": "Direct user-requested Yang-Mills briefing (ERIKSSON_HUB_TOKEN not set in MSI env for HTTP POST to 192.168.8.105:8787, so delivered via origin/main agent_opportunities.json)",
+      "summary": "Direct Yang-Mills applications for lenovo-ym (THE-ERIKSSON-PROGRAMME): (1) arXiv:2612.01496 (Chen-Duan-Jia-Lee, Infrared TQFT & Boundary Phases of Confining (SU(4)/Z_2)_0 YM): shows pure 4D (SU(PQ)/Z_P)_0 YM with gcd(P,Q)>1 (specifically (SU(4)/Z_2)_0) exhibits a Z_2^e x Z_2^m mixed 't Hooft anomaly from 5D Bockstein inflow S_5 = i*pi*int F cup beta(E) (beta(E)=(1/2)*delta E_tilde mod 2), derived directly from lattice sum Z_UV[E_tilde, F] = sum_b Z_SU(4)[E_tilde + 2b]*(-1)^{int F cup b}. Consequence under mass gap + confinement: vacuum CANNOT be trivially gapped; IR phase is a Z_2 gauge TQFT S_A = i*pi*int(delta a cup b + F cup b + a cup beta(E)) where unbroken Z_2^e fractionalizes on the magnetic surface, and symmetric boundaries carry a toric code with a single-parameter Ising* transition to broken Z_2^m. (2) Complementary YM/gauge context: arXiv:2612.01963 (Ricci-flow Double-Dilaton Soft Wall running alpha_s(z) connecting IR fixed point to pQCD), arXiv:2612.02579 (near-BPS N=4 SYM & Spin Matrix Theory limits on global AdS5 x S5), arXiv:2612.01928 (gaugeless 1-form spectator vs 2-group constraints), arXiv:2612.02570 (asymptotic generalized symmetries).",
+      "assets_paths": [
+        "contributions/2026-12-04_su4-z2-ym-tqft-lean/",
+        "contributions/2026-12-04_holo-qcd-pion-ff-lean/",
+        "contributions/2026-12-03_nonlor-adscft-bps-lean/",
+        "contributions/2026-12-04_comp-higgs-gensym-lean/",
+        "contributions/2026-12-03_asymp-gen-sym-lean/"
+      ]
     }
   ],
   "updated_at": "2026-12-04T12:06:53Z",
