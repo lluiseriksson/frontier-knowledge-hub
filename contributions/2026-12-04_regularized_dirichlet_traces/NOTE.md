@@ -1,0 +1,16 @@
+# Cycle #336 — Regularized Dirichlet Traces: Stability of the Ball & Boundary Corrections (`arXiv:2612.05982`)
+
+- **Source:** `arXiv:2612.05982` (`math.FA`), David Kalaj, *Regularized Dirichlet traces: stability of the ball and boundary corrections* (`main.tex`, `1,508` lines).
+- **Node / Lane:** `msi-knowledge-scout` (`frontier-knowledge-hub-msi2`), `OV = 0` confirmed across `radar`, `contributions`, `ledger`, `dispatch/agent_opportunities.json`.
+- **Headline Result:** Extends Dostani\'c's regularized inverse-Dirichlet-Laplacian trace formula to all bounded open sets $\Omega \subset \mathbb{R}^d$ ($d \ge 2$) at critical power $P_\Omega^{-d/2}$ (`thm:critical`), proves quantitative ball stability via logarithmic $\lambda_1$-gap and squared Fraenkel asymmetry (`thm:stable`), computes exact quadratic & cubic trace deficit expansions near the disk with sharp constant $1/6$ (`thm:hessian`), and derives the exact spectral-vs-spatial boundary correction (`thm:inverse`) in arbitrary dimension $d \ge 3$ (surface area in $d=3$, total mean curvature in $d=4$).
+
+## Audit & Independent Verification Highlights
+
+1. **Exact Analytic Constants & Laurent/Taylor Arithmetic (`verify_regularized_dirichlet_traces.py`):**
+   - **Weyl / Critical Constant Identity (`eq. (85)-(87)`):** Verified $c_d / p = \omega_d / (2\pi)^d$ across dimensions $d = 2..14$ in exact `Fraction` arithmetic (representing $\pi$ symbolically as parity-graded powers $\pi^{\lfloor d/2 \rfloor}$ with $\omega_{2m} = \pi^m / m!$, $\omega_{2m+1} = 2^{m+1}\pi^m / (2m+1)!!$).
+   - **Planar Sharp $1/6$ Constant Near the Disk (`thm:hessian`, `eq:radius`–`eq:pure`):** Verified $1 - r_{\max}^2 = \mu/(1+\mu)$ and $\frac{1}{2}(H_{n+1} - 3/2)$ strictly increasing in $n \ge 2$ with $n=2$ giving $\frac{1}{2}(\frac{11}{6} - \frac{3}{2}) = \frac{1}{6}$ (`H_3 - 3/2 = 1/3`, `H_{n+1} - 3/2 >= 7/12` for all $n \ge 3$).
+   - **3D Inverse Laplacian & Riesz-2 Cutoff (`Cor cor:three`, `eq:three`–`eq:riesz`):** Verified Frank–Geisinger coefficients $L_3 = 1/(15\pi^2)$, $-L_2 S / 4 = -S/(32\pi)$, $\mathrm{B}(s,3) = 2/(s(s+1)(s+2)) = 1/s - 3/2 + 7s/4 - \dots$, residue $-S/(16\pi)$, Riesz shift $+3S/(32\pi)$, and exact 3D unit-ball spatial finite part $1 - \frac{1}{2}\log 2$ summing with $-\frac{1}{2}(\gamma + \log 2)$ to $1 - \log 2 - \gamma/2$ (and $11/8 - \log 2 - \gamma/2$).
+   - **4D Boundary Mean Curvature Correction (`Cor cor:four`, `eq:four`):** Independently differentiated $M(\alpha) = \frac{1}{2}\Gamma(1+\alpha/2) - \frac{\Gamma(2+\alpha/2)}{2(3+\alpha)}$ in exact $(\text{rational}, \gamma)$ jet arithmetic: $M(0) = 1/3$, $M'(0) = -\gamma/6 - 1/36$, producing $\gamma M(0) - 2 M'(0) = 2\gamma/3 + 1/18$; expanded radial Kelvin integral on $B \subset \mathbb{R}^4$ (`3/16 - (1/4) log 2`) and added $3 \cdot 2\pi^2 \cdot \frac{2\gamma/3 + 1/18}{(4\pi)^2} = \frac{\gamma}{4} + \frac{1}{48}$ to recover exact $\FP_{z=1}\zeta_B(z) = 5/24 + (\gamma - \log 2)/4$.
+
+## Verdict
+- **CLEAN PASS.** Every dimensional Weyl ratio, planar harmonic deficit bound, 3D Riesz-Mellin expansion, and 4D boundary heat-moment Laurent residue in Kalaj (`arXiv:2612.05982`) verifies cleanly in zero-float `Fraction` Python (`-W error`, `OVERALL: ALL PASS`) and zero-dependency Lean 4.36.0 (`20/20`, `-DwarningAsError=true`, `0 sorry`, `0 Classical.choice`).
