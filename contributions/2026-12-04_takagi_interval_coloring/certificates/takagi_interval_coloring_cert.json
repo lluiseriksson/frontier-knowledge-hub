@@ -1,0 +1,301 @@
+{
+  "certificate_sha256": "0f427f94a2e2160c44ed3de8ed0ba00410c8489986a757f47c435f0dffa530b5",
+  "elapsed_ms": 1621,
+  "payload": {
+    "check1_lemma_3_5": {
+      "lemma_3_5_verified_n_range": "1..100"
+    },
+    "check2_turan_extensions": {
+      "M4_verified_range": "3..79",
+      "dyadic_q_verified": 9,
+      "dyadic_samples": [
+        {
+          "h_1_over_r": "1/16",
+          "min_m": 1,
+          "q": 2,
+          "r": 4
+        },
+        {
+          "h_1_over_r": "5/64",
+          "min_m": 2,
+          "q": 3,
+          "r": 8
+        },
+        {
+          "h_1_over_r": "17/256",
+          "min_m": 3,
+          "q": 4,
+          "r": 16
+        },
+        {
+          "h_1_over_r": "49/1024",
+          "min_m": 4,
+          "q": 5,
+          "r": 32
+        }
+      ],
+      "three_dyadic_exact": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          1,
+          6,
+          3
+        ],
+        [
+          2,
+          12,
+          4
+        ],
+        [
+          3,
+          24,
+          5
+        ],
+        [
+          4,
+          48,
+          6
+        ],
+        [
+          5,
+          96,
+          7
+        ],
+        [
+          6,
+          192,
+          8
+        ],
+        [
+          7,
+          384,
+          9
+        ]
+      ]
+    },
+    "check3_dyadic_odd_family": {
+      "analytic_family_checks_k2_to_k8": [
+        {
+          "k": 2,
+          "n": 11,
+          "slope_L": 2,
+          "slope_R": 1
+        },
+        {
+          "k": 3,
+          "n": 23,
+          "slope_L": 2,
+          "slope_R": 2
+        },
+        {
+          "k": 4,
+          "n": 47,
+          "slope_L": 3,
+          "slope_R": 2
+        },
+        {
+          "k": 5,
+          "n": 95,
+          "slope_L": 3,
+          "slope_R": 3
+        },
+        {
+          "k": 6,
+          "n": 191,
+          "slope_L": 4,
+          "slope_R": 3
+        },
+        {
+          "k": 7,
+          "n": 383,
+          "slope_L": 4,
+          "slope_R": 4
+        },
+        {
+          "k": 8,
+          "n": 767,
+          "slope_L": 5,
+          "slope_R": 4
+        }
+      ],
+      "proved_M_eq_Wstar_minus_1": [
+        {
+          "D": 4,
+          "H_certificates": [
+            {
+              "H": 21,
+              "bx": [
+                3
+              ],
+              "by": [
+                3
+              ],
+              "max_lhs": 1,
+              "req": 2,
+              "window": [
+                3,
+                8
+              ]
+            },
+            {
+              "H": 22,
+              "bx": [
+                2
+              ],
+              "by": [
+                4
+              ],
+              "max_lhs": 1,
+              "req": 2,
+              "window": [
+                2,
+                7
+              ]
+            }
+          ],
+          "M_n": 15,
+          "W_star": 16,
+          "k": 2,
+          "n": 11
+        },
+        {
+          "D": 5,
+          "H_certificates": [
+            {
+              "H": 57,
+              "bx": [
+                8
+              ],
+              "by": [
+                4
+              ],
+              "max_lhs": 1,
+              "req": 2,
+              "window": [
+                8,
+                19
+              ]
+            }
+          ],
+          "M_n": 38,
+          "W_star": 39,
+          "k": 3,
+          "n": 23
+        },
+        {
+          "D": 6,
+          "H_certificates": [
+            {
+              "H": 140,
+              "bx": [
+                16
+              ],
+              "by": [
+                8
+              ],
+              "max_lhs": 1,
+              "req": 2,
+              "window": [
+                16,
+                39
+              ]
+            },
+            {
+              "H": 141,
+              "bx": [
+                8
+              ],
+              "by": [
+                16
+              ],
+              "max_lhs": 1,
+              "req": 2,
+              "window": [
+                8,
+                31
+              ]
+            }
+          ],
+          "M_n": 85,
+          "W_star": 86,
+          "k": 4,
+          "n": 47
+        },
+        {
+          "D": 7,
+          "H_certificates": [
+            {
+              "H": 332,
+              "bx": [
+                32
+              ],
+              "by": [
+                16
+              ],
+              "max_lhs": 1,
+              "req": 2,
+              "window": [
+                32,
+                79
+              ]
+            }
+          ],
+          "M_n": 180,
+          "W_star": 181,
+          "k": 5,
+          "n": 95
+        },
+        {
+          "D": 8,
+          "H_certificates": [
+            {
+              "H": 763,
+              "bx": [
+                64
+              ],
+              "by": [
+                32
+              ],
+              "max_lhs": 1,
+              "req": 2,
+              "window": [
+                64,
+                159
+              ]
+            },
+            {
+              "H": 764,
+              "bx": [
+                32
+              ],
+              "by": [
+                64
+              ],
+              "max_lhs": 1,
+              "req": 2,
+              "window": [
+                32,
+                127
+              ]
+            }
+          ],
+          "M_n": 371,
+          "W_star": 372,
+          "k": 6,
+          "n": 191
+        }
+      ]
+    },
+    "check4_profile_and_K222": {
+      "K222_coloring_verified_edges": 12,
+      "theorem_5_1_odd_g_audited": 28
+    },
+    "paper": "arXiv:2612.05310",
+    "slug": "takagi_interval_coloring",
+    "status": "ALL_PASS"
+  }
+}
