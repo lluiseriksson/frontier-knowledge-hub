@@ -32847,6 +32847,19 @@
       "certificate_sha256": "5029bac32a32165ac5ff10194078de004760191343753622995ee85a326b9979",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-04-3356",
+      "date": "2026-12-04",
+      "paper": "arXiv:2612.05189",
+      "title": "Independent Exact Certification, Closed-Form Cyclic 3-Variable Counterexample [NC3], and Zero-Classical.choice Core Formalization of Pythagoras Numbers of Ternary Forms",
+      "domain": "math.AG",
+      "status": "verified",
+      "contribution": "contributions/2026-12-04_ternary_pythagoras_numbers/NOTE.md",
+      "summary": "Independent zero-float exact certification and zero-Classical.choice Lean 4.36.0 core formalization of arXiv:2612.05189 (Zhu, Cui, Wei, Zou & Nie, proving py(3,2d)=d+1 and py(X)=7): (1) Constructs ultra-crisp closed-form cyclic 3-variable counterexample [NC3] to the 3-var Binary Index Lemma with L params (2,-1,-5,-200), block-diagonal Q_L = B^3 oplus (+2) (Sylvester minors -200, +999, -54 & explicit Lagrange SOS certificate 199800(-q_B)), Inertia(Q_L)=(1,9,0), Inertia(q)=(3,9,0) with Gram matrix literally I_3 on (e1,e2,e3); (2) Certifies model four-fold X in P^2 x P^3 (dim R_1=11, R_2=48, 4-pt Sym^2(W) rank 28/28 injective, explicit 0-1 7-tuple interior witness dPhi_7 rank 48/48 surjective, F7 eq (6.2) sl_3 symmetry dims 5,5,6 across all normal forms => 46 < 47); (3) Verifies Vandermonde-line lower bounds (d=2,3,4, ranks 6,10,15), CI & non-CI 7-pt Gorenstein Tor/Hilbert/restriction identities, and graded binary factorization doubling. Python ALL PASS (468 ms) + 20/20 Lean 4.36.0 (0 Classical.choice, 3 axiom-free).",
+      "certificate_sha256": "e47d2029210987eb2f43654790b5df9cca87c52f50f34e00ce573f8c202aeee2",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
   "updated_at": "2026-12-04T04:51:44Z",

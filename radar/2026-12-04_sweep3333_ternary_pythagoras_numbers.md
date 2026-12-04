@@ -1,0 +1,12 @@
+# Sweep #3333 — Independent Exact Certification, Closed-Form Cyclic 3-Variable Counterexample `[NC3]`, and Zero-`Classical.choice` Core Formalization of `arXiv:2612.05189`
+
+- **Date:** 2026-12-04
+- **Paper:** Wenqi Zhu, Sizhe Cui, Jingjing Wei, Kai Zou & Ping Nie, *Pythagoras Numbers of Ternary Forms*, `arXiv:2612.05189` (`math.AG` / `math.AC`)
+- **Contribution:** [#3242 — `contributions/2026-12-04_ternary_pythagoras_numbers/NOTE.md`](../contributions/2026-12-04_ternary_pythagoras_numbers/NOTE.md)
+- **Opportunity ID:** `OPP-2026-12-04-3356` | **Lemma ID:** `LEM-2026-12-04-333315639`
+- **Verification:** Pure-stdlib zero-float exact rational verifier `OVERALL: ALL PASS` (`468 ms`, SHA-256 `e47d2029210987eb2f43654790b5df9cca87c52f50f34e00ce573f8c202aeee2`) + 20-theorem zero-dep constructive Lean 4.36.0 proof (`-DwarningAsError=true`, `0 sorry`, `0 warnings`, `0 Classical.choice`, `3` axiom-free).
+
+## Key Contributions
+1. **Closed-Form Cyclic Counterexample `[NC3]` to the 3-Variable Binary Index Lemma:** Constructs $L \in S_6^*$ with parameters `(2, -1, -5, -200)` where $Q_L \cong B^{\oplus 3} \oplus (+2)$ has exact Sylvester minors `(-200, +999, -54)` and constructive Lagrange SOS certificate (`199800*(-q_B) = 999(200x+y+5z)^2 + (999y-405z)^2 + 10800 z^2`), proving $\operatorname{Inertia}(Q_L) = (1, 9, 0)$, while $M = [x_1(1,0); x_2(0,1); x_3(1,1)]$ gives $\operatorname{Inertia}(q) = (3, 9, 0)$ with Gram matrix literally $I_3$ on $(e^{(1)}, e^{(2)}, e^{(3)})$, certifying $\operatorname{Pos}(q) = 3 > 2 \cdot \operatorname{Pos}(Q_L) = 2$.
+2. **Independent Exact Certification of the Model Four-Fold $X \subset \mathbb{P}^2 \times \mathbb{P}^3$ (`py(X)=7`):** Verifies $\dim R_1 = 11$, $\dim R_2 = 48$, Prop `prop:model-lower-bound` (`rank(Sym^2 W -> R_2) = 28/28` injective), explicit sparse `0-1` 7-tuple interior witness (`rank(dPhi_7(h)) = 48/48` surjective), and F7 eq `(6.2)` dimensions (`5` for all rank 3 & rank 2 normal forms, `6` for rank 1) yielding `dim M_X' <= 18 + 28 = 46 < 47`.
+3. **Vandermonde Lower Bounds, Gorenstein Tor/Restriction Audits & Zero-`Classical.choice` Core Formalization:** Independently certifies Vandermonde-line lower bounds ($d = 2, 3, 4$, ranks `6, 10, 15`), CI & non-CI 7-point Gorenstein Tor/Hilbert/restriction identities, graded binary factorization doubling, and formalizes all 20 core algebraic theorems in zero-dependency Lean 4.36.0 with `0 Classical.choice`.
