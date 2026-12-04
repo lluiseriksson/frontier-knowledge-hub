@@ -108759,6 +108759,18 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "2800624b0972c801c74686753cfadb00728a58745bbfac93d4dd4e15360ba49b"
+    },
+    {
+      "id": "LEM-2026-12-04-333315692",
+      "date": "2026-12-04",
+      "paper": "arXiv:2612.04412",
+      "name": "Zero-Classical.choice Constructive Bitmask noClique Soundness & Small Ramsey DP/Counting Verification",
+      "statement": "For Kejriwal (arXiv:2612.04412): (1) Mathlib-free bitmask noClique is constructively sound with 0 Classical.choice and certifies R(3,3)>=6, R(3,4)>=9, R(3,5)>=14, R(4,4)>=18 (Paley-17), and R(3,6)>=18 (17v 40e witness) inside the Lean 4.36.0 kernel; (2) Graver-Yackel GY_step multiplier DP yields e(3,6,17)>=38, R(3,7)<=24, R(3,8)<=30, R(3,9)<=37, R(3,10)<=45; (3) Prop r37 confines deg-5 count to {0,2}, Thm r37cond forces (6,6,4) and 828=4 mod 8, and Cor r716 yields R(7,16)>=633 (T1-T20).",
+      "verifier": "contributions/2026-12-04_small_ramsey_numbers_lean/verify_small_ramsey_numbers_lean.py",
+      "lean_file": "contributions/2026-12-04_small_ramsey_numbers_lean/SmallRamseyNumbersLean.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "8ad788fe03ece9f5021f9fd01c72f95d8570166a83cef000a2c97cc32571360f"
     }
   ],
   "updated_at": "2026-12-04T12:06:53Z",
