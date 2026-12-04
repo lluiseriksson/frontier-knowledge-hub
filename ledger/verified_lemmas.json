@@ -69111,6 +69111,18 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "9fcc86e90db0b3dce8837592e5ffbb1dbbc1a0fa1814b32f1ff10041668dbbfd"
+    },
+    {
+      "id": "LEM-2026-12-04-333315633",
+      "date": "2026-12-04",
+      "paper": "arXiv:2612.05473",
+      "name": "Sharpened Split Matroid Exchange Distance Bounds & Exact Rank-Length Dichotomy for Lemma 6",
+      "statement": "For any rank-r split matroid M and compatible basis sequences X, Y of length k>=2, Lemma 5 improves to q <= min(r, |A-B|+1) (no detour at d=r; zero detours for r<=2), uniform matroids satisfy dist(X,Y) <= floor(((k-1)/k)S) <= (k-1)r, and Theorem 1 sharpens to (3k-5)r (all split), 9k-18 (rank 3), and 4k-6 (rank 2). Moreover, Lemma 6 takes <=2 exchanges universally for (r=2, all t) and (r=3, t=2), and strictly requires 3 exchanges at minimal witnesses (r=3, t=3, n=6) and (r=4, t=2, n=11).",
+      "verifier": "contributions/2026-12-04_split_matroid_exchange_distance/src/verify_split_matroid_exchange_distance.py",
+      "lean_file": "contributions/2026-12-04_split_matroid_exchange_distance/lean/SplitMatroidExchangeDistance.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1ef980a50337be03f012f860d81721e876c51acf2e857579f43034864a1b112f"
     }
   ],
   "updated_at": "2026-12-04T02:35:00Z",

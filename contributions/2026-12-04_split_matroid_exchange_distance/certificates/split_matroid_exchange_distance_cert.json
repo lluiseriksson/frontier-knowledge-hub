@@ -1,0 +1,201 @@
+{
+  "certificate_sha256": "1ef980a50337be03f012f860d81721e876c51acf2e857579f43034864a1b112f",
+  "elapsed_ms": 439,
+  "payload": {
+    "check1_lemma5_sharpened": {
+      "d_eq_r_direct_step_cases_verified": 435,
+      "rank2_zero_detour_cases_verified": 1353,
+      "rank3_sharpness_witness": {
+        "A": [
+          0,
+          1,
+          4
+        ],
+        "B": [
+          2,
+          3,
+          4
+        ],
+        "F2_size": 14,
+        "d": 2,
+        "exact_F2_distance": 3,
+        "n": 6,
+        "r": 3,
+        "shortest_path": [
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            2,
+            3,
+            4
+          ]
+        ]
+      }
+    },
+    "check2_uniform_sharp_bound": {
+      "exact_sharp_bfs": {
+        "U_1_4_k4_cyclic": 3,
+        "U_1_5_k5_cyclic": 4,
+        "U_2_6_k3_cyclic": 4
+      },
+      "max_observed_swaps_over_S": "4/5",
+      "random_instances_verified": 300
+    },
+    "check3_lemma6_exact_dichotomy": {
+      "r2_all_t_constructive_2exch_cases_verified": 610,
+      "r3_t2_route12_cases_verified": 972,
+      "witness_r3_t3_n6": {
+        "exact_min_exchanges": 3,
+        "explicit_3_path": [
+          [
+            0,
+            1,
+            3,
+            4
+          ],
+          [
+            0,
+            2,
+            1,
+            3
+          ],
+          [
+            0,
+            3,
+            0,
+            1
+          ]
+        ],
+        "n": 6,
+        "r": 3,
+        "t": 3
+      },
+      "witness_r4_t2_n11": {
+        "exact_min_exchanges": 3,
+        "explicit_3_path": [
+          [
+            0,
+            1,
+            8,
+            1
+          ],
+          [
+            0,
+            2,
+            0,
+            5
+          ],
+          [
+            0,
+            1,
+            5,
+            8
+          ]
+        ],
+        "n": 11,
+        "r": 4,
+        "t": 2
+      }
+    },
+    "check4_global_bounds_comparison": {
+      "bounds_table": {
+        "r1_k3": {
+          "ours_general": 4,
+          "ours_sharp": 4,
+          "paper": 7
+        },
+        "r1_k5": {
+          "ours_general": 10,
+          "ours_sharp": 10,
+          "paper": 19
+        },
+        "r2_k3": {
+          "ours_general": 8,
+          "ours_sharp": 6,
+          "paper": 11
+        },
+        "r2_k5": {
+          "ours_general": 20,
+          "ours_sharp": 14,
+          "paper": 29
+        },
+        "r3_k3": {
+          "ours_general": 12,
+          "ours_sharp": 9,
+          "paper": 15
+        },
+        "r3_k5": {
+          "ours_general": 30,
+          "ours_sharp": 27,
+          "paper": 39
+        },
+        "r4_k3": {
+          "ours_general": 16,
+          "ours_sharp": 16,
+          "paper": 19
+        },
+        "r4_k5": {
+          "ours_general": 40,
+          "ours_sharp": 40,
+          "paper": 49
+        },
+        "r5_k3": {
+          "ours_general": 20,
+          "ours_sharp": 20,
+          "paper": 23
+        },
+        "r5_k5": {
+          "ours_general": 50,
+          "ours_sharp": 50,
+          "paper": 59
+        },
+        "r6_k3": {
+          "ours_general": 24,
+          "ours_sharp": 24,
+          "paper": 27
+        },
+        "r6_k5": {
+          "ours_general": 60,
+          "ours_sharp": 60,
+          "paper": 69
+        },
+        "r7_k3": {
+          "ours_general": 28,
+          "ours_sharp": 28,
+          "paper": 31
+        },
+        "r7_k5": {
+          "ours_general": 70,
+          "ours_sharp": 70,
+          "paper": 79
+        },
+        "r8_k3": {
+          "ours_general": 32,
+          "ours_sharp": 32,
+          "paper": 35
+        },
+        "r8_k5": {
+          "ours_general": 80,
+          "ours_sharp": 80,
+          "paper": 89
+        }
+      }
+    },
+    "paper": "arXiv:2612.05473",
+    "slug": "split_matroid_exchange_distance",
+    "status": "ALL_PASS"
+  }
+}

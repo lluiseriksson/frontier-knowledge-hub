@@ -28719,6 +28719,19 @@
       "certificate_sha256": "9fcc86e90db0b3dce8837592e5ffbb1dbbc1a0fa1814b32f1ff10041668dbbfd",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-04-2900",
+      "date": "2026-12-04",
+      "paper": "arXiv:2612.05473",
+      "title": "Sharp Exchange Distance Bounds & Exact Rank-Length Dichotomy for Basis Sequences in Split Matroids",
+      "domain": "math.CO",
+      "status": "verified",
+      "contribution": "contributions/2026-12-04_split_matroid_exchange_distance/NOTE.md",
+      "summary": "Directly addresses Open Problem 1 of arXiv:2612.05473 via four theorems: (1) Sharpened Lemma 5: (H1) forces 1 <= r - r_{L1} <= r - d, proving q <= min(r, |A-B|+1) for all t >= 1 (zero detours for r <= 2, minimal rank-3 witness n=6 with d=2, q=3); (2) Sharp uniform bound floor(((k-1)/k)S) <= (k-1)r via simple cycles plus cyclic-shift lower bound ceil(2kr/3); (3) Global improvement of Theorem 1 from r+3(k-2)(r+1) down to (3k-5)r (all split), 9k-18 (rank 3, 9 vs 15 at k=3), and 4k-6 (rank 2 vs 9k-16, >2.25x gain); (4) Exact rank-length dichotomy for Lemma 6: <=2 exchanges ALWAYS for (r=2, all t) and (r=3, t=2), while 3 exchanges are STRICTLY NECESSARY at (r=3, t=3, n=6) and (r=4, t=2, n=11, simplex-discovered). Python ALL PASS (439 ms) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "1ef980a50337be03f012f860d81721e876c51acf2e857579f43034864a1b112f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
   "updated_at": "2026-12-04T02:35:00Z",
