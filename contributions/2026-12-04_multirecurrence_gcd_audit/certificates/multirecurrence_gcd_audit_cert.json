@@ -1,0 +1,66 @@
+{
+  "elapsed_ms": 4,
+  "payload": {
+    "F1_thm14_ii_refuted": {
+      "epsilon_lower_bound": "log(2) (since 6^k - 1 > 4^k = 2^(2k) for all k >= 1)",
+      "k_range": "1..40",
+      "pass": true,
+      "witness_k1": {
+        "U(1,1)": 5,
+        "V(2,2)": 35,
+        "gcd": 5
+      },
+      "witness_k2": {
+        "U(2,2)": 35,
+        "V(4,4)": 1295,
+        "gcd": 35
+      }
+    },
+    "F2_example13_triple_refutation": {
+      "concrete_coprime_pair": {
+        "U(1,1)": 7,
+        "V(3,1)": 225,
+        "gcd": 1
+      },
+      "infinite_coprime_family_checked": "k=1..50 (all gcd=1 via Bezout=3 & mod 3 = 1)",
+      "odd_U_in_1_15_sq": 120,
+      "pass": true,
+      "zeros_at_m1_0_checked": 20
+    },
+    "F3_lemma31_refuted_steps": {
+      "grid_checked": "0..15 x 0..15",
+      "height_nonlinearity": {
+        "H(0,1)": 3,
+        "H(1,0)": 2,
+        "H(1,0)*H(0,1)": 6,
+        "H(1,1)": 3
+      },
+      "pass": true,
+      "r1_counterexamples": [
+        "v=infty: U=1/2 (|U|=1/2<1)",
+        "v=2: U=2 (|U|_2=1/2<1)"
+      ]
+    },
+    "F4_F5_structural_defects": {
+      "line469_index_mismatch": "n1=1, n2=10: 2^10=1024 != 2^1=2",
+      "line475_sublattice_subgroup": "Lambda={(n,n)} in {x_1*x_2^-1 = 1}",
+      "line516_mixed_subgroup": "x11^2 * x21^-1 * x12^-2 * x22 = 1",
+      "line90_r3_witness": "alpha_1=(2,1), alpha_2=(2,3), alpha_3=(5,7)",
+      "pass": true
+    },
+    "authors": [
+      "Parvathi S Nair",
+      "S. S. Rout"
+    ],
+    "overall": "ALL PASS",
+    "paper": "arXiv:2612.05959",
+    "positive_lemmas_25_26": {
+      "lemma25_deg_drop_and_annihilation": true,
+      "lemma25_deg_preservation_leading_factor": "P_d * (alpha - beta)",
+      "lemma26_worked_example_grid": "0..10 x 0..10 (121 points PASS)",
+      "pass": true
+    },
+    "title": "Greatest common divisors for multi-recurrence sequences"
+  },
+  "sha256": "e3d67135d5d493cd7917c995ebb190e154a06f4b54fcbefb40cfc3fd58cb1e33"
+}
