@@ -1,0 +1,28 @@
+{
+  "authors": [
+    "Shangqian Chen",
+    "Guojiang Zhao",
+    "Zheng Cheng",
+    "Jiankun Wang",
+    "Hongshuai Wang",
+    "Zhifeng Gao",
+    "Linfeng Zhang"
+  ],
+  "benchmark_audit": {
+    "quantitative_ratio_checks": 21
+  },
+  "funnel_and_budget": {
+    "budget_clip_checks": 125,
+    "monotone_funnel_grid": 95,
+    "oe62_funnel_tiers": 5,
+    "qm9_funnel_tiers": 5,
+    "sparse_vs_dense_checks": 6
+  },
+  "overall": "ALL PASS",
+  "paper": "arXiv:2611.33985",
+  "so3_multipole_and_refiner": {
+    "centrosymmetric_isomer_split": 1,
+    "so3_multipole_and_refiner_checks": 8
+  },
+  "title": "MolGPAO: Molecular Generative Pre-trained Autoregressive Octrees with Seamless Speculative Decoding"
+}
