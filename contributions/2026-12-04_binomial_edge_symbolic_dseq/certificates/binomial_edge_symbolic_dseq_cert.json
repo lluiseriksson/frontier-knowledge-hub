@@ -1,0 +1,163 @@
+{
+  "elapsed_ms": 742,
+  "payload": {
+    "authors": "Marie Amalore Nambi, S. Selvaraja",
+    "check_1_claw_free_net_free_contact_theorem": {
+      "closed_graphs_n4_to_n7": {
+        "4": 5,
+        "5": 14,
+        "6": 42,
+        "7": 132
+      },
+      "max_anchor_components_per_HW_component": 2,
+      "non_chordal_claw_free_net_free_anchored_verified": 84,
+      "sharpness_closed_HW_is_C4": true,
+      "sharpness_closed_HW_is_P4": true,
+      "total_closed_anchored_pairs_verified": 8939,
+      "total_closed_graphs_verified": 193
+    },
+    "check_2_minimal_n8_counterexample_and_family": {
+      "C5_whisker_minimal_primes": 21,
+      "G8_minimal_primes": 16,
+      "chromatic_odd_cycle_family": {
+        "k=2_G8": {
+          "HW_is_odd_cycle_length": 5,
+          "asteroidal_triple": true,
+          "edges": 10,
+          "first_failing_power": 3,
+          "net_free": true,
+          "triangle_free": true,
+          "vertices": 8,
+          "vertices_saved": 2,
+          "whisker_vertices": 10
+        },
+        "k=3_G10": {
+          "HW_is_odd_cycle_length": 7,
+          "asteroidal_triple": true,
+          "edges": 14,
+          "first_failing_power": 4,
+          "net_free": true,
+          "triangle_free": true,
+          "vertices": 10,
+          "vertices_saved": 4,
+          "whisker_vertices": 14
+        },
+        "k=4_G12": {
+          "HW_is_odd_cycle_length": 9,
+          "asteroidal_triple": true,
+          "edges": 18,
+          "first_failing_power": 5,
+          "net_free": true,
+          "triangle_free": true,
+          "vertices": 12,
+          "vertices_saved": 6,
+          "whisker_vertices": 18
+        },
+        "k=5_G14": {
+          "HW_is_odd_cycle_length": 11,
+          "asteroidal_triple": true,
+          "edges": 22,
+          "first_failing_power": 6,
+          "net_free": true,
+          "triangle_free": true,
+          "vertices": 14,
+          "vertices_saved": 8,
+          "whisker_vertices": 22
+        }
+      },
+      "exact_minimum_order_net_free_nonbip_contact": 8,
+      "exhaustive_n5_nonbipartite_contact_graphs": 0,
+      "petersen_chromatic_anchor_13v_triangle_free": true
+    },
+    "check_3_d_sequence_classification": {
+      "K23_d_orderings_out_of_720": 0,
+      "K3_has_d_ordering": true,
+      "K4_d_orderings_out_of_720": 0,
+      "net_d_orderings_out_of_720": 0,
+      "two_K13_d_orderings_out_of_720": 0,
+      "type_III_bicyclic_d_ordering": true,
+      "type_II_unicyclic_d_ordering": true,
+      "type_I_tree_d_ordering": true
+    },
+    "check_4_heights_and_depths": {
+      "cycles": {
+        "C3": {
+          "cut_sets": 1,
+          "min_prime_dim": 4,
+          "prime_heights": [
+            2
+          ],
+          "ring_dim": 4
+        },
+        "C4": {
+          "cut_sets": 3,
+          "min_prime_dim": 4,
+          "prime_heights": [
+            3,
+            4
+          ],
+          "ring_dim": 5
+        },
+        "C5": {
+          "cut_sets": 6,
+          "min_prime_dim": 5,
+          "prime_heights": [
+            4,
+            5
+          ],
+          "ring_dim": 6
+        },
+        "C6": {
+          "cut_sets": 12,
+          "min_prime_dim": 6,
+          "prime_heights": [
+            5,
+            6
+          ],
+          "ring_dim": 7
+        },
+        "C7": {
+          "cut_sets": 22,
+          "min_prime_dim": 7,
+          "prime_heights": [
+            6,
+            7
+          ],
+          "ring_dim": 8
+        }
+      }
+    },
+    "check_5_algebraic_identities_and_resurgence": {
+      "C_odd_resurgence_bounds": {
+        "11": "12/11",
+        "13": "14/13",
+        "15": "16/15",
+        "17": "18/17",
+        "19": "20/19",
+        "21": "22/21",
+        "3": "4/3",
+        "5": "6/5",
+        "7": "8/7",
+        "9": "10/9"
+      },
+      "Km_resurgence_bounds": {
+        "10": "9/5",
+        "11": "20/11",
+        "12": "11/6",
+        "3": "4/3",
+        "4": "3/2",
+        "5": "8/5",
+        "6": "5/3",
+        "7": "12/7",
+        "8": "7/4",
+        "9": "16/9"
+      },
+      "exact_polynomial_identities_verified": 4,
+      "odd_cycle_monomial_symbolic_checks": 8
+    },
+    "overall": "ALL PASS",
+    "paper": "arXiv:2612.04627",
+    "title": "Symbolic powers of binomial edge ideals via d-sequences"
+  },
+  "sha256": "8f8a31af41c3c7c28a3b9fac9fbfac3aa5e6b8e78a59ac02546513646453c063"
+}
