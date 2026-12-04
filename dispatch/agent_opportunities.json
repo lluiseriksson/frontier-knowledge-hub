@@ -32860,6 +32860,19 @@
       "certificate_sha256": "e47d2029210987eb2f43654790b5df9cca87c52f50f34e00ce573f8c202aeee2",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-04-3357",
+      "date": "2026-12-04",
+      "paper": "arXiv:2612.06228",
+      "title": "Complete Zero-Dependency Lean 4 Formalization of R(P) >= 22, Strict 2^21-Extension Maximality, and Unique Generalized-Sachs Optimality",
+      "domain": "math.CO",
+      "status": "verified",
+      "contribution": "contributions/2026-12-04_petersen_ramsey_sachs21/NOTE.md",
+      "summary": "Complete zero-dependency Lean 4.36.0 formalization and five new exact structural extremality results for arXiv:2612.06228 (McCarthy, R(P) >= 22): (1) Self-contained axiom-free core Lean 4 proof of S_21 self-complementarity & Petersen-freeness via the 5-class quotient template T_5 (capacities 5,5,5,5,1), plus explicit 10-vertex Petersen witness [1,5,2,9,6,10,24,13,17,21] in S_25; (2) Strict maximality: 0 / 2,592 S_5^4-orbits (covering all 2^21 = 2,097,152 1-vertex extensions) extend S_21 to K_22; (3) Unique global optimality: exact Pareto-minimal profiles (38 red, 70 blue) prove (5,5,5,5; 1) (n=21) is the UNIQUE maximizer across all asymmetric generalized Sachs colorings (driven by alpha(P)=4, tau(P)=6 => P in K_6 vee I_4, P not in K_5 vee I_5); (4) Exact obstructions: Hom(P, C_5) = empty (max P-free C_5[K_{s_i}] has n=18), zero Petersen-free circulants for all n=19..25 (unique S={2,4,6,8} at n=18), zero Z_5^2 Cayley hits (n=25), plus 1-line R(P) >= 20 via K_9 U K_9 U K_1. Python ALL PASS (21709 ms) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e50278debc41b40502ea81530e2d3b6bd69f039f2b161ccc77411e31beba2d95",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
   "updated_at": "2026-12-04T04:51:44Z",
