@@ -1,0 +1,89 @@
+{
+  "elapsed_ms": 1002,
+  "payload": {
+    "authors": [
+      "Amit Kumar",
+      "Sumit Kumar Upadhyay"
+    ],
+    "ce1_lemma_line599_sl23_a4": {
+      "a4_commutator_V4_abelian": true,
+      "ab1_violations_on_V4": 6,
+      "example_line185_a4_1728_triples_valid": true,
+      "pass": true,
+      "q8_noncommuting_pairs": 24,
+      "sl23_commutator_order_Q8": 8,
+      "sl23_order": 24
+    },
+    "ce2_prop_kernel_line564_and_seq_line555": {
+      "F_size": 8,
+      "Hom_K_H_size": 4,
+      "Hom_x_Hom_size": 4,
+      "im_psi_size": 2,
+      "ker_lambda_size": 2,
+      "pass": true,
+      "true_ker_tilde_p_size": 2
+    },
+    "ce3_remark_line367_nilpotency_class": {
+      "F2_4_LCS_G1": [
+        16,
+        2,
+        1,
+        1,
+        1
+      ],
+      "F2_4_LCS_G2": [
+        16,
+        2,
+        1,
+        1,
+        1
+      ],
+      "F2_4_LCS_compatible": [
+        16,
+        4,
+        2,
+        1,
+        1
+      ],
+      "class_G1": 2,
+      "class_G2": 2,
+      "class_compatible": 3,
+      "pass": true
+    },
+    "overall": "ALL PASS",
+    "paper": "arXiv:2611.40420",
+    "reviewer_open_questions_line645": {
+      "D16_class3_self_compatible": {
+        "comm_abelian": true,
+        "comm_order": 4,
+        "group_LCS": [
+          16,
+          4,
+          2,
+          1,
+          1,
+          1
+        ],
+        "order": 16
+      },
+      "S3_non_nilpotent_self_compatible": {
+        "comm_abelian": true,
+        "comm_order": 3,
+        "group_LCS": [
+          6,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "order": 6
+      },
+      "non_metabelian_self_compatible_witness": "SL(2,3) x V_4 (order 96, [G,G]=Q_8 non-abelian, G*G ~= Z_2 abelian)",
+      "pass": true,
+      "universal_central_extension_obstruction": "Requires K/(K *^{12} K) perfect; impossible for all nontrivial solvable/metabelian/improper compatible MLAs"
+    },
+    "title": "Compatible multiplicative Lie algebra"
+  },
+  "sha256": "5029bac32a32165ac5ff10194078de004760191343753622995ee85a326b9979"
+}

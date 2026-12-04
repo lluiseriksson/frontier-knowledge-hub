@@ -32834,6 +32834,19 @@
       "certificate_sha256": "fce3ef3477c5ec6711247f45a6ce5dedbf9d8387329186f1bb0ce411be2c695f",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-04-3355",
+      "date": "2026-12-04",
+      "paper": "arXiv:2611.40420",
+      "title": "Three Sharp Counterexamples, Corrected Cohomology Exact Sequences & Reviewer Open Questions for Compatible Multiplicative Lie Algebras",
+      "domain": "math.GR",
+      "status": "verified",
+      "contribution": "contributions/2026-12-04_compatible_mla_cohomology/NOTE.md",
+      "summary": "Comprehensive audit and 3 counterexamples for arXiv:2611.40420 (Kumar & Upadhyay): (1) Refutes Lemma (line 599, surjectivity of tilde_p) via K=A_4, H=Z_2, G=SL(2,3) ([SL(2,3),SL(2,3)]=Q_8 non-abelian, 6 (Ab1) violations on V_4, cohomology-invariant obstruction => tilde_p = 0; exact image ker(H^2(K,H) -> Hom(Lambda^2[K,K], H)) rescues Cor line 622 when M(K)=1); (2) Refutes Exact Seq (line 555) and Prop `kernel` (line 564) on authors' own Example V_4 (line 395) with H=Z_2: |ker(lambda)|=2 != 4=|Hom(K,H)| and TRUE |ker(tilde_p)| = |(Hom x Hom)/im(psi)| = 4/2 = 2 != 4; (3) Refutes Remark (line 367) on F_2^4 (order 16, all 4,096 triples): cl(G_1)=cl(G_2)=2 < 3 = cl(G,*_1,*_2) (and class drop 2->1 on Q_8); (4) Solves both Reviewer Open Questions (line 645): non-nilpotent S_3, class-3 D_16, non-metabelian SL(2,3)xV_4 self-compatible families, and proves K/(K*^{12}K) must be perfect for a universal compatible central extension (ruling out all nontrivial solvable/improper MLAs). Python ALL PASS (1002 ms) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "5029bac32a32165ac5ff10194078de004760191343753622995ee85a326b9979",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
   "updated_at": "2026-12-04T04:51:44Z",
