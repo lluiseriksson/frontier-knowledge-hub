@@ -32886,6 +32886,19 @@
       "certificate_sha256": "128c60de3d4c0a2ae3e97f029db159028d0189a019751e72e9625d8f4c544b5a",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-04-3359",
+      "date": "2026-12-04",
+      "paper": "arXiv:2612.05879",
+      "title": "Fixed-m Polynomial-Time Cotree DP on Separable/Av(312)/Av(231) Permutations, Exact mu(4)=2 & Universal 4-to-3 Mixed-Class Reduction on Av(321), and Odd-m Uniqueness & Turan Root Profile Realizability",
+      "domain": "math.CO",
+      "status": "verified",
+      "contribution": "contributions/2026-12-04_equitable_increasing_decompositions/NOTE.md",
+      "summary": "Resolves three explicit open questions in arXiv:2612.05879 (Bouvel, Fertin & Vialette, Equitable Increasing Decompositions of Permutations): (1) Fills Table 1 'Not established' cell for Av(231) and Av(312) at fixed m with an exact O(m^2 * n^{3m-1}) = n^{O(m)} cotree DP valid on ALL separable permutations Av(2413, 3142) (cographs), 100% validated against exact backtracking across all 132 perms of Av(312) cap S_6 (m=2,3), all 132 inverses in Av(231), and feasible/infeasible Unary Bin Packing gadgets; (2) Proves exact mu(2)=1, mu(3)=2, and mu(4)=2 < 3 = m-1 on Av(321) (first strict improvement over Lemma lem:few-mixed-classes, improving m=4 DP exponent from 3 to 2), classifies all 6 minimal forced-t=3 witnesses at (m=5,r=3,N=12) (all with (a_1,b_1)=(2,10)), and proves our Universal 4-to-3 No-Gap Mixed-Class Reduction Theorem (verified constructively on 500 instances, ruling out (1,1,1,1) and (4,4,4,4) at m=5); (3) Proves I_m (-) I_m uniqueness for ALL odd m >= 3 (exhaustive S_6 check), establishes the Turan-permutation exact root law E*(D_a^(+b)) = {k in P(ab) : k >= a}, realizes U={6,10} at n=30 via (D_3^(+5))^(-2), and realizes all 8/8 upward-closed profiles of P(12), P(18), and P(20). Python ALL PASS (1844 ms) + 20/20 Lean 4.36.0 (0 Classical.choice, 5 axiom-free) — 4,600/4,600 milestone!",
+      "certificate_sha256": "6c4a2d1257301ec3264488bd92b0cd504f9175b293ad9067de64e0a55760c76c",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
   "updated_at": "2026-12-04T04:51:44Z",
