@@ -1,0 +1,135 @@
+{
+  "arxiv_id": "2612.06097",
+  "checks": {
+    "1_zhang_yeung_cmi_expansion_and_balance": {
+      "coefficients": {
+        "A": -2,
+        "AB": 3,
+        "ABC": -4,
+        "ABD": -1,
+        "AC": 3,
+        "AD": 1,
+        "B": -2,
+        "BC": 3,
+        "BD": 1,
+        "C": -1,
+        "CD": -1
+      },
+      "party_sums": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "status": "PASS",
+      "total_sum": 0
+    },
+    "2_six_branch_classical_limit_and_trace_bound": {
+      "cond_ind_ok": true,
+      "status": "PASS",
+      "trace_dist_coeff": "8/7"
+    },
+    "3_exact_block_variance_and_asymptotic_violation": {
+      "leading_coeff_of_minus_eps2_ln_eps2": "-1/21",
+      "status": "PASS",
+      "sum_21_cI_aI": -1,
+      "table": [
+        {
+          "21a_I": 6,
+          "I": "A",
+          "c_I": -2
+        },
+        {
+          "21a_I": 34,
+          "I": "B",
+          "c_I": -2
+        },
+        {
+          "21a_I": 33,
+          "I": "AB",
+          "c_I": 3
+        },
+        {
+          "21a_I": 2,
+          "I": "C",
+          "c_I": -1
+        },
+        {
+          "21a_I": 0,
+          "I": "AC",
+          "c_I": 3
+        },
+        {
+          "21a_I": 26,
+          "I": "BC",
+          "c_I": 3
+        },
+        {
+          "21a_I": 24,
+          "I": "ABC",
+          "c_I": -4
+        },
+        {
+          "21a_I": 0,
+          "I": "D",
+          "c_I": 0
+        },
+        {
+          "21a_I": 0,
+          "I": "AD",
+          "c_I": 1
+        },
+        {
+          "21a_I": 18,
+          "I": "BD",
+          "c_I": 1
+        },
+        {
+          "21a_I": 18,
+          "I": "ABD",
+          "c_I": -1
+        },
+        {
+          "21a_I": 0,
+          "I": "CD",
+          "c_I": -1
+        },
+        {
+          "21a_I": 0,
+          "I": "ACD",
+          "c_I": 0
+        },
+        {
+          "21a_I": 6,
+          "I": "BCD",
+          "c_I": 0
+        },
+        {
+          "21a_I": 0,
+          "I": "ABCD",
+          "c_I": 0
+        }
+      ]
+    },
+    "4_exact_qubit_block_determinant_scaling": {
+      "eps_checks": [
+        {
+          "eps": "1/10",
+          "max_det_ratio_rel_err": "51/676"
+        },
+        {
+          "eps": "1/20",
+          "max_det_ratio_rel_err": "201/10201"
+        },
+        {
+          "eps": "1/50",
+          "max_det_ratio_rel_err": "1251/391876"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  "cycle": 409,
+  "overall": "PASS",
+  "title": "Quantum entropies violate classical entropy inequalities without entanglement"
+}
