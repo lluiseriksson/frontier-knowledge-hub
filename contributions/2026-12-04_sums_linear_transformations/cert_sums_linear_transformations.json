@@ -1,0 +1,66 @@
+{
+  "arxiv_id": "2612.05519",
+  "checks": {
+    "extremal_family": {
+      "extremal_dims_verified": [
+        2,
+        3,
+        4
+      ],
+      "irreducible_and_gap_exact": true
+    },
+    "finite_hbl_and_quotients": {
+      "cyclic_functional_hbl_ok": true,
+      "quotient_groups": [
+        {
+          "q": 3,
+          "subgroups_verified": 6
+        },
+        {
+          "q": 4,
+          "subgroups_verified": 15
+        },
+        {
+          "q": 5,
+          "subgroups_verified": 8
+        }
+      ]
+    },
+    "mixed_radix_and_main_theorem": {
+      "main_thm_box_growth": [
+        {
+          "card_A": 16,
+          "card_S": 130,
+          "m": 4
+        },
+        {
+          "card_A": 36,
+          "card_S": 336,
+          "m": 6
+        },
+        {
+          "card_A": 64,
+          "card_S": 638,
+          "m": 8
+        }
+      ],
+      "mixed_radix_decoded_count": 315
+    },
+    "smith_box_and_critical_partition": {
+      "critical_partition_overlap_exact": true,
+      "lem_box_exact": {
+        "lbjm_loss": 62,
+        "main_lo": 171,
+        "sum_size": 199
+      },
+      "smith_ker_sizes_G2": {
+        "L1_det_1": 1,
+        "L2_det_2": 2,
+        "L3_det_3": 3
+      }
+    }
+  },
+  "exact_arithmetic": "pure_stdlib_zero_float",
+  "overall": "ALL PASS",
+  "title": "Sums of Several Linear Transformations"
+}
