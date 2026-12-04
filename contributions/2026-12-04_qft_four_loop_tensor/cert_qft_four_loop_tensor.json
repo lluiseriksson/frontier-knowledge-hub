@@ -1,0 +1,48 @@
+{
+  "arxiv_id": "2612.06299",
+  "checks": {
+    "1_four_loop_optical_theorem_unitarity": {
+      "flux_K": "11/5",
+      "im_a4": "1/3520",
+      "im_a5": "-1/5280",
+      "im_a6_needed": "17/158400",
+      "status": "PASS",
+      "unitarity_exact_through_lambda6": true
+    },
+    "2_pade_21_12_and_remainder_identity": {
+      "rows": [
+        {
+          "delta_12": "5/99",
+          "delta_21": "13/275",
+          "delta_4loop": "-7/55",
+          "exact_remainder": "48/275",
+          "label": "optical_series",
+          "lam": "4",
+          "q1": "3/8"
+        },
+        {
+          "delta_12": "236/1375",
+          "delta_21": "4/45",
+          "delta_4loop": "164/3125",
+          "exact_remainder": "1024/28125",
+          "label": "paper_strong_coupling_benchmark",
+          "lam": "4",
+          "q1": "1/5"
+        }
+      ],
+      "status": "PASS"
+    },
+    "3_vacuum_subtraction_covariance_and_threshold": {
+      "E_sq_bounds": [
+        "3524/625",
+        "149/25"
+      ],
+      "chain_inv_trace": "20/21",
+      "delta_c_eps_ok": true,
+      "status": "PASS"
+    }
+  },
+  "cycle": 412,
+  "overall": "PASS",
+  "title": "A tensor is all you need: resolving quantum field theory to four loops and beyond"
+}
