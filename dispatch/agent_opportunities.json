@@ -28589,6 +28589,19 @@
       "certificate_sha256": "dd50fd621ea0f66d833ef9054bc723ad1e9149c55a6fd09c183f885f8877c4f3",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-04-2890",
+      "date": "2026-12-04",
+      "paper": "arXiv:2612.04870",
+      "title": "Depth-L Hierarchical Claw-Free Multitree Construction Improving Problem 3.5 Randic Infimum to 2/9 & Exact Telescoping Barrier",
+      "domain": "math.CO",
+      "status": "verified",
+      "contribution": "contributions/2026-12-04_claw_free_randic_line_graphs/NOTE.md",
+      "summary": "Strictly improves Problem 3.5 of arXiv:2612.04870 from sqrt(3)-3/2 (~0.23205) to 2/9 (~0.22222) via a depth-L doubling claw-free multitree family (limit (4*2^L-1)/(6*(3*2^L-1)), already 5/22 at L=2 with zero-float certified finite witnesses), proves 2/9 is the EXACT infimum over all arbitrary-depth arbitrary-ratio hierarchical multitrees via the telescoping identity 9y^2-(8y-4x)(x+y)=(y-2x)^2, and shaves 38,576 vertices off the 1-level counterexample (2,040,599 vs 2,079,175). Python ALL PASS (57 ms, zero floats) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "3a1b1d78c1acaa03ee6d625f3d487067207757aebe66fe66ed8ea1f2029c4d7b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
   "updated_at": "2026-12-04T02:35:00Z",
