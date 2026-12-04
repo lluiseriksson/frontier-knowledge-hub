@@ -1,0 +1,68 @@
+{
+  "arxiv_id": "2612.05707",
+  "checks": {
+    "nand_and_base4_sat": {
+      "formula_majority_no": {
+        "N": 7,
+        "Z_w": 2,
+        "sat": 1
+      },
+      "formula_majority_yes": {
+        "N": 9,
+        "Z_w": 6,
+        "sat": 3
+      },
+      "formula_single_nand": {
+        "Z_w": 6,
+        "sat": 3
+      },
+      "nand_truth_table_unique_4_of_4": true
+    },
+    "rotation_and_height_walks": {
+      "alg1_sigma20_coprime_verified": true,
+      "full_residue_walks": [
+        {
+          "A_alpha": 4,
+          "M": 16640,
+          "Q": 4160,
+          "T": 16884,
+          "alpha": [
+            2,
+            2
+          ],
+          "approx_err_le": "61/1040",
+          "plateau_prod": 3844
+        },
+        {
+          "A_alpha": 8,
+          "M": 83520,
+          "Q": 20880,
+          "T": 165866,
+          "alpha": [
+            2,
+            4
+          ],
+          "approx_err_le": "587/10440",
+          "plateau_prod": 19880
+        },
+        {
+          "A_alpha": 12,
+          "M": 641600,
+          "Q": 160400,
+          "T": 1919910,
+          "alpha": [
+            4,
+            6
+          ],
+          "approx_err_le": "489/16040",
+          "plateau_prod": 156024
+        }
+      ]
+    },
+    "signed_sum_identity": {
+      "signed_sum_instances_verified": 5
+    }
+  },
+  "overall": "ALL PASS",
+  "title": "Hardness of the Bounded-Cost Dynamic Flow Problem in a Fixed Graph"
+}
