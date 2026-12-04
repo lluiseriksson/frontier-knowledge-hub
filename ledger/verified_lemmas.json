@@ -88847,6 +88847,18 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "595f2873b1cf830a9e216d230a831cae9ead4a827240b872a71b6543d552d504"
+    },
+    {
+      "id": "LEM-2026-12-04-333315646",
+      "date": "2026-12-04",
+      "paper": "arXiv:2612.05968",
+      "name": "Sharp Modified-Height Repair, Case B/II Subsum Closure, 512-Matrix Exhaustion & Explicit K7/K9 Lower Bounds for Sums of Three Cubic Galois Units",
+      "statement": "For Premstaller-Vondruska-Ziegler (arXiv:2612.05968): (1) Lemma 2.2's proof step sum log|alpha^(i)|=0 fails on non-units (counterexample alpha=2^-100), while h(alpha)=h(alpha^-1) unconditionally proves the 2x sharper bound h_m(alpha) <= h(alpha)+pi/d <= (pi+1)max(1,h(alpha)); (2) In Section 5 Case B->II, c1*u3^(1)=u3^(1)-u2^(2), c2*u3^(2)=u1^(1)-u3^(2), c3*u3^(3)=u2^(1)-u1^(2), so c1*c2*c3 != 0 follows from Proposition 4.3, and all 51 valid 3x3 large-entry matrices (out of 512) decompose into 9 Case A + 42 Case B only; (3) Explicit mixed-norm non-conjugate 3-unit sums certify C(K7) >= 111 (non-conjugate >= 232) in Q(2cos(2pi/7)) and C(K9) >= 107 in Q(2cos(2pi/9)).",
+      "verifier": "contributions/2026-12-04_sum_three_units_cubic_galois/src/verify_sum_three_units_cubic_galois.py",
+      "lean_file": "contributions/2026-12-04_sum_three_units_cubic_galois/lean/SumThreeUnitsCubicGalois.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2c9f7370fed468b3e38a8b6834a1ea6c3e2d4dd8471420958177bc969bf895fe"
     }
   ],
   "updated_at": "2026-12-04T07:18:14Z",

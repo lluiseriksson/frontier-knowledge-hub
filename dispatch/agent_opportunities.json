@@ -36898,6 +36898,19 @@
       "certificate_sha256": "595f2873b1cf830a9e216d230a831cae9ead4a827240b872a71b6543d552d504",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-04-3803",
+      "date": "2026-12-04",
+      "paper": "arXiv:2612.05968",
+      "title": "Proof Audit, Sharp Lemma 2.2 Repair, 512-Matrix Exhaustion & Explicit Lower Bounds on C(K) for Sums of Three Units in Cubic Galois Fields",
+      "domain": "math.NT",
+      "status": "verified",
+      "contribution": "contributions/2026-12-04_sum_three_units_cubic_galois/NOTE.md",
+      "summary": "Independent zero-float audit and 20-theorem constructive Lean 4.36.0 formalization of arXiv:2612.05968 (Premstaller, Vondruska & Ziegler, On integers that are representable as the sum of three units): (1) Catches broken unit-only step sum log|alpha^(i)|=0 in Lemma 2.2 proof (explicit counterexample alpha=2^-100: 100*ln2 > 69.31 > 2*pi < 6.29) and proves 2x sharper repair h_m(alpha) <= (pi+1)max(1,h(alpha)) via h(alpha)=h(alpha^-1); (2) Closes unchecked non-vanishing of c1=1-b^(2), c2=a^(1)b^(3)-1, c3=(1-a^(2))b^(1) in Case B->Case II (showing c_i=0 triggers 2-term subsum of eq-u12) and all 10 2-term subsums of eq-red-I; (3) Exhaustively classifies all 2^9=512 binary 3x3 large-entry matrices in Lean kernel (51 valid = 45 wt-5 + 6 wt-6 = 9 Case A + 42 Case B only, 0 unclassified); (4) Certifies explicit mixed-norm non-conjugate witnesses up to n=232 and non-box-trace n=111 in K7 (disc=49) => C(K7)>=111, n=107 in K9 (disc=81) => C(K9)>=107, plus universal Shanks simplest-cubic unit family. Python ALL PASS (311 ms) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "2c9f7370fed468b3e38a8b6834a1ea6c3e2d4dd8471420958177bc969bf895fe",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
   "updated_at": "2026-12-04T07:18:14Z",

@@ -1,0 +1,131 @@
+{
+  "elapsed_ms": 311,
+  "payload": {
+    "checks": {
+      "K7_and_K9_exact_nonconjugate_witnesses": true,
+      "caseB_and_caseII_algebraic_subsum_closure": true,
+      "lemma22_proof_audit_and_sharp_repair": true,
+      "matrix_512_and_caseB_exhaustion": true,
+      "shanks_simplest_cubic_universal_family": true
+    },
+    "field_lower_bounds": {
+      "K7": {
+        "discriminant": 49,
+        "max_non_conjugate_n": 232,
+        "max_non_conjugate_norms": [
+          1,
+          -1,
+          -1
+        ],
+        "max_non_conjugate_witness": [
+          [
+            -24,
+            -25,
+            65
+          ],
+          [
+            29,
+            81,
+            36
+          ],
+          [
+            227,
+            -56,
+            -101
+          ]
+        ],
+        "max_non_trace_n": 111,
+        "max_non_trace_witness": [
+          [
+            -14,
+            -20,
+            25
+          ],
+          [
+            17,
+            48,
+            22
+          ],
+          [
+            108,
+            -28,
+            -47
+          ]
+        ],
+        "non_conjugate_integer_count": 85,
+        "non_trace_positive_count": 15,
+        "trace_eps_12": 1186,
+        "units_searched": 882
+      },
+      "K9": {
+        "discriminant": 81,
+        "max_non_conjugate_n": 107,
+        "max_non_conjugate_norms": [
+          1,
+          -1,
+          -1
+        ],
+        "max_non_conjugate_witness": [
+          [
+            -16,
+            36,
+            29
+          ],
+          [
+            6,
+            -1,
+            -2
+          ],
+          [
+            117,
+            -35,
+            -27
+          ]
+        ],
+        "max_non_trace_n": 107,
+        "max_non_trace_witness": [
+          [
+            -16,
+            36,
+            29
+          ],
+          [
+            6,
+            -1,
+            -2
+          ],
+          [
+            117,
+            -35,
+            -27
+          ]
+        ],
+        "non_conjugate_integer_count": 65,
+        "non_trace_positive_count": 25,
+        "trace_eps_12": 2109,
+        "units_searched": 882
+      }
+    },
+    "matrix_exhaustion": {
+      "case_A": 9,
+      "case_B_only": 42,
+      "case_B_submatrix_case_I": 3,
+      "case_B_submatrix_case_II": 6,
+      "sum_histogram": {
+        "5": 45,
+        "6": 6
+      },
+      "total_3x3_binary": 512,
+      "unclassified": 0,
+      "valid_section5": 51
+    },
+    "paper": "arXiv:2612.05968",
+    "proof_audit": {
+      "F1_lemma22_counterexample": "alpha=2^(-100) in Q: |log alpha|=100*ln2 > 69.31 > 2*pi < 6.29; repaired via h(alpha)=h(alpha^-1) with 2x sharper constant (pi+1)",
+      "F2_caseII_nonvanishing_closed": "c1=1-b^(2), c2=a^(1)b^(3)-1, c3=(1-a^(2))b^(1) => c_i=0 triggers 2-term subsum of (eq-u12)",
+      "F3_caseB_subsum_closure": "all 10 two-term subsums of (eq-red-I) expand to 2-term or 3-term subsums of (eq-u12)"
+    },
+    "title": "On integers that are representable as the sum of three units"
+  },
+  "sha256": "2c9f7370fed468b3e38a8b6834a1ea6c3e2d4dd8471420958177bc969bf895fe"
+}
