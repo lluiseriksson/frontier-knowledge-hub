@@ -36963,6 +36963,19 @@
       "certificate_sha256": "de51206f97b6f7013f5f8534889e7f55d688acb2334e2a9222b8a9ad0756d7bb",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-04-3808",
+      "date": "2026-12-04",
+      "paper": "arXiv:2612.06173",
+      "title": "Constructive Lean 4 Formalization & Sharpened Length-Only Constant C_n* for Chen's Sunflower Proof of the Blackburn-Etzion-Ng Traceability Conjecture",
+      "domain": "math.CO",
+      "status": "verified",
+      "contribution": "contributions/2026-12-04_traceability_sunflower_bound/NOTE.md",
+      "summary": "Independent zero-float exact verification and 20-theorem constructive Lean 4.36.0 formalization of arXiv:2612.06173 (Hong-Bin Chen, Asymptotically Tight Bound for Traceability Codes of General Strength — settles the Blackburn-Etzion-Ng conjecture for all n, t>=2): (1) Formalizes all proof pillars (ceiling/MDS gap t(s-1)<ceil(n/t), Section 3 budget n-K<=t(t-1)s, disjoint-petal margin (t-1)k+1>(j-1)k, Erdos-Rado recurrence, (2Q)^s>q^s, universal MDS traceability T9, K=n and K<n refutations T10-T11, Lemma 2 bad-word pigeonhole T12) with 0 Classical.choice; (2) Sharpens Section 4's length-only constant C_n from t<=n to t<=max(2, ceil(sqrt(n))), giving 125/8=15.625x at n=4 (1,536 vs 24,000), 83521/6561 at n=5, and >15,845x at n=10; (3) Universally proves BEN's optimal 3(q-1)/2 length-3 2-traceability code for all odd q=2r+1 (T13), and certifies constructive Erdos-Rado (60 trials), 5 disjoint-petal attacks, Fig 1, RS(4,1,5)/RS(5,2,5)/RS(7,2,7)/RS(10,2,11), and exhaustive BEN(q=3,5,7). Python ALL PASS (153 ms) + 20/20 Lean 4.36.0 (5.66 s, 0 Classical.choice).",
+      "certificate_sha256": "06661809b4a42e924f01210f7ed8afd0ad3f5d156f1fa438904f83a38ef43e6e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
   "updated_at": "2026-12-04T07:18:14Z",

@@ -88907,6 +88907,18 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "de51206f97b6f7013f5f8534889e7f55d688acb2334e2a9222b8a9ad0756d7bb"
+    },
+    {
+      "id": "LEM-2026-12-04-333315651",
+      "date": "2026-12-04",
+      "paper": "arXiv:2612.06173",
+      "name": "Constructive Sunflower-Traceability Core, Universal MDS & BEN 3(q-1)/2 Traceability, and Sharpened Length-Only Constant C_n*",
+      "statement": "For Hong-Bin Chen (arXiv:2612.06173): (1) Any length-n code with pairwise agreement <= ceil(n/t^2)-1 is t-traceable (universal constructive proof T9), and any disjoint-petal coalition with K=n or K<n budget n-K<=t(t-1)s refutes t-traceability (T10-T11); (2) For all n>=1 and t>=1 with t^2>=n, ceil(n/t^2)=1 (T14), sharpening the length-only constant to C_n* = max_{2<=t<=max(2,ceil(sqrt(n)))} c(n,t) (15.625x sharper at n=4, >15,845x at n=10); (3) The 3-group BEN code of size 3r=3(q-1)/2 is universally 2-traceable for every odd q=2r+1 (T13).",
+      "verifier": "contributions/2026-12-04_traceability_sunflower_bound/src/verify_traceability_sunflower_bound.py",
+      "lean_file": "contributions/2026-12-04_traceability_sunflower_bound/lean/TraceabilitySunflowerBound.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "06661809b4a42e924f01210f7ed8afd0ad3f5d156f1fa438904f83a38ef43e6e"
     }
   ],
   "updated_at": "2026-12-04T07:18:14Z",

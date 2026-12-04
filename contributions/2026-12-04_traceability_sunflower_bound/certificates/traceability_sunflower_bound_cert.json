@@ -1,0 +1,127 @@
+{
+  "elapsed_ms": 153,
+  "payload": {
+    "authors": [
+      "Hong-Bin Chen"
+    ],
+    "disjoint_petal_attacks": {
+      "attacks_certified": 5,
+      "details": [
+        {
+          "K": 3,
+          "L": 2,
+          "agr_x_z": 3,
+          "branch": "K=n",
+          "h": 2,
+          "max_agr_Y_z": 2,
+          "n": 3,
+          "pass": true,
+          "s": 1,
+          "t": 2
+        },
+        {
+          "K": 2,
+          "L": 1,
+          "agr_x_z": 2,
+          "branch": "K<n",
+          "h": 2,
+          "max_agr_Y_z": 2,
+          "n": 4,
+          "pass": true,
+          "s": 1,
+          "t": 2
+        },
+        {
+          "K": 4,
+          "L": 2,
+          "agr_x_z": 4,
+          "branch": "K<n",
+          "h": 2,
+          "max_agr_Y_z": 3,
+          "n": 5,
+          "pass": true,
+          "s": 2,
+          "t": 2
+        },
+        {
+          "K": 3,
+          "L": 1,
+          "agr_x_z": 3,
+          "branch": "K<n",
+          "h": 3,
+          "max_agr_Y_z": 3,
+          "n": 9,
+          "pass": true,
+          "s": 1,
+          "t": 3
+        },
+        {
+          "K": 4,
+          "L": 2,
+          "agr_x_z": 4,
+          "branch": "K<n",
+          "h": 3,
+          "max_agr_Y_z": 4,
+          "n": 9,
+          "pass": true,
+          "s": 1,
+          "t": 3
+        }
+      ],
+      "pass": true
+    },
+    "erdos_rado_constructive": {
+      "cases": 6,
+      "pass": true,
+      "trials_certified": 60
+    },
+    "fig1_example": {
+      "fibre_1_0_size": 3,
+      "fibre_3_1_size": 1,
+      "kernel_1based": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "pass": true,
+      "support_1based": [
+        1,
+        2
+      ]
+    },
+    "lower_bounds_and_optimal_codes": {
+      "ben_optimal_n3_t2_exhaustive": {
+        "3": 3,
+        "5": 6,
+        "7": 9
+      },
+      "pass": true,
+      "power_of_two_checked": "q=1..200, s=1..6",
+      "rs_exhaustive_certified": [
+        "(n=4,t=2,q=5,|C|=5)",
+        "(n=5,t=2,q=5,|C|=25)"
+      ],
+      "rs_mds_certified": [
+        "(n=7,t=2,q=7,|C|=49)",
+        "(n=10,t=3,q=11,|C|=121)"
+      ]
+    },
+    "overall": "ALL PASS",
+    "paper": "arXiv:2612.06173",
+    "sharpened_Cn_constant": {
+      "n10_ratio_floor": 15845,
+      "n4_paper": 24000,
+      "n4_ratio": "125/8",
+      "n4_sharp": 1536,
+      "pass": true,
+      "rows_2_to_16_count": 15
+    },
+    "title": "Asymptotically Tight Bound for Traceability Codes of General Strength"
+  },
+  "sha256": "06661809b4a42e924f01210f7ed8afd0ad3f5d156f1fa438904f83a38ef43e6e"
+}
