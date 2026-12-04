@@ -1,0 +1,9 @@
+# Sweep #2422 — Galois-Point Permutation Decoding: Sharp $O(q^2)$-Factor DGZ PD-Set Reduction & Regular-Action Erratum (`arXiv:2612.02519`)
+
+- **Source:** Satoru Fukasawa, *Permutation decoding of algebraic geometry codes from Galois points*, `arXiv:2612.02519` (`math.AG`).
+- **Contribution:** [`contributions/2026-12-04_galois_point_permutation_decoding/NOTE.md`](../contributions/2026-12-04_galois_point_permutation_decoding/NOTE.md) (Contrib #2353, `OPP-2026-12-04-2445`, `LEM-2026-12-04-333315618`).
+- **Key New Results & Errata:**
+  1. **Sharp Coset-Selection $2$-PD Set Theorem:** Replacing $H \setminus K$ by $\mathcal{S}_{\min} = \{\mathrm{id}\} \cup \bigcup_{i=1}^{r-1} K \alpha_i$ yields a complete $2$-PD set of size $(r-1)|K|+1$. On the Dickson–Guralnick–Zieve curve (Proposition 2), this reduces PD-set size from $q^2(q-1)(q^3-q-1)$ down to **$q^3(q-1)+1$** — an asymptotic **$(q^2-1)\times$ reduction** (`414 -> 55` at $q=3$, exhaustively verified over all `2,556/2,556` error pairs in $\mathbb{F}_9$; `20 -> 9` at $q=2$, `66/66` pairs in $\mathbb{F}_4$).
+  2. **Regular-Action Completeness Erratum (Theorem 1 & Proposition 1):** When $H/K$ acts regularly on $G_0$ (both Hermitian & Borges–Fukasawa curves), $H \setminus K$ fails on ALL $\binom{|S_r|}{2}$ pairs inside $S_r$ (verified on Hermitian $q=2,3$); adjoining $\{\mathrm{id}\}$ restores completeness at size $|H|-|K|+1$. Also caught 3 text/formula typos (lines 202, 270, 276).
+  3. **Exact Finite-Field Certification:** Verified Hermitian Lemma over $\mathbb{F}_4, \mathbb{F}_9, \mathbb{F}_{16}$, Borges–Fukasawa $16$ $\varphi_{a,b}$ inverse pairs over $\mathbb{F}_9$, and Theorem 2 ($\#S < 2g+2$ $\forall q \ge 3$, sharp at $q=2$).
+- **Verification:** Python `-W error` `ALL PASS` (`998 ms`, SHA-256 `be011b494e352b4f039e092f22d64ff09940892997ef74be72bc965d2e4e0fea`), Lean 4.36.0 `20/20` constructive (`0 sorry`, `0 warnings`, `0 Classical.choice`).

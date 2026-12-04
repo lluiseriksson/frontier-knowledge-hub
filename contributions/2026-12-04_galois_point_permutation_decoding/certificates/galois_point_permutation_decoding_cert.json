@@ -1,0 +1,118 @@
+{
+  "elapsed_ms": 998,
+  "payload": {
+    "author": "Satoru Fukasawa",
+    "check_1_dgz_sharp_pd_sets": {
+      "q=2": {
+        "S_min_size": 9,
+        "all_pairs_verified": 66,
+        "d_min": 8,
+        "k": 3,
+        "n": 12,
+        "paper_H_minus_K_size": 20
+      },
+      "q=3": {
+        "S_min_size": 55,
+        "all_pairs_verified": 2556,
+        "d_min": 63,
+        "k": 3,
+        "n": 72,
+        "paper_H_minus_K_size": 414
+      },
+      "size_reductions": {
+        "q=3": {
+          "floor_factor": 7,
+          "paper": 414,
+          "saved": 359,
+          "sharp": 55
+        },
+        "q=4": {
+          "floor_factor": 14,
+          "paper": 2832,
+          "saved": 2639,
+          "sharp": 193
+        },
+        "q=5": {
+          "floor_factor": 23,
+          "paper": 11900,
+          "saved": 11399,
+          "sharp": 501
+        },
+        "q=7": {
+          "floor_factor": 47,
+          "paper": 98490,
+          "saved": 96431,
+          "sharp": 2059
+        },
+        "q=8": {
+          "floor_factor": 62,
+          "paper": 225344,
+          "saved": 221759,
+          "sharp": 3585
+        },
+        "q=9": {
+          "floor_factor": 79,
+          "paper": 465912,
+          "saved": 460079,
+          "sharp": 5833
+        }
+      }
+    },
+    "check_2_hermitian_and_erratum": {
+      "q=2": {
+        "H_minus_K_size": 6,
+        "Sr_pairs_failed_by_H_minus_K": 1,
+        "complete_with_id_all_pass": true,
+        "matrix_lemma_all_gamma": 4,
+        "non_Sr_pairs_passed_by_H_minus_K": 27
+      },
+      "q=3": {
+        "H_minus_K_size": 24,
+        "Sr_pairs_failed_by_H_minus_K": 3,
+        "complete_with_id_all_pass": true,
+        "matrix_lemma_all_gamma": 9,
+        "non_Sr_pairs_passed_by_H_minus_K": 348
+      },
+      "q=4": {
+        "matrix_lemma_all_gamma": 16
+      }
+    },
+    "check_3_theorem2_stichtenoth": {
+      "q=2_boundary": {
+        "2g+2": 8,
+        "S": 12
+      },
+      "q=3_values": {
+        "2g+2": 118,
+        "S": 72,
+        "g": 58
+      },
+      "verified_q_3_to_50": true
+    },
+    "check_4_borges_fukasawa": {
+      "phi_ab_inverse_pairs_verified_F9": 16,
+      "q=3_H_minus_K": 1620,
+      "q=3_code_params": [
+        1944,
+        3,
+        1908
+      ]
+    },
+    "check_5_agl_enumeration": {
+      "q=2": {
+        "H": 24,
+        "H_minus_K": 20,
+        "K": 4
+      },
+      "q=3": {
+        "H": 432,
+        "H_minus_K": 414,
+        "K": 18
+      }
+    },
+    "overall": "ALL PASS",
+    "paper": "arXiv:2612.02519",
+    "title": "Permutation decoding of algebraic geometry codes from Galois points"
+  },
+  "sha256": "be011b494e352b4f039e092f22d64ff09940892997ef74be72bc965d2e4e0fea"
+}
