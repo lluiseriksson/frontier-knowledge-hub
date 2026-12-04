@@ -1,20 +1,43 @@
 {
-  "generated_utc": "2026-12-04T21:44:41Z",
-  "elapsed_ms": 56611,
+  "generated_utc": "2026-12-04T21:57:23Z",
+  "elapsed_ms": 57531,
   "categories_swept": 24,
-  "known_hub_ids": 5189,
-  "ov0_scanned": 284,
+  "known_hub_ids": 5193,
+  "ov0_scanned": 280,
   "rejected_noise": 10,
   "dropped_low_signal": 248,
-  "accepted_count": 26,
+  "accepted_count": 22,
   "routing_summary": {
-    "msi-knowledge-scout": 25,
+    "msi-knowledge-scout": 21,
     "lenovo-ym": 1,
     "pc-main": 0,
     "airr-mito": 0
   },
   "per_node_top": {
     "msi-knowledge-scout": [
+      {
+        "id": "2612.05658",
+        "cat": "math.PR",
+        "title": "Partially state-dependent generalized Jackson network and its heavy traffic limit: Nonstandard semimartingale approaches",
+        "abstract_snippet": "Stimulated by the nonstandard semi-martingale approach by Atar and Miyazawa (Math of OR to appear), we incorporate state-dependent dynamics into the generalized Jackson network, GJN for short, and study its heavy-traffic limit. It assumes that the time speeds of exogenous arrival and service processes are functions of ",
+        "decision": "ACCEPT",
+        "tier": "A",
+        "score": 60,
+        "route_node": "msi-knowledge-scout",
+        "signals": [
+          "CONJECTURE_OR_DISPROOF"
+        ],
+        "url": "https://arxiv.org/abs/2612.05658",
+        "tex_probe": {
+          "tex_cached": true,
+          "tex_files": [
+            "PSD-GJN_V1.tex"
+          ],
+          "tex_lines": 2630,
+          "theorems_declared": 40,
+          "conjectures_declared": 3
+        }
+      },
       {
         "id": "2612.04754",
         "cat": "math.AG",
@@ -36,75 +59,6 @@
           ],
           "tex_lines": 3088,
           "theorems_declared": 0,
-          "conjectures_declared": 0
-        }
-      },
-      {
-        "id": "2612.05005",
-        "cat": "math.GT",
-        "title": "A Computational Approach to Counting the Number of Components of Surfaces",
-        "abstract_snippet": "This paper describes an algorithm that attempts to find the count of connected surfaces by genus of a given 3-manifold. We first utilize tools from Agol, Hass and Thurston that count the number of orbits in a pseudogroup consisting of a set of integers and a collection of bijections defined on its subsets in order to c",
-        "decision": "ACCEPT",
-        "tier": "B",
-        "score": 50,
-        "route_node": "msi-knowledge-scout",
-        "signals": [
-          "CONJECTURE_OR_DISPROOF"
-        ],
-        "url": "https://arxiv.org/abs/2612.05005",
-        "tex_probe": {
-          "tex_cached": true,
-          "tex_files": [
-            "main.tex"
-          ],
-          "tex_lines": 634,
-          "theorems_declared": 9,
-          "conjectures_declared": 0
-        }
-      },
-      {
-        "id": "2612.05307",
-        "cat": "math.RT",
-        "title": "Selforthogonal algebras",
-        "abstract_snippet": "A module $M$ over a finite-dimensional algebra $A$ is selforthogonal if $\\operatorname{Ext}_A^i(M,M)=0$ for all $i>0$. The algebra $A$ is called selforthogonal if every indecomposable $A$-module is selforthogonal. We show that selforthogonal algebras are representation-finite and of finite global dimension. Furthermore",
-        "decision": "ACCEPT",
-        "tier": "B",
-        "score": 50,
-        "route_node": "msi-knowledge-scout",
-        "signals": [
-          "CONJECTURE_OR_DISPROOF"
-        ],
-        "url": "https://arxiv.org/abs/2612.05307",
-        "tex_probe": {
-          "tex_cached": true,
-          "tex_files": [
-            "Selforthogonal-algebras.tex"
-          ],
-          "tex_lines": 1704,
-          "theorems_declared": 29,
-          "conjectures_declared": 0
-        }
-      },
-      {
-        "id": "2612.05519",
-        "cat": "math.CO",
-        "title": "Sums of several linear transformations",
-        "abstract_snippet": "Let $\\mathcal L_1,\\ldots,\\mathcal L_k$ be irreducible and coprime linear transformations from $\\mathbb Z^d$ to $\\mathbb Z^d$. We prove that, for every finite nonempty set $A\\subseteq\\mathbb Z^d$, \\[ |\\mathcal L_1A+\\cdots+\\mathcal L_kA| \\ge \\left(\\sum_{i=1}^k|\\det\\mathcal L_i|^{1/d}\\right)^d|A| -O\\bigl(|A|^{1-1/d}\\bigr)",
-        "decision": "ACCEPT",
-        "tier": "B",
-        "score": 50,
-        "route_node": "msi-knowledge-scout",
-        "signals": [
-          "CONJECTURE_OR_DISPROOF"
-        ],
-        "url": "https://arxiv.org/abs/2612.05519",
-        "tex_probe": {
-          "tex_cached": true,
-          "tex_files": [
-            "Sums_of_Several_Linear_Transformations.tex"
-          ],
-          "tex_lines": 1475,
-          "theorems_declared": 12,
           "conjectures_declared": 0
         }
       },
@@ -252,6 +206,54 @@
           "theorems_declared": 0,
           "conjectures_declared": 0
         }
+      },
+      {
+        "id": "2612.05797",
+        "cat": "hep-th",
+        "title": "Lattice chiral triality and the Maldacena-Ludwig boundary condition in the fermionic Villain model",
+        "abstract_snippet": "Motivated by the fermion-monopole scattering problem, we study how a fermion wavepacket reflects from the Maldacena-Ludwig boundary in an exactly solvable lattice model. Using four copies of the fermionic modified Villain model, we gauge the chiral fermion parity and construct a non-invertible lattice operator that imp",
+        "decision": "ACCEPT",
+        "tier": "B",
+        "score": 40,
+        "route_node": "msi-knowledge-scout",
+        "signals": [
+          "EXPLICIT_QUANTITATIVE",
+          "SPECTRAL_QUANTUM_GAUGE"
+        ],
+        "url": "https://arxiv.org/abs/2612.05797",
+        "tex_probe": {
+          "tex_cached": true,
+          "tex_files": [
+            "main.tex"
+          ],
+          "tex_lines": 1865,
+          "theorems_declared": 0,
+          "conjectures_declared": 0
+        }
+      },
+      {
+        "id": "2612.06030",
+        "cat": "math.PR",
+        "title": "Flow-based Slice Sampling",
+        "abstract_snippet": "We consider slice sampling for approximate sampling from probability distributions that are known only up to a normalizing constant, as they occur, for instance, in Bayesian inference. In slice sampling we need to draw (again approximately) from restrictions of a reference or prior distribution to superlevel sets of th",
+        "decision": "ACCEPT",
+        "tier": "B",
+        "score": 40,
+        "route_node": "msi-knowledge-scout",
+        "signals": [
+          "RECORD_BREAKER"
+        ],
+        "url": "https://arxiv.org/abs/2612.06030",
+        "tex_probe": {
+          "tex_cached": true,
+          "tex_files": [
+            "macros.tex",
+            "samplepaper.tex"
+          ],
+          "tex_lines": 1129,
+          "theorems_declared": 4,
+          "conjectures_declared": 0
+        }
       }
     ],
     "lenovo-ym": [
@@ -284,6 +286,29 @@
   },
   "top_queue": [
     {
+      "id": "2612.05658",
+      "cat": "math.PR",
+      "title": "Partially state-dependent generalized Jackson network and its heavy traffic limit: Nonstandard semimartingale approaches",
+      "abstract_snippet": "Stimulated by the nonstandard semi-martingale approach by Atar and Miyazawa (Math of OR to appear), we incorporate state-dependent dynamics into the generalized Jackson network, GJN for short, and study its heavy-traffic limit. It assumes that the time speeds of exogenous arrival and service processes are functions of ",
+      "decision": "ACCEPT",
+      "tier": "A",
+      "score": 60,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "CONJECTURE_OR_DISPROOF"
+      ],
+      "url": "https://arxiv.org/abs/2612.05658",
+      "tex_probe": {
+        "tex_cached": true,
+        "tex_files": [
+          "PSD-GJN_V1.tex"
+        ],
+        "tex_lines": 2630,
+        "theorems_declared": 40,
+        "conjectures_declared": 3
+      }
+    },
+    {
       "id": "2612.04754",
       "cat": "math.AG",
       "title": "Topological 5d $\\mathcal{N} = 2$ Gauge Theory with Surface Operators: From a Surface Unknot Detector, to ECH = HM = HF, and $A_\\infty$-n-categories of Knots and Branes",
@@ -304,75 +329,6 @@
         ],
         "tex_lines": 3088,
         "theorems_declared": 0,
-        "conjectures_declared": 0
-      }
-    },
-    {
-      "id": "2612.05005",
-      "cat": "math.GT",
-      "title": "A Computational Approach to Counting the Number of Components of Surfaces",
-      "abstract_snippet": "This paper describes an algorithm that attempts to find the count of connected surfaces by genus of a given 3-manifold. We first utilize tools from Agol, Hass and Thurston that count the number of orbits in a pseudogroup consisting of a set of integers and a collection of bijections defined on its subsets in order to c",
-      "decision": "ACCEPT",
-      "tier": "B",
-      "score": 50,
-      "route_node": "msi-knowledge-scout",
-      "signals": [
-        "CONJECTURE_OR_DISPROOF"
-      ],
-      "url": "https://arxiv.org/abs/2612.05005",
-      "tex_probe": {
-        "tex_cached": true,
-        "tex_files": [
-          "main.tex"
-        ],
-        "tex_lines": 634,
-        "theorems_declared": 9,
-        "conjectures_declared": 0
-      }
-    },
-    {
-      "id": "2612.05307",
-      "cat": "math.RT",
-      "title": "Selforthogonal algebras",
-      "abstract_snippet": "A module $M$ over a finite-dimensional algebra $A$ is selforthogonal if $\\operatorname{Ext}_A^i(M,M)=0$ for all $i>0$. The algebra $A$ is called selforthogonal if every indecomposable $A$-module is selforthogonal. We show that selforthogonal algebras are representation-finite and of finite global dimension. Furthermore",
-      "decision": "ACCEPT",
-      "tier": "B",
-      "score": 50,
-      "route_node": "msi-knowledge-scout",
-      "signals": [
-        "CONJECTURE_OR_DISPROOF"
-      ],
-      "url": "https://arxiv.org/abs/2612.05307",
-      "tex_probe": {
-        "tex_cached": true,
-        "tex_files": [
-          "Selforthogonal-algebras.tex"
-        ],
-        "tex_lines": 1704,
-        "theorems_declared": 29,
-        "conjectures_declared": 0
-      }
-    },
-    {
-      "id": "2612.05519",
-      "cat": "math.CO",
-      "title": "Sums of several linear transformations",
-      "abstract_snippet": "Let $\\mathcal L_1,\\ldots,\\mathcal L_k$ be irreducible and coprime linear transformations from $\\mathbb Z^d$ to $\\mathbb Z^d$. We prove that, for every finite nonempty set $A\\subseteq\\mathbb Z^d$, \\[ |\\mathcal L_1A+\\cdots+\\mathcal L_kA| \\ge \\left(\\sum_{i=1}^k|\\det\\mathcal L_i|^{1/d}\\right)^d|A| -O\\bigl(|A|^{1-1/d}\\bigr)",
-      "decision": "ACCEPT",
-      "tier": "B",
-      "score": 50,
-      "route_node": "msi-knowledge-scout",
-      "signals": [
-        "CONJECTURE_OR_DISPROOF"
-      ],
-      "url": "https://arxiv.org/abs/2612.05519",
-      "tex_probe": {
-        "tex_cached": true,
-        "tex_files": [
-          "Sums_of_Several_Linear_Transformations.tex"
-        ],
-        "tex_lines": 1475,
-        "theorems_declared": 12,
         "conjectures_declared": 0
       }
     },
@@ -545,30 +501,6 @@
       }
     },
     {
-      "id": "2612.05752",
-      "cat": "cs.LO",
-      "title": "Mechanized Verification of Complex-to-Vector Derivations in a Three-Phase AC Machine Model",
-      "abstract_snippet": "We use ACL2 and ACL2(r) as an independent proof checker for a chain of hand-derived algebraic steps in a vectorial reformulation of the classical complex-domain model of the symmetric three-phase AC machine (Leonhard, Control of Electrical Drives). Complex numbers and planar vectors are represented as pairs of ACL2 num",
-      "decision": "ACCEPT",
-      "tier": "B",
-      "score": 40,
-      "route_node": "msi-knowledge-scout",
-      "signals": [
-        "RECORD_BREAKER"
-      ],
-      "url": "https://arxiv.org/abs/2612.05752",
-      "tex_probe": {
-        "tex_cached": true,
-        "tex_files": [
-          "cayuela-acmotormodel-camera-ready.tex",
-          "eptcsdata.tex"
-        ],
-        "tex_lines": 1024,
-        "theorems_declared": 0,
-        "conjectures_declared": 0
-      }
-    },
-    {
       "id": "2612.05797",
       "cat": "hep-th",
       "title": "Lattice chiral triality and the Maldacena-Ludwig boundary condition in the fermionic Villain model",
@@ -710,20 +642,6 @@
       }
     },
     {
-      "id": "2612.05658",
-      "cat": "math.PR",
-      "title": "Partially state-dependent generalized Jackson network and its heavy traffic limit: Nonstandard semimartingale approaches",
-      "abstract_snippet": "Stimulated by the nonstandard semi-martingale approach by Atar and Miyazawa (Math of OR to appear), we incorporate state-dependent dynamics into the generalized Jackson network, GJN for short, and study its heavy-traffic limit. It assumes that the time speeds of exogenous arrival and service processes are functions of ",
-      "decision": "ACCEPT",
-      "tier": "B",
-      "score": 35,
-      "route_node": "msi-knowledge-scout",
-      "signals": [
-        "CONJECTURE_OR_DISPROOF"
-      ],
-      "url": "https://arxiv.org/abs/2612.05658"
-    },
-    {
       "id": "2612.05741",
       "cat": "cs.DM",
       "title": "A Formal Theory of Algebraic Field Extensions",
@@ -735,7 +653,17 @@
       "signals": [
         "FORMAL_OR_EXACT_CERT"
       ],
-      "url": "https://arxiv.org/abs/2612.05741"
+      "url": "https://arxiv.org/abs/2612.05741",
+      "tex_probe": {
+        "tex_cached": true,
+        "tex_files": [
+          "eptcsdata.tex",
+          "fields.tex"
+        ],
+        "tex_lines": 950,
+        "theorems_declared": 0,
+        "conjectures_declared": 0
+      }
     },
     {
       "id": "2612.05805",
@@ -749,7 +677,16 @@
       "signals": [
         "CONJECTURE_OR_DISPROOF"
       ],
-      "url": "https://arxiv.org/abs/2612.05805"
+      "url": "https://arxiv.org/abs/2612.05805",
+      "tex_probe": {
+        "tex_cached": true,
+        "tex_files": [
+          "ADC-Bidisk-submit-arxiv.tex"
+        ],
+        "tex_lines": 2141,
+        "theorems_declared": 4,
+        "conjectures_declared": 0
+      }
     },
     {
       "id": "2612.05979",
@@ -763,7 +700,16 @@
       "signals": [
         "CONJECTURE_OR_DISPROOF"
       ],
-      "url": "https://arxiv.org/abs/2612.05979"
+      "url": "https://arxiv.org/abs/2612.05979",
+      "tex_probe": {
+        "tex_cached": true,
+        "tex_files": [
+          "main.tex"
+        ],
+        "tex_lines": 1453,
+        "theorems_declared": 0,
+        "conjectures_declared": 0
+      }
     },
     {
       "id": "2612.05981",

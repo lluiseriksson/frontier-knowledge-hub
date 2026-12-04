@@ -1,0 +1,21 @@
+{
+  "arxiv_id": "2612.05752",
+  "checks": {
+    "complex_vector_and_collapse": {
+      "balanced_currents_verified": 20,
+      "degenerate_real_cubic_positivity_checked": 21,
+      "eq6_9_symbolic_ok": true,
+      "three_phase_collapse_verified": 3
+    },
+    "torque_sign_and_inductance": {
+      "cos_product_to_sum_symbolic_ok": true,
+      "inductance_endpoint_coeffs_checked": 36,
+      "mutual_phase_shift_symbolic_ok": true,
+      "sign_flip_nonvacuous_diff_s3": "-1 * sqrt(3)",
+      "torque_im_W_eq_crossp_symbolic_ok": true
+    }
+  },
+  "exact_arithmetic": "pure_stdlib_zero_float",
+  "overall": "ALL PASS",
+  "title": "Mechanized Verification of Complex-to-Vector Derivations in a Three-Phase AC Machine Model"
+}
