@@ -1,0 +1,164 @@
+{
+  "arxiv_id": "2612.05979",
+  "checks": {
+    "1_trapezoidal_vandermonde_cancellation": {
+      "rows": [
+        {
+          "cubic_pred": "0",
+          "deg": 0,
+          "delta": "1/10",
+          "trapezoid_diff": "0"
+        },
+        {
+          "cubic_pred": "0",
+          "deg": 1,
+          "delta": "1/10",
+          "trapezoid_diff": "0"
+        },
+        {
+          "cubic_pred": "0",
+          "deg": 2,
+          "delta": "1/10",
+          "trapezoid_diff": "0"
+        },
+        {
+          "cubic_pred": "-1/2000",
+          "deg": 3,
+          "delta": "1/10",
+          "trapezoid_diff": "-1/2000"
+        },
+        {
+          "cubic_pred": "-3/1000",
+          "deg": 4,
+          "delta": "1/10",
+          "trapezoid_diff": "-3/1000"
+        },
+        {
+          "cubic_pred": "-9/800",
+          "deg": 5,
+          "delta": "1/10",
+          "trapezoid_diff": "-4501/400000"
+        }
+      ],
+      "status": "PASS"
+    },
+    "2_alignment_det_L_and_dark_vanishing": {
+      "dark_checks": [
+        {
+          "b": "9/5",
+          "beta_d_scaled": "0",
+          "c_crit": "3/5",
+          "t": "1/2"
+        },
+        {
+          "b": "6/5",
+          "beta_d_scaled": "0",
+          "c_crit": "12/25",
+          "t": "2/3"
+        },
+        {
+          "b": "2",
+          "beta_d_scaled": "0",
+          "c_crit": "3/4",
+          "t": "3/5"
+        }
+      ],
+      "det_rows": [
+        {
+          "b1": "9/5",
+          "b2": "7/10",
+          "det_L": "-1/5",
+          "eps": "-1/5"
+        },
+        {
+          "b1": "9/5",
+          "b2": "4/5",
+          "det_L": "-1/10",
+          "eps": "-1/10"
+        },
+        {
+          "b1": "9/5",
+          "b2": "9/10",
+          "det_L": "0",
+          "eps": "0"
+        },
+        {
+          "b1": "9/5",
+          "b2": "1",
+          "det_L": "1/10",
+          "eps": "1/10"
+        },
+        {
+          "b1": "9/5",
+          "b2": "11/10",
+          "det_L": "1/5",
+          "eps": "1/5"
+        }
+      ],
+      "status": "PASS"
+    },
+    "3_tree_schur_protection_order3": {
+      "cubic_coeff": "2338/375",
+      "num_poly": [
+        "0",
+        "0",
+        "0",
+        "2338/375",
+        "7/5"
+      ],
+      "status": "PASS"
+    },
+    "4_loop_lifting_contacts_and_descendants": {
+      "b_z_at_i3_2": [
+        "2529/5000",
+        "243/1250"
+      ],
+      "contact_rows": [
+        {
+          "C_s": "-116513/617400",
+          "C_t": "200/3087",
+          "r": "1/10"
+        },
+        {
+          "C_s": "-23619/66550",
+          "C_t": "150/1331",
+          "r": "1/5"
+        },
+        {
+          "C_s": "-723/1000",
+          "C_t": "24/125",
+          "r": "1/2"
+        },
+        {
+          "C_s": "-17/18",
+          "C_t": "2/9",
+          "r": "1"
+        }
+      ],
+      "d_z_at_i3_2": [
+        "127/10625",
+        "-1239/10625"
+      ],
+      "loop_ratio_checks": [
+        {
+          "a": "1",
+          "d_ratio1": "0",
+          "d_ratio2": "0",
+          "h": "9/10",
+          "t": "1/2"
+        },
+        {
+          "a": "3/2",
+          "d_ratio1": "0",
+          "d_ratio2": "0",
+          "h": "7/10",
+          "t": "2/5"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  "cycle": 411,
+  "overall": "PASS",
+  "title": "Coupling identifiability in cosmological collider physics: Tree protection and loop lifting"
+}
