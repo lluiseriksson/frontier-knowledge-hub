@@ -1,0 +1,102 @@
+{
+  "arxiv_id": "2612.05072",
+  "checks": {
+    "1_exact_3x3_ising_fisher_opening_closure": {
+      "gram_cov_trace_duality_ok": true,
+      "ising_3x3_spectrum_rows": [
+        {
+          "subleading_gap_wA_minus_wB": "0",
+          "t": "0",
+          "w_A_mult4": "1/9",
+          "w_B_mult4": "1/9",
+          "w_principal": "1/9"
+        },
+        {
+          "subleading_gap_wA_minus_wB": "232960/5521281",
+          "t": "1/5",
+          "w_A_mult4": "5404736/49691529",
+          "w_B_mult4": "3308096/49691529",
+          "w_principal": "14840201/49691529"
+        },
+        {
+          "subleading_gap_wA_minus_wB": "1338930/85535881",
+          "t": "2/5",
+          "w_A_mult4": "3016719/85535881",
+          "w_B_mult4": "1677789/85535881",
+          "w_principal": "66757849/85535881"
+        },
+        {
+          "subleading_gap_wA_minus_wB": "12920/17491891",
+          "t": "3/5",
+          "w_A_mult4": "429076/157427019",
+          "w_B_mult4": "312796/157427019",
+          "w_principal": "154459531/157427019"
+        },
+        {
+          "subleading_gap_wA_minus_wB": "5740/1104806121",
+          "t": "4/5",
+          "w_A_mult4": "742541/9943255089",
+          "w_B_mult4": "690881/9943255089",
+          "w_principal": "9937521401/9943255089"
+        },
+        {
+          "subleading_gap_wA_minus_wB": "494130/8646362942041",
+          "t": "9/10",
+          "w_A_mult4": "271318231/77817266478369",
+          "w_B_mult4": "266871061/77817266478369",
+          "w_principal": "77815113721201/77817266478369"
+        }
+      ],
+      "status": "PASS"
+    },
+    "2_d4_symmetry_orbit_classification": {
+      "d4_orbits": [
+        {
+          "L": 8,
+          "orbit_size_histogram": {
+            "1": 2,
+            "2": 1,
+            "4": 9,
+            "8": 3
+          }
+        },
+        {
+          "L": 16,
+          "orbit_size_histogram": {
+            "1": 2,
+            "2": 1,
+            "4": 21,
+            "8": 21
+          }
+        },
+        {
+          "L": 32,
+          "orbit_size_histogram": {
+            "1": 2,
+            "2": 1,
+            "4": 45,
+            "8": 105
+          }
+        },
+        {
+          "L": 64,
+          "orbit_size_histogram": {
+            "1": 2,
+            "2": 1,
+            "4": 93,
+            "8": 465
+          }
+        }
+      ],
+      "status": "PASS"
+    },
+    "3_telescoping_gap_entropy_and_crossover": {
+      "crossover_half_sat_ok": true,
+      "kl_gap_entropy_drop_lo": "82273636864710894031887718217227/149777383183023418997160384921600",
+      "status": "PASS"
+    }
+  },
+  "cycle": 407,
+  "overall": "PASS",
+  "title": "Reorganization of the Subleading Spectrum of Collective Fluctuations across Thermal Phase Transitions"
+}
