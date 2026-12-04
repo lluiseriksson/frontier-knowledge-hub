@@ -118613,6 +118613,18 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "62d800548c938321edd67760e28de71abbe5624c3bbaf369ec9c2d166cbbfc97"
+    },
+    {
+      "id": "LEM-2026-12-04-333315712",
+      "date": "2026-12-04",
+      "paper": "arXiv:2612.05731",
+      "name": "Basel Telescoping Upper Bound, Wallis Double-Factorial Identity & Finite Pi Squeeze",
+      "statement": "Constructive inductive Basel partial sum bound sum_{k=1}^n 1/k^2 <= 2 - 1/n, wProdNum n = 4^n (n!)^2, wProdDenAux n = ((2n-1)!!)^2, 2^n n! (2n-1)!! = (2n)!, and finite Wallis squeeze 2n*pi <= (2n+1)*2*P_n <= (2n+1)*pi all hold in pure Lean 4.36.0 without Classical.choice.",
+      "verifier": "contributions/2026-12-04_stirling_acl2r/verify_stirling_acl2r.py",
+      "lean_file": "contributions/2026-12-04_stirling_acl2r/StirlingAcl2r.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2db7ed3b19df98c53f8dbe472c288b4c6706a30e196e2f29354d3e7c347e0ea0"
     }
   ],
   "updated_at": "2026-12-04T19:00:38Z",
