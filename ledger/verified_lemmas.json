@@ -108891,6 +108891,18 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "f92d143eaf28e01c83d26519f3fedaac29dd146bc4f4c30001f274229e87a84e"
+    },
+    {
+      "id": "LEM-2026-12-04-333315703",
+      "date": "2026-12-04",
+      "paper": "arXiv:2612.05172",
+      "name": "Zero-Cyclic Equalization Transport Multigraph Flow K_0(u,v) <= (w-1)(n-w) & (p-1)(q-1) Sharpness",
+      "statement": "For equal-weight binary words u, v in {0,1}^n of Hamming weight w >= 1 (arXiv:2612.05172): (1) An alignment r exists making transport multigraph G_r strongly connected; (2) Balanced demand routing yields K_0(u,v) <= (w-1)(n-w) <= floor((n-1)^2/4) (exhaustively verified for n=2..8); (3) u=0^{p-1}101^{q-1}, v=0^p1^q achieves exact min-cost flow K_0(u,v)=(p-1)(q-1)=floor((n-2)^2/4) (T1-T20).",
+      "verifier": "contributions/2026-12-04_zero_cyclic_equalization/verify_zero_cyclic_equalization.py",
+      "lean_file": "contributions/2026-12-04_zero_cyclic_equalization/ZeroCyclicEqualization.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "4b417ad403ebf17756a8eabed32da5b513d02627c9be09f331eb21c3811b7875"
     }
   ],
   "updated_at": "2026-12-04T12:06:53Z",
