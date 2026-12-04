@@ -32899,6 +32899,19 @@
       "certificate_sha256": "6c4a2d1257301ec3264488bd92b0cd504f9175b293ad9067de64e0a55760c76c",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-04-3360",
+      "date": "2026-12-04",
+      "paper": "arXiv:2612.06145",
+      "title": "Exact Algebraic Certification, Constructive Lean 4 Formalization, and New Critical-Line Q(sqrt(6)) Phase Transition for Order-4 NIEP via Invariant Quadrilaterals",
+      "domain": "math.RA",
+      "status": "verified",
+      "contribution": "contributions/2026-12-04_niep4_invariant_quadrilaterals/NOTE.md",
+      "summary": "Independent zero-float exact verification, 20-theorem constructive Lean 4.36.0 formalization, and new critical-line phase transition theorem for arXiv:2612.06145 (Verbeken & Ginis, NIEP of order four via invariant quadrilaterals): (1) Generalizes eq:jump (b=1/2) to a universal difference-of-squares law 4*Delta_t(S) = ((t-k/2)^2 - B_k(b^2))^2 - C_k(b^2) for ALL b > 0, and proves an exact Q(sqrt(6)) phase transition at y_* = 4/5 - (2/15)*sqrt(6), g(y_*) = 32/25 + (32/225)*sqrt(6) (b_crit ~ 0.0971537): for 0 < b < b_crit an interior trace split (d>0, sigma=0) strictly beats sqrt(3/4-b^2) (explicit witness b=1/20, k=10^-5, t=867/1000, h=13t/25), and M(h)-2*sqrt(p(h)) = -(h-1/2)^2 at b=0, t=1 proves the jump vanishes continuously as b -> 0^+; (2) Exact certification of normal form L_s, s-independent factorization F*G - W(x-h), Torre-Mayo k_4^{ir}(h), commuting cubic D_s = Q(L_s) & Laffey complementary-zero law, and Theorem 6.2 stochastic reconstruction (A, Y); (3) Exact zero-float Q and Q(i*sqrt(17)) certification of all 3 worked examples (incl. h=13/40, d=1/10, rank-1 trace-zero descent, max Delta''=-33/400, partial_t Delta=-1701/8000). Python ALL PASS (30 ms) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "bf2f62feb292519e7b34b71e3ec2491ec4a31071b35491f455357a3ab95f0e89",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
   "updated_at": "2026-12-04T04:51:44Z",
