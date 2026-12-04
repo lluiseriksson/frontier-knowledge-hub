@@ -36885,6 +36885,19 @@
       "source_paper": "arXiv:2612.00131",
       "contribution": "contributions/2026-12-04_carroll-lin-instab-lean",
       "summary": "Constructive Lean 4.36.0 formalization (2/2, 0 Classical.choice, 0 sorry) and exact-Q Python audit (0/0/0, 5a40cff53cc54681) of Universal Taub-like quadratic integrability obstruction proving vanishing sum of two squared linearized charges (`q1 * q1 + q2 * q2 = 0`) forces each individual charge to vanish (`q1 = 0 ∧ q2 = 0`) on `Int` for arXiv:2612.00131."
+    },
+    {
+      "id": "OPP-2026-12-04-3802",
+      "date": "2026-12-04",
+      "paper": "arXiv:2612.06222",
+      "title": "Exact Cubic-Field Duality, Zero-Float Binet Error Proof & Unrestricted n<=2000 Audit for Perrin and Padovan Perfect Powers",
+      "domain": "math.NT",
+      "status": "verified",
+      "contribution": "contributions/2026-12-04_perrin_padovan_perfect_powers/NOTE.md",
+      "summary": "Independent zero-float exact verification and 20-theorem constructive Lean 4.36.0 formalization of arXiv:2612.06222 (Bagayoko, Deme & Faye, Perfect powers with bases up to 10^4 in the Perrin and Padovan sequences): (1) Proves unit identity (alpha^2+alpha)(alpha-1)=1 in Z[alpha]/(alpha^3-alpha-1), exact Binet coefficient a=(3+alpha+7*alpha^2)/23, a^{-1}=4+2*alpha-3*alpha^2, irreducible minimal polynomial f(x)=23x^3-23x^2+6x-1 (disc=-23*17^2), and all-n dual bridge laws R_n=4P_n+2P_{n+1}-3P_{n+2} and 23P_n=3R_n+R_{n+1}+7R_{n+2}; (2) Zero-float proof of 2|b|<1/2 and 1/(2a)<1 from f(16/23)=-113/529<0<83/529=f(17/23) and |b|^2=1/(23a); (3) Audits all 80 rows of Tables 1-2 (0 diffs), verifies unrestricted-base (y>=2) perfect powers across ALL 0<=n<=2000 (0 Perrin solutions; only (6,2,2),(9,3,2),(11,2,4),(11,4,2),(15,7,2) in Padovan), and certifies 100-digit Decimal CF/Dujella-Petho reductions at y=2 and shared worst-case y=3480=R_29 (q_3=98729368 -> Perrin 43.5959, Padovan 45.7036). Python ALL PASS + 20/20 Lean 4.36.0 (0 Classical.choice, 10 axiom-free).",
+      "certificate_sha256": "595f2873b1cf830a9e216d230a831cae9ead4a827240b872a71b6543d552d504",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
   "updated_at": "2026-12-04T07:18:14Z",

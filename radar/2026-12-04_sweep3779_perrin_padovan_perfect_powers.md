@@ -1,0 +1,12 @@
+# Sweep #3779 — Exact Cubic-Field Duality, Zero-Float Binet Bounds & Unrestricted $n \le 2000$ Audit for Perrin and Padovan Perfect Powers (`arXiv:2612.06222`)
+
+- **Date:** 2026-12-04
+- **Paper:** Yaya Bagayoko, Moussa Deme & Bernadette Faye, *Perfect powers with bases up to $10^4$ in the Perrin and Padovan sequences*, `arXiv:2612.06222` (`math.NT`)
+- **Contribution:** [#3678 — `contributions/2026-12-04_perrin_padovan_perfect_powers/NOTE.md`](../contributions/2026-12-04_perrin_padovan_perfect_powers/NOTE.md)
+- **Opportunity ID:** `OPP-2026-12-04-3802` | **Lemma ID:** `LEM-2026-12-04-333315645`
+- **Verification:** Pure-stdlib zero-float exact verifier `OVERALL: ALL PASS` (`14997 ms`, SHA-256 `595f2873b1cf830a9e216d230a831cae9ead4a827240b872a71b6543d552d504`) + 20-theorem zero-dep constructive Lean 4.36.0 proof (`-DwarningAsError=true`, `0 sorry`, `0 warnings`, `0 Classical.choice`, `10` axiom-free).
+
+## Key Contributions
+1. **Exact Cubic-Field Unit Factorization & Dual Integer Bridge Laws:** Proves $(\alpha^2 + \alpha)(\alpha - 1) = 1$ in $\mathbb{Z}[\alpha]/(\alpha^3 - \alpha - 1)$, yielding exact closed forms $a = (3 + \alpha + 7\alpha^2)/23$ and $a^{-1} = 4 + 2\alpha - 3\alpha^2$ (minimal polynomial $f(x) = 23x^3 - 23x^2 + 6x - 1$, irreducible over $\mathbb{Q}$, discriminant $-23 \cdot 17^2 = -6647 < 0$) and the universal all-$n$ bridge laws $R_n = 4 P_n + 2 P_{n+1} - 3 P_{n+2}$ and $23 P_n = 3 R_n + R_{n+1} + 7 R_{n+2}$.
+2. **Zero-Float Proof of Padovan Binet Error Bounds:** Since $N(a) = a|b|^2 = 1/23$ and $\Delta(f) < 0$, the exact rational sign change $f(16/23) = -113/529 < 0 < 83/529 = f(17/23)$ certifies $16/23 < a < 17/23 \implies |b|^2 < 1/16 \implies 2|b| < 1/2$ and $1/(2a) < 23/32 < 1$ without any floating-point arithmetic.
+3. **Complete 80-Row Table Audit, Unrestricted $n \le 2000$ Exhaustion & 100-Digit Reduction Audit:** Verifies all `40/40` rows of Table 1 (`R_4..R_43`, `0` diffs) and `40/40` rows of Table 2 (`P_6..P_45`, `0` diffs), confirms **0** Perrin perfect powers and **only** `(6,2,2), (9,3,2), (11,2,4), (11,4,2), (15,7,2)` in Padovan across ALL $0 \le n \le 2000$ with **unrestricted base $y \ge 2$** (bases up to $\sim 10^{122}$), and reproduces to 100-digit `Decimal` precision both the $y=2$ Dujella–Pethő table (`q_42=1814208205674503586, q_9=5312, q_7=281` rejected, `q_8=387`) and the shared $y = 3480 = R_{29}$ worst-case bottleneck (`q_3 = 98,729,368` giving `43.5959` for Perrin and `45.7036` for Padovan).

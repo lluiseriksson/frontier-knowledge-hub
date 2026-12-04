@@ -88835,6 +88835,18 @@
       "sha256_16": "5a40cff53cc54681",
       "status": "verified_python_and_lean4",
       "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-04-333315645",
+      "date": "2026-12-04",
+      "paper": "arXiv:2612.06222",
+      "name": "Perrin-Padovan Cubic-Field Dual Bridge, Zero-Float Binet Bound 2|b|<1/2 & Unrestricted n<=2000 Perfect-Power Exhaustion",
+      "statement": "For the Perrin (R_n) and Padovan (P_n) sequences (arXiv:2612.06222): (1) For all n>=0, R_n = 4 P_n + 2 P_{n+1} - 3 P_{n+2} and 23 P_n = 3 R_n + R_{n+1} + 7 R_{n+2}, arising from a=(3+alpha+7*alpha^2)/23 and a^{-1}=4+2*alpha-3*alpha^2 in Q[alpha]/(alpha^3-alpha-1); (2) Minimal polynomial f(x)=23x^3-23x^2+6x-1 is irreducible over Q with disc=-6647<0 and f(16/23)=-113/529<0<83/529=f(17/23), proving 2|b|<1/2 and 1/(2a)<1 without floats; (3) Across ALL 0<=n<=2000 and unrestricted bases y>=2, k>=2, R_n=y^k has 0 solutions and P_n=y^k has exclusively (6,2,2), (9,3,2), (11,2,4), (11,4,2), (15,7,2), while y=3480=R_29 produces q_3=98729368 governing both reduction bounds (43.5959 and 45.7036).",
+      "verifier": "contributions/2026-12-04_perrin_padovan_perfect_powers/src/verify_perrin_padovan_perfect_powers.py",
+      "lean_file": "contributions/2026-12-04_perrin_padovan_perfect_powers/lean/PerrinPadovanPerfectPowers.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "595f2873b1cf830a9e216d230a831cae9ead4a827240b872a71b6543d552d504"
     }
   ],
   "updated_at": "2026-12-04T07:18:14Z",

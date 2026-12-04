@@ -1,0 +1,119 @@
+{
+  "elapsed_ms": 14997,
+  "payload": {
+    "algebraic_summary": {
+      "a_coords_in_1_alpha_alpha2": [
+        "3/23",
+        "1/23",
+        "7/23"
+      ],
+      "a_inv_coords_in_1_alpha_alpha2": [
+        "4",
+        "2",
+        "-3"
+      ],
+      "bridge_P_from_R": "23*P_n = 3*R_n + R_{n+1} + 7*R_{n+2}",
+      "bridge_R_from_P": "R_n = 4*P_n + 2*P_{n+1} - 3*P_{n+2}",
+      "discriminant": -23,
+      "f_16_23": "-113/529",
+      "f_17_23": "83/529",
+      "minimal_poly_a": "23*x^3 - 23*x^2 + 6*x - 1",
+      "zero_float_bound": "16/23 < a < 17/23 => |b|^2 = 1/(23*a) < 1/16 => 2|b| < 1/2"
+    },
+    "checks": {
+      "algebraic_field_and_zero_float_binet_bounds": true,
+      "cf_and_dujella_petho_reductions_y2_and_y3480": true,
+      "dual_bridge_laws_growth_and_perrin_primes": true,
+      "table1_and_table2_all_80_rows": true,
+      "unrestricted_exhaustion_n_le_2000": true
+    },
+    "paper": "arXiv:2612.06222",
+    "reduction_certificates": {
+      "y2_cf_prefix": [
+        0,
+        2,
+        2,
+        6,
+        1,
+        1,
+        1,
+        2,
+        1,
+        13
+      ],
+      "y2_padovan_steps": [
+        {
+          "K": 42,
+          "M_new": "105.3602",
+          "eps": "0.262104",
+          "q_K": "1814208205674503586"
+        },
+        {
+          "K": 9,
+          "M_new": "29.9069",
+          "eps": "0.050928",
+          "q_K": "5312"
+        },
+        {
+          "K": 8,
+          "M_new": "20.1428",
+          "eps": "0.228063",
+          "q_K": "387"
+        },
+        {
+          "K": 8,
+          "M_new": "20.1241",
+          "eps": "0.229864",
+          "q_K": "387"
+        }
+      ],
+      "y2_q7_rejected": true,
+      "y3480_padovan_final": "45.7036",
+      "y3480_perrin_final": "43.5959",
+      "y3480_q3": "98729368"
+    },
+    "table_audit": {
+      "perrin_primes_checked_up_to": 200,
+      "perrin_primes_count": 46,
+      "table1_diffs": 0,
+      "table1_rows": 40,
+      "table2_diffs": 0,
+      "table2_rows": 40
+    },
+    "title": "Perfect powers with bases up to 10^4 in the Perrin and Padovan sequences",
+    "unrestricted_exhaustion": {
+      "P_2000_bit_length": 811,
+      "R_2000_bit_length": 812,
+      "n_max": 2000,
+      "padovan_solutions": [
+        [
+          6,
+          2,
+          2
+        ],
+        [
+          9,
+          3,
+          2
+        ],
+        [
+          11,
+          2,
+          4
+        ],
+        [
+          11,
+          4,
+          2
+        ],
+        [
+          15,
+          7,
+          2
+        ]
+      ],
+      "perrin_solutions": []
+    }
+  },
+  "sha256": "595f2873b1cf830a9e216d230a831cae9ead4a827240b872a71b6543d552d504"
+}
