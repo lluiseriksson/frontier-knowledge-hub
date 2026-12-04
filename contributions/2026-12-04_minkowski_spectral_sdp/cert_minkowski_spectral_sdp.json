@@ -1,0 +1,268 @@
+{
+  "arxiv_id": "2612.04614",
+  "checks": {
+    "1_exact_2Nplus1_hermite_lukacs_collapse": {
+      "rows": [
+        {
+          "K_exact": "763/3600",
+          "c_lead": "6/5",
+          "dual_hi": "763/3600",
+          "dual_lo": "763/3600",
+          "duality_gap": "0",
+          "hankel_det2": "1/120",
+          "hankel_det3": "0",
+          "label": "sec3_3_fig2_proxy"
+        },
+        {
+          "K_exact": "8513239/11197440",
+          "c_lead": "3/4",
+          "dual_hi": "8513239/11197440",
+          "dual_lo": "8513239/11197440",
+          "duality_gap": "0",
+          "hankel_det2": "121/648",
+          "hankel_det3": "0",
+          "label": "sec3_3_fig3_proxy"
+        }
+      ],
+      "status": "PASS"
+    },
+    "2_lukacs_01_degree_and_block_dim_audit": {
+      "k_sum": 15,
+      "rows": [
+        {
+          "d": 2,
+          "paper_deltas": [
+            2,
+            1
+          ],
+          "paper_max_deg": 4,
+          "paper_overshoot": 2,
+          "true_block_dims": [
+            2,
+            1
+          ],
+          "true_deltas": [
+            1,
+            0
+          ],
+          "true_max_deg": 2
+        },
+        {
+          "d": 3,
+          "paper_deltas": [
+            2,
+            2
+          ],
+          "paper_max_deg": 6,
+          "paper_overshoot": 3,
+          "true_block_dims": [
+            2,
+            2
+          ],
+          "true_deltas": [
+            1,
+            1
+          ],
+          "true_max_deg": 3
+        },
+        {
+          "d": 4,
+          "paper_deltas": [
+            3,
+            2
+          ],
+          "paper_max_deg": 6,
+          "paper_overshoot": 2,
+          "true_block_dims": [
+            3,
+            2
+          ],
+          "true_deltas": [
+            2,
+            1
+          ],
+          "true_max_deg": 4
+        },
+        {
+          "d": 5,
+          "paper_deltas": [
+            3,
+            3
+          ],
+          "paper_max_deg": 8,
+          "paper_overshoot": 3,
+          "true_block_dims": [
+            3,
+            3
+          ],
+          "true_deltas": [
+            2,
+            2
+          ],
+          "true_max_deg": 5
+        },
+        {
+          "d": 6,
+          "paper_deltas": [
+            4,
+            3
+          ],
+          "paper_max_deg": 8,
+          "paper_overshoot": 2,
+          "true_block_dims": [
+            4,
+            3
+          ],
+          "true_deltas": [
+            3,
+            2
+          ],
+          "true_max_deg": 6
+        },
+        {
+          "d": 7,
+          "paper_deltas": [
+            4,
+            4
+          ],
+          "paper_max_deg": 10,
+          "paper_overshoot": 3,
+          "true_block_dims": [
+            4,
+            4
+          ],
+          "true_deltas": [
+            3,
+            3
+          ],
+          "true_max_deg": 7
+        },
+        {
+          "d": 8,
+          "paper_deltas": [
+            5,
+            4
+          ],
+          "paper_max_deg": 10,
+          "paper_overshoot": 2,
+          "true_block_dims": [
+            5,
+            4
+          ],
+          "true_deltas": [
+            4,
+            3
+          ],
+          "true_max_deg": 8
+        },
+        {
+          "d": 9,
+          "paper_deltas": [
+            5,
+            5
+          ],
+          "paper_max_deg": 12,
+          "paper_overshoot": 3,
+          "true_block_dims": [
+            5,
+            5
+          ],
+          "true_deltas": [
+            4,
+            4
+          ],
+          "true_max_deg": 9
+        },
+        {
+          "d": 10,
+          "paper_deltas": [
+            6,
+            5
+          ],
+          "paper_max_deg": 12,
+          "paper_overshoot": 2,
+          "true_block_dims": [
+            6,
+            5
+          ],
+          "true_deltas": [
+            5,
+            4
+          ],
+          "true_max_deg": 10
+        }
+      ],
+      "sec32_blocks": [
+        4,
+        3,
+        8
+      ],
+      "status": "PASS"
+    },
+    "3_tmin_shift_excited_state_suppression": {
+      "ratio_x2_over_x1": "3/4",
+      "rows": [
+        {
+          "rel_suppression": "9/16",
+          "t_min": 2,
+          "w_heavy": "1/4",
+          "w_light": "2/15"
+        },
+        {
+          "rel_suppression": "81/256",
+          "t_min": 4,
+          "w_heavy": "1/16",
+          "w_light": "8/135"
+        },
+        {
+          "rel_suppression": "729/4096",
+          "t_min": 6,
+          "w_heavy": "1/64",
+          "w_light": "32/1215"
+        },
+        {
+          "rel_suppression": "6561/65536",
+          "t_min": 8,
+          "w_heavy": "1/256",
+          "w_light": "128/10935"
+        }
+      ],
+      "status": "PASS"
+    },
+    "4_schur_complement_ellipsoid_and_smooth_collapse": {
+      "gap_decay_profile": [
+        "7/50",
+        "7/100",
+        "7/500",
+        "0"
+      ],
+      "mahalanobis_norm_sq": "25/4",
+      "schur_rows": [
+        {
+          "det_gamma": "-1/32000",
+          "feasible": false,
+          "sigma0_sq": "5"
+        },
+        {
+          "det_gamma": "0",
+          "feasible": true,
+          "sigma0_sq": "25/4"
+        },
+        {
+          "det_gamma": "3/160000",
+          "feasible": true,
+          "sigma0_sq": "7"
+        },
+        {
+          "det_gamma": "3/32000",
+          "feasible": true,
+          "sigma0_sq": "10"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  "cycle": 408,
+  "overall": "PASS",
+  "title": "Experiences with optimization-based methods for extracting properties of Minkowski spectral functions from Euclidean lattice data"
+}
