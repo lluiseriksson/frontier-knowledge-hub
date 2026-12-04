@@ -1,43 +1,20 @@
 {
-  "generated_utc": "2026-12-04T21:57:23Z",
-  "elapsed_ms": 57531,
+  "generated_utc": "2026-12-04T22:14:30Z",
+  "elapsed_ms": 45684,
   "categories_swept": 24,
-  "known_hub_ids": 5193,
-  "ov0_scanned": 280,
+  "known_hub_ids": 5199,
+  "ov0_scanned": 274,
   "rejected_noise": 10,
   "dropped_low_signal": 248,
-  "accepted_count": 22,
+  "accepted_count": 16,
   "routing_summary": {
-    "msi-knowledge-scout": 21,
+    "msi-knowledge-scout": 15,
     "lenovo-ym": 1,
     "pc-main": 0,
     "airr-mito": 0
   },
   "per_node_top": {
     "msi-knowledge-scout": [
-      {
-        "id": "2612.05658",
-        "cat": "math.PR",
-        "title": "Partially state-dependent generalized Jackson network and its heavy traffic limit: Nonstandard semimartingale approaches",
-        "abstract_snippet": "Stimulated by the nonstandard semi-martingale approach by Atar and Miyazawa (Math of OR to appear), we incorporate state-dependent dynamics into the generalized Jackson network, GJN for short, and study its heavy-traffic limit. It assumes that the time speeds of exogenous arrival and service processes are functions of ",
-        "decision": "ACCEPT",
-        "tier": "A",
-        "score": 60,
-        "route_node": "msi-knowledge-scout",
-        "signals": [
-          "CONJECTURE_OR_DISPROOF"
-        ],
-        "url": "https://arxiv.org/abs/2612.05658",
-        "tex_probe": {
-          "tex_cached": true,
-          "tex_files": [
-            "PSD-GJN_V1.tex"
-          ],
-          "tex_lines": 2630,
-          "theorems_declared": 40,
-          "conjectures_declared": 3
-        }
-      },
       {
         "id": "2612.04754",
         "cat": "math.AG",
@@ -59,6 +36,52 @@
           ],
           "tex_lines": 3088,
           "theorems_declared": 0,
+          "conjectures_declared": 0
+        }
+      },
+      {
+        "id": "2612.05981",
+        "cat": "math.FA",
+        "title": "Essential normality and Schatten estimates for polynomial submodules of the Drury--Arveson shift",
+        "abstract_snippet": "We prove Arveson's ungraded Conjecture B and dimension-dependent Schatten estimates for polynomial submodules of the finite-multiplicity Drury-Arveson shift, without a homogeneity assumption on the generators. If the algebraic quotient has positive support dimension $κ$, its coordinate commutators belong to $\\mathcal{S",
+        "decision": "ACCEPT",
+        "tier": "B",
+        "score": 50,
+        "route_node": "msi-knowledge-scout",
+        "signals": [
+          "CONJECTURE_OR_DISPROOF"
+        ],
+        "url": "https://arxiv.org/abs/2612.05981",
+        "tex_probe": {
+          "tex_cached": true,
+          "tex_files": [
+            "1203-Polynomial-Submodules-arXiv.tex"
+          ],
+          "tex_lines": 2439,
+          "theorems_declared": 31,
+          "conjectures_declared": 0
+        }
+      },
+      {
+        "id": "2612.06163",
+        "cat": "cs.DS",
+        "title": "Deterministic Combinatorial $k$-Dyck Edit Distance in $O(n)+\\widetilde{O}(k^3)$ Time",
+        "abstract_snippet": "We give a deterministic combinatorial algorithm for $k$-Dyck edit distance in $O(n+k^3\\log^2(2+k))$ time and $O(n+k^3)$ space, returning the exact distance if at most $k$ and $k+1$ otherwise. We improve the parameter exponent from $4.5$ to $3$, ignoring subpolynomial factors, and from $5$ to $3$ among combinatorial alg",
+        "decision": "ACCEPT",
+        "tier": "B",
+        "score": 50,
+        "route_node": "msi-knowledge-scout",
+        "signals": [
+          "CONJECTURE_OR_DISPROOF"
+        ],
+        "url": "https://arxiv.org/abs/2612.06163",
+        "tex_probe": {
+          "tex_cached": true,
+          "tex_files": [
+            "dyck_edit_distance_updated.tex"
+          ],
+          "tex_lines": 352,
+          "theorems_declared": 8,
           "conjectures_declared": 0
         }
       },
@@ -137,121 +160,95 @@
         }
       },
       {
-        "id": "2612.04987",
-        "cat": "math.PR",
-        "title": "Logarithmic Derivatives, Conditional Densities, and Fully Labeled ISDEs",
-        "abstract_snippet": "We establish a general framework for constructing infinite-particle gradient diffusions and fully labeled weak solutions of infinite-dimensional stochastic differential equations (ISDEs) from the logarithmic derivative of a point process. We show that the existence of a logarithmic derivative implies absolute continuit",
+        "id": "2611.27924",
+        "cat": "q-bio.BM",
+        "title": "BioEmu2: Scalable Emulation of Biomolecular Dynamics",
+        "abstract_snippet": "Despite major advances in structure prediction, modelling the motions and interactions that drive biomolecular function at scale remains a central challenge. We introduce BioEmu2, a generative model for atomically resolved biomolecular structures combining static structure prediction, equilibrium sampling and time evol",
         "decision": "ACCEPT",
         "tier": "B",
-        "score": 40,
+        "score": 35,
         "route_node": "msi-knowledge-scout",
         "signals": [
-          "RECORD_BREAKER"
+          "CONJECTURE_OR_DISPROOF"
         ],
-        "url": "https://arxiv.org/abs/2612.04987",
-        "tex_probe": {
-          "tex_cached": true,
-          "tex_files": [
-            "definitions.tex",
-            "main.tex"
-          ],
-          "tex_lines": 5494,
-          "theorems_declared": 0,
-          "conjectures_declared": 0
-        }
-      },
-      {
-        "id": "2612.05685",
-        "cat": "math.PR",
-        "title": "Quantitative Blow-Up and Maximal Solutions for McKean--Vlasov Diffusions",
-        "abstract_snippet": "We study maximal solutions, blow-up, and well-posedness for McKean--Vlasov diffusions. Under a local Lyapunov condition, we construct maximal weak solutions in a prescribed Lyapunov moment class by introducing a concatenation argument for local martingale solutions, while preserving consistency between the processes an",
-        "decision": "ACCEPT",
-        "tier": "B",
-        "score": 40,
-        "route_node": "msi-knowledge-scout",
-        "signals": [
-          "RECORD_BREAKER"
-        ],
-        "url": "https://arxiv.org/abs/2612.05685",
-        "tex_probe": {
-          "tex_cached": true,
-          "tex_files": [
-            "HLS-11.15.tex"
-          ],
-          "tex_lines": 4391,
-          "theorems_declared": 2,
-          "conjectures_declared": 0
-        }
-      },
-      {
-        "id": "2612.05738",
-        "cat": "cs.DM",
-        "title": "A Formalization of Elementary Linear Algebra: Part III",
-        "abstract_snippet": "This is the third installment of an exposition of an ACL2 theory of elementary linear algebra, addressing finite-dimensional vector spaces and linear transformations. Our formalization of these concepts is based on constrained functions. In particular, the notion of a vector space is formalized by an encapsulated set o",
-        "decision": "ACCEPT",
-        "tier": "B",
-        "score": 40,
-        "route_node": "msi-knowledge-scout",
-        "signals": [
-          "FORMAL_OR_EXACT_CERT"
-        ],
-        "url": "https://arxiv.org/abs/2612.05738",
-        "tex_probe": {
-          "tex_cached": true,
-          "tex_files": [
-            "eptcsdata.tex",
-            "linear3.tex"
-          ],
-          "tex_lines": 1028,
-          "theorems_declared": 0,
-          "conjectures_declared": 0
-        }
-      },
-      {
-        "id": "2612.05797",
-        "cat": "hep-th",
-        "title": "Lattice chiral triality and the Maldacena-Ludwig boundary condition in the fermionic Villain model",
-        "abstract_snippet": "Motivated by the fermion-monopole scattering problem, we study how a fermion wavepacket reflects from the Maldacena-Ludwig boundary in an exactly solvable lattice model. Using four copies of the fermionic modified Villain model, we gauge the chiral fermion parity and construct a non-invertible lattice operator that imp",
-        "decision": "ACCEPT",
-        "tier": "B",
-        "score": 40,
-        "route_node": "msi-knowledge-scout",
-        "signals": [
-          "EXPLICIT_QUANTITATIVE",
-          "SPECTRAL_QUANTUM_GAUGE"
-        ],
-        "url": "https://arxiv.org/abs/2612.05797",
+        "url": "https://arxiv.org/abs/2611.27924",
         "tex_probe": {
           "tex_cached": true,
           "tex_files": [
             "main.tex"
           ],
-          "tex_lines": 1865,
+          "tex_lines": 1125,
           "theorems_declared": 0,
           "conjectures_declared": 0
         }
       },
       {
-        "id": "2612.06030",
-        "cat": "math.PR",
-        "title": "Flow-based Slice Sampling",
-        "abstract_snippet": "We consider slice sampling for approximate sampling from probability distributions that are known only up to a normalizing constant, as they occur, for instance, in Bayesian inference. In slice sampling we need to draw (again approximately) from restrictions of a reference or prior distribution to superlevel sets of th",
+        "id": "2612.04806",
+        "cat": "math.AG",
+        "title": "Algebraic surfaces of general type with $p_g=2q-3$",
+        "abstract_snippet": "We prove that every minimal surface $S$ of general type with $p_g(S)=2q(S)-3$ and $q(S)\\geq 6$ admits an irrational pencil of genus at least two and satisfies $K_S^2=8χ(\\mathcal{O}_S)$. Together with the work of Mendes Lopes and Pardini, we give a complete classification of minimal surfaces of general type with $p_g(S)",
         "decision": "ACCEPT",
         "tier": "B",
-        "score": 40,
+        "score": 35,
         "route_node": "msi-knowledge-scout",
         "signals": [
-          "RECORD_BREAKER"
+          "CONJECTURE_OR_DISPROOF"
         ],
-        "url": "https://arxiv.org/abs/2612.06030",
+        "url": "https://arxiv.org/abs/2612.04806",
         "tex_probe": {
           "tex_cached": true,
           "tex_files": [
-            "macros.tex",
-            "samplepaper.tex"
+            "surfaces_with_p=2q-3.tex"
           ],
-          "tex_lines": 1129,
-          "theorems_declared": 4,
+          "tex_lines": 779,
+          "theorems_declared": 7,
+          "conjectures_declared": 0
+        }
+      },
+      {
+        "id": "2612.05072",
+        "cat": "cond-mat.stat-mech",
+        "title": "Reorganization of the Subleading Spectrum of Collective Fluctuations across Thermal Phase Transitions",
+        "abstract_snippet": "The divergence of the correlation length and the associated critical scaling near continuous phase transitions are well established; however, how collective fluctuations reorganize across the critical region remains less understood. Using the site resolved Fisher information matrix, we show that the subleading spectrum",
+        "decision": "ACCEPT",
+        "tier": "B",
+        "score": 35,
+        "route_node": "msi-knowledge-scout",
+        "signals": [
+          "CONJECTURE_OR_DISPROOF"
+        ],
+        "url": "https://arxiv.org/abs/2612.05072",
+        "tex_probe": {
+          "tex_cached": true,
+          "tex_files": [
+            "main_revtex42f.tex",
+            "supplement.tex"
+          ],
+          "tex_lines": 766,
+          "theorems_declared": 0,
+          "conjectures_declared": 0
+        }
+      },
+      {
+        "id": "2612.05384",
+        "cat": "math.FA",
+        "title": "Scaled Enflo type is inequivalent to Enflo type in general metric spaces",
+        "abstract_snippet": "The question whether scaled Enflo type implies Enflo type in general metric spaces was posed in [Bull. London Math. Soc. \\textbf{39} (2007), 493--498, Remark~1]. The scale bound for Banach spaces was improved in [Extracta Math. \\textbf{25} (2010), 151--164]. For each \\(p>1\\), we construct a compact path-connected count",
+        "decision": "ACCEPT",
+        "tier": "B",
+        "score": 35,
+        "route_node": "msi-knowledge-scout",
+        "signals": [
+          "CONJECTURE_OR_DISPROOF"
+        ],
+        "url": "https://arxiv.org/abs/2612.05384",
+        "tex_probe": {
+          "tex_cached": true,
+          "tex_files": [
+            "fang1203a_2_.tex"
+          ],
+          "tex_lines": 175,
+          "theorems_declared": 0,
           "conjectures_declared": 0
         }
       }
@@ -286,29 +283,6 @@
   },
   "top_queue": [
     {
-      "id": "2612.05658",
-      "cat": "math.PR",
-      "title": "Partially state-dependent generalized Jackson network and its heavy traffic limit: Nonstandard semimartingale approaches",
-      "abstract_snippet": "Stimulated by the nonstandard semi-martingale approach by Atar and Miyazawa (Math of OR to appear), we incorporate state-dependent dynamics into the generalized Jackson network, GJN for short, and study its heavy-traffic limit. It assumes that the time speeds of exogenous arrival and service processes are functions of ",
-      "decision": "ACCEPT",
-      "tier": "A",
-      "score": 60,
-      "route_node": "msi-knowledge-scout",
-      "signals": [
-        "CONJECTURE_OR_DISPROOF"
-      ],
-      "url": "https://arxiv.org/abs/2612.05658",
-      "tex_probe": {
-        "tex_cached": true,
-        "tex_files": [
-          "PSD-GJN_V1.tex"
-        ],
-        "tex_lines": 2630,
-        "theorems_declared": 40,
-        "conjectures_declared": 3
-      }
-    },
-    {
       "id": "2612.04754",
       "cat": "math.AG",
       "title": "Topological 5d $\\mathcal{N} = 2$ Gauge Theory with Surface Operators: From a Surface Unknot Detector, to ECH = HM = HF, and $A_\\infty$-n-categories of Knots and Branes",
@@ -329,6 +303,52 @@
         ],
         "tex_lines": 3088,
         "theorems_declared": 0,
+        "conjectures_declared": 0
+      }
+    },
+    {
+      "id": "2612.05981",
+      "cat": "math.FA",
+      "title": "Essential normality and Schatten estimates for polynomial submodules of the Drury--Arveson shift",
+      "abstract_snippet": "We prove Arveson's ungraded Conjecture B and dimension-dependent Schatten estimates for polynomial submodules of the finite-multiplicity Drury-Arveson shift, without a homogeneity assumption on the generators. If the algebraic quotient has positive support dimension $κ$, its coordinate commutators belong to $\\mathcal{S",
+      "decision": "ACCEPT",
+      "tier": "B",
+      "score": 50,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "CONJECTURE_OR_DISPROOF"
+      ],
+      "url": "https://arxiv.org/abs/2612.05981",
+      "tex_probe": {
+        "tex_cached": true,
+        "tex_files": [
+          "1203-Polynomial-Submodules-arXiv.tex"
+        ],
+        "tex_lines": 2439,
+        "theorems_declared": 31,
+        "conjectures_declared": 0
+      }
+    },
+    {
+      "id": "2612.06163",
+      "cat": "cs.DS",
+      "title": "Deterministic Combinatorial $k$-Dyck Edit Distance in $O(n)+\\widetilde{O}(k^3)$ Time",
+      "abstract_snippet": "We give a deterministic combinatorial algorithm for $k$-Dyck edit distance in $O(n+k^3\\log^2(2+k))$ time and $O(n+k^3)$ space, returning the exact distance if at most $k$ and $k+1$ otherwise. We improve the parameter exponent from $4.5$ to $3$, ignoring subpolynomial factors, and from $5$ to $3$ among combinatorial alg",
+      "decision": "ACCEPT",
+      "tier": "B",
+      "score": 50,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "CONJECTURE_OR_DISPROOF"
+      ],
+      "url": "https://arxiv.org/abs/2612.06163",
+      "tex_probe": {
+        "tex_cached": true,
+        "tex_files": [
+          "dyck_edit_distance_updated.tex"
+        ],
+        "tex_lines": 352,
+        "theorems_declared": 8,
         "conjectures_declared": 0
       }
     },
@@ -426,125 +446,6 @@
         ],
         "tex_lines": 1656,
         "theorems_declared": 0,
-        "conjectures_declared": 0
-      }
-    },
-    {
-      "id": "2612.04987",
-      "cat": "math.PR",
-      "title": "Logarithmic Derivatives, Conditional Densities, and Fully Labeled ISDEs",
-      "abstract_snippet": "We establish a general framework for constructing infinite-particle gradient diffusions and fully labeled weak solutions of infinite-dimensional stochastic differential equations (ISDEs) from the logarithmic derivative of a point process. We show that the existence of a logarithmic derivative implies absolute continuit",
-      "decision": "ACCEPT",
-      "tier": "B",
-      "score": 40,
-      "route_node": "msi-knowledge-scout",
-      "signals": [
-        "RECORD_BREAKER"
-      ],
-      "url": "https://arxiv.org/abs/2612.04987",
-      "tex_probe": {
-        "tex_cached": true,
-        "tex_files": [
-          "definitions.tex",
-          "main.tex"
-        ],
-        "tex_lines": 5494,
-        "theorems_declared": 0,
-        "conjectures_declared": 0
-      }
-    },
-    {
-      "id": "2612.05685",
-      "cat": "math.PR",
-      "title": "Quantitative Blow-Up and Maximal Solutions for McKean--Vlasov Diffusions",
-      "abstract_snippet": "We study maximal solutions, blow-up, and well-posedness for McKean--Vlasov diffusions. Under a local Lyapunov condition, we construct maximal weak solutions in a prescribed Lyapunov moment class by introducing a concatenation argument for local martingale solutions, while preserving consistency between the processes an",
-      "decision": "ACCEPT",
-      "tier": "B",
-      "score": 40,
-      "route_node": "msi-knowledge-scout",
-      "signals": [
-        "RECORD_BREAKER"
-      ],
-      "url": "https://arxiv.org/abs/2612.05685",
-      "tex_probe": {
-        "tex_cached": true,
-        "tex_files": [
-          "HLS-11.15.tex"
-        ],
-        "tex_lines": 4391,
-        "theorems_declared": 2,
-        "conjectures_declared": 0
-      }
-    },
-    {
-      "id": "2612.05738",
-      "cat": "cs.DM",
-      "title": "A Formalization of Elementary Linear Algebra: Part III",
-      "abstract_snippet": "This is the third installment of an exposition of an ACL2 theory of elementary linear algebra, addressing finite-dimensional vector spaces and linear transformations. Our formalization of these concepts is based on constrained functions. In particular, the notion of a vector space is formalized by an encapsulated set o",
-      "decision": "ACCEPT",
-      "tier": "B",
-      "score": 40,
-      "route_node": "msi-knowledge-scout",
-      "signals": [
-        "FORMAL_OR_EXACT_CERT"
-      ],
-      "url": "https://arxiv.org/abs/2612.05738",
-      "tex_probe": {
-        "tex_cached": true,
-        "tex_files": [
-          "eptcsdata.tex",
-          "linear3.tex"
-        ],
-        "tex_lines": 1028,
-        "theorems_declared": 0,
-        "conjectures_declared": 0
-      }
-    },
-    {
-      "id": "2612.05797",
-      "cat": "hep-th",
-      "title": "Lattice chiral triality and the Maldacena-Ludwig boundary condition in the fermionic Villain model",
-      "abstract_snippet": "Motivated by the fermion-monopole scattering problem, we study how a fermion wavepacket reflects from the Maldacena-Ludwig boundary in an exactly solvable lattice model. Using four copies of the fermionic modified Villain model, we gauge the chiral fermion parity and construct a non-invertible lattice operator that imp",
-      "decision": "ACCEPT",
-      "tier": "B",
-      "score": 40,
-      "route_node": "msi-knowledge-scout",
-      "signals": [
-        "EXPLICIT_QUANTITATIVE",
-        "SPECTRAL_QUANTUM_GAUGE"
-      ],
-      "url": "https://arxiv.org/abs/2612.05797",
-      "tex_probe": {
-        "tex_cached": true,
-        "tex_files": [
-          "main.tex"
-        ],
-        "tex_lines": 1865,
-        "theorems_declared": 0,
-        "conjectures_declared": 0
-      }
-    },
-    {
-      "id": "2612.06030",
-      "cat": "math.PR",
-      "title": "Flow-based Slice Sampling",
-      "abstract_snippet": "We consider slice sampling for approximate sampling from probability distributions that are known only up to a normalizing constant, as they occur, for instance, in Bayesian inference. In slice sampling we need to draw (again approximately) from restrictions of a reference or prior distribution to superlevel sets of th",
-      "decision": "ACCEPT",
-      "tier": "B",
-      "score": 40,
-      "route_node": "msi-knowledge-scout",
-      "signals": [
-        "RECORD_BREAKER"
-      ],
-      "url": "https://arxiv.org/abs/2612.06030",
-      "tex_probe": {
-        "tex_cached": true,
-        "tex_files": [
-          "macros.tex",
-          "samplepaper.tex"
-        ],
-        "tex_lines": 1129,
-        "theorems_declared": 4,
         "conjectures_declared": 0
       }
     },
@@ -712,20 +613,6 @@
       }
     },
     {
-      "id": "2612.05981",
-      "cat": "math.FA",
-      "title": "Essential normality and Schatten estimates for polynomial submodules of the Drury--Arveson shift",
-      "abstract_snippet": "We prove Arveson's ungraded Conjecture B and dimension-dependent Schatten estimates for polynomial submodules of the finite-multiplicity Drury-Arveson shift, without a homogeneity assumption on the generators. If the algebraic quotient has positive support dimension $κ$, its coordinate commutators belong to $\\mathcal{S",
-      "decision": "ACCEPT",
-      "tier": "B",
-      "score": 35,
-      "route_node": "msi-knowledge-scout",
-      "signals": [
-        "CONJECTURE_OR_DISPROOF"
-      ],
-      "url": "https://arxiv.org/abs/2612.05981"
-    },
-    {
       "id": "2612.05983",
       "cat": "math.GT",
       "title": "Integer linking numbers and tameness of curves in \\(\\mathbb{R}^3\\)",
@@ -737,7 +624,16 @@
       "signals": [
         "CONJECTURE_OR_DISPROOF"
       ],
-      "url": "https://arxiv.org/abs/2612.05983"
+      "url": "https://arxiv.org/abs/2612.05983",
+      "tex_probe": {
+        "tex_cached": true,
+        "tex_files": [
+          "main.tex"
+        ],
+        "tex_lines": 516,
+        "theorems_declared": 3,
+        "conjectures_declared": 0
+      }
     },
     {
       "id": "2612.06097",
@@ -751,21 +647,16 @@
       "signals": [
         "CONJECTURE_OR_DISPROOF"
       ],
-      "url": "https://arxiv.org/abs/2612.06097"
-    },
-    {
-      "id": "2612.06163",
-      "cat": "cs.DS",
-      "title": "Deterministic Combinatorial $k$-Dyck Edit Distance in $O(n)+\\widetilde{O}(k^3)$ Time",
-      "abstract_snippet": "We give a deterministic combinatorial algorithm for $k$-Dyck edit distance in $O(n+k^3\\log^2(2+k))$ time and $O(n+k^3)$ space, returning the exact distance if at most $k$ and $k+1$ otherwise. We improve the parameter exponent from $4.5$ to $3$, ignoring subpolynomial factors, and from $5$ to $3$ among combinatorial alg",
-      "decision": "ACCEPT",
-      "tier": "B",
-      "score": 35,
-      "route_node": "msi-knowledge-scout",
-      "signals": [
-        "CONJECTURE_OR_DISPROOF"
-      ],
-      "url": "https://arxiv.org/abs/2612.06163"
+      "url": "https://arxiv.org/abs/2612.06097",
+      "tex_probe": {
+        "tex_cached": true,
+        "tex_files": [
+          "ZYQ.tex"
+        ],
+        "tex_lines": 552,
+        "theorems_declared": 3,
+        "conjectures_declared": 0
+      }
     }
   ]
 }

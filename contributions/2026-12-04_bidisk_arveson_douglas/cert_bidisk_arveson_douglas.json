@@ -1,0 +1,67 @@
+{
+  "arxiv_id": "2612.05805",
+  "checks": {
+    "1_sub_distinguished_classification": {
+      "circle_samples": 6,
+      "example_2zw_plus_z_plus_1_sub_distinguished": true,
+      "squared_poly_fails_cor1_3": true,
+      "status": "PASS"
+    },
+    "2_takenaka_malmquist_commutator_obstruction": {
+      "status": "PASS",
+      "tm_pairs": [
+        {
+          "alpha": "3/5",
+          "beta": "5/13",
+          "c": "48/65",
+          "c_sq": "2304/4225",
+          "hs_sq": "18432/28561"
+        },
+        {
+          "alpha": "5/13",
+          "beta": "8/17",
+          "c": "180/221",
+          "c_sq": "32400/48841",
+          "hs_sq": "2122912800/2385443281"
+        },
+        {
+          "alpha": "7/25",
+          "beta": "12/37",
+          "c": "168/185",
+          "c_sq": "28224/34225",
+          "hs_sq": "39924597888/29283765625"
+        },
+        {
+          "alpha": "9/41",
+          "beta": "11/61",
+          "c": "2400/2501",
+          "c_sq": "5760000/6255001",
+          "hs_sq": "66465838080000/39125037510001"
+        }
+      ]
+    },
+    "3_defect_rank1_factorization_and_calkin": {
+      "all_2x2_minors_vanish_rank_le_1": true,
+      "defect_product_equals_e0_proj": true,
+      "status": "PASS",
+      "truncation_dim": 9,
+      "xi_norm2": "1"
+    },
+    "4_algebraic_normal_contraction_and_bidegree": {
+      "harmonic_dyadic_checks": {
+        "1": "1",
+        "2": "3/2",
+        "4": "25/12",
+        "8": "761/280",
+        "16": "2436559/720720",
+        "32": "586061125622639/144403552893600",
+        "64": "623171679694215690971693339/131362987122535807501262400"
+      },
+      "inner_1_1_verified": true,
+      "status": "PASS"
+    }
+  },
+  "cycle": 400,
+  "overall": "PASS",
+  "title": "Essential normality of quotient modules over the bidisk and sub-distinguished variety"
+}
