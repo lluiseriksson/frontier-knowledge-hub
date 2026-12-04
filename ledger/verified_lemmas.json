@@ -88895,6 +88895,18 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "d1209cd53f6912d6de3bbaade367bd251739f772d0d1680db499dbee98d4678b"
+    },
+    {
+      "id": "LEM-2026-12-04-333315650",
+      "date": "2026-12-04",
+      "paper": "arXiv:2612.06058",
+      "name": "Universal Common-Meadow Counterexamples (Lemma 6.8 at n=2, Prop 5.10 Z(A)^-1, Prop 3.2 at m=1/n=1, Example 5.9) & Exhaustive Matrix Calculus Certification",
+      "statement": "Over any non-trivial common meadow M: (1) (0*x)^-1 = a for all x, refuting Prop 5.10's middle term I_n + Z(A)^-1 0_n (repaired by Z(A^-1)); (2) Lemma 6.8 fails at n=2 for A=[[1,a],[0,1]] (64/81 failures in F2a, 19,342/20,736 in Diamond6; holds for n>=3); (3) Prop 3.2 fails at m=1 or n=1 since (1) is neutral (holds for m,n>=2); (4) Example 5.9's diag(2_1,0_1) has inverse all-a (repaired by A_22=1_1); (5) Prop 5.12(6) requires 0*k >= Z(A); and all 14 axioms plus Sections 3-6 positive theorems (Prop 3.6, 4.6, 4.7, 5.4, 5.5, 5.11, 6.5, 6.7, Thm 5.3, 6.10, Cor 6.11) are exhaustively certified.",
+      "verifier": "contributions/2026-12-04_matrices_common_meadows/src/verify_matrices_common_meadows.py",
+      "lean_file": "contributions/2026-12-04_matrices_common_meadows/lean/MatricesCommonMeadows.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "de51206f97b6f7013f5f8534889e7f55d688acb2334e2a9222b8a9ad0756d7bb"
     }
   ],
   "updated_at": "2026-12-04T07:18:14Z",

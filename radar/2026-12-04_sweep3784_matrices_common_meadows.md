@@ -1,0 +1,14 @@
+# Sweep #3784 — Five Counterexamples, Exact Repairs & Constructive Lean 4 Audit of Dias–Dinis–Macias Marques–Rebelo's *Matrices over Common Meadows* (`arXiv:2612.06058`)
+
+- **Date:** 2026-12-04
+- **Paper:** João Dias, Bruno Dinis, Pedro Macias Marques & Jacinto Rebelo, *Matrices over common meadows*, `arXiv:2612.06058` (`math.RA`)
+- **Contribution:** [#3683 — `contributions/2026-12-04_matrices_common_meadows/NOTE.md`](../contributions/2026-12-04_matrices_common_meadows/NOTE.md)
+- **Opportunity ID:** `OPP-2026-12-04-3807` | **Lemma ID:** `LEM-2026-12-04-333315650`
+- **Verification:** Pure-stdlib zero-float exact verifier `OVERALL: ALL PASS` (`1608 ms`, SHA-256 `de51206f97b6f7013f5f8534889e7f55d688acb2334e2a9222b8a9ad0756d7bb`) + 20-theorem zero-dep constructive Lean 4.36.0 proof (`-DwarningAsError=true`, `0 sorry`, `0 warnings`, `0 Classical.choice`).
+
+## Five Independent Audit Findings & Repairs
+1. **F1 — False Theorem (`Lemma 6.8` fails at $n=2$, breaking `Prop 6.9(2)`'s proof at $n=2$):** Over any non-trivial common meadow ($\mathbf{a} \ne 0$), $A = \bigl(\begin{smallmatrix} 1 & \mathbf{a} \\ 0 & 1 \end{smallmatrix}\bigr)$ has $\mathcal{Z}(A)=\mathbf{a}$ yet $\operatorname{adj}(\operatorname{adj} A)=A \notin \mathcal{M}_2(M_{\mathbf{a}})$. Fails on `64/81` (`79.01%`) of $2\times 2$ matrices over $\mathbb{F}_2\sqcup\{\mathbf{a}\}$ and `19,342/20,736` (`93.28%`) over $\mathrm{Diamond}(\mathbb{Z}/6\mathbb{Z} \to \{\mathbb{F}_2, \mathbb{F}_3\} \to \{\mathbf{a}\}$). **Repair:** Restrict Lemma 6.8 to $n \ge 3$ (`0` failures on $3\times 3$ suites) and prove `Prop 6.9(2)` at $n=2$ directly.
+2. **F2 — Universally False Equality (`Prop 5.10` middle term $\mathcal{Z}(A)^{-1}$):** Because $(0\cdot x)^{-1} = \mathbf{a}$ in every common meadow (`T3`), $I_n + \mathcal{Z}(A)^{-1} 0_n = (\mathbf{a})_{n\times n}$ identically, refuting $I_n I_n^{-1} = I_n$ (`T4`; fails on all `6` matrices in $\mathrm{GL}_2(\mathbb{F}_2)$). **Repair:** Replace $\mathcal{Z}(A)^{-1}$ with $\mathcal{Z}(A^{-1})$ (`0/81` failures).
+3. **F3 — Singular Matrix in `Example 5.9`:** $A = \mathrm{diag}((2)_1, (0)_1)$ over $\mathbb{Z} \to \mathbb{Q} \to \{\mathbf{a}\}$ has $\det(A) = (0)_1 \implies A^{-1} = (\mathbf{a})_{2\times 2}$ (not $\mathrm{diag}((1/2)_2, (0)_2)$). **Repair:** $A_{22} = (1)_1 \implies A^{-1} = \mathrm{diag}((1/2)_2, (1)_2)$ (`T19`).
+4. **F4 — Missing Dimension Hypothesis (`Prop 3.2` fails at $m=1$ or $n=1$):** $I_1 = (1)$ is left neutral for all $1\times n$ and right neutral for all $m\times 1$ matrices in every common meadow (`T5`). **Repair:** Require $m \ge 2$ / $n \ge 2$ (`T13`, `0/81` neutrals in $\mathcal{M}_2(\mathbb{F}_2\sqcup\{\mathbf{a}\})$).
+5. **F5 — Order Typo (`Prop 5.12(6)`) & Remark Errata (`T20`):** Hypothesis $k \ge \mathcal{Z}(A)$ must be $0\cdot k \ge \mathcal{Z}(A)$ (order $\le$ lives on $0\cdot M$); Remark line 648 gives $(0_2 A + 0_2 B)_{22} = 0 \ne 1$.

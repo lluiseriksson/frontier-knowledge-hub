@@ -36950,6 +36950,19 @@
       "certificate_sha256": "d1209cd53f6912d6de3bbaade367bd251739f772d0d1680db499dbee98d4678b",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-04-3807",
+      "date": "2026-12-04",
+      "paper": "arXiv:2612.06058",
+      "title": "Five Independent Counterexamples, Exact Repairs & Constructive Lean 4 Audit of Matrices over Common Meadows",
+      "domain": "math.RA",
+      "status": "verified",
+      "contribution": "contributions/2026-12-04_matrices_common_meadows/NOTE.md",
+      "summary": "Independent zero-float exact verification and 20-theorem constructive Lean 4.36.0 audit of arXiv:2612.06058 (Dias, Dinis, Macias Marques & Rebelo, Matrices over common meadows): uncovers and repairs 5 independent bugs/errata: (F1) Lemma 6.8 (adj(adj A) in M_n(M_{Z(A)})) is FALSE at n=2 over every non-trivial common meadow (A=[[1,a],[0,1]]; fails 64/81 in F2a and 19,342/20,736 in 12-elem Diamond6; breaks Prop 6.9(2) proof at n=2; repaired to n>=3 with 0 failures); (F2) Prop 5.10 middle equality I_n+Z(A)^-1*0_n is UNIVERSALLY FALSE for invertible matrices since (0*x)^-1=a (repaired to I_n+Z(A^-1)*0_n); (F3) Example 5.9 has singular matrix diag(2_1,0_1) giving A^-1=all-a (repaired A_22=1_1); (F4) Prop 3.2 (no neutral matrix) fails at m=1 / n=1 since I_1=(1) is neutral (repaired to m,n>=2); (F5) Prop 5.12(6) condition k>=Z(A) must be 0*k>=Z(A) and Remark line 648 has (2,2)-entry 0 != 1. All 14 axioms & positive Sections 3-6 theorems exhaustively certified on M1, M2, M3. Python ALL PASS (1,608 ms) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "de51206f97b6f7013f5f8534889e7f55d688acb2334e2a9222b8a9ad0756d7bb",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
   "updated_at": "2026-12-04T07:18:14Z",

@@ -1,0 +1,89 @@
+{
+  "elapsed_ms": 1608,
+  "payload": {
+    "audit_findings": {
+      "F1_L68_n2_counterexample": "A=[[1,a],[0,1]] in F2a: Z(A)=a, adj(adj(A))=A not in M_2(M_a)",
+      "F2_P510_middle_eq_refuted": "I_2 + Z(I_2)^-1 * 0_2 = all-a != I_2 = I_2 * I_2^-1; repaired by Z(A^-1)",
+      "F3_Ex59_singular": "det(diag(2_1,0_1)) = 0_1 => A^-1 = all-a; repaired A=diag(2_1,1_1) => diag(1/2_2,1_2)",
+      "F4_P32_dim1_neutral": "I_1=(1) is left neutral for all 1xn and right neutral for all mx1 over M1,M2",
+      "F5_P512_6_and_rem648": "0*k >= Z(A) fixes domain of <=; Remark line 648 (0_2 A + 0_2 B)_22 = 0 != 1",
+      "pass": true
+    },
+    "authors": [
+      "Joao Dias",
+      "Bruno Dinis",
+      "Pedro Macias Marques",
+      "Jacinto Rebelo"
+    ],
+    "axioms": {
+      "M1": {
+        "name": "M1_F2a",
+        "num_elements": 3,
+        "num_zero_terms": 2,
+        "pass": true,
+        "ring_sizes": {
+          "0": 2,
+          "2": 1
+        },
+        "triples_checked": 27
+      },
+      "M2": {
+        "name": "M2_Diamond6",
+        "num_elements": 12,
+        "num_zero_terms": 4,
+        "pass": true,
+        "ring_sizes": {
+          "(0, 0)": 6,
+          "(1, 0)": 2,
+          "(2, 0)": 3,
+          "(3, 0)": 1
+        },
+        "triples_checked": 1728
+      },
+      "M3": {
+        "name": "M3_Z_to_Q_to_a",
+        "num_elements": 14,
+        "num_zero_terms": 3,
+        "pass": true,
+        "ring_sizes": {
+          "(0, Fraction(0, 1))": 6,
+          "(1, Fraction(0, 1))": 7,
+          "(2, Fraction(0, 1))": 1
+        },
+        "triples_checked": 2744
+      }
+    },
+    "exhaustive_m1_2x2": {
+      "idempotents_2x2": 9,
+      "l68_n2_failures_out_of_81": 64,
+      "left_neutrals_2x2": 0,
+      "matrices_2x2": 81,
+      "p510_paper_failures_out_of_81": 6,
+      "p510_repaired_failures": 0,
+      "pairs_2x2": 6561,
+      "pass": true,
+      "right_neutrals_2x2": 0
+    },
+    "m2_and_3x3_suite": {
+      "m2_2x2_l68_failures": 19342,
+      "m2_2x2_total": 20736,
+      "pass": true,
+      "suites_3x3": {
+        "M1_F2a": {
+          "l68_3x3_failures": 0,
+          "matrices_3x3_checked": 204,
+          "pairs_3x3_checked": 100
+        },
+        "M2_Diamond6": {
+          "l68_3x3_failures": 0,
+          "matrices_3x3_checked": 204,
+          "pairs_3x3_checked": 100
+        }
+      }
+    },
+    "overall": "ALL PASS",
+    "paper": "arXiv:2612.06058",
+    "title": "Matrices over common meadows"
+  },
+  "sha256": "de51206f97b6f7013f5f8534889e7f55d688acb2334e2a9222b8a9ad0756d7bb"
+}
