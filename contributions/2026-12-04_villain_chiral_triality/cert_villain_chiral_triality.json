@@ -1,0 +1,57 @@
+{
+  "arxiv_id": "2612.05797",
+  "checks": {
+    "clifford_16x16_and_jacobi_partition": {
+      "clifford_16x16_anticommutators_ok": true,
+      "jacobi_theta4_qseries_exact_deg": 40,
+      "jacobi_theta_sample_coeffs": [
+        1,
+        0,
+        0,
+        0,
+        24,
+        0,
+        0,
+        0,
+        24,
+        0,
+        0,
+        0,
+        96,
+        0,
+        0,
+        0,
+        24
+      ],
+      "klein_factor_epsilon_signs": [
+        -1,
+        1,
+        1,
+        1
+      ]
+    },
+    "hadamard_triality_sectors": {
+      "H_action_bijection": "0->0, v<->c, s->s",
+      "Hprime_action_bijection": "0->0, v->v, c<->s",
+      "scattered_spinor_charges": [
+        "-1/2",
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "sector_counts_checked": {
+        "0": 313,
+        "c": 312,
+        "s": 128,
+        "v": 128
+      }
+    },
+    "root_triality_symbolic_identity": {
+      "root_triality_exact_symbolic_match": true,
+      "root_triality_monomials": 11
+    }
+  },
+  "exact_arithmetic": "pure_stdlib_zero_float",
+  "overall": "ALL PASS",
+  "title": "Lattice chiral triality and the Maldacena--Ludwig boundary condition in the fermionic Villain model"
+}
