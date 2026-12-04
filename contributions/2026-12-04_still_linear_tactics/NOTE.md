@@ -1,0 +1,16 @@
+# Exact Verification of STILL: Nondeterministic Context Partitioning & Mechanized Linear Tactic Soundness (arXiv:2612.04693)
+
+**Paper:** *A Tactic-Based Prover for Dependent Session Types: Exploiting Curry-Howard to Develop Correct-by-Construction Concurrent Processes* (Kegan McIlwaine & James Caldwell, 2026).  
+**Primary Breakthrough:** Introduces STILL, a standalone tactic-based theorem prover for dependent session types with intuitionistic linear logic and Extended Calculus of Constructions (ECC) extraction to value-passing $\pi$-calculus terms, featuring **delayed multiplicative context partitioning** without modifying the underlying sequent calculus inference rules. Mechanizes the propositional linear core in Isabelle/HOL (`wf` hiding, `tactic_tree_sound`, `multiplicative_disjoint`, operational completeness modulo $\alpha$-renaming, and script characterization).
+
+## Key Verified Claims & Mechanized Audits
+1. **Delayed-Partition Resource Hiding Algorithm & Kernel Bridge (`fig:resource_hiding`, `thm:mech_sound`, `lem:mech_disjoint`):**  
+   Implemented the complete propositional ILL sequent kernel (`Id`, `OneR`, `OneL`, `TensorR`, `TensorL`, `ImpliesR`, `ImpliesL`, `WithR`, `WithL`, `PlusR1/2`, `PlusL`, `Cut`), recursive `hide(c)` traversal, and subgoal-tree well-formedness `wf(Delta, t)`. Verified constructive translation from every completed hiding-validated tactic tree to a disjoint kernel derivation across multiplicative commutativity, associativity, currying, additive-multiplicative distributivity, and unit laws.
+2. **Interleaving Replay, Additive Sharing & Linearity Rejection Audits (`sec:mech_alpha`, `thm:mech_scripts`):**  
+   Verified across all $k!$ valid branch-closing interleavings of nested tensor goals ($k \le 4$, including Fig. 2 `B * A` and Fig. 4 `A * A -o A * A`); confirmed additive `WithR` permits full context reuse (`res(t1) = res(t2)`); and verified that omitting final unreserved-resource checks would falsely accept `p -o 1` (line 434), whereas enforcing `res(t) = dom(Delta)` rejects it.
+3. **Genuine Deep-Embedded ILL Soundness & Disjointness in Lean 4.36.0 (`T1`–`T20`):**  
+   Defined `ILLTy`, `DisjList`, `SubTree`, `WfTree`, and `ILLDerivable` natively in zero-dependency Lean 4, proving constructively (`0 Classical.choice`, `0 sorry`) `multiplicative_disjoint`, `wfTree_sound` (complete `ILLDerivable` extraction from tactic trees), fresh-name separation, and counterexamples `p -o 1`.
+
+## Verification Files
+- [verify_still_linear_tactics.py](file:///C:/Users/lluis/.gemini/antigravity/scratch/msi-scout-qa/frontier-knowledge-hub-msi2/contributions/2026-12-04_still_linear_tactics/verify_still_linear_tactics.py): Pure-stdlib propositional ILL kernel, tactic-tree hiding & interleaving verifier (`OVERALL: ALL PASS`) producing [cert_still_linear_tactics.json](file:///C:/Users/lluis/.gemini/antigravity/scratch/msi-scout-qa/frontier-knowledge-hub-msi2/contributions/2026-12-04_still_linear_tactics/cert_still_linear_tactics.json).
+- [StillLinearTactics.lean](file:///C:/Users/lluis/.gemini/antigravity/scratch/msi-scout-qa/frontier-knowledge-hub-msi2/contributions/2026-12-04_still_linear_tactics/StillLinearTactics.lean): 20 deep-embedded, zero-dependency, `0 Classical.choice`, `-DwarningAsError=true` Lean 4.36.0 theorems.

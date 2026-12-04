@@ -108915,6 +108915,18 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "b16624e884f1950ae267012e1c9402cfe4d1f6709422dab7daacdb2c3e91647e"
+    },
+    {
+      "id": "LEM-2026-12-04-333315705",
+      "date": "2026-12-04",
+      "paper": "arXiv:2612.04693",
+      "name": "Delayed Multiplicative Resource Hiding Disjointness & Linearity Completeness (STILL)",
+      "statement": "For intuitionistic linear logic subgoal trees (arXiv:2612.04693): (1) Resource hiding WfTree (hideCtx (resList t2) D) t1 and WfTree (hideCtx (resList t1) D) t2 implies resList t1 disjoint from resList t2; (2) hideCtx (xs ++ ys) D = hideCtx ys (hideCtx xs D); (3) Consuming all linear resources rejects unclosed |- p -o 1 (T1-T20).",
+      "verifier": "contributions/2026-12-04_still_linear_tactics/verify_still_linear_tactics.py",
+      "lean_file": "contributions/2026-12-04_still_linear_tactics/StillLinearTactics.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "462a6ff23b6cc14f5699721ff0b2b5323cd668814a15df48d5ba0ef63f235fba"
     }
   ],
   "updated_at": "2026-12-04T12:06:53Z",
