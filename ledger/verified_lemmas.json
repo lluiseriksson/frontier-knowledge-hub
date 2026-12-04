@@ -98635,6 +98635,18 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "10acb4065012b0725d052278707f51aedb5b5773f939d084f7408861c1814718"
+    },
+    {
+      "id": "LEM-2026-12-04-333315655",
+      "date": "2026-12-04",
+      "paper": "arXiv:2612.05804",
+      "name": "Pure-Nat Weighted AM-GM, Five Hypergraph Non-Jump Errata & Universal Non-Asymptotic Monotonicity P(r, r_*) > 3^(-r_*) for All r >= r_* + 1",
+      "statement": "For Gillott & Randall Shaw (arXiv:2612.05804): (1) General weighted AM-GM (r+s)^(r+s) a^r b^s <= r^r s^s (a+b)^(r+s) holds universally in Nat (T1-T5); (2) Line 95 spurious (5s)!, line 98 missing lambda(G), line 87 density > 1 (repaired 9*r! <= 2*r^r for all r>=3), and line 107 i<r (refuted via 2^r*r! < r^r for all r>=6) are certified (T6-T11); (3) Pure-Nat twin e-sequence monotonicity yields P(r+1, r_*) < P(r, r_*) and P(r, r_*) > 3^(-r_*) for every r >= r_* + 1 (T12-T20).",
+      "verifier": "contributions/2026-12-04_hypergraph_non_jumps/src/verify_hypergraph_non_jumps.py",
+      "lean_file": "contributions/2026-12-04_hypergraph_non_jumps/lean/HypergraphNonJumps.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e2fef74d4a1d909bb34f326a0a69e8754efaa8da6d7e5b01b145b29be5ecf7bc"
     }
   ],
   "updated_at": "2026-12-04T09:45:41Z",

@@ -1,0 +1,295 @@
+{
+  "certificate_sha256": "e2fef74d4a1d909bb34f326a0a69e8754efaa8da6d7e5b01b145b29be5ecf7bc",
+  "elapsed_ms": 24,
+  "payload": {
+    "paper": "arXiv:2612.05804",
+    "authors": "Benjamin Gillott & Benedict Randall Shaw",
+    "title": "A note on hypergraph non-jumps",
+    "overall": "ALL PASS",
+    "checks": {
+      "check1_lemma1_star_and_F4": {
+        "pass": true,
+        "am_gm_grid_cases": 1764,
+        "boundary_zero_verified": true,
+        "join_checks": [
+          {
+            "G": "K_3^(2)",
+            "H": "K_4^(3)",
+            "lambda_G": "1/3",
+            "lambda_H": "1/16",
+            "lambda_G_star_H": "9/12500"
+          },
+          {
+            "G": "K_4^(3)",
+            "H": "K_5^(5)",
+            "lambda_G": "1/16",
+            "lambda_H": "1/3125",
+            "lambda_G_star_H": "27/268435456"
+          },
+          {
+            "G": "K_3^(3)",
+            "H": "K_5^(5)",
+            "lambda_G": "1/27",
+            "lambda_H": "1/3125",
+            "lambda_G_star_H": "1/16777216"
+          },
+          {
+            "G": "K_5^(3)",
+            "H": "K_6^(5)",
+            "lambda_G": "2/25",
+            "lambda_H": "1/1296",
+            "lambda_G_star_H": "125/402653184"
+          }
+        ]
+      },
+      "check2_erratum_F1_line95": {
+        "pass": true,
+        "s1_claimed_at_k0": "24/625",
+        "s1_universal_ub": "1/120",
+        "s1_overshoot_factor": "576/125",
+        "cases": [
+          {
+            "s": 1,
+            "5s": 5,
+            "ratio_claimed_over_true": 120,
+            "claimed_exceeds_universal_1_over_5s_fact": true
+          },
+          {
+            "s": 2,
+            "5s": 10,
+            "ratio_claimed_over_true": 3628800,
+            "claimed_exceeds_universal_1_over_5s_fact": true
+          },
+          {
+            "s": 3,
+            "5s": 15,
+            "ratio_claimed_over_true": 1307674368000,
+            "claimed_exceeds_universal_1_over_5s_fact": true
+          },
+          {
+            "s": 4,
+            "5s": 20,
+            "ratio_claimed_over_true": 2432902008176640000,
+            "claimed_exceeds_universal_1_over_5s_fact": true
+          },
+          {
+            "s": 5,
+            "5s": 25,
+            "ratio_claimed_over_true": 15511210043330985984000000,
+            "claimed_exceeds_universal_1_over_5s_fact": true
+          },
+          {
+            "s": 6,
+            "5s": 30,
+            "ratio_claimed_over_true": 265252859812191058636308480000000,
+            "claimed_exceeds_universal_1_over_5s_fact": true
+          }
+        ]
+      },
+      "check3_errata_F2_F3": {
+        "pass": true,
+        "F2_cases": [
+          {
+            "G": "empty_3graph",
+            "lambda_G": "0",
+            "repaired_matches_lemma1": true,
+            "line98_mismatch_ratio": "inf"
+          },
+          {
+            "G": "K_3^(3)",
+            "lambda_G": "1/27",
+            "repaired_matches_lemma1": true,
+            "line98_mismatch_ratio": "27"
+          },
+          {
+            "G": "K_4^(3)",
+            "lambda_G": "1/16",
+            "repaired_matches_lemma1": true,
+            "line98_mismatch_ratio": "16"
+          },
+          {
+            "G": "K_5^(3)",
+            "lambda_G": "2/25",
+            "repaired_matches_lemma1": true,
+            "line98_mismatch_ratio": "25/2"
+          }
+        ],
+        "F3_line87_left_at_delta_1_10": "81/20 > 1",
+        "F3_repaired_right_le_1_for_r_3_to_30": true
+      },
+      "check4_lemma2_covering": {
+        "pass": true,
+        "cases": [
+          {
+            "delta_3": "1/5",
+            "eps": "1/5",
+            "s": 4,
+            "r_star": 23,
+            "sharpened_c": "18/5",
+            "all_adjacent_overlaps_strict": true,
+            "covers_closed_9_2_to_9": true
+          },
+          {
+            "delta_3": "1/10",
+            "eps": "1/10",
+            "s": 8,
+            "r_star": 43,
+            "sharpened_c": "81/20",
+            "all_adjacent_overlaps_strict": true,
+            "covers_closed_9_2_to_9": true
+          },
+          {
+            "delta_3": "1/4",
+            "eps": "1/4",
+            "s": 4,
+            "r_star": 23,
+            "sharpened_c": "27/8",
+            "all_adjacent_overlaps_strict": true,
+            "covers_closed_9_2_to_9": true
+          }
+        ]
+      },
+      "check5_lemma3_and_F5": {
+        "pass": true,
+        "K4_2_chain": [
+          "3/8",
+          "1/3",
+          "1/3",
+          "1/4"
+        ],
+        "K5_2_chain": [
+          "2/5",
+          "3/8",
+          "3/8",
+          "1/3",
+          "1/3",
+          "1/3",
+          "1/4"
+        ],
+        "K4_3_chain": [
+          "1/16",
+          "4/81",
+          "1/27"
+        ],
+        "F5_refuted_for_all_r_6_to_30": true,
+        "F5_samples": [
+          {
+            "r": 2,
+            "l_min_eps_1pct": 1,
+            "exceeds_r": false
+          },
+          {
+            "r": 3,
+            "l_min_eps_1pct": 3,
+            "exceeds_r": false
+          },
+          {
+            "r": 4,
+            "l_min_eps_1pct": 4,
+            "exceeds_r": false
+          },
+          {
+            "r": 5,
+            "l_min_eps_1pct": 5,
+            "exceeds_r": false
+          },
+          {
+            "r": 6,
+            "l_min_eps_1pct": 7,
+            "exceeds_r": true
+          },
+          {
+            "r": 7,
+            "l_min_eps_1pct": 8,
+            "exceeds_r": true
+          },
+          {
+            "r": 8,
+            "l_min_eps_1pct": 9,
+            "exceeds_r": true
+          },
+          {
+            "r": 9,
+            "l_min_eps_1pct": 11,
+            "exceeds_r": true
+          },
+          {
+            "r": 10,
+            "l_min_eps_1pct": 12,
+            "exceeds_r": true
+          },
+          {
+            "r": 11,
+            "l_min_eps_1pct": 13,
+            "exceeds_r": true
+          },
+          {
+            "r": 12,
+            "l_min_eps_1pct": 15,
+            "exceeds_r": true
+          },
+          {
+            "r": 15,
+            "l_min_eps_1pct": 19,
+            "exceeds_r": true
+          },
+          {
+            "r": 20,
+            "l_min_eps_1pct": 26,
+            "exceeds_r": true
+          },
+          {
+            "r": 25,
+            "l_min_eps_1pct": 33,
+            "exceeds_r": true
+          },
+          {
+            "r": 30,
+            "l_min_eps_1pct": 40,
+            "exceeds_r": true
+          }
+        ]
+      },
+      "check6_strengthening_F6_non_asymptotic": {
+        "pass": true,
+        "twin_e_seq_verified_m_1_to_60": true,
+        "v5": "46656/15625",
+        "v5_lt_3": true,
+        "v43_lt_11_4": true,
+        "telescoping_and_monotonicity_pairs_verified": 300,
+        "r_star_plus_1_extension_samples": [
+          {
+            "r_star": 3,
+            "r_eq_rstar_plus_1": 4,
+            "P_gt_4_over_11_pow_rstar": true,
+            "P_gt_3_pow_neg_rstar": true
+          },
+          {
+            "r_star": 5,
+            "r_eq_rstar_plus_1": 6,
+            "P_gt_4_over_11_pow_rstar": true,
+            "P_gt_3_pow_neg_rstar": true
+          },
+          {
+            "r_star": 8,
+            "r_eq_rstar_plus_1": 9,
+            "P_gt_4_over_11_pow_rstar": true,
+            "P_gt_3_pow_neg_rstar": true
+          },
+          {
+            "r_star": 13,
+            "r_eq_rstar_plus_1": 14,
+            "P_gt_4_over_11_pow_rstar": true,
+            "P_gt_3_pow_neg_rstar": true
+          },
+          {
+            "r_star": 23,
+            "r_eq_rstar_plus_1": 24,
+            "P_gt_4_over_11_pow_rstar": true,
+            "P_gt_3_pow_neg_rstar": true
+          }
+        ]
+      }
+    }
+  }
+}
