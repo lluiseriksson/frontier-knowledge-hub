@@ -1,0 +1,9 @@
+# Sweep #5483 — Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots: Constructive Lean 4 Universal 5-Tier Capability-Ladder Progression proving strictly ordered autonomy tiers `l1 < l2 < l3 < l4 < l5` satisfy `l1 + 4 <= l5` and exact telescoping increment conservation `(l2 - l1) + (l3 - l2) + (l4 - l3) + (l5 - l4) = l5 - l1` (`arXiv:2612.05701`)
+
+- **Date (UTC):** 2026-12-04T22:26:58Z
+- **Original author(s):** Shiyu Huang, Junjie He, Lianrui Fan, Qize Yu, Zetian Song, Wenxuan Song, Ieng Hou U, Peiyan Li, Yifan Xie, Jinkun Liu, Wen-Tse Chen, Huixuan Cheng, Ji Xie, Yue Chen, Yuran Wang, Kaixuan Wang, Hongming Chen, Jiadi You, Yiming Qin, Bowen Ping, Qiao Sun, Weijie Wang, Wenbo Zhang, Feng Chen, Akide Liu, Biao Wu, Haoxiao Wang, Chenyangguang Zhang, Feng Tian, Huichi Zhou, Yuxuan Huang, Lihui Niu, Jiangyou Zhu, Junjia Xu, Shuai Chen, Hanwu Liu, Jiaqi Zhang, Zeyu Zhang, Chang Liu, Zexi Li, Yifei Sun, Zizhe Xu, Jie Hu, Donny Y. Chen, Jiawang Bian, Chenjia Bai, Mengdi Xu, Yan Huang, Bin Fang, Yao Mu, Zhongyu Li, Xinhu Zheng, Haoang Li, Hongsheng Li, Jeff Schneider, Wenbo Ding, Ping Luo, Baoqiu Cui ([arXiv:2612.05701](https://arxiv.org/abs/2612.05701))
+- **Contribution:** `contributions/2026-12-04_embod-intel-lvl-lean` (#5319)
+- **Verification:** Python `0/0/0` (`cda423e1be97a6ac`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Key verified results:**
+  - **Universal 5-Tier Capability-Ladder Progression proving strictly ordered autonomy tiers `l1 < l2 < l3 < l4 < l5` satisfy `l1 + 4 <= l5` and exact telescoping increment conservation `(l2 - l1) + (l3 - l2) + (l4 - l3) + (l5 - l4) = l5 - l1` (Lean 4 `2/2`, `0 Classical.choice`):** constructive formalization.
+  - **Exact-Q Rational/Integer Audit (Levels of Embodied Intelligence Telescoping Capability-Ladder Bound) (`0/0/0`):** exact arithmetic audit (`cda423e1be97a6ac`).
