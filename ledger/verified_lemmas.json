@@ -119177,6 +119177,18 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "d229b277c6e313d26208c654a63d7c49084ac7908a388e64bf2a4d2fe5c64212"
+    },
+    {
+      "id": "LEM-2026-12-04-333315759",
+      "date": "2026-12-04",
+      "paper": "arXiv:2612.06030",
+      "name": "flow_slice_wasserstein_bias_and_imh_reversibility",
+      "statement": "For slice kernel perturbation from exact mu_u to approximate q_u, sup_x W_1(P_iss(x,.), P_fb(x,.)) <= ess_sup_u W_1(mu_u, q_u) bounds steady-state W_1(pi, pi_fb) via (1 - tau(P_iss))^(-1), while slicewise IMH acceptance alpha_u(x,y) = min(1, pi_0(y)q_u(x)/(pi_0(x)q_u(y))) 1_{S_u}(y) restores exact pi-detailed balance for arbitrary q_u > 0.",
+      "verifier": "contributions/2026-12-04_flow_slice_sampling/verify_flow_slice_sampling.py",
+      "lean_file": "contributions/2026-12-04_flow_slice_sampling/FlowSliceSampling.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c290f1709172e15c87a85496c7a93bec51ea4f5391a962da91d4dd478de5d301"
     }
   ],
   "updated_at": "2026-12-04T19:00:38Z",

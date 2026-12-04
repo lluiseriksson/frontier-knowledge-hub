@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2612.06030",
+  "checks": {
+    "1_joint_slice_marginal_and_snis": {
+      "Z": "37/10",
+      "posterior": [
+        "1/37",
+        "6/37",
+        "20/37",
+        "8/37",
+        "2/37"
+      ],
+      "status": "PASS"
+    },
+    "2_iss_and_afbss_detailed_balance": {
+      "p_afb_detailed_balance": true,
+      "p_iss_detailed_balance": true,
+      "status": "PASS"
+    },
+    "3_wasserstein_ergodicity_and_bias_bound": {
+      "actual_bias_W1": "11/160",
+      "ess_sup_slice_w1": "1/10",
+      "kernel_w1_sup": "1/10",
+      "snis_avg_w1": "11/160",
+      "status": "PASS",
+      "tau_P_iss": "5/18",
+      "thm_bias_bound": "9/65"
+    },
+    "4_continuity_equation_affine_flow": {
+      "inv_jacobian_r_3_2_d3": "8/27",
+      "mh_reciprocal_ok": true,
+      "status": "PASS"
+    }
+  },
+  "cycle": 399,
+  "overall": "PASS",
+  "title": "Flow-based Slice Sampling"
+}
