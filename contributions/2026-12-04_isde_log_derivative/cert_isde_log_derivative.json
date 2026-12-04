@@ -1,0 +1,87 @@
+{
+  "arxiv_id": "2612.04987",
+  "checks": {
+    "1_vandermonde_pairwise_cancellation": {
+      "ensembles": [
+        {
+          "beta": "1/2",
+          "delta_sq": "1771561/82944",
+          "n": 3,
+          "name": "n3_rational",
+          "virial": "3/2"
+        },
+        {
+          "beta": "3/4",
+          "delta_sq": "319515625/59049",
+          "n": 4,
+          "name": "n4_rational",
+          "virial": "9/2"
+        },
+        {
+          "beta": "2",
+          "delta_sq": "640664172225/64",
+          "n": 5,
+          "name": "n5_rational",
+          "virial": "20"
+        }
+      ],
+      "status": "PASS"
+    },
+    "2_sharp_integrability_and_sobolev_duality": {
+      "critical_regime_checks": 20,
+      "discrete_holder_checks": 9,
+      "fisher_sobolev_checks": 9,
+      "status": "PASS"
+    },
+    "3_bessel_collision_threshold_equivalence": {
+      "beta_values_tested": 8,
+      "collision_threshold": "beta < 1",
+      "status": "PASS"
+    },
+    "4_airy_resolvent_counterterm_cancellation": {
+      "status": "PASS",
+      "verified_cutoffs": [
+        {
+          "R": 4,
+          "tail_bound": "3/4"
+        },
+        {
+          "R": 9,
+          "tail_bound": "1/3"
+        },
+        {
+          "R": 16,
+          "tail_bound": "3/16"
+        },
+        {
+          "R": 25,
+          "tail_bound": "3/25"
+        }
+      ]
+    },
+    "5_janossy_conditioning_and_dirichlet_polarization": {
+      "cauchy_schwarz_ok": true,
+      "simplex_checks": [
+        [
+          2,
+          "9",
+          "9/2"
+        ],
+        [
+          3,
+          "27",
+          "9/2"
+        ],
+        [
+          4,
+          "81",
+          "27/8"
+        ]
+      ],
+      "status": "PASS"
+    }
+  },
+  "cycle": 398,
+  "overall": "PASS",
+  "title": "Logarithmic Derivatives, Conditional Densities, and Fully Labeled ISDEs"
+}
