@@ -1,0 +1,68 @@
+{
+  "elapsed_ms": 0,
+  "payload": {
+    "all_pass": true,
+    "authors": [
+      "Anna Erschler",
+      "Tianyi Zheng"
+    ],
+    "checks": {
+      "finding_F1_radius_halving_gap": {
+        "k_n_checked": 24,
+        "pass": true
+      },
+      "finding_F2_kernel_card_4J": {
+        "failures_at_J_1_2": [
+          [
+            1,
+            5,
+            4
+          ],
+          [
+            2,
+            17,
+            16
+          ]
+        ],
+        "pass": true,
+        "prop42_dom_checks": 12
+      },
+      "finding_F3_lamplighter_folner_radius": {
+        "box_checks": 18,
+        "p_ge_11_counterexamples": [
+          {
+            "ell": 121,
+            "half_ell": 60,
+            "m": 7,
+            "p": 11,
+            "worst_len": 83
+          },
+          {
+            "ell": 169,
+            "half_ell": 84,
+            "m": 10,
+            "p": 13,
+            "worst_len": 139
+          },
+          {
+            "ell": 289,
+            "half_ell": 144,
+            "m": 18,
+            "p": 17,
+            "worst_len": 323
+          }
+        ],
+        "pass": true
+      },
+      "finding_F4_hnn_claim32_isoperimetry": {
+        "conj_checks": 8,
+        "euler_checks": 9,
+        "iso_checks": 9,
+        "pass": true
+      }
+    },
+    "paper": "arXiv:2612.05993",
+    "title": "Lacunary small groups and their subgroups"
+  },
+  "sha256": "104d7a2db580f9a0b07b9e10d4b5ce0cc88e8cdf1d0d7c7eef2ab2617c8b4b1a"
+}
