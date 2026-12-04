@@ -49560,6 +49560,19 @@
       "source_paper": "arXiv:2612.05226",
       "contribution": "contributions/2026-12-04_purch-agt-appr-lean",
       "summary": "Constructive Lean 4.36.0 formalization (2/2, 0 Classical.choice, 0 sorry) and exact-Q Python audit (0/0/0, e9969ead75429856) of Universal Buyer-Approval Integrity Separation proving price equality alone (`pApp = pOrd`) does NOT certify order authenticity whenever item identity mutates (`idApp ≠ idOrd`): `¬ (pApp = pOrd ∧ idApp = idOrd)` for arXiv:2612.05226."
+    },
+    {
+      "id": "OPP-2026-12-04-5182",
+      "date": "2026-12-04",
+      "paper": "arXiv:2612.04705",
+      "title": "Counting Octic D_8-Extensions Containing Q(i)",
+      "domain": "math.NT",
+      "status": "verified",
+      "contribution": "contributions/2026-12-04_octic_d8_fields_qi/NOTE.md",
+      "summary": "Independent Python + zero-Classical.choice Lean 4.36.0 audit of arXiv:2612.04705 (Cycle #346, CLEAN PASS): verified D8<S8 Malle index, Aut(D8,T)=16, 64 tame lifts, 372 Gaussian conjugate-symbol identities, 216 Prop 3.3 character-sum indicators, Brauer H^1=1, and 2-adic LMFDB Tamagawa polynomial. Py ALL PASS (94a2897d5e6e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "94a2897d5e6edfd2e57271ac876f532ca44077cc6a7252d26f170f47d0b5924d",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
   "updated_at": "2026-12-04T19:00:38Z",
