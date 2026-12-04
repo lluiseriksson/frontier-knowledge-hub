@@ -1,0 +1,162 @@
+{
+  "elapsed_ms": 184,
+  "payload": {
+    "all_pass": true,
+    "authors": [
+      "Shashank Chorge",
+      "Atul Dixit",
+      "Gaurav Kumar"
+    ],
+    "checks": {
+      "cor14_zeta_moment_recurrence": {
+        "checks": 64,
+        "max_k": 7,
+        "max_m": 7,
+        "pass": true
+      },
+      "cor53_finding_F2": {
+        "cases": [
+          {
+            "discrepancy_at_L2_P1_nonzero": false,
+            "discrepancy_at_w1_in_units_of_pi_over_2w": "0",
+            "k": 0,
+            "paper_coeff": "1/4",
+            "true_coeff": "-1/4"
+          },
+          {
+            "discrepancy_at_L2_P1_nonzero": true,
+            "discrepancy_at_w1_in_units_of_pi_over_2w": "2",
+            "k": 1,
+            "paper_coeff": "-1/2",
+            "true_coeff": "1/2"
+          },
+          {
+            "discrepancy_at_L2_P1_nonzero": true,
+            "discrepancy_at_w1_in_units_of_pi_over_2w": "0",
+            "k": 2,
+            "paper_coeff": "1",
+            "true_coeff": "-1"
+          },
+          {
+            "discrepancy_at_L2_P1_nonzero": true,
+            "discrepancy_at_w1_in_units_of_pi_over_2w": "-8",
+            "k": 3,
+            "paper_coeff": "-2",
+            "true_coeff": "2"
+          },
+          {
+            "discrepancy_at_L2_P1_nonzero": true,
+            "discrepancy_at_w1_in_units_of_pi_over_2w": "0",
+            "k": 4,
+            "paper_coeff": "4",
+            "true_coeff": "-4"
+          }
+        ],
+        "k1_paper_over_pi_w": "+1/2",
+        "k1_true_over_pi_w": "-1/2",
+        "k_range": "0..10",
+        "pass": true
+      },
+      "lemma61_thm62_stirling_binomial": {
+        "double_binomial_checks": 81,
+        "pass": true,
+        "stirling_checks": 91,
+        "stirling_max_m": 12
+      },
+      "prop51_ishibashi_matrices": {
+        "generic_egf_families": 3,
+        "matrix_size": 9,
+        "pass": true
+      },
+      "remark_finding_F3": {
+        "cor94_n1_coeff_of_L0": "1/4",
+        "paper_line1527_L0_over_psi_sum": "-1/2",
+        "pass": true,
+        "ratio_true_over_paper": "-2",
+        "true_L0_over_psi_sum": "1"
+      },
+      "section8_kolbig_bell_polynomials": {
+        "bell_numbers": [
+          1,
+          1,
+          2,
+          5,
+          15,
+          52,
+          203,
+          877,
+          4140
+        ],
+        "max_j": 8,
+        "pass": true
+      },
+      "section9_pochhammer_and_residue": {
+        "pass": true,
+        "pochhammer_checks": 21,
+        "residue_checks": 8
+      },
+      "thm32_finding_F1": {
+        "deriv_grid_checks": 336,
+        "f1a_general_checks": 36,
+        "f1a_j1_witnesses": [
+          {
+            "C": 1,
+            "a": 4,
+            "lhs_scaled": 13
+          },
+          {
+            "C": 10,
+            "a": 13,
+            "lhs_scaled": 166
+          },
+          {
+            "C": 100,
+            "a": 103,
+            "lhs_scaled": 10606
+          },
+          {
+            "C": 10000,
+            "a": 10003,
+            "lhs_scaled": 100060006
+          }
+        ],
+        "f1b_witnesses": [
+          {
+            "N": 1099511627776,
+            "eps": "1/10",
+            "strict_violation": true
+          },
+          {
+            "N": 65536,
+            "eps": "1/4",
+            "strict_violation": true
+          },
+          {
+            "N": 256,
+            "eps": "1/2",
+            "strict_violation": true
+          },
+          {
+            "N": 16,
+            "eps": "1/1",
+            "strict_violation": true
+          }
+        ],
+        "f1c_harmonic_blocks": 9,
+        "pass": true,
+        "repair_envelope_checks": 525,
+        "repair_moment_max_r": 14,
+        "repair_sum_inv_m2_max_N": 200
+      },
+      "thm92_cor94_finding_F4": {
+        "cor94_trig_checks": 45,
+        "line1450_typo_refuted_at_n2_k1": true,
+        "pass": true,
+        "thm92_exact_checks": 88
+      }
+    },
+    "paper": "arXiv:2612.05967",
+    "title": "An inversion formula for the Lambert series of log^k(n), a mean-value theorem, and the Mittag-Leffler function E_{2,b}(z)"
+  },
+  "sha256": "418975c6ca224349ed9ed76d4ee999c421fbd68b8b1e6164deec04f746dc4a3e"
+}

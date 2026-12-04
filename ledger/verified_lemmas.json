@@ -108399,6 +108399,18 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "b958e4402151b60774ca0f033e1ba1dabf3ec2fca116630b315465b55b1257a9"
+    },
+    {
+      "id": "LEM-2026-12-04-333315662",
+      "date": "2026-12-04",
+      "paper": "arXiv:2612.05967",
+      "name": "Lambert log^k(n) Inversion Theorem 3.2 Repair, Cor 5.3 Sign Fix & Universal Ishibashi / Stirling / Kolbig Bell / Pochhammer Core",
+      "statement": "For Chorge-Dixit-Kumar (arXiv:2612.05967): (1) F1 Thm 3.2 line 469 fails as m->inf by Theta(m^2) and t->0+ for all j>=1 and line 489 converges iff 0<eps<1/2, repaired via universal 2nd-derivative envelope and (0,1] U [1,inf) split (T1-T7); (2) F2 Cor 5.3 line 936 sign repair L_k=(-2)^k S_k - (-2)^{k-2}/(iw)Delta_k (T8); (3) F3 Remark line 1527 L_0=psi(i)+psi(-i) factor-(-2) repair (T9); (4) F4 Thm 9.2 line 1450 ^k->^n binomial cancellation (T10); (5) Universal CommRing/DiffCommRing Ishibashi AB=BA=I, Lemma 6.1 Stirling shift, Thm 6.2 binomial collapse, Cor 1.4 zeta-moment recurrence, Kolbig=CompleteBell, and Greynat-Sesma Pochhammer partial fractions (T11-T20).",
+      "verifier": "contributions/2026-12-04_lambert_logk_inversion/src/verify_lambert_logk_inversion.py",
+      "lean_file": "contributions/2026-12-04_lambert_logk_inversion/lean/LambertLogkInversion.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "418975c6ca224349ed9ed76d4ee999c421fbd68b8b1e6164deec04f746dc4a3e"
     }
   ],
   "updated_at": "2026-12-04T12:06:53Z",
