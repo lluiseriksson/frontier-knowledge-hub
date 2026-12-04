@@ -108591,6 +108591,18 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "ce8ad8fd9bcfdea937a0e10f5d3c4e6799779ad55a7a8aea0c94ebfac7c30e18"
+    },
+    {
+      "id": "LEM-2026-12-04-333315678",
+      "date": "2026-12-04",
+      "paper": "arXiv:2612.06146",
+      "name": "Orthotropic Cubic Invariant, 2D Slowness Jacobian Minor Factorizations (8g1*det, 16g2*det, 8g3*det) & Ideal Refutation Counterexample",
+      "statement": "For Cocan et al. (arXiv:2612.06146): (1) R(a)=-4*Im(conj(z2)^2*z4) and R in <g1,g2,g3> (T1-T12); (2) Counterexample a=(1,-1,0,1,0,2) in V(h_1,h_2,h_3) satisfies p1=p2=p3=0 while g1=g3=-1!=0, refuting <g_i>=<p_i> on E(2) (T13); (3) Every 6x6 minor of J(a) has degree <= 5, refuting m1=p1*det(a) (deg 6); true degree-5 minors are 8*g1*det(a), 16*g2*det(a), 8*g3*det(a) (T14-T20).",
+      "verifier": "contributions/2026-12-04_elastic_stiffness_2d/src/verify_elastic_stiffness_2d.py",
+      "lean_file": "contributions/2026-12-04_elastic_stiffness_2d/lean/ElasticStiffness2D.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "357eb056403d1586f0240f5a0f4f889664933168a31967b1b912b11a18fac4a7"
     }
   ],
   "updated_at": "2026-12-04T12:06:53Z",

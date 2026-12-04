@@ -45234,6 +45234,19 @@
       "certificate_sha256": "ce8ad8fd9bcfdea937a0e10f5d3c4e6799779ad55a7a8aea0c94ebfac7c30e18",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-04-4715",
+      "date": "2026-12-04",
+      "paper": "arXiv:2612.06146",
+      "title": "2D Stiffness Tensors Slowness Recovery: Symbolic Audit Finding Refutations (Ideal Equality & Degree-6 Minor Obstruction) and Exact g_i*det Repairs",
+      "domain": "math.AG / math.AP",
+      "status": "verified",
+      "contribution": "contributions/2026-12-04_elastic_stiffness_2d/NOTE.md",
+      "summary": "Independent zero-float Q[a] multivariate polynomial verification and 20-theorem constructive Lean 4.36.0 formalization of arXiv:2612.06146 (Cocan-de Hoop-Ilmavirta-Lassas-Varilly-Alvarado, math.AG/math.AP, Cycle #318, VERIFIED WITH 4 FINDINGS): confirms polar identity R(a)=-4*Im(conj(z2)^2*z4) and <g_1,g_2,g_3> membership, while uncovers & repairs (F1) permuted (c4..c7), (F2) counterexample (1,-1,0,1,0,2) refuting <g_i>=<p_i>, (F3) all 28 6x6 Jacobian minors having deg<=5 (refuting deg(p1*det)=6; true minors 8g1*det, 16g2*det, 8g3*det), and (F4) ex1 (2,1,1,4,1,2) gives R=8, det=10 vs stated R=3. Python ALL PASS (117 ms) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "357eb056403d1586f0240f5a0f4f889664933168a31967b1b912b11a18fac4a7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
   "updated_at": "2026-12-04T12:06:53Z",

@@ -1,0 +1,69 @@
+{
+  "sha256": "357eb056403d1586f0240f5a0f4f889664933168a31967b1b912b11a18fac4a7",
+  "elapsed_ms": 117,
+  "payload": {
+    "paper": "arXiv:2612.06146",
+    "title": "Characterization of uniqueness, stability, and reducibility for stiffness tensors in 2D",
+    "authors": [
+      "Antonio Cocan",
+      "Maarten V. de Hoop",
+      "Joonas Ilmavirta",
+      "Matti Lassas",
+      "Anthony Varilly-Alvarado"
+    ],
+    "verdict": "VERIFIED_WITH_4_FINDINGS",
+    "findings": [
+      {
+        "id": "F1",
+        "location": "eq:conditions_to_be_slowness_polynomial (lines 389-392)",
+        "issue": "Output coordinates (c_4, c_5, c_6, c_7) are labeled in row order (x^2, xy^3, xy, y^4) instead of eq:slPol order (xy^3, y^4, x^2, xy)."
+      },
+      {
+        "id": "F2",
+        "location": "Section 1.2 line 474",
+        "issue": "False claim <g_1,g_2,g_3> == <p_1,p_2,p_3>: at (1,-1,0,1,0,2) in V(H), p_1=p_2=p_3=0 whereas g_1=g_3=-1 != 0."
+      },
+      {
+        "id": "F3",
+        "location": "Section 1.2 lines 509-512",
+        "issue": "False claim that m_i=p_i*det(a) are 6x6 minors of J(a): all 28 minors have degree <= 5 while deg(p_1*det)=6. True degree-5 minors are 8*g_1*det, 16*g_2*det, 8*g_3*det."
+      },
+      {
+        "id": "F4",
+        "location": "Section 1.2 lines 527-547",
+        "issue": "Concrete tensor a=(2,1,1,4,1,2) gives R(a)=8, det=10, and slowness [3,2,5,6,7,-4,-4,-6], differing from stated R=3 and [5,4,7,4,7,-5,-4,-6]."
+      }
+    ],
+    "jacobian_and_ideals": {
+      "minor_identities": [
+        "M_(0..4,5)=8*g1*det",
+        "M_(0..4,6)=16*g2*det",
+        "M_(0..4,7)=8*g3*det"
+      ],
+      "f2_counterexample": [
+        1,
+        -1,
+        0,
+        1,
+        0,
+        2
+      ],
+      "f3_p1_det_deg": 6,
+      "rect_cofactor_nnz": 7,
+      "p1_cofactor_nnz": 3
+    },
+    "concrete_and_so2_checks": {
+      "ex1_R": 8,
+      "companion_coeffs": [
+        4,
+        0,
+        13,
+        0,
+        4,
+        -5,
+        0,
+        -5
+      ]
+    }
+  }
+}
