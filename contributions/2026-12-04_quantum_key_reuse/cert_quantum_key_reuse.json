@@ -1,0 +1,84 @@
+{
+  "arxiv_id": "2612.05730",
+  "checks": {
+    "block_spectrum_and_trace_distance": {
+      "block_eigenvalue_and_rank2_checks": 228,
+      "onset_checks": 18,
+      "rem_discipline_k5_t10": {
+        "K": 5,
+        "block_lambda_sq": [
+          "63/32768",
+          "525/65536",
+          "675/32768",
+          "675/32768",
+          "525/65536"
+        ],
+        "d0": 5,
+        "delta": "pi",
+        "delta_hi_1e6": "31869/62500",
+        "delta_lo_1e6": "509903/1000000",
+        "g": 2,
+        "t": 10
+      }
+    },
+    "fejer_and_key_bounds": {
+      "fejer_laurent_checks": 80
+    },
+    "half_secrecy_thresholds": {
+      "t_half_table_k2_to_14": {
+        "10": 39,
+        "11": 47,
+        "12": 56,
+        "13": 66,
+        "14": 76,
+        "2": 2,
+        "3": 4,
+        "4": 7,
+        "5": 10,
+        "6": 15,
+        "7": 20,
+        "8": 25,
+        "9": 32
+      }
+    },
+    "noise_crib_and_pedestals": {
+      "dephasing_asymmetry_checks": 18,
+      "even_rung_pedestals": {
+        "2": "1/2",
+        "4": "3/8",
+        "6": "5/16",
+        "8": "35/128"
+      },
+      "herald_k3": "1/4",
+      "herald_k5": "1/16",
+      "repetition_bernoulli_checks": 30
+    },
+    "twirl_and_derived": {
+      "cyclotomic_character_checks": 585,
+      "pairs_checked": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          4,
+          12
+        ],
+        [
+          3,
+          7
+        ]
+      ]
+    }
+  },
+  "overall": "ALL PASS",
+  "title": "Perfect Secrecy under Quantum Key Reuse: Copy Thresholds, Onset, and Noise"
+}
