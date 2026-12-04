@@ -1,0 +1,99 @@
+{
+  "sha256": "ce8ad8fd9bcfdea937a0e10f5d3c4e6799779ad55a7a8aea0c94ebfac7c30e18",
+  "elapsed_ms": 12603,
+  "payload": {
+    "paper": "arXiv:2612.05892",
+    "title": "The Complexity of Computing Homology and Homotopy Groups of Finite Topological Spaces",
+    "authors": [
+      "Florian Russold"
+    ],
+    "verdict": "CLEAN PASS",
+    "exact_poset_homology_instances": [
+      {
+        "name": "disjoint_unsat",
+        "verts": 27,
+        "hasse_edges": 70,
+        "s_phi": 0,
+        "u_phi": 0,
+        "simplex_counts": [
+          27,
+          143,
+          261,
+          144,
+          0
+        ],
+        "reduced_bettis": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "overlap_unsat",
+        "verts": 35,
+        "hasse_edges": 87,
+        "s_phi": 0,
+        "u_phi": 2,
+        "simplex_counts": [
+          35,
+          194,
+          365,
+          207,
+          0
+        ],
+        "reduced_bettis": [
+          0,
+          0,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "name": "disjoint_sat",
+        "verts": 24,
+        "hasse_edges": 54,
+        "s_phi": 5,
+        "u_phi": 0,
+        "simplex_counts": [
+          24,
+          117,
+          199,
+          100,
+          0
+        ],
+        "reduced_bettis": [
+          0,
+          0,
+          5,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "overlap_sat",
+        "verts": 34,
+        "hasse_edges": 80,
+        "s_phi": 1,
+        "u_phi": 1,
+        "simplex_counts": [
+          34,
+          190,
+          361,
+          204,
+          0
+        ],
+        "reduced_bettis": [
+          0,
+          0,
+          1,
+          1,
+          0
+        ]
+      }
+    ],
+    "alexander_duality_shift_checks": 119
+  }
+}
