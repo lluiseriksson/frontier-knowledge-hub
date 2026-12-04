@@ -32795,6 +32795,19 @@
       "source_paper": "arXiv:2612.02472",
       "contribution": "contributions/2026-12-03_sepsis-30m-moe-lean",
       "summary": "Constructive Lean 4.36.0 formalization (2/2, 0 Classical.choice, 0 sorry) and exact-Q Python audit (0/0/0, c833b703d3e7c2be) of Universal clinical lead-time bound proving predicting sepsis within the arrival window (`tMoe <= 30`) while laboratory panels exceed it (`30 < tLab`) guarantees strictly earlier intervention (`tMoe < tLab`) with positive lead margin `1 <= tLab - tMoe` for arXiv:2612.02472."
+    },
+    {
+      "id": "OPP-2026-12-04-3352",
+      "date": "2026-12-04",
+      "paper": "arXiv:2612.05515",
+      "title": "Sharp Planar & Sparse Asymmetric Depth Bounds (Resolving Open Question 2), Even-Order Defect Bound & Audit of SRG(37,18,8,9)",
+      "domain": "math.CO",
+      "status": "verified",
+      "contribution": "contributions/2026-12-04_maximal_asymmetric_depth/NOTE.md",
+      "summary": "Resolves Open Question 2 of arXiv:2612.05515 negatively and sharpens its sparse bounds: (1) Universal planar bound d(Gamma)<=9 via a 5-line bipartite-Euler proof for delta=5 (beating Corollary c:planar's 12-Theta(1/n) for all n>=30), plus triangle-free planar <=6, outerplanar <=4, forests <=2; (2) General sparse bound d(Gamma)<=4c-1 (and <=4c-2 when beta>=1 or 2c-regular) for all half-integer c>=1/2, strictly below Theorem t:edge_bound for all n>4*beta+8*c^2+1; (3) Even-order defect bound sum t_l(t_l+1)<=m(m-1) for Open Question 1; (4) Pure-stdlib independent audit decoding the 37-vertex graph6 string (SRG(37,18,8,9), 666 pairs Delta=18, 37/37 singleton orbits via K_4-profile+1-WL, 29 vs 32 profiles certifying Gamma!=Gamma^C, and all 74/74 order-36 subgraphs asymmetric & pairwise non-isomorphic). Python ALL PASS (218 ms) + 20/20 Lean 4.36.0 (0 Classical.choice, 4 axiom-free).",
+      "certificate_sha256": "d95c1180a79f92574b12d9fc0304fb789aa8cf4bcca3980ada624da408c3a912",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
   "updated_at": "2026-12-04T04:51:44Z",

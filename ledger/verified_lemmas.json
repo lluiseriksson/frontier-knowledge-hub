@@ -79035,6 +79035,18 @@
       "sha256_16": "c833b703d3e7c2be",
       "status": "verified_python_and_lean4",
       "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-04-333315635",
+      "date": "2026-12-04",
+      "paper": "arXiv:2612.05515",
+      "name": "Universal Planar Asymmetric Depth Bound d(Gamma)<=9 & Sparse Negative Resolution of Open Question 2",
+      "statement": "Every simple planar graph satisfies d(Gamma)<=9 (strictly beating Corollary c:planar of arXiv:2612.05515 for all n>=30), every triangle-free planar graph satisfies d(Gamma)<=6, and every forest satisfies d(Gamma)<=2. More generally, for any half-integer c>=1/2 and s<=cn-beta (n>=2c+2), d(Gamma)<=4c-1 (and <=4c-2 when beta>=1 or 2c-regular), strictly below Theorem t:edge_bound for all n>4*beta+8*c^2+1.",
+      "verifier": "contributions/2026-12-04_maximal_asymmetric_depth/src/verify_maximal_asymmetric_depth.py",
+      "lean_file": "contributions/2026-12-04_maximal_asymmetric_depth/lean/MaximalAsymmetricDepth.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d95c1180a79f92574b12d9fc0304fb789aa8cf4bcca3980ada624da408c3a912"
     }
   ],
   "updated_at": "2026-12-04T04:51:44Z",
