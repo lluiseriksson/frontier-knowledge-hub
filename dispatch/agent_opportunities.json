@@ -45013,6 +45013,19 @@
       "source_paper": "arXiv:2612.04372",
       "contribution": "contributions/2026-12-04_math-know-comp-lean",
       "summary": "Constructive Lean 4.36.0 formalization (2/2, 0 Classical.choice, 0 sorry) and exact-Q Python audit (0/0/0, fc3d22733ab54866) of Universal Lemma-Reuse Description-Length Savings proving positive reusable-library compression `save >= 1` with `lComp + save = lRaw` enforces `lComp < lRaw` for arXiv:2612.04372."
+    },
+    {
+      "id": "OPP-2026-12-04-4698",
+      "date": "2026-12-04",
+      "paper": "arXiv:2611.39290",
+      "title": "Constructive Lean 4 Formalization & Infinite Fibonacci Tor_n Generalization for w-Operations in Trivial Ring Extensions",
+      "domain": "math.AC",
+      "status": "verified",
+      "contribution": "contributions/2026-12-04_trivial_ext_w_operation/NOTE.md",
+      "summary": "Independent zero-float exact verification and 20-theorem constructive Lean 4.36.0 formalization of arXiv:2611.39290 (Qing Li, The w-operation and finiteness conditions in trivial ring extensions, math.AC): (1) Finding F1 — extends Remark 4.10's degree-3 check to ALL degrees n >= 1, proving constructively via local syzygy block exactness over S = Z ltimes F_2 = Z[e]/(e^2, 2e) that the minimal free resolution of Z over S has Betti numbers beta_n = F_{n+1} (1,1,2,3,5,8,13,21,34,...) and Tor_n^S(Z, Z) ~= (Z/2Z)^{F_n} (strictly exceeding rank(M^{otimes n})=1 for all n >= 3), verified explicitly on d_1..d_8 (T15-T16, T19-T20); (2) Universal CommRing/RMod formalization of TrivExt R M, Lemma 3.2 (G^2 <= IS, I^2S <= G, exhaustively checked on finite Z/nZ ltimes Z/mZ), Theorems 3.3-3.4 & 3.6, Examples 3.10-3.11, Remark 4.3, Remark 4.14 ZCKZ 2024 Thm 2.4 refutation, Theorem 5.1(2)/(4) conductor & split square-zero isomorphism F ltimes I ~= A, Prop 4.10(2), Example 4.21, and Section 5 CPI-extensions & cusp <2,3> (T1-T14, T17-T18). Python ALL PASS (451 ms) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b958e4402151b60774ca0f033e1ba1dabf3ec2fca116630b315465b55b1257a9",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
   "updated_at": "2026-12-04T12:06:53Z",
