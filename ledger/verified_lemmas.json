@@ -196823,6 +196823,18 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "8a3d3f5f7aa0250234a7c93e89039cc82352f11d022fd531bff9255be19643f7"
+    },
+    {
+      "id": "LEM-2026-12-05-333315954",
+      "date": "2026-12-05",
+      "paper": "arXiv:2611.06303",
+      "name": "bounded_halting_no_factor_shortcut_audit",
+      "statement": "For rational speedup p/q < 1 and wrapper overhead c, T >= ceil(qc/(q-p)) rules out uniform exact BH_T and stable NBH_T shortcuts, while fixed state count S fails w#w once 2^n > |S| (359 Python checks, 20 zero-axiom Lean 4 theorems)",
+      "verifier": "contributions/2026-12-05_bounded_halting_universal_audit/verify_bounded_halting_universal_audit.py",
+      "lean_file": "contributions/2026-12-05_bounded_halting_universal_audit/BoundedHaltingUniversalAudit.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "afadc8bf60e8c28bb464763bd322a7b9aaafb7ca4ce099e39e27b18ef3b25347"
     }
   ],
   "updated_at": "2026-12-05T18:06:17Z",
