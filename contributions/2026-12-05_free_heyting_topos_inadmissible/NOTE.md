@@ -1,0 +1,17 @@
+# Cycle #538: Topos-Inadmissibility of Free Heyting Algebras via Sierpiński Cones (`arXiv:2611.28247`)
+
+- **Paper:** Andrew M. Pitts (University of Cambridge), *A Note on the Topos-Inadmissibility of Free Heyting Algebras* ([arXiv:2611.28247](https://arxiv.org/abs/2611.28247), `math.LO`)
+- **Source Audited:** `papers/2611_28247/nottif.tex` (`1,303` lines, full read)
+
+## Key Mathematical Contributions
+1. **Topos-Admissibility & Kocsis Incompleteness Subset (`Prop 5`, `Prop 6`, `Thm 4`):** Simplifies Xu–Ye / Kocsis / van Gool's proof that free Heyting algebras $\H(X)$ ($|X| \ge 2$) are not isomorphic to subobject-classifier truth values $\E(1, \Omega_\E)$ of any elementary topos $\E$. Shows that if a finitely presented Heyting algebra $H$ is topos-admissible, then for any $a \in H$ the subset $\KM(H, a) = \{h \lor (h \imp a) \mid h \in H\}$ must have an infimum $\km(\E, G, a)$ (by residual finiteness `Prop 3`, slicing $\E/C$, and finite internal Heyting subalgebras `Lem 4`).
+2. **Sierpiński Cone Refutation (`Sec 2.5`, `Prop 7`):** Constructs `f_c : \H(2) \epi \scn(\down_{H_b}(c))` (`c \in \Fin(H_b)`, $H_b \cong \H(1)$ infinite Rieger–Nishimura lattice) sending $a \mapsto c^-$ and $b \mapsto (b \land c)^-$. Its principal kernel generator $\hat{c} \in \H(2)$ satisfies `(i)–(vii)`: $\hat{c}$ is coprime, $\hat{c} \not\le a$, $\hat{c}$ lower-bounds $\KM(\H(2), a)$, $f_c$ is surjective, and $\hat{c} = \hat{c'} \implies c = c'$. Any putative meet $m = \bigvee D$ of coprimes (`Prop 4`) traps two distinct $\hat{c}, \hat{c'} \le d \in D$, forcing $\hat{c} = d = \hat{c'}$ (`Prop 7` contradiction).
+3. **Algebraic Aczel Slash Proof of Coprime Factorization (`App A`, `Lems A.1, A.2`):** Proves every element of an arbitrary free Heyting algebra is a finite join of coprimes using only Sierpiński cones $\scn(\down_H(c))$, defining Aczel's slash $c \aczel h \iff \hat{q}_c(h) = \top$ ($c$ coprime $\iff c \aczel c$) and minimal term-size induction.
+
+## Full TeX Source Audit (`nottif.tex`, `1,303` lines)
+- Verified every algebraic identity across finite-model sublattices `K_\varphi`, principal quotients $H/h \cong \down_H(h)$, Sierpiński cone Heyting laws (`eqs: 1, 6, 20, 21, 29, 31–33`), properties `(i)–(vii)`, and the Appendix A minimal-size structural contradiction (`lines 1191–1267`).
+- Logged minor TeX typographical slips (all mathematically harmless): missing closing `)` in `\up(\Meet\{...\}` (`line 379`), `"th set"` (`line 542`), and commented-out draft `\section{Uniform Interpolation}` tail (`lines 1272–1297`).
+
+## Verification Artifacts
+- `verify_free_heyting_topos_inadmissible.py`: Pure-stdlib zero-float verifier (`python3 -W error`) constructing concrete finite Heyting algebras ($2$, $B_2$, chains $C_{2..4}$, finite Rieger–Nishimura truncations via upset lattices), verifying all Sierpiński cone properties `(A)–(C)`, $q_h$ quotients, residual finiteness, $\KM(H, a)$ meets & slice equations (`eq:29`), explicit Pitts morphisms $f_c$ checking `(i)–(vii)` on $\down_{\H(1)}(c)$, Aczel slash laws (`eqs: 3–5, 8, 33`), and coprime-join decomposition.
+- `FreeHeytingToposInadmissible.lean`: `20` constructive zero-axiom Lean 4.36.0 theorems (`0 sorry`, `0 warnings`, `0 Classical.choice`, `0 Quot.sound`) proving general Sierpiński cone Heyting adjunction (`t07`), locality & coprime top (`t05–t06`), morphisms $\p, \d$ (`t08–t11`), Aczel slash implication rule (`t19`), term-size drops (`t20`), and concrete quotient/$\KM$/slice checks (`9,720` cumulative theorems).
