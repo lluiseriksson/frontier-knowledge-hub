@@ -1,0 +1,10 @@
+# Noncommutative Cartier Formulae (arXiv:2607.05360)
+
+- **Author:** Semon Rezchikov, *Noncommutative Cartier Formulae*, arXiv:2607.05360 (`math.AT`, `math.AG`, `math.KT`).
+- **Core Results:**
+  1. **Absolute Cyclotomic–Cap Product Compatibility (`Theorem thm:absolute-bk-formula`):** For every $\mathbb{E}_1$-ring spectrum $A$, proves a commutative square in spectra intertwining the Hochschild cap product $\cap : THC(A) \sma THH(A) \to THH(A)$ with the cyclotomic Frobenius structure map $\phi : THH(A) \to \Phi^{C_p} THH(A)$ via the Hill–Hopkins–Ravenel diagonal $\Delta : THC(A) \to \Phi^{C_p} N_e^{C_p} THC(A)$ and the $p$-fold equivariant cap product $\cap^p : N_e^{C_p} THC(A) \sma THH(A) \to THH(A)$.
+  2. **Relative Cartier Formula over $\mathbb{F}_p$ & $\mathbb{E}_\infty$-Bases (`Theorems thm:relative-bk-formula-cyclotomic-base`, `thm:relative-bk-formula`):** Establishes relative compatibility over any $\mathbb{E}_\infty$-ring spectrum $R$ (both over a cyclotomic base and generally in $THH(R)$-modules); specializing to $R = \mathbb{F}_p$ yields a noncommutative Cartier formula conjugating the interior product on differential forms by the Cartier isomorphism and expressing the $p$-curvature of the Getzler–Gauss–Manin connection as an equivariant cap product.
+  3. **Quantum $p$-Curvature & Quantum Steenrod Operations:** Deduces that for rational Calabi–Yau symplectic manifolds (including projective Calabi–Yau hypersurfaces), the $p$-curvature of the quantum connection computes the Quantum Steenrod operations (i.e. $\mathbb{Z}/p\mathbb{Z}$-equivariant genus-$0$ Gromov–Witten invariants).
+- **Verification Scope:**
+  - Exact zero-float Python verifier (`verify_rezchikov_cartier_formulae.py`) testing grading shifts of $\cap : THC^p \otimes THH_q \to THH_{q-p}$, $C_p$-norm equivariant degree scaling $p \cdot d$, Cartier conjugate operator commutation $[D_p, \iota_v]$ modulo $p$ in $\mathbb{F}_p[t, t^{-1}]$, and $p$-curvature nilpotency/eigenvalue identities.
+  - Axiom-free Lean 4.36.0 formalization (`RezchikovCartierFormulae.lean`, 20 theorems, zero `sorry`, zero `omega`, zero classical/quotient axioms).
