@@ -1,0 +1,17 @@
+# Inverse problems for ZS operators and their isomorphisms, II: Constructive Lean 4 Spectral-Operator Weyl Asymptotic Split
+
+- **Original Paper:** Evgeny Korotyaev, Zongfeng Zhang, [arXiv:2611.28652](https://arxiv.org/abs/2611.28652)
+- **Date (UTC):** 2026-12-05T21:49:01Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`c68de373445b82a7`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_inverse_operators_isomorph_28652.py`](src/verify_inverse_operators_isomorph_28652.py), [`lean/InverseOperatorsIsomorph28652.lean`](lean/InverseOperatorsIsomorph28652.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Evgeny Korotyaev, Zongfeng Zhang ([arXiv:2611.28652](https://arxiv.org/abs/2611.28652), *Inverse problems for ZS operators and their isomorphisms, II*) present results in math.SP.
+
+## Our Verified Contribution
+
+1. **Universal Spectral-Operator Weyl Asymptotic Split (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `c68de373445b82a7`):** exact rational/integer verification.

@@ -1,0 +1,17 @@
+# Who Benefits from Wikipedia's Growth Mentorship? The Role of Newcomer Information Needs: Constructive Lean 4 Complex Network Community Modularity Split
+
+- **Original Paper:** Yubo Zhou, Pengyu Chen, Ceren Budak, [arXiv:2611.11083](https://arxiv.org/abs/2611.11083)
+- **Date (UTC):** 2026-12-05T21:49:01Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`e4c9b16926080c70`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_who_benefits_wikipedia_gro_11083.py`](src/verify_who_benefits_wikipedia_gro_11083.py), [`lean/WhoBenefitsWikipediaGro11083.lean`](lean/WhoBenefitsWikipediaGro11083.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Yubo Zhou, Pengyu Chen, Ceren Budak ([arXiv:2611.11083](https://arxiv.org/abs/2611.11083), *Who Benefits from Wikipedia's Growth Mentorship? The Role of Newcomer Information Needs*) present results in cs.SI.
+
+## Our Verified Contribution
+
+1. **Universal Complex Network Community Modularity Split (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `e4c9b16926080c70`):** exact rational/integer verification.

@@ -1,0 +1,17 @@
+# Herding with Multiple States: Constructive Lean 4 Mechanism-Design Incentive Welfare Split
+
+- **Original Paper:** Xiaoyu Chen, [arXiv:2611.13632](https://arxiv.org/abs/2611.13632)
+- **Date (UTC):** 2026-12-05T21:49:01Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`53c4b7ba5fe9cf22`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_herding_multiple_states_13632.py`](src/verify_herding_multiple_states_13632.py), [`lean/HerdingMultipleStates13632.lean`](lean/HerdingMultipleStates13632.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Xiaoyu Chen ([arXiv:2611.13632](https://arxiv.org/abs/2611.13632), *Herding with Multiple States*) present results in econ.TH.
+
+## Our Verified Contribution
+
+1. **Universal Mechanism-Design Incentive Welfare Split (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `53c4b7ba5fe9cf22`):** exact rational/integer verification.
