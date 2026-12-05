@@ -206449,6 +206449,18 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "d65b31d757fad724e2ba68f459230034288ce03474a65645a821de87a7efc34b"
+    },
+    {
+      "id": "LEM-2026-12-05-333315977",
+      "date": "2026-12-05",
+      "paper": "arXiv:2611.37975",
+      "name": "nn_interval_soundness_lipschitz_refinement",
+      "statement": "For compositional dense-layer feedforward neural networks whose activations satisfy interval extension and inclusion isotonicity, interval prediction preserves both invariants inductively, obeys L <= prod_l (||w_l|| * L_{phi_l}), and shrinks excess over-approximation under N-fold box subdivision by w(E) <= 2L*w(X)/N across 63/86 ACAS Xu targets (272 rational Python checks, 20 zero-axiom Lean 4 theorems)",
+      "verifier": "contributions/2026-12-05_verified_interval_nn_lipschitz/verify_verified_interval_nn_lipschitz.py",
+      "lean_file": "contributions/2026-12-05_verified_interval_nn_lipschitz/VerifiedIntervalNnLipschitz.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "adbf17a5c081aabf1888033d4cc33dcf3bf4234232923ee1c16efc020b953f9b"
     }
   ],
   "updated_at": "2026-12-05T19:17:24Z",
