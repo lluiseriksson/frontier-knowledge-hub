@@ -1,0 +1,28 @@
+{
+  "paper": "arXiv:2611.38704",
+  "title": "Clusters of Farey fractions with polynomial denominators and the large sieve",
+  "authors": [
+    "Stephan Baier",
+    "Chandler C. Corrigan",
+    "Sean B. Lynch",
+    "Liangyi Zhao"
+  ],
+  "checks": {
+    "lem_sqrtZ_exhaustive_cases": 1176,
+    "ramification_clusters": {
+      "quad_len": 5,
+      "cubic_len": 8,
+      "ex_iv_val": "-4/27"
+    },
+    "leading_monomial_clusters": {
+      "f5_count": 3,
+      "f4_t2_diff_ok": true
+    },
+    "exponents_and_square_congruence": {
+      "tested_window": "(11/4, 4)",
+      "crit_excess": "2/5",
+      "congruence_ex": "(13,17,5,9)"
+    }
+  },
+  "overall": "ALL PASS"
+}
