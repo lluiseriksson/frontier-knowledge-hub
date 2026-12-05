@@ -1,0 +1,36 @@
+{
+  "algorithms_and_ewpm": {
+    "ewpm_base_check": 6984,
+    "feasible_cases": 414,
+    "greedy_vs_bruteforce_cases": 740
+  },
+  "density_thresholds": {
+    "F4_density": "176/105",
+    "odd_densities": {
+      "1": "1",
+      "10": "31037876/14549535",
+      "25": "250947670863258378883/96845140757687397075",
+      "4": "176/105"
+    }
+  },
+  "overall": "ALL PASS",
+  "paper": "arXiv:2607.28574",
+  "rn3dm_reduction": {
+    "F_reduced": [
+      2,
+      3,
+      4,
+      8,
+      8,
+      11,
+      13,
+      15
+    ],
+    "schedule_len": 16,
+    "slips": [
+      "line322_missing_prime_2n",
+      "line375_double_fi_eq"
+    ],
+    "tight_sum": 55
+  }
+}
