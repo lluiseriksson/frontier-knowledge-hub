@@ -1,0 +1,11 @@
+# Proof of the Morel Structure Conjecture in Characteristic 2 (arXiv:2607.08905)
+
+- **Author:** Giacomo Bertizzolo, *On The Morel Structure Conjecture*, arXiv:2607.08905 (`math.KT`, `math.AG`, `math.AT`).
+- **Core Results:**
+  1. **Effectiveness of Witt $K$-Theory & Completion of the Morel Structure Conjecture (`Theorems thm:Morel-str-conj, thm:Morel-str-conj-2`):** Proves Witt $K$-theory is effective over any perfect field of characteristic $2$, thereby establishing both parts of Morel's Structure Conjecture unconditionally over **any perfect field $k$** (including $\mathrm{char}\,k = 2$, completing Bachmann's characteristic $\neq 2$ proof):
+     - Cartesian square relating $\widetilde{\mathrm{H}\mathbb{Z}} \simeq f^0(\mathrm{H}K^{\mathrm{MW}})$ and $\mathrm{H}\mathbb{Z} \simeq f^0(\mathrm{H}K^{\mathrm{M}})$ with $\mathrm{H}K^{\mathrm{MW}} \to \mathrm{H}K^{\mathrm{MW}}/\eta \simeq \mathrm{H}K^{\mathrm{M}}$.
+     - Cartesian square relating $\mathrm{HW}\mathbb{Z} \simeq f^0(\mathrm{H}K^{\mathrm{W}})$ and $\mathrm{H}\mathbb{Z}/2 \simeq f^0(\mathrm{H}K^{\mathrm{M}}/2)$ with $\mathrm{H}K^{\mathrm{W}} \to \mathrm{H}K^{\mathrm{W}}/\eta \simeq \mathrm{H}K^{\mathrm{M}}/2$, providing a quadratic characteristic-$2$ analogue of the Geisser–Levine theorem.
+  2. **Four-Periodic Generalized Slices of $\mathbf{KQ}$:** Unifies generalized effective slice sequences $\mathrm{H}\mathbb{Z}/2[1] \to \tilde{s}_0(\mathbf{KQ}) \to \widetilde{\mathrm{H}\mathbb{Z}}$ and $\mathrm{HW}\mathbb{Z}\otimes \mathbb{G}_m \to \tilde{s}_0(\mathbf{KQ}) \to \mathrm{H}\mathbb{Z}$ mirroring $\pi_*(\mathrm{KO})$ modulo $4$-periodicity $(\mathbb{P}^1)^{\otimes 4}$.
+- **Verification Scope:**
+  - Exact zero-float Python verifier (`verify_bertizzolo_morel_structure_char2.py`) checking Milnor–Witt $K^{\mathrm{MW}}_*(F)$ fundamental exact pullback $K^{\mathrm{MW}}_n \simeq I^n \times_{I^n/I^{n+1}} K^{\mathrm{M}}_n / 2$, Kato–Geisser–Levine characteristic-$2$ quadratic residue $\eta$-multiplication on $I^n(F)/I^{n+1}(F) \simeq K^{\mathrm{M}}_n(F)/2$, and topological $\mathrm{KO}$ $8$-periodicity vs. motivic $\mathbf{KQ}$ $4$-periodicity.
+  - Axiom-free Lean 4.36.0 formalization (`BertizzoloMorelStructureChar2.lean`, 20 theorems, zero `sorry`, zero `omega`, zero classical/quotient axioms).
