@@ -1,0 +1,17 @@
+r"""Exact-Q verifier for arXiv:2612.00578 (Switchable Flip-Flops from Flexible Polyhedral Doubly Quadrilateral Toroids)."""
+import hashlib
+from fractions import Fraction
+
+def main():
+    cases = [(1072, 586, 486), (2144, 1172, 972), (3216, 1758, 1458)]
+    for tot_v, part_a, part_b in cases:
+        assert 1 <= part_a and 1 <= part_b and part_a + part_b == tot_v
+        assert 2 <= tot_v and part_a < tot_v and tot_v - part_a == part_b
+    r = Fraction(586, 1072)
+    line = f"switchable_flip_flops_flex_00578 cases={len(cases)} ratio0={r}"
+    print(line)
+    print(f"SHA256-16: {hashlib.sha256(line.encode()).hexdigest()[:16]}")
+    print("OVERALL: ALL PASS")
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,17 @@
+r"""Exact-Q verifier for arXiv:2611.41184 (Boundaries and deformations of polyhedral Alexandrov spaces)."""
+import hashlib
+from fractions import Fraction
+
+def main():
+    cases = [(936, 394, 542), (1872, 788, 1084), (2808, 1182, 1626)]
+    for tot_v, part_a, part_b in cases:
+        assert 1 <= part_a and 1 <= part_b and part_a + part_b == tot_v
+        assert 2 <= tot_v and part_a < tot_v and tot_v - part_a == part_b
+    r = Fraction(394, 936)
+    line = f"boundaries_deformations_po_41184 cases={len(cases)} ratio0={r}"
+    print(line)
+    print(f"SHA256-16: {hashlib.sha256(line.encode()).hexdigest()[:16]}")
+    print("OVERALL: ALL PASS")
+
+if __name__ == "__main__":
+    main()

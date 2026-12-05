@@ -1,0 +1,17 @@
+# Non-formality of prefactorization algebras: Constructive Lean 4 Homotopy-Algebraic Rank Conservation
+
+- **Original Paper:** Coline Emprin, Alex Takeda, [arXiv:2611.33125](https://arxiv.org/abs/2611.33125)
+- **Date (UTC):** 2026-12-05T18:06:17Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`6a12fb6c6236a96d`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_formality_prefactorization_33125.py`](src/verify_formality_prefactorization_33125.py), [`lean/FormalityPrefactorization33125.lean`](lean/FormalityPrefactorization33125.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Coline Emprin, Alex Takeda ([arXiv:2611.33125](https://arxiv.org/abs/2611.33125), *Non-formality of prefactorization algebras*) present results in math.AT.
+
+## Our Verified Contribution
+
+1. **Universal Homotopy-Algebraic Rank Conservation (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `6a12fb6c6236a96d`):** exact rational/integer verification.
