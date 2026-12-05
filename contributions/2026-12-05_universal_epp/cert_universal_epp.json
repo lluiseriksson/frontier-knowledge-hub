@@ -1,0 +1,57 @@
+{
+  "paper": "arXiv:2612.06288",
+  "title": "Universality of Entanglement Purification",
+  "authors": [
+    "Allen Zang",
+    "Xinan Chen",
+    "Eric Chitambar",
+    "Martin Suchara",
+    "Tian Zhong"
+  ],
+  "checks": {
+    "isotropic_pt_thresholds": {
+      "d2": "1/2",
+      "d3": "1/3"
+    },
+    "choi_64x64_bell_2_1": {
+      "lambda": "1",
+      "kappa": "2/13",
+      "Js_PT_PSD_minD": "0",
+      "suboptimal_lambda_9_10_PT_PSD": false,
+      "failure_PT_above_half_I": true
+    },
+    "ghz_3qubit": {
+      "n2_k1": {
+        "lambda": "7/3",
+        "tau": "7/10"
+      },
+      "n2_k2": {
+        "lambda": "63/5",
+        "tau": "63/73"
+      }
+    },
+    "ghz_2_2_witness": {
+      "F1": "19/20",
+      "F2": "9/10",
+      "Fjoint": "95/102",
+      "excess": "589/20400"
+    },
+    "w3_ordered_beta": "23/28",
+    "wm_unordered_betas": {
+      "3": "23/28",
+      "4": "229/405",
+      "5": "2869/7936",
+      "6": "43531/196875",
+      "7": "776887/5925312",
+      "8": "5317891/70001155"
+    },
+    "w5_unordered_odds_out": "15872/2869",
+    "wm_vacuum_prob_factor": {
+      "2": "1/2",
+      "3": "1/9",
+      "4": "1/48",
+      "5": "9/2500"
+    }
+  },
+  "overall": "ALL PASS"
+}
