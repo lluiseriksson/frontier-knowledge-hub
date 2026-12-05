@@ -1,0 +1,100 @@
+{
+  "arithmetic_mode": "zero-float pure stdlib Q[sqrt(2)]",
+  "arxiv_id": "2612.05592",
+  "authors": [
+    "Shuyuan Yang",
+    "Jinchuan Hou",
+    "Kan He"
+  ],
+  "bellpairs": {
+    "Q_idempotent": true,
+    "Q_rank": 1,
+    "stabilizers_fix_Phi": true
+  },
+  "overall": "ALL PASS",
+  "star_and_restricted_models": {
+    "h=2": {
+      "r=0": {
+        "I_eq_J": "(1/4 + 0*sqrt2)",
+        "S_pow_2h": 1
+      },
+      "r=1": {
+        "I_eq_J": "(0 + 1/4*sqrt2)",
+        "S_pow_2h": 2
+      },
+      "r=2": {
+        "I_eq_J": "(1/2 + 0*sqrt2)",
+        "S_pow_2h": 4
+      }
+    },
+    "h=3": {
+      "r=0": {
+        "I_eq_J": "(1/8 + 0*sqrt2)",
+        "S_pow_2h": 1
+      },
+      "r=1": {
+        "I_eq_J": "(0 + 1/8*sqrt2)",
+        "S_pow_2h": 2
+      },
+      "r=2": {
+        "I_eq_J": "(1/4 + 0*sqrt2)",
+        "S_pow_2h": 4
+      },
+      "r=3": {
+        "I_eq_J": "(0 + 1/4*sqrt2)",
+        "S_pow_2h": 8
+      }
+    }
+  },
+  "thresholds_and_holder": {
+    "max_identity_grid": 81,
+    "threshold_powers_2h": [
+      {
+        "h": 2,
+        "powers_2h": [
+          1,
+          2,
+          4,
+          4
+        ]
+      },
+      {
+        "h": 3,
+        "powers_2h": [
+          1,
+          4,
+          8,
+          16
+        ]
+      },
+      {
+        "h": 4,
+        "powers_2h": [
+          1,
+          8,
+          16,
+          64
+        ]
+      },
+      {
+        "h": 5,
+        "powers_2h": [
+          1,
+          16,
+          32,
+          256
+        ]
+      },
+      {
+        "h": 6,
+        "powers_2h": [
+          1,
+          32,
+          64,
+          1024
+        ]
+      }
+    ]
+  },
+  "title": "Bell inequalities in quantum networks for commuting von Neumann algebras: models, maximal violation, and applications into QFT"
+}
