@@ -137543,6 +137543,18 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "4e892c71d295ce21be94cf4d3c5f50a6ea281214ba28134674a1cc01efa54997"
+    },
+    {
+      "id": "LEM-2026-12-05-333315788",
+      "date": "2026-12-05",
+      "paper": "arXiv:2611.38240",
+      "name": "max_sat_ug_inapprox_below_seven_eighths",
+      "statement": "For the MAX {1,3,4,5}-SAT instance with clause weights (32,19,57,26) and parameter a=(2+sqrt(13))/9 satisfying 9a^2-4a-1=0, the Gram matrix C is singular (det C=0) and the soundness-to-completeness ratio F_5(x,y)/SDP_min on [0,1]^2 is strictly bounded above by 8744/10000 < 7/8.",
+      "verifier": "contributions/2026-12-05_max_sat_below_seven_eighths/verify_max_sat_below_seven_eighths.py",
+      "lean_file": "contributions/2026-12-05_max_sat_below_seven_eighths/MaxSatBelowSevenEighths.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2cd59566f02e2babc1a08ad4a61433869a2eaa6bb28829ab386f544cdb7b0d39"
     }
   ],
   "updated_at": "2026-12-05T03:24:51Z",
