@@ -1,0 +1,129 @@
+{
+  "arxiv": "2612.00547",
+  "author": "Kirill V. Kapitonets",
+  "overall": "ALL PASS",
+  "section1_special_gram_additivity": {
+    "pass": true,
+    "triples_checked": 432
+  },
+  "section1_stretching_bijections": [
+    {
+      "distinct_ordinates": 8,
+      "pass": true,
+      "prefix_first_5": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          2,
+          2,
+          3
+        ],
+        [
+          3,
+          1,
+          4
+        ],
+        [
+          4,
+          1,
+          5
+        ]
+      ],
+      "total_counted_zeros": 12
+    },
+    {
+      "distinct_ordinates": 6,
+      "pass": true,
+      "prefix_first_5": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          2,
+          1,
+          3
+        ],
+        [
+          3,
+          1,
+          4
+        ],
+        [
+          4,
+          1,
+          5
+        ]
+      ],
+      "total_counted_zeros": 11
+    }
+  ],
+  "section2_anchor_dfa": {
+    "M_squared_is_J4": true,
+    "closed_A4_cycles_m1_to_m12": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "4": 4,
+      "5": 8,
+      "6": 16,
+      "7": 32,
+      "8": 64,
+      "9": 128,
+      "10": 256,
+      "11": 512,
+      "12": 1024
+    },
+    "pass": true,
+    "prime_blocks_m2_to_m12": {
+      "2": 1,
+      "3": 2,
+      "4": 3,
+      "5": 4,
+      "6": 5,
+      "7": 6,
+      "8": 7,
+      "9": 8,
+      "10": 9,
+      "11": 10,
+      "12": 11
+    },
+    "realizable_triples_checked": 3654,
+    "transition_edges_verified": 8
+  },
+  "section3_loops_and_cr": {
+    "balance_cases": 120,
+    "cr_points_checked": 162,
+    "pass": true
+  },
+  "section4_euler_maclaurin_K": {
+    "K_ceil_2NlogN_table": {
+      "3": 7,
+      "5": 17,
+      "10": 47,
+      "20": 120,
+      "50": 392,
+      "100": 922
+    },
+    "bernoulli_B12": "-691/2730",
+    "micro_step_telescope_pass": true,
+    "pass": true,
+    "pow_decay_checked_N": 29,
+    "skn_rational_checks": 24
+  },
+  "title": "On the Zeros of the Riemann Zeta Function on Special Anchor Gram Intervals"
+}

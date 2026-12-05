@@ -146795,6 +146795,18 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "cc97acca66f0dae9ea2a6cd3d095e363c96609ec58684db2317511cb48ff9e3b"
+    },
+    {
+      "id": "LEM-2026-12-05-333315822",
+      "date": "2026-12-05",
+      "paper": "arXiv:2612.00547",
+      "name": "t16_bernoulli_exp_half_bound",
+      "statement": "For every natural number n >= 1, 2 * n^(n+1) < (n+1)^(n+1) (constructively proving (1 - 1/N)^N < 1/2 with zero floats and zero Classical.choice/Quot.sound), coupled with t10_transition_matrix_sq_J4 establishing M^2 = J_4 for the anchor state DFA.",
+      "verifier": "contributions/2026-12-05_special_anchor_gram_intervals/verify_special_anchor_gram_intervals.py",
+      "lean_file": "contributions/2026-12-05_special_anchor_gram_intervals/SpecialAnchorGramIntervals.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0f360a0ac333b1aa2551e624b98f84797657c268fbf6878073b8e6d1c1f08ce2"
     }
   ],
   "updated_at": "2026-12-05T06:45:36Z",
