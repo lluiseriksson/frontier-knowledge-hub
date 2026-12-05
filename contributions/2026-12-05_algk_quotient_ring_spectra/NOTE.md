@@ -1,0 +1,8 @@
+# Algebraic `K`-Theory of Quotient Ring Spectra (arXiv:2609.01843)
+
+- **Author:** Shay Ben-Moshe (Hebrew University / MPI)
+- **Core Results:**
+  - **Nuclear Modules & Limit Continuity for Even `E_2`-Ring Spectra (`Theorem k-nuc-intro`):** For any even `E_2`-ring spectrum `R` and even-degree elements `x_1, ..., x_r`, defines `Nuc_R := lim^{dbl} Mod_{R / (x_1^{i_1}, ..., x_r^{i_r})}` and proves `K^{cont}(Nuc_R) ~= lim K(R / (x_1^{i_1}, ..., x_r^{i_r}))` (more generally after `- otimes D` for any dualizable `D`), via a universal `E_1`-algebra pro-constancy calculation (`S otimes_{S[x]} S[x]/x^i ~= S (+) Sigma^{i|x|+1} S(i)`).
+  - **Comparison of Three Complete Module Categories (`Theorem three-lims-intro`):** For even `E_3`-ring `R`, proves `Mod_R^{comp} c-> Ind(Mod_R^{comp, dbl}) c-> Nuc_R` are fully faithful strongly continuous embeddings matching ordinary and compactly generated limits with `R/(x_1,...,x_r)`-acyclic Verdier quotients.
+  - **Chromatic Redshift & Morava `E`-Theory (`Theorem main-thm-rcg-intro`, `Corollary ring-dgm-intro`):** When `x_1,...,x_r in sqrt(p, v_1, ..., v_{n-1})`, all five `K`-theories `K(R)`, `K(R^_I)`, `K(Mod_R^{comp,dbl})`, `K^{cont}(Nuc_R)`, `lim K(R/I_i)` agree after `L_{T(m)}`-localization for `m >= n + 1` (and with `lim TC(R/I_i)` for connective `R` and `m >= max(n+1, 2)`).
+- **Verification:** `verify_algk_quotient_ring_spectra.py` + `AlgKQuotientRingSpectra.lean` (20 theorems, 0 bad axioms, Lean 4.36.0).
