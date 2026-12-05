@@ -1,0 +1,96 @@
+{
+  "arxiv_id": "2611.36181",
+  "cycle": 484,
+  "fooling_sequences": {
+    "1": {
+      "lb_depth": 2,
+      "pairs_per_fn": 9,
+      "seq_len": 3
+    },
+    "2": {
+      "lb_depth": 3,
+      "pairs_per_fn": 30,
+      "seq_len": 5
+    },
+    "3": {
+      "lb_depth": 4,
+      "pairs_per_fn": 108,
+      "seq_len": 9
+    },
+    "4": {
+      "lb_depth": 5,
+      "pairs_per_fn": 408,
+      "seq_len": 17
+    },
+    "5": {
+      "lb_depth": 6,
+      "pairs_per_fn": 1584,
+      "seq_len": 33
+    },
+    "6": {
+      "lb_depth": 7,
+      "pairs_per_fn": 6240,
+      "seq_len": 65
+    },
+    "7": {
+      "lb_depth": 8,
+      "pairs_per_fn": 24768,
+      "seq_len": 129
+    }
+  },
+  "honest_equality": {
+    "T_1_to_10": {
+      "1": 1,
+      "10": 8953,
+      "2": 3,
+      "3": 7,
+      "4": 19,
+      "5": 51,
+      "6": 141,
+      "7": 393,
+      "8": 1107,
+      "9": 3139
+    },
+    "exhaustive_n4_k4_runs": 4096,
+    "first_strict_crossover": {
+      "T_k": 1107,
+      "honest": 10,
+      "k_min": 8,
+      "malicious": 11,
+      "n": 10,
+      "two_n": 1024
+    }
+  },
+  "or_and_ip": {
+    "ip_f2_ranks": {
+      "1": {
+        "max_f2_rank_c0": 2,
+        "max_f2_rank_c1": 1
+      },
+      "2": {
+        "max_f2_rank_c0": 3,
+        "max_f2_rank_c1": 2
+      },
+      "3": {
+        "max_f2_rank_c0": 4,
+        "max_f2_rank_c1": 3
+      },
+      "4": {
+        "max_f2_rank_c0": 5,
+        "max_f2_rank_c1": 4
+      },
+      "5": {
+        "max_f2_rank_c0": 6,
+        "max_f2_rank_c1": 5
+      }
+    },
+    "or_81_protocols_ruled_out": 81
+  },
+  "status": "ALL PASS",
+  "title": "Rank Bounds for Half-Duplex Communication and a Linear Separation of Adversaries",
+  "witness": {
+    "det_K": -3,
+    "rank_K": 4,
+    "rank_M": 2
+  }
+}
