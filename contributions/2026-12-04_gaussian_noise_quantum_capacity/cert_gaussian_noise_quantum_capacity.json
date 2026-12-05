@@ -1,0 +1,62 @@
+{
+  "arxiv_id": "2612.04887",
+  "checks": {
+    "1_symplectic_4mode_dilation": {
+      "status": "PASS",
+      "symplectic_ok": true
+    },
+    "2_degradable_extension_threshold": {
+      "M_exact": "5/4",
+      "deg_rows": [
+        {
+          "degradable": false,
+          "label": "below_phic",
+          "margin": "-7/80",
+          "phi": "1/2",
+          "phi_sq": "1/4"
+        },
+        {
+          "degradable": true,
+          "label": "above_phic",
+          "margin": "9/400",
+          "phi": "3/5",
+          "phi_sq": "9/25"
+        }
+      ],
+      "phi_c_sq": "27/80",
+      "s_pythagorean": "3/10",
+      "status": "PASS"
+    },
+    "3_symplectic_eigenvalue_exact_identities": {
+      "status": "PASS",
+      "thermal_rows": [
+        {
+          "A_diff_over_2Mu": "1",
+          "B_diff_over_4sMw": "1",
+          "v": "10"
+        },
+        {
+          "A_diff_over_2Mu": "1",
+          "B_diff_over_4sMw": "1",
+          "v": "100"
+        },
+        {
+          "A_diff_over_2Mu": "1",
+          "B_diff_over_4sMw": "1",
+          "v": "1000"
+        }
+      ]
+    },
+    "4_threshold_hierarchy_and_squeezed_cat": {
+      "antidegradable_sigma_sq": "1/2",
+      "certified_sigma_sq": "159/400",
+      "m3_orthog_re_sum": "0",
+      "naj_arg_at_half": "1",
+      "spread_bound_ok": true,
+      "status": "PASS"
+    }
+  },
+  "cycle": 417,
+  "overall": "PASS",
+  "title": "Tighter bounds on the quantum capacity of the additive Gaussian noise channel"
+}

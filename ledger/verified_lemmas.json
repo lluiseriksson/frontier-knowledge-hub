@@ -137411,6 +137411,18 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "3d05bba36f1cf376567cbe33aa4fb9f5b75868d204ef5ca790978953e10ab5e1"
+    },
+    {
+      "id": "LEM-2026-12-04-333315777",
+      "date": "2026-12-04",
+      "paper": "arXiv:2612.04887",
+      "name": "gaussian_noise_degradable_probe_threshold",
+      "statement": "Under 4-mode SUM dilation S_phi of the additive Gaussian noise channel N_sigma (s=sigma^2 < 1/2), the QND probe extension T_phi is degradable iff phi^2 >= 8*s^3/(1 - 4*s^2), giving M=(1 - 4*s^2)^{-1/2} and single-letter upper bound B_probe(sigma) vanishing at s=1/2.",
+      "verifier": "contributions/2026-12-04_gaussian_noise_quantum_capacity/verify_gaussian_noise_quantum_capacity.py",
+      "lean_file": "contributions/2026-12-04_gaussian_noise_quantum_capacity/GaussianNoiseQuantumCapacity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "fddccddf23f52f48d56e1e6d7cb962e319f226cb773a87fb302f736176bbbf34"
     }
   ],
   "updated_at": "2026-12-05T03:24:51Z",
