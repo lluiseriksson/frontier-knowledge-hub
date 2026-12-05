@@ -1,0 +1,12 @@
+# Slices & Rational Decomposition of Special Linear Algebraic Cobordism $\mathbf{MSL}$ (arXiv:2606.05020)
+
+- **Authors:** Ahina Nandy (Radboud Universiteit), Oliver Röndigs (Universität Osnabrück), Egor Zolotarev (LMU München), *Slices of the special linear algebraic cobordism spectrum*, arXiv:2606.05020 (`math.AT`, `math.AG`, `math.KT`).
+- **Core Results:**
+  1. **Complete Slices of $\mathbf{MSL}[\frac{1}{e}]$ (`Theorem thmintro.a`, `theorems_conner_floyd` & `slices_MSL`):** Away from the exponential characteristic $e$ of a field $F$, proves that for every $q \in \mathbb{Z}$,
+     $$\mathsf{s}_q(\mathbf{MSL}) \cong \bigoplus_{0 \le n < q/2} \Sigma^{q+2n, q} \mathbf{M}\mathbb{Z}/2^{p(\lfloor n/2 \rfloor)} \oplus \Sigma^{2q, q} \mathbf{M}\mathbb{Z}^{p(q) - p(q-1)},$$
+     matching the $E_2$-page of the topological Adams–Novikov spectral sequence for $\mathbf{MSU}$ (computed via $\mathbf{MWL} \simeq \mathrm{cofib}(\eta : \Sigma^{1,1}\mathbf{MSL} \to \mathbf{MSL})$).
+  2. **Milnor–Witt Stems up to $m \le 3$ (`Theorem B`):** Computes the first slice differentials for $\mathbf{MGL}$ and $\mathbf{MSL}$ away from $2$ and $e$, showing $\mathbf{MSL} \to \mathbf{kq}$ induces isomorphisms $\pi_{n+m, n}(\mathbf{MSL}) \cong \pi_{n+m, n}(\mathbf{kq})$ for $m \le 2$ and an epimorphism in degree $m = 3$ with explicit Milnor $K$-theory cokernel/kernel $\mathbf{K}^{\mathrm{M}}_{3-n}(F)/(\partial_\infty^2 \mathsf{Sq}^6 \mathrm{pr}_2^\infty H^{-n-4,-n})$.
+  3. **Rational Splitting Over Arbitrary qcqs Schemes (`Theorem thm:rational_decomp`):** Establishes $\mathbf{MSL} \otimes \mathbb{Q} \cong \mathbf{M}\mathbb{Q}[y_2, y_3, \dots] \times \mathbf{W}\mathbb{Q}[u_4, u_8, \dots]$ over any qcqs scheme $S$, directly matching $p(q)-p(q-1)$ monomials of degree $q$ in variables of degree $\ge 2$ and $p(k)$ monomials of degree $4k$ in $u_{4j}$.
+- **Verification Scope:**
+  - Exact zero-float Python verifier (`verify_nandy_rondigs_zolotarev_msl_slices.py`) matching $p(q) - p(q-1)$ against exact graded polynomial basis enumeration in $\mathbb{Q}[y_2, y_3, \dots]$, verifying $p(\lfloor n/2 \rfloor)$ against $\mathbb{Q}[u_4, u_8, \dots]$ Witt monomial counts across $0 \le q \le 18$, and checking exact Chow-degree $s - 2w$ signatures of all $\mathbf{MSL}$ slice summands.
+  - Axiom-free Lean 4.36.0 formalization (`NandyRondigsZolotarevMslSlices.lean`, 20 theorems, zero `sorry`, zero `omega`, zero classical/quotient axioms).
