@@ -1,0 +1,145 @@
+{
+  "kunneth_poincare": {
+    "S1xS2": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "S2xS2": [
+      1,
+      0,
+      2,
+      0,
+      1
+    ],
+    "T2": [
+      1,
+      2,
+      1
+    ],
+    "T3": [
+      1,
+      3,
+      3,
+      1
+    ],
+    "chi_S2xS2": 4
+  },
+  "manifolds": {
+    "rp2_over_Q": {
+      "E": 15,
+      "F": 10,
+      "V": 6,
+      "betti": [
+        1,
+        0,
+        0
+      ],
+      "ranks": [
+        5,
+        10
+      ]
+    },
+    "s1_cycles": {
+      "12": {
+        "betti": [
+          1,
+          1
+        ],
+        "period": "1",
+        "rank_d0": 11
+      },
+      "4": {
+        "betti": [
+          1,
+          1
+        ],
+        "period": "1",
+        "rank_d0": 3
+      },
+      "6": {
+        "betti": [
+          1,
+          1
+        ],
+        "period": "1",
+        "rank_d0": 5
+      },
+      "8": {
+        "betti": [
+          1,
+          1
+        ],
+        "period": "1",
+        "rank_d0": 7
+      }
+    },
+    "s2": {
+      "octahedron_betti": [
+        1,
+        0,
+        1
+      ],
+      "octahedron_ranks": [
+        5,
+        7
+      ],
+      "tetrahedron_betti": [
+        1,
+        0,
+        1
+      ]
+    },
+    "t2": {
+      "E": 27,
+      "F": 18,
+      "V": 9,
+      "betti": [
+        1,
+        2,
+        1
+      ],
+      "ranks": [
+        8,
+        17
+      ]
+    }
+  },
+  "mayer_vietoris": {
+    "connecting_map_winding": "1",
+    "mv_rank_nullity_b1": 1,
+    "s1_cover_betti": {
+      "U": [
+        1,
+        0
+      ],
+      "U_cap_V": [
+        2,
+        0
+      ],
+      "V": [
+        1,
+        0
+      ]
+    },
+    "s1_deg0_ranks": [
+      6,
+      4
+    ],
+    "s1_deg1_ranks": [
+      6,
+      2
+    ],
+    "s2_mv_chi": 2
+  },
+  "overall": "ALL PASS",
+  "paper": "arXiv:2411.06296",
+  "source_tex_errata": [
+    "sec1_line60_int_omega_eq_0",
+    "sec2_kunneth_line14_H0_S1_eq_0",
+    "sec2_mv_line147_dim_iso_R",
+    "sec3_stray_index_p",
+    "proofs_mv_line81_95_notation"
+  ]
+}
