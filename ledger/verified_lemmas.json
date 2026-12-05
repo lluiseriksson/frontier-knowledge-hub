@@ -167091,6 +167091,18 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "3ab2500a016e45ca85fa29067dce197dd7b7f29a9bdd19055980e19e9c9033fa"
+    },
+    {
+      "id": "LEM-2026-12-05-333315900",
+      "date": "2026-12-05",
+      "paper": "arXiv:2611.41529",
+      "name": "grover_depth_capped_parallelism_squaring",
+      "statement": "Under Zalka's parallel bound `S^2 <= m * R^2` and cap `R * tau <= D`, admissible parallelism satisfies `ceil((S*tau/D)^2) <= m`, gate/DW costs grow by `S*tau/D`, and constant-factor iteration savings square (`q^2*(m*(S1)-1) < p^2*m*(S2)` for `q*S1 <= p*S2`).",
+      "verifier": "contributions/2026-12-05_grover_depth_cost_frontier/verify_grover_depth_cost_frontier.py",
+      "lean_file": "contributions/2026-12-05_grover_depth_cost_frontier/GroverDepthCostFrontier",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a4f62731708cb58ff67718eeaeba7a9fadf21b8b282ccb3ec93051810ee0a554"
     }
   ],
   "updated_at": "2026-12-05T13:50:46Z",
