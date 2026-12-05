@@ -1,0 +1,10 @@
+# Higher-Dimensional Symbolic Dynamics: A Textile Framework for 3-Graphs (arXiv:2607.29233)
+
+- **Authors:** Roozbeh Hazrat, Promit Mukherjee, Sujit Kumar Sardar, *Higher-Dimensional Symbolic Dynamics: A Textile Framework For 3-graphs*, arXiv:2607.29233 (`math.DS`, `math.CO`, `math.KT`).
+- **Core Results:**
+  1. **Textile Algebra & Kumjian–Pask / Steinberg Groupoid Model (`Theorem th the connection between A(T) and L(Delta_T)` & `Corollary`):** Associates a discrete textile algebra $A(T)$ to any 2D textile system $T$ (with a Deaconu–Renault groupoid realization), coinciding with the Kumjian–Pask algebra of the associated $2$-graph when $T$ is left-resolving, and embedding the $\mathbb{Z}$-graded Leavitt path algebra $L(\Delta_T)$ of the diagonal graph as a diagonal-preserving subalgebra deciding nonemptiness (`Proposition pro characterizing nonemptyness`).
+  2. **Three-Dimensional Textile Systems & 3-Graphs (`Theorem th alternate description of 3D textile` & `Theorem th 3D textile to 3-graph`):** Realizes any 3D shift of finite type as a 3D textile shift, characterizes 3D textiles functorially on $\downdownarrows \to \mathrm{TS}$, and translates the Hazlewood–Raeburn–Sims–Webster tricolored path associativity condition (`KG3`, $(R1) = (R2)$ / Yang–Baxter equations) directly into pullback diagrams of textile homomorphisms.
+  3. **Homological Equivalence (`Theorem th the homologies are isomorphic`):** Defines 3D textile homology and proves it is naturally isomorphic to the higher-rank graph homology of the associated $3$-graph ($C_n(\Lambda) = \mathbb{Z}Q_n(\Lambda)$).
+- **Verification Scope:**
+  - Exact zero-float Python verifier (`verify_textile_framework_3graphs.py`) checking 3-colored single-vertex $k$-graph commuting-square Yang–Baxter `(KG3)` associativity on product/symmetric factorizations, 3-graph chain complex boundary $\partial_{n-1} \circ \partial_n = 0$ on $C_3 \to C_2 \to C_1 \to C_0$, and Wang-tile/matrix SFT block presentations.
+  - Axiom-free Lean 4.36.0 formalization (`TextileFramework3graphs.lean`, 20 theorems, zero `sorry`, zero `omega`, zero classical/quotient axioms).
