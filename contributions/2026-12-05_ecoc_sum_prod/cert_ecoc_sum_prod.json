@@ -1,0 +1,160 @@
+{
+  "paper": "arXiv:2611.33044",
+  "title": "When Is Product Decoding of ECOC MAP-Consistent? Pair Structure and the n-vs-Rest Codes",
+  "author": "Gendo Kumoi",
+  "checks": {
+    "families": {
+      "1vR_8": {
+        "shape": [
+          8,
+          8
+        ],
+        "equidistant": true,
+        "d": 2,
+        "pair_structure": true
+      },
+      "2vR_8": {
+        "shape": [
+          8,
+          28
+        ],
+        "equidistant": true,
+        "d": 12,
+        "pair_structure": true
+      },
+      "HvH_4": {
+        "shape": [
+          4,
+          3
+        ],
+        "equidistant": true,
+        "d": 2,
+        "pair_structure": true
+      },
+      "HvH_6": {
+        "shape": [
+          6,
+          10
+        ],
+        "equidistant": true,
+        "d": 6,
+        "pair_structure": true
+      },
+      "HvH_8": {
+        "shape": [
+          8,
+          35
+        ],
+        "equidistant": true,
+        "d": 20,
+        "pair_structure": true
+      },
+      "Had_4": {
+        "shape": [
+          4,
+          3
+        ],
+        "equidistant": true,
+        "d": 2,
+        "pair_structure": true
+      },
+      "Had_8": {
+        "shape": [
+          8,
+          7
+        ],
+        "equidistant": true,
+        "d": 4,
+        "pair_structure": false
+      },
+      "Had_12": {
+        "shape": [
+          12,
+          11
+        ],
+        "equidistant": true,
+        "d": 6,
+        "pair_structure": false
+      },
+      "Had_16": {
+        "shape": [
+          16,
+          15
+        ],
+        "equidistant": true,
+        "d": 8,
+        "pair_structure": false
+      },
+      "logM_8": {
+        "shape": [
+          8,
+          3
+        ],
+        "equidistant": false,
+        "d": [
+          1,
+          2,
+          3
+        ],
+        "pair_structure": false
+      }
+    },
+    "hadamard_no_pair_totals": {
+      "M8": 0,
+      "M12": 0,
+      "M16": 0
+    },
+    "row_deleted_M12_to_10": {
+      "equal_weight": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "unequal_weight": [
+        11,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "d": 6
+    },
+    "sylvester_worst_case_moments": {
+      "8": {
+        "s": 4,
+        "count_0.6": 1,
+        "count_-0.2": 3
+      },
+      "16": {
+        "s": 8,
+        "count_0.6": 2,
+        "count_-0.2": 6
+      },
+      "32": {
+        "s": 16,
+        "count_0.6": 4,
+        "count_-0.2": 12
+      }
+    },
+    "deltaBar_bounds_check": {
+      "delta_lo": "1817/100000",
+      "delta_hi": "18175/1000000",
+      "root_10digit_lo": "181749957/10000000000",
+      "root_10digit_hi": "181749958/10000000000"
+    },
+    "binary_ray_u_distinct": 64
+  },
+  "overall": "ALL PASS"
+}
