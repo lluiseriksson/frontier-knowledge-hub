@@ -1,0 +1,10 @@
+# Cycle #480: arXiv:2510.04163 — White's Conjecture for Paving Matroids
+
+- **Paper:** *White's Conjecture for Paving Matroids* (Yu-Chuan Yu, Chi Ho Yuen; `arXiv:2510.04163`, `math.CO`).
+- **Lean 4.36.0 (`WhitePavingMatroids.lean`):** 20 constructive theorems (`0 sorry`, `0 warnings`, `0 Classical.choice`, `0 Quot.sound`) formalizing symmetric-exchange multiset preservation, paving hyperplane intersection bound `|H \cap H'| <= r - 2`, type preservation under Stressed Hyperplane Relaxation (SHR), the Degree-2 `(6r - 8) > (6r - 12)` gap-4 double-counting contradiction (`prop:XY_XY`), the exact `10(|U|+|V|+|W|) + 6(|X^\circ|+|Y^\circ|+|Z^\circ|) = 5(|X'|+|Y'|+|Z'|) + (|X^\circ|+|Y^\circ|+|Z^\circ|)` Degree-3 binomial identity and `(15r - 18) > (15r - 30)` gap-12 contradiction (`prop:XYZ_XYZ`), and minimum step bounds.
+- **Exact Zero-Float Python Verifier (`verify_white_paving_matroids.py`):**
+  - Constructed explicit paving matroids of rank 3 on 5 and 6 elements (single stressed line, two disjoint lines, cyclic 3-line configuration) and rank 4 on 6 elements (`<= r-2 = 2` plane intersections, plus $U_{2,2}\oplus U_{0,1}$ exclusion), verifying Theorem 2.3 (`M` paving -> SHR `M~` paving -> `U_{r,E}`) and Proposition 2.5 (`|H \cap H'| <= r - 2` across all distinct hyperplane pairs).
+  - Verified Lemma 2.7 (`type <= 1` exchange connectivity) and built full BFS exchange graphs verifying White's Conjecture in Degree 2 (`prop:XY_XY`, Theorem 3.3) and Degree 3 (`prop:XYZ_XYZ` type-0 resolution) for multiple concrete paving matroids with zero isolated components, and symbolically verified the Degree-2 (`6r-8 > 6r-12`) and Degree-3 (`15r-18+sum >= 15r-18 > 15r-30`) double-counting contradictions for `r=2..25`.
+  - **Caught Typos in `White_arxiv_v1.tex`:**
+    1. **Line 528:** `6(|X^\circ|+Y^\circ|+|Z^\circ|)` is missing the opening `|` before `Y^\circ`.
+    2. **Lines 417, 679, 747:** minor slips `there following` (`the following`), symbol reuse `X':=X-p+q` clashing with target `X'`, and stray comma `$s,t,\in H$`.
