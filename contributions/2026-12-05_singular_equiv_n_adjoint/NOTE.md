@@ -1,0 +1,8 @@
+# Singular Equivalences of `n`-Adjoint Type and Standard Eventually Homological Isomorphisms (arXiv:2609.03365)
+
+- **Authors:** Yang Han (AMSS CAS), Yongyun Qin (Yunnan Normal Univ.), Xianqing Wang (AMSS CAS)
+- **Core Results:**
+  - **Refined Standard Eventually Homological Isomorphisms (`Theorems Thm-EvHomIso-...`):** Formulates functorial standard eventually homological isomorphisms between derived categories and characterizes them via `\otimes`-(co)perfect complexes of bimodules, proving essentially surjective ones yield standard singular equivalences with canonical left adjoints (`Theorem Thm-EssSurjEHI=SingEqWithLeftAdj`).
+  - **Singular Equivalences of `n`-Adjoint Type (`n >= 2`, `Theorem Thm-Exist-SingEquAdjTye-FD`):** Introduces graded levels of standard singular equivalences, provides opposite-algebra and tensor-product constructions plus algebra-homomorphism / idempotent examples beyond Wang's level equivalences (`Example Ex-SE2AT-NotSEMTWL`).
+  - **Reduction of Classical Conjectures:** At `n = 2`, reduces the finitistic dimension conjecture and transfers Han's property (`Theorem Thm-SE2AT-FDC`, `Thm-SE2AT-HH-Han`); at `n = 3`, reduces the Gorenstein symmetry & Auslander-Reiten conjectures and preserves Gorensteinness, Happel's property, and the `Fg` condition (`Theorem Thm-SE3AT-G-GSC-ARC`, `Thm-SE3AT-HCH-Happel-Fg`).
+- **Verification:** `verify_singular_equiv_n_adjoint.py` + `SingularEquivNAdjoint.lean` (20 theorems, 0 bad axioms, Lean 4.36.0).
