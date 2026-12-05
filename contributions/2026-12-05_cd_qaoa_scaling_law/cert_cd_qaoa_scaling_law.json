@@ -1,0 +1,49 @@
+{
+  "arxiv_id": "2612.04812",
+  "authors": [
+    "Ayan Biswas",
+    "Navin Kashyap",
+    "Aditya Gopalan"
+  ],
+  "bch_and_ising": {
+    "bch_order2_exact_match": true,
+    "ising_eigenvalues": [
+      "21/10",
+      "-3/2",
+      "-1/2",
+      "-1/10"
+    ],
+    "ising_gap": "1"
+  },
+  "cycle": 434,
+  "syndrome_decoding_verification": {
+    "classical_codes": {
+      "[7,3,4]": {
+        "every_maximizer_is_min_weight": true,
+        "n": 7,
+        "r_checks": 4,
+        "syndromes_verified": 16
+      },
+      "[7,4,3]": {
+        "every_maximizer_is_min_weight": true,
+        "n": 7,
+        "r_checks": 3,
+        "syndromes_verified": 8
+      },
+      "[8,4,4]": {
+        "every_maximizer_is_min_weight": true,
+        "n": 8,
+        "r_checks": 4,
+        "syndromes_verified": 16
+      }
+    },
+    "quantum_W_i_indicator": {
+      "I": 1,
+      "X": -1,
+      "Y": -1,
+      "Z": -1
+    }
+  },
+  "title": "An O(p^{-1}) Scaling Law for Counterdiabatic-Inspired QAOA",
+  "verdict": "ALL PASS"
+}

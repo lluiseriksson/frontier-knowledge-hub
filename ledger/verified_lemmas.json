@@ -137615,6 +137615,18 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "3ddd41aa74072e34cce152fcea8d673f60d47e515dfa66682e75fe04e893127f"
+    },
+    {
+      "id": "LEM-2026-12-05-333315794",
+      "date": "2026-12-05",
+      "paper": "arXiv:2612.04812",
+      "name": "weyl_gap_preservation",
+      "statement": "For any uniform spectral gap Delta and step size tau satisfying tau*Lambda^2 <= Delta, the BCH-effective path Hamiltonian F_tau = H(t) + (i*tau/2)*lam*(1-lam)*[H_C, H_M] maintains spectral gap Delta_tau = Delta - tau*Lambda^2/2 >= Delta/2, enabling the O(p^{-1/2}) state error and O(p^{-1}) residual-energy law.",
+      "verifier": "contributions/2026-12-05_cd_qaoa_scaling_law/verify_cd_qaoa_scaling_law.py",
+      "lean_file": "contributions/2026-12-05_cd_qaoa_scaling_law/CdQaoaScalingLaw.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "afb09261f5eb92edb58d681237e13549324a604f5f10e552c255341536746e3d"
     }
   ],
   "updated_at": "2026-12-05T03:24:51Z",
