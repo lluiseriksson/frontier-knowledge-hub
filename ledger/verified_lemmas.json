@@ -217565,6 +217565,18 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "f4bc29f14caa571989880e1c5c8a7cf9e2ac3751be5ff6a803f195451c237884"
+    },
+    {
+      "id": "LEM-2026-12-05-333316071",
+      "date": "2026-12-05",
+      "paper": "arXiv:2609.08125",
+      "name": "orbifold_regular_bundle_adams",
+      "statement": "For any Hausdorff second-countable smooth orbifold X without boundary of dim <= n and stabilizer orders |G_x| <= B, there exists a Hermitian bundle E of explicit rank R(n, B) = L * prod_{s=1}^{max{0, floor((n-1)/2)}} ((1+L)^s - 1) (L = lcm(1..B)) with regular fibres C[G_x]^{R(n,B)/|G_x|}, yielding X ~= [M / U(R(n,B))].",
+      "verifier": "contributions/2026-12-05_orbifold_regular_bundle_adams/verify_orbifold_regular_bundle_adams.py",
+      "lean_file": "contributions/2026-12-05_orbifold_regular_bundle_adams/OrbifoldRegularBundleAdams.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5c2395e47d3cbf14547356cc896c73312dbda0480265431aa5d459ac08bc816f"
     }
   ],
   "updated_at": "2026-12-05T20:30:25Z",
