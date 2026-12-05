@@ -1,0 +1,9 @@
+# Uniqueness of Sheaves Among Six Functor Formalisms on LCH (arXiv:2606.10453)
+
+- **Authors:** Ulrich Bunke, Marco Volpe (Universität Regensburg), *A characterization of sheaves among six functor formalisms on $\mathrm{LCH}$*, arXiv:2606.10453 (`math.AT`, `math.CT`, `math.KT`).
+- **Core Results:**
+  1. **Characterization of $\mathrm{Shv}(-, D(\mathrm{pt}))$ on Locally Compact Hausdorff Spaces (`Theorem introthm:main`):** On the Nagata context $(\mathrm{LCH}, I, P)$ ($I$ = open inclusions, $P$ = proper maps), any six functor formalism $D : \mathrm{LCH}^{\mathrm{op}} \to \mathrm{CAlg}(\mathrm{Pr}^L_{\mathrm{st}})$ that has (1) canonical descent (sheafification + closed-open stable recollement), (2) section-determined equivalences, (3) finitary associated cohomology $\Gamma^D(X) = p_{X,*} p_X^* \mathbf{1}$, and (4) dualizable base category $D(\mathrm{pt})$ (or $\mathbb{R}$-homotopy invariant $\Gamma^D$) is canonically equivalent to $\mathrm{Shv}(-, D(\mathrm{pt}))$.
+  2. **Stalk-Determined Implies Section-Determined & Zhu Continuity (`Proposition introprop:stalk`):** Proves every finitary canonical-descent six functor formalism that is stalk-determined is section-determined, immediately identifying every continuous six functor formalism on $\mathrm{LCH}$ (Zhu's sense) with $\mathrm{Shv}(-, D(\mathrm{pt}))$ and specializing to parametrized $E$-theory of $C^*$-algebras.
+- **Verification Scope:**
+  - Exact zero-float Python verifier (`verify_bunke_volpe_six_functor_sheaves.py`) testing closed-open recollement additivity on finite $T_0$ sober Alexandroff posets ($U \hookrightarrow X \hookleftarrow Z$), Nagata proper-vs-open base-change commutation matrices over exact integers, and finitary colimit rank growth $2^n$ on inverse limits of finite Boolean Stone quotients.
+  - Axiom-free Lean 4.36.0 formalization (`BunkeVolpeSixFunctorSheaves.lean`, 20 theorems, zero `sorry`, zero `omega`, zero classical/quotient axioms).
