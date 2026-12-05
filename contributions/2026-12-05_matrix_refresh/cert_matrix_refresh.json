@@ -1,0 +1,32 @@
+{
+  "paper": "arXiv:2611.04876",
+  "title": "Leakage-Resilient Computation via Matrix Refreshing",
+  "authors": [
+    "Stefan Dziembowski",
+    "Sebastian Faust"
+  ],
+  "checks": {
+    "gl_freshness_n2_n3": {
+      "2": {
+        "gl_order": 6,
+        "omega0": 3,
+        "omega1": 6
+      },
+      "3": {
+        "gl_order": 168,
+        "omega0": 21,
+        "omega1": 28
+      }
+    },
+    "gram_variance_gl3_f2": {
+      "var_Y": "100718/1620675",
+      "upper_bound": "157/2450"
+    },
+    "two_secret_discrepancy_n3": {
+      "disc_sq": "1/144",
+      "bound_sq": "25/48"
+    },
+    "factor_energy_bounds_ok": true
+  },
+  "overall": "ALL PASS"
+}
