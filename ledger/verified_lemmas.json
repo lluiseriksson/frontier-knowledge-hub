@@ -176781,6 +176781,18 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "9536e978392968932f9ae06133747fff25170036bbb3474620bd01c36e31c342"
+    },
+    {
+      "id": "LEM-2026-12-05-333315910",
+      "date": "2026-12-05",
+      "paper": "arXiv:2611.40489",
+      "name": "verapak_exponential_worklist_termination_and_volume",
+      "statement": "For `numParts = d^M` and `base = numParts + 1`, replacing a `fuel + 1` worklist parent by `numParts` `fuel`-budget children strictly decreases `totalWeight`, while telescoping intervals satisfy `sumWidths = inc * d` and mutual disjointness.",
+      "verifier": "contributions/2026-12-05_verapak_dafny_partition_verifier/verify_verapak_dafny_partition_verifier.py",
+      "lean_file": "contributions/2026-12-05_verapak_dafny_partition_verifier/VerapakDafnyPartitionVerifier",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2e158b4f0e18010694a4f4467d649b64ce7081f9c9011a13e63b2641bfb8b89f"
     }
   ],
   "updated_at": "2026-12-05T15:13:18Z",
