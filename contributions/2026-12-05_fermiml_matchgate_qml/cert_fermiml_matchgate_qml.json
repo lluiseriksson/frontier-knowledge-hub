@@ -1,0 +1,65 @@
+{
+  "arxiv": "2611.31458",
+  "authors": [
+    "Jeremie Gince",
+    "Ayana Sarkar",
+    "Stefanos Kourtis"
+  ],
+  "benchmarks_and_tables": {
+    "full_grid_models": [
+      "IQP",
+      "fIQP",
+      "QKS",
+      "fQKS",
+      "Vanilla",
+      "VanillaMpf+",
+      "AngleMpf"
+    ],
+    "multisector_dims": {
+      "4": {
+        "D_{1,2,3,4}": 162,
+        "D_{1,2,3}": 92
+      },
+      "8": {
+        "D_{1,2,3,4}": 2516,
+        "D_{1,2,3}": 696
+      },
+      "12": {
+        "D_{1,2,3,4}": 12950,
+        "D_{1,2,3}": 2324
+      }
+    },
+    "nif_ising_beats_quantum_on": [
+      "AG News (89.8%)",
+      "CIFAR2 (85.5%)",
+      "Fashion (87.8%)"
+    ],
+    "partial_grid_skipped_runs": {
+      "PQC": 1200,
+      "VanillaMpf": 160,
+      "fPQC": 1200
+    },
+    "pass": true,
+    "pqc_fpqc_ties": "28/31",
+    "table2_total_points": 120,
+    "table2_total_runs": 71840
+  },
+  "covariance_and_pfaffians": {
+    "cayley_pair_configs_verified": 3,
+    "odd3_augmented_pfaffians_sample": [
+      "2/5",
+      "-1/4",
+      "1/3",
+      "-1/2"
+    ],
+    "pass": true,
+    "purity_and_pfaffian_det_exact": true
+  },
+  "matchgate_and_depth1_pqc": {
+    "depth1_doubled_matchgate_ok": true,
+    "matchgate_det_checked": 1,
+    "pass": true
+  },
+  "overall": "ALL PASS",
+  "title": "A fermionic framework for quantum machine learning benchmarks"
+}
