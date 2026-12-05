@@ -1,0 +1,9 @@
+# Singular Hochschild Complex, Singularity Categories & Cartan Matrix Symmetry (arXiv:2606.11641)
+
+- **Authors:** Yu Wang, Xuefang Duan, Xiaozhuan Liang (Taiyuan Normal University), *Singular Hochschild complex and Cartan matrix*, arXiv:2606.11641 (`math.RT`, `math.CT`, `math.KT`).
+- **Core Results:**
+  1. **DG Singularity Enhancement Comparison (`Abstract`, `Section 1`):** For any finite-dimensional Frobenius algebra $A$, proves that singular Hochschild homology $HH^{sg}_*(A)$ (defined via complete Tate resolutions over the enveloping algebra $A^e$) is isomorphic as a graded vector space to the ordinary Hochschild homology $HH_*(\mathcal{D}_{\mathrm{sg}}^{\mathrm{dg}}(A))$ of the canonical dg enhancement of the Buchweitz–Orlov singularity category $\mathcal{D}_{\mathrm{sg}}(A) = \mathcal{D}^b(\mathrm{mod}\, A)/\mathrm{per}(A)$.
+  2. **Cartan Matrix Symmetry Criterion Without Frobenius Hypothesis:** Over an algebraically closed field $k$ and any finite-dimensional basic algebra $A$ (with NO Frobenius hypothesis), proves that the $k$-linear dual of the singular Hochschild complex is isomorphic to its cohomological shift by $-1$ if and only if the Cartan matrix $C_A$ of $A$ is symmetric ($C_A^T = C_A$).
+- **Verification Scope:**
+  - Exact zero-float Python verifier (`verify_wang_singular_hochschild_cartan.py`) testing concrete quiver-with-relations basic algebras ($A = kQ/I$: symmetric local Nakayama/Frobenius Cartan matrices vs asymmetric $A_n$ path algebra triangular matrices), shift-$[-1]$ dual complex dimension pairing $\dim C^{-1-i} = \dim C^i$, and $\operatorname{gl.dim} A < \infty \implies \mathcal{D}_{\mathrm{sg}}(A) = 0$.
+  - Axiom-free Lean 4.36.0 formalization (`WangSingularHochschildCartan.lean`, 20 theorems, zero `sorry`, zero `omega`, zero classical/quotient axioms).
