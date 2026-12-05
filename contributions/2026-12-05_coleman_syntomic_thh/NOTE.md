@@ -1,0 +1,8 @@
+# Coleman Isomorphisms in Syntomic Cohomology and THH (arXiv:2609.05252)
+
+- **Author:** Kush Singhal
+- **Core Results:**
+  - **Inverse Limit of Motivically Filtered `THH` Over the Cyclotomic Tower (`Theorem mainthm::desc_of_limit_of_THH_of_cyc`):** For a proper regular `p`-adic formal scheme `X` over `Z_p[zeta_p]` (`X_n = X x Spf Z_p[zeta_{p^n}]`), identifies `lim_n Fil_mot^{>= *} THH(X_n)^_p` (along transfers) with `Fil_mot^{>= *-1} THH(X / S_p[[q-1]])^_p \hat\otimes F^{>= *} M_Iw(1)[1]` as cyclotomic synthetic spectra, equivariantly for `(1+pZ_p)^x`.
+  - **Prismatic, Syntomic, and de Rham Coleman Isomorphisms (`Corollaries maincor::limit_of_prismatic_coh`, `maincor::higher_coleman_iso`, `maincor::limit_of_de_rham_coh`):** Recovers Coleman's classical isomorphism at `X = Spf Z_p[zeta_p]`, `r = 1` via `Z_p(1)^syn(-) ~= R Gamma_et(-, G_m)^_p [-1]` and `q d/dq log` (`varprojlim_tau Z_p[[q-1]]`), and generalizes it to arbitrary weights `r` and higher-dimensional schemes in prismatic, syntomic, and Hodge-filtered derived de Rham cohomology.
+  - **Prismatic Trace Maps (`Theorem mainthm::prismatic_trace`):** Constructs functorial traces `tr_f^syn: f_*^syn f^{\syn,*} E -> E` for finite locally free regular maps normalizing to `deg f * id` and matching étale traces.
+- **Verification:** `verify_coleman_syntomic_thh.py` + `ColemanSyntomicThh.lean` (20 theorems, 0 bad axioms, Lean 4.36.0).
