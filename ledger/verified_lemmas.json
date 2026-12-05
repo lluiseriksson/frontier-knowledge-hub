@@ -137591,6 +137591,18 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "ea5514ea64bf69b5c5b3ea821ee443ecb36eeea68707ba626c0bbabf32df4792"
+    },
+    {
+      "id": "LEM-2026-12-05-333315792",
+      "date": "2026-12-05",
+      "paper": "arXiv:2612.04827",
+      "name": "catalan_inductive_positivity_step",
+      "statement": "For all nonnegative integers h and 1 <= p <= q, the commutator-derivative inductive bound satisfies p^4 + q^2*(h+p)^2 <= q*(h+p)*p*(p + q*(1+h)), enabling the Catalan upper bound ||P^{(n)}|| <= 2*C_{n-1}*q*(h+p)*B^{n-2}*(n!)^alpha and the O(g^{-2} log(g^{-1})^alpha) adiabatic complexity theorem.",
+      "verifier": "contributions/2026-12-05_adiabatic_gap_squared_bound/verify_adiabatic_gap_squared_bound.py",
+      "lean_file": "contributions/2026-12-05_adiabatic_gap_squared_bound/AdiabaticGapSquaredBound.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9469f53e9c44e43fcb11f39b83ef7841ff4d12f8e4a60d00382b433e920da925"
     }
   ],
   "updated_at": "2026-12-05T03:24:51Z",

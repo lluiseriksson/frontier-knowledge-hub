@@ -1,0 +1,51 @@
+{
+  "analytic_closure": {
+    "e_lb_approx_gt_27182818": true,
+    "log_growth_factor_100_to_1000": "415454/334881",
+    "peak_9sqrt3_lt_e_7_2": true,
+    "runtime_samples_alpha1_eps001": {
+      "1/10": {
+        "T_certified_ub": "51361844+14102295943/29360128000",
+        "log_arg": "84",
+        "ratio_T_over_inv_g2": "513618"
+      },
+      "1/100": {
+        "T_certified_ub": "6697621983+38439907304744661/39406496739491840",
+        "log_arg": "804",
+        "ratio_T_over_inv_g2": "669762"
+      },
+      "1/1000": {
+        "T_certified_ub": "830908525744+152615908387725363849601/264452523040700131966976",
+        "log_arg": "8004",
+        "ratio_T_over_inv_g2": "830908"
+      }
+    },
+    "stirling_11_sqrt_2pi_lt_3": true
+  },
+  "arxiv_id": "2612.04827",
+  "authors": [
+    "Joseph Cunningham"
+  ],
+  "catalan_induction": {
+    "catalan_C0_to_C11": [
+      1,
+      1,
+      2,
+      5,
+      14,
+      42,
+      132,
+      429,
+      1430,
+      4862,
+      16796,
+      58786
+    ],
+    "catalan_identities_pass": true,
+    "residue_triples_verified": 36
+  },
+  "cycle": 432,
+  "milestone_theorems": 7600,
+  "title": "An O(1/g^2 log(g^{-1})) bound on the time complexity of adiabatic ground state tracking",
+  "verdict": "ALL PASS"
+}
