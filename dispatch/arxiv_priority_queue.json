@@ -1,25 +1,98 @@
 {
-  "generated_utc": "2026-12-04T22:50:24Z",
-  "elapsed_ms": 48609,
-  "categories_swept": 24,
-  "known_hub_ids": 5643,
-  "ov0_scanned": 224,
-  "rejected_noise": 7,
-  "dropped_low_signal": 213,
-  "accepted_count": 4,
+  "generated_utc": "2026-12-05T04:12:12Z",
+  "elapsed_ms": 37068,
+  "categories_swept": 7,
+  "known_hub_ids": 6029,
+  "ov0_scanned": 41,
+  "rejected_noise": 0,
+  "dropped_low_signal": 34,
+  "accepted_count": 7,
   "routing_summary": {
-    "msi-knowledge-scout": 3,
-    "lenovo-ym": 1,
+    "msi-knowledge-scout": 7,
+    "lenovo-ym": 0,
     "pc-main": 0,
     "airr-mito": 0
   },
   "per_node_top": {
     "msi-knowledge-scout": [
       {
-        "id": "2611.28529",
-        "cat": "q-bio.BM",
-        "title": "General-purpose language models are neurosymbolic reasoners able to annotate proteins from sequence",
-        "abstract_snippet": "Determining the function of genes across the tree of life is one of the major challenges in biology. Generative AI approaches to this problem generally fall into two categories: language models trained on biological sequences that are able to predict structure and function from signals in those sequences; and generalis",
+        "id": "2403.11454",
+        "cat": "math.QA",
+        "title": "Projection discrepancy and collective tests for unital quantum channels",
+        "abstract_snippet": "Determining how effectively a quantum process randomizes its inputs is important for assessing mixing and designing measurements that reveal residual information. Spectral measures summarize retained information globally, but do not directly identify which preparations and measurements can detect it. This motivates a q",
+        "decision": "ACCEPT",
+        "tier": "S",
+        "score": 90,
+        "route_node": "msi-knowledge-scout",
+        "signals": [
+          "RECORD_BREAKER",
+          "FORMAL_OR_EXACT_CERT"
+        ],
+        "url": "https://arxiv.org/abs/2403.11454",
+        "tex_probe": {
+          "tex_cached": true,
+          "tex_files": [
+            "main.tex",
+            "threshold_summary.tex"
+          ],
+          "tex_lines": 3334,
+          "theorems_declared": 28,
+          "conjectures_declared": 0
+        }
+      },
+      {
+        "id": "2612.04827",
+        "cat": "quant-ph",
+        "title": "An $O\\big(g^{-2}\\log(g^{-1})\\big)$ bound on the time complexity of adiabatic ground-state tracking",
+        "abstract_snippet": "Adiabatic quantum computing transforms a ground state of a Hamiltonian $H_0$ into a ground state of a Hamiltonian $H_1$ by transporting it along an interpolating path of ground states of Hamiltonians $H(s)$, for $s \\in [0,1]$. The time required to do this depends essentially on $g$, the gap between the ground energy an",
+        "decision": "ACCEPT",
+        "tier": "A",
+        "score": 55,
+        "route_node": "msi-knowledge-scout",
+        "signals": [
+          "EXPLICIT_QUANTITATIVE",
+          "SPECTRAL_QUANTUM_GAUGE"
+        ],
+        "url": "https://arxiv.org/abs/2612.04827",
+        "tex_probe": {
+          "tex_cached": true,
+          "tex_files": [
+            "inverseGapSquaredBound.tex"
+          ],
+          "tex_lines": 709,
+          "theorems_declared": 24,
+          "conjectures_declared": 0
+        }
+      },
+      {
+        "id": "2612.04840",
+        "cat": "quant-ph",
+        "title": "Relaxation Beyond the State: Selecting Hidden Modes in Heat Fluctuations",
+        "abstract_snippet": "Relaxation in open systems is usually characterized by the approach of the state to stationarity. We show that modes absent from the entire unconditioned state trajectory can remain visible in heat fluctuations. Correlations between energy exchanges expose these modes because conditioning on an earlier exchange accesse",
+        "decision": "ACCEPT",
+        "tier": "B",
+        "score": 50,
+        "route_node": "msi-knowledge-scout",
+        "signals": [
+          "CONJECTURE_OR_DISPROOF",
+          "SPECTRAL_QUANTUM_GAUGE"
+        ],
+        "url": "https://arxiv.org/abs/2612.04840",
+        "tex_probe": {
+          "tex_cached": true,
+          "tex_files": [
+            "main.tex"
+          ],
+          "tex_lines": 1788,
+          "theorems_declared": 0,
+          "conjectures_declared": 0
+        }
+      },
+      {
+        "id": "2403.09994",
+        "cat": "cs.CC",
+        "title": "Even quantum advice is unlikely to solve PP",
+        "abstract_snippet": "We give a corrected proof that if PP $\\subseteq$ BQP/qpoly (probabilistic polynomial time can be efficiently simulated by quantum circuits with quantum advice), then the Counting Hierarchy collapses, as originally claimed by [Aaronson 2006 arXiv:cs/0504048 ]. This recovers the related unconditional claim that PP does n",
         "decision": "ACCEPT",
         "tier": "B",
         "score": 40,
@@ -27,22 +100,22 @@
         "signals": [
           "RECORD_BREAKER"
         ],
-        "url": "https://arxiv.org/abs/2611.28529",
+        "url": "https://arxiv.org/abs/2403.09994",
         "tex_probe": {
           "tex_cached": true,
           "tex_files": [
-            "manuscript.tex"
+            "v021a007.tex"
           ],
-          "tex_lines": 914,
-          "theorems_declared": 0,
+          "tex_lines": 1182,
+          "theorems_declared": 7,
           "conjectures_declared": 0
         }
       },
       {
-        "id": "2611.32347",
-        "cat": "q-bio.BM",
-        "title": "Beyond Hard Tokens: Predictive Memory for Multimodal Protein Generation",
-        "abstract_snippet": "Multimodal protein language models unify sequence and discrete structural tokens via iterative masked decoding, offering a promising paradigm for joint protein design. However, standard decoders rely on a memoryless mask reset at each iteration: only a sparse subset of newly committed hard tokens is carried forward, wh",
+        "id": "2612.04660",
+        "cat": "quant-ph",
+        "title": "Many-body symmetry protected bulk-boundary correspondences for Bosonic dynamical matrices",
+        "abstract_snippet": "The tenfold way of Fermionic insulators and superconductors owes much of its experimental reach to many-body symmetries: an experiment can respect or break the physical, many-body symmetries that protect a boundary mode. We carry out the equivalent program of grounding Bosonic topology on many-body symmetries without a",
         "decision": "ACCEPT",
         "tier": "B",
         "score": 40,
@@ -50,27 +123,46 @@
         "signals": [
           "RECORD_BREAKER"
         ],
-        "url": "https://arxiv.org/abs/2611.32347",
+        "url": "https://arxiv.org/abs/2612.04660",
         "tex_probe": {
           "tex_cached": true,
           "tex_files": [
-            "1_intro.tex",
-            "2_method.tex",
-            "3_results.tex",
-            "4_analysis.tex",
-            "analysis_controls.tex",
-            "experiments.tex"
+            "main.tex"
           ],
-          "tex_lines": 1541,
+          "tex_lines": 3947,
           "theorems_declared": 0,
           "conjectures_declared": 0
         }
       },
       {
-        "id": "2611.27924",
-        "cat": "q-bio.BM",
-        "title": "BioEmu2: Scalable Emulation of Biomolecular Dynamics",
-        "abstract_snippet": "Despite major advances in structure prediction, modelling the motions and interactions that drive biomolecular function at scale remains a central challenge. We introduce BioEmu2, a generative model for atomically resolved biomolecular structures combining static structure prediction, equilibrium sampling and time evol",
+        "id": "2612.04812",
+        "cat": "quant-ph",
+        "title": "An $O(p^{-1})$ Scaling Law for Counterdiabatic-Inspired QAOA",
+        "abstract_snippet": "Parameter training in the quantum approximate optimization algorithm (QAOA) becomes prohibitively expensive at large circuit depths, motivating the use of prescribed (zero-training) parameter schedules. For certain parameter schedules, we analyze how the residual energy decays with the circuit depth $p$. A baseline ana",
+        "decision": "ACCEPT",
+        "tier": "B",
+        "score": 40,
+        "route_node": "msi-knowledge-scout",
+        "signals": [
+          "EXPLICIT_QUANTITATIVE",
+          "SPECTRAL_QUANTUM_GAUGE"
+        ],
+        "url": "https://arxiv.org/abs/2612.04812",
+        "tex_probe": {
+          "tex_cached": true,
+          "tex_files": [
+            "main.tex"
+          ],
+          "tex_lines": 1816,
+          "theorems_declared": 4,
+          "conjectures_declared": 0
+        }
+      },
+      {
+        "id": "2612.04696",
+        "cat": "math-ph",
+        "title": "Correlation functions of critical loop models",
+        "abstract_snippet": "We construct the correlation functions of critical loop models. We conjecture that in the continuum limit, they can be expanded into infinite sums of conformal blocks, whose coefficients are products of three-point structure constants and fusion diagrams in an infinite modular tensor category. We give a closed-form for",
         "decision": "ACCEPT",
         "tier": "B",
         "score": 35,
@@ -78,75 +170,106 @@
         "signals": [
           "CONJECTURE_OR_DISPROOF"
         ],
-        "url": "https://arxiv.org/abs/2611.27924",
+        "url": "https://arxiv.org/abs/2612.04696",
         "tex_probe": {
           "tex_cached": true,
           "tex_files": [
-            "main.tex"
+            "main.tex",
+            "V21.tex",
+            "V30.tex",
+            "V30_033.tex",
+            "V30_132.tex",
+            "V3_23_033.tex"
           ],
-          "tex_lines": 1125,
+          "tex_lines": 10297,
           "theorems_declared": 0,
           "conjectures_declared": 0
         }
       }
     ],
-    "lenovo-ym": [
-      {
-        "id": "2611.35614",
-        "cat": "q-bio.BM",
-        "title": "One-phase models for chemically active droplets",
-        "abstract_snippet": "We study one-phase models for chemically active droplets arising from a Cahn--Hilliard equation with one-sided degenerate mobility. The degeneracy confines diffusion to only one of the two pure phases and in the sharp-interface limit leads to a reaction-modified one-phase Mullins--Sekerka problem. Compared with the cor",
-        "decision": "ACCEPT",
-        "tier": "B",
-        "score": 45,
-        "route_node": "lenovo-ym",
-        "signals": [
-          "RECORD_BREAKER"
-        ],
-        "url": "https://arxiv.org/abs/2611.35614",
-        "tex_probe": {
-          "tex_cached": true,
-          "tex_files": [
-            "GLNS_OOL3_v22.tex"
-          ],
-          "tex_lines": 3410,
-          "theorems_declared": 0,
-          "conjectures_declared": 0
-        }
-      }
-    ],
+    "lenovo-ym": [],
     "pc-main": [],
     "airr-mito": []
   },
   "top_queue": [
     {
-      "id": "2611.35614",
-      "cat": "q-bio.BM",
-      "title": "One-phase models for chemically active droplets",
-      "abstract_snippet": "We study one-phase models for chemically active droplets arising from a Cahn--Hilliard equation with one-sided degenerate mobility. The degeneracy confines diffusion to only one of the two pure phases and in the sharp-interface limit leads to a reaction-modified one-phase Mullins--Sekerka problem. Compared with the cor",
+      "id": "2403.11454",
+      "cat": "math.QA",
+      "title": "Projection discrepancy and collective tests for unital quantum channels",
+      "abstract_snippet": "Determining how effectively a quantum process randomizes its inputs is important for assessing mixing and designing measurements that reveal residual information. Spectral measures summarize retained information globally, but do not directly identify which preparations and measurements can detect it. This motivates a q",
       "decision": "ACCEPT",
-      "tier": "B",
-      "score": 45,
-      "route_node": "lenovo-ym",
+      "tier": "S",
+      "score": 90,
+      "route_node": "msi-knowledge-scout",
       "signals": [
-        "RECORD_BREAKER"
+        "RECORD_BREAKER",
+        "FORMAL_OR_EXACT_CERT"
       ],
-      "url": "https://arxiv.org/abs/2611.35614",
+      "url": "https://arxiv.org/abs/2403.11454",
       "tex_probe": {
         "tex_cached": true,
         "tex_files": [
-          "GLNS_OOL3_v22.tex"
+          "main.tex",
+          "threshold_summary.tex"
         ],
-        "tex_lines": 3410,
+        "tex_lines": 3334,
+        "theorems_declared": 28,
+        "conjectures_declared": 0
+      }
+    },
+    {
+      "id": "2612.04827",
+      "cat": "quant-ph",
+      "title": "An $O\\big(g^{-2}\\log(g^{-1})\\big)$ bound on the time complexity of adiabatic ground-state tracking",
+      "abstract_snippet": "Adiabatic quantum computing transforms a ground state of a Hamiltonian $H_0$ into a ground state of a Hamiltonian $H_1$ by transporting it along an interpolating path of ground states of Hamiltonians $H(s)$, for $s \\in [0,1]$. The time required to do this depends essentially on $g$, the gap between the ground energy an",
+      "decision": "ACCEPT",
+      "tier": "A",
+      "score": 55,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "EXPLICIT_QUANTITATIVE",
+        "SPECTRAL_QUANTUM_GAUGE"
+      ],
+      "url": "https://arxiv.org/abs/2612.04827",
+      "tex_probe": {
+        "tex_cached": true,
+        "tex_files": [
+          "inverseGapSquaredBound.tex"
+        ],
+        "tex_lines": 709,
+        "theorems_declared": 24,
+        "conjectures_declared": 0
+      }
+    },
+    {
+      "id": "2612.04840",
+      "cat": "quant-ph",
+      "title": "Relaxation Beyond the State: Selecting Hidden Modes in Heat Fluctuations",
+      "abstract_snippet": "Relaxation in open systems is usually characterized by the approach of the state to stationarity. We show that modes absent from the entire unconditioned state trajectory can remain visible in heat fluctuations. Correlations between energy exchanges expose these modes because conditioning on an earlier exchange accesse",
+      "decision": "ACCEPT",
+      "tier": "B",
+      "score": 50,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "CONJECTURE_OR_DISPROOF",
+        "SPECTRAL_QUANTUM_GAUGE"
+      ],
+      "url": "https://arxiv.org/abs/2612.04840",
+      "tex_probe": {
+        "tex_cached": true,
+        "tex_files": [
+          "main.tex"
+        ],
+        "tex_lines": 1788,
         "theorems_declared": 0,
         "conjectures_declared": 0
       }
     },
     {
-      "id": "2611.28529",
-      "cat": "q-bio.BM",
-      "title": "General-purpose language models are neurosymbolic reasoners able to annotate proteins from sequence",
-      "abstract_snippet": "Determining the function of genes across the tree of life is one of the major challenges in biology. Generative AI approaches to this problem generally fall into two categories: language models trained on biological sequences that are able to predict structure and function from signals in those sequences; and generalis",
+      "id": "2403.09994",
+      "cat": "cs.CC",
+      "title": "Even quantum advice is unlikely to solve PP",
+      "abstract_snippet": "We give a corrected proof that if PP $\\subseteq$ BQP/qpoly (probabilistic polynomial time can be efficiently simulated by quantum circuits with quantum advice), then the Counting Hierarchy collapses, as originally claimed by [Aaronson 2006 arXiv:cs/0504048 ]. This recovers the related unconditional claim that PP does n",
       "decision": "ACCEPT",
       "tier": "B",
       "score": 40,
@@ -154,22 +277,22 @@
       "signals": [
         "RECORD_BREAKER"
       ],
-      "url": "https://arxiv.org/abs/2611.28529",
+      "url": "https://arxiv.org/abs/2403.09994",
       "tex_probe": {
         "tex_cached": true,
         "tex_files": [
-          "manuscript.tex"
+          "v021a007.tex"
         ],
-        "tex_lines": 914,
-        "theorems_declared": 0,
+        "tex_lines": 1182,
+        "theorems_declared": 7,
         "conjectures_declared": 0
       }
     },
     {
-      "id": "2611.32347",
-      "cat": "q-bio.BM",
-      "title": "Beyond Hard Tokens: Predictive Memory for Multimodal Protein Generation",
-      "abstract_snippet": "Multimodal protein language models unify sequence and discrete structural tokens via iterative masked decoding, offering a promising paradigm for joint protein design. However, standard decoders rely on a memoryless mask reset at each iteration: only a sparse subset of newly committed hard tokens is carried forward, wh",
+      "id": "2612.04660",
+      "cat": "quant-ph",
+      "title": "Many-body symmetry protected bulk-boundary correspondences for Bosonic dynamical matrices",
+      "abstract_snippet": "The tenfold way of Fermionic insulators and superconductors owes much of its experimental reach to many-body symmetries: an experiment can respect or break the physical, many-body symmetries that protect a boundary mode. We carry out the equivalent program of grounding Bosonic topology on many-body symmetries without a",
       "decision": "ACCEPT",
       "tier": "B",
       "score": 40,
@@ -177,27 +300,46 @@
       "signals": [
         "RECORD_BREAKER"
       ],
-      "url": "https://arxiv.org/abs/2611.32347",
+      "url": "https://arxiv.org/abs/2612.04660",
       "tex_probe": {
         "tex_cached": true,
         "tex_files": [
-          "1_intro.tex",
-          "2_method.tex",
-          "3_results.tex",
-          "4_analysis.tex",
-          "analysis_controls.tex",
-          "experiments.tex"
+          "main.tex"
         ],
-        "tex_lines": 1541,
+        "tex_lines": 3947,
         "theorems_declared": 0,
         "conjectures_declared": 0
       }
     },
     {
-      "id": "2611.27924",
-      "cat": "q-bio.BM",
-      "title": "BioEmu2: Scalable Emulation of Biomolecular Dynamics",
-      "abstract_snippet": "Despite major advances in structure prediction, modelling the motions and interactions that drive biomolecular function at scale remains a central challenge. We introduce BioEmu2, a generative model for atomically resolved biomolecular structures combining static structure prediction, equilibrium sampling and time evol",
+      "id": "2612.04812",
+      "cat": "quant-ph",
+      "title": "An $O(p^{-1})$ Scaling Law for Counterdiabatic-Inspired QAOA",
+      "abstract_snippet": "Parameter training in the quantum approximate optimization algorithm (QAOA) becomes prohibitively expensive at large circuit depths, motivating the use of prescribed (zero-training) parameter schedules. For certain parameter schedules, we analyze how the residual energy decays with the circuit depth $p$. A baseline ana",
+      "decision": "ACCEPT",
+      "tier": "B",
+      "score": 40,
+      "route_node": "msi-knowledge-scout",
+      "signals": [
+        "EXPLICIT_QUANTITATIVE",
+        "SPECTRAL_QUANTUM_GAUGE"
+      ],
+      "url": "https://arxiv.org/abs/2612.04812",
+      "tex_probe": {
+        "tex_cached": true,
+        "tex_files": [
+          "main.tex"
+        ],
+        "tex_lines": 1816,
+        "theorems_declared": 4,
+        "conjectures_declared": 0
+      }
+    },
+    {
+      "id": "2612.04696",
+      "cat": "math-ph",
+      "title": "Correlation functions of critical loop models",
+      "abstract_snippet": "We construct the correlation functions of critical loop models. We conjecture that in the continuum limit, they can be expanded into infinite sums of conformal blocks, whose coefficients are products of three-point structure constants and fusion diagrams in an infinite modular tensor category. We give a closed-form for",
       "decision": "ACCEPT",
       "tier": "B",
       "score": 35,
@@ -205,13 +347,18 @@
       "signals": [
         "CONJECTURE_OR_DISPROOF"
       ],
-      "url": "https://arxiv.org/abs/2611.27924",
+      "url": "https://arxiv.org/abs/2612.04696",
       "tex_probe": {
         "tex_cached": true,
         "tex_files": [
-          "main.tex"
+          "main.tex",
+          "V21.tex",
+          "V30.tex",
+          "V30_033.tex",
+          "V30_132.tex",
+          "V3_23_033.tex"
         ],
-        "tex_lines": 1125,
+        "tex_lines": 10297,
         "theorems_declared": 0,
         "conjectures_declared": 0
       }
