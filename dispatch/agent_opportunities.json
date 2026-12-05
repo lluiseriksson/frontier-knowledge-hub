@@ -75010,6 +75010,19 @@
       "source_paper": "arXiv:2611.41230",
       "contribution": "contributions/2026-12-04_rydberg-qmpemba-lean",
       "summary": "Constructive Lean 4.36.0 formalization (2/2, 0 Classical.choice, 0 sorry) and exact-Q Python audit (0/0/0, f55cc17ec802736b) of Universal Liouvillian Mpemba Relaxation Margin proving equilibrium-near state relaxation time `tStd` strictly exceeding slow-eigenmode-orthogonalized far-from-equilibrium time `1 <= tMp` (`tMp < tStd`) yields exponential relaxation speedup margin `1 <= tStd - tMp`, `2 <= tStd`, and `tMp + (tStd - tMp) = tStd`. for arXiv:2611.41230."
+    },
+    {
+      "id": "OPP-2026-12-05-7920",
+      "date": "2026-12-05",
+      "paper": "arXiv:2611.40606",
+      "title": "sail-x86: Formalizing x86-64 for Full-System Execution and Machine-Code Verification",
+      "domain": "Formal ISA Specification / Sail / Symbolic Equivalence Checking",
+      "status": "verified",
+      "contribution": "contributions/2026-12-05_sail_x86_formal_spec/NOTE.md",
+      "summary": "Executable Sail ISA models + branchless bitvector equivalence refactoring (`509` SMT proofs, `sail-llvm` 20x boot speedup) & handwritten ASM rewrite checking Py ALL PASS (f41d8466a964) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f41d8466a9649456cf1faa3f272fa694f40b006f154eecebd413b07a84198f30",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
   "updated_at": "2026-12-05T15:13:18Z",

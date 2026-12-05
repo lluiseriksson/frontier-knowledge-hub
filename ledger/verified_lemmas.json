@@ -176757,6 +176757,18 @@
       "sha256_16": "f55cc17ec802736b",
       "status": "verified_python_and_lean4",
       "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-05-333315908",
+      "date": "2026-12-05",
+      "paper": "arXiv:2611.40606",
+      "name": "pavgb_upsampler_and_psubusb_branchless",
+      "statement": "For all `s l : Nat`, `((s + (s + l + 1) / 2) / 2) = (3 * s + l + 1) / 4`, `(a + b + 1) / 2 + (a + b) / 2 = a + b`, and 9-bit borrow-masked `PSUBUSB` equals `satSub(x, y)` with 0 axioms.",
+      "verifier": "contributions/2026-12-05_sail_x86_formal_spec/verify_sail_x86_formal_spec.py",
+      "lean_file": "contributions/2026-12-05_sail_x86_formal_spec/SailX86FormalSpec",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f41d8466a9649456cf1faa3f272fa694f40b006f154eecebd413b07a84198f30"
     }
   ],
   "updated_at": "2026-12-05T15:13:18Z",
