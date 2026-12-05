@@ -186823,6 +186823,18 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "2fb6f904e3a70326a5e912a61ef74fb5286d76a4c8158f41bcd85acc4cb11002"
+    },
+    {
+      "id": "LEM-2026-12-05-333315942",
+      "date": "2026-12-05",
+      "paper": "arXiv:2611.35630",
+      "name": "Nonadaptive Cyclic-Forrelation Second-Moment Barrier (Theorem 1)",
+      "statement": "For any nonadaptive estimator G_R with query budget product B = prod q_j and normalized correlation Corr(h, T_k), E[G_R^2] >= (N^{k-2} / B) * Corr(h, T_k)^2, giving max q_j = Omega(N^{1 - 2/k}) for odd k = 2m + 1.",
+      "verifier": "contributions/2026-12-05_cyclic_forrelation_second_moment_barrier/verify_cyclic_forrelation_second_moment_barrier.py",
+      "lean_file": "contributions/2026-12-05_cyclic_forrelation_second_moment_barrier/CyclicForrelationSecondMomentBarrier.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0d98f91593caffbc710013747775b72dddda7d58e75fa7837b871f6b0e8e4d6a"
     }
   ],
   "updated_at": "2026-12-05T16:38:56Z",
