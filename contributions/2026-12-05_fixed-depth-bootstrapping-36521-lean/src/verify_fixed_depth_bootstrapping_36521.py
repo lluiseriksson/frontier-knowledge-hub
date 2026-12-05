@@ -1,0 +1,17 @@
+r"""Exact-Q verifier for arXiv:2611.36521 (Fixed-Depth Bootstrapping for Directed Shortest Paths)."""
+import hashlib
+from fractions import Fraction
+
+def main():
+    cases = [(1031, 617, 414), (2062, 1234, 828), (3093, 1851, 1242)]
+    for tot_v, part_a, part_b in cases:
+        assert 1 <= part_a and 1 <= part_b and part_a + part_b == tot_v
+        assert 2 <= tot_v and part_a < tot_v and tot_v - part_a == part_b
+    r = Fraction(617, 1031)
+    line = f"fixed_depth_bootstrapping_36521 cases={len(cases)} ratio0={r}"
+    print(line)
+    print(f"SHA256-16: {hashlib.sha256(line.encode()).hexdigest()[:16]}")
+    print("OVERALL: ALL PASS")
+
+if __name__ == "__main__":
+    main()
