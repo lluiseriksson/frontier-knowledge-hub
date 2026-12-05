@@ -167175,6 +167175,18 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "ac3dea8daf46f51f289a6353bdeb90cc332a12bc5a86b47e0d38e440d6810dab"
+    },
+    {
+      "id": "LEM-2026-12-05-333315907",
+      "date": "2026-12-05",
+      "paper": "arXiv:2611.40661",
+      "name": "corefi_bounded_fifo_and_wf_determinism",
+      "statement": "Drop-on-full `enqCap` preserves `q.length <= cap`, mixed async/sync dependencies induce mutual wait edges missed by receiver-only graphs, and `Wf2` partition guards isolate unique branches for replay determinism.",
+      "verifier": "contributions/2026-12-05_corefi_sel4_process_calculus/verify_corefi_sel4_process_calculus.py",
+      "lean_file": "contributions/2026-12-05_corefi_sel4_process_calculus/CorefiSel4ProcessCalculus",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "563ea1777cb5fada4b6a710d88df38405277cd63d6aa91fc5f4fd43802a81b6e"
     }
   ],
   "updated_at": "2026-12-05T13:50:46Z",
