@@ -197039,6 +197039,18 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "0a8606a89abb344772213bff73144d5d8a724c2fe6a7903999a032ad716ea187"
+    },
+    {
+      "id": "LEM-2026-12-05-333315972",
+      "date": "2026-12-05",
+      "paper": "arXiv:2611.28704",
+      "name": "zero_trust_cone_dual_checker_soundness",
+      "statement": "Under write-locked specifications and backward dependency-cone isolation, a solver proof certificate passes iff every leaf in its empty-clause cone binds to live inputs across LRAT RUP, Farkas arithmetic, and ASP cutting-plane checkers verified in both Isabelle/HOL and Verus/Rust (29 Python checks, 20 zero-axiom Lean 4 theorems)",
+      "verifier": "contributions/2026-12-05_zero_trust_certified_solvers/verify_zero_trust_certified_solvers.py",
+      "lean_file": "contributions/2026-12-05_zero_trust_certified_solvers/ZeroTrustCertifiedSolvers.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "98c7f5592d88355c5708d571c1928a5b454771636c302272c179fc079e9bdb61"
     }
   ],
   "updated_at": "2026-12-05T18:06:17Z",
