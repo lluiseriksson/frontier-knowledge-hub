@@ -206437,6 +206437,18 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "71a787fbdda383d555c8fbac0fc452c1f21a6666185a41933c116c07bf751d9c"
+    },
+    {
+      "id": "LEM-2026-12-05-333315976",
+      "date": "2026-12-05",
+      "paper": "arXiv:2611.37976",
+      "name": "kahrs_smith_lemma64_false_rta79_open",
+      "statement": "For R={d(x)->x} and carrier A={c, d(c), d(d(c))}, Downarrow_A = A^2 is a consistency invariant yet targeted proof graph rho={(d(c), d(d(c)))} is complete and non-universal (missing d(c)->c), falsifying Lemma 64 and breaking downstream proofs of Lemma 65 and Theorems 66-69 for RTA-79 (22 Python checks, 20 zero-axiom Lean 4 theorems)",
+      "verifier": "contributions/2026-12-05_rta79_proof_graph_counterexample/verify_rta79_proof_graph_counterexample.py",
+      "lean_file": "contributions/2026-12-05_rta79_proof_graph_counterexample/Rta79ProofGraphCounterexample.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d65b31d757fad724e2ba68f459230034288ce03474a65645a821de87a7efc34b"
     }
   ],
   "updated_at": "2026-12-05T19:17:24Z",
