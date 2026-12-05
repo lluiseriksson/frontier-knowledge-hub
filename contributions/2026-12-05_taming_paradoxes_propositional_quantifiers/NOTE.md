@@ -1,0 +1,18 @@
+# Cycle #536: Taming Fitch's and Humberstone's Paradoxes (`arXiv:2611.29149`)
+
+- **Paper:** Jie Fan (Institute of Philosophy, CAS & UCAS), *Taming Fitch's and Humberstone's Paradoxes* ([arXiv:2611.29149](https://arxiv.org/abs/2611.29149), `math.LO`)
+- **Source Audited:** `papers/2611_29149/taming_paradoxes_revised.tex.tex` (`373` lines, full read)
+
+## Key Mathematical Contributions
+1. **Unified Diagnosis (`Sec 2–4`):** Reconstructs both Humberstone's Collective Omniscience Paradox ($\forall p(p \to K_a p \lor K_b p) \Rightarrow \forall p(p \to K_a p) \lor \forall q(q \to K_b q)$), its belief/desire union dual ($\forall p(B_a p \land B_b p \to p)$), and Church–Fitch's Knowability Paradox ($\forall p(p \to \Diamond K p) \Rightarrow \forall p(p \to K p)$) in propositionally quantified modal logics $\mathbb{S}$ and $\mathbb{S}'$. Shows every derivation illicitly instantiates $\forall E$ with $p \land q$, $p \lor q$, or $p \land \neg K p$, implicitly assuming the propositional domain $P \subseteq \mathcal{P}(S)$ is closed under intersection or union.
+2. **Non-Closed Graspable Domains & Special Forms (`Sec 4`):** Drops intersection/union closure on $P$:
+   - In $\mathbb{S}$ (Humberstone), $\forall E$ admits only propositional variables free for $p$; explicit 3-state models $\M_1$ ($P=\{\{s,t\},\{s,u\}\}$) and $\M_2$ ($P=\{\{t\},\{u\}\}$) validate the premises while refuting compound instantiations $(ii), (ii')$ and conclusions $(ix), (ix')$.
+   - In $\mathbb{S}'$ (Fitch), $P$ is closed under relative complement ($S\setminus X$) and $m_K$ (with reflexive $R_K$), validating $\forall E'$ for all *special forms* ($\neg, K$-combinations) while rejecting $m_\Box, \cap, \cup$. On $\M_{\text{Fitch}}$ ($P = \{\{s,t\},\{u\},\{t\},\{s,u\}\}$), $\forall p(p \to \Diamond K p)$ holds at $s$ because every graspable proposition in $P$ is knowable, yet Moore's self-defeating conjunction $p \land \neg K p$ (`\{s\} \notin P`) is ungraspable and unknowable, refuting omniscience $\forall p(p \to K p)$.
+
+## Full TeX Source Audit (`taming_paradoxes_revised.tex.tex`, `373` lines)
+- Verified all three explicit 3-state countermodels, special-form semantic invariance ($[\![\psi]\!] \in P$ under $\setminus$ and $m_K$, whereas $m_\Box(\{s,t\}) = \{t,u\} \notin P$ breaks $m_\Box$ closure), Prenex normalization over nonempty domains $P$, and soundness of all rules of $\mathbb{S}$ and $\mathbb{S}'$.
+- Minor presentation note: `line 200` references `\forall E'` (citing Updike 2024's distribution-free variant) before `\forall E'` is formally introduced in the Fitch section (`line 209`); `line 247` uses `V(K\varphi)` to denote truth-sets of compound formulas.
+
+## Verification Artifacts
+- `verify_taming_paradoxes_propositional_quantifiers.py`: Pure-stdlib zero-float verifier (`python3 -W error`) proving soundness of $\mathbb{S}, \mathbb{S}'$, special-form membership $[\![\psi]\!] \in P$ for all special forms, Prenex equivalence over arbitrary nonempty $P \subseteq \mathcal{P}(\{0,1,2\})$, failure of $m_\Box$-closure and intersection-closure on $\M_{\text{Fitch}}$, all 3 explicit countermodels, AND exact closure-restoration converse checks ($\cap$-closure validates Humberstone steps; $\cap$-closure + factivity validates Fitch!).
+- `TamingParadoxesPropositionalQuantifiers.lean`: `20` constructive zero-axiom Lean 4.36.0 theorems (`0 sorry`, `0 warnings`, `0 Classical.choice`, `0 Quot.sound`) proving general special-form domain closure (`t04`), Prenex splitting over nonempty bitmask domains (`t17`), rule soundness (`t18–t19`), exact closure-restoration theorems (`t20`), and all 3 countermodels (`t05–t16`, reaching `9,680` cumulative theorems).
