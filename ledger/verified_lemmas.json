@@ -176853,6 +176853,18 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "724ac28f80da560df848de966b90f571fcae2e020eb67845cf8440baf152af14"
+    },
+    {
+      "id": "LEM-2026-12-05-333315916",
+      "date": "2026-12-05",
+      "paper": "arXiv:2611.38855",
+      "name": "gen_reach_g3_g5_g6_memory_refutations",
+      "statement": "Exhaustive kernel verification proves Adam's 3-state automaton wins acyclic G_3 while every 2-state reduction fails; in cyclic G_5/G_6 all 10/12 pre-c paths preserve Mealy state post-c and every option ~j (j!=i) threatens color i, with bitmask & list-padding lemmas 0 axioms.",
+      "verifier": "contributions/2026-12-05_gen_reach_memory_lower_bounds/verify_gen_reach_memory_lower_bounds.py",
+      "lean_file": "contributions/2026-12-05_gen_reach_memory_lower_bounds/GenReachMemoryLowerBounds",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6df6fd7fd9455d237db5b28c09b9013d22d69503b9584b2595fbea995663d853"
     }
   ],
   "updated_at": "2026-12-05T15:13:18Z",
