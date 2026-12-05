@@ -1,0 +1,9 @@
+# Sheared Witt Vectors (arXiv:2607.01178)
+
+- **Authors:** Bhargav Bhatt, Akhil Mathew, Vadim Vologodsky (dedicated to Vladimir Drinfeld), *Sheared Witt vectors*, arXiv:2607.01178 (`math.AG`, `math.KT`, `math.NT`).
+- **Core Results:**
+  1. **Decompleted Witt Vectors on Nilperfect Rings (`Definition introshearedW`):** Formalizes Drinfeld and Lau's construction of the *sheared Witt vectors* $\mathstrut^s\!W(R)$ for any nilperfect ring $R$ ($R_{\mathrm{red}}$ a perfect $\mathbb{F}_p$-algebra), defined via the ring pullback $W(R) \times_{W(R)/\hat{W}(R)} \varprojlim_F (W(R)/\hat{W}(R))$, where $\hat{W}(R) \subset W(R)$ is the Frobenius/Verschiebung-stable ideal of finitely supported nilpotent Teichmüller Witt vectors $\sum_{i \ge 0} V^i[x_i]$.
+  2. **Derived $p$-Completeness, Filtered Colimits & fpqc Descent:** Establishes the fundamental short exact sequence $0 \to \hat{W}(R) \to \mathstrut^s\!W(R) \to \varprojlim_F (W(R)/\hat{W}(R)) \to 0$, proves $\mathstrut^s\!W(R)$ is derived (though often non-classically) $p$-complete, commutes with filtered colimits (solving the obstruction $W(R)/p^n$ faces over non-perfect rings for Dieudonné theory of finite locally free $p$-power group schemes and $p$-divisible groups), and defines an fpqc sheaf on nilperfect and $p$-completely nilperfect rings extending to general $p$-nilpotent rings.
+- **Verification Scope:**
+  - Exact zero-float Python verifier (`verify_bhatt_mathew_vologodsky_sheared_witt.py`) computing exact integer Witt vector arithmetic via ghost polynomials $\Phi_n(x_0, \dots, x_n) = \sum_{i=0}^n p^i x_i^{p^{n-i}}$, verifying the nilpotent finite-support ideal $\hat{W}(R)$ stability under $+, \cdot, F, V$ ($FV = p$) in $R = \mathbb{Z}[\epsilon]/(\epsilon^k)$ and $\mathbb{F}_p[\epsilon]/(\epsilon^k)$, and pullback exact-sequence invariants.
+  - Axiom-free Lean 4.36.0 formalization (`BhattMathewShearedWitt.lean`, 20 theorems, zero `sorry`, zero `omega`, zero classical/quotient axioms).
