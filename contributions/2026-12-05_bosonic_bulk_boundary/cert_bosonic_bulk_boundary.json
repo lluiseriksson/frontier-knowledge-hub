@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2612.04660",
+  "overall": "ALL PASS",
+  "test_1_general_bdm": {
+    "krein_verified": true,
+    "n": 3,
+    "omega": "7/5",
+    "qbh_lie_closure": true
+  },
+  "test_2_seven_classes": {
+    "classes_verified": 7,
+    "quaternion_su2_verified": true,
+    "shear_det_invariant": "QComp(re=Fraction(0, 1), im=Fraction(0, 1))"
+  },
+  "test_3_bosonic_kitaev_chain": {
+    "benchmark_minus_eps": "3/7",
+    "even20_exact_tail": "59049/403536070",
+    "even_sample": {
+      "N": 8,
+      "det_N": "194481/100000000"
+    },
+    "odd_sample": {
+      "N": 11,
+      "comm_im_coeff": "1458/16807",
+      "eps": "-3/7"
+    }
+  },
+  "test_4_ssh_and_barnett": {
+    "barnett_band_gap_sq": "91/100",
+    "barnett_decay_ratio": "-1/3",
+    "barnett_protecting_gap": "7/10",
+    "jordan_detuning_G_sq_zero": true,
+    "ssh_pfaffian_prod_nontriv": "-3/4",
+    "ssh_pfaffian_prod_triv": "3/4"
+  },
+  "title": "Many-body symmetry protected bulk-boundary correspondences for Bosonic dynamical matrices"
+}
