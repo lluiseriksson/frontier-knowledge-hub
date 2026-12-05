@@ -1,0 +1,8 @@
+# Representation Varieties of Stacks and Trace Maps (arXiv:2609.09633)
+
+- **Author:** Jacob Erlikhman
+- **Core Results:**
+  - **Derived Representation Moduli for Stacks (`Section sec:ext-to-stacks`):** Generalizes Berest-Khachatryan-Ramadoss (`BKR`) derived `GL_n`-representation varieties from algebras `A` to perfect stacks `X` in characteristic 0 via `Rep_n(C) := X_C \times_{Vect} {k^n}`.
+  - **Framed Derived Quot Scheme (`Corollary cor:quot-is-a-scheme`, `Theorem thm:intro-affine-reps-all-agree`):** For classical quasi-projective `X`, constructs `Quot^{n,fr}_{O_X^n}(X) \subset Rep_n^{coh}(X) \subset Rep_n(QCoh(X))` as a derived scheme laft with affine diagonal whose classical truncation parametrizes length-`n` torsion quotients with `O_S^n ~= p_{S*} E`. On finitely presented `X = Spec A`, all four match `Rep_n(A)`.
+  - **Fourier-Mukai Trace & Shifted Symplectic Structure (`Theorem thm:intro-trace-map`, `Proposition prop:R-is-a-domain-wall`, `Theorem thm:symplectic-structure`):** The universal representation `R` defines a domain wall `QCoh(X) -> QCoh(Quot^{n,fr})` recovering the `BKR` cyclic homology trace `HC_*(A) -> L(A)_n`. Moreover, `Quot^{n,fr} -> Coh^n_0(X)` is a `GL_n`-torsor, and for smooth `d`-dimensional Calabi-Yau `X`, `Coh^n_0(X)` inherits a `(2-d)`-shifted symplectic structure generalizing Goldman's symplectic form.
+- **Verification:** `verify_stack_rep_varieties_trace.py` + `StackRepVarietiesTrace.lean` (20 theorems, 0 bad axioms, Lean 4.36.0).
