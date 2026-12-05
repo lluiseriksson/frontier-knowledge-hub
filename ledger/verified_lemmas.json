@@ -196991,6 +196991,18 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "aa5f16cc124192809ef5867c37932041bbd8ea6d980dcc9d4f3dd0576eef8f5c"
+    },
+    {
+      "id": "LEM-2026-12-05-333315968",
+      "date": "2026-12-05",
+      "paper": "arXiv:2611.16759",
+      "name": "pdl_test_free_fails_craig_interpolation",
+      "statement": "Gamma1 = {s, [a*]((p & s) -> (<a>T & [a]s))} and Gamma2 = {[a*](q -> p), [a*](<a>q -> q), <a*>(q & [a]F)} are jointly unsat with voc {a, p}, yet M_G models every depth-j test-free candidate at m equiv_j v_j (166 Python checks, 20 zero-axiom Lean 4 theorems)",
+      "verifier": "contributions/2026-12-05_pdl_test_free_no_interpolation/verify_pdl_test_free_no_interpolation.py",
+      "lean_file": "contributions/2026-12-05_pdl_test_free_no_interpolation/PdlTestFreeNoInterpolation.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c985e3524394f45e174600ee0d4547b48d56598a1e4593740c07a8cdefe45813"
     }
   ],
   "updated_at": "2026-12-05T18:06:17Z",
