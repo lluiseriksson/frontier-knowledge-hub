@@ -1,0 +1,10 @@
+# Integral Algebraic K-Theory of Connective Morava K-Theory k(n) (arXiv:2607.21567)
+
+- **Authors:** Gabriel Angelini-Knoll, Haldun Özgür Bayındır, *On the integral algebraic K-theory of Morava K-theory*, arXiv:2607.21567 (`math.AT`, `math.KT`).
+- **Core Results:**
+  1. **Even-Degree Vanishing Over Algebraically Closed Fields (`Theorem mainthmevenvanish` & `Corollary overFpbar`):** For any $\mathbb{E}_1$-ring spectrum $A$ with $\pi_* A \cong \mathbb{F}_p[x_{2m}]$ ($p \nmid m > 0$) and algebraically closed $\mathbb{F}$ of characteristic $p$, proves $\pi_{2k} K_{\mathrm{rel}}(\mathbb{S}_{W(\mathbb{F})} \otimes A) = 0$ for all $k$, while $\pi_{2k+1} K_{\mathrm{rel}}$ vanishes for $k < m$ and is a bounded-$p$-torsion $p$-group for $k \ge m$. Applied to connective Morava $K$-theory $k(n)_{\bar{\mathbb{F}}_p}$ ($m = p^n - 1$, $p \nmid m$), proves $K_{2k}(k(n)_{\bar{\mathbb{F}}_p}) = 0$ and computes $K_{2k-1}(k(n)_{\bar{\mathbb{F}}_p})$ ($k \ge 1$) as countably infinite bounded-$p$-torsion groups; computes finite-field $|K_j(k(n))|$ in all $j \not\equiv 0, 1 \pmod{2p-2}$ ($p > 2$) and the ratios $|K_{2k+1}(k(n))|/|K_{2k}(k(n))|$.
+  2. **Orbit Filtration & Relative Oddness (`Theorem oddness`):** Introduces the May/orbit filtration on $\mathrm{TC}^-$ and $\mathrm{TP}$ and proves $\pi_* \mathrm{TC}^-_{\mathrm{rel}}(A)$ and $\pi_* \mathrm{TP}_{\mathrm{rel}}(A)$ are concentrated in odd degrees.
+  3. **Witt-Vector Truncations (`W(\bar{\mathbb{F}}_p)/p^n`):** Extends the computation to $W(\bar{\mathbb{F}}_p)/p^n$, proving vanishing of $K_{2k}(W(\bar{\mathbb{F}}_p)/p^n)$ and computing odd-degree cardinalities.
+- **Verification Scope:**
+  - Exact zero-float Python verifier (`verify_morava_k_integral_k_theory.py`) checking $|v_n| = 2p^n - 2$ ($p \nmid (p^n - 1)$ coprimality for all $p \ge 2, n \ge 1$), relative cutoff $|x_{2m}| = 2m \implies K_{\mathrm{rel}, 2k+1} = 0$ for $k < m$, congruences $j \not\equiv 0, 1 \pmod{2p-2}$ ($p > 2$), and Land–Tamme / DGM fiber exactness balances.
+  - Axiom-free Lean 4.36.0 formalization (`MoravaKIntegralKTheory.lean`, 20 theorems, zero `sorry`, zero `omega`, zero classical/quotient axioms).
