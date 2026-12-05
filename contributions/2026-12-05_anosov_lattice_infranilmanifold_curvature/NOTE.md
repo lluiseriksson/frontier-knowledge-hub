@@ -1,0 +1,14 @@
+# Infranilmanifold Rigidity & Curvature-Vanishing Nilradical Lemma for Higher-Rank Anosov Actions (arXiv:2611.36597)
+
+- **Source:** Homin Lee and Karin Melnick (as listed: H. Lee & A. Melnick in manuscript; verify authors: Homin Lee & Karin Melnick / H.L. & A.M.), *On the classification of volume-preserving Anosov actions by higher-rank lattices*, [arXiv:2611.36597](https://arxiv.org/abs/2611.36597).
+- **Domain:** Dynamical Systems & Differential Geometry / Higher-Rank Rigidity (Zimmer Program)
+
+## Core Technical Mechanism
+1. **No Dimension Assumption via Geometric Reconstruction (`thm:main`):** For a lattice $\Gamma < G$ in a connected simple Lie group with $\mathrm{rank}_{\mathbb{R}} G \ge 2$ and a volume-preserving $C^{2+\eta}$ action $\alpha: \Gamma \to \mathrm{Diff}^{2+\eta}(M)$ on any closed manifold containing an Anosov element $\alpha(\gamma_0)$, $\alpha$ is $C^{2+\eta'}$-conjugate (and $C^\infty$-conjugate when $\alpha$ is smooth) to an affine action on an infranilmanifold $X = \Pi \backslash N$.
+2. **Lip-to-$C^{1+\beta}$ Parallel Transport Weight Filtering (`sec5`):** Along a curve $c$ of length $\ell < 1$ tangent to a primitive restricted weight space $E^\xi$, $\Delta \simeq \mathbb{Z}^r$ conjugation forces off-diagonal parallel transport $V_\lambda \to V_\nu$ to vanish unless $\nu - \lambda = t\xi$ with $t \ge 1$, giving $O(\ell^t) \le O(\ell)$ local Lipschitz regularity and then $C^{1+\beta}$ via Butler's isometric cocycle rigidity.
+3. **Bianchi Jacobi Identity & Nilradical Curvature Annihilation (`sec6`, `sec6conclusion`):** Stabilizing $C$-orbits yields a $C_*$-reduction $P_*$ and H\"older metric connection $\widetilde{\nabla} = \nabla - S$ with constant parallel torsion $T_0$ and parallel distributional curvature $R_0 \in \Lambda^2 V^* \otimes \mathfrak{c}_*$. The Bianchi identities endow $\mathfrak{c}_* \oplus V$ with a Lie bracket whose Cartan derivation vanishes on $\mathfrak{c}_*$ and is invertible on $V$, forcing the nilradical to be $V$ so $[V, V] \subset V \implies R_0 = 0$.
+4. **Developing Map Regularity Bootstrap (`sec7`):** Integrating parallel frames on $\widetilde{M}$ yields a global diffeomorphism $H: \widetilde{M} \to N$ satisfying $dH_x = \ell_{H(x)} e_x^{-1}$, bootstrapping $C^1 \to C^{1+\beta} \to C^{2+\beta}$ ($\beta \in (0,1)$) cleanly while Bieberbach's theorem guarantees finite linear holonomy.
+
+## Files
+- `verify_anosov_lattice_infranilmanifold_curvature.py`: zero-float exact verification of higher-rank real split bounds (`SL(n,R)`, `Sp(2n,R)`, `SO(m,m)`), weight-difference integrality & scaling inequalities $\ell^t \le \ell$ for $t \ge 1$, exact nilradical/Jacobi/curvature annihilation on Heisenberg & filiform test Lie algebras over $\mathbb{Z}$, and Bianchi skew-symmetry checks.
+- `AnosovLatticeInfranilmanifoldCurvature.lean`: 20 kernel-checked theorems in Lean 4 (zero `omega`, zero bad axioms).
