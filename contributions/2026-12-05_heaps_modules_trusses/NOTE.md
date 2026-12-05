@@ -1,0 +1,10 @@
+# Homological Aspects of Heaps of Modules Over Trusses (arXiv:2607.18328)
+
+- **Authors:** Yongduo Wang, Chenyu Wang, Jian He, Dejun Wu, *Heaps of modules: homological aspects*, arXiv:2607.18328 (`math.RT`, `math.AC`, `math.KT`).
+- **Core Results:**
+  1. **Projective Heaps of $T$-Modules (`Theorem main1`, `Theorem th1, th2, th3`):** For a truss $T$ (with universal ring extension $R(T)$), proves a heap of $T$-modules $P \in T\text{-}\mathrm{HMod}$ is projective iff $\mathcal{G}_{e_p}(P)$ is a projective $R(T)$-module for every basepoint $e_p \in P$, iff $P$ is a coproduct summand of a free heap of $T$-modules, iff $\mathrm{Hom}_{TH}(P, -)$ preserves epimorphisms and every short exact sequence $K \hookrightarrow N \twoheadrightarrow P$ splits.
+  2. **BP Gorenstein Projective Objects & Dimension Equivalence (`Theorem th4`):** Introduces BasePoint-Compatible sequences and $\mathrm{TH}$-complexes to circumvent the non-abelianity of $T\text{-}\mathrm{HMod}$ (which has no zero object), proving $M$ is BP Gorenstein projective iff $\mathcal{G}_{e_m}(M)$ is Gorenstein projective over $R(T)$ for all $e_m \in M$, with functorial dimension equivalence $\mathrm{BPGpd}_{TH}(M) \le n \iff \mathrm{Ext}_{TH}^i(M, Q) = e_i$ ($i > n$) and $n$-th syzygy BP Gorenstein projectivity.
+  3. **PA Gorenstein Trusses (`Theorem rt`):** Proves a unital truss $T$ is a PA Gorenstein truss iff its universal ring $R(T)$ is an Iwanaga–Gorenstein ring.
+- **Verification Scope:**
+  - Exact zero-float Python verifier (`verify_heaps_modules_trusses.py`) checking ternary heap Mal'cev axioms ($[[a,b,c],d,e] = [a,b,[c,d,e]]$, $[a,b,b]=a=[b,b,a]$, abelian swap $[a,b,c]=[c,b,a]$, basepoint retract group law $x +_e y = [x, e, y]$ over $\mathbb{Z}/m\mathbb{Z}$), truss distributivity $a\cdot[b,c,d] = [a\cdot b, a\cdot c, a\cdot d]$ on ring congruences $c + k\mathbb{Z}$, and `Lemma le.se` interchange identities.
+  - Axiom-free Lean 4.36.0 formalization (`HeapsModulesTrusses.lean`, 20 theorems, zero `sorry`, zero `omega`, zero classical/quotient axioms).
