@@ -1,0 +1,66 @@
+{
+  "paper": "arXiv:2611.13134",
+  "title": "A Fast Algorithm for Subspace Convolution",
+  "authors": [
+    "Shlomo A. Perles",
+    "Omri Weinstein"
+  ],
+  "checks": {
+    "N_2_0_to_6": [
+      1,
+      2,
+      5,
+      16,
+      67,
+      374,
+      2825
+    ],
+    "N_3_0_to_6": [
+      1,
+      2,
+      6,
+      28,
+      212,
+      2664,
+      56632
+    ],
+    "gr4_covering_pairs": 240,
+    "Z3_invert_shape": [
+      16,
+      16
+    ],
+    "hyperplane_fourier_f2_3_match": true,
+    "hyperplane_fourier_f2_4_match": true,
+    "span_conv_f2_3_match": true,
+    "exact_span_mobius_counts": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      8,
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      8
+    ],
+    "grassmann_J2_4_2_kernel_c": [
+      "1/4",
+      "1/4",
+      "0"
+    ],
+    "grassmann_two_transforms_match_35": true,
+    "cyclotomic_orthogonality": {
+      "2": "ORTHOGONAL",
+      "3": "ORTHOGONAL",
+      "5": "ORTHOGONAL"
+    }
+  },
+  "overall": "ALL PASS"
+}
