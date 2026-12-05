@@ -167115,6 +167115,18 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "b7c635c3f777f1cb30e0e5084b9bb4243634a5533ecda19f679814597d09fe5f"
+    },
+    {
+      "id": "LEM-2026-12-05-333315902",
+      "date": "2026-12-05",
+      "paper": "arXiv:2611.41371",
+      "name": "parametric_ineq_quotient_hyperbola_closure",
+      "statement": "For integer linear inequalities `g*a*x <= b`, the parametric quotient state set `Q = {floor(b/j) + l : j in [1..|b|+1], l in [-a_+..-a_-]}` is closed under `(v - sum a_i w_i) // k` for every base `k >= 2` with `(k0*span)^2 <= b*span` and `(b/k0)^2 <= b*span`.",
+      "verifier": "contributions/2026-12-05_parametric_buchi_recognizability/verify_parametric_buchi_recognizability.py",
+      "lean_file": "contributions/2026-12-05_parametric_buchi_recognizability/ParametricBuchiRecognizability",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1f3fe585062aee34ae9dcc1caae51958ffa16c64ce1b749a7819e12d25ecf10b"
     }
   ],
   "updated_at": "2026-12-05T13:50:46Z",
