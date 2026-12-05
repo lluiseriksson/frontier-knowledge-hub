@@ -58062,6 +58062,19 @@
       "certificate_sha256": "9469f53e9c44e43fcb11f39b83ef7841ff4d12f8e4a60d00382b433e920da925",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-05-6088",
+      "date": "2026-12-05",
+      "paper": "arXiv:2403.09994",
+      "title": "Even Quantum Advice is Unlikely to Solve PP",
+      "domain": "cs.CC",
+      "status": "verified",
+      "contribution": "contributions/2026-12-05_quantum_advice_pp_collapse/NOTE.md",
+      "summary": "Fixes the subtle gap in Aaronson's CCC'06 proof by replacing QMA with oblivious YQP* and proving YQP* <= APP (hence PP-low), restoring CH collapse if PP <= BQP/qpoly and unconditional n^k fixed-polynomial BQP/qpoly lower bounds for PP. Py ALL PASS (3ddd41aa7407) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "3ddd41aa74072e34cce152fcea8d673f60d47e515dfa66682e75fe04e893127f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
   "updated_at": "2026-12-05T03:24:51Z",

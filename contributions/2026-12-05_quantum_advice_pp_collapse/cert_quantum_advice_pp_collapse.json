@@ -1,0 +1,47 @@
+{
+  "arxiv_id": "2403.09994",
+  "authors": [
+    "Justin Yirka"
+  ],
+  "cycle": 433,
+  "eigenbasis_mixture_check": {
+    "dim_2_pow_m": 16,
+    "no_ratio_exact": "4069/31690",
+    "separation_margin": "11776/15845",
+    "yes_ratio_exact": "27621/31690"
+  },
+  "marriott_watrous_markov": {
+    "p_values_tested": [
+      "3/5",
+      "4/5",
+      "9/10"
+    ],
+    "steps_verified_per_p": 12
+  },
+  "title": "Even Quantum Advice is Unlikely to Solve PP",
+  "verdict": "ALL PASS",
+  "yqp_star_in_app_gap": {
+    "m_1_to_20_all_pass": true,
+    "q10_m5_no_ub": "15607/92070",
+    "q10_m5_yes_lb": "82863/98470",
+    "q8_m4_breaks_thresholds": true,
+    "samples": {
+      "m=1,q=10": {
+        "20_100_minus_no_ub_pos": true,
+        "yes_lb_minus_84_100_pos": true
+      },
+      "m=10,q=20": {
+        "20_100_minus_no_ub_pos": true,
+        "yes_lb_minus_84_100_pos": true
+      },
+      "m=20,q=40": {
+        "20_100_minus_no_ub_pos": true,
+        "yes_lb_minus_84_100_pos": true
+      },
+      "m=5,q=10": {
+        "20_100_minus_no_ub_pos": true,
+        "yes_lb_minus_84_100_pos": true
+      }
+    }
+  }
+}
