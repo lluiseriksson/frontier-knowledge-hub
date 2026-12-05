@@ -1,0 +1,96 @@
+{
+  "arxiv_id": "2408.11931",
+  "biregular_algo": {
+    "disconnected_k4_verified": true,
+    "graphs_checked": [
+      {
+        "E": 12,
+        "V": 10,
+        "k": 3,
+        "name": "subdiv_K4"
+      },
+      {
+        "E": 18,
+        "V": 15,
+        "k": 3,
+        "name": "subdiv_K33"
+      },
+      {
+        "E": 30,
+        "V": 25,
+        "k": 3,
+        "name": "subdiv_Petersen"
+      },
+      {
+        "E": 12,
+        "V": 10,
+        "k": 3,
+        "name": "non_subdiv_C4_k3"
+      },
+      {
+        "E": 30,
+        "V": 21,
+        "k": 5,
+        "name": "subdiv_K6"
+      },
+      {
+        "E": 20,
+        "V": 15,
+        "k": 4,
+        "name": "subdiv_K5"
+      },
+      {
+        "E": 32,
+        "V": 24,
+        "k": 4,
+        "name": "subdiv_K44"
+      },
+      {
+        "E": 24,
+        "V": 18,
+        "k": 4,
+        "name": "subdiv_Octahedron"
+      },
+      {
+        "E": 42,
+        "V": 28,
+        "k": 6,
+        "name": "subdiv_K7"
+      }
+    ]
+  },
+  "cycle": 483,
+  "euler_subdivision": [
+    {
+      "E_sub": 20,
+      "V_sub": 15,
+      "k": 4,
+      "name": "K5_sub"
+    },
+    {
+      "E_sub": 32,
+      "V_sub": 24,
+      "k": 4,
+      "name": "K44_sub"
+    },
+    {
+      "E_sub": 42,
+      "V_sub": 28,
+      "k": 6,
+      "name": "K7_sub"
+    }
+  ],
+  "kk2_lemma": {
+    "k_range": [
+      3,
+      20
+    ],
+    "verified": true
+  },
+  "status": "ALL PASS",
+  "title": "Antimagic labellings of (k, 2)-bipartite biregular graphs",
+  "typos": [
+    "line1060_inverval",
+    "lines436_454_tikz_r_u_id_swap"
+  ]
+}
