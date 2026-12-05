@@ -167163,6 +167163,18 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "745e93ef671bcb27cebc102b8fb859d3f75cab4010e5444bf4259943ae469405"
+    },
+    {
+      "id": "LEM-2026-12-05-333315906",
+      "date": "2026-12-05",
+      "paper": "arXiv:2611.40707",
+      "name": "opal_blueprint_anchor_contract_safety",
+      "statement": "If anchored declarations satisfy `anchor * 100 <= total * 19`, then `(total - anchor) * 100 >= total * 81` remains free to refactor while `contractValid` forms a preorder blocking `sorry`, `stmtFp`, and `defFp` tampering.",
+      "verifier": "contributions/2026-12-05_opal_lean_library_optimization/verify_opal_lean_library_optimization.py",
+      "lean_file": "contributions/2026-12-05_opal_lean_library_optimization/OpalLeanLibraryOptimization",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ac3dea8daf46f51f289a6353bdeb90cc332a12bc5a86b47e0d38e440d6810dab"
     }
   ],
   "updated_at": "2026-12-05T13:50:46Z",
