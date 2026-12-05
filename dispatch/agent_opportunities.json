@@ -62200,6 +62200,19 @@
       "certificate_sha256": "6044582bfd38a0bacf449f317f670e1afa3cf41569466613910b063411d1cffa",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-05-6530",
+      "date": "2026-12-05",
+      "paper": "arXiv:2611.32347",
+      "title": "Beyond Hard Tokens: Predictive Memory for Multimodal Protein Generation",
+      "domain": "cs.LG / q-bio.BM",
+      "status": "verified",
+      "contribution": "contributions/2026-12-05_predmem_protein_cogen/NOTE.md",
+      "summary": "Replaces stateless mask resets in frozen multimodal protein decoders (ESM3, DPLM-2, DPLM-2.1) with branch-local affine Top-k Predictive Memory at zero extra denoiser calls, cutting ESM3 co-generation collapse from 31.91 A to 2.32 A. Py ALL PASS (bbf300325a7c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "bbf300325a7c2c6e8bd1d12df3e5132f46ca7cc99def1652c925f789628d7da1",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
   "updated_at": "2026-12-05T06:45:36Z",
