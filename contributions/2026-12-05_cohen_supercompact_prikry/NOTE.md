@@ -1,0 +1,20 @@
+# Cycle #528: Cohen Generic Sets & Projections of Supercompact Prikry Forcings (`arXiv:2611.30821`)
+
+- **Paper:** Tom Benhamou & Gabriel Goldberg, *On Cohen Generic Sets in Supercompact Prikry Extensions* ([arXiv:2611.30821](https://arxiv.org/abs/2611.30821), `math.LO`)
+- **Source Audited:** `papers/2611_30821/Final-V2.tex` (`850` lines, full read)
+
+## Key Mathematical Contributions
+1. **Main Theorem 1 (`Theorem \ref{Main Theorem 1}` / `Theorem \ref{General Main Theorem 1}`):** Assuming `\lambda > \kappa` is regular (not successor of a singular of cofinality `< \kappa`) and `\diamondsuit(S^\lambda_{\ge \kappa})`, every `< \kappa`-strategically closed (more generally `< \kappa`-diagonally distributive) forcing of size `<= \lambda` is a weak projection of `\lambda`-supercompact Prikry forcing `Pr_T(\mathcal{U})` for every normal measure `\mathcal{U}` on `P_\kappa(\lambda)`. Solves Benhamou–Thei–Weltsch's Question `(2)` (`Add(\lambda, 1)`, `Col(\kappa, \lambda)`).
+2. **Strict Hierarchy (`Prop \ref{Proposition in btween class}` & `Prop \ref{Proposition stationarity and diagonal distributivity}`):** Proves `< \kappa`-strategically closed `=> < \kappa`-diagonally distributive `=> \kappa`-distributive`, and proves `< \kappa`-diagonal distributivity preserves stationary subsets of `S^\lambda_{<\kappa}`.
+3. **Main Theorem 2 (`Theorem \ref{theorem: kappa fat no projection}`):** Refutes Question `(1)` at `\lambda = \kappa^+`: shooting a club through a `\kappa`-fat stationary set `S` whose complement in `S^{\kappa^+}_{<\kappa}` is stationary (`Krueger`) gives a `\kappa`-distributive forcing `Q(S)` of size `\kappa^+` that cannot be a projection of `Pr(\mathcal{U})` (via `Central Lemma` on iterated ultrapowers & block-growth contradiction).
+4. **Singular-Limit Obstruction (`Sec 5`, `Theorem 5.3`):** At singular limits `\lambda` of `\lambda`-strongly compact cardinals (`\kappa > \text{cf}(\lambda)`), `Pr(\mathcal{U})` has no `\lambda^+`-distributive atomless projection (`Add(\lambda^+, 1)` fails) via finest partition stabilization (`Lemma \ref{lma:finest_partition}`) and Boolean ultrapower approximation (`Lemma \ref{lma:no_indecomp_uf}`).
+
+## Full TeX Source Audit (`Final-V2.tex`, `850` lines)
+- **Lines 136–138 vs Lines 839–846 (CRITICAL UNPROVEN ANNOUNCED THEOREMS):** `Introduction` (`theoremint` on line 137) announces that relative to infinitely many supercompact cardinals, it is independent whether `Add(\kappa^{+\omega+1}, 1)` projects from `\kappa^{+\omega+1}`-supercompact Prikry forcing; however, the ONLY theorems proving the negative and positive independence claims at `\kappa^{+\omega+1}` in Section 5 (`lines 839–846`) are completely commented out with `%`, leaving `theoremint` unproved in the compiled manuscript!
+- **Line 160 (`Remark` poset orientation flip):** Writes `"dense above \pi(p)"` and `"dense in \mathbb{P} above p"` even though `Definition \ref{def: projections}` (`lines 151, 156`) uses the `q <= p` (`stronger-is-smaller`) forcing convention (and commented proof line 163 flips between `<=` and `>=`).
+- **Lines 689 & 692 (`D(Q(S))` vs `\mathcal{D}(Q(S))`):** Drops `\mathcal` on the filter notation `j''D(Q(S))` vs `j''\mathcal{D}(Q(S))` (`line 622`).
+- **Line 118 (statement vs prose):** Text states `"brought down to \lambda-strongly compact Prikry"`, while `Theorem \ref{distributive forcing can be a projection}` still states `"Suppose \kappa is 2^\lambda-strongly compact"`.
+
+## Verification Artifacts
+- `verify_cohen_supercompact_prikry.py`: Pure-stdlib zero-float verifier (`python -W error`) checking finite forcing weak-projection & strict-projection axioms + orientation-flip counterexample (`line 160`), Magidor order `\prec` & normal tree pruning `A \in \mathcal{U}` (`Claim 2.13`), finite two-player strategy separation, Rudin–Keisler / Kat\v{e}tov transitivity (`Def 2.8`), Boolean antichain refinement stabilization (`Lemma \ref{lma:finest_partition}`), and iterated Prikry block bounds (`line 729`).
+- `CohenSupercompactPrikry.lean`: `20` constructive zero-axiom Lean 4.36.0 theorems (`0 sorry`, `0 warnings`, `0 Classical.choice`, `0 Quot.sound`).
