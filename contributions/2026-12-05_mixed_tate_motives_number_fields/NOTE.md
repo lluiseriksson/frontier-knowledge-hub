@@ -1,0 +1,8 @@
+# Mixed Tate Motives over Number Fields (arXiv:2608.26392)
+
+- **Authors:** Alexander Kupers (UToronto Scarborough), Daniil Rudenko (University of Chicago), Ismael Sierra (University of Toronto)
+- **Core Results:**
+  - **Goncharov-Motivic Lie Coalgebra Isomorphism & Universality (`Theorem thm:polyl-iso-number-field`, `Corollary cor:goncharov-universality`):** For every number field `F`, proves the motivic realisation `r^{MTM}: G(F) -> L^{MTM}(F)` is a canonical isomorphism of graded Lie coalgebras (`Comod^{fd}_{G(F)} ~= MTM_Q(F)`), establishing the **Goncharov universality conjecture** (every framed mixed Tate motive / period over `F` is a linear combination of motivic multiple polylogarithms over `F`).
+  - **Zagier-Type Dedekind Zeta Formula (`Corollary cor:zagier`):** Shows `ker(delta: G_n(F) -> Lambda^2 G(F))` has dimension `d_n` (`r_1 + r_2` odd / `r_2` even) and for any basis `xi_1..xi_{d_n}`, `zeta_F(n) ~_{Q^x} (pi^{n([F:Q] - d_n)} / sqrt(|D_F|)) * det(p_R(sigma_j(xi_i)))`.
+  - **Explicit Polylogarithmic Borel Cocycles (`Theorems thm:borel-cocycles`, `athm: borel explicit`):** Constructs inhomogeneous cocycles for all Borel classes `Bo_{n, 2n-1} in H^{2n-1}(GL_n(C); R)` via Goncharov cocycles and cluster Grassmannian polylogarithms `G^{Li}_n`.
+- **Verification:** `verify_mixed_tate_motives_number_fields.py` + `MixedTateMotivesNumberFields.lean` (20 theorems, 0 bad axioms, Lean 4.36.0).
