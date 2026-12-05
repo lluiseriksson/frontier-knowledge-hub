@@ -1,0 +1,14 @@
+# Prescribed Matrix Size & Sharp Overlap Exponents for UHF Brauer Classes (arXiv:2611.29404)
+
+- **Source:** Andrei V. Ershov, *Prescribed matrix size for UHF Brauer classes on suspensions*, [arXiv:2611.29404](https://arxiv.org/abs/2611.29404).
+- **Domain:** Algebraic Topology & Operator Algebras / Topological Brauer Groups
+
+## Core Technical Mechanism
+1. **Exact Fixed-Size Stabilization Criterion (`thm:main`, `cor:orders`):** For a connected finite CW complex $Y$, UHF algebra $L = M_{l^\infty}$ ($l \ge 2$), and $k \ge 1$ with $\gcd(k, l) = 1$, a stable $L$-twist on $\Sigma Y$ with normalized clutching invariant $1 + x \in 1 + \widetilde{K}^0(Y) \otimes \mathbb{Z}[1/l]$ stabilizes a unital $M_k(L)$-bundle if and only if $k x = 0$ additively (least admissible size = additive order of $x$, divisibility condition $a \mid s$). Any equatorial overlap stage $N \ge 0$ satisfying $2 l^N \ge \dim Y$ admits a two-patch span $M_k(\mathbb{C}) \to M_{k l^N}(\mathbb{C}) \leftarrow M_k(\mathbb{C})$.
+2. **Multiplicity Bundle Clutching Formula (`lem:mult`, `prop:span`):** A continuous frame family $f: Y \to \mathrm{Emb}(M_k, M_{kt})$ ($t = l^N$) induces a rank-$t$ multiplicity bundle $\eta_f$ and unitary trivialization $\mathbb{C}^k \otimes \eta_f \simeq \mathbb{C}^{kt}$, yielding clutching invariant $u = ([\eta_{f_+}]/t)^{-1}([\eta_{f_-}]/t)$ ($k u = k$).
+3. **Sharp Overlap Exponent on Moore Spaces (`thm:moore`, `thm:sharp-moore`):** On $Y = S^{2m-1} \cup_p e^{2m}$ ($m \ge 2$, prime $p \ge m$ with $p \nmid l$), Bott integrality $c_m(b) = \pm (m-1)!\, z$ remains invertible mod $p$ since $p \nmid (m-1)!$, forcing any nontrivial span at cone size $p$ to have multiplicity rank $t = l^N \ge m$, so $N_{\min} = \lceil \log_l m \rceil$ exactly (e.g., $l=2, p=m=3 \implies M_{12}$ at $N=2$, excluding $M_6$ at $N=1$ and any ordinary matrix bundle).
+4. **Period--Size Gap on $\Sigma \mathbf{RP}^{2d}$ (`prop:projective`):** For odd $l$ and $Y = \mathbf{RP}^{2d}$, the complexification $\lambda$ of the tautological real line obeys $\lambda^{\otimes 2} \cong \mathbf{1}$ (multiplicative period $2$), while $a = [\lambda] - 1 \in \widetilde{K}^0(\mathbf{RP}^{2d}) \cong \mathbb{Z}/2^d$ forces least unital size $2^d$ (attained already at $N = 0$ since $2d \le 2 \cdot 2^d$).
+
+## Files
+- `verify_uhf_brauer_matrix_size_suspensions.py`: zero-float exact verification of $M_k(L)$ additive-order divisibility, $2 l^N \ge \dim Y$ stable-range thresholds, Bott integrality $(m-1)! \not\equiv 0 \pmod p$ for $p \ge m$, sharp overlap exponent $N_{\min} = \lceil \log_l m \rceil$, $KU[1/l]^0$ rank-divisibility exact sequence $\delta(a, b) = (a-b, -bg)$, and $\Sigma \mathbf{RP}^{2d}$ period-$2$ vs least-size-$2^d$ growth.
+- `UhfBrauerMatrixSizeSuspensions.lean`: 20 kernel-checked theorems in Lean 4 (zero `omega`, zero bad axioms).
