@@ -1,0 +1,21 @@
+# Cycle #535: A Logic of Strong Contingency (`arXiv:2611.29182`)
+
+- **Paper:** Jie Fan (Institute of Philosophy, CAS & UCAS), *A logic of strong contingency* ([arXiv:2611.29182](https://arxiv.org/abs/2611.29182), `math.LO`)
+- **Source Audited:** `papers/2611_29182/main.tex` (`971` lines, full read)
+
+## Key Mathematical Contributions
+1. **Strong Contingency & Weak Non-Contingency (`Sec 2–3`, `Prop 3`):** Defines $\trianglecdot\phi$ (weak non-contingency: all *other* accessible worlds agree on $\phi$) and dual $\downtrianglecdot\phi = \neg\trianglecdot\phi$ (strong contingency). Shows $\trianglecdot\phi \leftrightarrow \boxdot\phi \vee \boxdot\neg\phi$, almost-definability $\neg\trianglecdot\psi \to (\boxdot\phi \leftrightarrow \trianglecdot\phi \land \trianglecdot(\psi \to \phi))$, $\trianglecdot$-bisimulation (guarding Zig/Zag by a distinct-value sibling precondition), and a Hennessy–Milner theorem on image-finite models.
+2. **Expressivity & Undefinability (`Sec 4`, `Props 7–16`):** Proves $\mathcal{L}(\trianglecdot) \asymp \mathcal{L}(\Delta)[\mathbb{S}5]$, $\mathcal{L}(\trianglecdot) \asymp \mathcal{L}(\Box)[\mathbb{S}5]$, and $\mathcal{L}(\trianglecdot) < \mathcal{L}(\boxdot)[\mathbb{S}5]$. Using `Fact 15` (if $|\{u \neq w : wRu\}| < 2$ everywhere then $\mathcal{F} \models \trianglecdot\phi$), proves seriality, reflexivity, transitivity, symmetry, and Euclideanity are all undefinable in $\mathcal{L}(\trianglecdot)$.
+3. **Irreflexive Reduction & Complete Axiomatizations (`Sec 5–7`):** Proves invariance under irreflexive reduction $\mathcal{F}^{-T}$ and collapses $\mathbf{K}^{\trianglecdot}$ completeness over any $T \subseteq X$ (and $\mathbf{KB}^{\trianglecdot}$ over $TB \subseteq X \subseteq B$) to $\mathbf{K}^{\Delta}$ (resp. $\mathbf{KB}^{\Delta}$) via the `W × {+,-}` irreflexivization embedding, while showing $\Delta$-axioms for reflexivity, transitivity, and Euclideanity fail to transfer under $(\cdot)^{\trianglecdot}$.
+
+## Full TeX Source Audit (`main.tex`, `971` lines)
+- Verified every bisimulation proof, irreflexive double-copy equivalence $(\heartsuit)$, soundness/completeness reduction diagram, and non-transfer countermodel ($\M_1, \M_2, \M_3$).
+- **Notable Source Errata Caught:**
+  - `line 857` (Non-transfer countermodel $\M_2$ for transitivity, `Sec 7`): the xymatrix $\M_2$ depicts $w_2 \leftrightarrow v_2$ and $w_2 \to u_2$, $v_2 \to u_2$ **without self-loops** on $w_2, v_2$. Because $w_2 R v_2$ and $v_2 R w_2$ hold without $w_2 R w_2$ or $v_2 R v_2$, $\M_2$ as drawn is **not transitive**! Adding reflexive self-loops $(w_2, w_2), (v_2, v_2)$ restores transitivity and—by Prop `invariant-ir`—preserves all $\mathcal{L}(\trianglecdot)$ evaluations, keeping the counterexample valid.
+  - `line 460` (`Prop prop.trianglecdot-delta-s5`): defines `Z = {(w, w')}` on the disjoint union without diagonal pairs `(u, u), (u', u')`. Under strict `Def. 2` (`(u, v) \notin Z`), taking `u = v` triggers `Zig` via `(u, u) \notin Z`, requiring an unused `x'` with `u Z x'`. Extending `Z` with diagonal identity pairs `{(x, x)}` restores the intended $\trianglecdot$-bisimulation cleanly.
+  - `line 558` (`Sec 5`): refers to `"reflexive reduction"` where `"irreflexive reduction"` is meant (as in `Def. 17`).
+  - `line 682` (`Thm thm.comp-kdelta-irreflexive`): writes `x, y \in S'` instead of `W'`.
+
+## Verification Artifacts
+- `verify_strong_contingency_modal_logic.py`: Pure-stdlib zero-float verifier (`python3 -W error`) exhaustively checking almost-definability, $\Delta \to \trianglecdot$, irreflexive-reduction equivalence, and all 3 axioms across ALL `512` 3-world Kripke frames, verifying $\mathcal{S}5$ bisimulations & non-bisimilarities, Fact 15 frame undefinability, `W × {+,-}` irreflexivization, and $\M_1, \M_2^{\text{orig}}$ (missing self-loops detected) vs $\M_2^{\text{trans}}, \M_3$.
+- `StrongContingencyModalLogic.lean`: `20` constructive zero-axiom Lean 4.36.0 theorems (`0 sorry`, `0 warnings`, `0 Classical.choice`, `0 Quot.sound`) proving general validities (`almost-definability`, `Fact 15`, irreflexive equivalence, and all 3 $\mathbf{K}^{\trianglecdot}$ axioms $\trianglecdot\text{Con}, \trianglecdot\text{Dis}, \trianglecdot\leftrightarrow$) alongside explicit countermodels (`t08–t12`, `t17–t19`).
