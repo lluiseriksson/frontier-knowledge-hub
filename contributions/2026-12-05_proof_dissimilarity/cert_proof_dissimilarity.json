@@ -1,0 +1,90 @@
+{
+  "arxiv": "2611.31811",
+  "author": "Nikolaos Nikolaou",
+  "herbrand_1024": {
+    "ef1_exact_matches": 1024,
+    "ef2_exact_matches": 0,
+    "eg_exact_matches": 164,
+    "eg_exact_rate": "41/256",
+    "sample_23": {
+      "prod_S": 6,
+      "w_E": 7,
+      "w_F1": 7,
+      "w_F2": 13,
+      "w_G": 5
+    },
+    "sample_2357": {
+      "prod_S": 210,
+      "trace_G": [
+        3,
+        5,
+        17
+      ],
+      "w_E": 211,
+      "w_F1": 211,
+      "w_F2": 421,
+      "w_G": 17
+    },
+    "subsets_tested": 1024
+  },
+  "overall": "ALL PASS",
+  "properties_and_lean": {
+    "closure_invariants": {
+      "gauss": 3803,
+      "primes": 5435,
+      "sqrt2": 5030
+    },
+    "lean_full_order_winners": [
+      "Dependency-GED",
+      "Dependency-Jaccard",
+      "NCD-term",
+      "NF-TED",
+      "Rule-profile"
+    ],
+    "lean_top_metrics": [
+      "Dependency-GED",
+      "Dependency-Jaccard"
+    ],
+    "lean_top_score_halfpts": 18,
+    "shortest_2cell_L14_dist": "14/15",
+    "shortest_2cell_L14_sim": "1/15",
+    "total_lean_nf_nodes": 58266,
+    "total_lean_tokens": 3701,
+    "total_toy_reducts": 530,
+    "total_toy_tokens": 480,
+    "toy_top_metrics": [
+      "Dependency-GED",
+      "Dependency-Jaccard",
+      "MSC-EMD"
+    ],
+    "toy_top_score_halfpts": 19
+  },
+  "title": "How Far Apart Are Two Proofs? Measuring Proof Dissimilarity in a Proof Kernel and in Lean/Mathlib",
+  "triangle_and_similarity": {
+    "max_rounding_gap_pm": 5,
+    "metrics_count": 19,
+    "toy_full_order_count": 9,
+    "toy_full_order_metrics": [
+      "Rule-profile",
+      "Flow-linking",
+      "Signature",
+      "Dependency-Jaccard",
+      "Dependency-GED",
+      "MSC-EMD",
+      "Size-ratio",
+      "NCD-term",
+      "NCD-text"
+    ],
+    "triangle_pass_count": 19,
+    "triples_per_metric": 125,
+    "ultrametric_metrics": [
+      "Hypothesis-usage",
+      "Axiomatic-strength",
+      "Herbrand-witness",
+      "Query-trace",
+      "Witness-magnitude",
+      "Shortest 2-cell",
+      "Identification-level"
+    ]
+  }
+}
