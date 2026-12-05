@@ -137399,6 +137399,18 @@
       "sha256_16": "43ebb0478dfad540",
       "status": "verified_python_and_lean4",
       "date": "2026-12-03"
+    },
+    {
+      "id": "LEM-2026-12-04-333315776",
+      "date": "2026-12-04",
+      "paper": "arXiv:2611.38941",
+      "name": "boolean_derivative_maximal_anf_correspondence",
+      "statement": "For every Boolean function f:{0,1}^n->{0,1} and subset S subseteq [n], D_S f === 1 identically iff S is inclusion-maximal in the F_2 Mobius ANF support supp(f), making fixed-K bounded depth BCD_K coNP-complete and BCD_n NP-complete.",
+      "verifier": "contributions/2026-12-04_boolean_derivative_certificates/verify_boolean_derivative_certificates.py",
+      "lean_file": "contributions/2026-12-04_boolean_derivative_certificates/BooleanDerivativeCertificates.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3d05bba36f1cf376567cbe33aa4fb9f5b75868d204ef5ca790978953e10ab5e1"
     }
   ],
   "updated_at": "2026-12-05T03:24:51Z",

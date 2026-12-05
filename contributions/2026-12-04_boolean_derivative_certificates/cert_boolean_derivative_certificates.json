@@ -1,0 +1,175 @@
+{
+  "arxiv_id": "2611.38941",
+  "checks": {
+    "1_and_2_correspondence_and_examples": {
+      "rows": [
+        {
+          "delta_partial": null,
+          "label": "const_0",
+          "maximal_supp": [],
+          "n": 3,
+          "nonempty_certs": [],
+          "supp_size": 0
+        },
+        {
+          "delta_partial": null,
+          "label": "const_1",
+          "maximal_supp": [
+            0
+          ],
+          "n": 3,
+          "nonempty_certs": [],
+          "supp_size": 1
+        },
+        {
+          "delta_partial": 1,
+          "label": "linear_x0_xor_x2",
+          "maximal_supp": [
+            1,
+            4
+          ],
+          "n": 3,
+          "nonempty_certs": [
+            1,
+            4
+          ],
+          "supp_size": 2
+        },
+        {
+          "delta_partial": 3,
+          "label": "and_3",
+          "maximal_supp": [
+            7
+          ],
+          "n": 3,
+          "nonempty_certs": [
+            7
+          ],
+          "supp_size": 1
+        },
+        {
+          "delta_partial": 2,
+          "label": "maj_3",
+          "maximal_supp": [
+            3,
+            5,
+            6
+          ],
+          "n": 3,
+          "nonempty_certs": [
+            3,
+            5,
+            6
+          ],
+          "supp_size": 3
+        },
+        {
+          "delta_partial": 3,
+          "label": "or_3",
+          "maximal_supp": [
+            7
+          ],
+          "n": 3,
+          "nonempty_certs": [
+            7
+          ],
+          "supp_size": 7
+        },
+        {
+          "delta_partial": 3,
+          "label": "mixed_nonmax_x01_xor_x012",
+          "maximal_supp": [
+            7
+          ],
+          "n": 3,
+          "nonempty_certs": [
+            7
+          ],
+          "supp_size": 2
+        },
+        {
+          "delta_partial": 2,
+          "label": "bent_4var_x0x1_xor_x2x3",
+          "maximal_supp": [
+            3,
+            12
+          ],
+          "n": 4,
+          "nonempty_certs": [
+            3,
+            12
+          ],
+          "supp_size": 2
+        }
+      ],
+      "status": "PASS"
+    },
+    "3_conp_fixed_k_taut_reduction": {
+      "nontaut_or_res": {
+        "delta_partial": 4,
+        "label": "conp_nontaut_K2",
+        "maximal_supp": [
+          15
+        ],
+        "n": 4,
+        "nonempty_certs": [
+          15
+        ],
+        "supp_size": 3
+      },
+      "nontaut_xor_res": {
+        "delta_partial": 3,
+        "label": "conp_nontaut_xor_K2",
+        "maximal_supp": [
+          7,
+          11
+        ],
+        "n": 4,
+        "nonempty_certs": [
+          7,
+          11
+        ],
+        "supp_size": 2
+      },
+      "status": "PASS",
+      "taut_res": {
+        "delta_partial": 2,
+        "label": "conp_taut_K2",
+        "maximal_supp": [
+          3
+        ],
+        "n": 4,
+        "nonempty_certs": [
+          3
+        ],
+        "supp_size": 1
+      }
+    },
+    "4_np_k_eq_n_sat_reduction": {
+      "sat_res": {
+        "delta_partial": 3,
+        "label": "np_sat_k3",
+        "maximal_supp": [
+          7
+        ],
+        "n": 3,
+        "nonempty_certs": [
+          7
+        ],
+        "supp_size": 2
+      },
+      "status": "PASS",
+      "unsat_res": {
+        "delta_partial": null,
+        "label": "np_unsat_k3",
+        "maximal_supp": [],
+        "n": 3,
+        "nonempty_certs": [],
+        "supp_size": 0
+      }
+    }
+  },
+  "cycle": 416,
+  "overall": "PASS",
+  "title": "Boolean Derivative Certificates and Maximal ANF Terms"
+}
