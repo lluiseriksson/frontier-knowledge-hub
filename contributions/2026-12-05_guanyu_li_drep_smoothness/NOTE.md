@@ -1,0 +1,10 @@
+# Derived Representation Schemes & Smoothness With Arbitrary Coefficients (arXiv:2607.19654)
+
+- **Author:** Guanyu Li, *Derived representation schemes with arbitrary coefficients and associative smoothness*, arXiv:2607.19654 (`math.AG`, `math.KT`, `math.RA`).
+- **Core Results:**
+  1. **Higher Representation Homology Vanishing (`Theorem Thm` / `Thm_SmoothnessHigherVanishing`):** Replacing matrix algebras $\mathrm{End}_k(V)$ by arbitrary finite-dimensional associative $k$-algebras $M$ (via coalgebra dual $C = M^*$ adjunction $(-)_C : \mathrm{DGA}_k \rightleftarrows \mathrm{CDGA}_k : \mathrm{Hom}_k(C,-)$), proves via cotangent complexes and Neeman fiberwise detection that $\mathrm{HR}_i(A, M) = 0$ for all $i > 0$ whenever $A$ is finitely generated formally smooth over $k$ ($\mathrm{char}\,k = 0$), applying e.g. to universal enveloping algebras $U\mathfrak{g}$.
+  2. **Non-Matrix Detection of Nonsmoothness (`Example_QuantumPlane, Example_JordanPlane`):** Exhibits explicit nonsmooth algebras where matrix representation homology fails to detect singularities while upper-triangular nilpotent coefficients $(\mathfrak{n}_3)_+$ produce $\mathrm{HR}_1(k[x,y]_q, (\mathfrak{n}_3)_+) \neq 0$ and $\mathrm{HR}_1(k\langle x,y\rangle/(yx-xy-x^2), (\mathfrak{n}_3)_+) \neq 0$.
+  3. **Complete Characterization for Finite-Dimensional Algebras (`Proposition Prop_FinDimAlg`):** Over an algebraically closed field $k$ ($\mathrm{char}\,k = 0$), a finite-dimensional $k$-algebra $A$ is formally smooth iff $\mathrm{HR}_i(A, M) = 0$ for all $i > 0$ and every finite-dimensional algebra $M$.
+- **Verification Scope:**
+  - Exact zero-float Python verifier (`verify_guanyu_li_drep_smoothness.py`) testing $(-)_C$ commutative abelianization dimensions on free algebras $T_k(V)_C \cong \mathrm{Sym}_k(V \otimes C)$, upper-triangular nilpotent algebra $(\mathfrak{n}_3)_+$ ($x^3 = 0$ nilpotence & Jordan-plane defect $[y, x] = x^2$), and quantum-plane non-smoothness relations $xy = qyx$ with $q \neq 1$.
+  - Axiom-free Lean 4.36.0 formalization (`GuanyuLiDrepSmoothness.lean`, 20 theorems, zero `sorry`, zero `omega`, zero classical/quotient axioms).
