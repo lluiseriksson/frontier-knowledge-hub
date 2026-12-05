@@ -1,0 +1,14 @@
+# $RO(C_{p^n})$-Graded Tambara Functor & Tate Compression of Perfectoid $\mathrm{THH}$ (arXiv:2611.26155)
+
+- **Source:** Dongming Zhang, *The $RO(C_{p^n})$-graded Tambara functor of perfectoid $\mathrm{THH}$*, [arXiv:2611.26155](https://arxiv.org/abs/2611.26155).
+- **Domain:** Algebraic Topology & $p$-Adic Hodge Theory / Equivariant Cyclotomic Spectra
+
+## Core Technical Mechanism
+1. **Tate Compression Pullback & Incidence Fiber (`prop:compression`, `eq:tate-compression`):** Putting $X_R = \mathrm{THH}(R; \mathbb{Z}_p) = \mathrm{holim}_m \mathrm{THH}(HR)/p^m$ for a perfect $\mathbb{F}_p$-algebra or nonzero $p$-torsionfree perfectoid ring $R$, geometric fixed points $\Phi^{C_{p^i}}(S^V \wedge X_R) \simeq S^{V^{C_{p^i}}} \wedge \Phi^{C_{p^i}} X_R$ remain bounded below ($\pi_k = 0$ for $k < \dim_{\mathbb{R}} V^{C_{p^i}}$), yielding the iterated homotopy limit decomposition $X \simeq \mathrm{fib}(\Delta: (\prod_{i<n} X^{h_i}) \times X^{\Phi_n} \to \prod_{i<n} X^{t_i})$ for all $V \in RO(C_{p^n})$.
+2. **Witt Vector & Breuil--Kisin Perfect Prism Grading (`sec:introduction`):** Over perfect $\mathbb{F}_p$-algebras, $\pi_0 \mathrm{TR}^{n+1}(R; \mathbb{Z}_p) \cong W_{n+1}(R)$ extends across all real representation degrees via Euler localization of $H\underline{\mathbb{Z}}$; over $p$-torsionfree perfectoid rings with perfect prism $(A = W(R^\flat), I_0 = \ker \theta, I_j = \varphi^j(I_0))$, Bott/period generators satisfy $\pi_2 \mathrm{TP}(R; \mathbb{Z}_p) \cong B$ and $\pi_2 \mathrm{TC}^-(R; \mathbb{Z}_p) \cong I_0 B$.
+3. **Complete $RO(C_{p^n})$-Tambara Structure Including Odd Sign Degrees at $p = 2$ (`thm:main`):** Resolves products, restrictions ($\res$), transfers ($\tr$), Weyl conjugations, cyclotomic restrictions ($R_{\mathrm{cyc}}$), and genuine norms for every subgroup $H \le C_{p^n}$ and every $V \in RO(H)$—including degrees with odd sign-representation multiplicity at $p = 2$ distinguishing *natural* ($\dim V^H \in 2\mathbb{Z}$) from *shifted* orbits.
+4. **Frobenius / Verschiebung / Cyclotomic Operations on $\mathrm{TR}^{n+1}$:** Identifies $F, R: \mathrm{TR}^{n+1}(R; \mathbb{Z}_p) \to \mathrm{TR}^n(R; \mathbb{Z}_p)$ and $V: \mathrm{TR}^n \to \mathrm{TR}^{n+1}$ at homotopy level directly with $\res$, $R_{\mathrm{cyc}}$, and $\tr$ across the finite-cyclic fixed-point tower converging to $\mathrm{TC}(R; \mathbb{Z}_p)$.
+
+## Files
+- `verify_perfectoid_thh_ro_tambara.py`: zero-float exact verification of $C_{p^n}$ representation dimension tables ($\dim V^H$ parity for $p=2$ sign rep & $p$ odd), Tate compression vertex/edge incidence balance ($n+1$ vertices vs $n$ Tate edges), subgroup lattice sizes $n+1$ in $C_{p^n}$, and Witt vector length/truncation & Breuil-Kisin Frobenius shift arithmetic.
+- `PerfectoidThhRoTambara.lean`: 20 kernel-checked theorems in Lean 4 (zero `omega`, zero bad axioms).
