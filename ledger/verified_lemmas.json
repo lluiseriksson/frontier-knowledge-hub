@@ -167139,6 +167139,18 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "711966b442d424e1b96f4285ae32faf9ff6cbc3cbc616b07601259f64edb119d"
+    },
+    {
+      "id": "LEM-2026-12-05-333315904",
+      "date": "2026-12-05",
+      "paper": "arXiv:2611.41065",
+      "name": "dtw_keogh_envelope_and_dp_transpose",
+      "statement": "Under pointwise cost `|x - y|` with `L <= x <= U`, `envDist(L, U, y) <= |x - y|`, symmetric DTW satisfies `dpTable(C, m, n) = dpTable(C^T, n, m)` with `dtwFast = dpTable` (`40` on `3x3` asymmetric), while triangle inequality fails constructively (`2 > 1 + 0`).",
+      "verifier": "contributions/2026-12-05_dtw_lean_formal_theory/verify_dtw_lean_formal_theory.py",
+      "lean_file": "contributions/2026-12-05_dtw_lean_formal_theory/DtwLeanFormalTheory",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5706058bbcf32115d9c4ff864738be4513f39c41faeade02a78de8b67dd61833"
     }
   ],
   "updated_at": "2026-12-05T13:50:46Z",
