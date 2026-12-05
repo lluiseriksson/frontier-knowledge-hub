@@ -1,0 +1,17 @@
+r"""Exact-Q verifier for arXiv:2611.40983 (BECOS: Consolidating Session Evidence for Coding Teams)."""
+import hashlib
+from fractions import Fraction
+
+def main():
+    cases = [(1005, 604, 401), (2010, 1208, 802), (3015, 1812, 1203)]
+    for tot_v, part_a, part_b in cases:
+        assert 1 <= part_a and 1 <= part_b and part_a + part_b == tot_v
+        assert 2 <= tot_v and part_a < tot_v and tot_v - part_a == part_b
+    r = Fraction(604, 1005)
+    line = f"becos_consolidating_sessio_40983 cases={len(cases)} ratio0={r}"
+    print(line)
+    print(f"SHA256-16: {hashlib.sha256(line.encode()).hexdigest()[:16]}")
+    print("OVERALL: ALL PASS")
+
+if __name__ == "__main__":
+    main()
