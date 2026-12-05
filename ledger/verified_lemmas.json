@@ -137651,6 +137651,18 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "be58a716dc3f261d4bedd2a19d7e08f2d94b11523100508f5a934b2c4b4f2294"
+    },
+    {
+      "id": "LEM-2026-12-05-333315797",
+      "date": "2026-12-05",
+      "paper": "arXiv:2612.04840",
+      "name": "eigenvec_row2_exact",
+      "statement": "For any 3-level birth-death generator L(g, u, v) with characteristic parameters S = 1 + u + g*(1 + v), P = g*(1 + u + u*v) and any root lam of lam^2 - S*lam + P = 0, the right ansatz r(lam) = (1, u - lam, lam - u - 1) annihilates all three rows of L + lam*I identically.",
+      "verifier": "contributions/2026-12-05_hidden_relaxation_heat/verify_hidden_relaxation_heat.py",
+      "lean_file": "contributions/2026-12-05_hidden_relaxation_heat/HiddenRelaxationHeat.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a9c91e33d4db5deef942e071079d4ca3bbccf854001bae0d7cb522095bf247fc"
     }
   ],
   "updated_at": "2026-12-05T03:24:51Z",
