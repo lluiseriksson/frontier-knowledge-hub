@@ -1,0 +1,9 @@
+# Schubert Calculus and Quadratic Threshold for Uniform Property $\Gamma$ (arXiv:2606.12188)
+
+- **Author:** Andrew S. Toms (Purdue University), *Schubert Calculus and Uniform Property $\Gamma$*, arXiv:2606.12188 (`math.OA`, `math.KT`).
+- **Core Results:**
+  1. **Counterexample to Universal Uniform Property $\Gamma$ (`Theorem simplenogamma`, Negatively Resolving STW Problem XIX):** Constructs a unital simple separable nuclear non-elementary AH $C^*$-algebra $A = \varinjlim q_i(C(X_i) \otimes \mathcal{K})q_i$ **without** uniform property $\Gamma$ by propagating a Thom–Porteous degeneracy-locus obstruction across an inductive limit of Grassmannians so projections matching on all designated traces remain non-Murray–von-Neumann equivalent in the uniform tracial completion.
+  2. **Sharp Quadratic Dimension-Growth Threshold (`Equation dgupper`, `ggrowth`):** Shows the Thom–Porteous obstruction between equal-rank vector bundles over Grassmannians forces rank loss of codimension quadratic in the dropped rank, placing $A$ at $\liminf \frac{\dim(X_i)}{(\mathrm{rank}\,q_i)^2} > 0$, which combined with Kessinger–Toms ($\liminf \frac{\dim(X_i)}{(\mathrm{rank}\,q_i)^2} = 0 \implies$ uniform property $\Gamma$) establishes **quadratic dimension growth** as the exact geometric threshold where uniform property $\Gamma$ first fails.
+- **Verification Scope:**
+  - Exact zero-float Python verifier (`verify_toms_schubert_property_gamma.py`) checking Grassmannian dimension $d \cdot (N - d)$, Thom–Porteous Giambelli/degeneracy codimension $(m - r)(n - r)$ quadratic growth for equal-rank $m = n$ bundles ($\Delta_{\text{rank}}^2$), and quadratic dimension-growth ratios $\dim(X_i)/\mathrm{rank}(q_i)^2$ via exact `Fraction`.
+  - Axiom-free Lean 4.36.0 formalization (`TomsSchubertPropertyGamma.lean`, 20 theorems, zero `sorry`, zero `omega`, zero classical/quotient axioms).
