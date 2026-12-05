@@ -1,0 +1,14 @@
+# Elementary Factorization for Continuous & Banach Special Orthogonal Matrices (arXiv:2611.27838)
+
+- **Source:** Gaofeng Huang and Phan Quoc Bao Tran, *Elementary Factorization for Continuous Orthogonal Matrices*, [arXiv:2611.27838](https://arxiv.org/abs/2611.27838).
+- **Domain:** Algebraic $K$-Theory & Topological Matrix Groups / Banach Algebras
+
+## Core Technical Mechanism
+1. **Bounded-Length Continuous Orthogonal Factorization (`cont-factorization`, `sec-eleMat`):** For any integer $m \ge 3$ and normal topological space $X$ of finite covering dimension $d \ge 0$, every nullhomotopic continuous map $f: X \to \mathrm{SO}_m(\mathbb{C}, S_m)$ decomposes as a product of at most $L(m, d)$ elementary orthogonal matrices over $\mathcal{C}(X)$ (the bound fails for $m = 2$ since $\mathrm{SO}_2(\mathbb{C}, S_2) \cong \mathbb{C}^*$ admits no nontrivial unipotent orthogonal factors). The same elementary generation theorem holds for every nullhomotopic matrix in $\mathrm{SO}_m(R, S_m)$ over any unital commutative Banach algebra $R$.
+2. **Even Bilinear Split $S_{2n} = \begin{pmatrix} 0 & I_n \\ I_n & 0 \end{pmatrix}$:** Elementary orthogonal generators $K_{ij}(a) = \mathrm{diag}(I_n + a E_{ij}, I_n - a E_{ji})$ ($i \neq j$), $F_{ij}(a) = \begin{pmatrix} I_n & 0 \\ a(E_{ij} - E_{ji}) & I_n \end{pmatrix}$, and $G_{ij}(a) = \begin{pmatrix} I_n & a(E_{ij} - E_{ji}) \\ 0 & I_n \end{pmatrix}$ form exact one-parameter unipotent subgroups inside $\mathrm{SO}_{2n}(R, S_{2n})$ ($M^T S_{2n} M = S_{2n}$, $\det M = 1$).
+3. **Odd Unipotent Subgroups $P_i(a), Q_i(a) \in \mathrm{SO}_{2n+1}(R, S_{2n+1})$:** For $S_{2n+1} = \mathrm{diag}_{block}$ with middle row/column $1$, the degree-2 polynomial matrices $P_i(a) = I + a(e_i E_{i,0} - \dots) - \frac{a^2}{2} E_{ii}$ satisfy $P_i(a) P_i(b) = P_i(a+b)$ and $P_i(a)^T S_{2n+1} P_i(a) = S_{2n+1}$, reducing odd continuous Gauss--Jordan and Gram--Schmidt orthogonalization cleanly to the even $2n$-case.
+4. **Spinor Norm & Calder--Siegel Uniform Homotopy:** Over general fields non-square diagonal entries obstruct elementary factorization via the spinor norm, whereas over $\mathbb{C}$ / commutative Banach algebras square-root existence plus compact intersection $\mathrm{SO}_m(\mathbb{C}, S_m) \cap U(m)$ supplies uniform Calder--Siegel paths reduced to near-identity Gauss--Jordan elimination.
+
+## Files
+- `verify_continuous_orthogonal_factorization.py`: zero-float exact matrix verification over $\mathbb{Q}[a, b]$ of $M^T S_m M = S_m$ and $\det M = 1$ for all even ($m = 4, 6$) and odd ($m = 3, 5, 7$) elementary generators $K_{ij}(a), F_{ij}(a), G_{ij}(a), P_i(a), Q_i(a)$, exact 1-parameter homomorphism laws $P_i(a)P_i(b) = P_i(a+b)$, $Q_i(a)Q_i(b) = Q_i(a+b)$, row operations, and $m=2$ spinor obstruction checks.
+- `ContinuousOrthogonalFactorization.lean`: 20 kernel-checked theorems in Lean 4 (zero `omega`, zero bad axioms).
