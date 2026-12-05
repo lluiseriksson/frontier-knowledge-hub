@@ -1,0 +1,80 @@
+{
+  "arxiv_id": "2611.41431",
+  "authors": [
+    "Aprup Kale",
+    "John Kallaugher"
+  ],
+  "chebyshev_lagrange": {
+    "k_1": {
+      "l1_norm": "2",
+      "nodes": [
+        "0",
+        "1"
+      ],
+      "weights": [
+        "-1",
+        "1"
+      ]
+    },
+    "k_2": {
+      "l1_norm": "8",
+      "nodes": [
+        "0",
+        "1/2",
+        "1"
+      ],
+      "weights": [
+        "-3",
+        "4",
+        "-1"
+      ]
+    },
+    "k_3": {
+      "l1_norm": "18",
+      "nodes": [
+        "0",
+        "1/4",
+        "3/4",
+        "1"
+      ],
+      "weights": [
+        "-19/3",
+        "8",
+        "-8/3",
+        "1"
+      ]
+    }
+  },
+  "controlization_and_parseval": {
+    "controlization_grid_size": 9,
+    "diff_l2_sq": "4/65",
+    "sum_l2_sq": "256/65",
+    "tv_exact": "896/4225"
+  },
+  "cycle": 418,
+  "lower_bound_budget": {
+    "chebyshev_fail": "5/64",
+    "markov_fail": "1/4",
+    "remaining_weight_coeff": "1/4",
+    "total_fail": "21/64"
+  },
+  "pauli_averaging": {
+    "n1_tr_over_2": [
+      "6",
+      "9"
+    ],
+    "n2_tr_over_4": [
+      "5/2",
+      "13/2"
+    ],
+    "paulis_checked_n2": 16
+  },
+  "taylor_decay": {
+    "a_1": "1",
+    "a_2": "4/3",
+    "a_3": "3/4",
+    "a_30_upper_bound": "3/536870912"
+  },
+  "title": "Hamiltonian Property Testing via Block Encoding",
+  "verdict": "ALL PASS"
+}

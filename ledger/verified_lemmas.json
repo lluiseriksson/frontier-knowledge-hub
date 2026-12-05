@@ -137423,6 +137423,18 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "fddccddf23f52f48d56e1e6d7cb962e319f226cb773a87fb302f736176bbbf34"
+    },
+    {
+      "id": "LEM-2026-12-04-333315778",
+      "date": "2026-12-04",
+      "paper": "arXiv:2611.41431",
+      "name": "hamiltonian_chebyshev_derivative_block_encoding",
+      "statement": "For any degree k >= 3 with Chebyshev nodes t_j = (1 - cos(j*pi/k))/2, Lagrange derivative weights w_j = L_j'(0) satisfy sum_j |w_j| = 2*k^2 and Taylor remainder a_k = 2*k^2/(k+1)! <= 6*2^{-k}, enabling O(log(1/gamma))-time block-encoding of H and O~((eps2-eps1)^{-2}) tolerant testing via 4^{-n} sum_P P U P = 2^{-n} Tr(U) I.",
+      "verifier": "contributions/2026-12-04_hamiltonian_block_encoding/verify_hamiltonian_block_encoding.py",
+      "lean_file": "contributions/2026-12-04_hamiltonian_block_encoding/HamiltonianBlockEncoding.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3f6625997082eb0e9c2cf536dc0f2096824c226bc1f982161232fa082651b614"
     }
   ],
   "updated_at": "2026-12-05T03:24:51Z",
