@@ -1,0 +1,9 @@
+# The Real $K$-Theory of the Sphere with an Arbitrary Involution (arXiv:2607.00298)
+
+- **Author:** Jeffrey L. Boersema, *The Real $K$-Theory of the Sphere with an Arbitrary Involution*, arXiv:2607.00298 (`math.KT`, `math.OA`).
+- **Core Results:**
+  1. **Explicit Unitary Representatives for Key Generators $g_{a,b}$ of $(S^d, \tau^{a,b})$:** Completes the classification of explicit symmetric unitary matrices in $M_N(C(S^d))$ representing all non-trivial elements of reduced Real/real $K$-theory $\widetilde{KO}_*(C^\mathbb{R}(S^d, \tau^{a,b})) \cong KR^*(S^d, \tau^{a,b}) \cong \Sigma^{a-b-1} KO_*(\mathbb{R})$ across every signature $(a,b)$ with $a + b = d + 1$ and $a > 0$ ($\tau^{a,b}$ fixing $a$ coordinates and negating $b$ coordinates).
+  2. **Closed-Form Off-the-Shelf Low-Dimensional Unitaries ($d \le 3$) & Arbitrary-$d$ Induction:** Gives explicit low-dimensional unitaries representing every nonzero $KO_i$ generator for $d \le 3$ and a recursive suspension/desuspension recipe ($S A = C^\mathbb{R}(\mathbb{R}, \tau^{1,0}) \otimes A$, $S^{-1}A = C^\mathbb{R}(\mathbb{R}, \tau^{0,1}) \otimes A$) generating the fundamental generator $g_{a,b} \in \widetilde{KO}_{b-a+1}(C^\mathbb{R}(S^d, \tau^{a,b})) \cong \mathbb{Z}$ (and generating united $K$-theory $\widetilde{K}^{\mathcal{CR}}$ freely over $\mathcal{CR}$) for all $d > 0$ via Schulz-Baldes–Stoiber Clifford symmetries.
+- **Verification Scope:**
+  - Exact zero-float Python verifier (`verify_boersema_sphere_real_k_involution.py`) checking $KO_*(\mathbb{R})$ $8$-periodicity $(\mathbb{Z}, \mathbb{Z}_2, \mathbb{Z}_2, 0, \mathbb{Z}, 0, 0, 0)$, signature shift $b - a + 1 \pmod 8$ across all $0 \le d \le 12$ and $a + b = d + 1$, and Clifford anti-commuting involution orthogonality matrices over $\mathbb{Z}$.
+  - Axiom-free Lean 4.36.0 formalization (`BoersemaSphereRealKInvolution.lean`, 20 theorems, zero `sorry`, zero `omega`, zero classical/quotient axioms).
