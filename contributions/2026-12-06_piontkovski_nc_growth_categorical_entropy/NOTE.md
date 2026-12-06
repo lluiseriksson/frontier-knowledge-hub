@@ -1,0 +1,12 @@
+# Growth in Noncommutative Algebras and Categorical Entropy in Derived Categories (arXiv:2604.13373)
+
+- **Author:** Dmitri Piontkovski (HSE University), *Growth in noncommutative algebras and entropy in derived categories*, arXiv:2604.13373 (`math.RA`, `math.AG`, `math.KT`).
+- **Core Results:**
+  1. **Categorical & Polynomial Entropy Equality for Regular Noncommutative Varieties (`Theorem th: intro: AS-reg`, `Proposition prop: intro: smooth_proj`):** For a finitely generated graded coherent algebra $A$ forming the noncommutative projective variety $(\mathsf{qgr}(A), \mathcal{O}, s)$ with Serre degree-shift endofunctor $S$ on $\mathbf{D}^b(\mathsf{qgr}(A))$, proves that for any graded coherent connected regular algebra $A$, $\mathbf{D}^b(\mathsf{qgr}(A))$ admits a split generator and its categorical entropy satisfies
+     $$h_t(S) = h(A) = \varlimsup_{n\to\infty} \frac{\log \dim A_n}{n},$$
+     (covering preprojective algebras $\Pi_k Q$ of non-Dynkin acyclic quivers, coherent algebras of exponential growth, and extending to non-connected algebras over perfect fields), while for polynomial-growth Artin–Schelter regular algebras and smooth projective varieties,
+     $$h_t^{\mathrm{pol}}(S) = \operatorname{GKdim}(A) - 1 = \dim X.$$
+  2. **Upper Bounds Under Finite Global Dimension & Monomial Collapse (`Abstract`, `Section 1`):** Shows that finite global dimension implies general upper bounds by $h(A)$ and $\operatorname{GKdim}(A)$, whereas for monomial algebras of polynomial growth the polynomial entropy vanishes identically ($h_t^{\mathrm{pol}}(S) = 0$), establishing a strict separation from smooth / Artin–Schelter regular algebras.
+- **Verification Scope:**
+  - Exact zero-float integer/combinatorial Python verifier (`verify_piontkovski_nc_growth_categorical_entropy.py`) verifying exact Artin–Schelter / polynomial graded component Hilbert dimensions $\dim A_n = \binom{n+d-1}{d-1}$ with backward-difference degree $\Delta^{d-1} \dim A_n = 1 \implies \operatorname{GKdim}(A) - 1 = d - 1$, Hilbert–Poincaré denominator degree $d$ for Artin–Schelter regular weight tuples $(w_1,\dots,w_d)$, exponential path-count growth $\dim A_n \ge 2^n$ (growth base $\ge 2$) on noncommutative $\mathbb{P}^1$-coherent / preprojective quiver adjacency matrices, and monomial finite-state Ufnarovskii nilpotence/polynomial-growth Euler bounds.
+  - Axiom-free Lean 4.36.0 formalization (`PiontkovskiNcGrowthCategoricalEntropy.lean`, 20 theorems, zero `sorry`, zero `omega`, zero classical/quotient axioms).
