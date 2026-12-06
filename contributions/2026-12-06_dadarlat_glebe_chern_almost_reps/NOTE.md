@@ -1,0 +1,8 @@
+# Cycle #1031 - Dadarlat-Glebe (arXiv:2509.23950): Chern Classes, Classification, and Higher Cohomology of Almost Representations
+
+- **Source:** arXiv:2509.23950 (*On Chern classes of almost representations*, Marius Dadarlat & Forrest Glebe).
+- **Topic:** Computes $c_1(E_\rho^Y)$ and the total Chern character $\mathrm{ch}(E_\rho^Y) = n e^{[\omega]/n}$ of Phillips-Stone vector bundles attached to projective almost representations $\rho: \Gamma \to U(n)$, classifies almost representations of residually finite amenable groups by $K^0(B\Gamma)$ up to stable approximate unitary equivalence, establishes sharp poly-$\mathbb{Z}$ perturbation criteria in Theorem 1.4, and constructs explicit almost representations on $\mathbb{Z}^d$, $\mathbb{Z} \times \mathbb{H}_3$, and $\mathbb{H}_3 \times \mathbb{H}_3$ with $c_1 = c_2 = 0$ and $c_3 \neq 0$.
+- **Key Verified Facts:**
+  - Exact rational truncated exponential algebra $\mathrm{ch}(E) = n e^{[\omega]/n}$ and total Chern class $c(E) = (1 + [\omega]/n)^n$ via Newton power-sum identities in $\mathbb{Q}[x]/(x^5)$ (`Fraction`, zero float).
+  - Explicit virtual-bundle tensor construction $\alpha = (L_1 - 1) \otimes (L_2 - 1) \otimes (L_3 - 1)$ in $\mathbb{Q}[x_1, x_2, x_3]/(x_1^2, x_2^2, x_3^2)$ verifying $\mathrm{ch}_0 = \mathrm{ch}_1 = \mathrm{ch}_2 = 0$, $\mathrm{ch}_3 = x_1 x_2 x_3 \neq 0$, and $c_1 = c_2 = 0, c_3 = 2 \, x_1 x_2 x_3 \neq 0$.
+  - 20 Lean 4 theorems verify Chern character degree doubling $2k$, stable $K^0$ bundle stabilization sums, and exterior algebra ranks $\Lambda^{\mathrm{even}} \mathbb{Z}^d$ in pure constructive `Nat`.
