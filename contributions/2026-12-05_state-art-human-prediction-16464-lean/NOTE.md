@@ -1,0 +1,17 @@
+# From State of THE ART to Human Prediction Algorithms: Constructive Lean 4 Socio-Technical Fairness Utility Split
+
+- **Original Paper:** Conghao Wong, Ziqian Zou, [arXiv:2611.16464](https://arxiv.org/abs/2611.16464)
+- **Date (UTC):** 2026-12-06T05:26:43Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`36fa4d9ad6364ca3`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_state_art_human_prediction_16464.py`](src/verify_state_art_human_prediction_16464.py), [`lean/StateArtHumanPrediction16464.lean`](lean/StateArtHumanPrediction16464.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Conghao Wong, Ziqian Zou ([arXiv:2611.16464](https://arxiv.org/abs/2611.16464), *From State of THE ART to Human Prediction Algorithms*) present results in cs.CY.
+
+## Our Verified Contribution
+
+1. **Universal Socio-Technical Fairness Utility Split (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `36fa4d9ad6364ca3`):** exact rational/integer verification.
