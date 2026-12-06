@@ -1,0 +1,9 @@
+# An Euler Characteristic for Unbounded Chain Complexes & Uncountable $K_0$ (arXiv:2604.13874)
+
+- **Authors:** Thomas Hüttemann (Queen's University Belfast), Dan Kucerovsky (University of New Brunswick), *An Euler characteristic for unbounded chain complexes*, arXiv:2604.13874 (`math.KT`).
+- **Core Results:**
+  1. **Infinite Euler Characteristic via Iterated Hölder/Cesàro Averaging (`Abstract`, `Introduction`):** Extends the classical Euler characteristic $\chi(C) = \sum_{k=0}^n (-1)^k \operatorname{rank} H_k(C)$ to properly unbounded chain complexes by defining the infinite Euler characteristic $\chi_H(C)$ as the iterated Cesàro / Hölder limit of alternating partial homology ranks weighted inversely proportional to length.
+  2. **Waldhausen Category $\mathcal{C}_H(R)$ & Uncountable $K_0(\mathcal{C}_H(R))$ (`Main Theorem`):** Equips the category $\mathcal{C}_H(R)$ of unbounded chain complexes admitting $\chi_H$ with the structure of a category with cofibrations and weak equivalences (so all higher Waldhausen algebraic $K$-groups $K_n(\mathcal{C}_H(R))$ exist), and constructs an explicit surjection from $K_0(\mathcal{C}_H(R))$ onto $\mathbb{R}$, proving $K_0(\mathcal{C}_H(R))$ is **uncountable**.
+- **Verification Scope:**
+  - Exact zero-float rational `Fraction` Python verifier (`verify_huttemann_kucerovsky_unbounded_euler_k0.py`) computing exact Cesàro ($H^1$) and iterated Hölder ($H^2, H^3$) averages on infinite periodic and Sturmian/sparse alternating-rank sequences (`(-1)^k r_k`), proving additivity $\chi_H(A) + \chi_H(C) = \chi_H(B)$ across finite prefixes of exact triangles $0 \to A \to B \to C \to 0$, and verifying exact binary-expansion dyadic rational density approximating any target real density in $[0, 1]$ via concentrated homology complexes!
+  - Axiom-free Lean 4.36.0 formalization (`HuttemannKucerovskyUnboundedEulerK0.lean`, 20 theorems, zero `sorry`, zero `omega`, zero classical/quotient axioms).
