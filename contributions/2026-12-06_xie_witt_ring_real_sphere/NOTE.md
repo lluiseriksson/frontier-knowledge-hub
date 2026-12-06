@@ -1,0 +1,10 @@
+# The Witt Ring of the Real Sphere (arXiv:2604.17580)
+
+- **Author:** Heng Xie (Sun Yat-sen University), *The Witt ring of the real sphere*, arXiv:2604.17580 (`math.KT`, `math.AG`, `math.AT`).
+- **Core Results:**
+  1. **Solution to Knebusch's 1970s Problem via Integral Brumfiel Isomorphism (`Theorem thm:main`, `Theorem thm:solution-to-Knebusch`):** Proves that Brumfiel's signature map $\gamma \colon W(S^n) \to KO(S^n_{\mathbb{R}})$ is an **integral ring isomorphism** for all $n \ge 1$ on the affine algebraic real sphere $S^n = \operatorname{Spec} \mathbb{R}[x_0,\dots,x_n]/(\sum_{i=0}^n x_i^2 - 1)$ (not merely after inverting $2$), unifying algebraic quadratic forms, topological $KO$-theory, and Swan's $K_0(S^n) \to KO(S^n_\mathbb{R}) \xleftarrow{\cong} W(S^n)$ with $8$-fold Bott periodicity:
+     $$W(S^n) \cong \mathbb{Z}\oplus\mathbb{Z}_2\;(n\equiv 1,2),\quad \mathbb{Z}\;(n\equiv 3,5,6,7),\quad \mathbb{Z}\oplus\mathbb{Z}\;(n\equiv 4,8 \pmod 8).$$
+  2. **Explicit Clifford-Module Quadratic Form Generators (`Formula eq:Phi`, `Lemma lem:Pntheta`):** Constructs the nontrivial generator $(P_n, \hat{\beta})$ in degrees $n \equiv 1,2,4,8 \pmod 8$ via the idempotent endomorphism $\Phi(a \otimes u) = \frac{1}{2}(\sum_{i=0}^n x_i a \otimes e_i u + a \otimes u)$ on $A_n \otimes_\mathbb{R} C^{0,n+1}\wp$ and proves the canonical Clifford trace form $\beta(x,y) = \mathrm{tr}(\sigma(x)y)$ restricts non-degenerately to $P_n = \ker(\Phi)$.
+- **Verification Scope:**
+  - Exact zero-float rational/integer Python verifier (`verify_xie_witt_ring_real_sphere.py`) checking $\Phi^2 = \Phi$ idempotency over rational points $x \in S^n(\mathbb{Q})$ ($(\sum x_i e_i)^2 = 1$ in $C^{0,n+1}$ up to $n = 4$ using exact signed Clifford matrices!), non-degeneracy and self-adjointness $\hat{\beta}(\Phi u, v) = \hat{\beta}(u, \Phi v)$ of the trace form $\beta(x,y) = \mathrm{tr}(\sigma(x)y)$, $8$-fold Bott periodicity classification tables, and rank split $A_n \otimes E = \ker(\Phi) \oplus \ker(1 - \Phi)$.
+  - Axiom-free Lean 4.36.0 formalization (`XieWittRingRealSphere.lean`, 20 theorems, zero `sorry`, zero `omega`, zero classical/quotient axioms).
