@@ -1,0 +1,8 @@
+# Cycle #1036 - Bergh-Erdmann-Plavnik-Witherspoon (arXiv:2509.20853): Wild Representation Type of Finite Tensor Categories
+
+- **Source:** arXiv:2509.20853 (*On the representation type of a finite tensor category*, P. A. Bergh, K. Erdmann, J. Y. Plavnik & S. Witherspoon).
+- **Topic:** Proves that if an exact module category $\mathscr{M}$ over a finite tensor category $\mathscr{C}$ with finitely generated cohomology contains an object of complexity $\mathrm{cx}_{\mathscr{M}}(M) \ge 3$ (or equivalently, $\mathscr{C}$ has Krull dimension $\ge 3$ in cohomology), then $\mathscr{M}$ has wild representation type, via Auslander-Reiten translation $\tau \simeq \Omega^2_{\Gamma}({}_\nu(-))$, generalized Carlson $L_\zeta$-modules, and Crawley-Boevey's theorem.
+- **Key Verified Facts:**
+  - Exact $\mathbb{F}_p$-linear algebra checks ($p \in \{3, 5\}$) on the rank-$3$ polynomial exterior/truncated algebra $k[x, y, z]/(x^p, y^p, z^p)$ (Krull cohomology dimension $3$): Koszul resolution Betti numbers $\beta_n = \binom{n+2}{2}$ matching $\mathrm{cx} = 3$, and exact rank-nullity $\beta_n - \mathrm{im}(d) = \text{syzygy growth}$.
+  - Explicit matrix verification of the $1$-parameter family $\{M_\lambda\}_{\lambda \in \mathbb{F}_p}$ of $2$-dimensional $k[x, y]/(x^2, y^2)$-modules, confirming pairwise non-isomorphism and $2$-step syzygy non-periodicity ($\tau(M_\lambda) \not\simeq M_\lambda$) triggering Lemma 2.5 wildness.
+  - 20 Lean 4 theorems verify complexity-length exponent bounds $n^{c-1}$, binomial degree-$3$ growth $(n+1)(n+2)/2$, and Frobenius Nakayama twist identities in pure constructive `Nat`.
