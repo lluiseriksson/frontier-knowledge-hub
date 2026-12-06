@@ -1,0 +1,9 @@
+# Abel Summation Method & Infinite Euler Characteristic in $K$-Theory (arXiv:2605.21373)
+
+- **Authors:** Thomas Hüttemann (Queen's University Belfast), Dan Kucerovsky (University of New Brunswick), *The Abel summation method and the infinite Euler characteristic*, arXiv:2605.21373 (`math.KT`).
+- **Core Results:**
+  1. **Abel-Summable Unbounded Chain Complexes $\mathcal{C}_A(R)$:** Over a commutative noetherian integral domain $R$, replaces Hölder summation `[HK1]` with the strictly stronger **Abel limit** $\mathrm{A\text{-}lim}\,\mathbf{a} = \lim_{x \to 1^-} (1-x)\sum_{k=0}^\infty a_k x^k$ ($R(\mathbf{a}) \ge 1$), calibrating homology-rank growth so cofibrations and weak equivalences yield a Waldhausen category extending the Hölder category $\mathcal{C}_H(R) \subset \mathcal{C}_A(R)$.
+  2. **Non-Trivial Higher $K$-Theory & Canonical $K_*(R) \to K_*(\mathcal{C}_A(R))$:** Proves $K_0(\mathcal{C}_A(R))$ is uncountable and exhibits a natural map from ordinary $K_*(R)$ into $K_*(\mathcal{C}_A(R))$ whose image contains the infinite cyclic subgroup $\mathbb{Z} \cdot [R]$ (preserving exact Euler weights without collapsing periodic/alternating cancellations).
+- **Verification Scope:**
+  - Exact zero-float Python verifier (`verify_huttemann_kucerovsky_abel_euler_k.py`) computing exact `Fraction` evaluations of rational generating series $(1 - x) \sum_{k=0}^{N} a_k x^k$ near $1^-$ and exact closed-form Abel limits $(1-x)\frac{P(x)}{Q(x)} \to \frac{P(1)}{Q'(1)}$ (periodic sequences $(s, t, \dots)$ averaging to $\frac{s+t}{2}$, Grandi alternating signs $(+1, -1, \dots)$ yielding $\frac{1}{2}$, and Cesàro/Abel strictly stronger separation checks).
+  - Axiom-free Lean 4.36.0 formalization (`HuttemannKucerovskyAbelEulerK.lean`, 20 theorems, zero `sorry`, zero `omega`, zero classical/quotient axioms).
