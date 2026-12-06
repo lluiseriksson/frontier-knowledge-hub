@@ -1,0 +1,11 @@
+# A General Mayer–Vietoris Sequence in Algebraic $K$-Theory (arXiv:2603.13692)
+
+- **Author:** Yakun Zhang (Nanjing Audit University), *A general Mayer-Vietoris sequence in algebraic $K$-theory*, arXiv:2603.13692 (`math.KT`).
+- **Core Results:**
+  1. **Rigorous Pullback/Pushout Proof of Weibel's Mayer–Vietoris Sequence (`Propositions exact1, exact2`, `Eq. mv1`):** Given a Milnor pullback square of associative rings $(A, B, A/I, B/I)$ where $f \colon A \to B$ restricts isomorphically on two-sided ideals $I$, characterizes $\mathrm{quo}\text{-}K_i(A) = K_i(A)/\alpha_i(\ker \varepsilon_i)$ as a categorical pushout and $\mathrm{sub}\text{-}K_{i+1}(B/I) = \{x \mid \beta_i(x) \in \mathrm{Im}\,\varepsilon_i\}$ as a categorical pullback, and supplies a complete diagram-chase proof of Weibel's modified sequence.
+  2. **General Mayer–Vietoris Sequence via Pullback Term $X_i$ (`Theorem 2.3`, `Eqs. mv2, addition`):** Constructs a generalized exact sequence replacing $\mathrm{quo}\text{-}K_i(A)$ by $K_i(A)$ directly:
+     $$\cdots \to K_{i+1}(A/I)\oplus K_{i+1}(B) \to X_i \to K_i(A) \to K_i(A/I)\oplus K_i(B) \to \cdots,$$
+     where $X_i$ is the pullback of $\bar\partial_i \colon \mathrm{sub}\text{-}K_{i+1}(B/I) \to \mathrm{quo}\text{-}K_i(A)$ and $\pi_i \colon K_i(A) \to \mathrm{quo}\text{-}K_i(A)$, embedding $X_i$ into a second exact sequence with $K_*(A, B, I)$ satisfying $\ker\varphi_i = \alpha_i(\ker\varepsilon_i)$ and $\mathrm{im}\,\varphi_i = \mathrm{sub}\text{-}K_{i+1}(B/I)$ and realizing $X_i$ as a homotopy-fiber $\pi_i$.
+- **Verification Scope:**
+  - Exact zero-float finite abelian group / pullback-pushout / exact-sequence diagram verifier (`verify_zhang_general_mayer_vietoris_k.py`) checking finite $\mathbb{Z}/m\mathbb{Z}$ and $\mathbb{Z}^r$ models of Milnor relative sequences, categorical pullback universality $X_i = \{(u, a) \in \mathrm{sub}\text{-}K_{i+1} \times K_i(A) \mid \bar\partial(u) = \pi_i(a)\}$, exactness conservation across `Proposition exact1` (pullback/pushout stabilization) and `Proposition exact2` (lifting exactness), and rank conservation $\mathrm{rk}(X_i) = \mathrm{rk}(\mathrm{sub}\text{-}K_{i+1}) + \mathrm{rk}(\alpha_i(\ker \varepsilon_i))$.
+  - Axiom-free Lean 4.36.0 formalization (`ZhangGeneralMayerVietorisK.lean`, 20 theorems, zero `sorry`, zero `omega`, zero classical/quotient axioms).
