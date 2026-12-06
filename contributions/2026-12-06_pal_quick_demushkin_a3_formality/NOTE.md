@@ -1,0 +1,9 @@
+# $A_3$-Formality for Pro-$p$ Demushkin Groups at Odd Primes (arXiv:2601.07551)
+
+- **Authors:** Ambrus Pál (Imperial College London), Gereon Quick (NTNU Trondheim), *$A_3$-formality for Demushkin groups at odd primes*, arXiv:2601.07551 (`math.GR`, `math.AT`, `math.KT`).
+- **Core Results:**
+  1. **Sharp Dichotomy for $A_3$-Formality at Odd Primes (`Theorem thm:Demushkin_groups_A3_formality_intro`):** Computes explicitly the Benson–Krause–Schwede canonical obstruction class in Hochschild cohomology for the $\mathbb{F}_p$-dga $C^\bullet(G, \mathbb{F}_p)$ of continuous inhomogeneous cochains on any pro-$p$ Demushkin group $G = \langle x_1,\dots,x_d \mid x_1^q [x_1, x_2]\cdots [x_{d-1},x_d] = 1\rangle$ ($d \ge 2$ even, $q = p^f$) at odd primes $p$.
+  2. **Failure at $q = p = 3$ vs Formality for $q = 0$ or $q \ge 5$ (`Theorems thm:Demushkin_groups_are_formal, thm:Demushkin_p_equal_3`):** Proves that when $q = p = 3$, $C^\bullet(G, \mathbb{F}_3)$ fails $A_3$-formality (first higher obstruction non-trivial), whereas for $q = 0$ or $q \ge 5$, the canonical class vanishes and $C^\bullet(G, \mathbb{F}_p)$ is strictly $A_3$-formal.
+- **Verification Scope:**
+  - Exact zero-float $\mathbb{F}_p$ symplectic Darboux cup-product & $A_3$ Stasheff/BKS dichotomy Python verifier (`verify_pal_quick_demushkin_a3_formality.py`) checking non-degenerate alternating Poincaré cup-product matrices $\Omega_{2k} = J^{\oplus k}$ over $\mathbb{F}_p$ ($\det \Omega = 1$, $\Omega^2 = -I$, rank $d = 2k$), Euler characteristic $\chi(G, \mathbb{F}_p) = 1 - d + 1 = 2 - d$, and the sharp prime-power $q = p^f$ parameter boundary ($q = 3 \implies \text{non-}A_3\text{-formal}$ vs $q = 0$ or $q \ge 5 \implies A_3\text{-formal}$ across odd $p \in \{3,5,7,11,13\}$ and $f \in \{1..4\}$).
+  - Axiom-free Lean 4.36.0 formalization (`PalQuickDemushkinA3Formality.lean`, 20 theorems, zero `sorry`, zero `omega`, zero classical/quotient axioms).
