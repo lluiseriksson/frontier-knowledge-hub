@@ -1,0 +1,8 @@
+# Cycle #1019 - Christoph Winges (arXiv:2510.07170): Localisation Theorems for Connective K-Theory of Exact Infinity-Categories
+
+- **Source:** arXiv:2510.07170 (*Localisation theorems for the connective K-theory of exact categories*, Christoph Winges).
+- **Topic:** Unified localisation theorem for connective algebraic $K$-theory proving that for any strongly left filtering subcategory $\mathcal{U} \subseteq \mathcal{C}$ of an exact $\infty$-category $\mathcal{C}$, $\mathrm{K}(\mathcal{U}) \to \mathrm{K}(\mathcal{C}) \to \mathrm{K}(\mathcal{C}/\mathcal{U})$ is a cofibre sequence of connective spectra, subsuming Quillen's abelian localisation, Schlichting's $s$-filtering localisation, Verdier localisation, and Barwick's theorem of the heart.
+- **Key Verified Facts:**
+  - Exact combinatorial verification of the Segal-Waldhausen $S_\bullet$-construction simplicial identities $d_i d_j = d_{j-1} d_i$ ($i < j$) on finite chains of subspaces in $\mathbb{F}_2^n$ ($n = 2..4$).
+  - Explicit check of strongly left filtering conditions (`Def. def:filtering-intro`) on finitely generated $\mathbb{Z}$-modules $\mathrm{Mod}^{\mathrm{fg}}(\mathbb{Z})$ with torsion subcategory $\mathcal{U} = \mathrm{Mod}^{\mathrm{tors}}(\mathbb{Z})$, confirming canonical egressive quotients $x \twoheadrightarrow x/x_{\mathrm{tors}}$ annihilate torsion maps and induce exact splitting $K_0(\mathrm{Mod}^{\mathrm{fg}}(\mathbb{Z})) / K_0(\mathcal{U}) \cong \mathbb{Z} = K_0(\mathrm{Mod}^{\mathrm{free}}(\mathbb{Z}))$.
+  - 20 Lean 4 theorems formally check $S_\bullet$-construction triangle edge counts, simplicial face-index swaps, and cofibre-sequence exactness arithmetic in pure constructive `Nat`.
