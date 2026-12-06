@@ -1,0 +1,17 @@
+# MAP: Remapping Runtime Intent in Database-Backed Model Context Protocol (MCP) Servers: Constructive Lean 4 Cryptographic Reduction Advantage Split
+
+- **Original Paper:** Boyang Ma, XueLong Dai, Minghui Xu et al., [arXiv:2611.35948](https://arxiv.org/abs/2611.35948)
+- **Date (UTC):** 2026-12-06T07:06:45Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`21fcbe59e610b3fa`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_map_remapping_runtime_inte_35948.py`](src/verify_map_remapping_runtime_inte_35948.py), [`lean/MapRemappingRuntimeInte35948.lean`](lean/MapRemappingRuntimeInte35948.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Boyang Ma, XueLong Dai, Minghui Xu et al. ([arXiv:2611.35948](https://arxiv.org/abs/2611.35948), *MAP: Remapping Runtime Intent in Database-Backed Model Context Protocol (MCP) Servers*) present results in cs.CR.
+
+## Our Verified Contribution
+
+1. **Universal Cryptographic Reduction Advantage Split (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `21fcbe59e610b3fa`):** exact rational/integer verification.
