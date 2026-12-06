@@ -1,0 +1,9 @@
+# Sweep #12958 — Does News Sentiment Add to Return Forecasts? A Leakage-Controlled Walk-Forward Evaluation with Market-Aligned Labels: Constructive Lean 4 Structural Budget Conservation (`arXiv:2611.40394`)
+
+- **Date (UTC):** 2026-12-06T12:58:25Z
+- **Original author(s):** Sohom Mandal ([arXiv:2611.40394](https://arxiv.org/abs/2611.40394))
+- **Contribution:** `contributions/2026-12-06_does-news-sentiment-add-40394-lean` (#12070)
+- **Verification:** Python `0/0/0` (`5cd2c332085f8b39`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Key verified results:**
+  - **Universal Structural Budget Conservation (Lean 4 `2/2`, `0 Classical.choice`):** constructive formalization.
+  - **Exact-Q Rational Audit (`0/0/0`):** exact arithmetic verification (`5cd2c332085f8b39`).

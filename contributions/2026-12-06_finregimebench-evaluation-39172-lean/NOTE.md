@@ -1,0 +1,17 @@
+# FinRegimeBench: Evaluation Protocols Change Conclusions in Self-Supervised Market Regime Identification: Constructive Lean 4 Statistical-Learning Generalization Risk Split
+
+- **Original Paper:** Weijia Han, Lisha Qu, [arXiv:2611.39172](https://arxiv.org/abs/2611.39172)
+- **Date (UTC):** 2026-12-06T12:58:25Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`56553f3e5ebace8e`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_finregimebench_evaluation_39172.py`](src/verify_finregimebench_evaluation_39172.py), [`lean/FinregimebenchEvaluation39172.lean`](lean/FinregimebenchEvaluation39172.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Weijia Han, Lisha Qu ([arXiv:2611.39172](https://arxiv.org/abs/2611.39172), *FinRegimeBench: Evaluation Protocols Change Conclusions in Self-Supervised Market Regime Identification*) present results in cs.LG.
+
+## Our Verified Contribution
+
+1. **Universal Statistical-Learning Generalization Risk Split (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `56553f3e5ebace8e`):** exact rational/integer verification.

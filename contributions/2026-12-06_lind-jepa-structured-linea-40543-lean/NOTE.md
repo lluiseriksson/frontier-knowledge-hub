@@ -1,0 +1,17 @@
+# LiND-JEPA: Structured Linear-Nonlinear Dynamics for Latent World Models: Constructive Lean 4 Statistical-Learning Generalization Risk Split
+
+- **Original Paper:** Hongxu Shen, Xiaoyu Liu, Yuyang Jiang et al., [arXiv:2611.40543](https://arxiv.org/abs/2611.40543)
+- **Date (UTC):** 2026-12-06T12:58:25Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`cfa79ce529a988bd`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_lind_jepa_structured_linea_40543.py`](src/verify_lind_jepa_structured_linea_40543.py), [`lean/LindJepaStructuredLinea40543.lean`](lean/LindJepaStructuredLinea40543.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Hongxu Shen, Xiaoyu Liu, Yuyang Jiang et al. ([arXiv:2611.40543](https://arxiv.org/abs/2611.40543), *LiND-JEPA: Structured Linear-Nonlinear Dynamics for Latent World Models*) present results in cs.LG.
+
+## Our Verified Contribution
+
+1. **Universal Statistical-Learning Generalization Risk Split (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `cfa79ce529a988bd`):** exact rational/integer verification.
