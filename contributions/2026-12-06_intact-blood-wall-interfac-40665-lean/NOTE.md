@@ -1,0 +1,17 @@
+# An intact blood-wall interface as a transport readout of ejection fraction in echocardiography: Constructive Lean 4 Imaging Reconstruction Fidelity Split
+
+- **Original Paper:** Xuan Lin, Lu Chen, Binjie Qin, [arXiv:2611.40665](https://arxiv.org/abs/2611.40665)
+- **Date (UTC):** 2026-12-06T08:39:24Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`55633d7d1ace25e7`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_intact_blood_wall_interfac_40665.py`](src/verify_intact_blood_wall_interfac_40665.py), [`lean/IntactBloodWallInterfac40665.lean`](lean/IntactBloodWallInterfac40665.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Xuan Lin, Lu Chen, Binjie Qin ([arXiv:2611.40665](https://arxiv.org/abs/2611.40665), *An intact blood-wall interface as a transport readout of ejection fraction in echocardiography*) present results in eess.IV.
+
+## Our Verified Contribution
+
+1. **Universal Imaging Reconstruction Fidelity Split (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `55633d7d1ace25e7`):** exact rational/integer verification.

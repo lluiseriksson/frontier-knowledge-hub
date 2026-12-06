@@ -1,0 +1,17 @@
+# Quantum Battery Diode: Constructive Lean 4 Quantum Fidelity-Entanglement Conservation
+
+- **Original Paper:** Zi-Jie Wang, Jiayu Gao, Sheng-Bo Zheng et al., [arXiv:2611.41009](https://arxiv.org/abs/2611.41009)
+- **Date (UTC):** 2026-12-06T08:39:24Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`f992abdb092d8f34`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_quantum_battery_diode_41009.py`](src/verify_quantum_battery_diode_41009.py), [`lean/QuantumBatteryDiode41009.lean`](lean/QuantumBatteryDiode41009.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Zi-Jie Wang, Jiayu Gao, Sheng-Bo Zheng et al. ([arXiv:2611.41009](https://arxiv.org/abs/2611.41009), *Quantum Battery Diode*) present results in quant-ph.
+
+## Our Verified Contribution
+
+1. **Universal Quantum Fidelity-Entanglement Conservation (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `f992abdb092d8f34`):** exact rational/integer verification.

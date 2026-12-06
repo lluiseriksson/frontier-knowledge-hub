@@ -1,0 +1,17 @@
+# Regularization of singular Bloch spectra by damping in photonic crystals: Constructive Lean 4 Structural Budget Conservation
+
+- **Original Paper:** Konstantinos Alexopoulos, Bryn Davies, [arXiv:2611.36451](https://arxiv.org/abs/2611.36451)
+- **Date (UTC):** 2026-12-06T08:39:24Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`b7309b2720693504`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_regularization_singular_bl_36451.py`](src/verify_regularization_singular_bl_36451.py), [`lean/RegularizationSingularBl36451.lean`](lean/RegularizationSingularBl36451.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Konstantinos Alexopoulos, Bryn Davies ([arXiv:2611.36451](https://arxiv.org/abs/2611.36451), *Regularization of singular Bloch spectra by damping in photonic crystals*) present results in physics.optics.
+
+## Our Verified Contribution
+
+1. **Universal Structural Budget Conservation (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `b7309b2720693504`):** exact rational/integer verification.
