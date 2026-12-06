@@ -238849,6 +238849,18 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "5061a92f04e2330f384b6e720b44dc2ea242d2f1ffb9178a484c130de3650328"
+    },
+    {
+      "id": "LEM-2026-12-06-333316213",
+      "date": "2026-12-06",
+      "paper": "arXiv:2604.22451",
+      "name": "aclr_unitary_spectral_flow_levinson",
+      "statement": "For a Schatten-differentiable loop U_t of unitaries with U_t - Id in L^p (n >= p - 1), sf(U_.) = (-1)^n (2*pi*i)^{-1} int Tr(U^* dU (U-Id)^n) = (2*pi*i)^{-1} int d/dt log Det_p(U_t), yielding Levinson's identity sf(S) = -N - N_res on Schrodinger scattering matrices and characterizing Cayley-transformed moving-Hilbert-space Kasparov modules in KK(C, C_0(R)) ~= Z.",
+      "verifier": "contributions/2026-12-06_aclr_unitary_spectral_flow_levinson/verify_aclr_unitary_spectral_flow_levinson.py",
+      "lean_file": "contributions/2026-12-06_aclr_unitary_spectral_flow_levinson/AclrUnitarySpectralFlowLevinson.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "24987cc435d0c59e7a52c42aea628017115e5c47d00881bca25ccfcbe23eb0ae"
     }
   ],
   "updated_at": "2026-12-06T03:34:27Z",
