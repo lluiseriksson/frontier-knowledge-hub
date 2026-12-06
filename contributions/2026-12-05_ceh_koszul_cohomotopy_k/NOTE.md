@@ -1,0 +1,9 @@
+# Algebraic $K$-Theory, Cohomotopy $K$-Groups & Derived Koszul Duality (arXiv:2605.05128)
+
+- **Authors:** Xiaojun Chen (New Uzbekistan / Sichuan Univ.), Farkhod Eshmatov, Maozhou Huang (New Uzbekistan Univ.), *Algebraic $K$-theory, cohomotopy $K$-groups, and Koszul duality*, arXiv:2605.05128 (`math.KT`, `math.RA`).
+- **Core Results:**
+  1. **Koszul Cohomotopy $K$-Groups Realizing Loday's Conjecture (`Theorem thm:intro-main`):** For any augmented dg algebra $A$ over a field $k$ of characteristic $0$ satisfying weak Adams connectedness, defines $K_{\mathrm{Kos}}^n(A) := K_n(\mathrm{thick}_A(k))$; using Beilinson–Ginzburg–Soergel / Blumberg–Mandell derived Koszul duality ($\mathrm{thick}_A(k) \simeq \mathrm{Perf}(A^!)$ for $A^! = \mathbf{R}\mathrm{Hom}_A(k, k) \simeq B(A)^\vee$), establishes canonical spectrum equivalences $K_{\mathrm{Kos}}(A) \simeq K(A^!)$.
+  2. **Contravariant Chern Character to Cyclic Cohomology (`Theorem thm:intro-main(b)`):** Combines $K_n(\mathrm{thick}_A(k)) \xrightarrow{\sim} K_n(A^!)$, the Jones–Goodwillie Chern character $\mathrm{ch}_n : K_n(A^!) \to HC_n^-(A^!)$, and the Jones–McCleary duality isomorphism $HC_n^-(A^!) \cong HC^n(A)$ to produce a natural cohomotopical Chern character $\mathrm{ch}_n^\vee : K_n(\mathrm{thick}_A(k)) \to HC^n(A)$ fulfilling Loday's contravariant $K$-theory program outside Banach algebras.
+- **Verification Scope:**
+  - Exact zero-float Python verifier (`verify_ceh_koszul_cohomotopy_k.py`) checking exact Bar construction graded Poincare–Hilbert Koszul duality series identities $H_A(t) \cdot H_{A^!}(-t) = 1$ (truncated exterior $\Lambda V^!$ vs polynomial $S(V)$, Koszul quadratic algebras $TV/(R)$ and $R^\perp$), Adams-grading weight preservation on $(A^!)^! \simeq A$, and cyclic Euler pairing index shift symmetries.
+  - Axiom-free Lean 4.36.0 formalization (`CehKoszulCohomotopyK.lean`, 20 theorems, zero `sorry`, zero `omega`, zero classical/quotient axioms).
