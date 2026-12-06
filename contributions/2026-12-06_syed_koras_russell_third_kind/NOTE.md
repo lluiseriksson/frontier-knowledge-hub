@@ -1,0 +1,11 @@
+# Vector Bundles & Chow–Witt Groups Over Koras–Russell Threefolds of the Third Kind (arXiv:2603.10181)
+
+- **Author:** Tariq Syed (Heinrich-Heine-Universität Düsseldorf), *Vector bundles over certain Koras-Russell threefolds of the third kind*, arXiv:2603.10181 (`math.AG`, `math.KT`).
+- **Core Results:**
+  1. **Triviality of Chow Groups & All Algebraic Vector Bundles (`Theorems 2, Chow-3, Chow-1-2`):** Over an algebraically closed field $k$ of characteristic $0$, considers the Koras–Russell threefold
+     $$Y(d, \alpha_1, \alpha_2, \alpha_3) := \{x + x^d y^{\alpha_1} + z^{\alpha_2} + t^{\alpha_3} = 0\} \subset \mathbb{A}^4_k$$
+     for integers $d, \alpha_1, \alpha_2, \alpha_3 \ge 2$ with $\alpha_1,\alpha_2,\alpha_3$ pairwise coprime and $\gcd(\alpha_1, d-1) = 1$ (which has $\ge 0$ logarithmic Kodaira dimension and is of the third kind without nontrivial $\mathbb{G}_a$-actions when $\alpha_i \gg 0$). Using branched cyclic covering cohomology (`Theorems Ind-Thm, Chow-Tensor`) along three distinct $\mathbb{G}_m$-actions, proves $CH^i(Y) = 0$ for $i = 1, 2, 3$ and hence every algebraic vector bundle over $Y$ is trivial, answering Koras–Russell Question 7.12 for these threefolds.
+  2. **Vanishing of Chow–Witt Groups (`Theorem 3`):** Whenever $\alpha_1$ is odd, further proves via Totaro's Nisnevich–$\overline{\mathbf{I}}^j$ exact sequence that $\widetilde{CH}^i(Y, \mathcal{L}) = 0$ for $i = 1, 2, 3$ and every line bundle $\mathcal{L}$ on $Y$.
+- **Verification Scope:**
+  - Exact zero-float integer/polynomial $\mathbb{G}_m$-weight & cyclic-covering coprimality Python verifier (`verify_syed_koras_russell_third_kind.py`) verifying quasi-homogeneity of all defining monomials in $x + x^d y^{\alpha_1} + z^{\alpha_2} + t^{\alpha_3} = 0$ under Syed's three $\mathbb{G}_{m,k}$-actions (over $X_{\text{first-kind}}$, $\mathbb{A}^3_{x,y,z}$ with weight $\alpha_1\alpha_2$ modulo $\alpha_3$, and $\mathbb{A}^3_{x,y,t}$ with weight $\alpha_1\alpha_3$ modulo $\alpha_2$), gcd Bezout unit identities $\langle \text{weight}, s \rangle = \mathbb{Z}$, and divisibility + prime-torsion elimination yielding $CH^i(Y) = 0$.
+  - Axiom-free Lean 4.36.0 formalization (`SyedKorasRussellThirdKind.lean`, 20 theorems, zero `sorry`, zero `omega`, zero classical/quotient axioms).
