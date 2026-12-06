@@ -1,0 +1,10 @@
+# On the $K$-Theory of Matroids with Tutte Coverings (arXiv:2603.18288)
+
+- **Authors:** Luigi Caputi (Università di Bologna), Sabino Di Trani (Università degli Studi dell'Aquila), *On the K-theory of matroids with Tutte coverings*, arXiv:2603.18288 (`math.KT`, `math.AT`, `math.CO`).
+- **Core Results:**
+  1. **Homotopy Splitting of Matroid $K$-Theory Under Tutte Coverings (`Theorem thmintro`, `Corollary cor:splitting`):** Equips the category $\mathbf{Mat}$ of finite matroids with the covering family of deletion–contraction Tutte coverings ($M$ covered by $M\setminus e$ and $M/e$ for non-degenerate elements $e$). By proving $\mathbf{Mat}^{\mathrm{tc}}$ admits refinements and applying the Dévissage theorem for categories with covering families, identifies the $K$-theory spectrum with that of graphic matroids on looped forests (direct sums of $m$ loops and $n$ coloops):
+     $$K(\mathbf{Mat}^{\mathrm{tc}}) \simeq \bigvee_{m,n\in\mathbb{N}} \Sigma_+^\infty B(S_m) \wedge \Sigma_+^\infty B(S_n).$$
+  2. **$C_2$-Equivariant Duality & Graphic Matroid Version (`Corollary cor:dual`, `Theorem thm:iso`):** Proves the splitting upgrades to an equivalence of genuine $C_2$-spectra swapping loops and coloops under matroid duality $M \mapsto M^*$, and restricts analogously to the full subcategory of graphic matroids.
+- **Verification Scope:**
+  - Exact zero-float finite matroid / Tutte polynomial Python verifier (`verify_caputi_di_trani_matroids_tutte_k.py`) checking deletion–contraction recursion $T_M(x,y) = T_{M\setminus e}(x,y) + T_{M/e}(x,y)$ for non-loop/non-coloop edges, $T_M(x,y) = x^n y^m$ for indecomposable forests of $n$ coloops and $m$ loops, complete leaf enumeration of deletion–contraction Tutte covering trees for uniform matroids $U_{k,n}$ ($1 \le k < n \le 6$) and graph cycle matroids ($C_n, K_4$), $C_2$-duality $T_{M^*}(x,y) = T_M(y,x)$, and $\mathbb{Z}$-rank counting on $[M] \in K_0(\mathbf{Mat}^{\mathrm{tc}}) \cong \mathbb{Z}[x,y]$.
+  - Axiom-free Lean 4.36.0 formalization (`CaputiDiTraniMatroidsTutteK.lean`, 20 theorems, zero `sorry`, zero `omega`, zero classical/quotient axioms).
