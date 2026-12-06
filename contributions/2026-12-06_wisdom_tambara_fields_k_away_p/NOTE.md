@@ -1,0 +1,10 @@
+# The $K$-Theory of Finite Tambara Fields: Away From $p$ (arXiv:2604.09954)
+
+- **Author:** Noah Wisdom (Stockholm University), *The $K$-theory of finite Tambara fields: away from $p$*, arXiv:2604.09954 (`math.KT`, `math.RA`, `math.AT`).
+- **Core Results:**
+  1. **Away-From-$p$ Algebraic $K$-Theory of Constant $C_{p^n}$-Tambara Fields (`Letter Theorem A`):** For any finite field $\mathbb{F} = \mathbb{F}_q$ of characteristic $p$ and cyclic $p$-group $G = C_{p^n}$, proves that all higher algebraic $K$-groups $K_i(\underline{\mathbb{F}})$ ($i \ge 1$) of the constant Tambara functor $\underline{\mathbb{F}}$ (cohomological $C_{p^n}$-Mackey functors / Yoshida's Hecke algebra) are finite torsion groups, and determines them completely away from $p$:
+     $$K_i(\underline{\mathbb{F}})[p^{-1}] \cong \begin{cases} \mathbb{Z}[p^{-1}]^{\oplus n+1} & i = 0, \\ (\mathbb{Z}/(q^j - 1))^{\oplus n+1} & i = 2j - 1 \ge 1, \\ 0 & i \ge 2 \text{ even}. \end{cases}$$
+  2. **$K_0$ Nilpotent-Extension Splitting (`Letter Theorem B`):** Proves for any $\mathbb{F}_p$-algebra $Q$ that the constant $C_{p^n}$-Tambara functor $\underline{Q}$ is a nilpotent extension of $Q^{\times(n+1)}$, inducing a natural isomorphism $K_0(\underline{Q}) \cong K_0(Q)^{\oplus(n+1)}$ (generalizing the Chan–Wisdom $C_2$-case to arbitrary prime-power $C_{p^n}$ while noting nontrivial $p$-power torsion in $K_1(\underline{\mathbb{F}_3})$ for $C_3$).
+- **Verification Scope:**
+  - Exact zero-float finite-group / cyclotomic Python verifier (`verify_wisdom_tambara_fields_k_away_p.py`) verifying subgroup-lattice length $n+1$ of $C_{p^n}$ (multiplicities $n+1$ matching $|C_{p^n}|$-subgroup chains $\{1\} < C_p < \dots < C_{p^n}$!), Quillen cyclic torsion orders $q^j - 1$ coprime to $p$ ($\gcd(q^j - 1, p) = 1$) across $p \in \{2,3,5,7\}$, $q = p^r$, Yoshida–Hecke idempotent/nilpotent radical filtration over $\mathbb{F}_p[C_{p^n}]$, and multiplicative Euler-$p'$-factors $\prod_{j=1}^m (q^j - 1)^{n+1}$.
+  - Axiom-free Lean 4.36.0 formalization (`WisdomTambaraFieldsKAwayP.lean`, 20 theorems, zero `sorry`, zero `omega`, zero classical/quotient axioms).
