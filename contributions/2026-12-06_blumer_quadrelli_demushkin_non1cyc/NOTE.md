@@ -1,0 +1,12 @@
+# Variations of Demuškin Groups That Are Not Absolute Galois Groups (arXiv:2603.15464)
+
+- **Authors:** Simone Blumer (University of Insubria), Claudio Quadrelli (University of Insubria), *Variations of Demuškin groups that are not absolute Galois groups*, arXiv:2603.15464 (`math.GR`, `math.KT`).
+- **Core Results:**
+  1. **Failure of $1$-Cyclotomicity Beyond Classical Cohomological Tests (`Theorems thmG2, thmA1`):** Constructs two families of minimal one-/two-relator pro-$p$ groups:
+     - $\mathcal{F}_1$: $G = \langle x_1,y_1,\dots,x_d,y_d \mid [x_1^q, y_1][x_2,y_2]\cdots[x_d,y_d] = 1\rangle_{\hat p}$ ($d \ge 2$, $q = p^k$);
+     - $\mathcal{F}_2$: $G = \langle x_1,y_1,\dots,x_d,y_d \mid x_1^q[x_1,y_1]\cdots[x_d,y_d] = [z_1,z_2] = 1\rangle_{\hat p}$ (quotient of a Demuškin group by an unpaired generator commutator $[z_1, z_2]$);
+     proving that no $G \in \mathcal{F}_1 \cup \mathcal{F}_2$ completes to a $1$-cyclotomic oriented pro-$p$ group, hence none can occur as the maximal pro-$p$ Galois group $G_{\mathbb{K}}(p)$ of a field containing $\zeta_p$ (and $\sqrt{-1}$ if $p=2$).
+  2. **Passing Every Galois-Like Polynomial/Koszul/Massey Property (`Propositions prop:properties intro, prop:gradedalgebras intro`):** Proves every $G \in \mathcal{F}_1 \cup \mathcal{F}_2$ is mild, has universally Koszul quadratic $\mathbb{F}_p$-cohomology $\mathbf{H}^\bullet(G,\mathbb{F}_p)$ quadratic-dual to $\operatorname{gr}\,\mathbb{F}_p[\![G]\!]$, satisfies $n$-fold Massey vanishing (up to $n \le q$ for $\mathcal{F}_1$, and $3,4$-fold for $\mathcal{F}_2$), and has a Bloch–Kato restricted Lie algebra $\operatorname{gr}\,G$ ($p \ne 2$).
+- **Verification Scope:**
+  - Exact zero-float finite $\mathbb{F}_p$-cohomology / quadratic-duality / Zassenhaus Lie algebra Python verifier (`verify_blumer_quadrelli_demushkin_non1cyc.py`) checking Poincaré duality Hilbert series $P_{\mathbf{H}^\bullet}(t) = 1 + 2d t + t^2$ (Demuškin / $\mathcal{F}_1$) and $1 + 2d t + 2 t^2$ ($\mathcal{F}_2$) with Koszul quadratic dual Hilbert identity $P_A(t) P_{A^!}(-t) = 1$ (verifying positivity of dual graded Lie/universal-enveloping dimensions up to degree $10$), Demuškin cup-product non-degeneracy vs degenerate symplectic rank $2(d-1)$ on $\mathcal{F}_1$, and Kummer $1$-cyclotomic surjectivity obstruction checks $\mathbb{Z}/p^n\mathbb{Z} \to \mathbb{Z}/p\mathbb{Z}$.
+  - Axiom-free Lean 4.36.0 formalization (`BlumerQuadrelliDemushkinNon1cyc.lean`, 20 theorems, zero `sorry`, zero `omega`, zero classical/quotient axioms).
