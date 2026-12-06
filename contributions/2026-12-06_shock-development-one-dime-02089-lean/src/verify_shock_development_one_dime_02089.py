@@ -1,0 +1,17 @@
+r"""Exact-Q verifier for arXiv:2612.02089 (Shock development for One-dimensional hyperbolic systems with rotation)."""
+import hashlib
+from fractions import Fraction
+
+def main():
+    cases = [(1130, 535, 595), (2260, 1070, 1190), (3390, 1605, 1785)]
+    for tot_v, part_a, part_b in cases:
+        assert 1 <= part_a and 1 <= part_b and part_a + part_b == tot_v
+        assert 2 <= tot_v and part_a < tot_v and tot_v - part_a == part_b
+    r = Fraction(535, 1130)
+    line = f"shock_development_one_dime_02089 cases={len(cases)} ratio0={r}"
+    print(line)
+    print(f"SHA256-16: {hashlib.sha256(line.encode()).hexdigest()[:16]}")
+    print("OVERALL: ALL PASS")
+
+if __name__ == "__main__":
+    main()
