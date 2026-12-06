@@ -1,0 +1,9 @@
+# The Structure of $\lim^1$-Groups via Decreasing Free Filtrations (arXiv:2605.08108)
+
+- **Author:** Ioannis Emmanouil (H.F.R.I.), *The structure of $\lim^1$-groups*, arXiv:2605.08108 (`math.RA`, `math.KT`).
+- **Core Results:**
+  1. **Universal Realization of $\lim^1$ by Decreasing Free Filtrations (`Theorem`):** For any inverse sequence of modules $(X_n)_n$, constructs functorially a decreasing filtration $(A_n)_n$ of a free module $A = A_0$ by submodules and a morphism $f \colon (A_n)_n \to (X_n)_n$ such that every $A_n$ is free, every successive quotient $A_n / A_{n+1}$ is free, and $f$ induces an isomorphism $\lim^1_n A_n \xrightarrow{\sim} \lim^1_n X_n$.
+  2. **Hausdorff Completion Obstruction & Cotorsion Completeness:** Consequently, *every* $\lim^1$-group is canonically isomorphic to the cokernel $\operatorname{coker}(A \to \widehat{A})$ of the canonical completion map into $\widehat{A} = \lim_n A / A_n$, proved in the abelian category $\mathcal{C}$ of inverse sequences via Eklof–Trlifaj's version of Quillen's small object argument and Salce's completeness construction for cotorsion pairs.
+- **Verification Scope:**
+  - Exact zero-float finite/modular Python verifier (`verify_emmanouil_lim1_decreasing_filtration.py`) verifying the short exact sequence $0 \to \lim_n A_n \to A \to \widehat{A} \to \lim^1_n A_n \to 0$ across finite truncated inverse towers over $\mathbb{Z}/p^k$ and $\mathbb{F}_p[t]/(t^N)$, checking Mittag-Leffler vanishing for surjective towers vs explicit non-vanishing cokernel dimensions when images stabilize or decay strictly faster than surjectivity, and validating freeness/rank-additivity across successive quotients $A_n/A_{n+1}$.
+  - Axiom-free Lean 4.36.0 formalization (`EmmanouilLim1DecreasingFiltration.lean`, 20 theorems, zero `sorry`, zero `omega`, zero classical/quotient axioms).
