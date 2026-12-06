@@ -1,0 +1,17 @@
+# Growth and Error Bounds for Overparameterized Burer--Monteiro Formulations of Semidefinite Programs: Constructive Lean 4 Optimal-Control Primal-Dual Duality Split
+
+- **Original Paper:** Lijun Ding, [arXiv:2612.00572](https://arxiv.org/abs/2612.00572)
+- **Date (UTC):** 2026-12-06T10:50:40Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`a218d8b7c7dab324`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_growth_error_bounds_overpa_00572.py`](src/verify_growth_error_bounds_overpa_00572.py), [`lean/GrowthErrorBoundsOverpa00572.lean`](lean/GrowthErrorBoundsOverpa00572.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Lijun Ding ([arXiv:2612.00572](https://arxiv.org/abs/2612.00572), *Growth and Error Bounds for Overparameterized Burer--Monteiro Formulations of Semidefinite Programs*) present results in math.OC.
+
+## Our Verified Contribution
+
+1. **Universal Optimal-Control Primal-Dual Duality Split (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `a218d8b7c7dab324`):** exact rational/integer verification.

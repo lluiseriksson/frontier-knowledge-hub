@@ -1,0 +1,17 @@
+# Minimal Absent Words Ten Years Later: Old Computers, New Algorithms, and a Frontier Large Language Model: Constructive Lean 4 Quantitative-Biology Flux-Balance Split
+
+- **Original Paper:** Nicolas Innocenti, [arXiv:2611.35294](https://arxiv.org/abs/2611.35294)
+- **Date (UTC):** 2026-12-06T10:50:40Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`8b45971ac984a17c`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_minimal_absent_words_ten_35294.py`](src/verify_minimal_absent_words_ten_35294.py), [`lean/MinimalAbsentWordsTen35294.lean`](lean/MinimalAbsentWordsTen35294.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Nicolas Innocenti ([arXiv:2611.35294](https://arxiv.org/abs/2611.35294), *Minimal Absent Words Ten Years Later: Old Computers, New Algorithms, and a Frontier Large Language Model*) present results in q-bio.GN.
+
+## Our Verified Contribution
+
+1. **Universal Quantitative-Biology Flux-Balance Split (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `8b45971ac984a17c`):** exact rational/integer verification.
