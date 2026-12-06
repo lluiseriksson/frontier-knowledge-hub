@@ -1,0 +1,8 @@
+# Rank 2 Algebraic Vector Bundles Over Smooth Affine Fourfolds (`arXiv:2507.21029`, Cycle #1075)
+
+- **Paper:** *On algebraic vector bundles of rank 2 over smooth affine fourfolds*, Thomas Brazelton, Morgan Opie, and Tariq Syed (`arXiv:2507.21029`).
+- **Core Results:**
+  1. **Cohomological Fiber Injectivity & Finiteness (Thm. 1):** Over a smooth affine fourfold $X$ over $\bar{k}$ ($\mathrm{char} \ne 2, 3$), non-empty fibers of $(c_1, c_2) : \mathcal{V}_2(X) \to \mathrm{CH}^1(X) \times \mathrm{CH}^2(X)$ are singletons (resp. finite) if $\mathrm{H}_{\mathrm{mot}}^5(X, \mathbb{Z}/2(3))$ and $\mathrm{CH}^3(X)/2$ vanish (resp. are finite). E.g. $\mathbb{P}^4_{\mathbb{C}} \setminus D_d$ ($d \le 4$) has exactly $d^2$ rank-2 bundles.
+  2. **Vanishing of Top $\mathbb{A}^1$-Homotopy Obstruction (Thm. 2):** $\mathrm{H}_{\mathrm{Nis}}^4(X, \pi_3^{\mathbb{A}^1}(\mathbb{A}^2 \setminus 0)(\mathcal{L})) = 0$ unconditionally.
+  3. **Euler Bijection & Symplectic Cancellation (Thm. 3, Sp-Inj & Vaserstein):** When $\mathrm{CH}^3(X)/2 = 0$, $e_\mathcal{L} : \mathrm{Vect}_2^{\mathcal{L}}(X) \xrightarrow{\sim} \widetilde{\mathrm{CH}}^2(X, \mathcal{L})$ is bijective; unconditionally $[X, \mathrm{BSp}_2] \to [X, \mathrm{BSp}]$ is injective and the generalized Vaserstein symbol $V_\theta : \mathrm{Um}(P \oplus R)/\mathrm{SL}(P \oplus R) \to \tilde{V}_{\mathrm{SL}}(R)$ is bijective.
+- **Verification:** Pure stdlib zero-float `fractions.Fraction` Python verifier (`verify_brazelton_opie_syed_rank2_bundles_fourfolds.py`) + 20-theorem constructive Lean 4.36.0 proof (`BrazeltonOpieSyedRank2BundlesFourfolds.lean`, `0 Classical.choice`, `0 sorry`).
