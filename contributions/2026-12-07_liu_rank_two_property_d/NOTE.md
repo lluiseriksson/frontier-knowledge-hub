@@ -1,0 +1,6 @@
+# Restricted sums in the prime affine plane and rank-two Property D (arXiv:2612.07936)
+
+- **Author:** Mingchang Liu (`math.NT`, `math.CO`)
+- **Pure-stdlib zero-float verifier:** [verify_liu_rank_two_property_d.py](verify_liu_rank_two_property_d.py) — `21/21` exact group-algebra, DP zero-sum, and $\mathbb{F}_p$-rank checks pass (`CERT_SHA256=d873e4542b5f0082f8df6cd2045d098b3d60d6cdacf0c617429a0e662a984d39`).
+  - Verifies Gao's rank-two Property D (`thm:main`): extremal $4n-4$ sequences of four points each of multiplicity $n-1$ avoid $n$-term zero sums in $C_n^2$ ($n=2..5$), exhaustive multiset classification in $C_2^2$ and low-height classification in $C_3^2$, the exact $\mathbb{F}_p[X,Y]/(X^p,Y^p)$ top-degree identity `eq:top` for $p=5,7,11$, the prime-plane prescribed-sum incidence theorem `thm:incidence` at $p=5$ ($|S|=16$, height $\le 2$, line $\le 10$, two-line $\le 14 \implies \Sigma_5(S)=\mathbb{F}_5^2$), and full degree-$\le 3$ evaluation rank $10$ on six conic points (`lem:six`) over $\mathbb{F}_7, \mathbb{F}_{11}$.
+- **Lean 4.36.0 kernel:** [LiuRankTwoPropertyD.lean](lean/LiuRankTwoPropertyD.lean) — `20/20` constructive zero-import theorems (`BAD_AXIOMS=0`, zero `sorry`, zero warnings).
