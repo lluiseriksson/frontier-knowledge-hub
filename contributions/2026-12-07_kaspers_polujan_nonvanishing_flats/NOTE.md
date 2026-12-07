@@ -1,0 +1,6 @@
+# Nonvanishing flats of Boolean functions and higher-order sum-freedom (arXiv:2612.07480)
+
+- **Authors:** Christian Kaspers, Alexandr Polujan, Francisco-Javier Soto, Alexander Pott, Domingo Gómez-Pérez, Vishnupriya Anupindi (`math.CO`, `cs.IT`)
+- **Pure-stdlib zero-float verifier:** [verify_kaspers_polujan_nonvanishing_flats.py](verify_kaspers_polujan_nonvanishing_flats.py) — `22/22` exact affine $k$-flat, ANF degree, finite-field, and Reed–Muller codeword checks pass (`CERT_SHA256=9ee23fb390280a187cb1392e861fbafd9844285a7fcac2a21becf128a52f1dfd`).
+  - Enumerates all $2^{n-k} \binom{n}{k}_2$ affine $k$-flats of $\mathbb{F}_2^n$ ($n=3..5$), verifying `prop:algebraic_degree_subspace_sums` ($\deg < k \implies \nu_k = 0$), `cor:add_smaller_degree` invariance ($\nu_{4,3}(F+G)=\nu_{4,3}(F)$), APN equivalence ($x^3$ has all $140$ and $1{,}240$ nonvanishing $2$-flats on $\mathbb{F}_{16}, \mathbb{F}_{32}$), Carlet's cubic $3$rd-order sum-free $x^7$ over $\mathbb{F}_{32}$ (all $620$ $3$-flats nonvanishing), and Theorem `prop:codes_vanishing-flats` linking weight-$2^k$ codewords of $C_{F,k} \subseteq \operatorname{RM}(n-k, n)$ to vanishing $k$-flats.
+- **Lean 4.36.0 kernel:** [KaspersPolujanNonvanishingFlats.lean](lean/KaspersPolujanNonvanishingFlats.lean) — `20/20` constructive zero-import theorems (`BAD_AXIOMS=0`, zero `sorry`, zero warnings).
