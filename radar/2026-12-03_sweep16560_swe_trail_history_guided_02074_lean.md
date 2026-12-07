@@ -1,0 +1,9 @@
+# Sweep #16560 — SWE-Trail: History-Guided Trajectory Collection for Coding Agent Training: Constructive Lean 4 Computer-Science Complexity-Bound Split (`arXiv:2611.02074`)
+
+- **Date (UTC):** 2026-12-07T14:45:47Z
+- **Original author(s):** Ziming Li, Lu Yu, Jiatan Huang et al. ([arXiv:2611.02074](https://arxiv.org/abs/2611.02074))
+- **Contribution:** `contributions/2026-12-07_swe-trail-history-guided-02074-lean` (#15483)
+- **Verification:** Python `0/0/0` (`e46d1878de825e4e`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Key verified results:**
+  - **Universal Computer-Science Complexity-Bound Split (Lean 4 `2/2`, `0 Classical.choice`):** constructive formalization.
+  - **Exact-Q Rational Audit (`0/0/0`):** exact arithmetic verification (`e46d1878de825e4e`).

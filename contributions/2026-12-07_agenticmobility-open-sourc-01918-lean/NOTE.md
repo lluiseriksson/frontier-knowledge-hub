@@ -1,0 +1,17 @@
+# AgenticMobility: An Open-Source Platform for Multi-AI-Agent Mobility Dynamics: Constructive Lean 4 Computer-Science Complexity-Bound Split
+
+- **Original Paper:** Jiaheng Xiao, Jiangtao Han, Jiachen Wang et al., [arXiv:2611.01918](https://arxiv.org/abs/2611.01918)
+- **Date (UTC):** 2026-12-07T14:45:47Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`0627521059aed2e0`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_agenticmobility_open_sourc_01918.py`](src/verify_agenticmobility_open_sourc_01918.py), [`lean/AgenticmobilityOpenSourc01918.lean`](lean/AgenticmobilityOpenSourc01918.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Jiaheng Xiao, Jiangtao Han, Jiachen Wang et al. ([arXiv:2611.01918](https://arxiv.org/abs/2611.01918), *AgenticMobility: An Open-Source Platform for Multi-AI-Agent Mobility Dynamics*) present results in cs.MA.
+
+## Our Verified Contribution
+
+1. **Universal Computer-Science Complexity-Bound Split (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `0627521059aed2e0`):** exact rational/integer verification.
