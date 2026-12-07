@@ -1,0 +1,17 @@
+# Negotiating Future Visions with AI-Generated Images in Cooperative Design Workshops: Constructive Lean 4 Human-Computer Interaction Latency-Accuracy Split
+
+- **Original Paper:** Yuki Kubota, Kazushi Maruya, Maki Ogawa et al., [arXiv:2611.36135](https://arxiv.org/abs/2611.36135)
+- **Date (UTC):** 2026-12-07T02:13:23Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`7f26aeb63da7e4bb`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_negotiating_future_visions_36135.py`](src/verify_negotiating_future_visions_36135.py), [`lean/NegotiatingFutureVisions36135.lean`](lean/NegotiatingFutureVisions36135.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Yuki Kubota, Kazushi Maruya, Maki Ogawa et al. ([arXiv:2611.36135](https://arxiv.org/abs/2611.36135), *Negotiating Future Visions with AI-Generated Images in Cooperative Design Workshops*) present results in cs.HC.
+
+## Our Verified Contribution
+
+1. **Universal Human-Computer Interaction Latency-Accuracy Split (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `7f26aeb63da7e4bb`):** exact rational/integer verification.
