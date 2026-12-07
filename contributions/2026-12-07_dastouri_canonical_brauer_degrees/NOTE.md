@@ -1,0 +1,7 @@
+# Canonical and Brauer character degrees relative to normal subgroups (arXiv:2612.06490)
+
+- **Author:** Kaveh Dastouri (`math.GR`)
+- **Pure-stdlib zero-float verifier:** [verify_dastouri_canonical_brauer_degrees.py](verify_dastouri_canonical_brauer_degrees.py) — `40/40` exact finite-group and character-orbit checks pass (`CERT_SHA256=2fa9f5864900ff115b5d120752c87e43051429b224408efa02fec0986dc9af9b`).
+  - Explicitly constructs $\operatorname{SL}_2(3)$ (`ex:sl23`, order $24$) verifying normal Hall $2$-subgroup $Q_8 = G'$, $G/G' \cong C_3$, transitive orbit of size $3$ on nonprincipal linear characters of $Q_8$, $\operatorname{cd}(G \mid Q_8) = \{2, 3\}$, $\mathcal{E}_2(G \mid Q_8) = \{1, 2\}$, and $\mathcal{E}_2(G \mid Q_8') = \{2\}$.
+  - Explicitly constructs $G = N \rtimes Q_8$ (`ex:fong`, order $216$) via the extraspecial Heisenberg group $N$ of order $27$ and exponent $3$, verifying pointwise-trivial symplectic $Q_8$-action on $N'=Z(N)$, sharp transitivity on all $8$ nonzero elements of $N/N'$, $\operatorname{cd}(G \mid N) = \{3, 6, 8\}$ vs $\operatorname{cd}(G \mid N') = \{3, 6\}$, canonical odd-part drop $\mathcal{E}_{2'}(G \mid N)=\{1,3\} \to \mathcal{E}_{2'}(G \mid N')=\{3\}$ (`prop:hall-drop`, `cor:odd`), and `lem:gcd`.
+- **Lean 4.36.0 kernel:** [DastouriCanonicalBrauerDegrees.lean](lean/DastouriCanonicalBrauerDegrees.lean) — `20/20` constructive zero-import theorems (`BAD_AXIOMS=0`, zero `sorry`, zero warnings).
