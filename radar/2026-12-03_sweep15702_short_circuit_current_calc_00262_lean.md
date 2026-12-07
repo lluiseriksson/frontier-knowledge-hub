@@ -1,0 +1,9 @@
+# Sweep #15702 — Short-Circuit Current Calculation in DC Shipboard Microgrid Using Operational Admittances: Constructive Lean 4 Structural Budget Conservation (`arXiv:2611.00262`)
+
+- **Date (UTC):** 2026-12-07T08:20:12Z
+- **Original author(s):** Pietro Cepollini, Fabio D&#39;Agostino, Federico Silvestro et al. ([arXiv:2611.00262](https://arxiv.org/abs/2611.00262))
+- **Contribution:** `contributions/2026-12-06_short-circuit-current-calc-00262-lean` (#14680)
+- **Verification:** Python `0/0/0` (`777e0bcce62773f8`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Key verified results:**
+  - **Universal Structural Budget Conservation (Lean 4 `2/2`, `0 Classical.choice`):** constructive formalization.
+  - **Exact-Q Rational Audit (`0/0/0`):** exact arithmetic verification (`777e0bcce62773f8`).
