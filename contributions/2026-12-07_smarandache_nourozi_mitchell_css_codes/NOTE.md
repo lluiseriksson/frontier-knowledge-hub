@@ -1,0 +1,7 @@
+# Algebraic Methods for Constructing Sparse Quantum CSS Codes: Polynomial Supports, Prescribed Roots, and Covers (arXiv:2612.07655)
+
+- **Authors:** Roxana Smarandache, Vahid Nourozi, David G. M. Mitchell (`cs.IT`)
+- **Pure-stdlib zero-float verifier:** [verify_smarandache_nourozi_mitchell_css_codes.py](verify_smarandache_nourozi_mitchell_css_codes.py) — `36/36` exact $\mathbb{F}_2[x]$ and $\mathbb{F}_2$-linear checks pass (`CERT_SHA256=4e88ad1eae7e24059cbdb3c447a68d6624efe95b20eeb2db9f9233d72c34264b`).
+  - Verifies the two-circulant generalized bicycle improvements over $R_{63}=\mathbb{F}_2[x]/(x^{63}+1)$ (`ex:A2-improvement` `[[126,28,10]]`, `ex:A2-middle`, `ex:A2-optimum`), including exact $\gcd_{\mathbb{F}_2}(a,b,x^{63}+1)$ of degree $14$, CSS orthogonality $H_X H_Z^T=0$, Tanner 4-cycle count $189$, and the explicit weight-$10$ $Z$-logical operator $(u,v)$ in $\ker(H_X)\setminus\operatorname{rowspan}(H_Z)$.
+  - Verifies the $m=3$ lifted product constructions for $N=21$ (`[[126,12,12]]` weight-$7$ binomial variant, `[[126,12,11]]` shifted variant, two-binomial weight-$8$ variant) and $N=45$ threefold cover (`[[270,16,22]]` weight $8$) with zero Tanner 4-cycles vs $90$ four-cycles on the $N=15$ base, plus the square HGP parameters `[[14112,338,30]]`.
+- **Lean 4.36.0 kernel:** [SmarandacheNouroziMitchellCssCodes.lean](lean/SmarandacheNouroziMitchellCssCodes.lean) — `20/20` constructive zero-import theorems (`BAD_AXIOMS=0`, zero `sorry`, zero warnings).
