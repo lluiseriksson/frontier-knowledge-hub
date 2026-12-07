@@ -322065,6 +322065,18 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "d6cf3248"
+    },
+    {
+      "id": "LEM-2026-12-07-333316621",
+      "date": "2026-12-07",
+      "paper": "arXiv:2611.24982",
+      "name": "newton_digits_step",
+      "statement": "Theorem 3.2 & Prop 4.1 (Terskii): For c > 1/(p-1), the flow phi_t satisfies ||phi_t(x) - phi_s(x)||_p = ||f(x)||_p |t - s|_p globally, with Newton flow-box convergence v_p(e_j) >= 2^j - 1.",
+      "verifier": "contributions/2026-12-07_terskii_padic_flows_balls/verify_terskii_padic_flows_balls.py",
+      "lean_file": "contributions/2026-12-07_terskii_padic_flows_balls/TerskiiPadicFlowsBalls.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "775c67cf"
     }
   ],
   "updated_at": "2026-12-07T02:13:23Z",
