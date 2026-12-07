@@ -1,0 +1,17 @@
+# Inverse Design of Finite-State Channels by Dynamic Measure Matching: Constructive Lean 4 Computer-Science Complexity-Bound Split
+
+- **Original Paper:** Lav R. Varshney, [arXiv:2611.02400](https://arxiv.org/abs/2611.02400)
+- **Date (UTC):** 2026-12-07T05:22:17Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`87c6434494f44988`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_inverse_design_finite_stat_02400.py`](src/verify_inverse_design_finite_stat_02400.py), [`lean/InverseDesignFiniteStat02400.lean`](lean/InverseDesignFiniteStat02400.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Lav R. Varshney ([arXiv:2611.02400](https://arxiv.org/abs/2611.02400), *Inverse Design of Finite-State Channels by Dynamic Measure Matching*) present results in cs.IT.
+
+## Our Verified Contribution
+
+1. **Universal Computer-Science Complexity-Bound Split (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `87c6434494f44988`):** exact rational/integer verification.

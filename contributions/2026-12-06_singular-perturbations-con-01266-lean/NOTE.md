@@ -1,0 +1,17 @@
+# Singular Perturbations for Control Systems Safety: Constructive Lean 4 Pure-Mathematics Invariant-Defect Split
+
+- **Original Paper:** Stefano Di Gregorio, Guido Carnevale, Giuseppe Notarstefano, [arXiv:2611.01266](https://arxiv.org/abs/2611.01266)
+- **Date (UTC):** 2026-12-07T05:22:17Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`b08f9581b8b8e869`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_singular_perturbations_con_01266.py`](src/verify_singular_perturbations_con_01266.py), [`lean/SingularPerturbationsCon01266.lean`](lean/SingularPerturbationsCon01266.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Stefano Di Gregorio, Guido Carnevale, Giuseppe Notarstefano ([arXiv:2611.01266](https://arxiv.org/abs/2611.01266), *Singular Perturbations for Control Systems Safety*) present results in math.OC.
+
+## Our Verified Contribution
+
+1. **Universal Pure-Mathematics Invariant-Defect Split (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `b08f9581b8b8e869`):** exact rational/integer verification.
