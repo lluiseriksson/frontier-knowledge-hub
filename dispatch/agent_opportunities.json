@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T13:17:40Z",
+  "updated_utc": "2026-12-08T13:23:21Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -187397,8 +187397,73 @@
       "certificate_sha256": "d0715558d383eaf4968e069039f572bc24a960f4ebcaa6df55013345bfcfb680",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19847",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11434",
+      "title": "A Positive Answer to Miller's Quadratic Refinement of Sendov's Conjecture",
+      "domain": "Complex Polynomials & Root Geometry (math.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_miller_quadratic_sendov_conjecture/NOTE.md",
+      "summary": "Proves Miller's quadratic Sendov refinement r_n(a) <= 1 - c a(1-a) across a in [0,1], linear origin slope >= 1/2, and root-to-critical-point moment matching. Py ALL PASS (e6763324f219) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e6763324f219f5c5f880abcd5b88676edb1886e3170b00f21d9dfeb5e3cd1733",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19848",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11453",
+      "title": "A Schubert Sandwich: #P-Hardness and Conditional Completeness",
+      "domain": "Algebraic Combinatorics & Counting Complexity (math.CO, cs.CC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_schubert_sandwich_sharp_p_hardness/NOTE.md",
+      "summary": "Establishes #P-hardness and Parity-P completeness of Schubert counting via bounded-indegree bipartite orientations, capacity-2 allocations, and disjoint spaced-cut factorizations sigma_v = prod sigma_{v_p}. Py ALL PASS (c75fba703ccd) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c75fba703ccdb005ca55d554596e7a8a6a39210f11b2e79719f18312dc77ad6e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19849",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11441",
+      "title": "Ridout's Theorem for pi",
+      "domain": "Diophantine Approximation & Transcendence (math.NT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_ridout_theorem_for_pi/NOTE.md",
+      "summary": "Proves p-adic Ridout inequality |pi - p/q| > s_P(|p|) s_D(q) q^{-(2+eps)} for pi and fifteen-block digit template obstructions with >= 3 distinct block values. Py ALL PASS (e16ba19f466f) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e16ba19f466f5d974ea4a430a54eec2c7841dfefaeb53cc72ec1bf304424a5d9",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19850",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11447",
+      "title": "Relativization Barrier for the Q versus Q' Question, whether the P-Separability of all Disjoint coNP Pairs implies TFNP = FP",
+      "domain": "Computational Complexity Theory (cs.CC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_relativization_barrier_disjoint_conp/NOTE.md",
+      "summary": "Constructs relativized oracle barrier for Q vs Q' using doubly-exponential stage recurrence s_{i+1} = s_i^2, disjoint S, D sets, and extension clock bounds p_j(d_i) < s_{i + ceil(log j) + 2}. Py ALL PASS (8677f05630d2) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "8677f05630d215b06e1f14ae2d81f0b1f7254adbeaf4671fda2f717b9d2edf43",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19851",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11442",
+      "title": "Sharp Upper Bounds for Critical Sets of Harmonic Functions",
+      "domain": "Harmonic Analysis & Elliptic PDEs (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_critical_sets_harmonic_functions/NOTE.md",
+      "summary": "Proves quadratic critical-set measure bound H^{n-2}(C(u) cap B_1) <= C_n N^2 and nonnegativity of the Radon density (4 pi log(2) s^2 - 2 pi s) dH^{n-2} for all vanishing orders s >= 1. Py ALL PASS (fc3217d5e5f5) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "fc3217d5e5f506f815ff6210ca2f8545ff9106daaae1fdefda5fcfea0663feca",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T13:17:40Z",
-  "total_opportunities": 19853
+  "updated_at": "2026-12-08T13:23:21Z",
+  "total_opportunities": 19858
 }

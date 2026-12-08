@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T13:17:40Z",
+  "updated_utc": "2026-12-08T13:23:21Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -426541,8 +426541,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "d0715558d383eaf4968e069039f572bc24a960f4ebcaa6df55013345bfcfb680"
+    },
+    {
+      "id": "LEM-2026-12-08-294868933",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11434",
+      "name": "miller_quad_gap_symm",
+      "statement": "aNum <= denom -> sendovQuadGap cNum (denom - aNum) denom = sendovQuadGap cNum aNum denom establishing symmetry of Miller's quadratic Sendov refinement.",
+      "verifier": "contributions/2026-12-08_miller_quadratic_sendov_conjecture/verify_miller_quadratic_sendov_conjecture.py",
+      "lean_file": "contributions/2026-12-08_miller_quadratic_sendov_conjecture/lean/MillerQuadraticSendovConjecture.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e6763324f219f5c5f880abcd5b88676edb1886e3170b00f21d9dfeb5e3cd1733"
+    },
+    {
+      "id": "LEM-2026-12-08-256094088",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11453",
+      "name": "orientation_deg_le_four",
+      "statement": "b <= d -> orientationCapTwo d b -> d <= 4 bounding bipartite reduction gadget vertex degrees via b, d-b <= 2.",
+      "verifier": "contributions/2026-12-08_schubert_sandwich_sharp_p_hardness/verify_schubert_sandwich_sharp_p_hardness.py",
+      "lean_file": "contributions/2026-12-08_schubert_sandwich_sharp_p_hardness/lean/SchubertSandwichSharpPHardness.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c75fba703ccdb005ca55d554596e7a8a6a39210f11b2e79719f18312dc77ad6e"
+    },
+    {
+      "id": "LEM-2026-12-08-473045360",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11441",
+      "name": "cf_next_denom_strict_gt",
+      "statement": "1 <= a -> 1 <= kPrev2 -> kPrev < cfNextDenom a kPrev kPrev2 establishing strict growth of continued-fraction convergent denominators.",
+      "verifier": "contributions/2026-12-08_ridout_theorem_for_pi/verify_ridout_theorem_for_pi.py",
+      "lean_file": "contributions/2026-12-08_ridout_theorem_for_pi/lean/RidoutTheoremForPi.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e16ba19f466f5d974ea4a430a54eec2c7841dfefaeb53cc72ec1bf304424a5d9"
+    },
+    {
+      "id": "LEM-2026-12-08-570207088",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11447",
+      "name": "exp_larger_than_lin",
+      "statement": "forall k : Nat, k <= 2 ^ k proving constructive exponential domination for stage-tower oracle diagonalization.",
+      "verifier": "contributions/2026-12-08_relativization_barrier_disjoint_conp/verify_relativization_barrier_disjoint_conp.py",
+      "lean_file": "contributions/2026-12-08_relativization_barrier_disjoint_conp/lean/RelativizationBarrierDisjointConp.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "8677f05630d215b06e1f14ae2d81f0b1f7254adbeaf4671fda2f717b9d2edf43"
+    },
+    {
+      "id": "LEM-2026-12-08-173993105",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11442",
+      "name": "radon_coeff_pos_all",
+      "statement": "51 <= ln2Num -> 1 <= s -> 0 < 4 * ln2Num * s * s - 2 * 100 * s proving positivity of the critical-stratum Radon density for all vanishing orders s >= 1.",
+      "verifier": "contributions/2026-12-08_critical_sets_harmonic_functions/verify_critical_sets_harmonic_functions.py",
+      "lean_file": "contributions/2026-12-08_critical_sets_harmonic_functions/lean/CriticalSetsHarmonicFunctions.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "fc3217d5e5f506f815ff6210ca2f8545ff9106daaae1fdefda5fcfea0663feca"
     }
   ],
-  "updated_at": "2026-12-08T13:17:40Z",
-  "total_lemmas": 38175
+  "updated_at": "2026-12-08T13:23:21Z",
+  "total_lemmas": 38180
 }
