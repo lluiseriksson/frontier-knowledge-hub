@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T14:20:05Z",
+  "updated_utc": "2026-12-08T14:25:12Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -427261,8 +427261,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "ed8be67ba260dbdee13fc0004a6c9c655e1749105af759c1a2a9c0f3803d12d0"
+    },
+    {
+      "id": "LEM-2026-12-08-109896665",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11282",
+      "name": "balanced_threshold_beats_lower",
+      "statement": "0 < u -> 39 * u <= 10 * l -> 11 * u < 4 * l certifying strict gap between balanced representation threshold 3.9 U and lower multiple floor 1.1 U.",
+      "verifier": "contributions/2026-12-08_infinite_deletions_asymptotic_bases/verify_infinite_deletions_asymptotic_bases.py",
+      "lean_file": "contributions/2026-12-08_infinite_deletions_asymptotic_bases/lean/InfiniteDeletionsAsymptoticBases.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f9293b152b41aa6c123ef40e328431b50ac341be93d7f8c5e25ed5daadb333a1"
+    },
+    {
+      "id": "LEM-2026-12-08-157485836",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11299",
+      "name": "star_dim_beats_link_dim",
+      "statement": "3 <= k -> linkMinDim k < starMinDim k proving strict separation between link-intersection dimension k+1 and 2k^2 star obstructions.",
+      "verifier": "contributions/2026-12-08_pseudorandom_hypergraph_counting/verify_pseudorandom_hypergraph_counting.py",
+      "lean_file": "contributions/2026-12-08_pseudorandom_hypergraph_counting/lean/PseudorandomHypergraphCounting.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "da82b9abfb7f5fbca3199b6cb2f4b38d925fd3d4ef461ab6f1100c49f44cd78e"
+    },
+    {
+      "id": "LEM-2026-12-08-941748806",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11276",
+      "name": "conformal_slope_pyth",
+      "statement": "(2*t)^2 + (t^2 - 1)^2 = (t^2 + 1)^2 encoding exact rational minimal-graph slope-normal parameterization.",
+      "verifier": "contributions/2026-12-08_disjoint_minimal_graphs_zero_boundary/verify_disjoint_minimal_graphs_zero_boundary.py",
+      "lean_file": "contributions/2026-12-08_disjoint_minimal_graphs_zero_boundary/lean/DisjointMinimalGraphsZeroBoundary.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "59a6ce7997e70a83fe1c22e4aefb38cc38c89b68de4218c3e0960d8f0e4ff53b"
+    },
+    {
+      "id": "LEM-2026-12-08-758296862",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11270",
+      "name": "self_similar_log_collapse",
+      "statement": "aDen*(q - 2*p) + 2*p*aNum - aDen*q = 2*p*(aNum - aDen) certifying exact Volterra self-similar drift-noise scaling match.",
+      "verifier": "contributions/2026-12-08_stochastic_volterra_nonuniqueness/verify_stochastic_volterra_nonuniqueness.py",
+      "lean_file": "contributions/2026-12-08_stochastic_volterra_nonuniqueness/lean/StochasticVolterraNonuniqueness.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c3e02c1d1c550b628df5981c3d7a839cb9b8be9184fdda4e0e529e2abdd6602e"
+    },
+    {
+      "id": "LEM-2026-12-08-489999717",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11296",
+      "name": "distinct_deg_step_at_least_two",
+      "statement": "d1 < d3 - 1 -> 1 <= d3 -> d1 + 1 < d3 enforcing graded degree separation across distinct-degree squarefree generators.",
+      "verifier": "contributions/2026-12-08_squarefree_linear_quotient_ideals/verify_squarefree_linear_quotient_ideals.py",
+      "lean_file": "contributions/2026-12-08_squarefree_linear_quotient_ideals/lean/SquarefreeLinearQuotientIdeals.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1ce34cd8005c94450c16ca86559f786aea2cd570a1c419fc201d706b9d4294b5"
     }
   ],
-  "updated_at": "2026-12-08T14:20:05Z",
-  "total_lemmas": 38235
+  "updated_at": "2026-12-08T14:25:12Z",
+  "total_lemmas": 38240
 }
