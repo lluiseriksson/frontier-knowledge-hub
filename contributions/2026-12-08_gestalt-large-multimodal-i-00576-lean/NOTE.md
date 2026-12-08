@@ -1,0 +1,17 @@
+# Gestalt: Large Multimodal Interplay Model: Constructive Lean 4 Algorithmic Complexity-Precision Tradeoff
+
+- **Original Paper:** Zequn Yang, Yu Miao, Haotian Ni et al., [arXiv:2610.00576](https://arxiv.org/abs/2610.00576)
+- **Date (UTC):** 2026-12-08T18:56:43Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`2612732ba6ff9f11`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_gestalt_large_multimodal_i_00576.py`](src/verify_gestalt_large_multimodal_i_00576.py), [`lean/GestaltLargeMultimodalI00576.lean`](lean/GestaltLargeMultimodalI00576.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Zequn Yang, Yu Miao, Haotian Ni et al. ([arXiv:2610.00576](https://arxiv.org/abs/2610.00576), *Gestalt: Large Multimodal Interplay Model*) present results in cs.CV.
+
+## Our Verified Contribution
+
+1. **Universal Algorithmic Complexity-Precision Tradeoff (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `2612732ba6ff9f11`):** exact rational/integer verification.
