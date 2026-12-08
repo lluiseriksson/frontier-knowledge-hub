@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T22:03:48Z",
+  "updated_utc": "2026-12-08T22:11:42Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -201257,8 +201257,73 @@
       "certificate_sha256": "3d4404f5b97cf4e5a0fbb5822d845aa25c8ed0bd12652c50f84bb91507138da1",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-21187",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11159",
+      "title": "A New Triple Decomposition Formula for the Viscous Dissipation Rate of Fluid Motion",
+      "domain": "Viscous Fluid Dissipation & Triple Vorticity Decomposition (physics.flu-dyn)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_triple_decomp_vorticity_identity/NOTE.md",
+      "summary": "Verifies Chen-Yao vorticity triple decomposition omega_3 = 2 psi^+ + gamma^+ = 2 psi^- + gamma^-, Vieta product Delta, and shear discriminant omega_3^2 - Delta = gamma^2. Py ALL PASS (488290908570) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "488290908570da23bc695ccc92b0cd38f69aa2008aa36cc67b911b3322ac5275",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-21188",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11156",
+      "title": "Quantum geometry of nonreciprocal magnetotransport in static and oscillating magnetic fields",
+      "domain": "Quantum Magnetotransport & Matsubara Diagrammatics (cond-mat.mes-hall, quant-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_nonreciprocal_magnetotransport_residue/NOTE.md",
+      "summary": "Verifies Matsubara residue antisymmetry sum G0^2 Gr + G0 Gr^2 = 0 and Levi-Civita Bilinear tensor multilinearity in nonlinear magnetotransport. Py ALL PASS (64f2fecbb51f) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "64f2fecbb51f49d266abc0dcbb7f45bc5624a72d8ecac9e602a62b2337908e9b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-21189",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11157",
+      "title": "FuseBack: Fusion-to-Encoder Feedback for RGB-IR Object Detection",
+      "domain": "RGB-IR Multimodal Fusion & Convex Residual Gating (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_fuseback_convex_gate_blend/NOTE.md",
+      "summary": "Verifies FuseBack convex gate blend sandwich S*g <= alpha*f + (S-alpha)*g <= S*f (g <= f), gate complementarity sum, and translation shift. Py ALL PASS (09e57ba2083a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "09e57ba2083a894ec5a94123a1d637a25d5a2c4fa7bf50e98a951e4681fac642",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-21190",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11158",
+      "title": "Where, When, and How to Steer Diffusion Language Models",
+      "domain": "Discrete Diffusion Language Model Activation Steering (cs.CL, cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_diffusion_lm_affine_steering/NOTE.md",
+      "summary": "Verifies affine hidden-state steering norm ||h_tilde - h||^2 = alpha^2 ||d||^2 and L2 steering penalty gamma * alpha^2 >= 0. Py ALL PASS (4c55875ec48d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "4c55875ec48d0a77496c8563a69eb2269533c874b6218bea3f8e6173598e6566",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-21191",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11190",
+      "title": "Tabular-Language Predictor: Empowering LLMs with Tabular In-Context Learning",
+      "domain": "Tabular In-Context Learning & Structural Causal Models (cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_tabular_scm_token_embedding_shift/NOTE.md",
+      "summary": "Verifies additive tabular view-embedding invariance b1^(v) - b2^(v) = g(h1) - g(h2), quadratic separation invariance, and view monotonicity. Py ALL PASS (6f96745d451c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "6f96745d451c7bdc7fdc31379b7c37db7f503e558b2bb900696978a073b4cc1d",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T22:03:48Z",
-  "total_opportunities": 21193
+  "updated_at": "2026-12-08T22:11:42Z",
+  "total_opportunities": 21198
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T22:03:48Z",
+  "updated_utc": "2026-12-08T22:11:42Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -451521,8 +451521,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "3d4404f5b97cf4e5a0fbb5822d845aa25c8ed0bd12652c50f84bb91507138da1"
+    },
+    {
+      "id": "LEM-2026-12-08-513444747",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11159",
+      "name": "disc_eq_gamma_sq",
+      "statement": "Exact discriminant identity (2*p + g)^2 - 4*p*(p + g) = g^2 for fluid motion triple vorticity-shear decomposition.",
+      "verifier": "contributions/2026-12-08_triple_decomp_vorticity_identity/verify_triple_decomp_vorticity_identity.py",
+      "lean_file": "contributions/2026-12-08_triple_decomp_vorticity_identity/lean/TripleDecompVorticityIdentity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "488290908570da23bc695ccc92b0cd38f69aa2008aa36cc67b911b3322ac5275"
+    },
+    {
+      "id": "LEM-2026-12-08-496701922",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11156",
+      "name": "matsuPair_factored",
+      "statement": "Matsubara propagator pair factorization G0^2*Gr + G0*Gr^2 = G0*Gr*(G0 + Gr) and residue antisymmetry in nonreciprocal magnetotransport.",
+      "verifier": "contributions/2026-12-08_nonreciprocal_magnetotransport_residue/verify_nonreciprocal_magnetotransport_residue.py",
+      "lean_file": "contributions/2026-12-08_nonreciprocal_magnetotransport_residue/lean/NonreciprocalMagnetotransportResidue.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "64f2fecbb51f49d266abc0dcbb7f45bc5624a72d8ecac9e602a62b2337908e9b"
+    },
+    {
+      "id": "LEM-2026-12-08-575206246",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11157",
+      "name": "gateBlend_complement_sum",
+      "statement": "Complementary gate conservation gateBlend(s,a,f,g) + gateBlend(s,a,g,f) = s*(f + g) and convex sandwich bounds for FuseBack.",
+      "verifier": "contributions/2026-12-08_fuseback_convex_gate_blend/verify_fuseback_convex_gate_blend.py",
+      "lean_file": "contributions/2026-12-08_fuseback_convex_gate_blend/lean/FusebackConvexGateBlend.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "09e57ba2083a894ec5a94123a1d637a25d5a2c4fa7bf50e98a951e4681fac642"
+    },
+    {
+      "id": "LEM-2026-12-08-101591054",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11158",
+      "name": "steerShift2_factored",
+      "statement": "Quadratic steering displacement identity ||alpha*d||^2 = alpha^2 * ||d||^2 and L2 penalty monotonicity for diffusion LMs.",
+      "verifier": "contributions/2026-12-08_diffusion_lm_affine_steering/verify_diffusion_lm_affine_steering.py",
+      "lean_file": "contributions/2026-12-08_diffusion_lm_affine_steering/lean/DiffusionLmAffineSteering.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "4c55875ec48d0a77496c8563a69eb2269533c874b6218bea3f8e6173598e6566"
+    },
+    {
+      "id": "LEM-2026-12-08-804778086",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11190",
+      "name": "viewDiffSq_invar_e",
+      "statement": "View-embedding cancellation identity ((h1 + e) - (h2 + e))^2 = (h1 - h2)^2 for Tabular-Language Predictor tokens.",
+      "verifier": "contributions/2026-12-08_tabular_scm_token_embedding_shift/verify_tabular_scm_token_embedding_shift.py",
+      "lean_file": "contributions/2026-12-08_tabular_scm_token_embedding_shift/lean/TabularScmTokenEmbeddingShift.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6f96745d451c7bdc7fdc31379b7c37db7f503e558b2bb900696978a073b4cc1d"
     }
   ],
-  "updated_at": "2026-12-08T22:03:48Z",
-  "total_lemmas": 40405
+  "updated_at": "2026-12-08T22:11:42Z",
+  "total_lemmas": 40410
 }
