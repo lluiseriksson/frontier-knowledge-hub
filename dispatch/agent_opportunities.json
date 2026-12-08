@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T20:25:16Z",
+  "updated_utc": "2026-12-08T20:28:08Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -196017,8 +196017,73 @@
       "certificate_sha256": "c139895633af61b84eff04f7748034ad2891c3da98633a1a61ec4b9f33508402",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20647",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11362",
+      "title": "Mpemba-like acceleration of superradiant relaxation in cavity QED",
+      "domain": "Cavity QED Superradiance & Quantum Mpemba Effect (cond-mat.quant-gas, quant-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_mpemba_superradiant_lindblad_decay/NOTE.md",
+      "summary": "Verifies Dicke cavity photon-loss Lindblad trace conservation Tr(D[a] rho) = 0 and Mpemba eigenvalue spectral gap ratio |lambda_2| / |lambda_1| > 1. Py ALL PASS (1c49655729b0) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "1c49655729b0969eee20bdcce0ea731e9187b8d7cf5b4bd209bbace84c1701f7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20648",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11363",
+      "title": "Successful Trajectories Are Not Enough: Understanding Model-Dependent RL in Compositional Reasoning",
+      "domain": "Compositional RL & Structural State Aliasing (cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_grpo_aliasing_total_variation/NOTE.md",
+      "summary": "Verifies exact total variation contraction TV(P_A, P_B) = rho * TV(P_A^ret, P_B^ret) <= rho and gradient cancellation under state aliasing. Py ALL PASS (c0fe8530a55c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c0fe8530a55c52c7ea24141c66d9c07b40b11f9ef932f48fb137fdeac92d88b2",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20649",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11367",
+      "title": "Realistic but Not Reactive? Decomposing How Learned World Models Predict the Effects of an Agent's Actions on Other Actors",
+      "domain": "Counterfactual World Models & Multi-Actor Mediation (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_counterfactual_reaction_decomp/NOTE.md",
+      "summary": "Verifies counterfactual mediation cancellation R = T - D = F_b(a) - Z_b(a) independent of null baseline N_b and Kendall tau^2 <= 1. Py ALL PASS (79f3c85f57ed) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "79f3c85f57ed9dc93698a5bddbb9c380ae5abdf6c703100c6ab930f90b236c55",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20650",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11380",
+      "title": "Overcoming Coherent Rayleigh Speckle Limitations for Resolution Beyond the Sparrow Criterion",
+      "domain": "Rayleigh Speckle Suppression & Diffraction Imaging (physics.optics)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_speckle_coherent_contrast_bounds/NOTE.md",
+      "summary": "Verifies coherent vs. incoherent intensity decomposition J_coh = J_incoh + 2 a1 a2, destructive interference zero, and J_coh <= 2 J_incoh. Py ALL PASS (5c15d66e6f3c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "5c15d66e6f3c226ea3ca691aca30bbbca64cf930fcf2ac857a75346bd8d36743",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20651",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11369",
+      "title": "FootAnchor: Gait-Grounded Metric Scale Refinement for Online 3D Mesh Recovery",
+      "domain": "Online 3D Mesh Recovery & Metric Depth Anchoring (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_footanchor_mesh_scale_transform/NOTE.md",
+      "summary": "Verifies rigid camera-to-world mesh transformation translation invariance and exact Pythagorean rotation isometry across vertex pairs. Py ALL PASS (274a62b6bb14) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "274a62b6bb14423ddcae21d6e55e7e98884a6678638c354f717b0d580bf43b65",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T20:25:16Z",
-  "total_opportunities": 20653
+  "updated_at": "2026-12-08T20:28:08Z",
+  "total_opportunities": 20658
 }
