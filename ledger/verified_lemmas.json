@@ -393331,6 +393331,66 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "c4d46b91115ac032d8939689ce866cdadfd559e7ade9d7f6476de7ca731f11f5"
+    },
+    {
+      "id": "LEM-2026-12-08-333316849",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.07489",
+      "name": "dirichlet_capacity_shell_upper",
+      "statement": "For regular symmetric zero-killing Dirichlet forms under radial bounds (R.1)-(R.2), Cap_0^E(B_r) <= E(chi_r, chi_r) <= C V_{2r}(rho) and divergence of sum r/log(e+Cap_0^E(B_r)) implies stochastic completeness.",
+      "verifier": "contributions/2026-12-08_dirichlet_capacity_stochastic_completeness/verify_dirichlet_capacity_stochastic_completeness.py",
+      "lean_file": "contributions/2026-12-08_dirichlet_capacity_stochastic_completeness/DirichletCapacityCompleteness",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "38ff08f0518947af45106f3ba860392d52eb063bbd407cbd0c86f7cd7c7bf361"
+    },
+    {
+      "id": "LEM-2026-12-08-333316850",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.07704",
+      "name": "subcritical_kappa_gap_identity",
+      "statement": "For gamma in (0,2), 1 < p < 2/gamma, and p' = p/(p-1), 2/p' - gamma*(p-1) = (p-1)*(2 - gamma*p)/p > 0, ensuring kappa < 2/p' < 1 and positive denominator 2 - kappa*p' in M_choice.",
+      "verifier": "contributions/2026-12-08_exp_spde_l1_subcritical/verify_exp_spde_l1_subcritical.py",
+      "lean_file": "contributions/2026-12-08_exp_spde_l1_subcritical/ExpSpdeL1Subcritical",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ca94a45adc4bba5c5f40b616abf326c03f28f24eb13abc89b70f9aac0f5a49ff"
+    },
+    {
+      "id": "LEM-2026-12-08-333316851",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.07553",
+      "name": "fixed_horizon_ftlo_gap_strict",
+      "statement": "For positive priors ordered pi_3 <= pi_2 <= pi_1, Follow-the-Loser is strictly capped below 1 by 2*pi_1^2 + pi_3*pi_2 < 2*pi_1*(pi_1+pi_2+pi_3) while FTL and FTRU attain optimal V = hat{V}.",
+      "verifier": "contributions/2026-12-08_brownian_scanning_fixed_horizon/verify_brownian_scanning_fixed_horizon.py",
+      "lean_file": "contributions/2026-12-08_brownian_scanning_fixed_horizon/BrownianScanningFixedHorizon",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1c05385640429f92efc169e73f160fa082d1aa00a200d6418d56e2b09d7cb23d"
+    },
+    {
+      "id": "LEM-2026-12-08-333316852",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.07529",
+      "name": "peng_orthogonal_variance_collapse",
+      "statement": "If hatE[zeta_i*zeta_k] = hatE[-zeta_i*zeta_k] = 0 for i != k, empirical variance collapses to diag_sum / N^2 <= sigma_max^2 / N, yielding N^{-1/2} empirical G-distribution rate.",
+      "verifier": "contributions/2026-12-08_g_expectation_mean_field_sde/verify_g_expectation_mean_field_sde.py",
+      "lean_file": "contributions/2026-12-08_g_expectation_mean_field_sde/GExpectationMeanFieldSde",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "7002e8594fbdae4a0a6bb12f4bd351d1ee09159e02f3181aaf8f9e52b335a5a8"
+    },
+    {
+      "id": "LEM-2026-12-08-333316853",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.07346",
+      "name": "remclassic_piv_exact_reduction",
+      "statement": "When dsigma = delta_0, alpha = u*v = -rho' and p*q = tau*(n - tau*alpha)*alpha yield 4*beta*gamma = 4*tau*(rho')^2*(n + tau*rho'), recovering Jimbo-Miwa-Okamoto sigma-Painleve IV.",
+      "verifier": "contributions/2026-12-08_ftgue_integro_diff_akns_piv/verify_ftgue_integro_diff_akns_piv.py",
+      "lean_file": "contributions/2026-12-08_ftgue_integro_diff_akns_piv/FtgueIntegroDiffAknsPiv",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "648e439a4d6371c7677f4804c0299f20ec779ec92901615fb1a27e7d775b7b7d"
     }
   ],
   "updated_at": "2026-12-08T00:32:45Z",
