@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T11:00:14Z",
+  "updated_utc": "2026-12-08T11:05:28Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -416091,8 +416091,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "3ac1a878ace20489a069a07f9635707bf13e64db07f6c85c6513f2064bce3aac"
+    },
+    {
+      "id": "LEM-2026-12-08-803024901",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11652",
+      "name": "even_k_gives_odd_ambient",
+      "statement": "oddAmbientDim (2 * m + 4) % 2 = 1 with ambient dimension >= 9 for even k >= 4.",
+      "verifier": "contributions/2026-12-08_chern_spherical_bernstein_odd_dims/verify_chern_spherical_bernstein_odd_dims.py",
+      "lean_file": "contributions/2026-12-08_chern_spherical_bernstein_odd_dims/lean/ChernSphericalBernsteinOddDims.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "173220c45ab1b0c4a872e2d87b2836f05e4ad4e2bba9c5e662fa1108e1378dee"
+    },
+    {
+      "id": "LEM-2026-12-08-968852733",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11645",
+      "name": "gauss_ricci_ge_target_neg",
+      "statement": "k1 <= 0 -> k2 <= 0 -> k3 <= 0 -> 2 * k <= gaussRicciTwo k k1 k2 k3.",
+      "verifier": "contributions/2026-12-08_riemannian_hypersurface_convexity_alexander/verify_riemannian_hypersurface_convexity_alexander.py",
+      "lean_file": "contributions/2026-12-08_riemannian_hypersurface_convexity_alexander/lean/RiemannianHypersurfaceConvexityAlexander.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2e9f992693ee9c2bf7307fdc520a62a794108dd99f5507bf381ab53368cee8fd"
+    },
+    {
+      "id": "LEM-2026-12-08-314007201",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11644",
+      "name": "triangle_three_r_add",
+      "statement": "d1 <= 2 * r -> d2 <= r -> d1 + d2 <= 3 * r.",
+      "verifier": "contributions/2026-12-08_last_iterate_proximal_constant_stepsize/verify_last_iterate_proximal_constant_stepsize.py",
+      "lean_file": "contributions/2026-12-08_last_iterate_proximal_constant_stepsize/lean/LastIterateProximalConstantStepsize.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d33b900fe720e66f1e617986279e677eb5bd0de3f95b53b01fa53179d5f71899"
+    },
+    {
+      "id": "LEM-2026-12-08-711530373",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11635",
+      "name": "fin4_B1_all_x1",
+      "statement": "forall y < 4, forall z < 4, fin4Lx 1 (fin4Lx y z) = fin4Lx (fin4Lx 1 y) (fin4Lx (fin4Ry y 1) z).",
+      "verifier": "contributions/2026-12-08_skew_left_braces_braid_solutions/verify_skew_left_braces_braid_solutions.py",
+      "lean_file": "contributions/2026-12-08_skew_left_braces_braid_solutions/lean/SkewLeftBracesBraidSolutions.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "288b227626b3c669a3268cfb35ef053b831e15cc1ba471e7b5eb1e35c28872a9"
+    },
+    {
+      "id": "LEM-2026-12-08-473072474",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11623",
+      "name": "arakelov_elimination_identity",
+      "statement": "443 * gb - (3 * g + 439) = 3 * (gb - g) + (440 * (gb - 1) + 1).",
+      "verifier": "contributions/2026-12-08_covering_genus_moduli_curves/verify_covering_genus_moduli_curves.py",
+      "lean_file": "contributions/2026-12-08_covering_genus_moduli_curves/lean/CoveringGenusModuliCurves.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "00a2047cad3b20386cd9cf94382c7b83efd475f6f95a781957785cf5054c3d06"
     }
   ],
-  "updated_at": "2026-12-08T11:00:14Z",
-  "total_lemmas": 37230
+  "updated_at": "2026-12-08T11:05:28Z",
+  "total_lemmas": 37235
 }
