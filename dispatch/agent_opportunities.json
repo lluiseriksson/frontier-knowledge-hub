@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T18:35:57Z",
+  "updated_utc": "2026-12-08T18:43:33Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -190582,8 +190582,73 @@
       "certificate_sha256": "8c9d5635fa1279bac95eebeef9e7e1284b62a1e839cfba6d01cee8a86099ba0b",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20092",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11567",
+      "title": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure",
+      "domain": "Self-Improving AI Systems & Kernel Scheduling (cs.AI, cs.DC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_armil_recursive_speedup_composition/NOTE.md",
+      "summary": "Verifies hardware-partitioned kernel latency T_i = 128(H_i+G_i)/N_i, multiplicative speedup telescoping T_0/T_k, and epsilon-clamped RMS scaling denominators >= eps > 0. Py ALL PASS (4214624cf5c0) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "4214624cf5c0d6225cda99228c0e88ed8ca58ca38d72c2816a51ca6b780d27b8",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20093",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11570",
+      "title": "PartBloom: Structure First, Detail Blooms",
+      "domain": "3D Part-Level Geometry & Chamfer Metrics (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_partbloom_chamfer_triangle_bounds/NOTE.md",
+      "summary": "Verifies bidirectional Chamfer distance symmetry, zero self-distance, forward/backward dominance, and squared-distance separation bounds. Py ALL PASS (44d42173e0a7) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "44d42173e0a713f9f9f1002512d05c71f4021d51967b78b88e30d1d4b79bb83c",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20094",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11575",
+      "title": "SamePath: Full-Stack Deterministic LLM Inference Across GPU Generations and Vendors",
+      "domain": "Deterministic Cross-GPU LLM Inference & Ozaki Radix Arithmetic (cs.DC, cs.OS)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_samepath_deterministic_fixedpoint_radix/NOTE.md",
+      "summary": "Verifies exact radix-256 3-limb Ozaki multiplication convolution, k=42-e fixed-point truncation accumulator associativity, and Gumbel argmax shift invariance. Py ALL PASS (14a783fa513f) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "14a783fa513f2245ecdcce53aecdbacf2e84046d5707a1347218becd44e06a6e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20095",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11576",
+      "title": "Emergent-Signal Detection and Novel-Candidate Generation for Pharmacovigilance",
+      "domain": "Class-Weighted Pharmacovigilance & Signal Detection (cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_pharmacovigilance_linear_weight_schedule/NOTE.md",
+      "summary": "Verifies clamped linear positive-class weight schedule w(e) = max(w_final, w_init + ((w_final - w_init)/(T-1))e) endpoints, monotonicity, and floor safety. Py ALL PASS (04a06639d717) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "04a06639d717a9a173ecfea4fd4d46ccca6932e2c4d1a989e7acec45e20fe7cd",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20096",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11580",
+      "title": "Inference-Time Self-Aligned Drift for Few-Step Flow Matching",
+      "domain": "Flow Matching Transport & Convex Concentration (cs.LG, stat.ML)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_flow_matching_covariance_deficit_jensen/NOTE.md",
+      "summary": "Verifies conditional-mean Euler covariance deficit via two-point variance identity and quadratic Jensen gap E[phi(y)] <= E[phi(x_{t+h})]. Py ALL PASS (bd7e9533eb08) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "bd7e9533eb086885f99e2f6951f6e85d1cfb4573975f5cb324a501e7dba12fe8",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T18:35:57Z",
-  "total_opportunities": 20098
+  "updated_at": "2026-12-08T18:43:33Z",
+  "total_opportunities": 20103
 }
