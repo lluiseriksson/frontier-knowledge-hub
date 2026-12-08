@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T21:14:42Z",
+  "updated_utc": "2026-12-08T21:19:29Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -441311,8 +441311,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "07d4f06fb2f4b4192308655b27a7f38e2e005dbffd2b78ecd2f772582c408c58"
+    },
+    {
+      "id": "LEM-2026-12-08-590442597",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11229",
+      "name": "cohort_conserved",
+      "statement": "Exact probability conservation across recorded and unrecorded censored survival cohorts.",
+      "verifier": "contributions/2026-12-08_survival_censoring_ridge_inequality/verify_survival_censoring_ridge_inequality.py",
+      "lean_file": "contributions/2026-12-08_survival_censoring_ridge_inequality/lean/SurvivalCensoringRidgeInequality.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "794dd7352e656ad07241f81fc74bb66e9ab2e1171ec872f8e54e7ac05bd7d036"
+    },
+    {
+      "id": "LEM-2026-12-08-165520267",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11225",
+      "name": "mieScaled_eq_square",
+      "statement": "Exact complete-the-square identity 4(u^2 - s u) + s^2 = (2u - s)^2 guaranteeing Mie (64,32) colloidal positivity.",
+      "verifier": "contributions/2026-12-08_mie_colloid_potential_minimum/verify_mie_colloid_potential_minimum.py",
+      "lean_file": "contributions/2026-12-08_mie_colloid_potential_minimum/lean/MieColloidPotentialMinimum.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "35f88a5a4e72a66eaa5b405877056cf54418a49b1c36216bf550ec39dd265a24"
+    },
+    {
+      "id": "LEM-2026-12-08-843427601",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11224",
+      "name": "occGap_two_conserved",
+      "statement": "Episode-wise sum conservation of visible and occluded UAV tracking durations.",
+      "verifier": "contributions/2026-12-08_uav_visibility_recovery_bounds/verify_uav_visibility_recovery_bounds.py",
+      "lean_file": "contributions/2026-12-08_uav_visibility_recovery_bounds/lean/UavVisibilityRecoveryBounds.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a6ea15fd1ec8dd9e92e2b3990327906f0307c680bcebfebdb7314592374f2669"
+    },
+    {
+      "id": "LEM-2026-12-08-647520637",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11227",
+      "name": "dispSq_unit",
+      "statement": "Exact Euclidean norm conservation (D c)^2 + (D s)^2 = D^2 under unit turning-angle motion.",
+      "verifier": "contributions/2026-12-08_tagged_movement_step_drift/verify_tagged_movement_step_drift.py",
+      "lean_file": "contributions/2026-12-08_tagged_movement_step_drift/lean/TaggedMovementStepDrift.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "dc1df1aecf61d6f3c91b345479bbd05431fb65cf954542c01c89fb90a195f982"
+    },
+    {
+      "id": "LEM-2026-12-08-939383752",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11248",
+      "name": "amgmSlack_eq_diff_sq",
+      "statement": "Exact AM-GM gap identity (a + b)^2 - 4 a b = (a - b)^2 >= 0 bounding TunnelWeave cross-modal attention cost.",
+      "verifier": "contributions/2026-12-08_tunnel_weave_token_sequence_partition/verify_tunnel_weave_token_sequence_partition.py",
+      "lean_file": "contributions/2026-12-08_tunnel_weave_token_sequence_partition/lean/TunnelWeaveTokenSequencePartition.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "61fb0496e81356302629cbe80ffcf39f2c27b30d8ad6588133f7359234331f18"
     }
   ],
-  "updated_at": "2026-12-08T21:14:42Z",
-  "total_lemmas": 39480
+  "updated_at": "2026-12-08T21:19:29Z",
+  "total_lemmas": 39485
 }

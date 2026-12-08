@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T21:14:42Z",
+  "updated_utc": "2026-12-08T21:19:29Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -196797,8 +196797,73 @@
       "certificate_sha256": "07d4f06fb2f4b4192308655b27a7f38e2e005dbffd2b78ecd2f772582c408c58",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20707",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11229",
+      "title": "Survival analysis with nonrandomly missing censoring times",
+      "domain": "MNAR Survival Analysis & Ridge Dominance (stat.ME)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_survival_censoring_ridge_inequality/NOTE.md",
+      "summary": "Verifies MNAR cohort partition completeness w_2 r_2 + w_4 r_4 + w_2(1-r_2) + w_4(1-r_4) = w_2 + w_4 and PSD ridge difference z^{-1} - (z+d)^{-1} >= 0. Py ALL PASS (794dd7352e65) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "794dd7352e656ad07241f81fc74bb66e9ab2e1171ec872f8e54e7ac05bd7d036",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20708",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11225",
+      "title": "Order-to-disorder transition in 2D polydisperse colloids",
+      "domain": "2D Polydisperse Colloids & Mie (64,32) Potentials (cond-mat.soft)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_mie_colloid_potential_minimum/NOTE.md",
+      "summary": "Verifies exact square completion 4(u^2 - u) + 1 = (2u - 1)^2 >= 0 proving WCA Mie (64,32) potential non-negativity and cutoff vanishing. Py ALL PASS (35f88a5a4e72) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "35f88a5a4e72a66eaa5b405877056cf54418a49b1c36216bf550ec39dd265a24",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20709",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11224",
+      "title": "Peekaboo: Visibility-Adaptive World-Action Models for Occlusion-Robust UAV Tracking",
+      "domain": "Occlusion-Robust UAV Tracking Metrics (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_uav_visibility_recovery_bounds/NOTE.md",
+      "summary": "Verifies UAV episode visibility complement VR + Occ = 1 and relative drift hinge (d_k - d_0)_+ non-negativity and monotonicity. Py ALL PASS (a6ea15fd1ec8) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a6ea15fd1ec8dd9e92e2b3990327906f0307c680bcebfebdb7314592374f2669",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20710",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11227",
+      "title": "Bayesian Inference for Animal Movement Model with Application to Acoustically Tagged Fish Data",
+      "domain": "Bayesian Animal Movement Telemetry Models (stat.ME, stat.AP, stat.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_tagged_movement_step_drift/NOTE.md",
+      "summary": "Verifies remaining movement horizon T - (t - 1) >= 1 monotonicity and unit-circle polar displacement norm invariance (D cos)^2 + (D sin)^2 = D^2. Py ALL PASS (dc1df1aecf61) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "dc1df1aecf61d6f3c91b345479bbd05431fb65cf954542c01c89fb90a195f982",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20711",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11248",
+      "title": "TunnelWeave: Semantic-Spatial Vision-Language Coupling for Prompt-Free Grounding and Reporting of Tunnel Defects",
+      "domain": "Vision-Language Tunnel Defect Grounding & Cross-Modal Attention (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_tunnel_weave_token_sequence_partition/NOTE.md",
+      "summary": "Verifies prompt-free multimodal sequence length partition L_pre + 2 L_z + L_post and AM-GM cross-attention pair bound 4 L_v L_s <= (L_v + L_s)^2. Py ALL PASS (61fb0496e813) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "61fb0496e81356302629cbe80ffcf39f2c27b30d8ad6588133f7359234331f18",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T21:14:42Z",
-  "total_opportunities": 20713
+  "updated_at": "2026-12-08T21:19:29Z",
+  "total_opportunities": 20718
 }
