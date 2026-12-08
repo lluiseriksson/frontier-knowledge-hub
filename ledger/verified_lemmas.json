@@ -404441,6 +404441,66 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "54e2ee95be365d6a3fc06dcd37c9269d5059604fa8dfb66e5921723833c4dd53"
+    },
+    {
+      "id": "LEM-2026-12-08-333316959",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.09744",
+      "name": "blowup_strictly_larger",
+      "statement": "delta + 1 < r * (delta + 1) for r >= 2 formally establishes unbounded fixed-power degree blowup when restricting monotone ABP width by 1.",
+      "verifier": "contributions/2026-12-08_abp_coliso_bounded_width/verify_abp_coliso_bounded_width.py",
+      "lean_file": "contributions/2026-12-08_abp_coliso_bounded_width/AbpColisoBoundedWidth",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "32d751e3ff776a59f105624368509df1e2f13c2f04626536fb6c38cc51a1b9ef"
+    },
+    {
+      "id": "LEM-2026-12-08-333316960",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.09743",
+      "name": "cotype_at_least_two",
+      "statement": "aNum < aDen -> 2 * aDen < (aDen - aNum) * (2 * aDen + 1) proves universal finite cotype threshold exceeds Hilbert exponent 2.",
+      "verifier": "contributions/2026-12-08_universal_banach_finite_cotype/verify_universal_banach_finite_cotype.py",
+      "lean_file": "contributions/2026-12-08_universal_banach_finite_cotype/UniversalBanachFiniteCotype",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "eeec9b5016cfb0dfbb5401e131bd1cda2f4e578e84e699727820eb32ea880154"
+    },
+    {
+      "id": "LEM-2026-12-08-333316961",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.09746",
+      "name": "inner_gd_refines_beyond_ula",
+      "statement": "1 <= T -> 1 <= S -> T < refinementSteps T S proves inner gradient descent strictly deepens composed energy optimization at each noise level.",
+      "verifier": "contributions/2026-12-08_compositional_energy_physics/verify_compositional_energy_physics.py",
+      "lean_file": "contributions/2026-12-08_compositional_energy_physics/CompositionalEnergyPhysics",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0f49872f9c73c983e2686e6f7ae140595503b3b3416f863edcc6f7c163c2c71f"
+    },
+    {
+      "id": "LEM-2026-12-08-333316962",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.09750",
+      "name": "remmi_beats_oracle_ceiling",
+      "statement": "401 < 498 formally records query-time REMMI event composition overtaking the single-pass oracle-retrieval answering ceiling on ATM-Bench-Hard.",
+      "verifier": "contributions/2026-12-08_remmi_tool_memory_org/verify_remmi_tool_memory_org.py",
+      "lean_file": "contributions/2026-12-08_remmi_tool_memory_org/RemmiToolMemoryOrg",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b76c56e7fd303d8d81429a1bd2dbea8c9414a4273be08ee64bdf4136f55fbe53"
+    },
+    {
+      "id": "LEM-2026-12-08-333316963",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.09757",
+      "name": "kolmogorov_gain_telescopes",
+      "statement": "kolmogorovGain K0 K1 + kolmogorovGain K1 K2 = kolmogorovGain K0 K2 proves reference-relative description-length gains telescope constructively.",
+      "verifier": "contributions/2026-12-08_kestrel_unlearning_decoupling/verify_kestrel_unlearning_decoupling.py",
+      "lean_file": "contributions/2026-12-08_kestrel_unlearning_decoupling/KestrelUnlearningDecoupling",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "73c081450117f82d22c946f2a1b93bd15dd4be0240e522ff76a5e4acd1257456"
     }
   ],
   "updated_at": "2026-12-08T04:03:12Z",
