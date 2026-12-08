@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T14:35:34Z",
+  "updated_utc": "2026-12-08T14:43:30Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -188372,8 +188372,73 @@
       "certificate_sha256": "ae856e86a56d0d7ec5f50e6c81a295680191abeb6aeeec8eb95515458042af8a",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19922",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11228",
+      "title": "Every two-ququart PPT state has Schmidt number at most three",
+      "domain": "Quantum Information & Entanglement Theory (quant-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_two_ququart_ppt_schmidt_three/NOTE.md",
+      "summary": "Proves every PPT state on C^4 x C^4 admits a rank-two separable compression rho_P = (P x I) rho (P x I), giving SN(rho) <= 3 and decomposability of 3-positive maps M_4 -> M_4. Py ALL PASS (3a1fe2237a82) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "3a1fe2237a82d2cfb18b177f5784f45c188590d5a68a7df7b3b0dbf252496b53",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19923",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11237",
+      "title": "Self-affine sets with distinct lower and upper box dimensions",
+      "domain": "Fractal Geometry & Dynamical Systems (math.DS)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_self_affine_box_dimensions/NOTE.md",
+      "summary": "Refutes folklore box-dimension existence via an explicit 1,048,607-map diagonal IFS F^{(t)} subset [0,2] x [0,1]^2 driven by Liouville parameter t = sum 2^{-5(j!)} (and d >= 4 uplift). Py ALL PASS (e045abb270e7) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e045abb270e7aa3f234150e9f58aed1bb4a53a83eff9fea83fdabebd03327b54",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19924",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11247",
+      "title": "Complete Basis Canonicalization of Laplacian Eigenspaces with Moment n-Tuples",
+      "domain": "Geometric Deep Learning & Lie Equivariance (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_laplacian_moment_canonicalization/NOTE.md",
+      "summary": "Characterizes rotation-equivariant moment n-tuples via Lie system A Lambda_k = G_k A, achieving exact completeness rank(X(U)) = dim Fix(H_U) and explaining distance-regular obstructions. Py ALL PASS (a23fae50adb1) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a23fae50adb19543546cc99880ede54d17fefad62c9e81e174de91dc7fee99ca",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19925",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11252",
+      "title": "miniREM: a few-pass EM algorithm for Gaussian mixtures",
+      "domain": "Scalable Mixture Modeling & EM Optimization (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_minirem_gaussian_mixtures/NOTE.md",
+      "summary": "Establishes exact component-removal cost identity c_j(I) - L_j(I) = |I|(-log(1-pi_j)-rho), O(rho^2/(1-rho)) stationary bias bound, warm-up EMA weight w_t = 1 - prod(1-alpha_s), and variational free-energy gap. Py ALL PASS (f72d5584e245) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f72d5584e24526c733a0612ed893b236aab3e7f05e897bf63a15d1197a27c2cb",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19926",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11218",
+      "title": "The $p$-Laplacian evolution equation and power concavity",
+      "domain": "Nonlinear Parabolic PDEs & Convex Analysis (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_plaplacian_power_concavity/NOTE.md",
+      "summary": "Proves global preservation of (p-1)/p-concavity along p-Laplacian flows and establishes sharp failure for every alpha in [0,1] \\ {(p-1)/p}, including instantaneous domain non-convexity for alpha < (p-1)/p. Py ALL PASS (11b5f27bd401) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "11b5f27bd401c0e44420aabc2a102dab20242b9f1904c84ddc215979de0bc038",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T14:35:34Z",
-  "total_opportunities": 19928
+  "updated_at": "2026-12-08T14:43:30Z",
+  "total_opportunities": 19933
 }

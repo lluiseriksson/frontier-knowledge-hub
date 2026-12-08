@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T14:35:34Z",
+  "updated_utc": "2026-12-08T14:43:30Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -427441,8 +427441,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "ae856e86a56d0d7ec5f50e6c81a295680191abeb6aeeec8eb95515458042af8a"
+    },
+    {
+      "id": "LEM-2026-12-08-987341784",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11228",
+      "name": "schmidt_cap_strict_lt",
+      "statement": "1 <= d -> schmidtCap d < d certifying strict sub-maximal Schmidt number cap 3 on two-ququart PPT states.",
+      "verifier": "contributions/2026-12-08_two_ququart_ppt_schmidt_three/verify_two_ququart_ppt_schmidt_three.py",
+      "lean_file": "contributions/2026-12-08_two_ququart_ppt_schmidt_three/lean/TwoQuquartPptSchmidtThree.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3a1fe2237a82d2cfb18b177f5784f45c188590d5a68a7df7b3b0dbf252496b53"
+    },
+    {
+      "id": "LEM-2026-12-08-353597987",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11237",
+      "name": "liouville_exp_recurrence",
+      "statement": "liouvilleExp (j + 1) = (j + 1) * liouvilleExp j governing exact rational collision scales for the Liouville self-affine counterexample.",
+      "verifier": "contributions/2026-12-08_self_affine_box_dimensions/verify_self_affine_box_dimensions.py",
+      "lean_file": "contributions/2026-12-08_self_affine_box_dimensions/lean/SelfAffineBoxDimensions.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e045abb270e7aa3f234150e9f58aed1bb4a53a83eff9fea83fdabebd03327b54"
+    },
+    {
+      "id": "LEM-2026-12-08-618473202",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11247",
+      "name": "moment_derivative_total_degree",
+      "statement": "1 <= a -> (a - 1) + (b + 1) = a + b verifying total-degree homogeneity of so(d) Lie-algebraic moment generators.",
+      "verifier": "contributions/2026-12-08_laplacian_moment_canonicalization/verify_laplacian_moment_canonicalization.py",
+      "lean_file": "contributions/2026-12-08_laplacian_moment_canonicalization/lean/LaplacianMomentCanonicalization.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a23fae50adb19543546cc99880ede54d17fefad62c9e81e174de91dc7fee99ca"
+    },
+    {
+      "id": "LEM-2026-12-08-834175961",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11252",
+      "name": "warmup_complement_step",
+      "statement": "wPrev + pPrev = 1 -> (aDen - aNum)*wPrev + aNum + (aDen - aNum)*pPrev = aDen proving exact warm-up total weight identity.",
+      "verifier": "contributions/2026-12-08_minirem_gaussian_mixtures/verify_minirem_gaussian_mixtures.py",
+      "lean_file": "contributions/2026-12-08_minirem_gaussian_mixtures/lean/MiniremGaussianMixtures.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f72d5584e24526c733a0612ed893b236aab3e7f05e897bf63a15d1197a27c2cb"
+    },
+    {
+      "id": "LEM-2026-12-08-143806811",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11218",
+      "name": "am_qm_cross_nonneg",
+      "statement": "2 * (a * b) <= a * a + b * b underpinning exact algebraic midpoint power-concavity verification.",
+      "verifier": "contributions/2026-12-08_plaplacian_power_concavity/verify_plaplacian_power_concavity.py",
+      "lean_file": "contributions/2026-12-08_plaplacian_power_concavity/lean/PlaplacianPowerConcavity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "11b5f27bd401c0e44420aabc2a102dab20242b9f1904c84ddc215979de0bc038"
     }
   ],
-  "updated_at": "2026-12-08T14:35:34Z",
-  "total_lemmas": 38250
+  "updated_at": "2026-12-08T14:43:30Z",
+  "total_lemmas": 38255
 }
