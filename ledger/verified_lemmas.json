@@ -415191,6 +415191,66 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "180d9aaff18fdb4341920c4f4190fd9281e1e06cb3abf501ba344ed6b40a5c33"
+    },
+    {
+      "id": "LEM-2026-12-08-333317039",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11330",
+      "name": "linear_diff_factor_nonneg",
+      "statement": "ell - 1 - b <= k - 1 -> (k - 1) * x - (ell - 1 - b) * x = ((k - 1) - (ell - 1 - b)) * x alongside kostka_hook_dim_pascal formalizes graded hook chain positivity.",
+      "verifier": "contributions/2026-12-08_haiman_hook_hecke_characters/verify_haiman_hook_hecke_characters.py",
+      "lean_file": "contributions/2026-12-08_haiman_hook_hecke_characters/HaimanHookHeckeCharacters",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "7b2647589de4ea1b1032453c50fde8329a64de9ee6661e5ba6008333bc998f48"
+    },
+    {
+      "id": "LEM-2026-12-08-333317040",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11356",
+      "name": "carry_defect_single_step",
+      "statement": "1 <= base -> c + g = d + base * ng -> c + g = d + ng + (base - 1) * ng alongside pow9_eq_pow3_sq and w1_bch_syndrome_fit formalizes exact MTM carry detection.",
+      "verifier": "contributions/2026-12-08_linear_time_mtm_primes/verify_linear_time_mtm_primes.py",
+      "lean_file": "contributions/2026-12-08_linear_time_mtm_primes/LinearTimeMtmPrimes",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6fb93fe9647fd2900f23cb2bcb8b75ebe6608d1bba6fbb677d6c4f436e33d390"
+    },
+    {
+      "id": "LEM-2026-12-08-333317041",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11351",
+      "name": "critical_second_moment_variance",
+      "statement": "criticalPoly2 u = criticalPoly1 u * criticalPoly1 u + 2 * u alongside full_span_ge_30_at_t_ge3 and dual_exponent_balance formalizes critical lattice variance.",
+      "verifier": "contributions/2026-12-08_cyclotomic_lattice_gaussian_moments/verify_cyclotomic_lattice_gaussian_moments.py",
+      "lean_file": "contributions/2026-12-08_cyclotomic_lattice_gaussian_moments/CyclotomicLatticeGaussianMoments",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "32b10357ad2e81fe17a6f416a20e41d5d10434eb7f87d23d61c42c2984e63d5e"
+    },
+    {
+      "id": "LEM-2026-12-08-333317042",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10742",
+      "name": "fix_sum_dim_strict_below_prod",
+      "statement": "2 <= p -> 2 <= q -> rankFixSum p q < p * q alongside unimod_obstruction_odd_prime_c2 and fix_bp_module_submod_closed formalizes fixed-point module obstructions.",
+      "verifier": "contributions/2026-12-08_metabelian_unimodular_equations/verify_metabelian_unimodular_equations.py",
+      "lean_file": "contributions/2026-12-08_metabelian_unimodular_equations/MetabelianUnimodularEquations",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "91bed777c66a5bf931ae204abc4f91559f9d60bc2c9be480eb8ed9dd61e349b6"
+    },
+    {
+      "id": "LEM-2026-12-08-333317043",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11338",
+      "name": "bessel_cosh_term_ratio",
+      "statement": "factNat j * factNat j <= factNat (2 * j) alongside polya_fourier_symmetry_index and sqrt3_rational_square_bound formalizes Bessel-cosh moment domination.",
+      "verifier": "contributions/2026-12-08_large_character_sum_tails/verify_large_character_sum_tails.py",
+      "lean_file": "contributions/2026-12-08_large_character_sum_tails/LargeCharacterSumTails",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ed6fa3cf3e718eb7967133700dd38a0209d2d7131489ee1dc96dbb28d9f8181c"
     }
   ],
   "updated_at": "2026-12-08T07:43:19Z",
