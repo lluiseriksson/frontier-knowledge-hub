@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T20:44:12Z",
+  "updated_utc": "2026-12-08T20:48:41Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -196342,8 +196342,73 @@
       "certificate_sha256": "41c488a64f60216bb3189c12befc9f8af5e525429e647f092a988fc1742a81b8",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20672",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11302",
+      "title": "Propagator Backflow: Fermionic Wave Functions from Configuration-Conditioned Imaginary-Time Evolution",
+      "domain": "Strongly Correlated Fermions & Hubbard Backflow (cond-mat.str-el)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_propagator_backflow_hubbard_remainder/NOTE.md",
+      "summary": "Verifies exact Hubbard-Hartree remainder decomposition R_x = H - h_x, diagonal vanishing R_x(x) = 0, and omega_i in {-1, 0, 1}. Py ALL PASS (82b877e247c8) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "82b877e247c8005b61883f891a5f6fac0aca304b88489b4d4a516d0ba5326653",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20673",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11294",
+      "title": "Higher-Order Corrections to the Quark Effective Weak Mixing Angle",
+      "domain": "Electroweak Precision Physics & Quark Neutral Currents (hep-ph, hep-ex, hep-th)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_quark_weak_mixing_angle_vertex/NOTE.md",
+      "summary": "Verifies Standard-Model quark vector/axial Z-couplings g_v^f, g_a^f and exact Born effective weak mixing angle identity s_eff^2 = s_w^2. Py ALL PASS (2c22931bb921) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "2c22931bb921cab79f4bf9e4d8c76b4bd5f7ab69d82ca3476d98c31ce0ecdcb7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20674",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11293",
+      "title": "Precessing thermal jets dilute scattered light in SS 433: IXPE upper limits on core polarisation",
+      "domain": "X-Ray Polarimetry & Relativistic Microquasar Jets (astro-ph.HE)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_ss433_jet_polarisation_dilution/NOTE.md",
+      "summary": "Verifies coherent Stokes polarization triangle inequality PD <= sum f_i P_i and exact EVPA aligned upper bound equality. Py ALL PASS (2ac3b72b027f) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "2ac3b72b027f493b9be62f79628fce79f655cfc270e22f55e2326d4d24222613",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20675",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11300",
+      "title": "Saliency-Conditioned Nonlinear Representation Learning for Infrared Small Target Detection",
+      "domain": "Infrared Small Target Detection & Segmentation Metrics (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_infrared_target_iou_f1_bounds/NOTE.md",
+      "summary": "Verifies exact segmentation dominance IoU <= F1 <= 1 and exact harmonic relation IoU (2 - F1) = F1. Py ALL PASS (4ca193f310be) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "4ca193f310bede1c56cfb13ee5dd4e92332a349fcdc6081dcd9dc236453ac4a6",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20676",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11297",
+      "title": "A supervised learning filter for column selection in column generation-and-enumeration algorithm",
+      "domain": "Column Generation Filtering & Barycentric Features (cs.LG, math.OC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_column_gen_barycenter_metric/NOTE.md",
+      "summary": "Verifies LP/IP barycenter Euclidean feature distances, parallel-axis inertia optimality, and global translation invariance. Py ALL PASS (aa8fe7a6b652) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "aa8fe7a6b652303264ef2d8811145d2ee13764ca9145c44524ad79e2b95bffe8",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T20:44:12Z",
-  "total_opportunities": 20678
+  "updated_at": "2026-12-08T20:48:41Z",
+  "total_opportunities": 20683
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T20:44:12Z",
+  "updated_utc": "2026-12-08T20:48:41Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -440891,8 +440891,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "41c488a64f60216bb3189c12befc9f8af5e525429e647f092a988fc1742a81b8"
+    },
+    {
+      "id": "LEM-2026-12-08-591450086",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11302",
+      "name": "hubbard_hartree_decomp",
+      "statement": "Exact algebraic decomposition of on-site Hubbard repulsion minus configuration-conditioned Hartree operator.",
+      "verifier": "contributions/2026-12-08_propagator_backflow_hubbard_remainder/verify_propagator_backflow_hubbard_remainder.py",
+      "lean_file": "contributions/2026-12-08_propagator_backflow_hubbard_remainder/lean/PropagatorBackflowHubbardRemainder.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "82b877e247c8005b61883f891a5f6fac0aca304b88489b4d4a516d0ba5326653"
+    },
+    {
+      "id": "LEM-2026-12-08-921950626",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11294",
+      "name": "sEffNum_tree_identity",
+      "statement": "Exact Born-level cancellation of fermion electric charge and weak isospin in effective weak mixing angle numerator.",
+      "verifier": "contributions/2026-12-08_quark_weak_mixing_angle_vertex/verify_quark_weak_mixing_angle_vertex.py",
+      "lean_file": "contributions/2026-12-08_quark_weak_mixing_angle_vertex/lean/QuarkWeakMixingAngleVertex.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2c22931bb921cab79f4bf9e4d8c76b4bd5f7ab69d82ca3476d98c31ce0ecdcb7"
+    },
+    {
+      "id": "LEM-2026-12-08-503592802",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11293",
+      "name": "stokesTwoPhasor_aligned_sq",
+      "statement": "Exact unit-circle Stokes polarization norm identity proving upper attainment when component EVPAs align.",
+      "verifier": "contributions/2026-12-08_ss433_jet_polarisation_dilution/verify_ss433_jet_polarisation_dilution.py",
+      "lean_file": "contributions/2026-12-08_ss433_jet_polarisation_dilution/lean/Ss433JetPolarisationDilution.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2ac3b72b027f493b9be62f79628fce79f655cfc270e22f55e2326d4d24222613"
+    },
+    {
+      "id": "LEM-2026-12-08-873390022",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11300",
+      "name": "iou_le_f1_cross",
+      "statement": "Cross-multiplied dominance inequality TP(G + P) <= 2 TP(G + P - TP) establishing global IoU <= F1.",
+      "verifier": "contributions/2026-12-08_infrared_target_iou_f1_bounds/verify_infrared_target_iou_f1_bounds.py",
+      "lean_file": "contributions/2026-12-08_infrared_target_iou_f1_bounds/lean/InfraredTargetIouF1Bounds.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "4ca193f310bede1c56cfb13ee5dd4e92332a349fcdc6081dcd9dc236453ac4a6"
+    },
+    {
+      "id": "LEM-2026-12-08-382692458",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11297",
+      "name": "dist2Sq_shift",
+      "statement": "Global coordinate translation invariance of 2D LP/IP barycenter column-selection feature distances.",
+      "verifier": "contributions/2026-12-08_column_gen_barycenter_metric/verify_column_gen_barycenter_metric.py",
+      "lean_file": "contributions/2026-12-08_column_gen_barycenter_metric/lean/ColumnGenBarycenterMetric.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "aa8fe7a6b652303264ef2d8811145d2ee13764ca9145c44524ad79e2b95bffe8"
     }
   ],
-  "updated_at": "2026-12-08T20:44:12Z",
-  "total_lemmas": 39445
+  "updated_at": "2026-12-08T20:48:41Z",
+  "total_lemmas": 39450
 }
