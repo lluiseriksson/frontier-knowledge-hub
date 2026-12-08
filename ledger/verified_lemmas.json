@@ -393691,6 +393691,66 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "85372c8531ec30374aa37495283db7f4ef53e6c8d71b3d242de1fba021ba1434"
+    },
+    {
+      "id": "LEM-2026-12-08-333316879",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.06819",
+      "name": "scattering_unitarity_nat",
+      "statement": "d * d + 4 * ((w2 + d) * w2) = ((w2 + d) + w2) * ((w2 + d) + w2) algebraically certifies vertex scattering unitarity r_j^2 + t_j^2 = 1 for w1 = w2 + d.",
+      "verifier": "contributions/2026-12-08_nonuniform_rod_fourier_quasicrystal/verify_nonuniform_rod_fourier_quasicrystal.py",
+      "lean_file": "contributions/2026-12-08_nonuniform_rod_fourier_quasicrystal/NonuniformRodFourierQuasicrystal",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9e0ae7bf231963152e74de80f29a61c6b0b6e75642012f3b651256998ab9d409"
+    },
+    {
+      "id": "LEM-2026-12-08-333316880",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.07191",
+      "name": "rho_sq_numerator_identity",
+      "statement": "Whenever D + nu2 = nu1 + nu34 in the Pais-Uhlenbeck determinant signature, nu1 + nu34 = D + nu2 balances the Cayley-Hamilton norm rho^2 = 1/D numerator.",
+      "verifier": "contributions/2026-12-08_pais_uhlenbeck_bihamiltonian_cl/verify_pais_uhlenbeck_bihamiltonian_cl.py",
+      "lean_file": "contributions/2026-12-08_pais_uhlenbeck_bihamiltonian_cl/PaisUhlenbeckBihamiltonianCl",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c7e00f4bc18d30219bc25feb5753cdd65b8c225ba6c3fb61151850d8e08ea5fb"
+    },
+    {
+      "id": "LEM-2026-12-08-333316881",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.07304",
+      "name": "stokes_strip_half_radius",
+      "statement": "If 2 * r <= d, then r <= d ensures positive Borel resummation strip width remains controlled under radius halving.",
+      "verifier": "contributions/2026-12-08_painleve_borel_gevrey_hamiltonian/verify_painleve_borel_gevrey_hamiltonian.py",
+      "lean_file": "contributions/2026-12-08_painleve_borel_gevrey_hamiltonian/PainleveBorelGevreyHamiltonian",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c532829c92d070566325c81b786d331ff00c8e0592fd811906aa25b40a4f7072"
+    },
+    {
+      "id": "LEM-2026-12-08-333316882",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.06426",
+      "name": "partial_lowers_multideg",
+      "statement": "When 1 <= e0, (e0 - 1) + e1 + e2 + e3 + 1 = e0 + e1 + e2 + e3 tracks polynomial 4-index total degree under partial derivative shift.",
+      "verifier": "contributions/2026-12-08_sdym_offshell_bv_box_algebra/verify_sdym_offshell_bv_box_algebra.py",
+      "lean_file": "contributions/2026-12-08_sdym_offshell_bv_box_algebra/SdymOffshellBvBoxAlgebra",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a86e2635a4e36668e246bb3f9ce58447f4143cf4a1fac281513a86a5042e535b"
+    },
+    {
+      "id": "LEM-2026-12-08-333316883",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.06324",
+      "name": "bernstein_sum_converges",
+      "statement": "When aim <= tnu, aim + (tnu - aim) = tnu balances the anisotropic interpolation threshold theta >= alpha_i * m / nu.",
+      "verifier": "contributions/2026-12-08_anisotropic_fractional_gn_landau/verify_anisotropic_fractional_gn_landau.py",
+      "lean_file": "contributions/2026-12-08_anisotropic_fractional_gn_landau/AnisotropicFractionalGnLandau",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "db70c0ecc9f9e46d708eaf7d6f6de173215bf5613c7689b74193e9c051ccf087"
     }
   ],
   "updated_at": "2026-12-08T00:32:45Z",
