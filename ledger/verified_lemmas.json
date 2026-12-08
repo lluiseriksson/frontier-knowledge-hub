@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T15:08:09Z",
+  "updated_utc": "2026-12-08T15:12:27Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -427741,8 +427741,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "0156d787ce2448dca27fd05882832e4d96cf429423804dd086bfd44bd2fe4287"
+    },
+    {
+      "id": "LEM-2026-12-08-304551212",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11065",
+      "name": "dual_containing_dim_ineq",
+      "statement": "n - k <= k2 -> k <= n -> n <= k + k2 certifying stabilizer dimension positivity in non-self-orthogonal Steane enlargements.",
+      "verifier": "contributions/2026-12-08_steane_enlargements_symplectic/verify_steane_enlargements_symplectic.py",
+      "lean_file": "contributions/2026-12-08_steane_enlargements_symplectic/lean/SteaneEnlargementsSymplectic.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "8f50b3cfc4c86a5ec0479aa1a99fa7e4279179d4bb6c63681f083d2b60c3b0e9"
+    },
+    {
+      "id": "LEM-2026-12-08-931059208",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11075",
+      "name": "frob_cauchy_defect_nonneg",
+      "statement": "hf <= m -> 0 <= m - hf formalizing non-negativity of the Frobenius contraction defect D = |F|_F - H:F.",
+      "verifier": "contributions/2026-12-08_bressan_mixing_beyond/verify_bressan_mixing_beyond.py",
+      "lean_file": "contributions/2026-12-08_bressan_mixing_beyond/lean/BressanMixingBeyond.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "27ebabc2ba5b35b8100f050ff1de523b09ef422d8bc05d0df216400f0132a7bb"
+    },
+    {
+      "id": "LEM-2026-12-08-170785119",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11077",
+      "name": "trace_exponent_scale_match",
+      "statement": "0 < r -> 0 < r ^ (n - 1) /\\ 2 * r > 0 confirming codimension-1 boundary trace homogeneity on doubled ncRCD spaces.",
+      "verifier": "contributions/2026-12-08_rcd_double_boundary_equivalence/verify_rcd_double_boundary_equivalence.py",
+      "lean_file": "contributions/2026-12-08_rcd_double_boundary_equivalence/lean/RcdDoubleBoundaryEquivalence.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2e34764e68c12f4de535996e51c2eaedadcaa33c0ece35c149fdb49dacfc2969"
+    },
+    {
+      "id": "LEM-2026-12-08-709558706",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11073",
+      "name": "bivariate_doubling_x",
+      "statement": "(2 * x) ^ a * y = 2 ^ a * (x ^ a * y) formalizing exact horizontal doubling scaling in generalized double power-series methods.",
+      "verifier": "contributions/2026-12-08_double_power_series_exponents/verify_double_power_series_exponents.py",
+      "lean_file": "contributions/2026-12-08_double_power_series_exponents/lean/DoublePowerSeriesExponents.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5a9c03f1ac0ae3155c17519e05a0a9e9419cdfb453cf2674a8569d3a2110ce99"
+    },
+    {
+      "id": "LEM-2026-12-08-320553541",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11132",
+      "name": "union_bound_inductive",
+      "statement": "0 <= u -> u <= 1 -> 1 - (1 - u) ^ k <= (k : Int) * u establishing the inductive failure-probability bound in selected-sequence simulation.",
+      "verifier": "contributions/2026-12-08_selected_sequence_simulation/verify_selected_sequence_simulation.py",
+      "lean_file": "contributions/2026-12-08_selected_sequence_simulation/lean/SelectedSequenceSimulation.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3608e6bed4d7576d17ff4b7773d495ceaa19a4ef8c4be978c3f9d6277a928ef2"
     }
   ],
-  "updated_at": "2026-12-08T15:08:09Z",
-  "total_lemmas": 38275
+  "updated_at": "2026-12-08T15:12:27Z",
+  "total_lemmas": 38280
 }
