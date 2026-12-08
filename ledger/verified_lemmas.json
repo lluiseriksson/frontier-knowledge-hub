@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T13:52:59Z",
+  "updated_utc": "2026-12-08T14:01:05Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -426961,8 +426961,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "675012a516682df951cd4e86ac52792c45d936116cc90eb901e45b11bb401a36"
+    },
+    {
+      "id": "LEM-2026-12-08-789664781",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11391",
+      "name": "rank_one_minor_zero",
+      "statement": "rankOneMinor s e1 e2 = 0 encoding algebraic rank-one Schouten tensor minor vanishing along null Walker fibers.",
+      "verifier": "contributions/2026-12-08_ricci_recurrent_ecs_manifolds/verify_ricci_recurrent_ecs_manifolds.py",
+      "lean_file": "contributions/2026-12-08_ricci_recurrent_ecs_manifolds/lean/RicciRecurrentEcsManifolds.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "00ab5d04926a8de809215c499ff0d4ee352702bc53e3e02bd377f3259e976ec8"
+    },
+    {
+      "id": "LEM-2026-12-08-169244434",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11343",
+      "name": "drift_split",
+      "statement": "driftBound k b2 b1 + driftBound k b3 b2 = driftBound k b3 b1 proving additive consistency of strict-majority rebuild drift budgets.",
+      "verifier": "contributions/2026-12-08_consensus_clustering_online_dynamic/verify_consensus_clustering_online_dynamic.py",
+      "lean_file": "contributions/2026-12-08_consensus_clustering_online_dynamic/lean/ConsensusClusteringOnlineDynamic.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "bad05365c295adc671ca8557f85fb28fc97bb31f46a591197b97e220ba1a0f47"
+    },
+    {
+      "id": "LEM-2026-12-08-245490157",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11337",
+      "name": "two_sphere_strict_gap_formula",
+      "statement": "16*((r1+r2)^2) = 16*(r1^2+r2^2) + twoSphereGapPi2 r1 r2 proving strict positive deficit for disconnected round components.",
+      "verifier": "contributions/2026-12-08_mean_width_minkowski_inequality/verify_mean_width_minkowski_inequality.py",
+      "lean_file": "contributions/2026-12-08_mean_width_minkowski_inequality/lean/MeanWidthMinkowskiInequality.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "391cd6a786b2df640d8f3d611957c5517b1c23d5b41272f9df85d95f79fb080f"
+    },
+    {
+      "id": "LEM-2026-12-08-228182318",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11349",
+      "name": "translation_preserves_diam",
+      "statement": "diamNum (shiftedDigit dmin p) (shiftedDigit dmax p) = diamNum dmin dmax capturing shift equivariance of digit tiles.",
+      "verifier": "contributions/2026-12-08_cantorval_structure_digit_tiles/verify_cantorval_structure_digit_tiles.py",
+      "lean_file": "contributions/2026-12-08_cantorval_structure_digit_tiles/lean/CantorvalStructureDigitTiles.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c032bd65b059c72dfcb2844d3c46f25c9b12e15d7ad91fe9088b3871381ab0b2"
+    },
+    {
+      "id": "LEM-2026-12-08-740938719",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11359",
+      "name": "mixed_box_af_nonneg_2d",
+      "statement": "0 <= afDisc (mixedBoxNum a1 a2 b1 b2) (2*(a1*a2)) (2*(b1*b2)) constructively proving 2D Aleksandrov-Fenchel discriminant non-negativity.",
+      "verifier": "contributions/2026-12-08_aleksandrov_fenchel_equality_cases/verify_aleksandrov_fenchel_equality_cases.py",
+      "lean_file": "contributions/2026-12-08_aleksandrov_fenchel_equality_cases/lean/AleksandrovFenchelEqualityCases.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "eaa4025e6742baaab154535caa2e9f6c349748d0b707724d92f01c0e39efb3d2"
     }
   ],
-  "updated_at": "2026-12-08T13:52:59Z",
-  "total_lemmas": 38210
+  "updated_at": "2026-12-08T14:01:05Z",
+  "total_lemmas": 38215
 }
