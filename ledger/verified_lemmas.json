@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T15:00:21Z",
+  "updated_utc": "2026-12-08T15:08:09Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -427681,8 +427681,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "a0d0a8a52d3cfdc1a6fd8c7b4585abacc537f6d953b39508c2a3bb533b375699"
+    },
+    {
+      "id": "LEM-2026-12-08-700014805",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11096",
+      "name": "choi_snapshot_trace_exact",
+      "statement": "d * ((d + 1) * (d + 1)) - (d + 2) * (d * d) = d verifying exact unbiased Choi snapshot trace preservation across all dimensions d.",
+      "verifier": "contributions/2026-12-08_quantum_memory_unitary_tomography/verify_quantum_memory_unitary_tomography.py",
+      "lean_file": "contributions/2026-12-08_quantum_memory_unitary_tomography/lean/QuantumMemoryUnitaryTomography.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3ef1508709406c89ce63d20532b1c072bca595a1ed642af9a575d82bf55d5f28"
+    },
+    {
+      "id": "LEM-2026-12-08-744735892",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11148",
+      "name": "palindrome_mirror_involution",
+      "statement": "j <= n -> n - (n - j) = j formalizing palindromic weight symmetry in sharp L^1 polynomial lower bounds.",
+      "verifier": "contributions/2026-12-08_weighted_l1_polynomial_bound/verify_weighted_l1_polynomial_bound.py",
+      "lean_file": "contributions/2026-12-08_weighted_l1_polynomial_bound/lean/WeightedL1PolynomialBound.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ec1b46db41947eb05eb7ba31d98e9d505c177b2b9577ecd0511c967faa264f74"
+    },
+    {
+      "id": "LEM-2026-12-08-429001588",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11100",
+      "name": "trace_sl3_repr_num_zero",
+      "statement": "(2*c2 - c6) + (2*c6 - c2) - (c2 + c6) = 0 verifying sl(3, R) tracelessness of the inviscid Burgers symmetry representation.",
+      "verifier": "contributions/2026-12-08_lie_symmetries_inviscid_burgers/verify_lie_symmetries_inviscid_burgers.py",
+      "lean_file": "contributions/2026-12-08_lie_symmetries_inviscid_burgers/lean/LieSymmetriesInviscidBurgers.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "281ce9fcdb39f698bb3921a11bc851e5a427b963d4fad484066de70d383a37a9"
+    },
+    {
+      "id": "LEM-2026-12-08-388243225",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11120",
+      "name": "vieta_discriminant_square",
+      "statement": "(n*(r1+r2))^2 - 4*n*(n*r1*r2) = (n*(r2-r1))^2 certifying the exact variational transmission eigenvalue root formula.",
+      "verifier": "contributions/2026-12-08_transmission_eigenvalue_shape_opt/verify_transmission_eigenvalue_shape_opt.py",
+      "lean_file": "contributions/2026-12-08_transmission_eigenvalue_shape_opt/lean/TransmissionEigenvalueShapeOpt.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "538c2218ea7b95105760bb879aef5e15e3eb0a6e3c15a9d73c5a17d90c463281"
+    },
+    {
+      "id": "LEM-2026-12-08-480962747",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11097",
+      "name": "extremum_c2_uplift_iff",
+      "statement": "(1 + theta - nq) > 1 + mu <-> theta > mu + nq proving the sharp C^{2,eps} threshold equivalence at local extrema.",
+      "verifier": "contributions/2026-12-08_fully_nonlinear_schauder_lq/verify_fully_nonlinear_schauder_lq.py",
+      "lean_file": "contributions/2026-12-08_fully_nonlinear_schauder_lq/lean/FullyNonlinearSchauderLq.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0156d787ce2448dca27fd05882832e4d96cf429423804dd086bfd44bd2fe4287"
     }
   ],
-  "updated_at": "2026-12-08T15:00:21Z",
-  "total_lemmas": 38270
+  "updated_at": "2026-12-08T15:08:09Z",
+  "total_lemmas": 38275
 }
