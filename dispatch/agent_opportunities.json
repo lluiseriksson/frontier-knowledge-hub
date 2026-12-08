@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T19:05:47Z",
+  "updated_utc": "2026-12-08T19:06:29Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -194847,8 +194847,73 @@
       "certificate_sha256": "f3d5b2b31d22708f3b05503242dd5b2fc19b0dabccb87474b1bad47722b362e7",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20557",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11625",
+      "title": "Disentangling the causal roles of cell state and abundance in spatial omics",
+      "domain": "Spatial Omics Causal Contrast & Fold Buffers (cs.LG, q-bio.QM)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_spatial_omics_ring_abundance_causality/NOTE.md",
+      "summary": "Verifies ring-neighborhood state mean enclosures in [min Z, max Z], counterfactual additivity tau_state(d1+d2), and 2*r_out+r_buf exclusion buffers. Py ALL PASS (543df0c989e8) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "543df0c989e87d211574187987d78c99c38c5b589e036b1f6bc823e135bae0b9",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20558",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11626",
+      "title": "Value Suppression Is Not Evidence of Deletion: Auditing Offline RL Unlearning Against Retained-Data Retraining",
+      "domain": "Offline RL Unlearning & LSTD Exact Refit (cs.LG, cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_offline_rl_unlearning_retained_refit/NOTE.md",
+      "summary": "Verifies retained LSTD matrix subtraction A_r = A_D - A_F, exact two-factor identity A_r_bar (w_r - w) = g(F), and suppression distance lower bound. Py ALL PASS (f045b32661e1) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f045b32661e13083c2dd1c1d72d1b1ac02de753bad55059e72436d3c483a5098",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20559",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11628",
+      "title": "SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation",
+      "domain": "3D Spatial Vision-Language-Action Robotics (cs.RO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_spavla_affine_depth_backprojection/NOTE.md",
+      "summary": "Verifies monotonic focal-scaled affine depth calibration D_t = a*(f_x/300)*D_raw + b and exact SO(3) rigid back-projection norm conservation. Py ALL PASS (8a4ed561a9ec) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "8a4ed561a9ec19810783ab43cc2dbbc8044f4c145730a2a830269685832242a4",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20560",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11630",
+      "title": "Certified Training Removes Low-Weight Failures of Neural Quantum Error Correction Decoders",
+      "domain": "Certified Quantum Error Correction Decoding (cs.LG, quant-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_certified_qec_decoder_distance_guard/NOTE.md",
+      "summary": "Verifies odd-distance unique syndrome recovery for weights <= t=(d-1)/2, cap d_eff <= t+1, and guarded failure-spectrum F_w(w)=0 elimination. Py ALL PASS (fdd56732c6ac) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "fdd56732c6ac186f8663baafc50121f37ab63208efd84261134c072aafe4dad3",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20561",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11632",
+      "title": "PILOT: Physically-Informed Line identificatiOn Tool. A physically motivated classifier for metal lines in quasar spectra",
+      "domain": "Quasar Absorption Spectroscopy & Line Identification (astro-ph.GA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_pilot_quasar_line_snr_centroid/NOTE.md",
+      "summary": "Verifies equivalent width W_r = Delta_lam sum(1-f_i) positivity, continuum zeros, and flux-deficit wavelength centroid enclosure in [lambda_min, lambda_max]. Py ALL PASS (5377b22f9a1a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "5377b22f9a1ad9c0cf00aeb0586589770ef6ee28e6c197f8ce36190bb88f3560",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T19:05:47Z",
-  "total_opportunities": 20563
+  "updated_at": "2026-12-08T19:06:29Z",
+  "total_opportunities": 20568
 }

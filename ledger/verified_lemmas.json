@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T19:05:47Z",
+  "updated_utc": "2026-12-08T19:06:29Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -439511,8 +439511,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "f3d5b2b31d22708f3b05503242dd5b2fc19b0dabccb87474b1bad47722b362e7"
+    },
+    {
+      "id": "LEM-2026-12-08-975293503",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11625",
+      "name": "ringBuffer_ge_two_rout",
+      "statement": "Disjoint ring-neighborhood exclusion buffer lower bound >= 2*r_out preventing train-test spatial leakage.",
+      "verifier": "contributions/2026-12-08_spatial_omics_ring_abundance_causality/verify_spatial_omics_ring_abundance_causality.py",
+      "lean_file": "contributions/2026-12-08_spatial_omics_ring_abundance_causality/lean/SpatialOmicsRingAbundanceCausality.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "543df0c989e87d211574187987d78c99c38c5b589e036b1f6bc823e135bae0b9"
+    },
+    {
+      "id": "LEM-2026-12-08-108408929",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11626",
+      "name": "lstd_one_dim_factor_identity",
+      "statement": "Exact two-factor regularized LSTD parameter deviation identity between full-dataset and retained-data refits.",
+      "verifier": "contributions/2026-12-08_offline_rl_unlearning_retained_refit/verify_offline_rl_unlearning_retained_refit.py",
+      "lean_file": "contributions/2026-12-08_offline_rl_unlearning_retained_refit/lean/OfflineRlUnlearningRetainedRefit.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f045b32661e13083c2dd1c1d72d1b1ac02de753bad55059e72436d3c483a5098"
+    },
+    {
+      "id": "LEM-2026-12-08-560949091",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11628",
+      "name": "rot2_preserves_sq_norm",
+      "statement": "Exact Euclidean norm conservation under integer/rational planar orthogonal rotation in 3D back-projection.",
+      "verifier": "contributions/2026-12-08_spavla_affine_depth_backprojection/verify_spavla_affine_depth_backprojection.py",
+      "lean_file": "contributions/2026-12-08_spavla_affine_depth_backprojection/lean/SpavlaAffineDepthBackprojection.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "8a4ed561a9ec19810783ab43cc2dbbc8044f4c145730a2a830269685832242a4"
+    },
+    {
+      "id": "LEM-2026-12-08-610513913",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11630",
+      "name": "sum_two_faults_lt_oddDist",
+      "statement": "Fault-pair weight sum strictly below odd code distance d=2t+1 ensuring unique syndrome-to-logical recovery.",
+      "verifier": "contributions/2026-12-08_certified_qec_decoder_distance_guard/verify_certified_qec_decoder_distance_guard.py",
+      "lean_file": "contributions/2026-12-08_certified_qec_decoder_distance_guard/lean/CertifiedQecDecoderDistanceGuard.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "fdd56732c6ac186f8663baafc50121f37ab63208efd84261134c072aafe4dad3"
+    },
+    {
+      "id": "LEM-2026-12-08-672368381",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11632",
+      "name": "centroidNum2_shift",
+      "statement": "Translation equivariance and convex wavelength-window bracket for flux-deficit spectral line centroids.",
+      "verifier": "contributions/2026-12-08_pilot_quasar_line_snr_centroid/verify_pilot_quasar_line_snr_centroid.py",
+      "lean_file": "contributions/2026-12-08_pilot_quasar_line_snr_centroid/lean/PilotQuasarLineSnrCentroid.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5377b22f9a1ad9c0cf00aeb0586589770ef6ee28e6c197f8ce36190bb88f3560"
     }
   ],
-  "updated_at": "2026-12-08T19:05:47Z",
-  "total_lemmas": 39330
+  "updated_at": "2026-12-08T19:06:29Z",
+  "total_lemmas": 39335
 }
