@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T12:57:16Z",
+  "updated_utc": "2026-12-08T13:04:17Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -426361,8 +426361,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "6f63b7fc086406d43489b0d2254c587ffcd3f5a68517ec17cd30f510f84280be"
+    },
+    {
+      "id": "LEM-2026-12-08-882469559",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11508",
+      "name": "norm_multiplicative_eps",
+      "statement": "normZsqrt3 (mulRealPart a b 2 1) (mulImagPart a b 2 1) = normZsqrt3 a b proving unit norm preservation in Z[sqrt(3)].",
+      "verifier": "contributions/2026-12-08_reflective_hyperbolic_lattices_zsqrt3/verify_reflective_hyperbolic_lattices_zsqrt3.py",
+      "lean_file": "contributions/2026-12-08_reflective_hyperbolic_lattices_zsqrt3/lean/ReflectiveHyperbolicLatticesZsqrt3.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "8ab64d3ef672c98163b4e3d64b4f39e2de335a52c9403da8a4f31c99848b0190"
+    },
+    {
+      "id": "LEM-2026-12-08-715153636",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11506",
+      "name": "alpha_cap_gt_phase1",
+      "statement": "1 <= d -> phaseOneThreshold d < alphaCapBound d separating iterative rounding phase 1 (12d) from regularizer cap (14d).",
+      "verifier": "contributions/2026-12-08_iterative_rounding_determinant_real_stable/verify_iterative_rounding_determinant_real_stable.py",
+      "lean_file": "contributions/2026-12-08_iterative_rounding_determinant_real_stable/lean/IterativeRoundingDeterminantRealStable.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "bb4033f0f076975f385db7371be68906fed501d6d0089430442f4dd1b685dfa1"
+    },
+    {
+      "id": "LEM-2026-12-08-748393566",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11537",
+      "name": "fay_odd_num",
+      "statement": "fayNum (-x) (-y) = -fayNum x y capturing odd parity of Kronecker-Jacobi differential forms.",
+      "verifier": "contributions/2026-12-08_hodge_correlator_twistor_elliptic_kzb/verify_hodge_correlator_twistor_elliptic_kzb.py",
+      "lean_file": "contributions/2026-12-08_hodge_correlator_twistor_elliptic_kzb/lean/HodgeCorrelatorTwistorEllipticKzb.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f57a589b869a8edc189aa7b4874c7b1321a55392763d723ba1d3154dea6ed4a3"
+    },
+    {
+      "id": "LEM-2026-12-08-538651161",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11519",
+      "name": "peano_side_sq_eq_count",
+      "statement": "peanoSide k * peanoSide k = peanoGridCount k proving inductive 3^k x 3^k = 9^k Peano cell scaling.",
+      "verifier": "contributions/2026-12-08_peano_fillings_multiple_values/verify_peano_fillings_multiple_values.py",
+      "lean_file": "contributions/2026-12-08_peano_fillings_multiple_values/lean/PeanoFillingsMultipleValues.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f0f69d8148f3075eb524bc0040af406769fdc4f59c601a3eddc5183a8a0587a5"
+    },
+    {
+      "id": "LEM-2026-12-08-715307074",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11504",
+      "name": "oz2_bit_gap_sum_3",
+      "statement": "(ma + 2 + (mb + 1)) - (ma + mb) = bitGapMax proving the tight 3-bit Ozaki-II scalar/entry gap.",
+      "verifier": "contributions/2026-12-08_adaptive_ozaki2_block_lu/verify_adaptive_ozaki2_block_lu.py",
+      "lean_file": "contributions/2026-12-08_adaptive_ozaki2_block_lu/lean/AdaptiveOzaki2BlockLu.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5eb87d3bfd8f635a2f0c50149e7d057ee558d0c8d7098d3736e182131dc83fa1"
     }
   ],
-  "updated_at": "2026-12-08T12:57:16Z",
-  "total_lemmas": 38160
+  "updated_at": "2026-12-08T13:04:17Z",
+  "total_lemmas": 38165
 }
