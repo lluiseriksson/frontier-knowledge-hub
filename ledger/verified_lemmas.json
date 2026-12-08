@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T11:23:47Z",
+  "updated_utc": "2026-12-08T11:30:05Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -416331,8 +416331,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "f59a3110aee29a52f0d259c6af1b478893e0b25f6da925c65387c0732a2274ee"
+    },
+    {
+      "id": "LEM-2026-12-08-916186432",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11561",
+      "name": "pascal_interval_len",
+      "statement": "(n - k - m) + (k + m) = n governing finite-difference reversal indexing on degree-n polynomial translations.",
+      "verifier": "contributions/2026-12-08_finite_differences_polynomial_translation/verify_finite_differences_polynomial_translation.py",
+      "lean_file": "contributions/2026-12-08_finite_differences_polynomial_translation/lean/FiniteDifferencesPolynomialTranslation.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "997e1c95057993974a39f2b1f5f0c98bcdd0b29bde4ffdb2eedbb70c1578752f"
+    },
+    {
+      "id": "LEM-2026-12-08-649332777",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11565",
+      "name": "min_non_iyb_factor",
+      "statement": "minNonIybSolvableOrder = 128 * 3 separating minimal non-IYB solvable groups (384) from orders 192 and 320.",
+      "verifier": "contributions/2026-12-08_iyb_groups_order_384/verify_iyb_groups_order_384.py",
+      "lean_file": "contributions/2026-12-08_iyb_groups_order_384/lean/IybGroupsOrder384.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6e45b9e817853b3f4075d58bf94e3b8d3ac397acc8a30fb1684f4d59411af10a"
+    },
+    {
+      "id": "LEM-2026-12-08-481275616",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11558",
+      "name": "diamond_antichain_gap",
+      "statement": "diamondWeight n < diamondLen n enforcing constant-weight antichains for monotone diamond quantification.",
+      "verifier": "contributions/2026-12-08_monotone_polynomial_time_hierarchy/verify_monotone_polynomial_time_hierarchy.py",
+      "lean_file": "contributions/2026-12-08_monotone_polynomial_time_hierarchy/lean/MonotonePolynomialTimeHierarchy.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "83cf5068f4a1fdccb61850214c18204b9ee238dc47b417311adefbbc140b24e1"
+    },
+    {
+      "id": "LEM-2026-12-08-869125467",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11581",
+      "name": "denom_lower_min_bound",
+      "statement": "d_beta coercivity from spectral split c <= gSq or c <= phiSq implying uniform strong convexity.",
+      "verifier": "contributions/2026-12-08_source_time_reversal_elasticity/verify_source_time_reversal_elasticity.py",
+      "lean_file": "contributions/2026-12-08_source_time_reversal_elasticity/lean/SourceTimeReversalElasticity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "420ac5e8098b91fd79b3f554e96f668fe0c51625f8b6bcf98bf418b75ff023c1"
+    },
+    {
+      "id": "LEM-2026-12-08-163270062",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11551",
+      "name": "exp_h2_eq_twice_ell",
+      "statement": "expH2Doubled g = 2 * expEllDoubled g linking ordinary and self-normalized psi_gamma error scales.",
+      "verifier": "contributions/2026-12-08_high_dim_moderate_deviations_bootstrap/verify_high_dim_moderate_deviations_bootstrap.py",
+      "lean_file": "contributions/2026-12-08_high_dim_moderate_deviations_bootstrap/lean/HighDimModerateDeviationsBootstrap.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "035f46b1fb620b23acdea4961d68f5deeb3c59e810db7e3594044a01221657c6"
     }
   ],
-  "updated_at": "2026-12-08T11:23:47Z",
-  "total_lemmas": 37250
+  "updated_at": "2026-12-08T11:30:05Z",
+  "total_lemmas": 37255
 }

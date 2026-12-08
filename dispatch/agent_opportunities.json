@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T11:23:47Z",
+  "updated_utc": "2026-12-08T11:30:05Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -182937,8 +182937,73 @@
       "certificate_sha256": "f59a3110aee29a52f0d259c6af1b478893e0b25f6da925c65387c0732a2274ee",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19367",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11561",
+      "title": "Finite Differences and Total Nonnegativity of Polynomial Translation",
+      "domain": "Combinatorics & Matrix Positivity (math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_finite_differences_polynomial_translation/NOTE.md",
+      "summary": "Proves complete monotonicity (-1)^m Delta^m u_k(s) >= 0, binomial inversion recovery, sharp thresholds s^{l-k} >= C(n,l)/C(n,k), and support-driven minor positivity criteria det U[I,J] > 0. Py ALL PASS (997e1c950579) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "997e1c95057993974a39f2b1f5f0c98bcdd0b29bde4ffdb2eedbb70c1578752f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19368",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11565",
+      "title": "A Note on IYB Groups",
+      "domain": "Group Theory & Quantum Yang-Baxter Braces (math.GR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_iyb_groups_order_384/NOTE.md",
+      "summary": "Proves 384 is the smallest order of a solvable non-IYB group via Hall-subgroup local brace criteria and an explicit order-1944 (3^5 semidirect D_4) centralizer obstruction C_P(s) != C_P(rs). Py ALL PASS (6e45b9e81785) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "6e45b9e817853b3f4075d58bf94e3b8d3ac397acc8a30fb1684f4d59411af10a",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19369",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11558",
+      "title": "The Monotone Polynomial-Time Hierarchy",
+      "domain": "Computational Complexity (cs.CC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_monotone_polynomial_time_hierarchy/NOTE.md",
+      "summary": "Characterizes mPH = closure(posP; exists^diamond, forall^diamond) via dualizing antichain operators diamond(w), proves exists . posP = posP, and simulates negations via posATM machines. Py ALL PASS (83cf5068f4a1) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "83cf5068f4a1fdccb61850214c18204b9ee238dc47b417311adefbbc140b24e1",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19370",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11581",
+      "title": "Source Time Reversal Method in Elasticity with Regularization by Mollifiers",
+      "domain": "Numerical Analysis & Elasticity Inverse Problems (math.NA, math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_source_time_reversal_elasticity/NOTE.md",
+      "summary": "Proves well-posedness and strong convexity c_beta > 0 of Gaussian-mollifier regularized elasticity time reversal via exact Fourier denominator lower bounds d_beta(omega) >= c_beta > 0. Py ALL PASS (420ac5e8098b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "420ac5e8098b91fd79b3f554e96f668fe0c51625f8b6bcf98bf418b75ff023c1",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19371",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11551",
+      "title": "High-Dimensional Moderate Deviations and Gaussian Bootstrap over Rectangles",
+      "domain": "Mathematical Statistics & Probability (math.ST, math.PR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_high_dim_moderate_deviations_bootstrap/NOTE.md",
+      "summary": "Derives dimension-free relative rectangle deviation bounds up to o(n^{1/6}) via a 16-eps replication root lemma and sharp sub-Weibull psi_gamma rates. Py ALL PASS (035f46b1fb62) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "035f46b1fb620b23acdea4961d68f5deeb3c59e810db7e3594044a01221657c6",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T11:23:47Z",
-  "total_opportunities": 19373
+  "updated_at": "2026-12-08T11:30:05Z",
+  "total_opportunities": 19378
 }
