@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T15:56:26Z",
+  "updated_utc": "2026-12-08T16:02:21Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -428161,8 +428161,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "2de3136a6dab2940c31b6bd164d73af7e429960dec655993cc9cdcd767e83106"
+    },
+    {
+      "id": "LEM-2026-12-08-707338412",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10913",
+      "name": "commutator_zero_trace2",
+      "statement": "Tr([A, B]) = 0 certifying exact trace conservation along modified Toda Lax flows.",
+      "verifier": "contributions/2026-12-08_modified_toda_bihamiltonian_hierarchy/verify_modified_toda_bihamiltonian_hierarchy.py",
+      "lean_file": "contributions/2026-12-08_modified_toda_bihamiltonian_hierarchy/lean/ModifiedTodaBihamiltonianHierarchy.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d6f3fad18fe31b0e4cad0b9b7489074fb4baa68bd3cd07054e93d32e7ae074c5"
+    },
+    {
+      "id": "LEM-2026-12-08-335489761",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10929",
+      "name": "bagInter_add_bagDiff",
+      "statement": "bagInter a b + bagDiff a b = a proving exact multiset intersection-difference decomposition.",
+      "verifier": "contributions/2026-12-08_declarative_bag_semantics_nogo/verify_declarative_bag_semantics_nogo.py",
+      "lean_file": "contributions/2026-12-08_declarative_bag_semantics_nogo/lean/DeclarativeBagSemanticsNoGo.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6419cdf085096f539957127e8f7c545573bd892b5d508e5c50e679676e1f6072"
+    },
+    {
+      "id": "LEM-2026-12-08-113514778",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10931",
+      "name": "wronsk_shear_invariant",
+      "statement": "wronsk p dp (q + c*p) (dq + c*dp) = wronsk p dp q dq proving Wronskian invariance under Frobenius basis shear.",
+      "verifier": "contributions/2026-12-08_confluent_heun_qnm_connection/verify_confluent_heun_qnm_connection.py",
+      "lean_file": "contributions/2026-12-08_confluent_heun_qnm_connection/lean/ConfluentHeunQnmConnection.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "903a8a34b32f36f55d78ef49e09d91179336a736e4e468e8b2f8feba0e51f267"
+    },
+    {
+      "id": "LEM-2026-12-08-657284734",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10881",
+      "name": "active_pair_product_minus_one",
+      "statement": "s*s = 1 -> s * (-s) = -1 certifying alternating active-pair Pauli-Z eigenvalue action in confinement codes.",
+      "verifier": "contributions/2026-12-08_confinement_quantum_memory_parity/verify_confinement_quantum_memory_parity.py",
+      "lean_file": "contributions/2026-12-08_confinement_quantum_memory_parity/lean/ConfinementQuantumMemoryParity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3040e28d93193c65fc5426822072fc82aae0cc3bbf03834e44175e3ee153e22c"
+    },
+    {
+      "id": "LEM-2026-12-08-267045446",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10885",
+      "name": "bellman_potential_reweight",
+      "statement": "(w + pU - pV) + (pV - pU) = w preserving path comparisons under Johnson potential reweighting.",
+      "verifier": "contributions/2026-12-08_pruned_report_run_apsp/verify_pruned_report_run_apsp.py",
+      "lean_file": "contributions/2026-12-08_pruned_report_run_apsp/lean/PrunedReportRunApsp.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ff017cc439c222c835511302aec7f509d1f606086aa08257ce0a6c2c11b6134b"
     }
   ],
-  "updated_at": "2026-12-08T15:56:26Z",
-  "total_lemmas": 38310
+  "updated_at": "2026-12-08T16:02:21Z",
+  "total_lemmas": 38315
 }
