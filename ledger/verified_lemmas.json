@@ -415311,6 +415311,66 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "58661b178fb1abc07d708a73284e9ee3297d64a917498f5b468dbfc3aefa7db5"
+    },
+    {
+      "id": "LEM-2026-12-08-333317049",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11267",
+      "name": "tri_sum_symmetric_clean",
+      "statement": "d + e = b + c + f -> p + (p + d) + (p + e) = (p + b) + (p + c) + (p + f) alongside semi_jump_difference and semi_phi_sigma_sum certifies jump invariants.",
+      "verifier": "contributions/2026-12-08_totient_sigma_squarefree_jumps/verify_totient_sigma_squarefree_jumps.py",
+      "lean_file": "contributions/2026-12-08_totient_sigma_squarefree_jumps/TotientSigmaSquarefreeJumps",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "14f17de9bcf557a3bc5c83399366804a7bb4aca6234e85132d5efc8302ea1caa"
+    },
+    {
+      "id": "LEM-2026-12-08-333317050",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11212",
+      "name": "admissible_6_mod_15_div_30",
+      "statement": "((15*k+6)*(15*k+5)) % 30 = 0 alongside admissible_1_mod_15_div_30 and balance_res20_forces_s_ge_2 enforces short-block non-abelian existence.",
+      "verifier": "contributions/2026-12-08_k6_nonabelian_difference_families/verify_k6_nonabelian_difference_families.py",
+      "lean_file": "contributions/2026-12-08_k6_nonabelian_difference_families/K6NonabelianDifferenceFamilies",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3c820d9db7ea42663679f438acd2f98ac7de6ab7b4d52d201a353309b859c790"
+    },
+    {
+      "id": "LEM-2026-12-08-333317051",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11185",
+      "name": "orientDet_reverse_neg",
+      "statement": "orientDet cx cy bx by_ ax ay = - orientDet ax ay bx by_ cx cy alongside mirrorCode_involutive formalizes path reversal on {L,R}^{n-2}.",
+      "verifier": "contributions/2026-12-08_turning_codes_spanning_paths/verify_turning_codes_spanning_paths.py",
+      "lean_file": "contributions/2026-12-08_turning_codes_spanning_paths/TurningCodesSpanningPaths",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "de7e8db844014d623128bcb4031517aa7263d38c348e489b1eb65b959d87d6e8"
+    },
+    {
+      "id": "LEM-2026-12-08-333317052",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11180",
+      "name": "ordinary_defect_priority_coverage",
+      "statement": "1 <= p -> p <= n + 1 -> n * (p - 1) <= n * n - (n - 1) * (n + 1 - p) alongside ceilHalf_lower_bound and cyclic_colour_mod_invariant certifies saturation.",
+      "verifier": "contributions/2026-12-08_rota_linear_saturation_rank/verify_rota_linear_saturation_rank.py",
+      "lean_file": "contributions/2026-12-08_rota_linear_saturation_rank/RotaLinearSaturationRank",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b10f22d4c693f39ff48eab98c5af3fcd74e537856468e0823d444d2a9f78de87"
+    },
+    {
+      "id": "LEM-2026-12-08-333317053",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11177",
+      "name": "pairing_e12_exact_invariant",
+      "statement": "om0*v0 + om1*v1 + om2*v2 = om0*(v0+c*v1) + (om1-c*om0)*v1 + om2*v2 alongside shift_comm_RT formalizes cocycle invariance for property (T) factors.",
+      "verifier": "contributions/2026-12-08_property_t_nontrivial_fundamental_group/verify_property_t_nontrivial_fundamental_group.py",
+      "lean_file": "contributions/2026-12-08_property_t_nontrivial_fundamental_group/PropertyTNontrivialFundamentalGroup",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "4458be2361f1749b1905ff2af1c0bbd5e0f9d55d2e9e286cf34f9722d4a73ddd"
     }
   ],
   "updated_at": "2026-12-08T07:43:19Z",
