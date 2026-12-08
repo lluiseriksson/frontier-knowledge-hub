@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T14:50:45Z",
+  "updated_utc": "2026-12-08T14:59:15Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -427561,8 +427561,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "7d4b8f44ce2b190c5f74ff5fd1daab5233629cac66725e0337192d16f42e13ac"
+    },
+    {
+      "id": "LEM-2026-12-08-477305843",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11163",
+      "name": "g_boundary_even_in_q",
+      "statement": "gBoundary p (-q) b0 = gBoundary p q b0 verifying reflection symmetry of the boundary limit operator G(0,p,q,X) = p - B_0|q|.",
+      "verifier": "contributions/2026-12-08_hjb_weighted_relaxed_comparison/verify_hjb_weighted_relaxed_comparison.py",
+      "lean_file": "contributions/2026-12-08_hjb_weighted_relaxed_comparison/lean/HjbWeightedRelaxedComparison.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "fd941417f640431a4eeab8ea623d25610d8a72b8923c7ed860d41c709a022dee"
+    },
+    {
+      "id": "LEM-2026-12-08-631789187",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11167",
+      "name": "bigness_from_positive_morse",
+      "statement": "0 < m0 - m1 -> m0 - m1 <= vol -> 0 < vol formalizing the holomorphic Morse bigness criterion on Kahler and Fujiki manifolds.",
+      "verifier": "contributions/2026-12-08_strong_transcendental_morse_kahler/verify_strong_transcendental_morse_kahler.py",
+      "lean_file": "contributions/2026-12-08_strong_transcendental_morse_kahler/lean/StrongTranscendentalMorseKahler.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c7eb49922428d92fbf5943b805a0e2c68e9ff6f5aa03cb3d74f0e065a167377f"
+    },
+    {
+      "id": "LEM-2026-12-08-973658297",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11168",
+      "name": "eps_one_third_complement",
+      "statement": "3 * num < den -> 2 * den < 3 * (den - num) formalizing the strict complementary KL-vs-shadow entropy threshold eps < 1/3.",
+      "verifier": "contributions/2026-12-08_classical_shadows_quantum_crypto/verify_classical_shadows_quantum_crypto.py",
+      "lean_file": "contributions/2026-12-08_classical_shadows_quantum_crypto/lean/ClassicalShadowsQuantumCrypto.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2f82c2a9b2da1d05ad7703bb4fe6dc4e386b52df19ea5b38addf97d2a3a6a64f"
+    },
+    {
+      "id": "LEM-2026-12-08-758761593",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11170",
+      "name": "enclosure_width_bound",
+      "statement": "(sh + d) - (sl - d) = (sh - sl) + 2 * d certifying exact two-sided energy error enclosure width for frozen network certificates.",
+      "verifier": "contributions/2026-12-08_layered_diffusion_energy_bounds/verify_layered_diffusion_energy_bounds.py",
+      "lean_file": "contributions/2026-12-08_layered_diffusion_energy_bounds/lean/LayeredDiffusionEnergyBounds.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "bef58bdf256a332a26d9a815d346333a847dc647b0337d2bc25f0cb80f042762"
+    },
+    {
+      "id": "LEM-2026-12-08-275313085",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11191",
+      "name": "stern_brocot_mediant_det_left",
+      "statement": "det2 u1 u2 (u1 + v1) (u2 + v2) = det2 u1 u2 v1 v2 proving unimodularity preservation in semi-admissible toric fan refinements.",
+      "verifier": "contributions/2026-12-08_toric_resolution_surface_singularities/verify_toric_resolution_surface_singularities.py",
+      "lean_file": "contributions/2026-12-08_toric_resolution_surface_singularities/lean/ToricResolutionSurfaceSingularities.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1766424016cc912101322d51c0d3c78e5b964e44f8de28fed498b8780e46a8ba"
     }
   ],
-  "updated_at": "2026-12-08T14:50:45Z",
-  "total_lemmas": 38260
+  "updated_at": "2026-12-08T14:59:15Z",
+  "total_lemmas": 38265
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T14:50:45Z",
+  "updated_utc": "2026-12-08T14:59:15Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -188502,8 +188502,73 @@
       "certificate_sha256": "7d4b8f44ce2b190c5f74ff5fd1daab5233629cac66725e0337192d16f42e13ac",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19932",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11163",
+      "title": "Comparison for degenerate Hamilton-Jacobi-Bellman equations with weighted relaxed boundary conditions",
+      "domain": "Viscosity Solutions & Degenerate PDEs (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_hjb_weighted_relaxed_comparison/NOTE.md",
+      "summary": "Establishes comparison and uniqueness for degenerate HJB equations under weighted relaxed boundary conditions via continuous limit operator G(0,p,q,X) = p - B_0|q| and 0 < beta < 1 < alpha - beta counterexamples. Py ALL PASS (fd941417f640) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "fd941417f640431a4eeab8ea623d25610d8a72b8923c7ed860d41c709a022dee",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19933",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11167",
+      "title": "Strong transcendental holomorphic Morse inequality on compact Kahler manifolds",
+      "domain": "Complex Geometry & Kahler Analysis (math.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_strong_transcendental_morse_kahler/NOTE.md",
+      "summary": "Proves strong transcendental holomorphic Morse comparison int_{X(u,<=1)} u^n <= int_{X(v,0)} v^n for smooth (1,1)-forms on Fujiki class C manifolds and settles Vol_X(alpha) = inf_{v} int_{X(v,0)} v^n. Py ALL PASS (c7eb49922428) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c7eb49922428d92fbf5943b805a0e2c68e9ff6f5aa03cb3d74f0e065a167377f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19934",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11168",
+      "title": "The complexity of classical shadows and minimal quantum cryptography",
+      "domain": "Quantum Cryptography & Complexity Theory (quant-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_classical_shadows_quantum_crypto/NOTE.md",
+      "summary": "Tightly characterizes infinitely-often EFI pairs and one-way puzzles via classical-shadow complexity O(log(1/delta)/eps^2), KL separation thresholds a < 1 - 2^{-n}, and GapK[Hbar] average-case hardness. Py ALL PASS (2f82c2a9b2da) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "2f82c2a9b2da1d05ad7703bb4fe6dc4e386b52df19ea5b38addf97d2a3a6a64f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19935",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11170",
+      "title": "Two-sided bounds on the energy norm error of frozen neural networks for layered diffusion",
+      "domain": "Numerical Analysis & Scientific ML Certificates (math.NA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_layered_diffusion_energy_bounds/NOTE.md",
+      "summary": "Derives rigorous computable two-sided energy norm error enclosures D = max(0, sqrt(l) - delta_n) <= E <= U = sqrt(h) + delta_n via 6x6 certified panel quadrature and rational residual continuation. Py ALL PASS (bef58bdf256a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "bef58bdf256a332a26d9a815d346333a847dc647b0337d2bc25f0cb80f042762",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19936",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11191",
+      "title": "Semi-admissible toric resolution of Newton non-degenerate surface singularities",
+      "domain": "Algebraic Geometry & Singularity Theory (math.AG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_toric_resolution_surface_singularities/NOTE.md",
+      "summary": "Proves non-convenient isolated Newton non-degenerate surface singularities x^a z^d, y^b z^c satisfy a = 1 or b = 1 and constructs explicit small regular semi-admissible unimodular toric fans. Py ALL PASS (1766424016cc) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "1766424016cc912101322d51c0d3c78e5b964e44f8de28fed498b8780e46a8ba",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T14:50:45Z",
-  "total_opportunities": 19938
+  "updated_at": "2026-12-08T14:59:15Z",
+  "total_opportunities": 19943
 }
