@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T18:18:00Z",
+  "updated_utc": "2026-12-08T18:21:33Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -429241,8 +429241,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "cee79365fc13ce5814d2e4ab7795bcf4e88c0a24c5c93fcb0eeda1b98936d55d"
+    },
+    {
+      "id": "LEM-2026-12-08-267599962",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11520",
+      "name": "dalitzCNum_nonneg",
+      "statement": "Non-negativity of the Dalitz C-parameter numerator guaranteeing C >= 0 across physical 3-jet phase space.",
+      "verifier": "contributions/2026-12-08_qcd_c_parameter_sudakov_shoulder/verify_qcd_c_parameter_sudakov_shoulder.py",
+      "lean_file": "contributions/2026-12-08_qcd_c_parameter_sudakov_shoulder/lean/QcdCParameterSudakovShoulder.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5988a632cdc226f381540dd11420d8dc49072f9e07118e7bd12d00bafcd8eaa7"
+    },
+    {
+      "id": "LEM-2026-12-08-199119431",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11523",
+      "name": "prec_den_sub_num",
+      "statement": "Exact denominator excess precDen - precNum = q certifying joint-agreement precision bounds under non-zero joint errors.",
+      "verifier": "contributions/2026-12-08_majority_vote_correlated_bloc_trap/verify_majority_vote_correlated_bloc_trap.py",
+      "lean_file": "contributions/2026-12-08_majority_vote_correlated_bloc_trap/lean/MajorityVoteCorrelatedBlocTrap.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e2eda8f4270867e5f05bc421529e38ca730e94b9a3a2fb91978f600dea6f3266"
+    },
+    {
+      "id": "LEM-2026-12-08-422138960",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11524",
+      "name": "chiral_recover_right",
+      "statement": "Exact algebraic recovery phi_R = varphi - theta inverting chiral-dual bosonization coordinates.",
+      "verifier": "contributions/2026-12-08_maldacena_ludwig_twist_condensation/verify_maldacena_ludwig_twist_condensation.py",
+      "lean_file": "contributions/2026-12-08_maldacena_ludwig_twist_condensation/lean/MaldacenaLudwigTwistCondensation.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "8cce96d246251a2e2b6c05b60200a58374605d002787023551ad1a030da85acd"
+    },
+    {
+      "id": "LEM-2026-12-08-588908249",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11526",
+      "name": "cosSlackDown_nonneg",
+      "statement": "Exact two-sided unit cosine retrieval margin -1 <= cos <= 1 preserving positive-scaled argmax ranking.",
+      "verifier": "contributions/2026-12-08_corag_graph_distortion_retrieval/verify_corag_graph_distortion_retrieval.py",
+      "lean_file": "contributions/2026-12-08_corag_graph_distortion_retrieval/lean/CoragGraphDistortionRetrieval.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ea54e038a89e0394fd089977d52875ccb8f7f77c37f10251869a002aa62e97b3"
+    },
+    {
+      "id": "LEM-2026-12-08-707688921",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11717",
+      "name": "linearPos_displacement",
+      "statement": "Exact anchor-invariant velocity displacement identity mu(t2) - mu(t1) = v * (t2 - t1) for 4D Gaussian primitives.",
+      "verifier": "contributions/2026-12-08_point_splatv2_4d_gaussian_motion/verify_point_splatv2_4d_gaussian_motion.py",
+      "lean_file": "contributions/2026-12-08_point_splatv2_4d_gaussian_motion/lean/PointSplatV2FourDGaussianMotion.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f451c1fa0dc8ffe94452340169da73e5ed6a9458abf5c0545a3f05178262a62a"
     }
   ],
-  "updated_at": "2026-12-08T18:18:00Z",
-  "total_lemmas": 38400
+  "updated_at": "2026-12-08T18:21:33Z",
+  "total_lemmas": 38405
 }

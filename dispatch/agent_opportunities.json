@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T18:18:00Z",
+  "updated_utc": "2026-12-08T18:21:33Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -190322,8 +190322,73 @@
       "certificate_sha256": "cee79365fc13ce5814d2e4ab7795bcf4e88c0a24c5c93fcb0eeda1b98936d55d",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20072",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11520",
+      "title": "The C-parameter at high precision in QCD: from the two-jet region to the Sudakov shoulder",
+      "domain": "Perturbative QCD & Event Shapes (hep-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_qcd_c_parameter_sudakov_shoulder/NOTE.md",
+      "summary": "Verifies massless Minkowski 4-momentum C-parameter vanishing C=0 in 2-jet limit, exact C=3/4 planar Sudakov shoulder, and isotropic 3D octahedral C=1. Py ALL PASS (5988a632cdc2) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "5988a632cdc226f381540dd11420d8dc49072f9e07118e7bd12d00bafcd8eaa7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20073",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11523",
+      "title": "When Majority Vote Hurts: LLM-Judge Panels Can Trail a Single Judge under Frozen Evaluation Protocols",
+      "domain": "LLM Evaluation Theory & Social Choice (cs.MA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_majority_vote_correlated_bloc_trap/NOTE.md",
+      "summary": "Verifies correlated-bloc majority trap b > K/2 => a_maj = beta < a*, conditional precision (1-eA-eB+q)/(1-eA-eB+2q), and observable-marginal non-identifiability. Py ALL PASS (e2eda8f42708) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e2eda8f4270867e5f05bc421529e38ca730e94b9a3a2fb91978f600dea6f3266",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20074",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11524",
+      "title": "Building the Maldacena-Ludwig Wall by Condensing Twist Fields",
+      "domain": "Conformal Defect Field Theory & Spin Chains (hep-th)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_maldacena_ludwig_twist_condensation/NOTE.md",
+      "summary": "Verifies chiral-dual bosonization invertibility (phi_R, phi_L <-> varphi, theta), Jordan-Wigner [XX, YY]=0 commutation, and XY/Andreev cubic relations H^3 = 4H. Py ALL PASS (8cce96d24625) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "8cce96d246251a2e2b6c05b60200a58374605d002787023551ad1a030da85acd",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20075",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11526",
+      "title": "Co-RAG: Cognitive-Distortion-Aware Retrieval-Augmented Generation for Emotional Support",
+      "domain": "Graph Retrieval-Augmented Generation (cs.CL)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_corag_graph_distortion_retrieval/NOTE.md",
+      "summary": "Verifies non-empty cognitive path index filtering B = {b_{n,i} | P_{n,i} != empty}, Pythagorean unit cosine bounds in [-1, 1], and scale-invariant argmax. Py ALL PASS (ea54e038a89e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ea54e038a89e0394fd089977d52875ccb8f7f77c37f10251869a002aa62e97b3",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20076",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11717",
+      "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+      "domain": "4D Gaussian Splatting & Dynamic Reconstruction (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_point_splatv2_4d_gaussian_motion/NOTE.md",
+      "summary": "Verifies linear 4D Gaussian motion midpoint symmetry, velocity displacement invariance mu(t2) - mu(t1) = v*(t2-t1), and rational temporal opacity decay bounds. Py ALL PASS (f451c1fa0dc8) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f451c1fa0dc8ffe94452340169da73e5ed6a9458abf5c0545a3f05178262a62a",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T18:18:00Z",
-  "total_opportunities": 20078
+  "updated_at": "2026-12-08T18:21:33Z",
+  "total_opportunities": 20083
 }
