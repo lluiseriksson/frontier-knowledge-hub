@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T21:23:48Z",
+  "updated_utc": "2026-12-08T21:29:30Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -441431,8 +441431,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "79e36adb2fb879af2b1a21256f4f8d5fae76a5238cd751efcfbad7d826a414a4"
+    },
+    {
+      "id": "LEM-2026-12-08-536827274",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11207",
+      "name": "inv_dphi_exact",
+      "statement": "Exact null-frame 1-form basis inversion with conformal determinant Sigma = C_mu Z_r - C_r Z_mu in separable Carter spacetimes.",
+      "verifier": "contributions/2026-12-08_carter_kerr_schild_metric_split/verify_carter_kerr_schild_metric_split.py",
+      "lean_file": "contributions/2026-12-08_carter_kerr_schild_metric_split/lean/CarterKerrSchildMetricSplit.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "458530c8f1c9f428e79c38dce46ede88f2eafd17d79a62f1423ace4f9aaf1b46"
+    },
+    {
+      "id": "LEM-2026-12-08-976919792",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11208",
+      "name": "fbDisc_exact",
+      "statement": "Exact eigenvalue discriminant identity (a_x + a_phi)^2 - 4(a_x a_phi - c) = (a_x - a_phi)^2 + 4 c >= 0 in stochastic feedback.",
+      "verifier": "contributions/2026-12-08_stochastic_feedback_damping_matrix/verify_stochastic_feedback_damping_matrix.py",
+      "lean_file": "contributions/2026-12-08_stochastic_feedback_damping_matrix/lean/StochasticFeedbackDampingMatrix.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d1fba422919fbec9ec840fe23b1155ad29c9843ce4a6a0def30afd3dacc321a8"
+    },
+    {
+      "id": "LEM-2026-12-08-361607569",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11206",
+      "name": "sigma2c_complete_square",
+      "statement": "Complete-the-square positivity certificate 4 A_1(A_1 u^2 + A_6 u v + A_2 v^2) = (2 A_1 u + A_6 v)^2 + (4 A_1 A_2 - A_6^2) v^2 for di-Higgs EFT cross sections.",
+      "verifier": "contributions/2026-12-08_hh_eft_cross_section_positivity/verify_hh_eft_cross_section_positivity.py",
+      "lean_file": "contributions/2026-12-08_hh_eft_cross_section_positivity/lean/HhEftCrossSectionPositivity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d3b35cc831ee7bddd3a7c4702da3b993b26701d175709f54f649940ced776d51"
+    },
+    {
+      "id": "LEM-2026-12-08-665339260",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11202",
+      "name": "pushBehrend_preserves_sq",
+      "statement": "Z_2 Behrend weight involution magnitude conservation under codimension-n singular sheaf pushforward on Calabi-Yau threefolds.",
+      "verifier": "contributions/2026-12-08_calabi_yau_behrend_parity_sign/verify_calabi_yau_behrend_parity_sign.py",
+      "lean_file": "contributions/2026-12-08_calabi_yau_behrend_parity_sign/lean/CalabiYauBehrendParitySign.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "50c00f9b64f96dd4b1c8400e39f7b5339126cdb069d503e89e977e111c42391b"
+    },
+    {
+      "id": "LEM-2026-12-08-105232576",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11204",
+      "name": "klFreeBits_shift",
+      "statement": "Translation equivariance and monotonicity of free-bits KL dynamics regularization max(D_KL, kappa).",
+      "verifier": "contributions/2026-12-08_world_model_kl_freebits_hinge/verify_world_model_kl_freebits_hinge.py",
+      "lean_file": "contributions/2026-12-08_world_model_kl_freebits_hinge/lean/WorldModelKlFreebitsHinge.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "dc9b5e3e52951b7e9a09115080c0354eb063621188411cc455a2da6e777bd1a6"
     }
   ],
-  "updated_at": "2026-12-08T21:23:48Z",
-  "total_lemmas": 39490
+  "updated_at": "2026-12-08T21:29:30Z",
+  "total_lemmas": 39495
 }

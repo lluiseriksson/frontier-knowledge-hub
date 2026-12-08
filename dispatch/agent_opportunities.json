@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T21:23:48Z",
+  "updated_utc": "2026-12-08T21:29:30Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -196927,8 +196927,73 @@
       "certificate_sha256": "79e36adb2fb879af2b1a21256f4f8d5fae76a5238cd751efcfbad7d826a414a4",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20717",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11207",
+      "title": "Kerr-Schild representation for general separable Carter metrics",
+      "domain": "Carter Separable Spacetimes & Kerr-Schild Geometry (gr-qc, hep-th)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_carter_kerr_schild_metric_split/NOTE.md",
+      "summary": "Verifies separable Carter conformal determinant Sigma = C_mu Z_r - C_r Z_mu, null-frame dual basis inversion, and Kerr-Schild horizon shift. Py ALL PASS (458530c8f1c9) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "458530c8f1c9f428e79c38dce46ede88f2eafd17d79a62f1423ace4f9aaf1b46",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20718",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11208",
+      "title": "Adaptive Response, Memory, and Information in a Linear Stochastic Feedback Model",
+      "domain": "Linear Stochastic Feedback & Non-Markovian Memory (cond-mat.stat-mech)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_stochastic_feedback_damping_matrix/NOTE.md",
+      "summary": "Verifies 2D linear feedback stability trace/det criteria and exact discriminant (tr)^2 - 4 det = (a_x - a_phi)^2 + 4 c >= 0. Py ALL PASS (d1fba422919f) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d1fba422919fbec9ec840fe23b1155ad29c9843ce4a6a0def30afd3dacc321a8",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20719",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11206",
+      "title": "Higgs boson pair production in HEFT and SMEFT: NLO QCD cross sections as functions of Wilson coefficients",
+      "domain": "Di-Higgs Pair Production & HEFT/SMEFT Phenomenology (hep-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_hh_eft_cross_section_positivity/NOTE.md",
+      "summary": "Verifies di-Higgs EFT cross-section complete-square positivity 4 A_1 sigma >= 0 under 4 A_1 A_2 >= A_6^2 and chi^2 residual bounds. Py ALL PASS (d3b35cc831ee) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d3b35cc831ee7bddd3a7c4702da3b993b26701d175709f54f649940ced776d51",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20720",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11202",
+      "title": "Surface sheaves on Calabi-Yau threefolds III. Behrend weights on singular sections and the period identity",
+      "domain": "Calabi-Yau 3-Folds & Donaldson-Thomas Behrend Functions (math.AG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_calabi_yau_behrend_parity_sign/NOTE.md",
+      "summary": "Verifies Behrend Z_2 pushforward parity involution (-1)^{4-n} magnitude preservation nu_push^2 = nu^2 and quintic period linearity. Py ALL PASS (50c00f9b64f9) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "50c00f9b64f96dd4b1c8400e39f7b5339126cdb069d503e89e977e111c42391b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20721",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11204",
+      "title": "Learn to Drive, Then Drive to Learn: Re-Querying World-Model Experts for One Closed-Loop Policy",
+      "domain": "World-Model Expert Driving & Free-Bits KL Regularization (cs.RO, cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_world_model_kl_freebits_hinge/NOTE.md",
+      "summary": "Verifies free-bits KL clamping loss max(D_KL, kappa) >= max(kappa, 0), shift equivariance, and composite student-loss monotonicity. Py ALL PASS (dc9b5e3e5295) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "dc9b5e3e52951b7e9a09115080c0354eb063621188411cc455a2da6e777bd1a6",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T21:23:48Z",
-  "total_opportunities": 20723
+  "updated_at": "2026-12-08T21:29:30Z",
+  "total_opportunities": 20728
 }
