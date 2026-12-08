@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T21:05:49Z",
+  "updated_utc": "2026-12-08T21:09:37Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -441191,8 +441191,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "eaa43eada443914ba25771ebf3ab4b0ca229de4c8e66239d76a24ec38a2fd98e"
+    },
+    {
+      "id": "LEM-2026-12-08-452626767",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11243",
+      "name": "relaxRatioSqSlack_exact",
+      "statement": "Exact spin-orbit relaxation slack identity (J^2 + g^2) - J^2 = g^2 >= 0 in helical magnets.",
+      "verifier": "contributions/2026-12-08_helical_magnet_pauli_eigenprojector/verify_helical_magnet_pauli_eigenprojector.py",
+      "lean_file": "contributions/2026-12-08_helical_magnet_pauli_eigenprojector/lean/HelicalMagnetPauliEigenprojector.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e96f7b9bbec6e07c4c82d0f086edbd75ba46a2c2d15e1068c9ad889b8bac53d2"
+    },
+    {
+      "id": "LEM-2026-12-08-197333789",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11245",
+      "name": "txSum_unit_budget",
+      "statement": "Exact total transmit power conservation under normalized multiuser NOMA power allocation coefficients.",
+      "verifier": "contributions/2026-12-08_fas_noma_superposition_power_alloc/verify_fas_noma_superposition_power_alloc.py",
+      "lean_file": "contributions/2026-12-08_fas_noma_superposition_power_alloc/lean/FasNomaSuperpositionPowerAlloc.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "979802bdba170c4f9ea9d879d593cbbcb2daf8b708cd889e174c99c774c0592e"
+    },
+    {
+      "id": "LEM-2026-12-08-776856718",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11239",
+      "name": "wRedNum_le_wTot",
+      "statement": "Upper bound on completeness-weighted quenched galaxy numerator proving f_red <= 1.",
+      "verifier": "contributions/2026-12-08_galaxy_red_fraction_overdensity/verify_galaxy_red_fraction_overdensity.py",
+      "lean_file": "contributions/2026-12-08_galaxy_red_fraction_overdensity/lean/GalaxyRedFractionOverdensity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "919670ff2c96116cf4e11a8b6dad53232a830788450afe94bac0afa0d9873b88"
+    },
+    {
+      "id": "LEM-2026-12-08-959821244",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11255",
+      "name": "mapLoss_add_losses",
+      "statement": "Additivity and component dominance for composite visual-spatial-depth SLAM mapping losses.",
+      "verifier": "contributions/2026-12-08_rgb_slam_weighted_bundle_loss/verify_rgb_slam_weighted_bundle_loss.py",
+      "lean_file": "contributions/2026-12-08_rgb_slam_weighted_bundle_loss/lean/RgbSlamWeightedBundleLoss.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e7e6bdfcef51ef79ce7ce39f53adc9033458733aa5263846c52d97fcf2a49d54"
+    },
+    {
+      "id": "LEM-2026-12-08-121193042",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11240",
+      "name": "bidirPairs_quadruple",
+      "statement": "Exact quadrupling (2N)^2 = 4N^2 of self-attention pairs under bidirectional query-target trajectory concatenation.",
+      "verifier": "contributions/2026-12-08_deformable_tracker_residual_norm/verify_deformable_tracker_residual_norm.py",
+      "lean_file": "contributions/2026-12-08_deformable_tracker_residual_norm/lean/DeformableTrackerResidualNorm.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "4059e83c7c09b00ad2a137ecf7481128168c288790ab71226ca758f9bca19416"
     }
   ],
-  "updated_at": "2026-12-08T21:05:49Z",
-  "total_lemmas": 39470
+  "updated_at": "2026-12-08T21:09:37Z",
+  "total_lemmas": 39475
 }

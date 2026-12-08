@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T21:05:49Z",
+  "updated_utc": "2026-12-08T21:09:37Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -196667,8 +196667,73 @@
       "certificate_sha256": "eaa43eada443914ba25771ebf3ab4b0ca229de4c8e66239d76a24ec38a2fd98e",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20697",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11243",
+      "title": "Orbital-Selective Control of Spin and Current Relaxation in Helical Magnets",
+      "domain": "Helical Magnet Spin & Current Relaxation (cond-mat.mes-hall)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_helical_magnet_pauli_eigenprojector/NOTE.md",
+      "summary": "Verifies helical magnet 2x2 Pauli eigenprojector purity Tr(rho^2) = 1 and spin relaxation ratio J^2 / (J^2 + g^2) <= 1. Py ALL PASS (e96f7b9bbec6) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e96f7b9bbec6e07c4c82d0f086edbd75ba46a2c2d15e1068c9ad889b8bac53d2",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20698",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11245",
+      "title": "Outage Analysis of Multiuser FAS--NOMA With Spatially Correlated Ports and Practical Impairments",
+      "domain": "Fluid Antenna Systems & Multiuser NOMA Outage (eess.SP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_fas_noma_superposition_power_alloc/NOTE.md",
+      "summary": "Verifies multiuser NOMA superposition power conservation sum a_k P = P, SIC residual decay, and fluid-antenna port distance symmetry. Py ALL PASS (979802bdba17) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "979802bdba170c4f9ea9d879d593cbbcb2daf8b708cd889e174c99c774c0592e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20699",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11239",
+      "title": "Galaxy quenching in the mass--structure--environment space",
+      "domain": "Galaxy Quenching & Environmental Overdensity (astro-ph.GA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_galaxy_red_fraction_overdensity/NOTE.md",
+      "summary": "Verifies Vmax*spec completeness-weighted red fraction bounds 0 <= f_red <= 1 and density contrast lower bound delta >= -1. Py ALL PASS (919670ff2c96) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "919670ff2c96116cf4e11a8b6dad53232a830788450afe94bac0afa0d9873b88",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20700",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11255",
+      "title": "RGB SLAM with Deep Flow Priors and Per-Pixel Planar Gaussian Representations",
+      "domain": "RGB SLAM Gaussian Splatting & Bundle Adjustment (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_rgb_slam_weighted_bundle_loss/NOTE.md",
+      "summary": "Verifies composite SLAM mapping loss dominance, flow noise residual identity ||a - a_bar||^2 = ||delta||^2, and pinhole radius scaling invariance. Py ALL PASS (e7e6bdfcef51) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e7e6bdfcef51ef79ce7ce39f53adc9033458733aa5263846c52d97fcf2a49d54",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20701",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11240",
+      "title": "CEFFYL: Modelling Deformable Object Shape for Improved Point Tracking",
+      "domain": "Deformable Point Tracking & Bidirectional Attention (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_deformable_tracker_residual_norm/NOTE.md",
+      "summary": "Verifies bidirectional 2N query-target attention scaling (2N)^2 = 4N^2 and visible nearest-neighbor 2D Euclidean metric symmetry. Py ALL PASS (4059e83c7c09) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "4059e83c7c09b00ad2a137ecf7481128168c288790ab71226ca758f9bca19416",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T21:05:49Z",
-  "total_opportunities": 20703
+  "updated_at": "2026-12-08T21:09:37Z",
+  "total_opportunities": 20708
 }
