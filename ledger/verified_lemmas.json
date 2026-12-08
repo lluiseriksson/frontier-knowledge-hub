@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T14:10:49Z",
+  "updated_utc": "2026-12-08T14:15:30Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -427141,8 +427141,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "b3301fd49dd393ace8ef67e35d02f83afff3ba8e2d6a0f1f2b31817dc15625dd"
+    },
+    {
+      "id": "LEM-2026-12-08-988602955",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11326",
+      "name": "cong_det_square_scale",
+      "statement": "congDet2 (p * q) b = (p * p) * congDet2 q b preserving quadratic residue classes under unimodular ring congruence.",
+      "verifier": "contributions/2026-12-08_symmetric_matrix_finite_chain_factor/verify_symmetric_matrix_finite_chain_factor.py",
+      "lean_file": "contributions/2026-12-08_symmetric_matrix_finite_chain_factor/lean/SymmetricMatrixFiniteChainFactor.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ca0b62ca07be53e7b23165d16bd089ff4d955226a4b5dfe324b281ef7cbdfc71"
+    },
+    {
+      "id": "LEM-2026-12-08-608261420",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11306",
+      "name": "jordan_parity_shift_even",
+      "statement": "(p + 2 * k) % 2 = p % 2 proving crossing-parity invariance under uncrossed lens redrawings.",
+      "verifier": "contributions/2026-12-08_plane_drawing_edge_reconfiguration/verify_plane_drawing_edge_reconfiguration.py",
+      "lean_file": "contributions/2026-12-08_plane_drawing_edge_reconfiguration/lean/PlaneDrawingEdgeReconfiguration.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d50b768ec7fff01016bfe3fc563a904ec4b95dcc8c6411402b0930b57cb7a0ea"
+    },
+    {
+      "id": "LEM-2026-12-08-380243331",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11322",
+      "name": "mixture_poly_le_quarter",
+      "statement": "4 * (num * (den - num)) <= den * den certifying the sharp 1/4 trajectory curvature envelope.",
+      "verifier": "contributions/2026-12-08_statistical_manifold_on_policy_distillation/verify_statistical_manifold_on_policy_distillation.py",
+      "lean_file": "contributions/2026-12-08_statistical_manifold_on_policy_distillation/lean/StatisticalManifoldOnPolicyDistillation.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "bb62196e2652430f9068249e350ce0ec92d004022da89273025b66eb7df2f012"
+    },
+    {
+      "id": "LEM-2026-12-08-698623205",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11329",
+      "name": "even_ab_dim_doubled",
+      "statement": "2 * evenAbDimBound m = doubledAbDimBound (2 * m) proving exact polynomial k(k/2+1) dimension scaling for even echo cycles.",
+      "verifier": "contributions/2026-12-08_quantum_echoes_otoc_dimension/verify_quantum_echoes_otoc_dimension.py",
+      "lean_file": "contributions/2026-12-08_quantum_echoes_otoc_dimension/lean/QuantumEchoesOtocDimension.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2a251bfcb9c3a068294a38e465dc12f3cc8cce2ff1ba62c305939ceee0f818bc"
+    },
+    {
+      "id": "LEM-2026-12-08-565725908",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11412",
+      "name": "arikan_involution_step",
+      "statement": "f2Xor (f2Xor u1 u2) u2 = u1 % 2 proving bit-level involutiveness of the lower-triangular Arikan polar transform.",
+      "verifier": "contributions/2026-12-08_polar_kernel_systematic_encoding/verify_polar_kernel_systematic_encoding.py",
+      "lean_file": "contributions/2026-12-08_polar_kernel_systematic_encoding/lean/PolarKernelSystematicEncoding.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "58b6fb94d124cfef318c0ae39289454b4c01fb5f0a2fe66f243dc291c3d9b11c"
     }
   ],
-  "updated_at": "2026-12-08T14:10:49Z",
-  "total_lemmas": 38225
+  "updated_at": "2026-12-08T14:15:30Z",
+  "total_lemmas": 38230
 }
