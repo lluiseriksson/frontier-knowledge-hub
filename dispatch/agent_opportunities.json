@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T15:34:39Z",
+  "updated_utc": "2026-12-08T15:43:38Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -188957,8 +188957,73 @@
       "certificate_sha256": "368d6ef69a6f47d5d2511ba752960962d42181586d8114d6c434d4b90303b1dd",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19967",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11113",
+      "title": "On the asymptotic expansion of the recurrence coefficients for generalized Freud weights",
+      "domain": "Orthogonal Polynomials & Painleve Asymptotics (math.CA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_generalized_freud_string_recurrence/NOTE.md",
+      "summary": "Derives full asymptotic expansions via discrete Freud string equations beta_n(beta_{n-1}+beta_n+beta_{n+1}-t/2) = (n+(2*lam+1)*Delta_n)/4 and Painleve IV reductions. Py ALL PASS (afefcef17267) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "afefcef172675ef223546327428e695096fd26db4731e953d250d38bf94d4180",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19968",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10952",
+      "title": "Maximizing absolute subdeterminants: reductions to maximum-entropy sampling and the linx relaxation",
+      "domain": "Convex Combinatorial Optimization & Matrix Analysis (math.OC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_subdeterminant_max_entropy_reduction/NOTE.md",
+      "summary": "Reduces max-|det A[S,T]| subdeterminant problems to maximum-entropy sampling via rank factorization log|det C[S,T]| = 1/2 ldet((FF^T)[S,S]) + 1/2 ldet((GG^T)[T,T]) and sparse reflexive inverses. Py ALL PASS (9334bd0f2802) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "9334bd0f280285807869e1b7bf43701f4ba1fdb98daf96d728854875b9d86d15",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19969",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10957",
+      "title": "The Yukawa--Hartree problem at fixed mass: sharp binding threshold, uniqueness of ground states, and comparison principle",
+      "domain": "Nonlinear Dispersive PDEs & Quantum Physics (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_yukawa_hartree_binding_threshold/NOTE.md",
+      "summary": "Establishes sharp binding threshold N > N_c, ground-state uniqueness, frequency floor omega(N) >= mu^2 (N/N_c), and linearized operator factorization L_+ = (A+cQ)A^{-1}(A-2cQ). Py ALL PASS (87da319ae2ec) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "87da319ae2ecbc44175c8184fc3926f1659a531fccbf9041ef2d4899c4c45173",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19970",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10956",
+      "title": "Dynamics of Holomorphic Correspondences with Holes",
+      "domain": "Complex Dynamics & Holomorphic Correspondences (math.DS)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_holomorphic_correspondence_escape_rates/NOTE.md",
+      "summary": "Proves nested survivor set invariance W_n(H), monotonicity of escape rates rho(H_1) <= rho(H_2), and exact dyadic Dinh-Sibony annulus measures (j-i)/2^q. Py ALL PASS (29aab85b819b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "29aab85b819b2fea6ed32f7b2095e341e05c6e46e342d0abcec2766b7ece8072",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19971",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10999",
+      "title": "Extracting Bounded-Degree Expanders from Dense Irregular Hosts with Near-Uniform Sampling",
+      "domain": "Distributed Graph Algorithms & Expander Sampling (cs.DC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_bounded_degree_expander_sampling/NOTE.md",
+      "summary": "Uses Maclaurin symmetric-mean inequalities and dependent-indicator Chernoff/McDiarmid bounds to sample bounded-degree expanders from irregular dense graphs. Py ALL PASS (4faf51aed1d2) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "4faf51aed1d2c809b51ca7d2db9bf97d287494e79b9be9a67553723c852cca19",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T15:34:39Z",
-  "total_opportunities": 19973
+  "updated_at": "2026-12-08T15:43:38Z",
+  "total_opportunities": 19978
 }

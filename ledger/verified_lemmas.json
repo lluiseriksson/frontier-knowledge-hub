@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T15:34:39Z",
+  "updated_utc": "2026-12-08T15:43:38Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -427981,8 +427981,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "368d6ef69a6f47d5d2511ba752960962d42181586d8114d6c434d4b90303b1dd"
+    },
+    {
+      "id": "LEM-2026-12-08-698004915",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11113",
+      "name": "stringNum_pos_odd",
+      "statement": "0 < q -> 0 < lamNum + q -> 0 < stringNum (2*k+1) lamNum q proving positivity of odd Freud string moments.",
+      "verifier": "contributions/2026-12-08_generalized_freud_string_recurrence/verify_generalized_freud_string_recurrence.py",
+      "lean_file": "contributions/2026-12-08_generalized_freud_string_recurrence/lean/GeneralizedFreudStringRecurrence.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "afefcef172675ef223546327428e695096fd26db4731e953d250d38bf94d4180"
+    },
+    {
+      "id": "LEM-2026-12-08-997030783",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10952",
+      "name": "det2_multiplicative",
+      "statement": "det2 (A * B) = det2 A * det2 B proving exact bilinear determinant factorization underlying rank-r subdeterminant bounds.",
+      "verifier": "contributions/2026-12-08_subdeterminant_max_entropy_reduction/verify_subdeterminant_max_entropy_reduction.py",
+      "lean_file": "contributions/2026-12-08_subdeterminant_max_entropy_reduction/lean/SubdeterminantMaxEntropyReduction.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9334bd0f280285807869e1b7bf43701f4ba1fdb98daf96d728854875b9d86d15"
+    },
+    {
+      "id": "LEM-2026-12-08-763109745",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10957",
+      "name": "yukawa_operator_factor_expand",
+      "statement": "(A+cq)*(A-2*cq) = A^2 - A*cq - 2*cq^2 formalizing the critical linearized Yukawa-Hartree factorization.",
+      "verifier": "contributions/2026-12-08_yukawa_hartree_binding_threshold/verify_yukawa_hartree_binding_threshold.py",
+      "lean_file": "contributions/2026-12-08_yukawa_hartree_binding_threshold/lean/YukawaHartreeBindingThreshold.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "87da319ae2ecbc44175c8184fc3926f1659a531fccbf9041ef2d4899c4c45173"
+    },
+    {
+      "id": "LEM-2026-12-08-794152052",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10956",
+      "name": "dyadic_annulus_additivity",
+      "statement": "i <= m -> m <= j -> (m - i) + (j - m) = j - i certifying exact additivity of Dinh-Sibony dyadic Julia annulus measures.",
+      "verifier": "contributions/2026-12-08_holomorphic_correspondence_escape_rates/verify_holomorphic_correspondence_escape_rates.py",
+      "lean_file": "contributions/2026-12-08_holomorphic_correspondence_escape_rates/lean/HolomorphicCorrespondenceEscapeRates.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "29aab85b819b2fea6ed32f7b2095e341e05c6e46e342d0abcec2766b7ece8072"
+    },
+    {
+      "id": "LEM-2026-12-08-573231728",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10999",
+      "name": "maclaurin_two_terms",
+      "statement": "4 * (a * b) <= (a + b) * (a + b) formalizing the quadratic Maclaurin elementary symmetric mean bound.",
+      "verifier": "contributions/2026-12-08_bounded_degree_expander_sampling/verify_bounded_degree_expander_sampling.py",
+      "lean_file": "contributions/2026-12-08_bounded_degree_expander_sampling/lean/BoundedDegreeExpanderSampling.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "4faf51aed1d2c809b51ca7d2db9bf97d287494e79b9be9a67553723c852cca19"
     }
   ],
-  "updated_at": "2026-12-08T15:34:39Z",
-  "total_lemmas": 38295
+  "updated_at": "2026-12-08T15:43:38Z",
+  "total_lemmas": 38300
 }
