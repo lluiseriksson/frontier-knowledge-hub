@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T17:28:41Z",
+  "updated_utc": "2026-12-08T17:35:34Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -189802,8 +189802,73 @@
       "certificate_sha256": "fc07dec4903eb26916e4ba687fa8cd2f8a8e4e78f6a50a424bbbe490101cefec",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20032",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11619",
+      "title": "Friction changes the temperature partition in a liquid with nonreciprocal forces and reveals the memory of interspecies energy exchange",
+      "domain": "Nonequilibrium Statistical Mechanics & Nonreciprocal Media (cond-mat.stat-mech)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_nonreciprocal_friction_temp_partition/NOTE.md",
+      "summary": "Proves weighted thermal conservation (1-D)T_A + (1+D)T_B = 2 T_b and exact friction-memory temperature ratio ((1+D)/(1-D))*((1-Dx)/(1+Dx)). Py ALL PASS (b793ef718e17) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b793ef718e1732fde861d4fec5b52039ae9b596bd33103f43adc1ee9b46ee8c5",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20033",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11611",
+      "title": "A Space and Time Optimal Population Protocol for O(Delta)-Colouring Graphs",
+      "domain": "Distributed Algorithms & Population Protocols (cs.DC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_pop_protocol_graph_coloring/NOTE.md",
+      "summary": "Certifies geometric conflict-edge drift delta = (alpha-1)/(alpha m), Bernoulli inverse tail bounds (1-delta)^t <= (1+t delta)^{-1}, and K_3 conflict drop. Py ALL PASS (5705267eb23f) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "5705267eb23f63f8f6506e43c5ed163ab132689a4d142a782b99bc78e27b873c",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20034",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11613",
+      "title": "Exact Prefix Counts and Conditional Collision Costs for 39-Step SHA-256",
+      "domain": "Cryptanalysis & Hash-Function Collision Algebra (cs.CR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_sha256_prefix_collision_costs/NOTE.md",
+      "summary": "Proves bitwise MAJ(a,b,z) XOR CH(!(a XOR b),f,z) z-variable cancellation across dense SHA-256 spines and linear Sigma0/Sigma1 identities. Py ALL PASS (63acac7552ad) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "63acac7552ad7862577596d3caedcf131e36104205dacca58bdfcca0bb88d2d5",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20035",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11609",
+      "title": "Improving Weighted Union-Find Decoding Toward MWPM for Near-Term Surface-Code Quantum Computing",
+      "domain": "Quantum Error Correction & Surface Code Decoding (quant-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_weighted_union_find_surface_code/NOTE.md",
+      "summary": "Certifies log-likelihood weights ln((1-p)/p), event-driven dual jump Delta = min((w_e-g_e)/a_e) feasibility, and 3D detector graph counts (d+1)(d^2-1)/2. Py ALL PASS (e51165e80358) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e51165e80358720495b6bd9ae2a552f70c73cdb1920607038f8317046822bcb5",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20036",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11593",
+      "title": "A hyperelastic isogeometric formulation for prestrained cables: Application to chordae tendineae in heart valve dynamics",
+      "domain": "Computational Biomechanics & Isogeometric Analysis (math.NA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_prestrained_cable_isogeometric/NOTE.md",
+      "summary": "Verifies uniaxial Green-Lagrange stretch relation lam^2 = 1 + 2 g0^{-1} E_11, incompressible J = lam*lam2^2 = 1, and Neo-Hookean surplus (lam-1)^2(lam+2)/lam >= 0. Py ALL PASS (a1ec126c2b33) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a1ec126c2b334a386cf6e8ca3a8ca7e2bc132bd7388f22d4ce8f9776e35f6962",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T17:28:41Z",
-  "total_opportunities": 20038
+  "updated_at": "2026-12-08T17:35:34Z",
+  "total_opportunities": 20043
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T17:28:41Z",
+  "updated_utc": "2026-12-08T17:35:34Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -428761,8 +428761,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "fc07dec4903eb26916e4ba687fa8cd2f8a8e4e78f6a50a424bbbe490101cefec"
+    },
+    {
+      "id": "LEM-2026-12-08-413971509",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11619",
+      "name": "thermalExcessDiff_exact",
+      "statement": "thermalExcessDiff s d dx = 2 * s * (d - dx) proving exact friction-exchange thermal anisotropy reduction.",
+      "verifier": "contributions/2026-12-08_nonreciprocal_friction_temp_partition/verify_nonreciprocal_friction_temp_partition.py",
+      "lean_file": "contributions/2026-12-08_nonreciprocal_friction_temp_partition/lean/NonreciprocalFrictionTempPartition.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b793ef718e1732fde861d4fec5b52039ae9b596bd33103f43adc1ee9b46ee8c5"
+    },
+    {
+      "id": "LEM-2026-12-08-167375536",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11611",
+      "name": "shrinkNumer_lt_denom",
+      "statement": "1 < alpha -> shrinkNumer alpha m < driftDenom alpha m proving strict per-step conflict potential contraction.",
+      "verifier": "contributions/2026-12-08_pop_protocol_graph_coloring/verify_pop_protocol_graph_coloring.py",
+      "lean_file": "contributions/2026-12-08_pop_protocol_graph_coloring/lean/PopProtocolGraphColoring.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5705267eb23f63f8f6506e43c5ed163ab132689a4d142a782b99bc78e27b873c"
+    },
+    {
+      "id": "LEM-2026-12-08-551817892",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11613",
+      "name": "sha256_maj_ch_constant_value",
+      "statement": "Bool.xor (bitMaj a b z) (bitCh (!(Bool.xor a b)) f z) = Bool.xor (a && b) ((!(Bool.xor a b)) && f) eliminating z-dependence.",
+      "verifier": "contributions/2026-12-08_sha256_prefix_collision_costs/verify_sha256_prefix_collision_costs.py",
+      "lean_file": "contributions/2026-12-08_sha256_prefix_collision_costs/lean/Sha256PrefixCollisionCosts.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "63acac7552ad7862577596d3caedcf131e36104205dacca58bdfcca0bb88d2d5"
+    },
+    {
+      "id": "LEM-2026-12-08-735066465",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11609",
+      "name": "growEdge_feasibility_unit",
+      "statement": "delta <= w - g -> growEdge g delta 1 <= w certifying event-driven Weighted Union-Find dual feasibility.",
+      "verifier": "contributions/2026-12-08_weighted_union_find_surface_code/verify_weighted_union_find_surface_code.py",
+      "lean_file": "contributions/2026-12-08_weighted_union_find_surface_code/lean/WeightedUnionFindSurfaceCode.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e51165e80358720495b6bd9ae2a552f70c73cdb1920607038f8317046822bcb5"
+    },
+    {
+      "id": "LEM-2026-12-08-787653587",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11593",
+      "name": "neoHookean_cubic_expand",
+      "statement": "(lam - 1) * (lam - 1) * (lam + 2) = lam * lam * lam + 2 - 3 * lam proving Neo-Hookean convexity I_1(lam) >= 3.",
+      "verifier": "contributions/2026-12-08_prestrained_cable_isogeometric/verify_prestrained_cable_isogeometric.py",
+      "lean_file": "contributions/2026-12-08_prestrained_cable_isogeometric/lean/PrestrainedCableIsogeometric.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a1ec126c2b334a386cf6e8ca3a8ca7e2bc132bd7388f22d4ce8f9776e35f6962"
     }
   ],
-  "updated_at": "2026-12-08T17:28:41Z",
-  "total_lemmas": 38360
+  "updated_at": "2026-12-08T17:35:34Z",
+  "total_lemmas": 38365
 }
