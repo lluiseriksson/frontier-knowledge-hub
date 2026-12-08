@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T18:31:31Z",
+  "updated_utc": "2026-12-08T18:35:57Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -190517,8 +190517,73 @@
       "certificate_sha256": "244a8299f5463ed0c4f1daadcdb3aee39ef755e0422cb33c0a5b46d0a4a964fc",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20087",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11547",
+      "title": "AI Safety: How Would We Know? Optimization, Evidence, and Assurance",
+      "domain": "AI Safety Assurance & Bradley-Terry Models (cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_bradley_terry_preference_evidence_bounds/NOTE.md",
+      "summary": "Verifies multi-trial assurance failure amplification 1 - (1-p)^N monotonicity and Bradley-Terry pairwise preference duality P(x > z) + P(z > x) = 1. Py ALL PASS (31fc92e298de) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "31fc92e298deb427e05d95b17b81fccce667fe936d832fa4fc257c959efc77dc",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20088",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11549",
+      "title": "Decentralized Planning-Coordination Refinement via Exploration of Temporary Constraint Violations",
+      "domain": "Decentralized Multiagent Planning & Feasibility (cs.MA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_iepos_feasible_planning_discomfort_bounds/NOTE.md",
+      "summary": "Verifies anytime global-feasibility preservation in I-EPOS+ reference updates, clipped path discomfort in [0, 1], and convex global-local objective enclosure. Py ALL PASS (975674b51f1a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "975674b51f1ab13a8e82d48966943ad1c491918a35b5f81bf874fed360c88bac",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20089",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11552",
+      "title": "TEMPURA: TEMPoral Understanding via Rerouting of Activations to Deeper Layers in Video MLLMs",
+      "domain": "Video MLLM Activation Rerouting & Norm Bounds (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_tempura_activation_rerouting_residuals/NOTE.md",
+      "summary": "Verifies activation rerouting skip-connection norms ||H_j + alpha H_11||^2 <= 2(||H_j||^2 + alpha^2 ||H_11||^2) and exact zero-alpha identity preservation. Py ALL PASS (92d4c1c5e55d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "92d4c1c5e55dc8d5e38ac7b34515640debb21b22798082a055b45991ddf754e0",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20090",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11563",
+      "title": "LLMs Hallucinate by Construction: The Neuroscience of Confabulation, Cortical Mitosis and Strange Dreams",
+      "domain": "Mechanistic Confabulation & LayerNorm Geometry (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_llm_confabulation_layernorm_gain_bounds/NOTE.md",
+      "summary": "Verifies tight two-sided confidence gate bounds g_conf in [1/4, 11/10], zero-sum LayerNorm centering, and positive scalar scale invariance. Py ALL PASS (6366cec49f34) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "6366cec49f34ba03c7f29837388779a0c0853509e7841a65b9e5ac1210f4e32c",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20091",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11564",
+      "title": "GEAR-Nav: Geometric Energy-Guided Aggregation and Refinement for Vision-Language Navigation",
+      "domain": "Vision-Language Navigation & Flow Trajectories (cs.RO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_gearnav_trajectory_origin_refinement/NOTE.md",
+      "summary": "Verifies origin-anchored 2D flow trajectories p_0=(0,0), path displacement telescoping, and Cauchy-Schwarz path-length bound ||p_{H-1}||^2 <= (H-1) sum ||dp_t||^2. Py ALL PASS (8c9d5635fa12) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "8c9d5635fa1279bac95eebeef9e7e1284b62a1e839cfba6d01cee8a86099ba0b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T18:31:31Z",
-  "total_opportunities": 20093
+  "updated_at": "2026-12-08T18:35:57Z",
+  "total_opportunities": 20098
 }

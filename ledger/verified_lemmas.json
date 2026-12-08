@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T18:31:31Z",
+  "updated_utc": "2026-12-08T18:35:57Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -429421,8 +429421,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "244a8299f5463ed0c4f1daadcdb3aee39ef755e0422cb33c0a5b46d0a4a964fc"
+    },
+    {
+      "id": "LEM-2026-12-08-756424781",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11547",
+      "name": "failSurv_strict_lt_den",
+      "statement": "Strict per-trial failure survival decay 1 - p < 1 driving monotone safety amplification across audit trials.",
+      "verifier": "contributions/2026-12-08_bradley_terry_preference_evidence_bounds/verify_bradley_terry_preference_evidence_bounds.py",
+      "lean_file": "contributions/2026-12-08_bradley_terry_preference_evidence_bounds/lean/BradleyTerryPreferenceEvidenceBounds.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "31fc92e298deb427e05d95b17b81fccce667fe936d832fa4fc257c959efc77dc"
+    },
+    {
+      "id": "LEM-2026-12-08-173561466",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11549",
+      "name": "updateRef_preserves_zero_viol",
+      "statement": "Anytime zero-violation global feasibility invariant under temporary constraint-relaxing search.",
+      "verifier": "contributions/2026-12-08_iepos_feasible_planning_discomfort_bounds/verify_iepos_feasible_planning_discomfort_bounds.py",
+      "lean_file": "contributions/2026-12-08_iepos_feasible_planning_discomfort_bounds/lean/IeposFeasiblePlanningDiscomfortBounds.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "975674b51f1ab13a8e82d48966943ad1c491918a35b5f81bf874fed360c88bac"
+    },
+    {
+      "id": "LEM-2026-12-08-457424452",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11552",
+      "name": "reroute_neg_cancel",
+      "statement": "Exact invertibility and displacement identity H_j' - H_j = alpha * H_{11} for cross-layer activation rerouting.",
+      "verifier": "contributions/2026-12-08_tempura_activation_rerouting_residuals/verify_tempura_activation_rerouting_residuals.py",
+      "lean_file": "contributions/2026-12-08_tempura_activation_rerouting_residuals/lean/TempuraActivationReroutingResiduals.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "92d4c1c5e55dc8d5e38ac7b34515640debb21b22798082a055b45991ddf754e0"
+    },
+    {
+      "id": "LEM-2026-12-08-293680807",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11563",
+      "name": "convexMix20_upper_eleven_tenth",
+      "statement": "Exact two-sided rational confidence gate enclosure 1/4 <= g_conf <= 11/10.",
+      "verifier": "contributions/2026-12-08_llm_confabulation_layernorm_gain_bounds/verify_llm_confabulation_layernorm_gain_bounds.py",
+      "lean_file": "contributions/2026-12-08_llm_confabulation_layernorm_gain_bounds/lean/LlmConfabulationLayernormGainBounds.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6366cec49f34ba03c7f29837388779a0c0853509e7841a65b9e5ac1210f4e32c"
+    },
+    {
+      "id": "LEM-2026-12-08-285010669",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11564",
+      "name": "flow_origin_preserved",
+      "statement": "Exact origin anchor invariance z_tau(p_0) = (0,0) across linear flow-matching waypoint trajectories.",
+      "verifier": "contributions/2026-12-08_gearnav_trajectory_origin_refinement/verify_gearnav_trajectory_origin_refinement.py",
+      "lean_file": "contributions/2026-12-08_gearnav_trajectory_origin_refinement/lean/GearnavTrajectoryOriginRefinement.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "8c9d5635fa1279bac95eebeef9e7e1284b62a1e839cfba6d01cee8a86099ba0b"
     }
   ],
-  "updated_at": "2026-12-08T18:31:31Z",
-  "total_lemmas": 38415
+  "updated_at": "2026-12-08T18:35:57Z",
+  "total_lemmas": 38420
 }
