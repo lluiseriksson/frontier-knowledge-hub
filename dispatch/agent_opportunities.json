@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T21:57:04Z",
+  "updated_utc": "2026-12-08T22:03:48Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -201192,8 +201192,73 @@
       "certificate_sha256": "e74803eeb6e72637353c7ee773b53b97f7e1dc2fe4c1b2ef3e0fa91891880bfb",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-21182",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11160",
+      "title": "Renormalization of the SMEFT to Dimension Eight: Fermionic Interactions III",
+      "domain": "SMEFT Dimension-Eight Renormalization & RG Flow (hep-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_smeft_dim8_rg_cancellation/NOTE.md",
+      "summary": "Verifies on-shell redundant operator cancellation r14 - r16 = 0 and dim-8 c_{leB phi^3} RG beta identity (g1^2 - 12|y_e|^2)/6 * g1 y_e c_{e^4 D^2}. Py ALL PASS (9a7f2c915ec8) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "9a7f2c915ec8cdc62a08b6f59cf76d7cd4b5dfd592fd8a727142a37bf989fcaa",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-21183",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11161",
+      "title": "Physics-guided inverse design of integrated photonic equalisers",
+      "domain": "Integrated Photonics & Rank-1 Quadratic Readout (physics.optics)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_photonic_equaliser_rank_one_kernel/NOTE.md",
+      "summary": "Verifies complex photodiode rank-1 interference law |w1 x1 + w2 x2|^2 = |w1 x1|^2 + |w2 x2|^2 + 2 Re((w1 x1)(w2 x2)*) and U(1) global phase invariance. Py ALL PASS (5830a41f1f28) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "5830a41f1f28d0f33f0b21b9bb9e1076f244b571580fda818685abdc68a4125b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-21184",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11165",
+      "title": "Ramsey Taxation and Public Debt in Continuous Time",
+      "domain": "Continuous-Time Ramsey Taxation & Public Debt Markov Dynamics (econ.TH)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_ramsey_debt_markov_generator/NOTE.md",
+      "summary": "Verifies continuous-time Markov Q-generator zero row-sum conservation q_ii + sum_{j!=i} q_ij = 0 and public debt drift r*b + netInc - cons. Py ALL PASS (83f93b7b489c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "83f93b7b489ca2e5532a61987406bbd990d67ca0b03cd54d8a8b834fa5653496",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-21185",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11166",
+      "title": "An Economic Model of Consensus on Distributed Ledgers",
+      "domain": "Distributed Ledger Game Theory & PBFT Consensus (cs.GT, econ.TH)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_pbft_byzantine_min_payoff/NOTE.md",
+      "summary": "Verifies Byzantine epsilon-contamination worst-case commit utility p_R*R - (1 - p_R)*c = p_R*(R+c) - c and sharp consensus threshold p_R >= c/(R+c). Py ALL PASS (cb5785518506) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "cb57855185069b3441a4b43aa3fa164091a78a5bd928ace9e827dd53c19daf23",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-21186",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11184",
+      "title": "Status and developments in \u03a9 baryon spectroscopy",
+      "domain": "Strange Baryon Spectroscopy & Strong-Decay Kinematics (hep-ph, hep-ex)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_omega_baryon_threshold_split/NOTE.md",
+      "summary": "Verifies Omega* strong-decay Q-value splitting between Xi Kbar and Xi(1530) Kbar explaining sub-threshold Omega(2012) suppression vs open Omega(2250). Py ALL PASS (3d4404f5b97c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "3d4404f5b97cf4e5a0fbb5822d845aa25c8ed0bd12652c50f84bb91507138da1",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T21:57:04Z",
-  "total_opportunities": 21188
+  "updated_at": "2026-12-08T22:03:48Z",
+  "total_opportunities": 21193
 }

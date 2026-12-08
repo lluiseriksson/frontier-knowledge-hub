@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T21:57:04Z",
+  "updated_utc": "2026-12-08T22:03:48Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -451461,8 +451461,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "e74803eeb6e72637353c7ee773b53b97f7e1dc2fe4c1b2ef3e0fa91891880bfb"
+    },
+    {
+      "id": "LEM-2026-12-08-791610124",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11160",
+      "name": "onShellBeta_eq_closed",
+      "statement": "Exact on-shell SMEFT dimension-8 RG beta cancellation 3*g1^2*y*(4*g1*c) - 12*y*(12*g1*y2*c) = 12*g1*y*(g1^2 - 12*y2)*c.",
+      "verifier": "contributions/2026-12-08_smeft_dim8_rg_cancellation/verify_smeft_dim8_rg_cancellation.py",
+      "lean_file": "contributions/2026-12-08_smeft_dim8_rg_cancellation/lean/SmeftDim8RgCancellation.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9a7f2c915ec8cdc62a08b6f59cf76d7cd4b5dfd592fd8a727142a37bf989fcaa"
+    },
+    {
+      "id": "LEM-2026-12-08-653062943",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11161",
+      "name": "pdPower_eq_pdInterf",
+      "statement": "Complex two-mode photodiode interference identity |(u1+u2, v1+v2)|^2 = |z1|^2 + |z2|^2 + 2*(u1*u2 + v1*v2) for integrated photonic equalisers.",
+      "verifier": "contributions/2026-12-08_photonic_equaliser_rank_one_kernel/verify_photonic_equaliser_rank_one_kernel.py",
+      "lean_file": "contributions/2026-12-08_photonic_equaliser_rank_one_kernel/lean/PhotonicEqualiserRankOneKernel.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5830a41f1f28d0f33f0b21b9bb9e1076f244b571580fda818685abdc68a4125b"
+    },
+    {
+      "id": "LEM-2026-12-08-194886243",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11165",
+      "name": "rowSum3_gen_zero",
+      "statement": "Markov generator zero row-sum law and public debt primary-surplus drift bounds in continuous-time Ramsey fiscal policy.",
+      "verifier": "contributions/2026-12-08_ramsey_debt_markov_generator/verify_ramsey_debt_markov_generator.py",
+      "lean_file": "contributions/2026-12-08_ramsey_debt_markov_generator/lean/RamseyDebtMarkovGenerator.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "83f93b7b489ca2e5532a61987406bbd990d67ca0b03cd54d8a8b834fa5653496"
+    },
+    {
+      "id": "LEM-2026-12-08-180225986",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11166",
+      "name": "commitPayoff_eq_linear",
+      "statement": "Affine normal form pr*r - (scale - pr)*c = pr*(r + c) - scale*c characterizing Byzantine commit thresholds in PBFT ledgers.",
+      "verifier": "contributions/2026-12-08_pbft_byzantine_min_payoff/verify_pbft_byzantine_min_payoff.py",
+      "lean_file": "contributions/2026-12-08_pbft_byzantine_min_payoff/lean/PbftByzantineMinPayoff.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "cb57855185069b3441a4b43aa3fa164091a78a5bd928ace9e827dd53c19daf23"
+    },
+    {
+      "id": "LEM-2026-12-08-462792068",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11184",
+      "name": "decayQ_channel_gap",
+      "statement": "Two-body decay threshold difference Q(M, Xi, K) - Q(M, Xi*, K) = m(Xi*) - m(Xi) and linear Regge trajectory steps for Omega baryons.",
+      "verifier": "contributions/2026-12-08_omega_baryon_threshold_split/verify_omega_baryon_threshold_split.py",
+      "lean_file": "contributions/2026-12-08_omega_baryon_threshold_split/lean/OmegaBaryonThresholdSplit.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3d4404f5b97cf4e5a0fbb5822d845aa25c8ed0bd12652c50f84bb91507138da1"
     }
   ],
-  "updated_at": "2026-12-08T21:57:04Z",
-  "total_lemmas": 40400
+  "updated_at": "2026-12-08T22:03:48Z",
+  "total_lemmas": 40405
 }
