@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T14:06:53Z",
+  "updated_utc": "2026-12-08T14:10:49Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -427081,8 +427081,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "7d74c28a630915a655bfed4356b745c48e21a492af8cbd199e4a25a17cbd57c6"
+    },
+    {
+      "id": "LEM-2026-12-08-751098053",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11316",
+      "name": "maclaurin_2d_nonneg",
+      "statement": "4 * (a * b) <= (a + b) * (a + b) constructively certifying elementary 2-Hessian Maclaurin domination.",
+      "verifier": "contributions/2026-12-08_optimal_integrability_complex_hessian/verify_optimal_integrability_complex_hessian.py",
+      "lean_file": "contributions/2026-12-08_optimal_integrability_complex_hessian/lean/OptimalIntegrabilityComplexHessian.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f214157e1a1e4e6a7d633eb6bc5e2bc460c409ef66ec74fe82ff6295b31827e4"
+    },
+    {
+      "id": "LEM-2026-12-08-157086092",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11305",
+      "name": "unit_det_num_eq_den",
+      "statement": "detUnitSq a b = normSqDen a b proving exact determinant conservation across rational SL(2) unitary K_1 representatives.",
+      "verifier": "contributions/2026-12-08_proper_infiniteness_not_k1_injective/verify_proper_infiniteness_not_k1_injective.py",
+      "lean_file": "contributions/2026-12-08_proper_infiniteness_not_k1_injective/lean/ProperInfinitenessNotK1Injective.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "daf6cc6a8c4135c6cc8eb396d11992b3d01c73118f7b054615e48604f0f67a57"
+    },
+    {
+      "id": "LEM-2026-12-08-431882731",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11314",
+      "name": "bianchi_zero_eta_reduction",
+      "statement": "m * m * pmF = (m + 2) * deltaIota - m * 0 -> m * (m * pmF) = (m + 2) * deltaIota capturing exact vorticity-scalar coupling.",
+      "verifier": "contributions/2026-12-08_quasi_einstein_vorticity_rigidity/verify_quasi_einstein_vorticity_rigidity.py",
+      "lean_file": "contributions/2026-12-08_quasi_einstein_vorticity_rigidity/lean/QuasiEinsteinVorticityRigidity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b24ae7a75d7a82b6f12e6d519ff9659c2e7f71d727c463b872962234386c21dc"
+    },
+    {
+      "id": "LEM-2026-12-08-959525801",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11336",
+      "name": "laurent_dev_sq_eq",
+      "statement": "laurentDev m r * laurentDev m r = quadThresh m r proving exact quadratic scaling 4*m^2*r^2 in chi-squared deviation bounds.",
+      "verifier": "contributions/2026-12-08_pure_dp_covariance_estimation/verify_pure_dp_covariance_estimation.py",
+      "lean_file": "contributions/2026-12-08_pure_dp_covariance_estimation/lean/PureDpCovarianceEstimation.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b0bddfb62b805c8f9d7013df083be59a88122feea7205f0f5076675b538ed1e6"
+    },
+    {
+      "id": "LEM-2026-12-08-115851895",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11354",
+      "name": "prop_u1_pos_of_gt_both",
+      "statement": "z < x -> z < y -> 0 < fullWin true (xEff true x y) z formally certifying the HNFL updatable exposure equivalence.",
+      "verifier": "contributions/2026-12-08_harvest_now_forge_later_trust/verify_harvest_now_forge_later_trust.py",
+      "lean_file": "contributions/2026-12-08_harvest_now_forge_later_trust/lean/HarvestNowForgeLaterTrust.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b3301fd49dd393ace8ef67e35d02f83afff3ba8e2d6a0f1f2b31817dc15625dd"
     }
   ],
-  "updated_at": "2026-12-08T14:06:53Z",
-  "total_lemmas": 38220
+  "updated_at": "2026-12-08T14:10:49Z",
+  "total_lemmas": 38225
 }
