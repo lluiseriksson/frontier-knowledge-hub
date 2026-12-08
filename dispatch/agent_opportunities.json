@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T19:37:02Z",
+  "updated_utc": "2026-12-08T19:43:02Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -195302,8 +195302,73 @@
       "certificate_sha256": "ceaf31e86a2beeb354038c8bf621b07c4725851faa8a18ac798a270ef83acc70",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20592",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11507",
+      "title": "Forecasting Index Rebalancing with Private Inventories",
+      "domain": "Index Rebalancing Equilibrium & Stochastic Games (q-fin.MF, math.OC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_index_rebalancing_verification_params/NOTE.md",
+      "summary": "Verifies closed-form symmetric cost equilibrium parameters, separation recovery, and quadratic Sturm root brackets for rho_0 and rho_c. Py ALL PASS (67f4ddb07429) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "67f4ddb07429d6704c597288d9607a5d5e2b6eefd61f692cfc720e90a59e528c",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20593",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11503",
+      "title": "End-to-End Hardware Acceleration of GKR-Based Zero-Knowledge Proofs for Verifiable Inference",
+      "domain": "Zero-Knowledge Proofs & GKR Hardware Sumcheck (cs.AR, cs.CR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_gkr_equality_extension_polynomial/NOTE.md",
+      "summary": "Verifies Boolean Kronecker delta eq(b, x) exclusivity, hypercube partition of unity sum = 1, and multilinear GKR array sumcheck equivalence. Py ALL PASS (f0dd09bfe414) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f0dd09bfe414a0be9d346beadc4438fa18c95ac9004da60acdbbf6e6e80b2cde",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20594",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11502",
+      "title": "Correcting AdamW Momentum with Feed-Forward Output Displacements",
+      "domain": "Optimizer Dynamics & FFN Tangent Displacements (cs.LG, cs.CL)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_adamw_tangent_displacement_objective/NOTE.md",
+      "summary": "Verifies decoupled AdamW momentum convex bounds, bilinear second-order tangent remainder dWd * (dWu * x), and nonnegative displacement loss J >= 0. Py ALL PASS (aab93348e70e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "aab93348e70e532e0f8660667a2a6a1ebed9e6d5d50741b277ae25752c51a8b9",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20595",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11509",
+      "title": "Is There a \"17\" for Brands? Category-Specific Brand Associations in Real Consumer AI Prompts",
+      "domain": "Consumer Retrieval Coincidence & Empirical Estimation (cs.IR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_brand_association_coincidence_estimator/NOTE.md",
+      "summary": "Verifies unbiased coincidence estimator A(c, c) in [0, 1] via superadditive pair counts and simplex inner-product bounds A(c, d) in [0, 1]. Py ALL PASS (850105f51c93) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "850105f51c93898e6fd89794d1b31075f1f24bdbb834f7f78d8c821d6dfd967d",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20596",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11495",
+      "title": "Decomposing Language Priors and Visual Contributions in 3DQA: Where Do Answers Come From?",
+      "domain": "3DQA Attribution & Cooperative Game Theory (cs.CV, cs.CL)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_shapley_additive_visual_decomposition/NOTE.md",
+      "summary": "Verifies additive-game Shapley attribution phi_j(v) = c_j via factorial coalition weight sums and 4-branch logit decomposition. Py ALL PASS (85ea90ecafad) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "85ea90ecafad63536a485a5d2e140d752ac88b3c17580490adc814d7a969d102",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T19:37:02Z",
-  "total_opportunities": 20598
+  "updated_at": "2026-12-08T19:43:02Z",
+  "total_opportunities": 20603
 }

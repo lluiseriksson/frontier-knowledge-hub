@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T19:37:02Z",
+  "updated_utc": "2026-12-08T19:43:02Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -439931,8 +439931,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "ceaf31e86a2beeb354038c8bf621b07c4725851faa8a18ac798a270ef83acc70"
+    },
+    {
+      "id": "LEM-2026-12-08-822500237",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11507",
+      "name": "psiVal_root_sign",
+      "statement": "Sign-inversion necessity and M+ >= M- monotonicity in symmetric index rebalancing verification.",
+      "verifier": "contributions/2026-12-08_index_rebalancing_verification_params/verify_index_rebalancing_verification_params.py",
+      "lean_file": "contributions/2026-12-08_index_rebalancing_verification_params/lean/IndexRebalancingVerificationParams.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "67f4ddb07429d6704c597288d9607a5d5e2b6eefd61f692cfc720e90a59e528c"
+    },
+    {
+      "id": "LEM-2026-12-08-837215452",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11503",
+      "name": "eqVec2_partition",
+      "statement": "Exact Boolean Kronecker characterization and partition of unity for GKR multilinear equality extensions.",
+      "verifier": "contributions/2026-12-08_gkr_equality_extension_polynomial/verify_gkr_equality_extension_polynomial.py",
+      "lean_file": "contributions/2026-12-08_gkr_equality_extension_polynomial/lean/GkrEqualityExtensionPolynomial.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f0dd09bfe414a0be9d346beadc4438fa18c95ac9004da60acdbbf6e6e80b2cde"
+    },
+    {
+      "id": "LEM-2026-12-08-964621209",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11502",
+      "name": "ffn_finite_minus_tan",
+      "statement": "Exact second-order remainder dWd (dWu x) between finite and tangent FFN output displacements.",
+      "verifier": "contributions/2026-12-08_adamw_tangent_displacement_objective/verify_adamw_tangent_displacement_objective.py",
+      "lean_file": "contributions/2026-12-08_adamw_tangent_displacement_objective/lean/AdamwTangentDisplacementObjective.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "aab93348e70e532e0f8660667a2a6a1ebed9e6d5d50741b277ae25752c51a8b9"
+    },
+    {
+      "id": "LEM-2026-12-08-428078689",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11509",
+      "name": "pairCnt_superadd",
+      "statement": "Superadditive ordered-pair coincidence numerator bound ensuring unbiased estimator A(c, c) in [0, 1].",
+      "verifier": "contributions/2026-12-08_brand_association_coincidence_estimator/verify_brand_association_coincidence_estimator.py",
+      "lean_file": "contributions/2026-12-08_brand_association_coincidence_estimator/lean/BrandAssociationCoincidenceEstimator.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "850105f51c93898e6fd89794d1b31075f1f24bdbb834f7f78d8c821d6dfd967d"
+    },
+    {
+      "id": "LEM-2026-12-08-469132997",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11495",
+      "name": "shapleyAvg4_unit_const",
+      "statement": "Exact Shapley attribution phi_j = c_j under unit-sum coalition weights and additive branch decompositions.",
+      "verifier": "contributions/2026-12-08_shapley_additive_visual_decomposition/verify_shapley_additive_visual_decomposition.py",
+      "lean_file": "contributions/2026-12-08_shapley_additive_visual_decomposition/lean/ShapleyAdditiveVisualDecomposition.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "85ea90ecafad63536a485a5d2e140d752ac88b3c17580490adc814d7a969d102"
     }
   ],
-  "updated_at": "2026-12-08T19:37:02Z",
-  "total_lemmas": 39365
+  "updated_at": "2026-12-08T19:43:02Z",
+  "total_lemmas": 39370
 }
