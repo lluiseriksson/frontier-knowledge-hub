@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T17:21:03Z",
+  "updated_utc": "2026-12-08T17:28:41Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -189737,8 +189737,73 @@
       "certificate_sha256": "2653c2328b41f7ad69fc76b6bceedb90fdcaec8059d3c55c085d1d84a82b8795",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20027",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11541",
+      "title": "On empirical-measure large deviations for piecewise deterministic Markov processes",
+      "domain": "Probability Theory & Piecewise Deterministic Markov Processes (math.PR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_pdmp_zigzag_ldp_entropy/NOTE.md",
+      "summary": "Verifies Poisson Donsker-Varadhan rate scaling l(a,b) = b*l(a/b,1) >= 0, Legendre conjugacy, and zig-zag finite-rate velocity symmetry eta+ = eta-. Py ALL PASS (79039a9cc06d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "79039a9cc06d78a759938e264ce6ffa3ecb9fca085f4c855d5065f4982aaf35a",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20028",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11562",
+      "title": "Capturing many-body electronic correlations in the equations of state of iron at Earth's mantle conditions",
+      "domain": "Condensed Matter & Planetary Equations of State (cond-mat.mtrl-sci)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_birch_murnaghan_iron_eos/NOTE.md",
+      "summary": "Certifies 3rd-order Birch-Murnaghan EOS P(V) = -(dF/dV)_T exact differentiation, B_T(V0) = B0, and DFT+gGA double-counting potential Sigma_DC = U(n_d^0 - 1/2). Py ALL PASS (3a47bb8bd6f9) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "3a47bb8bd6f9073574ef9643811eebf48127848868bdcb3cb07e7e1ef9e7af6e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20029",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11550",
+      "title": "Theory of finite-mirror effects in open optical resonators",
+      "domain": "Quantum & Open Cavity Optics (physics.optics)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_finite_mirror_open_resonator/NOTE.md",
+      "summary": "Proves finite-mirror spillover loss factor (1-I)/(1-2I) = 1 + I/(1-2I) > 1, monotonic imaginary resonance damping Im(dk) > 0, and Dicke norm conservation. Py ALL PASS (bde799392af9) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "bde799392af97ce2959ed01c755e70373afdd6b02a2b644f45ea83b65f91ad9c",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20030",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11578",
+      "title": "A Proof of the Symmetric q-Stability Conjecture for Boolean Functions on [1/2,9]",
+      "domain": "Information Theory & Discrete Boolean Analysis (cs.IT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_boolean_symmetric_q_stability/NOTE.md",
+      "summary": "Certifies Bonami-Beckner Markov kernel row-sum conservation, balanced mean invariance E[T_rho g] = 1/2, and q=9 dictator extremality <= d^9 + (1-d)^9. Py ALL PASS (2a8931a3232e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "2a8931a3232ee7d6c08aa5e0be958c1b3170b58cad03273a383f1c806bc1eeba",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20031",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11583",
+      "title": "The worst-case depth of Clifford circuits is asymptotically 4n/log_2 n",
+      "domain": "Quantum Circuit Complexity & Stabilizer Algebra (quant-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_clifford_circuit_asymptotic_depth/NOTE.md",
+      "summary": "Verifies exact Clifford group order 2^{n^2+2n} prod(4^j-1), GF(2) CNOT/CZ symplectic conjugation CNOT.CZ.CNOT = CZ.CZ, and sigma*lam+sigma*c^2 depth bounds. Py ALL PASS (fc07dec4903e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "fc07dec4903eb26916e4ba687fa8cd2f8a8e4e78f6a50a424bbbe490101cefec",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T17:21:03Z",
-  "total_opportunities": 20033
+  "updated_at": "2026-12-08T17:28:41Z",
+  "total_opportunities": 20038
 }

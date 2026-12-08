@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T17:21:03Z",
+  "updated_utc": "2026-12-08T17:28:41Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -428701,8 +428701,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "2653c2328b41f7ad69fc76b6bceedb90fdcaec8059d3c55c085d1d84a82b8795"
+    },
+    {
+      "id": "LEM-2026-12-08-259105215",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11541",
+      "name": "velAsymmetry_balanced",
+      "statement": "velAsymmetry eta eta = 0 certifying zig-zag finite-rate empirical velocity symmetry eta+ = eta-.",
+      "verifier": "contributions/2026-12-08_pdmp_zigzag_ldp_entropy/verify_pdmp_zigzag_ldp_entropy.py",
+      "lean_file": "contributions/2026-12-08_pdmp_zigzag_ldp_entropy/lean/PdmpZigzagLdpEntropy.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "79039a9cc06d78a759938e264ce6ffa3ecb9fca085f4c855d5065f4982aaf35a"
+    },
+    {
+      "id": "LEM-2026-12-08-670025515",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11562",
+      "name": "bm3_pressure_pos_compressed",
+      "statement": "0 < eta5 -> 1 < etaSq -> 4 <= bp -> 0 < bm3PressureScaled eta5 etaSq bp proving compressive Birch-Murnaghan pressure positivity.",
+      "verifier": "contributions/2026-12-08_birch_murnaghan_iron_eos/verify_birch_murnaghan_iron_eos.py",
+      "lean_file": "contributions/2026-12-08_birch_murnaghan_iron_eos/lean/BirchMurnaghanIronEos.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3a47bb8bd6f9073574ef9643811eebf48127848868bdcb3cb07e7e1ef9e7af6e"
+    },
+    {
+      "id": "LEM-2026-12-08-702376058",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11550",
+      "name": "mirrorNum_gt_denom",
+      "statement": "0 < iVal -> mirrorDenom s iVal < mirrorNum s iVal proving strict diffraction aperture loss amplification (1 - 2 I < 1 - I).",
+      "verifier": "contributions/2026-12-08_finite_mirror_open_resonator/verify_finite_mirror_open_resonator.py",
+      "lean_file": "contributions/2026-12-08_finite_mirror_open_resonator/lean/FiniteMirrorOpenResonator.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "bde799392af97ce2959ed01c755e70373afdd6b02a2b644f45ea83b65f91ad9c"
+    },
+    {
+      "id": "LEM-2026-12-08-802737660",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11578",
+      "name": "symSqKernel_flip_invariant",
+      "statement": "symSqKernel s (s - v) = symSqKernel s v certifying symmetric q-stability complement invariance.",
+      "verifier": "contributions/2026-12-08_boolean_symmetric_q_stability/verify_boolean_symmetric_q_stability.py",
+      "lean_file": "contributions/2026-12-08_boolean_symmetric_q_stability/lean/BooleanSymmetricQStability.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2a8931a3232ee7d6c08aa5e0be958c1b3170b58cad03273a383f1c806bc1eeba"
+    },
+    {
+      "id": "LEM-2026-12-08-990407513",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11583",
+      "name": "cnot_cz_conjugation_bit",
+      "statement": "czPhaseBit (Bool.xor x1 x0) x2 = Bool.xor (czPhaseBit x0 x2) (czPhaseBit x1 x2) certifying exact CNOT-CZ stabilizer conjugation.",
+      "verifier": "contributions/2026-12-08_clifford_circuit_asymptotic_depth/verify_clifford_circuit_asymptotic_depth.py",
+      "lean_file": "contributions/2026-12-08_clifford_circuit_asymptotic_depth/lean/CliffordCircuitAsymptoticDepth.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "fc07dec4903eb26916e4ba687fa8cd2f8a8e4e78f6a50a424bbbe490101cefec"
     }
   ],
-  "updated_at": "2026-12-08T17:21:03Z",
-  "total_lemmas": 38355
+  "updated_at": "2026-12-08T17:28:41Z",
+  "total_lemmas": 38360
 }
