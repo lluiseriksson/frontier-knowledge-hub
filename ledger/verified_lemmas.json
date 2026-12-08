@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T17:35:34Z",
+  "updated_utc": "2026-12-08T17:41:22Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -428821,8 +428821,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "a1ec126c2b334a386cf6e8ca3a8ca7e2bc132bd7388f22d4ce8f9776e35f6962"
+    },
+    {
+      "id": "LEM-2026-12-08-791884867",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11629",
+      "name": "effectComplement_involution",
+      "statement": "effectComplement u (effectComplement u e) = e proving GPT order-unit effect interval [0,u]_E duality.",
+      "verifier": "contributions/2026-12-08_entropic_intersubjective_observables/verify_entropic_intersubjective_observables.py",
+      "lean_file": "contributions/2026-12-08_entropic_intersubjective_observables/lean/EntropicIntersubjectiveObservables.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "99ec5303cda7ceeb7a7c556075f7b2b8c69ef2db6858c16a36d016773fd9ed7e"
+    },
+    {
+      "id": "LEM-2026-12-08-286805030",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11633",
+      "name": "predictor_weight_le_size_minus_two",
+      "statement": "totalLitWeight sH sL <= encodingSize u0 sH hCard sL lCard - 2 proving monotone Boolean duality predictor size bound.",
+      "verifier": "contributions/2026-12-08_monotone_boolean_duality/verify_monotone_boolean_duality.py",
+      "lean_file": "contributions/2026-12-08_monotone_boolean_duality/lean/MonotoneBooleanDuality.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9031e3e4b8df6d85848cc037a90019e13af23f02d5cd8cd77e4e5772aee50dba"
+    },
+    {
+      "id": "LEM-2026-12-08-549536786",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11643",
+      "name": "cappedVal_le_sum",
+      "statement": "0 <= a -> 0 <= b -> 0 <= cap -> cappedVal (a + b) cap <= cappedVal a cap + cappedVal b cap (subadditive cap oracle).",
+      "verifier": "contributions/2026-12-08_subadditive_prophet_quarter/verify_subadditive_prophet_quarter.py",
+      "lean_file": "contributions/2026-12-08_subadditive_prophet_quarter/lean/SubadditiveProphetQuarter.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "79231f897720b057a86fe646fccc612d46b0ecffd549c507fffdfd553284caa6"
+    },
+    {
+      "id": "LEM-2026-12-08-514038005",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11627",
+      "name": "robertson_det_sheared_invariant",
+      "statement": "uncDet (shearVar vx cxp vp tau) vp (shearCov cxp vp tau) = uncDet vx vp cxp proving Liouville-Moyal uncertainty invariance.",
+      "verifier": "contributions/2026-12-08_grw_csl_phase_space/verify_grw_csl_phase_space.py",
+      "lean_file": "contributions/2026-12-08_grw_csl_phase_space/lean/GrwCslPhaseSpace.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5ae7ef045393ad113428e7e7e51dca8c3d4caf546be7d4b76e9f3d21bc803fc6"
+    },
+    {
+      "id": "LEM-2026-12-08-505060829",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11638",
+      "name": "lindblad_trace_zero",
+      "statement": "dnGround d1 d2 r1 r2 + dnExcited d1 r1 + dnExcited d2 r2 = 0 proving optical Bloch trace conservation.",
+      "verifier": "contributions/2026-12-08_exciton_trion_four_wave_mixing/verify_exciton_trion_four_wave_mixing.py",
+      "lean_file": "contributions/2026-12-08_exciton_trion_four_wave_mixing/lean/ExcitonTrionFourWaveMixing.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "fb2d63cc720c77b3d5043c290edc53f7cdc1009b7d4f6beb2518acbb06232e04"
     }
   ],
-  "updated_at": "2026-12-08T17:35:34Z",
-  "total_lemmas": 38365
+  "updated_at": "2026-12-08T17:41:22Z",
+  "total_lemmas": 38370
 }
