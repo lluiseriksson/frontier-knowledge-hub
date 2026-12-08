@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T18:03:53Z",
+  "updated_utc": "2026-12-08T18:09:50Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -190127,8 +190127,73 @@
       "certificate_sha256": "a748ebf7106e8f54a56ee692680827bf797179b1659d777476f0945a087bf2aa",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20057",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11701",
+      "title": "Parallel Instance Decoding for Language-Guided Localization in Aerial Images",
+      "domain": "Remote-Sensing Grounding & Parallel Decoding (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_pid_parallel_instance_decoding/NOTE.md",
+      "summary": "Verifies parallel vs autoregressive decoding depth bound D_PID <= N*s_box, harmonic F1 AM-HM inequality (P+R)^2 - 4PR = (P-R)^2 >= 0, and TPI*BPS throughput conservation. Py ALL PASS (cfde1d5cada9) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "cfde1d5cada9aefa4b11dae9d5b946a89d1b46ac58c6f7dfb4ade86aee9d45c9",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20058",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11702",
+      "title": "WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling",
+      "domain": "3D World Modeling & Geometric Consistency (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_worldrender_proxy_world_modeling/NOTE.md",
+      "summary": "Verifies revisit memory support exclusion S = (F(t_H) cap F(t_R)) \\ U_{t in J} F(t), linear depth-visibility tolerance |z-d| <= 0.15 + 0.03 d, and DINO cosine similarity. Py ALL PASS (8c005cc7c9a3) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "8c005cc7c9a3eb9045ef97d4db7b29269849aaf3a20847ce31307be031fbf8df",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20059",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11708",
+      "title": "Operator-Graph Theory of Bayesian Networks: Applications to Binary Black Hole Population Inference and Model Classification",
+      "domain": "Markov Operators, Bayesian Networks & GW Astrophysics (math-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_operator_graph_bayesian_networks/NOTE.md",
+      "summary": "Verifies Markov kernel L^1 contraction, Chapman-Kolmogorov composition associativity, extension-marginalization Pi o E = T o Pi, and affine CPD convexity. Py ALL PASS (df5d4c2e07e4) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "df5d4c2e07e4c8dbd16c0f441ce4b3a0fff4ebf1e117472a71ec7225e3cceb3e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20060",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11704",
+      "title": "Data-Aware Inductive Miner (Extended Version)",
+      "domain": "Process Discovery & Symbolic Guard Synthesis (cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_data_aware_inductive_miner_soundness/NOTE.md",
+      "summary": "Verifies disjoint non-empty cut alphabet partitions, exclusive-choice directly-follows isolation, and 1-hot completeness/mutual exclusivity of DAPT branch and loop guards. Py ALL PASS (042ff2e3fbe8) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "042ff2e3fbe8c6d1cada64096bfafee765089ad257afee7d39dbcb784a037a2c",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20061",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11705",
+      "title": "ContactForge: Amortizing Dexterous Skill Learning via a Shared Contact-Centric World Model",
+      "domain": "Dexterous Manipulation & Contact World Models (cs.RO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_contactforge_dexterous_world_model/NOTE.md",
+      "summary": "Verifies point-to-mesh contact proximity non-negativity and L_inf Lipschitz continuity, lambda_c-monotone horizon loss, and factored p_phys(s', c') probability normalization. Py ALL PASS (f26733bbba0e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f26733bbba0ea9d6b0f3bcd11c1568716a5bc6e6e395051e2448858abf345462",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T18:03:53Z",
-  "total_opportunities": 20063
+  "updated_at": "2026-12-08T18:09:50Z",
+  "total_opportunities": 20068
 }

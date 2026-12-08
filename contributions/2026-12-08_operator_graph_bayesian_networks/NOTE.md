@@ -1,0 +1,13 @@
+# Operator-Graph Theory of Bayesian Networks: Applications to Binary Black Hole Population Inference and Model Classification (`arXiv:2612.11708`)
+
+- **Cycle:** `#2022` | **Contrib:** `#18533` | **Sweep:** `#20029`
+- **Opportunity ID:** `OPP-2026-12-08-20059`
+- **Domain:** `Markov Operators, Bayesian Networks & GW Astrophysics (math-ph)`
+- **Python Verifier (`-W error`):** [`verify_operator_graph_bayesian_networks.py`](./verify_operator_graph_bayesian_networks.py) — `CHECKS=16`, `OVERALL: ALL PASS`, `CERT_SHA256=df5d4c2e07e4c8dbd16c0f441ce4b3a0fff4ebf1e117472a71ec7225e3cceb3e`
+- **Lean 4.36.0 Module:** [`lean/OperatorGraphBayesianNetworks.lean`](./lean/OperatorGraphBayesianNetworks.lean) — `20/20` constructive `Init`-only theorems (`-DwarningAsError=true`, `0` sorry, `BAD_AXIOMS=0` `ALL_ZERO_BAD`)
+
+## Summary
+Verifies Markov kernel L^1 contraction, Chapman-Kolmogorov composition associativity, extension-marginalization Pi o E = T o Pi, and affine CPD convexity.
+
+- Verified 16 exact-Q push-forward mass conservations, L^1 signed-measure contractions, Chapman-Kolmogorov compositions, and extension-projection commutativity
+- Formalized 20 Init-only Lean 4.36.0 theorems including markov_diag_mix, markov_mix_nonneg, and pushMass2_preserved (ALL_ZERO_BAD)
