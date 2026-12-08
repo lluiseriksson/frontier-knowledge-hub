@@ -404081,6 +404081,66 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "4ab68e1bf8f9ef1532b8906626b0a63938b6e75602838d69db5dbf8979553e71"
+    },
+    {
+      "id": "LEM-2026-12-08-333316929",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.09784",
+      "name": "horst_hunze_discriminant",
+      "statement": "12*12 - 11*9 = 9*5 settles the exact Q(sqrt(5)) discriminant underlying critical weak Vlasov-Poisson integrability.",
+      "verifier": "contributions/2026-12-08_vlasov_poisson_moment_nonuniqueness/verify_vlasov_poisson_moment_nonuniqueness.py",
+      "lean_file": "contributions/2026-12-08_vlasov_poisson_moment_nonuniqueness/VlasovPoissonMomentNonuniqueness",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "13d8174dec11b09614221df66ad6d58c6032d49e7cba56fed4ad3fed8a7803d5"
+    },
+    {
+      "id": "LEM-2026-12-08-333316930",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.09787",
+      "name": "annulus_area_coeff_d2",
+      "statement": "(r + del)*(r + del) - (r - del)*(r - del) = 4*r*del establishes exact codimension-1 spherical shell scaling in d = 2.",
+      "verifier": "contributions/2026-12-08_geometric_degeneracy_sampling_laws/verify_geometric_degeneracy_sampling_laws.py",
+      "lean_file": "contributions/2026-12-08_geometric_degeneracy_sampling_laws/GeometricDegeneracySamplingLaws",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ca3ce0daa9201eb5eddafd7ac6bef66553af508487a7ea815c198652227f9abc"
+    },
+    {
+      "id": "LEM-2026-12-08-333316931",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.09785",
+      "name": "iqc_beats_classical_passivity",
+      "statement": "p <= iqc -> p + (iqc - p) = iqc captures reduced conservatism of optimized (Q,S) IQC stability margins over classical passivity.",
+      "verifier": "contributions/2026-12-08_iqc_rotated_passivity_converter/verify_iqc_rotated_passivity_converter.py",
+      "lean_file": "contributions/2026-12-08_iqc_rotated_passivity_converter/IqcRotatedPassivityConverter",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "760d05149c73ff49625cee19f26f7b35b6daf9d34cc640156b2ff03b8af20a72"
+    },
+    {
+      "id": "LEM-2026-12-08-333316932",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.09790",
+      "name": "dense_vs_l1l2_compression",
+      "statement": "4 <= q -> 4*c <= v -> v + 2*q*c <= q*v proves exact memory dominance of two-level L1/L2 quotient DFA tables over dense |Q|*|V| matrices.",
+      "verifier": "contributions/2026-12-08_fact_dfa_schema_decoding/verify_fact_dfa_schema_decoding.py",
+      "lean_file": "contributions/2026-12-08_fact_dfa_schema_decoding/FactDfaSchemaDecoding",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a8b77fa058533e135c6b29f4e893b1863fd93a0a42b9098ed8994e88a09a25b4"
+    },
+    {
+      "id": "LEM-2026-12-08-333316933",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.09786",
+      "name": "cond_mean_mse_nonneg_gap",
+      "statement": "var <= var + gap*gap captures strict minimum-MSE optimality of quantized conditional-mean replay for uncommitted autoregressive latents.",
+      "verifier": "contributions/2026-12-08_pasg_replay_erasure_codec/verify_pasg_replay_erasure_codec.py",
+      "lean_file": "contributions/2026-12-08_pasg_replay_erasure_codec/PasgReplayErasureCodec",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "55b20841745652ac3ac8644b2ecc6d57fd510bb0dd0a14088a46476175764866"
     }
   ],
   "updated_at": "2026-12-08T04:03:12Z",
