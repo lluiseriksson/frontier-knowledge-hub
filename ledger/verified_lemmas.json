@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T11:05:28Z",
+  "updated_utc": "2026-12-08T11:11:30Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -416151,8 +416151,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "00a2047cad3b20386cd9cf94382c7b83efd475f6f95a781957785cf5054c3d06"
+    },
+    {
+      "id": "LEM-2026-12-08-354358905",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11622",
+      "name": "char0_counit_diff_zero",
+      "statement": "v = 2 * v -> v = 0 characterizing characteristic-0 counit differential compatibility eps o d = 0.",
+      "verifier": "contributions/2026-12-08_curved_lie_counital_homotopy/verify_curved_lie_counital_homotopy.py",
+      "lean_file": "contributions/2026-12-08_curved_lie_counital_homotopy/lean/CurvedLieCounitalHomotopy.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "faffb28bb59a7c86c6cc2b342b41b524c315add87c743f89bcf2376b4e3fe65b"
+    },
+    {
+      "id": "LEM-2026-12-08-100728440",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11621",
+      "name": "giner_abs_identity",
+      "statement": "absIntVal a = a + 2 * negPart a underlying L^1 convergence in Giner's lemma.",
+      "verifier": "contributions/2026-12-08_clarke_subdifferential_lebesgue_decomposable/verify_clarke_subdifferential_lebesgue_decomposable.py",
+      "lean_file": "contributions/2026-12-08_clarke_subdifferential_lebesgue_decomposable/lean/ClarkeSubdifferentialLebesgueDecomposable.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6732114354cf9b2b6c2b1b4ffb467efdbcdcf6a8f40884773e151d978614f315"
+    },
+    {
+      "id": "LEM-2026-12-08-135751435",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11618",
+      "name": "posterior_centered_sum_zero",
+      "statement": "g1 + g2 = 1 -> g1 * (s1 - mix) + g2 * (s2 - mix) = 0 for Bayesian mixture scores.",
+      "verifier": "contributions/2026-12-08_diffusion_density_speciation_hessian/verify_diffusion_density_speciation_hessian.py",
+      "lean_file": "contributions/2026-12-08_diffusion_density_speciation_hessian/lean/DiffusionDensitySpeciationHessian.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c28f4eb9a56b0588e1f154580b3a4e580f70552ac2e461de02a5381c5367b1ed"
+    },
+    {
+      "id": "LEM-2026-12-08-111680804",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11661",
+      "name": "ev_modulus_identity",
+      "statement": "(1 + epsL * alpha)^2 + (epsL * beta)^2 = 1 + 2 * epsL * alpha + epsL^2 * (alpha^2 + beta^2).",
+      "verifier": "contributions/2026-12-08_stroboscopic_averaging_hopf_bifurcations/verify_stroboscopic_averaging_hopf_bifurcations.py",
+      "lean_file": "contributions/2026-12-08_stroboscopic_averaging_hopf_bifurcations/lean/StroboscopicAveragingHopfBifurcations.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "4dfd43544105f7a581417ad769bed5b4a58ec24e204e3a19c43ee960ca61a02a"
+    },
+    {
+      "id": "LEM-2026-12-08-790510207",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11617",
+      "name": "exem2_d_lt_next_c",
+      "statement": "1 <= i -> exem2MidDNum i < exem2MidCNum (i + 1) preserving strict barrier alternation.",
+      "verifier": "contributions/2026-12-08_variable_exponent_lienard_periodic_multiplicity/verify_variable_exponent_lienard_periodic_multiplicity.py",
+      "lean_file": "contributions/2026-12-08_variable_exponent_lienard_periodic_multiplicity/lean/VariableExponentLienardPeriodicMultiplicity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "bc1067788eb9080a41cd6a7c7624c08ab09901530079d2714d753301023e60a4"
     }
   ],
-  "updated_at": "2026-12-08T11:05:28Z",
-  "total_lemmas": 37235
+  "updated_at": "2026-12-08T11:11:30Z",
+  "total_lemmas": 37240
 }
