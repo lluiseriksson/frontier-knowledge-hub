@@ -1,0 +1,17 @@
+# Broken-Symmetry Reference States for Sample-Based Quantum Diagonalization with Near-DMRG Accuracy: Constructive Lean 4 Quantum Coherence-Decoherence Fidelity Split
+
+- **Original Paper:** Kunal Kumar, Tomonori Shirakawa, Boseong Kim et al., [arXiv:2611.04496](https://arxiv.org/abs/2611.04496)
+- **Date (UTC):** 2026-12-08T04:03:12Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`8e1ed81dd48360ac`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_broken_symmetry_reference_04496.py`](src/verify_broken_symmetry_reference_04496.py), [`lean/BrokenSymmetryReference04496.lean`](lean/BrokenSymmetryReference04496.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Kunal Kumar, Tomonori Shirakawa, Boseong Kim et al. ([arXiv:2611.04496](https://arxiv.org/abs/2611.04496), *Broken-Symmetry Reference States for Sample-Based Quantum Diagonalization with Near-DMRG Accuracy*) present results in quant-ph.
+
+## Our Verified Contribution
+
+1. **Universal Quantum Coherence-Decoherence Fidelity Split (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `8e1ed81dd48360ac`):** exact rational/integer verification.
