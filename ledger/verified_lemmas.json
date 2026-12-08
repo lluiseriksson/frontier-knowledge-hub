@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T20:55:17Z",
+  "updated_utc": "2026-12-08T21:00:13Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -441071,8 +441071,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "bc6bd703addb4d22d415ef5494418004cefb31df6f3f4e8e4ed687048158a9e8"
+    },
+    {
+      "id": "LEM-2026-12-08-217890362",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11266",
+      "name": "pairIntForce_antisymm",
+      "statement": "Pairwise Newton third-law cancellation ensuring zero sum of internal multispecies LBM forces.",
+      "verifier": "contributions/2026-12-08_multispecies_lbm_force_balance/verify_multispecies_lbm_force_balance.py",
+      "lean_file": "contributions/2026-12-08_multispecies_lbm_force_balance/lean/MultispeciesLbmForceBalance.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "425c1362ceeb57bdbd377006d037f7befebca874b5113963d66582b95826883b"
+    },
+    {
+      "id": "LEM-2026-12-08-572888515",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11263",
+      "name": "qTraceScaled_zero",
+      "statement": "Exact tracelessness identity 3 y_1^2 + 3 y_2^2 + 3 y_3^2 - 3(y_1^2 + y_2^2 + y_3^2) = 0 for Zel'dovich halo quadrupoles.",
+      "verifier": "contributions/2026-12-08_zeldovich_halo_quadrupole_trace/verify_zeldovich_halo_quadrupole_trace.py",
+      "lean_file": "contributions/2026-12-08_zeldovich_halo_quadrupole_trace/lean/ZeldovichHaloQuadrupoleTrace.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b47e7c3c01b42dd1fdbe9efe0371851af41ba7a6e2b4281e4ba8976078718eb1"
+    },
+    {
+      "id": "LEM-2026-12-08-614848192",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11262",
+      "name": "lagrange_2d",
+      "statement": "Exact 2D Lagrange identity |u|^2 |v|^2 = <u, v>^2 + (u_1 v_2 - u_2 v_1)^2 bounding coarse-grained autocorrelations.",
+      "verifier": "contributions/2026-12-08_llm_coarse_grain_autocorr/verify_llm_coarse_grain_autocorr.py",
+      "lean_file": "contributions/2026-12-08_llm_coarse_grain_autocorr/lean/LlmCoarseGrainAutocorr.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1d852e1697981a0eb445a16b164cb88b74d02927dff5239f461c36d900c7f583"
+    },
+    {
+      "id": "LEM-2026-12-08-532737339",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11261",
+      "name": "detC_eq_detF_sq",
+      "statement": "Multiplicative determinant identity det(F^T F) = (det F)^2 guaranteeing right Cauchy-Green ellipticity.",
+      "verifier": "contributions/2026-12-08_mre_cauchy_green_deformation/verify_mre_cauchy_green_deformation.py",
+      "lean_file": "contributions/2026-12-08_mre_cauchy_green_deformation/lean/MreCauchyGreenDeformation.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "bebfa9144f2a118fd8398db6849254f419ce105f270d36e20bdc3e064e4fde20"
+    },
+    {
+      "id": "LEM-2026-12-08-375917966",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11364",
+      "name": "decayDen_ge_base",
+      "statement": "Strict positivity and monotonic growth of scaled Callboard rank-age decay denominator (15 + r)(20 + 3a) >= 300.",
+      "verifier": "contributions/2026-12-08_callboard_venue_decay_weights/verify_callboard_venue_decay_weights.py",
+      "lean_file": "contributions/2026-12-08_callboard_venue_decay_weights/lean/CallboardVenueDecayWeights.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e6696c40b02d1567395b58c69b75c936e2ef561cb921628aa75526d6ff04dac5"
     }
   ],
-  "updated_at": "2026-12-08T20:55:17Z",
-  "total_lemmas": 39460
+  "updated_at": "2026-12-08T21:00:13Z",
+  "total_lemmas": 39465
 }

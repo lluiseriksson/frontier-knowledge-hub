@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T20:55:17Z",
+  "updated_utc": "2026-12-08T21:00:13Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -196537,8 +196537,73 @@
       "certificate_sha256": "bc6bd703addb4d22d415ef5494418004cefb31df6f3f4e8e4ed687048158a9e8",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20687",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11266",
+      "title": "A multispecies lattice Boltzmann framework towards plasma-like systems",
+      "domain": "Multispecies Plasma Lattice Boltzmann Physics (physics.comp-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_multispecies_lbm_force_balance/NOTE.md",
+      "summary": "Verifies exact multispecies internal momentum conservation sum F_{s,int} = 0, pairwise antisymmetry, and three-species cycle cancellation. Py ALL PASS (425c1362ceeb) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "425c1362ceeb57bdbd377006d037f7befebca874b5113963d66582b95826883b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20688",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11263",
+      "title": "Gravitational waves from the nonspherical collapse of halos in the LambdaCDM Universe",
+      "domain": "Cosmological Halo Collapse & Gravitational Waves (astro-ph.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_zeldovich_halo_quadrupole_trace/NOTE.md",
+      "summary": "Verifies Zel'dovich ellipsoidal quadrupole tracelessness Q_{ii} = 0, isotropic collapse vanishing, and non-negative GW Frobenius power. Py ALL PASS (b47e7c3c01b4) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b47e7c3c01b42dd1fdbe9efe0371851af41ba7a6e2b4281e4ba8976078718eb1",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20689",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11262",
+      "title": "Universality in LLM representations",
+      "domain": "LLM Representation Renormalization & Autocorrelation (cs.LG, cond-mat.stat-mech, cs.CL)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_llm_coarse_grain_autocorr/NOTE.md",
+      "summary": "Verifies exact 2D Lagrange identity |u|^2 |v|^2 = (u.v)^2 + det(u,v)^2 establishing Cauchy-Schwarz bounds on coarse-grained autocorrelation. Py ALL PASS (1d852e169798) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "1d852e1697981a0eb445a16b164cb88b74d02927dff5239f461c36d900c7f583",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20690",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11261",
+      "title": "A differentiable, coupled finite-strain homogenisation framework for magnetorheological elastomer composites",
+      "domain": "Magnetorheological Elastomer Continuum Mechanics (cs.CE)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_mre_cauchy_green_deformation/NOTE.md",
+      "summary": "Verifies finite-strain right Cauchy-Green determinant law det(F^T F) = (det F)^2 >= 0 and exact magnetic field pullback F^T F^{-T} H = H. Py ALL PASS (bebfa9144f2a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "bebfa9144f2a118fd8398db6849254f419ce105f270d36e20bdc3e064e4fde20",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20691",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11364",
+      "title": "Callboard: Agent-Assisted Venue Recommendation, Publication Planning and Deadline Tracking",
+      "domain": "Scholarly Venue Scoring & Bayesian Log-Odds Calibration (cs.CL)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_callboard_venue_decay_weights/NOTE.md",
+      "summary": "Verifies Callboard venue decay denominator bounds (15 + r)(20 + 3a) >= 300 and bilinear Bayesian log-odds predictor monotonicity. Py ALL PASS (e6696c40b02d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e6696c40b02d1567395b58c69b75c936e2ef561cb921628aa75526d6ff04dac5",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T20:55:17Z",
-  "total_opportunities": 20693
+  "updated_at": "2026-12-08T21:00:13Z",
+  "total_opportunities": 20698
 }
