@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T19:19:32Z",
+  "updated_utc": "2026-12-08T19:21:03Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -439691,8 +439691,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "764290a4e75a27ee236d38f26de3fdaeabb479a9b726b9505862b8157d021768"
+    },
+    {
+      "id": "LEM-2026-12-08-508265120",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11664",
+      "name": "flowDet2_mono",
+      "statement": "Exact product Jacobian monotonicity and nonnegative ELBO bound for causal normalizing flows.",
+      "verifier": "contributions/2026-12-08_pic_vae_causal_elbo_bounds/verify_pic_vae_causal_elbo_bounds.py",
+      "lean_file": "contributions/2026-12-08_pic_vae_causal_elbo_bounds/lean/PicVaeCausalElboBounds.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e6bad9609d7763eb8ad6e8f6c9f2a57b77851fc3ec13eca453c920af7c157f63"
+    },
+    {
+      "id": "LEM-2026-12-08-652540374",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11665",
+      "name": "detStep_anti_plim",
+      "statement": "Monotone luminosity selection and antitone flux-threshold step invariant for GRB completeness.",
+      "verifier": "contributions/2026-12-08_grb_intrinsic_rate_flux_selection/verify_grb_intrinsic_rate_flux_selection.py",
+      "lean_file": "contributions/2026-12-08_grb_intrinsic_rate_flux_selection/lean/GrbIntrinsicRateFluxSelection.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "808d2ec4c0f93eb1f0fffee3582a0b33b284700901292045ee235a71a8145c02"
+    },
+    {
+      "id": "LEM-2026-12-08-354842319",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11669",
+      "name": "cauchy2_identity",
+      "statement": "Exact Lagrange/Cauchy-Schwarz Pythagorean identity certifying orthogonal projector energy contraction.",
+      "verifier": "contributions/2026-12-08_cell_free_mimo_zf_projection/verify_cell_free_mimo_zf_projection.py",
+      "lean_file": "contributions/2026-12-08_cell_free_mimo_zf_projection/lean/CellFreeMimoZfProjection.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "62f295a33986cc5ea6645fc38b4ecf5de018178d612543dc29b823042279b8ae"
+    },
+    {
+      "id": "LEM-2026-12-08-715581338",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11670",
+      "name": "diffKern_gap_sq",
+      "statement": "Exact SOS identity 1 - 4c(1-c) = (2c-1)^2 certifying symmetric curriculum difficulty maximum at c=1/2.",
+      "verifier": "contributions/2026-12-08_questseg_self_evolution_difficulty/verify_questseg_self_evolution_difficulty.py",
+      "lean_file": "contributions/2026-12-08_questseg_self_evolution_difficulty/lean/QuestsegSelfEvolutionDifficulty.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d5394349232c0484aacc0756d7932214263427201c66e0c6d9b3d8b440f650b7"
+    },
+    {
+      "id": "LEM-2026-12-08-479147000",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11675",
+      "name": "totalVarSum_ge_cond",
+      "statement": "Law of total variance lower bound ensuring marginal uncertainty dominates expected latent-graph conditional variance.",
+      "verifier": "contributions/2026-12-08_hive_latent_graph_total_covariance/verify_hive_latent_graph_total_covariance.py",
+      "lean_file": "contributions/2026-12-08_hive_latent_graph_total_covariance/lean/HiveLatentGraphTotalCovariance.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "cc86601638bfd876fd6cb2c3629b24183c803541ac6534d8c822997715f986c3"
     }
   ],
-  "updated_at": "2026-12-08T19:19:32Z",
-  "total_lemmas": 39345
+  "updated_at": "2026-12-08T19:21:03Z",
+  "total_lemmas": 39350
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T19:19:32Z",
+  "updated_utc": "2026-12-08T19:21:03Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -195042,8 +195042,73 @@
       "certificate_sha256": "764290a4e75a27ee236d38f26de3fdaeabb479a9b726b9505862b8157d021768",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20572",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11664",
+      "title": "PIC-VAE: A Physics-Informed Causal Variational Autoencoder for Real-Time Anomaly Detection",
+      "domain": "Physics-Informed Causal VAEs & Normalizing Flows (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_pic_vae_causal_elbo_bounds/NOTE.md",
+      "summary": "Verifies causal ELBO nonnegative decomposition J(x) = E_{recon} + KL >= E_{recon} and lower-triangular flow Jacobian volume preservation det = prod L_{ii}. Py ALL PASS (e6bad9609d77) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e6bad9609d7763eb8ad6e8f6c9f2a57b77851fc3ec13eca453c920af7c157f63",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20573",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11665",
+      "title": "Intrinsic Rates of Gamma-Ray Bursts",
+      "domain": "Gamma-Ray Burst Cosmological Selection & Flux Limits (astro-ph.HE)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_grb_intrinsic_rate_flux_selection/NOTE.md",
+      "summary": "Verifies Heaviside flux selection step Theta[L*kappa - P_lim], luminosity-distance attenuation factor kappa ~ 1/(4*pi*d_L^2*k), and (1+z) rate dilation. Py ALL PASS (808d2ec4c0f9) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "808d2ec4c0f93eb1f0fffee3582a0b33b284700901292045ee235a71a8145c02",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20574",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11669",
+      "title": "Scenario-Adaptive Power Allocation for Channel-Charting-Based Secure Cell-Free MIMO",
+      "domain": "Secure Cell-Free MIMO Beamforming & Nullspace Projections (eess.SP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_cell_free_mimo_zf_projection/NOTE.md",
+      "summary": "Verifies ZF precoder total transmit power conservation ||W_ZF||_F^2 = P and eavesdropper nullspace projector idempotence P_e^2 = P_e, ||P_e v|| <= ||v||. Py ALL PASS (62f295a33986) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "62f295a33986cc5ea6645fc38b4ecf5de018178d612543dc29b823042279b8ae",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20575",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11670",
+      "title": "QuestSeg: Learning to Ask and Answer for Reasoning Segmentation Through Self-Evolution",
+      "domain": "Self-Evolving Reasoning Segmentation & Curriculum Difficulty (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_questseg_self_evolution_difficulty/NOTE.md",
+      "summary": "Verifies difficulty kernel 4c(1-c) in [0, 1] peaking at c=1/2 via 1-4c(1-c)=(2c-1)^2, majority gate c_d >= 1/2, and ternary reward bounds. Py ALL PASS (d5394349232c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d5394349232c0484aacc0756d7932214263427201c66e0c6d9b3d8b440f650b7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20576",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11675",
+      "title": "HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Language Models",
+      "domain": "Graph-Valued Latent Multi-Agent Memory (cs.LG, cs.AI, stat.ML)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_hive_latent_graph_total_covariance/NOTE.md",
+      "summary": "Verifies latent-graph Law of Total Covariance Cov(f_i, f_j) = E_G[Cov(f_i, f_j | G)] + Cov_G(mu_i(G), mu_j(G)) and total-variance dominance. Py ALL PASS (cc86601638bf) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "cc86601638bfd876fd6cb2c3629b24183c803541ac6534d8c822997715f986c3",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T19:19:32Z",
-  "total_opportunities": 20578
+  "updated_at": "2026-12-08T19:21:03Z",
+  "total_opportunities": 20583
 }
