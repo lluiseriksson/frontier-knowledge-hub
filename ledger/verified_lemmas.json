@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T17:55:34Z",
+  "updated_utc": "2026-12-08T18:03:53Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -429001,8 +429001,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "b26811c21c80b3d858ec590d6485da5d3643855cfde74262c17b3811dea89ff4"
+    },
+    {
+      "id": "LEM-2026-12-08-116372705",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11677",
+      "name": "errorSpread_bound_nonneg",
+      "statement": "No-arbitrage error concentration slack identity guaranteeing shared failure concentration across ensemble models.",
+      "verifier": "contributions/2026-12-08_aiemh_ensemble_arbitrage_monoculture/verify_aiemh_ensemble_arbitrage_monoculture.py",
+      "lean_file": "contributions/2026-12-08_aiemh_ensemble_arbitrage_monoculture/lean/AiemhEnsembleArbitrageMonoculture.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9e43939fba955003099af090c155bd25da74ac7874a01eca05246a1b0199bf53"
+    },
+    {
+      "id": "LEM-2026-12-08-140543058",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11689",
+      "name": "comonotonic_gap_nonneg",
+      "statement": "Non-negativity of the Frechet-Hoeffding comonotonic seam variance upper bound over convex spatial partitions.",
+      "verifier": "contributions/2026-12-08_spatial_block_predictive_posteriors/verify_spatial_block_predictive_posteriors.py",
+      "lean_file": "contributions/2026-12-08_spatial_block_predictive_posteriors/lean/SpatialBlockPredictivePosteriors.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "111a42a829c81fb079f80ebbba33f32a9d32a4baa721a947a460b4205df735e8"
+    },
+    {
+      "id": "LEM-2026-12-08-356560176",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11696",
+      "name": "tdi_A_antisymm",
+      "statement": "Antisymmetry and orthogonal Parseval conservation across LISA TDI A, E, T interferometer channels.",
+      "verifier": "contributions/2026-12-08_lisa_aligned_spin_sky_degeneracy/verify_lisa_aligned_spin_sky_degeneracy.py",
+      "lean_file": "contributions/2026-12-08_lisa_aligned_spin_sky_degeneracy/lean/LisaAlignedSpinSkyDegeneracy.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "8cc368fd009b291e0cca8ee83f27f12e4bc7ff2e25e6380ce113bbfee0244db"
+    },
+    {
+      "id": "LEM-2026-12-08-784644534",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11697",
+      "name": "fpsq_strict_beats_scqd",
+      "statement": "Exact slot-bound dominance of FPSQ over SCQD for any segmented index block size B >= 5.",
+      "verifier": "contributions/2026-12-08_fpsq_segmented_queue_memory_bound/verify_fpsq_segmented_queue_memory_bound.py",
+      "lean_file": "contributions/2026-12-08_fpsq_segmented_queue_memory_bound/lean/FpsqSegmentedQueueMemoryBound.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f101f78c06880f525c66accad84fa1a72c4a79e18aa09d728f40d03106309ec7"
+    },
+    {
+      "id": "LEM-2026-12-08-387503958",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11699",
+      "name": "history_telescoping_diff",
+      "statement": "Exact telescoping path decomposition and ternary coin zero-mean matching for covariance-scaled quantum random walks.",
+      "verifier": "contributions/2026-12-08_coherent_covariance_quantum_walk/verify_coherent_covariance_quantum_walk.py",
+      "lean_file": "contributions/2026-12-08_coherent_covariance_quantum_walk/lean/CoherentCovarianceQuantumWalk.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a748ebf7106e8f54a56ee692680827bf797179b1659d777476f0945a087bf2aa"
     }
   ],
-  "updated_at": "2026-12-08T17:55:34Z",
-  "total_lemmas": 38380
+  "updated_at": "2026-12-08T18:03:53Z",
+  "total_lemmas": 38385
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T17:55:34Z",
+  "updated_utc": "2026-12-08T18:03:53Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -190062,8 +190062,73 @@
       "certificate_sha256": "b26811c21c80b3d858ec590d6485da5d3643855cfde74262c17b3811dea89ff4",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20052",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11677",
+      "title": "The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture",
+      "domain": "AI Market Theory & Ensemble Monoculture (cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_aiemh_ensemble_arbitrage_monoculture/NOTE.md",
+      "summary": "Verifies Goel et al. unanimous-correction vs weighted plurality dominance, shared-failure error concentration Pr(E_h \\ E_cap) >= (1/2)Pr(E_cup \\ E_cap), and K/(K-1) hard-core mass. Py ALL PASS (9e43939fba95) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "9e43939fba955003099af090c155bd25da74ac7874a01eca05246a1b0199bf53",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20053",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11689",
+      "title": "Spatial-Block Bagged Predictive Posteriors for Non-Gaussian Environmental Fields",
+      "domain": "Spatial Statistics & Non-Gaussian UQ (stat.ME)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_spatial_block_predictive_posteriors/NOTE.md",
+      "summary": "Verifies C^2 quintic seam kernel w(u)+w(1-u)=1, Frechet-Hoeffding comonotonic seam variance gap 2*psi*(1-psi)*(1-rho)*sL*sR >= 0, and Vecchia SPD quadratic decomposition. Py ALL PASS (111a42a829c8) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "111a42a829c81fb079f80ebbba33f32a9d32a4baa721a947a460b4205df735e8",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20054",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11696",
+      "title": "Waveform inaccuracy and missing physics in LISA inference of heavy, aligned-spin black hole binaries",
+      "domain": "Gravitational-Wave Inference & LISA TDI (gr-qc)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_lisa_aligned_spin_sky_degeneracy/NOTE.md",
+      "summary": "Verifies LISA TDI (A,E,T) orthogonality and Parseval conservation A^2+E^2+T^2 = X^2+Y^2+Z^2, SO(2) polarization invariance, and 8-fold Z_4 x Z_2 sky-octant group. Py ALL PASS (8cc368fd009b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "8cc368fd009b291e0cca8ee83f27f12e4bc7ff2e25e6380ce113bbfee0244db",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20055",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11697",
+      "title": "FPSQ: Flexible and Performant Segmented Queues with Lock-Free and Wait-Free Progress and Two-Level Index Access",
+      "domain": "Concurrent Data Structures & Progress Guarantees (cs.DC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_fpsq_segmented_queue_memory_bound/NOTE.md",
+      "summary": "Verifies FPSQ slot bound (4 + 4/B)N matching SCQD's 5N at B=4 and strictly dominating SCQD/LCRQ/LPRQ for B >= 5, plus |ibq| >= k*M progress reserve. Py ALL PASS (f101f78c0688) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f101f78c06880f525c66accad84fa1a72c4a79e18aa09d728f40d03106309ec7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20056",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11699",
+      "title": "Coherent covariance-scaled quantum random walks on an adaptive mesh",
+      "domain": "Quantum Monte Carlo & Adaptive Random Walks (quant-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_coherent_covariance_quantum_walk/NOTE.md",
+      "summary": "Verifies outer-product covariance pair-difference identity 1/(N-1) sum (x_i - mu)(x_i - mu)^T = 1/(N(N-1)) sum_{a<b} (x_a - x_b)(x_a - x_b)^T and ternary coin matching. Py ALL PASS (a748ebf7106e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a748ebf7106e8f54a56ee692680827bf797179b1659d777476f0945a087bf2aa",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T17:55:34Z",
-  "total_opportunities": 20058
+  "updated_at": "2026-12-08T18:03:53Z",
+  "total_opportunities": 20063
 }
