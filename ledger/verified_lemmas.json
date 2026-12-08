@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T18:49:07Z",
+  "updated_utc": "2026-12-08T18:52:57Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -429601,8 +429601,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "8d1286b54cc68a89f1424b98aeafaad782bd8f426a2aea5bbd06a0a513e3d441"
+    },
+    {
+      "id": "LEM-2026-12-08-946274160",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11592",
+      "name": "kish_two_gap",
+      "statement": "Exact Cauchy-Schwarz gap identity 2(a^2+b^2)-(a+b)^2=(a-b)^2 certifying Kish effective sample upper bound 1.",
+      "verifier": "contributions/2026-12-08_water_model_kish_effective_sample/verify_water_model_kish_effective_sample.py",
+      "lean_file": "contributions/2026-12-08_water_model_kish_effective_sample/lean/WaterModelKishEffectiveSample.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d51b2c8248c1f219943216c984a12aab329e83300e76d78f579c4a7f640beab8"
+    },
+    {
+      "id": "LEM-2026-12-08-477675539",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11597",
+      "name": "cdNum_le_den",
+      "statement": "Sharp interval enclosure -(N_F+N_B+N_R) <= N_F-N_B <= N_F+N_B+N_R proving CD_t in [-1, 1].",
+      "verifier": "contributions/2026-12-08_disruption_index_reference_bounds/verify_disruption_index_reference_bounds.py",
+      "lean_file": "contributions/2026-12-08_disruption_index_reference_bounds/lean/DisruptionIndexReferenceBounds.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "907e51e7fef2281780c423692ce42dc7e6bd16640272dae065f801b5bfbd2d73"
+    },
+    {
+      "id": "LEM-2026-12-08-382388292",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11598",
+      "name": "youdenDelta_upper",
+      "statement": "Sharp Youden J abstention separation interval bounds and constant-policy zero calibration.",
+      "verifier": "contributions/2026-12-08_egoidk_abstention_harmonic_bounds/verify_egoidk_abstention_harmonic_bounds.py",
+      "lean_file": "contributions/2026-12-08_egoidk_abstention_harmonic_bounds/lean/EgoidkAbstentionHarmonicBounds.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "fdcc14c75a5af0a4f1a04e6de73a1f36976ee423e42e548e0e1b0b117b334aa2"
+    },
+    {
+      "id": "LEM-2026-12-08-833672894",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11599",
+      "name": "indR_mul_indD_zero",
+      "statement": "Pointwise orthogonality of repair and damage indicator partitions driving exact NetMass conservation.",
+      "verifier": "contributions/2026-12-08_tool_selection_repair_net_mass/verify_tool_selection_repair_net_mass.py",
+      "lean_file": "contributions/2026-12-08_tool_selection_repair_net_mass/lean/ToolSelectionRepairNetMass.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e9bd27442b80d824e0715f980074dc3dc052441ce2c554c5b66b3f5306555ff8"
+    },
+    {
+      "id": "LEM-2026-12-08-879563020",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11600",
+      "name": "spindownMag_double_spin",
+      "statement": "Cubic angular-velocity octic scaling law and magnetic-field decay bracket for PWN spindown luminosity.",
+      "verifier": "contributions/2026-12-08_pulsar_wind_nebula_spindown_power/verify_pulsar_wind_nebula_spindown_power.py",
+      "lean_file": "contributions/2026-12-08_pulsar_wind_nebula_spindown_power/lean/PulsarWindNebulaSpindownPower.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "251c84804fcee09e6924572c8e5f579e695f815ef444f3805eead26195e74f2a"
     }
   ],
-  "updated_at": "2026-12-08T18:49:07Z",
-  "total_lemmas": 38430
+  "updated_at": "2026-12-08T18:52:57Z",
+  "total_lemmas": 38435
 }

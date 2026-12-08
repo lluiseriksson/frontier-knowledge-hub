@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T18:49:07Z",
+  "updated_utc": "2026-12-08T18:52:57Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -190712,8 +190712,73 @@
       "certificate_sha256": "8d1286b54cc68a89f1424b98aeafaad782bd8f426a2aea5bbd06a0a513e3d441",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20102",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11592",
+      "title": "LLM agents refine a single-site water model",
+      "domain": "Molecular Potential Reweighting & Kish Effective Sample Size (cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_water_model_kish_effective_sample/NOTE.md",
+      "summary": "Verifies Kish effective sample ratio f = (sum w_k)^2/(N sum w_k^2) in [1/N, 1], Cauchy-Schwarz gap 2(a^2+b^2)-(a+b)^2=(a-b)^2, and coordination hinge. Py ALL PASS (d51b2c8248c1) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d51b2c8248c1f219943216c984a12aab329e83300e76d78f579c4a7f640beab8",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20103",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11597",
+      "title": "The disruption index measures reference counts, not breakthroughs",
+      "domain": "Scientometrics & Disruption Index Dilution (cs.DL, cs.SI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_disruption_index_reference_bounds/NOTE.md",
+      "summary": "Verifies disruption index enclosure CD_t = (N_F-N_B)/(N_F+N_B+N_R) in [-1, 1], N_R reference-count dilution, and clamped reference normalization. Py ALL PASS (907e51e7fef2) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "907e51e7fef2281780c423692ce42dc7e6bd16640272dae065f801b5bfbd2d73",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20104",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11598",
+      "title": "EgoIDK: Benchmarking Abstention under Missing Visual Evidence in Egocentric Videos",
+      "domain": "Egocentric Video Abstention & Harmonic Evaluation (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_egoidk_abstention_harmonic_bounds/NOTE.md",
+      "summary": "Verifies Youden abstention separation Delta = Abst_U - Abst_A in [-1, 1], Cov_A = 1 - Abst_A conservation, and HM <= AM overall score bound. Py ALL PASS (fdcc14c75a5a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "fdcc14c75a5af0a4f1a04e6de73a1f36976ee423e42e548e0e1b0b117b334aa2",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20105",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11599",
+      "title": "Beyond Error Detection: Uncertainty Reveals Repairability at Tool-Selection Boundaries",
+      "domain": "Tool-Selection Repairability & Spend Conservation (cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_tool_selection_repair_net_mass/NOTE.md",
+      "summary": "Verifies repair/regression mutual exclusion R*D=0, Net(Q)=m_R-m_D=mean(C_s-C_b) conservation, and Spend+Saving=1 partition. Py ALL PASS (e9bd27442b80) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e9bd27442b80d824e0715f980074dc3dc052441ce2c554c5b66b3f5306555ff8",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20106",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11600",
+      "title": "Generating a synthetic population of gamma-ray pulsar wind nebulae and halos",
+      "domain": "Pulsar Wind Nebula Astrophysics & Dipole Spindown (astro-ph.HE)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_pulsar_wind_nebula_spindown_power/NOTE.md",
+      "summary": "Verifies dipole spindown K B^2 Omega^3 octic doubling law, magnetic decay bounds B(t) in [B_min, B_0], and PWN expansion exponents 6/5 > 1 > 3/10. Py ALL PASS (251c84804fce) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "251c84804fcee09e6924572c8e5f579e695f815ef444f3805eead26195e74f2a",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T18:49:07Z",
-  "total_opportunities": 20108
+  "updated_at": "2026-12-08T18:52:57Z",
+  "total_opportunities": 20113
 }
