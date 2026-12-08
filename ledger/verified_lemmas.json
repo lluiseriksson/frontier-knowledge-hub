@@ -415371,6 +415371,66 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "4458be2361f1749b1905ff2af1c0bbd5e0f9d55d2e9e286cf34f9722d4a73ddd"
+    },
+    {
+      "id": "LEM-2026-12-08-333317054",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11175",
+      "name": "kron_antidiag_bound",
+      "statement": "a + b < d -> h + t < n -> kronRow n a h + kronCol n b t + 1 <= d * n alongside kron_upper_tri_combined formalizes Kronecker zero-pattern inheritance.",
+      "verifier": "contributions/2026-12-08_kronecker_border_regular_matrices/verify_kronecker_border_regular_matrices.py",
+      "lean_file": "contributions/2026-12-08_kronecker_border_regular_matrices/KroneckerBorderRegularMatrices",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "873ad65be515276fd52e45d9e48adaebb4b0a7d4a2895e2dd3d6bbca83344400"
+    },
+    {
+      "id": "LEM-2026-12-08-333317055",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11152",
+      "name": "commut_matrix_block_conj_size",
+      "statement": "n * (m * n) * m = (n * m) * (n * m) alongside s3_braid_relation and ts_dim_canonical_square formalizes Tracy-Singh block conjugation.",
+      "verifier": "contributions/2026-12-08_tracy_singh_virtual_braids/verify_tracy_singh_virtual_braids.py",
+      "lean_file": "contributions/2026-12-08_tracy_singh_virtual_braids/TracySinghVirtualBraids",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c9491fda6c943680cbbe74770d3c34d853a73542cce8b7efb8d3cdccf5e0241a"
+    },
+    {
+      "id": "LEM-2026-12-08-333317056",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11149",
+      "name": "corner_sum_colors_eq_3",
+      "statement": "c0 < 3 -> c1 < 3 -> c2 < 3 -> c0 != c1 -> c0 != c2 -> c1 != c2 -> c0 + c1 + c2 = 3 alongside corner_distinct_01/02/12 certifies corner trichotomy.",
+      "verifier": "contributions/2026-12-08_erdos_168_three_smooth_density/verify_erdos_168_three_smooth_density.py",
+      "lean_file": "contributions/2026-12-08_erdos_168_three_smooth_density/Erdos168ThreeSmoothDensity",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c46e4a55c572ad04d85781a31c54f9cd62a099a7e548b393f471e5b9336ce887"
+    },
+    {
+      "id": "LEM-2026-12-08-333317057",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11136",
+      "name": "rank_oracle_lower_le_upper",
+      "statement": "ceilHalf n <= floorHalfPlusOne n alongside rank_oracle_odd_tight and l_sq_cutoff_monotone_2 formalizes Rota oracle and gcd thresholds.",
+      "verifier": "contributions/2026-12-08_rota_prime_characteristic_basis/verify_rota_prime_characteristic_basis.py",
+      "lean_file": "contributions/2026-12-08_rota_prime_characteristic_basis/RotaPrimeCharacteristicBasis",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "68b0e1018bd1da6e63ef68f7573375d479345eafff22e0b66f1d7e47d856e7ae"
+    },
+    {
+      "id": "LEM-2026-12-08-333317058",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11108",
+      "name": "heisenberg_assoc_clean",
+      "statement": "(c1 + c2 + w12) + c3 + (w13 + w23) = c1 + (c2 + c3 + w23) + (w12 + w13) alongside wedgePair_bilinear_left and binom_twice_even formalizes S(V).",
+      "verifier": "contributions/2026-12-08_limit_variety_exponent_p_squared/verify_limit_variety_exponent_p_squared.py",
+      "lean_file": "contributions/2026-12-08_limit_variety_exponent_p_squared/LimitVarietyExponentPSquared",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "163d9fa332c6c4d3645c6004b207e69fe13c9e963b89724691b80dcea5453274"
     }
   ],
   "updated_at": "2026-12-08T07:43:19Z",
