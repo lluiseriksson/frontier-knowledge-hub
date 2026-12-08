@@ -393511,6 +393511,66 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "2687186eef7d3da9a52e12d9bc33a1efc1bc215d00f2e7e957b27df0d22a1333"
+    },
+    {
+      "id": "LEM-2026-12-08-333316864",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.08564",
+      "name": "f_ruler_single_gap_weight_pos",
+      "statement": "For integer exponent a >= 1 and step length h < r < 2h, 2*(r - h) < r and 2 <= 2^a imply r^a - 2*(r - h)^a > 0 identically.",
+      "verifier": "contributions/2026-12-08_polynomial_f_ruler_asymptotics/verify_polynomial_f_ruler_asymptotics.py",
+      "lean_file": "contributions/2026-12-08_polynomial_f_ruler_asymptotics/PolynomialFRulerAsymptotics",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "aec9a4322769ec56abca951ba5c045dec9fa233eaabb6a0a4ce769511b833f6c"
+    },
+    {
+      "id": "LEM-2026-12-08-333316865",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.08541",
+      "name": "branching_segment_swap_factor",
+      "statement": "Swapping bridging segments c1 < c2 changes total connected subtrees by (c2 - c1)*(C - A)*(B - 1) > 0 for C > A and B > 1.",
+      "verifier": "contributions/2026-12-08_subtree_count_branching_trees/verify_subtree_count_branching_trees.py",
+      "lean_file": "contributions/2026-12-08_subtree_count_branching_trees/SubtreeCountBranchingTrees",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0119da6eabbb2752efd3d16287b964c29198aa08c0e3e40c59de1d89ce5b573b"
+    },
+    {
+      "id": "LEM-2026-12-08-333316866",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.08509",
+      "name": "pons_batle_aux_arc_balance",
+      "statement": "For 1 <= n and r <= n, A(X,r) has 2*n vertices and 1 + 2*(n-1) + r = 2*n + r - 1 arcs matching Pons-Batle word length + 1.",
+      "verifier": "contributions/2026-12-08_tree_child_pons_batle_bijection/verify_tree_child_pons_batle_bijection.py",
+      "lean_file": "contributions/2026-12-08_tree_child_pons_batle_bijection/TreeChildPonsBatleBijection",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "883c8b90477a8b0445b459efb9844c225feb7b1ae2ad3515038a58d1d5542d23"
+    },
+    {
+      "id": "LEM-2026-12-08-333316867",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.08507",
+      "name": "k22_weighted_antimagic_obstruction",
+      "statement": "Every distinct unweighted labeling of K_{2,2} over [4] yields shores {3,7} and {4,6}, forcing a collision upon adding unit weight to a shore.",
+      "verifier": "contributions/2026-12-08_weighted_antimagic_deg_seven/verify_weighted_antimagic_deg_seven.py",
+      "lean_file": "contributions/2026-12-08_weighted_antimagic_deg_seven/WeightedAntimagicDegSeven",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0a51a3b81b8fac3fa3e4c04bb1ea517e8c82e0669f4d433547d4db3a60946b6c"
+    },
+    {
+      "id": "LEM-2026-12-08-333316868",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.08506",
+      "name": "spde_c_beta_zero_exact_quarter",
+      "statement": "For all x >= 0, 4*x <= (1 + x)^2 (equality at x=1), fixing C_0 = 1/4 in the Markov rare-event noise threshold p_K in (0,1).",
+      "verifier": "contributions/2026-12-08_superlinear_spde_euler_divergence/verify_superlinear_spde_euler_divergence.py",
+      "lean_file": "contributions/2026-12-08_superlinear_spde_euler_divergence/SuperlinearSpdeEulerDivergence",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "4d2d928454e34e6a697c4de697ee1dabfae8156cb175145a5e8aafc0ce9c791d"
     }
   ],
   "updated_at": "2026-12-08T00:32:45Z",
