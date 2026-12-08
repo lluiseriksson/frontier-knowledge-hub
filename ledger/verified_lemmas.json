@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T19:53:17Z",
+  "updated_utc": "2026-12-08T19:58:23Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -440171,8 +440171,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "b2cde7aa2282e9f535ad3725e2f6c0648a17f2a9800f303abe44f14f51361979"
+    },
+    {
+      "id": "LEM-2026-12-08-397447494",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11465",
+      "name": "wots_checksum_strict_drop2",
+      "statement": "Strict monotone checksum drop forcing WOTS+ threshold signature vector incomparability.",
+      "verifier": "contributions/2026-12-08_winternitz_checksum_incomparability/verify_winternitz_checksum_incomparability.py",
+      "lean_file": "contributions/2026-12-08_winternitz_checksum_incomparability/lean/WinternitzChecksumIncomparability.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "204e8aed3c3cc9227452f4a6d3e87ebfa1a684576266fc73fa38f0510bc8fd61"
+    },
+    {
+      "id": "LEM-2026-12-08-637250637",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11471",
+      "name": "fieExists_implies_cond",
+      "statement": "Exact two-stage full-information equivalence characterization k* <= k1 or k2 = k*.",
+      "verifier": "contributions/2026-12-08_double_votes_jury_threshold/verify_double_votes_jury_threshold.py",
+      "lean_file": "contributions/2026-12-08_double_votes_jury_threshold/lean/DoubleVotesJuryThreshold.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3ef0312223afe57adb6b5b3ae15f1d39e0779a18368d154c9095b47ebd8ad612"
+    },
+    {
+      "id": "LEM-2026-12-08-872245980",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11463",
+      "name": "clampedDrop_mono_empty",
+      "statement": "Monotone nonnegative deletion importance clamping max(C_empty - C_M, 0) for causal token retention.",
+      "verifier": "contributions/2026-12-08_causalvit_pair_geometry_drop/verify_causalvit_pair_geometry_drop.py",
+      "lean_file": "contributions/2026-12-08_causalvit_pair_geometry_drop/lean/CausalVitPairGeometryDrop.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "57f8e986cb65ac2ba3b8a739e73340c89c93bc95247ef86b5ba431562ce7da8f"
+    },
+    {
+      "id": "LEM-2026-12-08-384196754",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11458",
+      "name": "zTau_step_diff",
+      "statement": "Exact constant-velocity path difference z(t2) - z(t1) = (t2 - t1)(y - eps) in ACUC-FM.",
+      "verifier": "contributions/2026-12-08_flow_matching_linear_path_invariance/verify_flow_matching_linear_path_invariance.py",
+      "lean_file": "contributions/2026-12-08_flow_matching_linear_path_invariance/lean/FlowMatchingLinearPathInvariance.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "881adc07abb05214d3dfba0e0a7c0e9a5016cbe338fb7d6fd2f6e775ad799078"
+    },
+    {
+      "id": "LEM-2026-12-08-927622855",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11457",
+      "name": "blendY_finite_diff",
+      "statement": "Exact discrete training-path differential decomposition with second-order dlam * (dC - dU) remainder.",
+      "verifier": "contributions/2026-12-08_lecat_path_differential_identity/verify_lecat_path_differential_identity.py",
+      "lean_file": "contributions/2026-12-08_lecat_path_differential_identity/lean/LecatPathDifferentialIdentity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "590ebcbd5d0f44dd9eaccf4d298c0613072f7aa496dc041b5157cc65504abf2d"
     }
   ],
-  "updated_at": "2026-12-08T19:53:17Z",
-  "total_lemmas": 39385
+  "updated_at": "2026-12-08T19:58:23Z",
+  "total_lemmas": 39390
 }
