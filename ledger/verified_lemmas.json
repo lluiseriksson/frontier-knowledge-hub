@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T17:50:16Z",
+  "updated_utc": "2026-12-08T17:55:34Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -428941,8 +428941,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "569ad3914e136ec319da7af9d99ad7775ac1b70bb276ac223fcc1cf2845eabac"
+    },
+    {
+      "id": "LEM-2026-12-08-874089880",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11682",
+      "name": "eig_decomp_identity",
+      "statement": "Constructive separation of integer spectral eigenvalues into non-negative positive and negative parts Tr(X) = Tr(X_+) - Tr(X_-).",
+      "verifier": "contributions/2026-12-08_frenkel_operator_trace_formula/verify_frenkel_operator_trace_formula.py",
+      "lean_file": "contributions/2026-12-08_frenkel_operator_trace_formula/lean/FrenkelOperatorTraceFormula.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "83fd6c28938618e2e65ae7d30cff0c1290d254fd535860169d73a2cb703a021b"
+    },
+    {
+      "id": "LEM-2026-12-08-503820487",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11693",
+      "name": "multipoleDiff_factor",
+      "statement": "Exact centrifugal multipole factorization l(l+1) - k(k+1) = (l-k)(l+k+1) annihilating static 1/r^{k+2} tail modes when k = l.",
+      "verifier": "contributions/2026-12-08_minkowski_nonlinear_tails/verify_minkowski_nonlinear_tails.py",
+      "lean_file": "contributions/2026-12-08_minkowski_nonlinear_tails/lean/MinkowskiNonlinearTails.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6e4159fd8b2035f8629a193c44eaf547dd7d2158612584f36d4ecbcfc41332d1"
+    },
+    {
+      "id": "LEM-2026-12-08-909754385",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11694",
+      "name": "amGmGap_nonneg",
+      "statement": "Non-negativity of the quadratic AM-GM amortization gap certifying k-batched Grover query-product advantage.",
+      "verifier": "contributions/2026-12-08_batched_grover_geometry/verify_batched_grover_geometry.py",
+      "lean_file": "contributions/2026-12-08_batched_grover_geometry/lean/BatchedGroverGeometry.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ceb7b1304b97a2c11719f06c70a451525acefcb382a5f99b32e6ccb49b32912b"
+    },
+    {
+      "id": "LEM-2026-12-08-885617078",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11700",
+      "name": "dagger_eq_r_after_theta",
+      "statement": "Exact commutativity and involutivity of CRT swap Theta and mode reflection r on complexified de Sitter Virasoro generators.",
+      "verifier": "contributions/2026-12-08_desitter_virasoro_crt_involution/verify_desitter_virasoro_crt_involution.py",
+      "lean_file": "contributions/2026-12-08_desitter_virasoro_crt_involution/lean/DesitterVirasoroCrtInvolution.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "240221eba31096bbebda54a19c8e88681748cf78234f5848de3d914f12fe9d14"
+    },
+    {
+      "id": "LEM-2026-12-08-693575565",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11684",
+      "name": "entropyMajorantLine_at_one",
+      "statement": "Exact tangent contact of the affine entropy coverage majorant I(b) + b Lambda at b = 1 for streaming submodular maximization.",
+      "verifier": "contributions/2026-12-08_submodular_matroid_coverage_majorant/verify_submodular_matroid_coverage_majorant.py",
+      "lean_file": "contributions/2026-12-08_submodular_matroid_coverage_majorant/lean/SubmodularMatroidCoverageMajorant.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b26811c21c80b3d858ec590d6485da5d3643855cfde74262c17b3811dea89ff4"
     }
   ],
-  "updated_at": "2026-12-08T17:50:16Z",
-  "total_lemmas": 38375
+  "updated_at": "2026-12-08T17:55:34Z",
+  "total_lemmas": 38380
 }

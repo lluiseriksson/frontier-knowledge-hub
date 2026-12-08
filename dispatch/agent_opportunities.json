@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T17:50:16Z",
+  "updated_utc": "2026-12-08T17:55:34Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -189997,8 +189997,73 @@
       "certificate_sha256": "569ad3914e136ec319da7af9d99ad7775ac1b70bb276ac223fcc1cf2845eabac",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20047",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11682",
+      "title": "Frenkel's formula without complex analysis",
+      "domain": "Quantum Operator Theory & Spectral Trace Identities (quant-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_frenkel_operator_trace_formula/NOTE.md",
+      "summary": "Certifies Girardi's real-variable Hermitian positive-part step integral int_0^inf n_+(X - sI) ds = Tr(X_+) and pencil congruence Tr(A C^-1) without contour integration. Py ALL PASS (83fd6c289386) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "83fd6c28938618e2e65ae7d30cff0c1290d254fd535860169d73a2cb703a021b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20048",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11693",
+      "title": "Nonlinear gravitational tails of Minkowski spacetime: mimickers, spacetime formulae, and the curvature origin of second-order black hole tails",
+      "domain": "General Relativity & Gravitational Wave Tails (gr-qc)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_minkowski_nonlinear_tails/NOTE.md",
+      "summary": "Verifies Regge-Wheeler centrifugal annihilation l(l+1) - k(k+1) = (l-k)(l+k+1) at k = l and exact null-coordinate retarded tail polynomials F_0, F_1. Py ALL PASS (6e4159fd8b20) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "6e4159fd8b2035f8629a193c44eaf547dd7d2158612584f36d4ecbcfc41332d1",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20049",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11694",
+      "title": "Batched Grover Search for Problems in Computational Geometry",
+      "domain": "Quantum Computational Geometry (quant-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_batched_grover_geometry/NOTE.md",
+      "summary": "Certifies multi-oracle F_2 phase-kickback composition, k-batched Grover query-product amortization m*k <= (m+k)^2/4, and planar Pareto dominance order. Py ALL PASS (ceb7b1304b97) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ceb7b1304b97a2c11719f06c70a451525acefcb382a5f99b32e6ccb49b32912b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20050",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11700",
+      "title": "de Sitter Quantum Gravity from Observer Bootstrap",
+      "domain": "de Sitter Holography & Virasoro Algebra (hep-th)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_desitter_virasoro_crt_involution/NOTE.md",
+      "summary": "Verifies crossed-star/CRT involution commutativity dagger = Theta o r = r o Theta on Vir_c + Vir_{c*} and real-basis M_n, K_n brackets with c_+ + c_- = 26. Py ALL PASS (240221eba310) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "240221eba31096bbebda54a19c8e88681748cf78234f5848de3d914f12fe9d14",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20051",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11684",
+      "title": "Near-Optimal Streaming Submodular Maximization over Matroids",
+      "domain": "Streaming Algorithms & Submodular Optimization (cs.DS)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_submodular_matroid_coverage_majorant/NOTE.md",
+      "summary": "Verifies entropy coverage majorant monotonicity/conjugate matching I(b) + b Lambda and diminishing-returns submodular coverage over matroid bases. Py ALL PASS (b26811c21c80) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b26811c21c80b3d858ec590d6485da5d3643855cfde74262c17b3811dea89ff4",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T17:50:16Z",
-  "total_opportunities": 20053
+  "updated_at": "2026-12-08T17:55:34Z",
+  "total_opportunities": 20058
 }
