@@ -404321,6 +404321,66 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "899c39b0e6d3ce694b1075b20d5f23f85a660c181fe7e81b8440820f4dee8add"
+    },
+    {
+      "id": "LEM-2026-12-08-333316949",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.09781",
+      "name": "higher_baseline_less_headroom",
+      "statement": "s1 < s2 -> s2 <= C -> remainingHeadroom C s2 < remainingHeadroom C s1 formalizes strict headroom compression near saturation.",
+      "verifier": "contributions/2026-12-08_prompt_dpo_plateau_calibration/verify_prompt_dpo_plateau_calibration.py",
+      "lean_file": "contributions/2026-12-08_prompt_dpo_plateau_calibration/PromptDpoPlateauCalibration",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "658d6b2cb8c32ad575d52576962cf3371ab3c27ad37b8079adf33146b44550a6"
+    },
+    {
+      "id": "LEM-2026-12-08-333316950",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.09772",
+      "name": "frechet_hoeffding_bracket_2d",
+      "statement": "u <= D -> v <= D -> frechetLower2D D u v <= frechetUpper2D u v proves canonical Frechet-Hoeffding marginal bracketing on integer-cleared copula grids.",
+      "verifier": "contributions/2026-12-08_compound_copulas_theory/verify_compound_copulas_theory.py",
+      "lean_file": "contributions/2026-12-08_compound_copulas_theory/CompoundCopulasTheory",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6803046b41d2884a9bd0bd1b7fb5550e7981b69be5d4cc9638d22b02ec187243"
+    },
+    {
+      "id": "LEM-2026-12-08-333316951",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.09758",
+      "name": "p1xp1_same_c1_strict_c2",
+      "statement": "O(1,0)+O(0,1) vs nef-ordered O(1,1)+O on P^1xP^1 share identical c1=(1,1) while satisfying strict c2 separation 0 < 1.",
+      "verifier": "contributions/2026-12-08_toric_chern_splitting_criterion/verify_toric_chern_splitting_criterion.py",
+      "lean_file": "contributions/2026-12-08_toric_chern_splitting_criterion/ToricChernSplittingCriterion",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2ad754cf074322d987bd42aeed1aea0ad2fce9a796d5c89f9768b0c881912291"
+    },
+    {
+      "id": "LEM-2026-12-08-333316952",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.09759",
+      "name": "threshold_chain_strictly_ordered",
+      "statement": "Formalizes strict physical mass-splitting hierarchy across all six coupled Q=0, S=-2 ^1S_0 baryon-baryon thresholds including 5.55 MeV Xi0n-Xi-p isospin breaking.",
+      "verifier": "contributions/2026-12-08_coupled_channel_hdibaryon_poles/verify_coupled_channel_hdibaryon_poles.py",
+      "lean_file": "contributions/2026-12-08_coupled_channel_hdibaryon_poles/CoupledChannelHdibaryonPoles",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b02f6d0b1562909655a588ed43005b19a2da4cae6e883ce813569d2c42ff2582"
+    },
+    {
+      "id": "LEM-2026-12-08-333316953",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.09760",
+      "name": "non_inferiority_zero_false_accepts",
+      "statement": "nonInferiorityFalseAccepts < selectionSplitFalseAccepts /\\ selectionSplitFalseAccepts <= invalidQuantSubmissions proves 0/161 false accepts under disjoint NI gating.",
+      "verifier": "contributions/2026-12-08_oak_forge_verdict_integrity/verify_oak_forge_verdict_integrity.py",
+      "lean_file": "contributions/2026-12-08_oak_forge_verdict_integrity/OakForgeVerdictIntegrity",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b2f485fa569e9b6099c28e0c07cce9eef4e2460d8425d5ac0edb25b71ba292f5"
     }
   ],
   "updated_at": "2026-12-08T04:03:12Z",
