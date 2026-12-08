@@ -1,0 +1,10 @@
+# Contribution #1476: QSVM with NSGA-II Feature Map Search & Real-Overlap GEMM Fidelity Analysis
+
+- **Original Paper:** Jay Patel, Yaqi Han, Erin Li, Jamal Kawach, *Towards Real-World Solutions: QSVM with NSGA-II Feature Map Search for Imbalanced Classification*, [arXiv:2612.07788](https://arxiv.org/abs/2612.07788) (`quant-ph`)
+- **Verified Scope:**
+  1. **Real-Overlap GEMM Kernel vs. Exact Complex Quantum Fidelity:** The GPU GEMM kernel $K_{\mathrm{GEMM}} = \big(\Psi^{(\mathrm{Re})}\Psi^{(\mathrm{Re})\top} + \Psi^{(\mathrm{Im})}\Psi^{(\mathrm{Im})\top}\big)^2$ computes strictly the squared real part of inner products, whereas exact fidelity is $|\langle\phi(x)|\phi(x')\rangle|^2 = \big(\Psi^{(\mathrm{Re})}\Psi^{(\mathrm{Re})\top} + \Psi^{(\mathrm{Im})}\Psi^{(\mathrm{Im})\top}\big)^2 + \big(\Psi^{(\mathrm{Im})}\Psi^{(\mathrm{Re})\top} - \Psi^{(\mathrm{Re})}\Psi^{(\mathrm{Im})\top}\big)^2$. Hence $0 \le K_{\mathrm{GEMM}} \le K_{\mathrm{exact}} \le 1$, agreeing identically on diagonals and for real-valued statevectors while differing by the squared antisymmetric imaginary overlap $(\mathrm{Im}\langle\phi(x)|\phi(x')\rangle)^2 \ge 0$ in general complex circuits.
+  2. **Imbalance-Aware NSGA-II Parsimony–Performance Objective:** Coupling normalized circuit gate count $G/n_q$ with validation score $M = \mathrm{F1}$ yields $g = \frac{G}{n_q}(1 + M^2)$ shifted monotonically opposite to merit via nonpositive precision/recall threshold penalties $p = p_{\mathrm{prec}} + p_{\mathrm{rec}} \le 0$ ($M^\star = M + p$, $g^\star = g - p$).
+  3. **Complexity & Dataset Scale Accounting:** Statevector simulation costs $\mathcal{O}(NL2^n)$ time and $\mathcal{O}(N2^n)$ memory, followed by dense real GEMM kernel construction in $\mathcal{O}(N^2 2^n)$ time and $\mathcal{O}(N^2)$ storage ($N = 21{,}600$ training vs. $579:1$ test imbalance).
+- **Verification Artifacts:**
+  - Pure stdlib exact-rational Python verifier (`verify_nsga_qsvm_imbalanced_gram.py`, zero `float`).
+  - Zero-import constructive Lean 4.36.0 formalization (`lean/NsgaQsvmImbalancedGram.lean`, 20 theorems, `-DwarningAsError=true`, core axioms only).
