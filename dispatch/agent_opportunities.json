@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T21:29:30Z",
+  "updated_utc": "2026-12-08T21:40:01Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -196992,8 +196992,73 @@
       "certificate_sha256": "dc9b5e3e52951b7e9a09115080c0354eb063621188411cc455a2da6e777bd1a6",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20722",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11195",
+      "title": "Spectral limitations of stiff Darcy forcing in TRT lattice Boltzmann methods and a constructive pressure-consistent remedy",
+      "domain": "Two-Relaxation-Time LBM & Stiff Darcy Flows (physics.comp-ph, physics.flu-dyn)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_trt_lbm_palindromic_spectral_poly/NOTE.md",
+      "summary": "Verifies TRT-LBM palindromic interface spectral discriminant (1+st)^2 - (s+t)^2 = (1-s^2)(1-t^2) >= 0 and bounce-back eigenvalue annihilation. Py ALL PASS (7e56feb1ef20) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "7e56feb1ef20641a627f9e5dee54f19a0b415e46549393e7cf96380525bb1ff0",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20723",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11198",
+      "title": "Sheaf-Based Geometric Transport for Structure-Based Drug Design",
+      "domain": "O(3)-Equivariant Sheaf Geometric Transport (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_equivariant_radial_tangential_decomp/NOTE.md",
+      "summary": "Verifies O(3)-equivariant radial-tangential operator norm split (a*p + b*t)^2 = a^2 p^2 + b^2 t^2 (when p*t = 0) and sector monotonicity. Py ALL PASS (b48995e5259d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b48995e5259db50b87c1ef32471206f834fd6b9f5970d6678f3eca1c0379fc5f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20724",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11196",
+      "title": "SALT: Fail-Fast Session Admission for Prefix-Cached LLM Serving under Overload",
+      "domain": "Fail-Fast LLM Serving & Queueing Theory (cs.DC, cs.LG, cs.PF)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_salt_llm_overload_drain_bound/NOTE.md",
+      "summary": "Verifies SALT overload drain rate conservation W*mu*(1-rho_W) = W*mu - lam_lo, linear backlog monotonicity, and TTL idle budget min(z, h). Py ALL PASS (3102cc7cb85c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "3102cc7cb85c0ecba673fd43b6ca90631b4cba961e02691bea198ff200ffb9e3",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20725",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11193",
+      "title": "Adversarial Vulnerabilities of Neural Audio Codecs in Waveform Reconstruction and Downstream Tasks",
+      "domain": "Adversarial Neural Audio Codecs & STFT Metrics (cs.SD, cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_audio_codec_cosine_projection_bound/NOTE.md",
+      "summary": "Verifies L_inf PGD box projection clamping in [-eps, eps], odd reflection symmetry, STFT reconstruction residual shift invariance, and Cauchy-Schwarz cosine slack. Py ALL PASS (364569fc4b28) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "364569fc4b28862672502d2f91dc070cc92032be17f638a73d95bfd8ff296822",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20726",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11200",
+      "title": "Search for a new spin-dependent short-range interaction at the nanometer scale using Whispering Gallery States of neutrons",
+      "domain": "Neutron Whispering Gallery States & Short-Range Gravity (nucl-ex, hep-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_neutron_wgs_centrifugal_barrier/NOTE.md",
+      "summary": "Verifies centrifugal effective potential m v^2 z / R velocity-inversion symmetry, depth monotonicity, interior vs exterior sign separation, and probability normalization. Py ALL PASS (87f258d43b1c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "87f258d43b1c03eaba28ea3448ad709eaef60225eda6960d6b2ef9f763c356e0",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T21:29:30Z",
-  "total_opportunities": 20728
+  "updated_at": "2026-12-08T21:40:01Z",
+  "total_opportunities": 20733
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T21:29:30Z",
+  "updated_utc": "2026-12-08T21:40:01Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -441491,8 +441491,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "dc9b5e3e52951b7e9a09115080c0354eb063621188411cc455a2da6e777bd1a6"
+    },
+    {
+      "id": "LEM-2026-12-08-765900308",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11195",
+      "name": "discQ_eq_factored",
+      "statement": "Exact discriminant factorization (1 + s*t)^2 - (s + t)^2 = (1 - s^2)*(1 - t^2) for TRT-LBM palindromic interface polynomials.",
+      "verifier": "contributions/2026-12-08_trt_lbm_palindromic_spectral_poly/verify_trt_lbm_palindromic_spectral_poly.py",
+      "lean_file": "contributions/2026-12-08_trt_lbm_palindromic_spectral_poly/lean/TrtLbmPalindromicSpectralPoly.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "7e56feb1ef20641a627f9e5dee54f19a0b415e46549393e7cf96380525bb1ff0"
+    },
+    {
+      "id": "LEM-2026-12-08-791150199",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11198",
+      "name": "opNorm2_eq_pythOrth",
+      "statement": "Exact Pythagorean split for O(3)-equivariant radial-tangential transport kernels alpha P^|| + beta P^perp.",
+      "verifier": "contributions/2026-12-08_equivariant_radial_tangential_decomp/verify_equivariant_radial_tangential_decomp.py",
+      "lean_file": "contributions/2026-12-08_equivariant_radial_tangential_decomp/lean/EquivariantRadialTangentialDecomp.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b48995e5259db50b87c1ef32471206f834fd6b9f5970d6678f3eca1c0379fc5f"
+    },
+    {
+      "id": "LEM-2026-12-08-657394324",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11196",
+      "name": "ttlCharge_shift",
+      "statement": "Shift equivariance min(z + c, h + c) = min(z, h) + c and overload drain rate conservation for SALT LLM session admission.",
+      "verifier": "contributions/2026-12-08_salt_llm_overload_drain_bound/verify_salt_llm_overload_drain_bound.py",
+      "lean_file": "contributions/2026-12-08_salt_llm_overload_drain_bound/lean/SaltLlmOverloadDrainBound.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3102cc7cb85c0ecba673fd43b6ca90631b4cba961e02691bea198ff200ffb9e3"
+    },
+    {
+      "id": "LEM-2026-12-08-294205053",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11193",
+      "name": "boxClamp_odd",
+      "statement": "Odd reflection symmetry boxClamp(-x, eps) = -boxClamp(x, eps) and L_inf box monotonicity for PGD audio codec perturbations.",
+      "verifier": "contributions/2026-12-08_audio_codec_cosine_projection_bound/verify_audio_codec_cosine_projection_bound.py",
+      "lean_file": "contributions/2026-12-08_audio_codec_cosine_projection_bound/lean/AudioCodecCosineProjectionBound.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "364569fc4b28862672502d2f91dc070cc92032be17f638a73d95bfd8ff296822"
+    },
+    {
+      "id": "LEM-2026-12-08-625852500",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11200",
+      "name": "centPotNum_nonpos_interior",
+      "statement": "Velocity-evenness and interior non-positivity m*v^2*z <= 0 for the cylindrical neutron Whispering Gallery centrifugal potential.",
+      "verifier": "contributions/2026-12-08_neutron_wgs_centrifugal_barrier/verify_neutron_wgs_centrifugal_barrier.py",
+      "lean_file": "contributions/2026-12-08_neutron_wgs_centrifugal_barrier/lean/NeutronWgsCentrifugalBarrier.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "87f258d43b1c03eaba28ea3448ad709eaef60225eda6960d6b2ef9f763c356e0"
     }
   ],
-  "updated_at": "2026-12-08T21:29:30Z",
-  "total_lemmas": 39495
+  "updated_at": "2026-12-08T21:40:01Z",
+  "total_lemmas": 39500
 }
