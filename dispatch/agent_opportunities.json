@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T14:01:05Z",
+  "updated_utc": "2026-12-08T14:06:53Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -187917,8 +187917,73 @@
       "certificate_sha256": "eaa4025e6742baaab154535caa2e9f6c349748d0b707724d92f01c0e39efb3d2",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19887",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11332",
+      "title": "State preparation by Grover-type amplification in dimension-reducing Hilbert spaces",
+      "domain": "Quantum Algorithms & Amplitude Amplification (quant-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_grover_amplification_dim_reducing/NOTE.md",
+      "summary": "Proves suffix-subspace preparation bounds (<= n-1 R_y, <= n(n-1)/2 H), Grover linear angle advance |(k|.)| <= (2m+1) sin theta_k, and exact [L, U] phase-tuning feasibility. Py ALL PASS (25b9e32b22f9) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "25b9e32b22f9a164c67b416dd91803d4aad9ff0adb852c0c7396c27d7161ffc8",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19888",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11358",
+      "title": "Posterior-Width UCB: Nearly Tight Bayesian Cumulative Regret Bound via Sharp Exploration Coefficient",
+      "domain": "Bayesian Optimization & Bandits (stat.ML)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_posterior_width_ucb_regret/NOTE.md",
+      "summary": "Establishes normalized polynomial covering (400 p/eps)^{2d}, rank-R_0 local information gain bound C[L_T + N u(r)], and sharp posterior-width UCB simultaneous regret bounds. Py ALL PASS (153a562d42b3) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "153a562d42b336ae902bbca0355c43d913d54934fec61af8934decbd14d7b28b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19889",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11309",
+      "title": "Reversing piles of two cards by adjacent transpositions: values of OEIS A013927 up to n=27",
+      "domain": "Enumerative Combinatorics & Sorting (math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_reversing_piles_adjacent_transpositions/NOTE.md",
+      "summary": "Verifies Winkler lower bound a(n) >= ceil(n(2n-1)/3), mod-3 residue tightness characterization n != 1 mod 3, and potential balance Delta Psi = -3 + lam(z) + lam(w). Py ALL PASS (dad9d3949cba) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "dad9d3949cbae1ac54b78584da51c4c4b1d3311cf40170b502b366b103daf0a0",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19890",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11324",
+      "title": "An Exponential Lower Bound on the Migration Factor for Online Makespan Scheduling",
+      "domain": "Online Scheduling & Lower Bounds (cs.DS)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_migration_factor_makespan_scheduling/NOTE.md",
+      "summary": "Proves (165/4) k (2^k - 1) > 2^k migration lower bound for (1+eps)-competitive makespan scheduling on 2^k-1 machines, ruling out poly(1/eps) migration families. Py ALL PASS (358c910d752c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "358c910d752cd37ecb2fe07a7810c231bf0c2837f5ef0cac3311fad39ff1a31a",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19891",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11307",
+      "title": "Gelfand-Shilov Operators and Quantum Time-Frequency Analysis",
+      "domain": "Functional Analysis & Time-Frequency Theory (math.FA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_gelfand_shilov_quantum_time_freq/NOTE.md",
+      "summary": "Establishes sharp STFT and Q_ST exponential decay transfer laws delta=eps/4 (s=1/2), delta < 2^{1-3/(2s)} eps (1/2<s<1), delta < 2^{-1/(2s)} eps (s>=1) under s+r >= 1. Py ALL PASS (7d74c28a6309) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "7d74c28a630915a655bfed4356b745c48e21a492af8cbd199e4a25a17cbd57c6",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T14:01:05Z",
-  "total_opportunities": 19893
+  "updated_at": "2026-12-08T14:06:53Z",
+  "total_opportunities": 19898
 }

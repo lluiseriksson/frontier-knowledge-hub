@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T14:01:05Z",
+  "updated_utc": "2026-12-08T14:06:53Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -427021,8 +427021,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "eaa4025e6742baaab154535caa2e9f6c349748d0b707724d92f01c0e39efb3d2"
+    },
+    {
+      "id": "LEM-2026-12-08-551121488",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11332",
+      "name": "rot_norm_sq_invariant",
+      "statement": "c*c + s*s = 1 -> (c*x - s*y)^2 + (s*x + c*y)^2 = x^2 + y^2 proving norm preservation across Grover phase rotations.",
+      "verifier": "contributions/2026-12-08_grover_amplification_dim_reducing/verify_grover_amplification_dim_reducing.py",
+      "lean_file": "contributions/2026-12-08_grover_amplification_dim_reducing/lean/GroverAmplificationDimReducing.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "25b9e32b22f9a164c67b416dd91803d4aad9ff0adb852c0c7396c27d7161ffc8"
+    },
+    {
+      "id": "LEM-2026-12-08-827242218",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11358",
+      "name": "ucb_regret_telescope",
+      "statement": "ucbScore muS beta sigS <= ucbScore muT beta sigT -> ucbScore muS beta sigS - lcbScore muT beta sigT <= regretEnvelope beta sigT.",
+      "verifier": "contributions/2026-12-08_posterior_width_ucb_regret/verify_posterior_width_ucb_regret.py",
+      "lean_file": "contributions/2026-12-08_posterior_width_ucb_regret/lean/PosteriorWidthUcbRegret.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "153a562d42b336ae902bbca0355c43d913d54934fec61af8934decbd14d7b28b"
+    },
+    {
+      "id": "LEM-2026-12-08-210731089",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11309",
+      "name": "winkler_mod2_div3_exact",
+      "statement": "winklerNum (3*q + 2) = 3 * ((3*q + 2) * (2*q + 1)) proving exact divisibility by 3 for the OEIS A013927 2 mod 3 residue class.",
+      "verifier": "contributions/2026-12-08_reversing_piles_adjacent_transpositions/verify_reversing_piles_adjacent_transpositions.py",
+      "lean_file": "contributions/2026-12-08_reversing_piles_adjacent_transpositions/lean/ReversingPilesAdjacentTranspositions.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "dad9d3949cbae1ac54b78584da51c4c4b1d3311cf40170b502b366b103daf0a0"
+    },
+    {
+      "id": "LEM-2026-12-08-576819965",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11324",
+      "name": "mig_beats_pow2_general",
+      "statement": "2 <= k -> migRhsFour k < migNum k proving (165/4)*k*(2^k - 1) > 2^k uniformly for all k >= 2.",
+      "verifier": "contributions/2026-12-08_migration_factor_makespan_scheduling/verify_migration_factor_makespan_scheduling.py",
+      "lean_file": "contributions/2026-12-08_migration_factor_makespan_scheduling/lean/MigrationFactorMakespanScheduling.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "358c910d752cd37ecb2fe07a7810c231bf0c2837f5ef0cac3311fad39ff1a31a"
+    },
+    {
+      "id": "LEM-2026-12-08-324344662",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11307",
+      "name": "regime_b_strict_for_lt_one",
+      "statement": "e < 2 -> regimeBCross e < -2 certifying strict sub-threshold separation between regimes 1/2 <= s < 1 and s >= 1.",
+      "verifier": "contributions/2026-12-08_gelfand_shilov_quantum_time_freq/verify_gelfand_shilov_quantum_time_freq.py",
+      "lean_file": "contributions/2026-12-08_gelfand_shilov_quantum_time_freq/lean/GelfandShilovQuantumTimeFreq.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "7d74c28a630915a655bfed4356b745c48e21a492af8cbd199e4a25a17cbd57c6"
     }
   ],
-  "updated_at": "2026-12-08T14:01:05Z",
-  "total_lemmas": 38215
+  "updated_at": "2026-12-08T14:06:53Z",
+  "total_lemmas": 38220
 }
