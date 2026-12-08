@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T11:15:25Z",
+  "updated_utc": "2026-12-08T11:23:47Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -416271,8 +416271,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "75a6ffebcae91d47700cf4d390b663d304a3e28e90b20c0e53bd94a3bb1420af"
+    },
+    {
+      "id": "LEM-2026-12-08-106971268",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11595",
+      "name": "k_r_edge_identity",
+      "statement": "r * (r - 1) - 2 = (r + 1) * (r - 2) governing K_r 2-density and container threshold increments.",
+      "verifier": "contributions/2026-12-08_universality_random_graphs_containers/verify_universality_random_graphs_containers.py",
+      "lean_file": "contributions/2026-12-08_universality_random_graphs_containers/lean/UniversalityRandomGraphsContainers.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "54894a24ec6c5bd515287221245a77f47d2e121b24bccb4e0240fc0d7766918d"
+    },
+    {
+      "id": "LEM-2026-12-08-725315804",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11594",
+      "name": "signature_sum_eq_n",
+      "statement": "Exact signature partition k + (n - k) = n for PSL(n, R) Anosov surface representations.",
+      "verifier": "contributions/2026-12-08_genus_two_surface_subgroups_psln/verify_genus_two_surface_subgroups_psln.py",
+      "lean_file": "contributions/2026-12-08_genus_two_surface_subgroups_psln/lean/GenusTwoSurfaceSubgroupsPsln.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "18158c282d449613168a2dbcceaab49104712521e9695952c888dcf9fad21ea8"
+    },
+    {
+      "id": "LEM-2026-12-08-667861153",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11590",
+      "name": "case1_last_index_eq",
+      "statement": "selectorIndexCase1 n i (m - 1) d <= 2 * n bounding factorial block selector indices under m * d = n.",
+      "verifier": "contributions/2026-12-08_nonconservativity_ct_minus_ps/verify_nonconservativity_ct_minus_ps.py",
+      "lean_file": "contributions/2026-12-08_nonconservativity_ct_minus_ps/lean/NonconservativityCtMinusPs.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "21b5f47eba78ccb465aca4d058b88f7ba15625c5d8358f3a5e981f7e198e4262"
+    },
+    {
+      "id": "LEM-2026-12-08-252247123",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11584",
+      "name": "connected_sum_euler",
+      "statement": "Exact Euler characteristic connected-sum relation and quadratic form Z/4Z parity constraints.",
+      "verifier": "contributions/2026-12-08_four_manifolds_free_pi2_k_invariant/verify_four_manifolds_free_pi2_k_invariant.py",
+      "lean_file": "contributions/2026-12-08_four_manifolds_free_pi2_k_invariant/lean/FourManifoldsFreePi2KInvariant.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "63d7472c6a3ba3598dee45ba056ca6e9e1dbb88fdc3db68e22c79a5c9717cd1e"
+    },
+    {
+      "id": "LEM-2026-12-08-667445694",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11577",
+      "name": "beta_branch_factorization",
+      "statement": "betaBranchDiffScaled d u = (2 * u - d) * (u - 3 * d) governing the sublinear thin-film rupture crossover at n = 1/2.",
+      "verifier": "contributions/2026-12-08_thin_film_rupture_sublinear/verify_thin_film_rupture_sublinear.py",
+      "lean_file": "contributions/2026-12-08_thin_film_rupture_sublinear/lean/ThinFilmRuptureSublinear.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f59a3110aee29a52f0d259c6af1b478893e0b25f6da925c65387c0732a2274ee"
     }
   ],
-  "updated_at": "2026-12-08T11:15:25Z",
-  "total_lemmas": 37245
+  "updated_at": "2026-12-08T11:23:47Z",
+  "total_lemmas": 37250
 }
