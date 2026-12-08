@@ -1,0 +1,10 @@
+# Unique Factorization for Free & Tensor Products of $\mathrm{II}_1$ Factors Without Separable Masas (`arXiv:2612.10979`)
+
+- **Paper:** *Unique factorization theorems for free and tensor products of type $\mathrm{II}_1$ factors without separable masas* — Minghui Ma (`math.OA`).
+- **Core results verified:**
+  1. **Arbitrary-index free-product unique factorization (`Theorem 1.1` / `Theorem 1.2`):** Resolves Problem 50 in Kunnawalkam Elayavalli's list by proving that for type $\mathrm{II}_1$ factors without separable masas (in particular ultraproducts $\mathcal M^\omega$), any isomorphism $\ast_{i\in I} \mathcal M_i \to \ast_{j\in J} \mathcal N_j$ induces a unique bijection $\sigma: I \to J$ and unitary conjugacy $u_i \Phi(\mathcal M_i) u_i^* = \mathcal N_{\sigma(i)}$ ($(\mathcal M^\omega)^{\ast \kappa} \not\cong (\mathcal M^\omega)^{\ast \lambda}$ for distinct $\kappa \ne \lambda$).
+  2. **Tensor factorization & finite Jones index scaling (`Theorem 1.2`, `Theorem 3.2`):** For finite tensor products of finite-index subfactors $\mathcal M_i \subseteq \mathcal P_i$ with property `(HC)` (Haar conjugacy), every factorization $\bigotimes_{i=1}^m \mathcal M_i \cong \bigotimes_{j=1}^n \mathcal N_j$ satisfies $n \le m$, partitions $[m] = \bigsqcup_{j=1}^n I_j$, and balances positive amplification factors $\prod_{j=1}^n \lambda_j = 1$.
+  3. **Radial UCP monotonicity & independent symmetry separation (`eq. (2.1)`, `Lemma 3.1`, `Lemma 3.2`):** Verified tracial alternating word orthogonality $\tau(x_1 \cdots x_n) = 0$ on faithful finite matrix models, monotone radial contraction $\|m_\rho(x)\|_2 \le \|m_\eta(x)\|_2 \le \|x\|_2$ ($0 < \rho \le \eta < 1$), and $L^2$-orthogonality $\|\xi s_n - s_m \xi\|_2^2 = 2\|\xi\|_2^2 - 2\operatorname{Re}\langle \xi, T_{m,n}\xi\rangle$ on trace-zero commuting symmetry algebras.
+- **Artifacts:**
+  - Exact rational radial-map, symmetry-separation & amplification verifier: [verify_ultrapower_free_tensor_factorization.py](./verify_ultrapower_free_tensor_factorization.py)
+  - Constructive `Init`-only Lean 4.36.0 proofs (20 theorems): [UltrapowerFreeTensorFactorization.lean](./lean/UltrapowerFreeTensorFactorization.lean)
