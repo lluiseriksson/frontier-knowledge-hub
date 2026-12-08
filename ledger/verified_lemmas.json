@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T12:47:13Z",
+  "updated_utc": "2026-12-08T12:52:28Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -426241,8 +426241,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "114ad2e3df762c2f92dc08a5046ed20e362b4d4eb7a0b0fe65c832f772ccd42f"
+    },
+    {
+      "id": "LEM-2026-12-08-386302473",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11539",
+      "name": "quartic_le_circ",
+      "statement": "0 <= x2 -> 0 <= y2 -> quarticCurve x2 y2 <= circQuartic x2 y2 comparing quartic and Euclidean norms.",
+      "verifier": "contributions/2026-12-08_positivity_matters_quartics_sextics/verify_positivity_matters_quartics_sextics.py",
+      "lean_file": "contributions/2026-12-08_positivity_matters_quartics_sextics/lean/PositivityMattersQuarticsSextics.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d56184ce23ac0b5c52e14772299ff0891c53bd68364ac52ff918e81087ee5cfa"
+    },
+    {
+      "id": "LEM-2026-12-08-973543297",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11543",
+      "name": "inner_shift_swap_12",
+      "statement": "innerLinkShift l12 l23 l31 = innerLinkShift l12 l31 l23 proving transposition symmetry of Akhmetiev M_L.",
+      "verifier": "contributions/2026-12-08_akhmetiev_link_invariant/verify_akhmetiev_link_invariant.py",
+      "lean_file": "contributions/2026-12-08_akhmetiev_link_invariant/lean/AkhmetievLinkInvariant.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "22d8b89b4b4d51421e2c61421bc2774ba5044dc8df8d3317012d3ea8d51c6778"
+    },
+    {
+      "id": "LEM-2026-12-08-868698708",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11535",
+      "name": "sep_two_attach_lt_k",
+      "statement": "1 <= k -> sepMaxTwoAttach k < k bounding 2-attachment components in tree separators.",
+      "verifier": "contributions/2026-12-08_universal_graphs_spanning_trees/verify_universal_graphs_spanning_trees.py",
+      "lean_file": "contributions/2026-12-08_universal_graphs_spanning_trees/lean/UniversalGraphsSpanningTrees.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1a3f04043ff863f03614cb6e4c6a0a9d6d17747a3bf0b3c554feb4b3c88bd58a"
+    },
+    {
+      "id": "LEM-2026-12-08-940768118",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11525",
+      "name": "empty_barrier_iff",
+      "statement": "2 * b > n -> residualDim n b < b establishing emptiness above the critical multiplicity bound.",
+      "verifier": "contributions/2026-12-08_hilbert_arnold_solution/verify_hilbert_arnold_solution.py",
+      "lean_file": "contributions/2026-12-08_hilbert_arnold_solution/lean/HilbertArnoldSolution.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "348e20caa2a61cd6edc92ea6a17759bc671ecb1c865ae66d8ae40b0ca1d66ccb"
+    },
+    {
+      "id": "LEM-2026-12-08-508997548",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11522",
+      "name": "closed_walk2_obstruction",
+      "statement": "x0 + d01 <= x1 -> x1 + d10 <= x0 -> walk2Weight d01 d10 <= 0 formalizing closed-walk infeasibility.",
+      "verifier": "contributions/2026-12-08_closed_walk_criteria_graphs/verify_closed_walk_criteria_graphs.py",
+      "lean_file": "contributions/2026-12-08_closed_walk_criteria_graphs/lean/ClosedWalkCriteriaGraphs.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6ada75e79d6d045577ee0fa9d15b915ef475541eeabc29028440441db92d5ad2"
     }
   ],
-  "updated_at": "2026-12-08T12:47:13Z",
-  "total_lemmas": 38150
+  "updated_at": "2026-12-08T12:52:28Z",
+  "total_lemmas": 38155
 }
