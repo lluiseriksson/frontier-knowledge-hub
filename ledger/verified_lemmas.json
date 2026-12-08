@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T10:55:15Z",
+  "updated_utc": "2026-12-08T11:00:14Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -416031,8 +416031,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "bc35036dcc4d4559d4bf6323b2fb87fe83a9263f5af254921e7023f3d50ddec4"
+    },
+    {
+      "id": "LEM-2026-12-08-121114533",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11678",
+      "name": "bott_periodicity_mod_8",
+      "statement": "(bottStabDim n k) % 8 = n % 8 for Bott 8-manifold stabilization M x B^k.",
+      "verifier": "contributions/2026-12-08_positive_scalar_curvature_higher_a_hat/verify_positive_scalar_curvature_higher_a_hat.py",
+      "lean_file": "contributions/2026-12-08_positive_scalar_curvature_higher_a_hat/lean/PositiveScalarCurvatureHigherAHat.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e2fd378d701db5a7c45f63381a263a388dc7b68b68025e64109b73e846f676f3"
+    },
+    {
+      "id": "LEM-2026-12-08-143511664",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11673",
+      "name": "prism_regular_degree_three",
+      "statement": "2 * numEdgesPrism = 3 * numVerticesPrism for the 6-vertex 9-edge triangular prism.",
+      "verifier": "contributions/2026-12-08_henson_graph_theta_rings/verify_henson_graph_theta_rings.py",
+      "lean_file": "contributions/2026-12-08_henson_graph_theta_rings/lean/HensonGraphThetaRings.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "cb67f8c3f5686ccb2b77f038bded625c675c2bd47889caa09fa6efe968b53deb"
+    },
+    {
+      "id": "LEM-2026-12-08-149845878",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11666",
+      "name": "kummer_mdr0_below_half",
+      "statement": "2 <= k -> 2 * kummerMdr0 n k < kummerLines n k - 1.",
+      "verifier": "contributions/2026-12-08_generalized_terao_21_lines_counterexample/verify_generalized_terao_21_lines_counterexample.py",
+      "lean_file": "contributions/2026-12-08_generalized_terao_21_lines_counterexample/lean/GeneralizedTerao21LinesCounterexample.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "eb68a59909145af7a653252568e1b9ce0fa4f6c7ff29635558830d401f54dd66"
+    },
+    {
+      "id": "LEM-2026-12-08-304721671",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11658",
+      "name": "domain_energy_l2_cancel",
+      "statement": "(e0 - e1) - (e0 - e2) = e2 - e1 for Balakrishnan energy difference across nested domains.",
+      "verifier": "contributions/2026-12-08_resolvent_pohozaev_spectral_fractional/verify_resolvent_pohozaev_spectral_fractional.py",
+      "lean_file": "contributions/2026-12-08_resolvent_pohozaev_spectral_fractional/lean/ResolventPohozaevSpectralFractional.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c3bc503067726d28eaaffbeec054dd4dcb7f73498997b03987c42f1c76649eec"
+    },
+    {
+      "id": "LEM-2026-12-08-387197588",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11653",
+      "name": "ballot_two_step_cancel",
+      "statement": "ballotStep (ballotStep h0 d1 z1) d2 z2 + 2 * (z1 + z2) = h0 + d1 + d2.",
+      "verifier": "contributions/2026-12-08_two_row_kronecker_gaussian_forests/verify_two_row_kronecker_gaussian_forests.py",
+      "lean_file": "contributions/2026-12-08_two_row_kronecker_gaussian_forests/lean/TwoRowKroneckerGaussianForests.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3ac1a878ace20489a069a07f9635707bf13e64db07f6c85c6513f2064bce3aac"
     }
   ],
-  "updated_at": "2026-12-08T10:55:15Z",
-  "total_lemmas": 37225
+  "updated_at": "2026-12-08T11:00:14Z",
+  "total_lemmas": 37230
 }
