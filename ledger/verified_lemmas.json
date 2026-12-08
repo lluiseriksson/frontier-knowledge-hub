@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T14:25:12Z",
+  "updated_utc": "2026-12-08T14:30:38Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -427321,8 +427321,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "1ce34cd8005c94450c16ca86559f786aea2cd570a1c419fc201d706b9d4294b5"
+    },
+    {
+      "id": "LEM-2026-12-08-388481110",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11287",
+      "name": "finite_h_ratio_decreasing",
+      "statement": "2 <= t -> finiteHNum (t + 1) * finiteHDen t < finiteHNum t * finiteHDen (t + 1) proving strict monotonic descent of finite-T phase threshold.",
+      "verifier": "contributions/2026-12-08_information_exploration_duality_regret/verify_information_exploration_duality_regret.py",
+      "lean_file": "contributions/2026-12-08_information_exploration_duality_regret/lean/InformationExplorationDualityRegret.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a212128420570f38ea3b9b87deac9e570cb29dc8e7b4084c2995bbf927fba579"
+    },
+    {
+      "id": "LEM-2026-12-08-136518372",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11298",
+      "name": "contract_strict_drop_above_ball",
+      "statement": "delta2 < d -> d + delta2 < 2 * d certifying strict geometric Wasserstein contraction above the 2*Delta bias floor.",
+      "verifier": "contributions/2026-12-08_projected_sgld_nonconvex_sampling/verify_projected_sgld_nonconvex_sampling.py",
+      "lean_file": "contributions/2026-12-08_projected_sgld_nonconvex_sampling/lean/ProjectedSgldNonconvexSampling.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f4d0a623329557c9314c4480b8e25c9956f53f62910bbf6d6a43738654fce8ed"
+    },
+    {
+      "id": "LEM-2026-12-08-345791712",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11274",
+      "name": "risk_det_minus_ran_eq_gap",
+      "statement": "(tot - aDet) - (tot - aRan) = robustRiskGap aDet aRan proving equivalence between deterministic-randomized risk gain and LP packing gap.",
+      "verifier": "contributions/2026-12-08_conflict_hypergraph_multiclass_robustness/verify_conflict_hypergraph_multiclass_robustness.py",
+      "lean_file": "contributions/2026-12-08_conflict_hypergraph_multiclass_robustness/lean/ConflictHypergraphMulticlassRobustness.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "4826b8635bbd252c52679da3cf09307789bce623158b5f1a6bc32771d57e3309"
+    },
+    {
+      "id": "LEM-2026-12-08-764820958",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11291",
+      "name": "trace_cyclicity_2x2",
+      "statement": "trAB a11 a12 b11 b21 a21 a22 b12 b22 = trBA b11 b12 a11 a21 b21 b22 a12 a22 certifying Poincare monodromy spectral invariance.",
+      "verifier": "contributions/2026-12-08_rhythmic_hybrid_harmonic_transfer/verify_rhythmic_hybrid_harmonic_transfer.py",
+      "lean_file": "contributions/2026-12-08_rhythmic_hybrid_harmonic_transfer/lean/RhythmicHybridHarmonicTransfer.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f9ef2c6ee73d8c9b9fc7962ea2ffd2921dd1aaaf46ea13b2630233ad4bc46ac6"
+    },
+    {
+      "id": "LEM-2026-12-08-620393104",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11285",
+      "name": "biharmonic_hessian_fourier_eq",
+      "statement": "(k1^2 + k2^2)^2 = (k1^2)^2 + 2*(k1^2*k2^2) + (k2^2)^2 constructively verifying the Miranda biharmonic-Hessian L^2 equivalence.",
+      "verifier": "contributions/2026-12-08_rellich_biharmonic_perturbed_cones/verify_rellich_biharmonic_perturbed_cones.py",
+      "lean_file": "contributions/2026-12-08_rellich_biharmonic_perturbed_cones/lean/RellichBiharmonicPerturbedCones.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a81359e9332d34fe9d5d1a2850e8f510c69cdaf535389e2971de9c19d2ccce4f"
     }
   ],
-  "updated_at": "2026-12-08T14:25:12Z",
-  "total_lemmas": 38240
+  "updated_at": "2026-12-08T14:30:38Z",
+  "total_lemmas": 38245
 }

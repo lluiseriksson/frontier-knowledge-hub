@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T14:25:12Z",
+  "updated_utc": "2026-12-08T14:30:38Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -188242,8 +188242,73 @@
       "certificate_sha256": "1ce34cd8005c94450c16ca86559f786aea2cd570a1c419fc201d706b9d4294b5",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19912",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11287",
+      "title": "Information-Exploration Duality Under Identification: Sharp Regret Constants, Probe-Variance Scaling",
+      "domain": "Statistical Decision Theory & Sequential Regret (stat.ME)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_information_exploration_duality_regret/NOTE.md",
+      "summary": "Derives rate-optimal tapered exploration schedule v_t = a^*/sqrt(t) attaining sharp sqrt(2) c sqrt(T) regret and finite-T phase transition H_{0,T} = H_0 (T/(T-1))^{1/4}. Py ALL PASS (a21212842057) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a212128420570f38ea3b9b87deac9e570cb29dc8e7b4084c2995bbf927fba579",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19913",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11298",
+      "title": "Projected Stochastic Gradient Langevin Dynamics for Constrained Sampling on Non-convex Domains",
+      "domain": "Stochastic Sampling & Langevin MCMC (stat.ML)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_projected_sgld_nonconvex_sampling/NOTE.md",
+      "summary": "Proves Neumann W_2 contraction, perturbed discrete contraction W_2(mu Q^m, pi) <= (1/2) W_2(mu, pi) + Delta, and Doeblin geometric TV mixing (1 - alpha_eta)^N. Py ALL PASS (f4d0a6233295) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f4d0a623329557c9314c4480b8e25c9956f53f62910bbf6d6a43738654fce8ed",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19914",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11274",
+      "title": "Countable Conflict Hypergraphs Characterize Hidden-Seed Randomized Multiclass Robustness",
+      "domain": "Adversarial Machine Learning & Hypergraph Packing (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_conflict_hypergraph_multiclass_robustness/NOTE.md",
+      "summary": "Equates deterministic/randomized optimal robust accuracy to weighted packing alpha_p(H) and fractional packing alpha_p^*(H) with integrality gap RG = alpha_p^* - alpha_p. Py ALL PASS (4826b8635bbd) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "4826b8635bbd252c52679da3cf09307789bce623158b5f1a6bc32771d57e3309",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19915",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11291",
+      "title": "Input-Output Identification of Rhythmic Hybrid Dynamical Systems via Discrete-Time Harmonic Transfer",
+      "domain": "Hybrid Dynamical Systems & Control (eess.SY)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_rhythmic_hybrid_harmonic_transfer/NOTE.md",
+      "summary": "Establishes Poincare-section monodromy spectral invariance, unitary DFT Kronecker harmonic transfer correspondence H_m(z), and shared lifted poles a(z^N). Py ALL PASS (f9ef2c6ee73d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f9ef2c6ee73d8c9b9fc7962ea2ffd2921dd1aaaf46ea13b2630233ad4bc46ac6",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19916",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11285",
+      "title": "Linear biharmonic Dirichlet problems on perturbed cones involving the Rellich potential",
+      "domain": "Partial Differential Equations & Rellich Inequalities (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_rellich_biharmonic_perturbed_cones/NOTE.md",
+      "summary": "Proves Rellich cone spectral equivalence mu_0(C) = m_d(omega) with R_d = (d(d-4)/4)^2, punctured-cone collapse at lambda > 0, and biharmonic-Hessian identity. Py ALL PASS (a81359e9332d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a81359e9332d34fe9d5d1a2850e8f510c69cdaf535389e2971de9c19d2ccce4f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T14:25:12Z",
-  "total_opportunities": 19918
+  "updated_at": "2026-12-08T14:30:38Z",
+  "total_opportunities": 19923
 }
