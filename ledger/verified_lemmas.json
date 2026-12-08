@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T13:27:12Z",
+  "updated_utc": "2026-12-08T13:31:20Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -426661,8 +426661,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "29dc05ffea5e149223021ece852b87fb1f5dc6ba75dcaedc78844dba9de58ccb"
+    },
+    {
+      "id": "LEM-2026-12-08-824374716",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11424",
+      "name": "ind_set_size_doubles",
+      "statement": "indSetSize (k + 1) = 2 * indSetSize k verifying inductive 2^{k+2} cardinality doubling across independence-set hierarchies.",
+      "verifier": "contributions/2026-12-08_independence_sets_non_suslinian_continua/verify_independence_sets_non_suslinian_continua.py",
+      "lean_file": "contributions/2026-12-08_independence_sets_non_suslinian_continua/lean/IndependenceSetsNonSuslinianContinua.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0ac9b612cdd7108a92493aa727eca1cd7f48aa5a3f3c13de5d9230fbdf53d536"
+    },
+    {
+      "id": "LEM-2026-12-08-713609948",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11427",
+      "name": "submult_zero_left",
+      "statement": "submultLhsNum 0 k <= submultRhsNum 0 k establishing weighted Wiener-Sobolev submultiplicativity on zero-frequency modes.",
+      "verifier": "contributions/2026-12-08_effective_dynamics_bosons_wiener/verify_effective_dynamics_bosons_wiener.py",
+      "lean_file": "contributions/2026-12-08_effective_dynamics_bosons_wiener/lean/EffectiveDynamicsBosonsWiener.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "8a3ca6ff6d8160805183df7bbbcf72ff639b1dc010394f52f8ed21501167d06d"
+    },
+    {
+      "id": "LEM-2026-12-08-152488460",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11440",
+      "name": "total_distortion_achieves_d0",
+      "statement": "r0 <= rp -> totalDistortion d0 r0 rp = d0 proving exact attainment of minimum distortion D_0 when perception budget P >= P_0.",
+      "verifier": "contributions/2026-12-08_nested_lattice_rdp_gaussian/verify_nested_lattice_rdp_gaussian.py",
+      "lean_file": "contributions/2026-12-08_nested_lattice_rdp_gaussian/lean/NestedLatticeRdpGaussian.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "bba0404ce38a8dcb87e38e235ffbdd685b18cd858a87550800626bd067851af0"
+    },
+    {
+      "id": "LEM-2026-12-08-143332694",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11448",
+      "name": "kummer_shift_pos",
+      "statement": "1 <= a -> 1 <= c -> 1 <= kummerShiftNum a c n guaranteeing nonvanishing Pochhammer shift denominators.",
+      "verifier": "contributions/2026-12-08_exact_sampling_brownian_feedback/verify_exact_sampling_brownian_feedback.py",
+      "lean_file": "contributions/2026-12-08_exact_sampling_brownian_feedback/lean/ExactSamplingBrownianFeedback.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "92f73d60682591aa22fc4c3696848be9b171195e02915472c36112018ddcc48d"
+    },
+    {
+      "id": "LEM-2026-12-08-462729695",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11422",
+      "name": "time_deriv_inverse_beats_trace",
+      "statement": "traceInverseBoundNum e <= timeDerivInverseBoundNum e encoding the discrete space-time trace vs derivative inverse coefficient hierarchy.",
+      "verifier": "contributions/2026-12-08_unfitted_spacetime_wave_moving/verify_unfitted_spacetime_wave_moving.py",
+      "lean_file": "contributions/2026-12-08_unfitted_spacetime_wave_moving/lean/UnfittedSpacetimeWaveMoving.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d2d6df294613c8c97e5ee351fa2b0eb337ec60aecf109cc973c4722288e119e0"
     }
   ],
-  "updated_at": "2026-12-08T13:27:12Z",
-  "total_lemmas": 38185
+  "updated_at": "2026-12-08T13:31:20Z",
+  "total_lemmas": 38190
 }

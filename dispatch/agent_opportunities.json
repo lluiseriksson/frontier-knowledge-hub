@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T13:27:12Z",
+  "updated_utc": "2026-12-08T13:31:20Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -187527,8 +187527,73 @@
       "certificate_sha256": "29dc05ffea5e149223021ece852b87fb1f5dc6ba75dcaedc78844dba9de58ccb",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19857",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11424",
+      "title": "Independence Sets and Non-Suslinian Continua",
+      "domain": "Dynamical Systems & Continuum Theory (math.DS)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_independence_sets_non_suslinian_continua/NOTE.md",
+      "summary": "Proves doubled independence-set hierarchies |F_k| = 2^{k+2}, F_{k+1} = F_k u (F_k + q_k) with q_k > diam(F_k), and Cantor pattern-avoidance labelings forcing non-Suslinian continua. Py ALL PASS (0ac9b612cdd7) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "0ac9b612cdd7108a92493aa727eca1cd7f48aa5a3f3c13de5d9230fbdf53d536",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19858",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11427",
+      "title": "Locally Uniform-in-Time Control for the Effective Dynamics of Weakly Interacting Bosons in the Iterated High-Density Thermodynamic Limit",
+      "domain": "Mathematical Physics & Quantum Many-Body Dynamics (math-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_effective_dynamics_bosons_wiener/NOTE.md",
+      "summary": "Establishes Wiener-Sobolev Banach algebra submultiplicativity with optimal constants c_0 = 1 and c_2 = 4/3 governing Hartree-Bogoliubov Fourier convolution dynamics. Py ALL PASS (8a3ca6ff6d81) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "8a3ca6ff6d8160805183df7bbbcf72ff639b1dc010394f52f8ed21501167d06d",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19859",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11440",
+      "title": "Nested Lattice Coding for Gaussian Rate-Distortion-Perception with Limited Common Randomness",
+      "domain": "Information Theory & Lattice Coding (cs.IT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_nested_lattice_rdp_gaussian/NOTE.md",
+      "summary": "Constructs nested lattice ensembles Lambda_{c,d} subset Lambda_{f,d} with Voronoi volume ratio m^d and excess RDP distortion D_0(R) + [sqrt(P_0(R,C)) - sqrt(P)]_+^2. Py ALL PASS (bba0404ce38a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "bba0404ce38a8dcb87e38e235ffbdd685b18cd858a87550800626bd067851af0",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19860",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11448",
+      "title": "Exact Sampling Thresholds for a Scalar Linear System with Brownian Feedback Based on Discrete Observations",
+      "domain": "Stochastic Control & Special Functions (math.OC, math.PR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_exact_sampling_brownian_feedback/NOTE.md",
+      "summary": "Establishes Kummer confluent hypergeometric formulas M(a;c;xi) for Gaussian fractional moments, shift derivatives (a/c) M(a+1;c+1;xi), and sampling maximal bounds. Py ALL PASS (92f73d606825) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "92f73d60682591aa22fc4c3696848be9b171195e02915472c36112018ddcc48d",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19861",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11422",
+      "title": "Unfitted Space-Time Methods for the First-Order Wave System on Moving Domains",
+      "domain": "Numerical PDEs & Space-Time FEM (math.NA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_unfitted_spacetime_wave_moving/NOTE.md",
+      "summary": "Proves integration-by-parts skew-symmetry (AU,V) + (U,AV) = boundary flux, inverse space-time trace inequalities ||U_+||^2 + ||U_-||^2 <= 8 dt^{-1} ||U||^2, and ghost-penalty stabilization. Py ALL PASS (d2d6df294613) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d2d6df294613c8c97e5ee351fa2b0eb337ec60aecf109cc973c4722288e119e0",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T13:27:12Z",
-  "total_opportunities": 19863
+  "updated_at": "2026-12-08T13:31:20Z",
+  "total_opportunities": 19868
 }
