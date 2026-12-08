@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T20:03:51Z",
+  "updated_utc": "2026-12-08T20:07:31Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -440291,8 +440291,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "1a6cc8c425a12800a02d74dfa6bc1decf5293daf244d188eaaa7476d51d7e513"
+    },
+    {
+      "id": "LEM-2026-12-08-545465885",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11431",
+      "name": "ccSpline2_nonneg",
+      "statement": "Global nonnegativity and piecewise smoothness of calligraphic pixel-area antiderivative B(z).",
+      "verifier": "contributions/2026-12-08_calligraphic_cutting_area_invariance/verify_calligraphic_cutting_area_invariance.py",
+      "lean_file": "contributions/2026-12-08_calligraphic_cutting_area_invariance/lean/CalligraphicCuttingAreaInvariance.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0b07691b2c250d01c390b9d9541e08e721b54c79341c15d2ef5ca137d43b187f"
+    },
+    {
+      "id": "LEM-2026-12-08-822550024",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11435",
+      "name": "routeCard2_step",
+      "statement": "Exact inductive recurrence |R_rec(L + 1)| = |R_rec(L)| + (L + 1) for latent depth loops.",
+      "verifier": "contributions/2026-12-08_latent_depth_recursion_cardinality/verify_latent_depth_recursion_cardinality.py",
+      "lean_file": "contributions/2026-12-08_latent_depth_recursion_cardinality/lean/LatentDepthRecursionCardinality.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6bb27c9ff637b9e7913a5bd6fb48ed08ae56183984a7a6b34b5c02311e8c8e4d"
+    },
+    {
+      "id": "LEM-2026-12-08-123556106",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11438",
+      "name": "fitDelta_zero_against_max",
+      "statement": "Clamped positive operator fitness gain vanishes identically unless child exceeds best nonneg parent.",
+      "verifier": "contributions/2026-12-08_llm_opbench_positive_fitness_gain/verify_llm_opbench_positive_fitness_gain.py",
+      "lean_file": "contributions/2026-12-08_llm_opbench_positive_fitness_gain/lean/LlmOpbenchPositiveFitnessGain.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d737d84f7d9202ea86228362fe56fd9d01a73011effb2e638b4056d018b5e998"
+    },
+    {
+      "id": "LEM-2026-12-08-680012732",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11430",
+      "name": "quantUp_strict_saving",
+      "statement": "Strict federated IoT uplink communication reduction under q < b bit quantization.",
+      "verifier": "contributions/2026-12-08_federated_iot_comm_quantization_gap/verify_federated_iot_comm_quantization_gap.py",
+      "lean_file": "contributions/2026-12-08_federated_iot_comm_quantization_gap/lean/FederatedIotCommQuantizationGap.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ac3530591044fa310dab2e474d39f909a71380bc57c8cd99a46c65da422d77e6"
+    },
+    {
+      "id": "LEM-2026-12-08-123909694",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11425",
+      "name": "horizonMass_mono_w",
+      "statement": "Exact stratified element weight nonnegativity and horizon mass normalization.",
+      "verifier": "contributions/2026-12-08_code2livedeck_partition_weights/verify_code2livedeck_partition_weights.py",
+      "lean_file": "contributions/2026-12-08_code2livedeck_partition_weights/lean/Code2LiveDeckPartitionWeights.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "49d21afb810bfe2c03bfce69fa48c2c473069512a7db7167dd8992b88fcb6b5e"
     }
   ],
-  "updated_at": "2026-12-08T20:03:51Z",
-  "total_lemmas": 39395
+  "updated_at": "2026-12-08T20:07:31Z",
+  "total_lemmas": 39400
 }

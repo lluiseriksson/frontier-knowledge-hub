@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T20:03:51Z",
+  "updated_utc": "2026-12-08T20:07:31Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -195692,8 +195692,73 @@
       "certificate_sha256": "1a6cc8c425a12800a02d74dfa6bc1decf5293daf244d188eaaa7476d51d7e513",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20622",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11431",
+      "title": "Calligraphic Cutting: Discrete Image Resizing with Cuts in Continuous Domain",
+      "domain": "Continuous Domain Image Resizing & Pixel Area Blending (cs.GR, cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_calligraphic_cutting_area_invariance/NOTE.md",
+      "summary": "Verifies continuous strip cut area invariance lambda * Y_M, C^1 quadratic spline nonnegativity, and convex two-pixel color blending. Py ALL PASS (0b07691b2c25) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "0b07691b2c250d01c390b9d9541e08e721b54c79341c15d2ef5ca137d43b187f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20623",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11435",
+      "title": "Latent Depth Recursion Reveals Post-Training Dynamics in Multimodal LLMs",
+      "domain": "Latent Depth Recursion & Multimodal Transformers (cs.CL)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_latent_depth_recursion_cardinality/NOTE.md",
+      "summary": "Verifies exact single-block recursive route cardinality |R_rec| = L(L + 1)/2 + 1 and strict loop depth bounds L < execLen <= 2L. Py ALL PASS (6bb27c9ff637) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "6bb27c9ff637b9e7913a5bd6fb48ed08ae56183984a7a6b34b5c02311e8c8e4d",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20624",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11438",
+      "title": "LLM-OpBench: Efficient Benchmarking and Selection of LLM Operators for Automated Algorithm Design",
+      "domain": "Evolutionary LLM Operator Selection & Rank Weights (cs.NE)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_llm_opbench_positive_fitness_gain/NOTE.md",
+      "summary": "Verifies zero-clamped operator improvement delta_f, nonnegative quality q(b, i) >= 0, and monotone geometric rank selection probabilities. Py ALL PASS (d737d84f7d92) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d737d84f7d9202ea86228362fe56fd9d01a73011effb2e638b4056d018b5e998",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20625",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11430",
+      "title": "Deployment-Efficiency Claims in Federated IoT Intrusion Detection: Evidence, Complexity, and Cost Trade-offs",
+      "domain": "Federated IoT Communication & Gradient Quantization (cs.NI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_federated_iot_comm_quantization_gap/NOTE.md",
+      "summary": "Verifies exact dense bidirectional volume C_dense = 2 P b sum m_r and quantized uplink reduction P q < P b saving ratio (b - q)/b. Py ALL PASS (ac3530591044) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ac3530591044fa310dab2e474d39f909a71380bc57c8cd99a46c65da422d77e6",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20626",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11425",
+      "title": "Code2LiveDeck: Agentic Generation of Dynamic Presentations",
+      "domain": "Agentic Presentation Generation & Stratified Weights (cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_code2livedeck_partition_weights/NOTE.md",
+      "summary": "Verifies exact unit probability sums for horizon rubric weights w^H = 1/(N_H |M_k^H|) and sqrt(L) stratified presentation groups. Py ALL PASS (49d21afb810b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "49d21afb810bfe2c03bfce69fa48c2c473069512a7db7167dd8992b88fcb6b5e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T20:03:51Z",
-  "total_opportunities": 20628
+  "updated_at": "2026-12-08T20:07:31Z",
+  "total_opportunities": 20633
 }
