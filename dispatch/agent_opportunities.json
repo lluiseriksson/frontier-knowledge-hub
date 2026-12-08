@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T21:19:29Z",
+  "updated_utc": "2026-12-08T21:23:48Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -196862,8 +196862,73 @@
       "certificate_sha256": "61fb0496e81356302629cbe80ffcf39f2c27b30d8ad6588133f7359234331f18",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20712",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11216",
+      "title": "SURA: A Modular and Reconfigurable Architecture for Heterogeneous Surface and Underwater Robotic Systems",
+      "domain": "Marine Surface & Underwater Thruster Allocation (cs.RO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_asv_thruster_allocation_invertibility/NOTE.md",
+      "summary": "Verifies exact differential thruster wrench inversion det B_T = y_1 - y_2 and symmetric pure-surge / spot-turn decoupling. Py ALL PASS (6d0e37f05260) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "6d0e37f0526030fc0658d4daef3df7051d1c8a1b9d466f7274eb7c5ca0a9924e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20713",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11213",
+      "title": "Who Bears the Markdown?",
+      "domain": "Empirical Bayes Pass-Through & Markdown Econometrics (econ.GN)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_markdown_empirical_bayes_shrinkage/NOTE.md",
+      "summary": "Verifies empirical-Bayes shrinkage monotonicity in T_j and Schur-complement variance positivity v_t V_adj = (v_t a + c)^2 + (v_t V - c^2) >= 0. Py ALL PASS (29789e4bd45e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "29789e4bd45e2e5854b2d336bf657940a9631f1ab1db7b3893afd963e7b94440",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20714",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11210",
+      "title": "Compact-support reciprocal-space measures from a d-deformed uncertainty principle: finite van Hove cusps at fixed band structure",
+      "domain": "Deformed Exponentials & Reciprocal-Space DOS Measures (cond-mat.mtrl-sci)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_tsallis_deformed_exp_bounds/NOTE.md",
+      "summary": "Verifies Tsallis compact-support positivity 1 + d q >= 0, quadratic Bernoulli bound (1 + x)^2 >= 1 + 2x, and DOS scaling monotonicity. Py ALL PASS (5d64cbbc0ca4) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "5d64cbbc0ca4c55aaf9f4a6d60f35c8a53a66338471e9712758b9d750aab73d8",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20715",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11222",
+      "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+      "domain": "Autonomous Driving World Simulation & Multi-Camera Rig Geometry (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_seoul_drive_camera_rig_cocycle/NOTE.md",
+      "summary": "Verifies multi-camera world-to-ego transfer cocycle invariance, exact forward-backward roundtrip, and global gauge cancellation. Py ALL PASS (ffe1c95678d7) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ffe1c95678d769fe4230f67d4241927c6ab9202407d08627da0ae0e4b9b83927",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20716",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11310",
+      "title": "Decompile to Learn: Self-Improving 3D Agents via Skill Distillation from Long-Horizon Trajectories",
+      "domain": "3D Agentic Skill Distillation & Trajectory Compression (cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_skill_distillation_selection_gap/NOTE.md",
+      "summary": "Verifies optimal skill selection dominance max S* >= mean S_k and distilled trajectory horizon savings raw - k * L >= 0. Py ALL PASS (79e36adb2fb8) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "79e36adb2fb879af2b1a21256f4f8d5fae76a5238cd751efcfbad7d826a414a4",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T21:19:29Z",
-  "total_opportunities": 20718
+  "updated_at": "2026-12-08T21:23:48Z",
+  "total_opportunities": 20723
 }
