@@ -415431,6 +415431,66 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "163d9fa332c6c4d3645c6004b207e69fe13c9e963b89724691b80dcea5453274"
+    },
+    {
+      "id": "LEM-2026-12-08-333317059",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10756",
+      "name": "odd_top_deg_alternating_zero",
+      "statement": "a0 = a3 -> a1 = a2 -> a0 - a1 + a2 - a3 = 0 alongside pathDeg_saturated and hodge_riemann_sign_even certifies palindromic pairing.",
+      "verifier": "contributions/2026-12-08_bruhat_interval_chow_hodge/verify_bruhat_interval_chow_hodge.py",
+      "lean_file": "contributions/2026-12-08_bruhat_interval_chow_hodge/BruhatIntervalChowHodge",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "12d351bd3ab292564696aa78e8a6ffff1daba86e574ad41b3718ec78ce1790ca"
+    },
+    {
+      "id": "LEM-2026-12-08-333317060",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10610",
+      "name": "residual_dual_weight_bound",
+      "statement": "16 <= wv + wy -> 16 <= (16 - wv) + wy -> 8 <= wy alongside orthogonal_form_complement_mod2 certifies residual dual distances.",
+      "verifier": "contributions/2026-12-08_aut_self_dual_72_code/verify_aut_self_dual_72_code.py",
+      "lean_file": "contributions/2026-12-08_aut_self_dual_72_code/AutSelfDual72Code",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "098e62d4303d1f413e87f134f5778f934ab43c0b8d2f7af419f6ab57db73fe81"
+    },
+    {
+      "id": "LEM-2026-12-08-333317061",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10958",
+      "name": "odd_prime_power_t_B",
+      "statement": "1 <= n -> (2*n - 1)*(2*k + 1) = 2 * pMapIdxB n (2*k + 1) - 1 alongside odd_prime_pMapB_ge_one formalizes restricted t-degrees.",
+      "verifier": "contributions/2026-12-08_modular_queer_yangian_p_center/verify_modular_queer_yangian_p_center.py",
+      "lean_file": "contributions/2026-12-08_modular_queer_yangian_p_center/ModularQueerYangianPCenter",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "96b4da30b362a13f63fd63eb70d4a86e523bb651f5410fe1927d28634e97ad29"
+    },
+    {
+      "id": "LEM-2026-12-08-333317062",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10649",
+      "name": "blueMinEven_formula",
+      "statement": "1 <= k -> blueMinEven t k = 2 * (t + k) alongside sign_flip_involution and partition_distinct_blue_parity formalizes two-color parity bounds.",
+      "verifier": "contributions/2026-12-08_two_color_partitions_odd_min/verify_two_color_partitions_odd_min.py",
+      "lean_file": "contributions/2026-12-08_two_color_partitions_odd_min/TwoColorPartitionsOddMin",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d93432c38de9ca67099c84ecec8043fbc3fa0210f6ab3d1ef76048aca3c0221d"
+    },
+    {
+      "id": "LEM-2026-12-08-333317063",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11026",
+      "name": "gd1n_order_ratio_clean",
+      "statement": "1 <= n -> d^n * fact_n = d * (d^(n-1) * fact_n) alongside semidirect_sum_zero_decomposition formalizes G(d,1,n)/G(d,d,n) quotients.",
+      "verifier": "contributions/2026-12-08_complex_reflection_braid_groups/verify_complex_reflection_braid_groups.py",
+      "lean_file": "contributions/2026-12-08_complex_reflection_braid_groups/ComplexReflectionBraidGroups",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "76528e53fd4a43e21623efa8c3583b612e15962808a99f16fee48be6c88d04e0"
     }
   ],
   "updated_at": "2026-12-08T07:43:19Z",
