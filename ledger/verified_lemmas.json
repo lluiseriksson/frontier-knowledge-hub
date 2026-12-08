@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T19:44:57Z",
+  "updated_utc": "2026-12-08T19:49:10Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -440051,8 +440051,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "bf7e48a8fa05fb97f25f53f058bc41f1d87c7bf59221277de484dd141d54f0ef"
+    },
+    {
+      "id": "LEM-2026-12-08-406553922",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11485",
+      "name": "eGrowth_ge_wind",
+      "statement": "Wind-stratification lower bound e = (4 - k)r - 1 >= 2r - 1 across GRB afterglow expansion indices.",
+      "verifier": "contributions/2026-12-08_grb_afterglow_energy_growth/verify_grb_afterglow_energy_growth.py",
+      "lean_file": "contributions/2026-12-08_grb_afterglow_energy_growth/lean/GrbAfterglowEnergyGrowth.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e3e113a877b232214347d37c4622fb14d3270f7f019ee3fe4a72b20e0787a8ad"
+    },
+    {
+      "id": "LEM-2026-12-08-159803763",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11484",
+      "name": "fMma_le_gqa_cap",
+      "statement": "GQA arithmetic intensity upper cap F_MMA * s_KV <= 2G(d_k + d_v) * IO in MSA-v2.",
+      "verifier": "contributions/2026-12-08_minimax_msa_arithmetic_intensity/verify_minimax_msa_arithmetic_intensity.py",
+      "lean_file": "contributions/2026-12-08_minimax_msa_arithmetic_intensity/lean/MinimaxMsaArithmeticIntensity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "843e953ddc9efe6399142cd6dab301273c99fdb26336492b1582602d27c044aa"
+    },
+    {
+      "id": "LEM-2026-12-08-953614190",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11483",
+      "name": "safeDen_pos",
+      "statement": "Strict positive epsilon-safeguarded denominator bound for clamped ray termination depth.",
+      "verifier": "contributions/2026-12-08_spatial_latent_ray_termination_gap/verify_spatial_latent_ray_termination_gap.py",
+      "lean_file": "contributions/2026-12-08_spatial_latent_ray_termination_gap/lean/SpatialLatentRayTerminationGap.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "4b7ccdbc73543e4b756a73e8d63222f2135721b046ce996cd2b7e94107587830"
+    },
+    {
+      "id": "LEM-2026-12-08-598268337",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11482",
+      "name": "dPerfect_le_two_dStd",
+      "statement": "Two-factor Gaussian perfect-perception penalty sandwich D(R) <= D(R, 0) <= 2 D(R).",
+      "verifier": "contributions/2026-12-08_gaussian_drcp_wasserstein_bounds/verify_gaussian_drcp_wasserstein_bounds.py",
+      "lean_file": "contributions/2026-12-08_gaussian_drcp_wasserstein_bounds/lean/GaussianDrcpWassersteinBounds.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "78893344e62224065946a1ac1eb3677d2fd6cad126b1e01c34099ec397dd4092"
+    },
+    {
+      "id": "LEM-2026-12-08-879031049",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11477",
+      "name": "satDen2_factor",
+      "statement": "Difference-of-squares positivity and cleared amplification for Fermi polaron saturation transfer.",
+      "verifier": "contributions/2026-12-08_fermi_polaron_saturation_correction/verify_fermi_polaron_saturation_correction.py",
+      "lean_file": "contributions/2026-12-08_fermi_polaron_saturation_correction/lean/FermiPolaronSaturationCorrection.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "93412e004a9a719b65d4085cac7c3ca95bf4c467c5ecf2252bbf1ae319b4c17f"
     }
   ],
-  "updated_at": "2026-12-08T19:44:57Z",
-  "total_lemmas": 39375
+  "updated_at": "2026-12-08T19:49:10Z",
+  "total_lemmas": 39380
 }

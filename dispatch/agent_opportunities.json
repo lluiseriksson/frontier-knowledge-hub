@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T19:44:57Z",
+  "updated_utc": "2026-12-08T19:49:10Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -195432,8 +195432,73 @@
       "certificate_sha256": "bf7e48a8fa05fb97f25f53f058bc41f1d87c7bf59221277de484dd141d54f0ef",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20602",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11485",
+      "title": "Energy-growth constraints from gamma-ray burst afterglow images: robustness to density and brightness evolution",
+      "domain": "GRB Blast-Wave Energy Injection & Stratification (astro-ph.HE)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_grb_afterglow_energy_growth/NOTE.md",
+      "summary": "Verifies exact GRB image energy-growth index coupling e = (4 - k)r - 1 >= 2r - 1 = 4h - 3 and elongation floor A_j >= 2. Py ALL PASS (e3e113a877b2) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e3e113a877b232214347d37c4622fb14d3270f7f019ee3fe4a72b20e0787a8ad",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20603",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11484",
+      "title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints",
+      "domain": "LLM Attention Roofline & Arithmetic Intensity (cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_minimax_msa_arithmetic_intensity/NOTE.md",
+      "summary": "Verifies exact MMA FLOP factorization F_MMA = 2 N_exp (d_k + d_v) and GQA roofline cap 2G(d_k + d_v) / s_KV. Py ALL PASS (843e953ddc9e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "843e953ddc9efe6399142cd6dab301273c99fdb26336492b1582602d27c044aa",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20604",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11483",
+      "title": "Placing the Bottleneck: Spatial Latent Scene Representations for World Models",
+      "domain": "Spatial World Models & Closest-Point Ray Geometry (cs.CV, cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_spatial_latent_ray_termination_gap/NOTE.md",
+      "summary": "Verifies clamped ray-intersection depth tau* >= 0 orthogonality and nonnegative relative squared distance gaps d^2 - min d^2 >= 0. Py ALL PASS (4b7ccdbc7354) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "4b7ccdbc73543e4b756a73e8d63222f2135721b046ce996cd2b7e94107587830",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20605",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11482",
+      "title": "Perception-Aware Structured Coding for Gaussian Source with Limited Common Randomness",
+      "domain": "Rate-Distortion-Perception & Optimal Transport (cs.IT, cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_gaussian_drcp_wasserstein_bounds/NOTE.md",
+      "summary": "Verifies Gaussian W2^2 perception discrepancy (sigma_X - sigma_Xhat)^2 >= 0 and Theis-Wagner D(R) <= D(R, 0) <= 2 D(R) sandwich bounds. Py ALL PASS (78893344e622) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "78893344e62224065946a1ac1eb3677d2fd6cad126b1e01c34099ec397dd4092",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20606",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11477",
+      "title": "The heavy Fermi polaron II: injection and ejection spectroscopy",
+      "domain": "Quantum Gas Spectroscopy & Saturation Transfer (cond-mat.quant-gas)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_fermi_polaron_saturation_correction/NOTE.md",
+      "summary": "Verifies cleared-power spectroscopic saturation correction alpha_cor^C1 (1 - (alpha/C0)^C1) = alpha^C1 amplification alpha_cor >= alpha >= 0. Py ALL PASS (93412e004a9a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "93412e004a9a719b65d4085cac7c3ca95bf4c467c5ecf2252bbf1ae319b4c17f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T19:44:57Z",
-  "total_opportunities": 20608
+  "updated_at": "2026-12-08T19:49:10Z",
+  "total_opportunities": 20613
 }
