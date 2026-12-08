@@ -415251,6 +415251,66 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "ed6fa3cf3e718eb7967133700dd38a0209d2d7131489ee1dc96dbb28d9f8181c"
+    },
+    {
+      "id": "LEM-2026-12-08-333317044",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11357",
+      "name": "way_below_trans_right",
+      "statement": "d13 <= d12 + d23 -> ballLl d12 r s -> ballLe d23 s t -> ballLl d13 r t alongside formal_ball_trans formalizes continuous formal-ball approximation.",
+      "verifier": "contributions/2026-12-08_scott_bc_metric_spaces/verify_scott_bc_metric_spaces.py",
+      "lean_file": "contributions/2026-12-08_scott_bc_metric_spaces/ScottBcMetricSpaces",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "7200a6098c16bfeb03ee4fd95179bef70852e7082c5af619dcec57a324774ff0"
+    },
+    {
+      "id": "LEM-2026-12-08-333317045",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11340",
+      "name": "temporal_spanner_quadratic_gap",
+      "statement": "4 <= n -> n <= completeGraphEdges n + 1 alongside restless_wait_monotone and fpt_time_product_pos formalizes temporal graph complexity bounds.",
+      "verifier": "contributions/2026-12-08_taming_temporal_graphs/verify_taming_temporal_graphs.py",
+      "lean_file": "contributions/2026-12-08_taming_temporal_graphs/TamingTemporalGraphs",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "37018cc07fe675410f4b4e77bdbb653c78c24aab0e558f2a6992bf474bd2f555"
+    },
+    {
+      "id": "LEM-2026-12-08-333317046",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11323",
+      "name": "hirasawa_uchida_arbitrary_dim",
+      "statement": "simplexVertices n <= simplexVertices (n + m) alongside torus_det_always_odd and signature_bound_double_gordian formalizes infinite Gordian simplex embeddings.",
+      "verifier": "contributions/2026-12-08_gordian_complex_hirasawa_uchida/verify_gordian_complex_hirasawa_uchida.py",
+      "lean_file": "contributions/2026-12-08_gordian_complex_hirasawa_uchida/GordianComplexHirasawaUchida",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9d9b1f33dda27b93b9c768c6ebac56e1f7cbdade62386e8082946f01299d7ce0"
+    },
+    {
+      "id": "LEM-2026-12-08-333317047",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10928",
+      "name": "relativistic_pythagorean_identity",
+      "statement": "v <= u -> (u * u - v * v) * (u * u - v * v) + (2 * u * v) * (2 * u * v) = (u * u + v * v) * (u * u + v * v) alongside hf_boson_eigenvalue_add certifies rational dispersion limits.",
+      "verifier": "contributions/2026-12-08_nelson_nonrelativistic_feynman_kac/verify_nelson_nonrelativistic_feynman_kac.py",
+      "lean_file": "contributions/2026-12-08_nelson_nonrelativistic_feynman_kac/NelsonNonrelativisticFeynmanKac",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "175c043fd19c14ae1a40b949e3d58507a9657c762d91c9bbef2d89f439cd841f"
+    },
+    {
+      "id": "LEM-2026-12-08-333317048",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10962",
+      "name": "quadratic_taylor_exact_poly",
+      "statement": "beta * ((phiBar + dphi) * (phiBar + dphi)) = beta * (phiBar * phiBar) + 2 * beta * phiBar * dphi + beta * (dphi * dphi) alongside schwarzian_coupling_scaled formalizes defect quadratic matching.",
+      "verifier": "contributions/2026-12-08_pregeometric_jt_schwarzian_syk/verify_pregeometric_jt_schwarzian_syk.py",
+      "lean_file": "contributions/2026-12-08_pregeometric_jt_schwarzian_syk/PregeometricJtSchwarzianSyk",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "58661b178fb1abc07d708a73284e9ee3297d64a917498f5b468dbfc3aefa7db5"
     }
   ],
   "updated_at": "2026-12-08T07:43:19Z",

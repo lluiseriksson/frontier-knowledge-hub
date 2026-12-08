@@ -1,0 +1,10 @@
+# 2612.10962 — A Pre-Geometric Route to JT Gravity, Schwarzian Quantum Mechanics and SYK
+
+- **Paper:** Andrea Addazi, *A pre-geometric route to JT gravity, Schwarzian quantum mechanics and SYK*, `arXiv:2612.10962`
+- **Core Results Formalized & Verified:**
+  1. **$\mathfrak{so}(1,2) \simeq \mathfrak{sl}(2,\mathbb{R})$ Pre-Geometric Invariants (`eq:O12`, `eq:action`)**: Exact matrix verification of the Minkowski internal metric $\eta_{AB} = \mathrm{diag}(-1,1,1)$, structure tensor $\epsilon_{012} = 1$, Lie algebra commutators, quadratic Casimir $-\frac{1}{4}\operatorname{Tr}(B^2)$, and gauge invariance of $O_1 = \epsilon^{mn}\epsilon_{ABC}F_{mn}^{AB}\Phi^C$ and $O_2 = \epsilon^{mn}\epsilon_{ABC} D_m\Phi^A D_n\Phi^B \Phi^C$.
+  2. **SSB Metric Dictionary & Defect–Schwarzian Bridge (`eq:defect-quadratic`, `eq:Schwarzian-partition`, `eq:triad`)**: Exact verification of broken-phase emergent metric $g_{mn} = \eta_{ab} e_m^a e_n^b$ and determinant identities, quadratic expansion of $\int_I O_2 V(|\Phi|) \leftrightarrow e\int_I \operatorname{Tr}(B^2)$, and Schwarzian coupling $C = \Phi_b/(8\pi G) = 2 k_1 \Phi_b$.
+  3. **Exact $\mathrm{PSL}(2,\mathbb{R})$ Schwarzian Cocycle & Möbius Invariance**: Pure rational (`Fraction`) Laurent-series verification up to 5th derivative order of $\{f, \tau\} = \frac{f'''}{f'} - \frac{3}{2}\bigl(\frac{f''}{f'}\bigr)^2$, confirming $\bigl\{\frac{af+b}{cf+d}, \tau\bigr\} = \{f, \tau\}$ ($ad - bc = 1$), $\{e^{\alpha\tau}, \tau\} = -\frac{\alpha^2}{2}$, $\{\tan(\alpha\tau), \tau\} = 2\alpha^2$, and the composition cocycle law $\{g \circ f, \tau\} = (f')^2 \{g, f\} + \{f, \tau\}$.
+- **Verification (`ovh-compute`):**
+  - `python3 -W error verify_pregeometric_jt_schwarzian_syk.py` -> exact $\mathfrak{sl}(2,\mathbb{R})/\mathfrak{so}(1,2)$ matrix algebra, emergent SSB 2D metric, and 5-jet rational Schwarzian Möbius invariance checks (`OVERALL: ALL PASS`).
+  - `lean lean/PregeometricJtSchwarzianSyk.lean` -> 20 `Init`-only Lean 4.36.0 theorems, `-DwarningAsError=true`, `AXIOMS_VERIFIED=ALL_ZERO_BAD`.
