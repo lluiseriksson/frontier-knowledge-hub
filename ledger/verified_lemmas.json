@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T20:37:50Z",
+  "updated_utc": "2026-12-08T20:44:12Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -440831,8 +440831,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "abc3c9e3532d0f7dc12b82ad093a572d0040eb59475b4ee5a32952f1e34e431d"
+    },
+    {
+      "id": "LEM-2026-12-08-460611888",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11315",
+      "name": "symRank2X2_step",
+      "statement": "Exact combinatorial recurrence for doubled binomial Hadamard symmetric square rank ceiling r(r+1).",
+      "verifier": "contributions/2026-12-08_hadamard_power_rank_bound/verify_hadamard_power_rank_bound.py",
+      "lean_file": "contributions/2026-12-08_hadamard_power_rank_bound/lean/HadamardPowerRankBound.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2ce3aa20e655b5294d29995fc4d32cc77e50110f4160ee25d5285f96c8a9ac2d"
+    },
+    {
+      "id": "LEM-2026-12-08-138603828",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11304",
+      "name": "kishGap2_eq_diff_sq",
+      "statement": "Exact two-weight Cauchy-Schwarz gap 2(w1^2 + w2^2) - (w1 + w2)^2 = (w1 - w2)^2 proving N_eff <= M.",
+      "verifier": "contributions/2026-12-08_fm_rag_effective_sample_bounds/verify_fm_rag_effective_sample_bounds.py",
+      "lean_file": "contributions/2026-12-08_fm_rag_effective_sample_bounds/lean/FmRagEffectiveSampleBounds.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "bb55191f976eb11855543127bf06b9627490835316e087a5287a0cb021d49954"
+    },
+    {
+      "id": "LEM-2026-12-08-509660366",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11313",
+      "name": "corr_width_eq_ds",
+      "statement": "Exact corridor band invariant equating outer-inner safety margin difference to buffer parameter d_s.",
+      "verifier": "contributions/2026-12-08_human_following_mpc_band_bounds/verify_human_following_mpc_band_bounds.py",
+      "lean_file": "contributions/2026-12-08_human_following_mpc_band_bounds/lean/HumanFollowingMpcBandBounds.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "fe48e3f728c21e3d1991fa3d194e8ae5b8df07a62ea40d1a9cedfcf2785ef286"
+    },
+    {
+      "id": "LEM-2026-12-08-423888523",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11311",
+      "name": "luma1000_uniform_gray",
+      "statement": "Exact Rec.601 uniform-gray intensity conservation across quantized millimeter weights.",
+      "verifier": "contributions/2026-12-08_motion_prior_clip_luma_weights/verify_motion_prior_clip_luma_weights.py",
+      "lean_file": "contributions/2026-12-08_motion_prior_clip_luma_weights/lean/MotionPriorClipLumaWeights.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "8422a9c3c24e8f4b10d5847fa9cb6446cf006ee246ab61ff7122d4c63ebf7879"
+    },
+    {
+      "id": "LEM-2026-12-08-667293615",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11399",
+      "name": "poCurrDotNorm_zero",
+      "statement": "Exact tangential surface confinement of Physical-Optics equivalent currents J_s = 2 n_hat x H_i.",
+      "verifier": "contributions/2026-12-08_sub_thz_physical_optics_surface_current/verify_sub_thz_physical_optics_surface_current.py",
+      "lean_file": "contributions/2026-12-08_sub_thz_physical_optics_surface_current/lean/SubThzPhysicalOpticsSurfaceCurrent.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "41c488a64f60216bb3189c12befc9f8af5e525429e647f092a988fc1742a81b8"
     }
   ],
-  "updated_at": "2026-12-08T20:37:50Z",
-  "total_lemmas": 39440
+  "updated_at": "2026-12-08T20:44:12Z",
+  "total_lemmas": 39445
 }

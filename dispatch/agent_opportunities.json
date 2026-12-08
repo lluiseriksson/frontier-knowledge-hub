@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T20:37:50Z",
+  "updated_utc": "2026-12-08T20:44:12Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -196277,8 +196277,73 @@
       "certificate_sha256": "abc3c9e3532d0f7dc12b82ad093a572d0040eb59475b4ee5a32952f1e34e431d",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20667",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11315",
+      "title": "Post-training LLMs could have parameter updates with power-law decayed spectra under Hadamard division",
+      "domain": "LLM Post-Training Hadamard Ranks & Spectral Bounds (cs.LG, cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_hadamard_power_rank_bound/NOTE.md",
+      "summary": "Verifies Hadamard product rank upper bound rank(C o D) <= rank(C) rank(D) and symmetric power rank C(r+k-1, k) <= r(r+1) bounds. Py ALL PASS (2ce3aa20e655) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "2ce3aa20e655b5294d29995fc4d32cc77e50110f4160ee25d5285f96c8a9ac2d",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20668",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11304",
+      "title": "FM-RAG Fusion: Globally Consistent Open-Vocabulary Hierarchical Spatial Memory for Online Robots",
+      "domain": "Hierarchical Spatial Memory & Kish Sample Estimation (cs.RO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_fm_rag_effective_sample_bounds/NOTE.md",
+      "summary": "Verifies Kish effective cluster sample bounds 1 <= N_eff <= M via Cauchy-Schwarz and convex semantic confidence fusion. Py ALL PASS (bb55191f976e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "bb55191f976eb11855543127bf06b9627490835316e087a5287a0cb021d49954",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20669",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11313",
+      "title": "Memory-Augmented MPC for Human-Following robot in Cluttered Environments",
+      "domain": "Human-Following MPC & Pinhole Depth Tracking (cs.RO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_human_following_mpc_band_bounds/NOTE.md",
+      "summary": "Verifies human-robot tracking safety band width d_max - d_min = d_s >= 0 and pinhole depth backprojection consistency. Py ALL PASS (fe48e3f728c2) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "fe48e3f728c21e3d1991fa3d194e8ae5b8df07a62ea40d1a9cedfcf2785ef286",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20670",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11311",
+      "title": "Motion Prior Conditioning for Visual Trajectory Forecasting",
+      "domain": "Visual Trajectory Forecasting & Motion Priors (cs.CV, cs.AI, cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_motion_prior_clip_luma_weights/NOTE.md",
+      "summary": "Verifies exact Rec.601 luminance coefficient simplex 299 + 587 + 114 = 1000, gray preservation, and idempotent motion weight clipping. Py ALL PASS (8422a9c3c24e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "8422a9c3c24e8f4b10d5847fa9cb6446cf006ee246ab61ff7122d4c63ebf7879",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20671",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11399",
+      "title": "Countering Scattering Using Near-Field Structured Beams at Sub-Terahertz Frequencies",
+      "domain": "Sub-THz Electromagnetics & Physical Optics Scattering (eess.SP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_sub_thz_physical_optics_surface_current/NOTE.md",
+      "summary": "Verifies Physical Optics surface current orthogonality n_hat . J_s = 0 and rough-surface unit-normal squared length 1 + h'(x)^2 >= 1. Py ALL PASS (41c488a64f60) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "41c488a64f60216bb3189c12befc9f8af5e525429e647f092a988fc1742a81b8",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T20:37:50Z",
-  "total_opportunities": 20673
+  "updated_at": "2026-12-08T20:44:12Z",
+  "total_opportunities": 20678
 }
