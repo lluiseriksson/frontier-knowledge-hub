@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T20:48:41Z",
+  "updated_utc": "2026-12-08T20:52:56Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -196407,8 +196407,73 @@
       "certificate_sha256": "aa8fe7a6b652303264ef2d8811145d2ee13764ca9145c44524ad79e2b95bffe8",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20677",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11289",
+      "title": "LOCK: A Common Contracted Basis for Rotational, Large-Amplitude, Spin, and Transition Operators",
+      "domain": "Rovibrational Large-Amplitude Coriolis Physics (physics.chem-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_schur_complement_coriolis_energy/NOTE.md",
+      "summary": "Verifies exact Schur-complement block diagonalization I T = (I omega + C qdot)^2 + (I G - C^2) qdot^2 and positive kinetic stability. Py ALL PASS (0759f9f12132) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "0759f9f121324b02e13c3a59f58cbae316ff7db27a61c5c08136f58a47dabc7f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20678",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11286",
+      "title": "Silent Unpairing: How Mid-Training Probes Break Same-Seed Comparisons and Can Enable Selection Bias",
+      "domain": "Same-Seed Evaluation & Selection Bias (cs.LG, cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_silent_unpairing_selection_optimism/NOTE.md",
+      "summary": "Verifies selected-placement optimism O = E[D_J - mu_J] >= max_j mu_j - E[mu_J] >= 0 and max2 convexity. Py ALL PASS (05705f51ac6d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "05705f51ac6d3ae3d83d7494148bea8760864c47832ea873b81f3a52c8968492",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20679",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11281",
+      "title": "Where the Weights Are: Embedding-Aware Pruning, Distillation, and Quantization of BiLSTM Sentiment Classifiers for CPU Deployment",
+      "domain": "Compressed BiLSTM Parameterization & Quantization (cs.LG, cs.CL)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_bilstm_iterative_pruning_sparsity/NOTE.md",
+      "summary": "Verifies BiLSTM parameter decomposition N(V) = 64V + 174209, iterative pruning complement recurrence, and symmetric int8 clamping. Py ALL PASS (c2ae087ab138) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c2ae087ab1380f7a5ebca31be28d0059561090c7c3192379bee7a36cf819db15",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20680",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11280",
+      "title": "Programmatic Discovery of Physical Dynamics",
+      "domain": "Programmatic Physics & Acoustic Stencil Operators (cs.AI, cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_acoustic_characteristic_finite_diff/NOTE.md",
+      "summary": "Verifies centered difference linear exactness (P_{i+1} - P_{i-1}) = 2 dx * s, telescoping sums, and Riemann invariant decoupling. Py ALL PASS (6ed7616378b7) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "6ed7616378b7efd58dba74d7715ba4bc6468a8842bf96f2fe2c374cdb9ec9d13",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20681",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11290",
+      "title": "Post-Answer Rumination, Not Long Reasoning: Same-Trace Steering for Large Reasoning Models",
+      "domain": "Large Reasoning Model Steering & Token Windows (cs.AI, cs.CL)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_rumination_post_answer_window/NOTE.md",
+      "summary": "Verifies pre/post-answer reasoning trace conservation T_pre + T_post = T_end and epsilon-safe accuracy drop constraints. Py ALL PASS (3cf2f6c87a31) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "3cf2f6c87a31b8d43db9582566d435f74dcd160441bdc95cd225be0bbe2c6eba",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T20:48:41Z",
-  "total_opportunities": 20683
+  "updated_at": "2026-12-08T20:52:56Z",
+  "total_opportunities": 20688
 }
