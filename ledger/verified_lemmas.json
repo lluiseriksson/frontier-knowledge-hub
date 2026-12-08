@@ -415911,6 +415911,66 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "3cb8acf2607d3892eb2cd49622ebb2426e720d9faa9230906d317f4c3c427a2e"
+    },
+    {
+      "id": "LEM-2026-12-08-333317099",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.08077",
+      "name": "under_correction_numerator_lt_denominator",
+      "statement": "0 < a -> 0 < d -> (1 + a + d) * d < (a + d) * (1 + a + (a + d)) alongside hull_width_dominates_component.",
+      "verifier": "contributions/2026-12-08_selection_valid_tail_index_union_band/verify_selection_valid_tail_index_union_band.py",
+      "lean_file": "contributions/2026-12-08_selection_valid_tail_index_union_band/SelectionValidTailIndexUnionBand",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5cd6092bd1cd990e2b0d9f96fcaab47040822dd6a76de353211183c246a99960"
+    },
+    {
+      "id": "LEM-2026-12-08-333317100",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.08027",
+      "name": "cauchy_schwarz_2_samples",
+      "statement": "(x1 + x2) * (x1 + x2) <= 2 * (x1 * x1 + x2 * x2) alongside sample_lower_bound_m28_clears.",
+      "verifier": "contributions/2026-12-08_importance_sampling_relative_variance_bounds/verify_importance_sampling_relative_variance_bounds.py",
+      "lean_file": "contributions/2026-12-08_importance_sampling_relative_variance_bounds/ImportanceSamplingRelativeVarianceBounds",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0b9e62b8a96a32fc01caf538a7850cf426fa216e49236d3ceebac88d3f1cf03a"
+    },
+    {
+      "id": "LEM-2026-12-08-333317101",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.08064",
+      "name": "control_superadditive_p3",
+      "statement": "a ^ 3 + b ^ 3 <= (a + b) ^ 3 alongside chen_level2_time_area_exact and malliavin_diag_nonneg.",
+      "verifier": "contributions/2026-12-08_rough_feynman_kac_malliavin_density/verify_rough_feynman_kac_malliavin_density.py",
+      "lean_file": "contributions/2026-12-08_rough_feynman_kac_malliavin_density/RoughFeynmanKacMalliavinDensity",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "91e0b2203df75d34fb193cc339d68f2c160c0f22e6dfe5758477f7ea88c1678d"
+    },
+    {
+      "id": "LEM-2026-12-08-333317102",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.08037",
+      "name": "hyperbolic_constitutive_monotone_denom",
+      "statement": "0 <= e1 -> e1 < e2 -> 0 < b -> b * b * (e1 * e1) < b * b * (e2 * e2) alongside loss_sum_zero_all_four.",
+      "verifier": "contributions/2026-12-08_quasilinear_hyperbolic_pinn_wave_speed/verify_quasilinear_hyperbolic_pinn_wave_speed.py",
+      "lean_file": "contributions/2026-12-08_quasilinear_hyperbolic_pinn_wave_speed/QuasilinearHyperbolicPinnWaveSpeed",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a22e91b35656b18e3c8929c28fceb7bb9f5c549003286c871d208c1e470ce6b8"
+    },
+    {
+      "id": "LEM-2026-12-08-333317103",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.08062",
+      "name": "efim_schur_complement_2_subcarriers",
+      "statement": "(p0 + p1) * (p0 * (f0 * f0) + p1 * (f1 * f1)) - (p0 * f0 + p1 * f1) * (p0 * f0 + p1 * f1) = p0 * p1 * ((f0 - f1) * (f0 - f1)).",
+      "verifier": "contributions/2026-12-08_ofdm_isac_delay_efim_psl/verify_ofdm_isac_delay_efim_psl.py",
+      "lean_file": "contributions/2026-12-08_ofdm_isac_delay_efim_psl/OfdmIsacDelayEfimPsl",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "74a8a89b7aa60a335bbf8085a482bf7c3345761cc7700a5a6e7071c21322238d"
     }
   ],
   "updated_at": "2026-12-08T07:43:19Z",
