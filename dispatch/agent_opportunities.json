@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T17:11:27Z",
+  "updated_utc": "2026-12-08T17:21:03Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -189672,8 +189672,73 @@
       "certificate_sha256": "6f9b344c805ce0f10e3062d749834209dbd4a9925656312648f63cd74246013d",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20022",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11548",
+      "title": "Heat-Driven Voltage Amplification in a Superconducting Tunnel Junction",
+      "domain": "Superconductivity & Quantum Electronics (cond-mat.supr-con)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_superconducting_ndr_voltage_amp/NOTE.md",
+      "summary": "Proves NDR differential voltage gain g_V = r_d/(r_d + R_L) = 1/(1-x) > 1, BCS gap sum/matching singularities, and load-line linearity. Py ALL PASS (27385cbd3c2b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "27385cbd3c2b56a5471bd92ac916c8124d9bc8b0680405cd0a622a7474236503",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20023",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11378",
+      "title": "SitCom: Scaling Egocentric Multi-Party Spoken Dialogue for Situated Communication Assistance",
+      "domain": "Audio-Visual Dialogue & Acoustic Signal Processing (cs.CL)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_sitcom_spectral_hann_blend/NOTE.md",
+      "summary": "Certifies raised-cosine spectral Hann-blend partition of unity W(f) + (1-W(f)) = 1, clipped crossover monotonicity, and affine convexity bounds. Py ALL PASS (87275cdb8902) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "87275cdb89024d5a65ec19f220f788aab44a260a17151258b6bc361b30af3f4f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20024",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11383",
+      "title": "AVCache: Cross-Modal-Aware Diffusion Caching for Fast Audio-Video Generation",
+      "domain": "Diffusion Acceleration & Optimal Filtering (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_avcache_kalman_flow_drift/NOTE.md",
+      "summary": "Proves scalar MMSE Kalman gain K* = P/(P+R), exact excess variance (K - K*)^2(P+R), and linear flow-matching path increment identities. Py ALL PASS (f88265b9bdff) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f88265b9bdff0fd9b63c9f3a6b523b1f759a17cbebf7ba33dcf89a071a260984",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20025",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11553",
+      "title": "Decay of pressure fluctuations in the hard sphere collision integral",
+      "domain": "Kinetic Theory & Statistical Mechanics (cond-mat.stat-mech)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_hard_sphere_pressure_decay/NOTE.md",
+      "summary": "Certifies binary hard-sphere kinetic transfer ||v'||^2 - ||v||^2 = (n.(v+w))(n.(w-v)), momentum/energy balance, and 5/6 fluctuation damping. Py ALL PASS (08dbe172d88c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "08dbe172d88c2c0a05fcd7650d088067147329bfc45b14f8cb67b1c0edb5c9d1",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20026",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11571",
+      "title": "Towards unification of our understanding of scaling in plasmas: the modified Iroshnikov-Kraichnan model",
+      "domain": "Plasma Turbulence & Magnetohydrodynamics (physics.plasm-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_elsasser_plasma_scaling/NOTE.md",
+      "summary": "Establishes Elsasser MHD energy doubling ||w||^2 + ||z||^2 = 2(||u||^2 + ||b||^2), cross-helicity 4(u.b), and diffusivity factorization (s+nu p^2)(s+eta p^2). Py ALL PASS (2653c2328b41) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "2653c2328b41f7ad69fc76b6bceedb90fdcaec8059d3c55c085d1d84a82b8795",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T17:11:27Z",
-  "total_opportunities": 20028
+  "updated_at": "2026-12-08T17:21:03Z",
+  "total_opportunities": 20033
 }

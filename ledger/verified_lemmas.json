@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T17:11:27Z",
+  "updated_utc": "2026-12-08T17:21:03Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -428641,8 +428641,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "6f9b344c805ce0f10e3062d749834209dbd4a9925656312648f63cd74246013d"
+    },
+    {
+      "id": "LEM-2026-12-08-696361699",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11548",
+      "name": "gap_sum_reconstruct",
+      "statement": "gap1Double vSum vMatch + gap2Double vSum vMatch = 2 * vSum reconstructing superconducting tunnel junction gap sums.",
+      "verifier": "contributions/2026-12-08_superconducting_ndr_voltage_amp/verify_superconducting_ndr_voltage_amp.py",
+      "lean_file": "contributions/2026-12-08_superconducting_ndr_voltage_amp/lean/SuperconductingNdrVoltageAmp.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "27385cbd3c2b56a5471bd92ac916c8124d9bc8b0680405cd0a622a7474236503"
+    },
+    {
+      "id": "LEM-2026-12-08-377063072",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11378",
+      "name": "blendScaled_difference_eq",
+      "statement": "blendScaled s w gHo hD - s * hD = w * (gHo - hD) proving exact raised-cosine spectral crossfade identity.",
+      "verifier": "contributions/2026-12-08_sitcom_spectral_hann_blend/verify_sitcom_spectral_hann_blend.py",
+      "lean_file": "contributions/2026-12-08_sitcom_spectral_hann_blend/lean/SitcomSpectralHannBlend.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "87275cdb89024d5a65ec19f220f788aab44a260a17151258b6bc361b30af3f4f"
+    },
+    {
+      "id": "LEM-2026-12-08-169131987",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11383",
+      "name": "kalman_optimal_var_identity",
+      "statement": "kalmanVarScaled p r p (p + r) = (p + r) * (p * r) proving MMSE Kalman posterior variance minimization P R / (P + R).",
+      "verifier": "contributions/2026-12-08_avcache_kalman_flow_drift/verify_avcache_kalman_flow_drift.py",
+      "lean_file": "contributions/2026-12-08_avcache_kalman_flow_drift/lean/AvcacheKalmanFlowDrift.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f88265b9bdff0fd9b63c9f3a6b523b1f759a17cbebf7ba33dcf89a071a260984"
+    },
+    {
+      "id": "LEM-2026-12-08-249573939",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11553",
+      "name": "pairColl_dissipation_form",
+      "statement": "pi * pairColl alpha pi pj + pj * pairColl alpha pj pi = -(alpha * ((pi - pj) * (pi - pj))) proving Boltzmann pressure variance decay.",
+      "verifier": "contributions/2026-12-08_hard_sphere_pressure_decay/verify_hard_sphere_pressure_decay.py",
+      "lean_file": "contributions/2026-12-08_hard_sphere_pressure_decay/lean/HardSpherePressureDecay.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "08dbe172d88c2c0a05fcd7650d088067147329bfc45b14f8cb67b1c0edb5c9d1"
+    },
+    {
+      "id": "LEM-2026-12-08-521295092",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11571",
+      "name": "elsasser_energy_doubled",
+      "statement": "elsasserEnergySq (elsasserW u b) (elsasserZ u b) = 2 * (u * u + b * b) certifying Elsasser MHD energy conservation.",
+      "verifier": "contributions/2026-12-08_elsasser_plasma_scaling/verify_elsasser_plasma_scaling.py",
+      "lean_file": "contributions/2026-12-08_elsasser_plasma_scaling/lean/ElsasserPlasmaScaling.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2653c2328b41f7ad69fc76b6bceedb90fdcaec8059d3c55c085d1d84a82b8795"
     }
   ],
-  "updated_at": "2026-12-08T17:11:27Z",
-  "total_lemmas": 38350
+  "updated_at": "2026-12-08T17:21:03Z",
+  "total_lemmas": 38355
 }
