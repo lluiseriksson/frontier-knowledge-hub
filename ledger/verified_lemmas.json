@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T15:19:02Z",
+  "updated_utc": "2026-12-08T15:28:24Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -427861,8 +427861,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "e790d9f5ffdc3cd005d25821fb54b564b70192051d92476d791e0ab9437053ee"
+    },
+    {
+      "id": "LEM-2026-12-08-419040761",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11001",
+      "name": "gap_lt_one_iff_theta_lt_two",
+      "statement": "theta < 2 -> 2 * gapNum C theta < gapHalfDen C theta characterizing unit-step parabolic dimension improvement.",
+      "verifier": "contributions/2026-12-08_harmonic_measure_dimension_gap/verify_harmonic_measure_dimension_gap.py",
+      "lean_file": "contributions/2026-12-08_harmonic_measure_dimension_gap/lean/HarmonicMeasureDimensionGap.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9ac5692f55eba10732a93f256b243521d21b2ba007aecea053052faffe13c3ec"
+    },
+    {
+      "id": "LEM-2026-12-08-313539671",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11003",
+      "name": "laplacian_parabolic_potential",
+      "statement": "discLap (i*i + j*j) (...) = 4 certifying exact discrete quadratic superharmonic comparison kernel on Z^2.",
+      "verifier": "contributions/2026-12-08_identity_sandpile_central_square/verify_identity_sandpile_central_square.py",
+      "lean_file": "contributions/2026-12-08_identity_sandpile_central_square/lean/IdentitySandpileCentralSquare.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "45baf337bba69b4d5e98a2e2b82078a63ae938bf2e9254c699cfe363620cea9a"
+    },
+    {
+      "id": "LEM-2026-12-08-441286144",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11014",
+      "name": "foldedModulus_le_half",
+      "statement": "2 * foldedModulus d M <= M formalizing the sharp half-interval saturation ceiling in scalar entropy continuity.",
+      "verifier": "contributions/2026-12-08_entropy_inequalities_saturations/verify_entropy_inequalities_saturations.py",
+      "lean_file": "contributions/2026-12-08_entropy_inequalities_saturations/lean/EntropyInequalitiesSaturations.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "01dec64e0559889fa0f2a0b67bfe2c6b6fb97fbe2261e24b57dac210f635556b"
+    },
+    {
+      "id": "LEM-2026-12-08-955745621",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11020",
+      "name": "division_upper_ulp_bound",
+      "statement": "0 < B -> 2^n * A < B * ((2^n * A) / B + 1) proving one-sided 1-ULP error of non-restoring binary division.",
+      "verifier": "contributions/2026-12-08_quantum_scattering_fixed_point_error/verify_quantum_scattering_fixed_point_error.py",
+      "lean_file": "contributions/2026-12-08_quantum_scattering_fixed_point_error/lean/QuantumScatteringFixedPointError.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a5f93277b21abc5db559dc2de33a001fec82d4a29b019c891e535d0432a6b7d3"
+    },
+    {
+      "id": "LEM-2026-12-08-694472608",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11033",
+      "name": "parseval_two_point",
+      "statement": "(a+b)^2 + (a-b)^2 = 2*(a^2+b^2) certifying exact frequency-domain Parseval isometry of Bellman flow residuals.",
+      "verifier": "contributions/2026-12-08_spectral_flow_matching_gflownets/verify_spectral_flow_matching_gflownets.py",
+      "lean_file": "contributions/2026-12-08_spectral_flow_matching_gflownets/lean/SpectralFlowMatchingGflownets.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "7ed6ac8b82f520a322e314f1370fc593de913a684f1073d251cd11f5d4ef41c9"
     }
   ],
-  "updated_at": "2026-12-08T15:19:02Z",
-  "total_lemmas": 38285
+  "updated_at": "2026-12-08T15:28:24Z",
+  "total_lemmas": 38290
 }
