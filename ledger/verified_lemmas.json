@@ -404501,6 +404501,66 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "73c081450117f82d22c946f2a1b93bd15dd4be0240e522ff76a5e4acd1257456"
+    },
+    {
+      "id": "LEM-2026-12-08-333316964",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.09740",
+      "name": "tail_exponent_exceeds_one",
+      "statement": "tailDenom q alpha D < tailNumer alpha D proves exact heavy-tail normalizability mu > 1 and nonextensive tail thickening relative to classical Levy-stable laws.",
+      "verifier": "contributions/2026-12-08_inverse_q_fourier_stable/verify_inverse_q_fourier_stable.py",
+      "lean_file": "contributions/2026-12-08_inverse_q_fourier_stable/InverseQFourierStable",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c79a2b5883ad87307ef7ccbab9df1b23985e512bdd2d185a4bc6d9cf73a31c42"
+    },
+    {
+      "id": "LEM-2026-12-08-333316965",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.09742",
+      "name": "quasi_optimism_quadratic_compensation",
+      "statement": "4 * (c1 * (beta * z)) <= 4 * (c1 * z * (c1 * z)) + beta * beta constructively verifies Lemma lem:quasi-compensation over Nat with zero axioms.",
+      "verifier": "contributions/2026-12-08_eqol_quasi_optimism_bandits/verify_eqol_quasi_optimism_bandits.py",
+      "lean_file": "contributions/2026-12-08_eqol_quasi_optimism_bandits/EqolQuasiOptimismBandits",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d3fbb0800907cd8561d6dc1a35c0dfd01231f216db2422e4abd8eaf2317b39f6"
+    },
+    {
+      "id": "LEM-2026-12-08-333316966",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.09737",
+      "name": "partition_subset_sum_le_double_sq",
+      "statement": "1 <= k -> k*(k+1) <= 2*(k*k) + 2 certifies the well-definedness step of the elementary partition lower bound p(n) >= 2^{floor(sqrt(n))-1} for S_n non-monogenicity.",
+      "verifier": "contributions/2026-12-08_character_rings_monogenicity/verify_character_rings_monogenicity.py",
+      "lean_file": "contributions/2026-12-08_character_rings_monogenicity/CharacterRingsMonogenicity",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3be6a94c2c5dff9416a42e8486c72b65b018735d8922a1bb55daf771d10c0070"
+    },
+    {
+      "id": "LEM-2026-12-08-333316967",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.09741",
+      "name": "pack2_capacity_bound",
+      "statement": "a < R -> b < S -> pack2 a b R < R * S with modular/division inverses formally proves lossless mixed-radix compression for multi-dimensional node tags.",
+      "verifier": "contributions/2026-12-08_gnn_tag_entropy_curriculum/verify_gnn_tag_entropy_curriculum.py",
+      "lean_file": "contributions/2026-12-08_gnn_tag_entropy_curriculum/GnnTagEntropyCurriculum",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "42f33962a0228df1b3ad9b8917c82fa05baf916398475d5d24f8984a6d2f7c99"
+    },
+    {
+      "id": "LEM-2026-12-08-333316968",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.09745",
+      "name": "qos_satisfaction_complement",
+      "statement": "v <= K -> (K - v) + v = K alongside sinr_numerator_monotone establishes exact surrogate QoS complementarity and orthogonal SINR scaling.",
+      "verifier": "contributions/2026-12-08_oran_marl_resource_allocation/verify_oran_marl_resource_allocation.py",
+      "lean_file": "contributions/2026-12-08_oran_marl_resource_allocation/OranMarlResourceAllocation",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "076afd9b5d12abdcb3c2f42b86ae6160fb7b3c17798d1b4044bb602b60fa8b6d"
     }
   ],
   "updated_at": "2026-12-08T04:03:12Z",
