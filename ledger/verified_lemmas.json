@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T17:41:22Z",
+  "updated_utc": "2026-12-08T17:50:16Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -428881,8 +428881,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "fb2d63cc720c77b3d5043c290edc53f7cdc1009b7d4f6beb2518acbb06232e04"
+    },
+    {
+      "id": "LEM-2026-12-08-159769483",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11659",
+      "name": "weylShiftNum_isotropic_zero",
+      "statement": "weylShiftNum aBeta x x = 0 proving vanishing Kerr-AdS conformal Weyl anomaly shift along equal-spin boundaries.",
+      "verifier": "contributions/2026-12-08_rotating_conformal_weyl_anomaly/verify_rotating_conformal_weyl_anomaly.py",
+      "lean_file": "contributions/2026-12-08_rotating_conformal_weyl_anomaly/lean/RotatingConformalWeylAnomaly.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9493646d05f937717bb7451aa90df4271d56f7e52383267f12d26bbf76b218b8"
+    },
+    {
+      "id": "LEM-2026-12-08-158606373",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11657",
+      "name": "formanEdgeCurv_expander_neg",
+      "statement": "4 < dU + dV -> formanEdgeCurv dU dV < 0 certifying negative Forman-Ricci bridge curvature.",
+      "verifier": "contributions/2026-12-08_forman_ricci_neural_gap/verify_forman_ricci_neural_gap.py",
+      "lean_file": "contributions/2026-12-08_forman_ricci_neural_gap/lean/FormanRicciNeuralGap.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9834277c4145df041b939fc70a01f01e20d52d229320430b00014431462eb76b"
+    },
+    {
+      "id": "LEM-2026-12-08-690819399",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11662",
+      "name": "purityExcessScaled_max_depol",
+      "statement": "purityExcessScaled s s purDiff = 0 proving maximally depolarizing purity collapse.",
+      "verifier": "contributions/2026-12-08_quantum_learning_depolarizing_bound/verify_quantum_learning_depolarizing_bound.py",
+      "lean_file": "contributions/2026-12-08_quantum_learning_depolarizing_bound/lean/QuantumLearningDepolarizingBound.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6485aef041135ea2dab744003d73db271985ea508c0b98c45509af7683144cc5"
+    },
+    {
+      "id": "LEM-2026-12-08-264136765",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11639",
+      "name": "binary_alphabet_no_decTriple",
+      "statement": "(a=0\\/a=1) -> (b=0\\/b=1) -> (c=0\\/c=1) -> \u00acisDecTriple a b c (pigeonhole obstruction on bounded alphabets).",
+      "verifier": "contributions/2026-12-08_permutation_pattern_array_testing/verify_permutation_pattern_array_testing.py",
+      "lean_file": "contributions/2026-12-08_permutation_pattern_array_testing/lean/PermutationPatternArrayTesting.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "45a25c5a1c729bc72f8208fe074b8ec318be70d4d1eebf7cdd7e7799ddd8834c"
+    },
+    {
+      "id": "LEM-2026-12-08-569366905",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11586",
+      "name": "hjbChar2_at_two",
+      "statement": "hjbChar2 sigmaSq mu rho 2 = -(2 * kMargin sigmaSq mu rho) proving HJB positive root m_1 > 2.",
+      "verifier": "contributions/2026-12-08_stochastic_debt_ceiling_control/verify_stochastic_debt_ceiling_control.py",
+      "lean_file": "contributions/2026-12-08_stochastic_debt_ceiling_control/lean/StochasticDebtCeilingControl.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "569ad3914e136ec319da7af9d99ad7775ac1b70bb276ac223fcc1cf2845eabac"
     }
   ],
-  "updated_at": "2026-12-08T17:41:22Z",
-  "total_lemmas": 38370
+  "updated_at": "2026-12-08T17:50:16Z",
+  "total_lemmas": 38375
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T17:41:22Z",
+  "updated_utc": "2026-12-08T17:50:16Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -189932,8 +189932,73 @@
       "certificate_sha256": "fb2d63cc720c77b3d5043c290edc53f7cdc1009b7d4f6beb2518acbb06232e04",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20042",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11659",
+      "title": "Rotating conformal boundaries in gravity: locality and vanishing Weyl anomalies",
+      "domain": "AdS/CFT & Gravitational Partition Functions (hep-th)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_rotating_conformal_weyl_anomaly/NOTE.md",
+      "summary": "Proves Kerr-AdS Casimir-Weyl anomaly shift a*beta*(x1-x2)^2/(12*x1*x2) >= 0 with exact isotropic diagonal vanishing (omega1 = +/- omega2). Py ALL PASS (9493646d05f9) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "9493646d05f937717bb7451aa90df4271d56f7e52383267f12d26bbf76b218b8",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20043",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11657",
+      "title": "Towards a new topological stopping criterion for Neural Networks using Ricci Flow: The Gap Rule",
+      "domain": "Geometric Deep Learning & Discrete Curvature (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_forman_ricci_neural_gap/NOTE.md",
+      "summary": "Verifies unweighted Forman-Ricci tensor sum Ric(G) = 4|E| - sum deg(v)^2, Cauchy-Schwarz upper bound 4|E| - 4|E|^2/|V|, and Ricci flow sign stretch. Py ALL PASS (9834277c4145) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "9834277c4145df041b939fc70a01f01e20d52d229320430b00014431462eb76b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20044",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11662",
+      "title": "Absence and Presence of Noise-Robust Quantum Learning Advantage",
+      "domain": "Quantum Learning Theory & Noisy Channels (quant-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_quantum_learning_depolarizing_bound/NOTE.md",
+      "summary": "Certifies multiqubit depolarizing expansion weights sum_S (1-p)^{|S|} p^{n-|S|} = 1, purity decay (1-p)^2, and stabilizer weight nu(H) = sum (2/3)^wt. Py ALL PASS (6485aef04113) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "6485aef041135ea2dab744003d73db271985ea508c0b98c45509af7683144cc5",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20045",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11639",
+      "title": "Testing Permutation Pattern Properties on Arrays with Few Distinct Values",
+      "domain": "Property Testing & Permutation Combinatorics (cs.DS)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_permutation_pattern_array_testing/NOTE.md",
+      "summary": "Proves bounded-alphabet r < k pattern impossibility, greedy index-disjoint conflict Hamming distance lower bounds, and monotone affine invariance. Py ALL PASS (45a25c5a1c72) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "45a25c5a1c729bc72f8208fe074b8ec318be70d4d1eebf7cdd7e7799ddd8834c",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20046",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11586",
+      "title": "Public debt and growth in Senegal: threshold econometrics and an optimal debt ceiling from stochastic singular control",
+      "domain": "Stochastic Singular Control & Econometrics (math.NA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_stochastic_debt_ceiling_control/NOTE.md",
+      "summary": "Certifies HJB characteristic root bound m_1 > 2 from Q(2) = -K < 0, positive discriminant (mu - sigma^2/2)^2 + 2 sigma^2 rho > 0, and LSTR logistic duality. Py ALL PASS (569ad3914e13) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "569ad3914e136ec319da7af9d99ad7775ac1b70bb276ac223fcc1cf2845eabac",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T17:41:22Z",
-  "total_opportunities": 20048
+  "updated_at": "2026-12-08T17:50:16Z",
+  "total_opportunities": 20053
 }
