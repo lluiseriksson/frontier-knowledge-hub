@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T17:05:04Z",
+  "updated_utc": "2026-12-08T17:11:27Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -189607,8 +189607,73 @@
       "certificate_sha256": "146d9a44c12c573e95aea711c56e0d45262f4dd81af4112a205ab3c2991f3cf0",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20017",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11514",
+      "title": "Ultra-high-rate qLDPC codes with static qubits",
+      "domain": "Quantum Error Correction & qLDPC Codes (quant-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_bivariate_bicycle_qldpc_css/NOTE.md",
+      "summary": "Certifies bivariate-bicycle CSS parity orthogonality AB + BA = 0 (mod 2), F2 logical dimension k = n - rank(HX) - rank(HZ), and CZ gate counts 2Jmw. Py ALL PASS (a18122659542) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a181226595425772161387120c4f8325a271f9145411f9611485fdfb02ad01ae",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20018",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11491",
+      "title": "Entangling two qubits with unequal couplings to a common cavity",
+      "domain": "Cavity QED & Dispersive Entanglement (quant-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_schrieffer_wolff_unequal_cavity/NOTE.md",
+      "summary": "Proves second-order Schrieffer-Wolff elimination V + [S, H0] = 0 -> [S, V] + (1/2)[S, [S, H0]] = (1/2)[S, V] and asymmetric exchange g1*g2*(1/d1 + 1/d2)/2. Py ALL PASS (6db3e154d6c5) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "6db3e154d6c542bf87ab45ead2cfb9cbf2a276c601e03511ce9fa119e243ee5b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20019",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11536",
+      "title": "A Transformer that estimates the throughput of serial production lines from the processing-time distribution of each station",
+      "domain": "Optimization, Control & Tropical Production Queuing (math.OC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_tropical_serial_production_throughput/NOTE.md",
+      "summary": "Establishes tropical (max,+) BAS/BBS/CONWIP departure recursions Di(n) = max(Si(n)+tau_i(n), D_{i+1}(n-b_i-1)), shift equivariance, and bottleneck bound TH <= r_b. Py ALL PASS (784b4b7d7001) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "784b4b7d7001931697c595734da285788fc6a7288149416109a958c37ac22c40",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20020",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11379",
+      "title": "New view on quantum reference frames and its connection to open systems",
+      "domain": "Quantum Reference Frames & Stochastic Mechanics (quant-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_nelson_quantum_ref_frames_open_systems/NOTE.md",
+      "summary": "Certifies Nelson forward/backward drift bijection b_+ = v+u, b_- = v-u, Galilean boost invariance of osmotic velocity u, and harmonic reduced diffusion 1/M + 1/m. Py ALL PASS (63c5f1fc588c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "63c5f1fc588c303b9bbddf9f1f963cd84561a517690618b930285e6c1ca38e18",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20021",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11538",
+      "title": "Contributions to Numerical Treatment of Thermodynamic Admissibility in Data-Driven Computational Mechanics",
+      "domain": "Numerical Analysis & Data-Driven Mechanics (math.NA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_thermodynamic_ddcm_complementarity/NOTE.md",
+      "summary": "Verifies PDAS/Uzawa complementarity beta(psi)+nu(psi)=psi, beta*nu=0, exact Newton defect (d nu)(d s), uniform ellipticity dissipation s.e <= -alpha||e||^2, and noise ratio bounds. Py ALL PASS (6f9b344c805c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "6f9b344c805ce0f10e3062d749834209dbd4a9925656312648f63cd74246013d",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T17:05:04Z",
-  "total_opportunities": 20023
+  "updated_at": "2026-12-08T17:11:27Z",
+  "total_opportunities": 20028
 }

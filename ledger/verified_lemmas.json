@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T17:05:04Z",
+  "updated_utc": "2026-12-08T17:11:27Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -428581,8 +428581,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "146d9a44c12c573e95aea711c56e0d45262f4dd81af4112a205ab3c2991f3cf0"
+    },
+    {
+      "id": "LEM-2026-12-08-504827487",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11514",
+      "name": "stabilizer_parity_even_sum",
+      "statement": "(x + x) % 2 = 0 certifying GF(2) paired bivariate-bicycle X/Z stabilizer orthogonality cancellation.",
+      "verifier": "contributions/2026-12-08_bivariate_bicycle_qldpc_css/verify_bivariate_bicycle_qldpc_css.py",
+      "lean_file": "contributions/2026-12-08_bivariate_bicycle_qldpc_css/lean/BivariateBicycleQldpcCss.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a181226595425772161387120c4f8325a271f9145411f9611485fdfb02ad01ae"
+    },
+    {
+      "id": "LEM-2026-12-08-757435646",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11491",
+      "name": "sw_second_order_cancel",
+      "statement": "2 * sv + (-sv) = sv (integer-scaled Schrieffer-Wolff second-order perturbative reduction).",
+      "verifier": "contributions/2026-12-08_schrieffer_wolff_unequal_cavity/verify_schrieffer_wolff_unequal_cavity.py",
+      "lean_file": "contributions/2026-12-08_schrieffer_wolff_unequal_cavity/lean/SchriefferWolffUnequalCavity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6db3e154d6c542bf87ab45ead2cfb9cbf2a276c601e03511ce9fa119e243ee5b"
+    },
+    {
+      "id": "LEM-2026-12-08-576926182",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11536",
+      "name": "max2_shift",
+      "statement": "max2 (a + c) (b + c) = max2 a b + c proving tropical (max,+) shift equivariance of serial blocking departures.",
+      "verifier": "contributions/2026-12-08_tropical_serial_production_throughput/verify_tropical_serial_production_throughput.py",
+      "lean_file": "contributions/2026-12-08_tropical_serial_production_throughput/lean/TropicalSerialProductionThroughput.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "784b4b7d7001931697c595734da285788fc6a7288149416109a958c37ac22c40"
+    },
+    {
+      "id": "LEM-2026-12-08-250192599",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11379",
+      "name": "osmoticVel2_boost_invariant",
+      "statement": "osmoticVel2 (bPlus + boost) (bMinus + boost) = osmoticVel2 bPlus bMinus proving Galilean boost invariance of Nelson osmotic velocity.",
+      "verifier": "contributions/2026-12-08_nelson_quantum_ref_frames_open_systems/verify_nelson_quantum_ref_frames_open_systems.py",
+      "lean_file": "contributions/2026-12-08_nelson_quantum_ref_frames_open_systems/lean/NelsonQuantumRefFramesOpenSystems.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "63c5f1fc588c303b9bbddf9f1f963cd84561a517690618b930285e6c1ca38e18"
+    },
+    {
+      "id": "LEM-2026-12-08-492843710",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11538",
+      "name": "beta_mul_nu_zero",
+      "statement": "betaPart psi * nuPart psi = 0 proving pointwise DDCM Lagrange-multiplier complementarity.",
+      "verifier": "contributions/2026-12-08_thermodynamic_ddcm_complementarity/verify_thermodynamic_ddcm_complementarity.py",
+      "lean_file": "contributions/2026-12-08_thermodynamic_ddcm_complementarity/lean/ThermodynamicDdcmComplementarity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6f9b344c805ce0f10e3062d749834209dbd4a9925656312648f63cd74246013d"
     }
   ],
-  "updated_at": "2026-12-08T17:05:04Z",
-  "total_lemmas": 38345
+  "updated_at": "2026-12-08T17:11:27Z",
+  "total_lemmas": 38350
 }
