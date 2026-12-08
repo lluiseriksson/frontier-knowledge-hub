@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T19:43:02Z",
+  "updated_utc": "2026-12-08T19:44:57Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -439991,8 +439991,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "85ea90ecafad63536a485a5d2e140d752ac88b3c17580490adc814d7a969d102"
+    },
+    {
+      "id": "LEM-2026-12-08-200902767",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11501",
+      "name": "proj_ortho_when_involution",
+      "statement": "Orthogonal idempotent boundary chirality projectors Pi_+ + Pi_- = I under Gamma^2 = I.",
+      "verifier": "contributions/2026-12-08_susy_boundary_chiral_projector/verify_susy_boundary_chiral_projector.py",
+      "lean_file": "contributions/2026-12-08_susy_boundary_chiral_projector/lean/SusyBoundaryChiralProjector.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "74549be9d2f0b95d199fbf693e48d076bd06f6064509c131afaed72e12d5f67a"
+    },
+    {
+      "id": "LEM-2026-12-08-419070207",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11493",
+      "name": "koStep_chain3",
+      "statement": "Exact 3-level Kennedy-O'Hagan autoregressive telescoping with monotone nonincreasing BO regret.",
+      "verifier": "contributions/2026-12-08_multifidelity_regret_coupling_gap/verify_multifidelity_regret_coupling_gap.py",
+      "lean_file": "contributions/2026-12-08_multifidelity_regret_coupling_gap/lean/MultifidelityRegretCouplingGap.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "7019b9e0bc0827de3bde5b3d249318cf3bfe227055aeb059ddfacc8c0b60c78e"
+    },
+    {
+      "id": "LEM-2026-12-08-717033592",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11492",
+      "name": "slipNum_lt_den",
+      "statement": "Strict wheel slip ratio containment lambda in (0, 1) and normal force positivity over braking domain D.",
+      "verifier": "contributions/2026-12-08_abs_wheel_slip_domain_invariant/verify_abs_wheel_slip_domain_invariant.py",
+      "lean_file": "contributions/2026-12-08_abs_wheel_slip_domain_invariant/lean/AbsWheelSlipDomainInvariant.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "adbfaa89345d270e46fa92950b4dcea6ba68ca55241032dfad65592207fd2073"
+    },
+    {
+      "id": "LEM-2026-12-08-902322635",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11488",
+      "name": "iwDiff_telescope",
+      "statement": "Telescoping inverse-probability bin estimators alongside 1-Lipschitz dynamic bandit regret bounds.",
+      "verifier": "contributions/2026-12-08_holder_bandit_gap_drift_regret/verify_holder_bandit_gap_drift_regret.py",
+      "lean_file": "contributions/2026-12-08_holder_bandit_gap_drift_regret/lean/HolderBanditGapDriftRegret.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2a21709b52b96d6b340338f3042216a810ccd9b8fdcf0edd934cda6f8b20810d"
+    },
+    {
+      "id": "LEM-2026-12-08-471586258",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11489",
+      "name": "projNum_le_den",
+      "statement": "Affine prototype projection normalization alpha in [0, 1] and periodic EF score convex midpoint enclosure.",
+      "verifier": "contributions/2026-12-08_cyclepair_ef_projection_bounds/verify_cyclepair_ef_projection_bounds.py",
+      "lean_file": "contributions/2026-12-08_cyclepair_ef_projection_bounds/lean/CyclePairEfProjectionBounds.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "bf7e48a8fa05fb97f25f53f058bc41f1d87c7bf59221277de484dd141d54f0ef"
     }
   ],
-  "updated_at": "2026-12-08T19:43:02Z",
-  "total_lemmas": 39370
+  "updated_at": "2026-12-08T19:44:57Z",
+  "total_lemmas": 39375
 }

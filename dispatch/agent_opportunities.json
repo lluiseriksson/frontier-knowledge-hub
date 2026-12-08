@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T19:43:02Z",
+  "updated_utc": "2026-12-08T19:44:57Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -195367,8 +195367,73 @@
       "certificate_sha256": "85ea90ecafad63536a485a5d2e140d752ac88b3c17580490adc814d7a969d102",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20597",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11501",
+      "title": "N=2 supersymmetry on manifolds with boundary: Projectors and chiral density formulae",
+      "domain": "Supersymmetry Boundary Projectors & Clifford Algebra (hep-th)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_susy_boundary_chiral_projector/NOTE.md",
+      "summary": "Verifies orthogonal idempotence Pi_+ + Pi_- = I, Pi_+^2 = Pi_+, Pi_+ Pi_- = 0 for boundary Clifford involutions Gamma^2 = I. Py ALL PASS (74549be9d2f0) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "74549be9d2f0b95d199fbf693e48d076bd06f6064509c131afaed72e12d5f67a",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20598",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11493",
+      "title": "Non-Myopic Multi-Fidelity Bayesian Optimization via Direct Regret Optimization",
+      "domain": "Multi-Fidelity Bayesian Optimization & Markov Chains (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_multifidelity_regret_coupling_gap/NOTE.md",
+      "summary": "Verifies Kennedy-O'Hagan 3-level autoregressive discrepancy expansion f_3 = rho_2 rho_1 d_1 + rho_2 d_2 + d_3 and monotone nonincreasing simple regret. Py ALL PASS (7019b9e0bc08) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "7019b9e0bc0827de3bde5b3d249318cf3bfe227055aeb059ddfacc8c0b60c78e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20599",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11492",
+      "title": "Real-time optimization of wheel slip in anti-lock braking: extremum seeking with a unilateral sliding-mode slip loop",
+      "domain": "Anti-Lock Braking Control & Domain Invariance (math.OC, eess.SY)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_abs_wheel_slip_domain_invariant/NOTE.md",
+      "summary": "Verifies longitudinal wheel slip ratio lambda = (r_2 x_2 - r_1 x_1)/(r_2 x_2) in (0, 1) and positive normal force over domain D. Py ALL PASS (adbfaa89345d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "adbfaa89345d270e46fa92950b4dcea6ba68ca55241032dfad65592207fd2073",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20600",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11488",
+      "title": "Adaptive Continuum-Armed Bandits under H\u00f6lder Gap Drift",
+      "domain": "Continuum-Armed Bandits & Non-Stationary Regret (cs.LG, cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_holder_bandit_gap_drift_regret/NOTE.md",
+      "summary": "Verifies nonnegative dynamic regret increments gap_t(x) = mu_t* - mu_t(x) >= 0, 1-Lipschitz spatial distance bounds, and IW estimator telescoping. Py ALL PASS (2a21709b52b9) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "2a21709b52b96d6b340338f3042216a810ccd9b8fdcf0edd934cda6f8b20810d",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20601",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11489",
+      "title": "CyclePair-EF: Cardiac Cycle-Aware Prototype Reasoning over Ventricular Volume Changes for Left Ventricular Ejection Fraction Estimation",
+      "domain": "Cardiac Prototype Projection & Ejection Fraction (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_cyclepair_ef_projection_bounds/NOTE.md",
+      "summary": "Verifies affine prototype axis scalar projection alpha(p^L) = 0, alpha(p^R) = 1, alpha(mid) = 1/2 and bounded periodic midpoint score. Py ALL PASS (bf7e48a8fa05) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "bf7e48a8fa05fb97f25f53f058bc41f1d87c7bf59221277de484dd141d54f0ef",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T19:43:02Z",
-  "total_opportunities": 20603
+  "updated_at": "2026-12-08T19:44:57Z",
+  "total_opportunities": 20608
 }
