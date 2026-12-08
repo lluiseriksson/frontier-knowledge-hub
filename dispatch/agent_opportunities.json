@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T19:06:29Z",
+  "updated_utc": "2026-12-08T19:12:14Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -194912,8 +194912,73 @@
       "certificate_sha256": "5377b22f9a1ad9c0cf00aeb0586589770ef6ee28e6c197f8ce36190bb88f3560",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20562",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11634",
+      "title": "R-HDLO: Routing Hoses and Tubing Using Learned Predictive Dynamics for Hollow Deformable Linear Objects",
+      "domain": "Deformable Linear Object Manipulation & Predictive Dynamics (cs.RO, cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_r_hdlo_predictive_dynamics_bounds/NOTE.md",
+      "summary": "Verifies residual predictive transition C_{t+1} = C_t + b + r_theta, trajectory displacement telescoping, and quadratic step bound ||b+r||^2 <= 2(||b||^2 + ||r||^2). Py ALL PASS (2e6c568aea46) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "2e6c568aea468b3bf77fe4e00541fbab8edae65439cfc7141ea1d80821b36ccf",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20563",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11640",
+      "title": "DRL for Joint UAV Trajectory, Active RIS Configuration, and Power Control in CoMP Networks",
+      "domain": "CoMP-NOMA UAV Communications & SIC Power Ordering (eess.SP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_comp_noma_uav_sic_bounds/NOTE.md",
+      "summary": "Verifies sufficient NOMA SIC decoding power floor p_1 >= Gamma_th(|h_1|^2 p_2 + sigma^2)/|h_1|^2 and UAV altitude-box / velocity constraints. Py ALL PASS (59787131f5bc) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "59787131f5bc29db3da0dea70d8f954a0821fb7480bf378a295c500adfce1fa7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20564",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11646",
+      "title": "Outcome-Gated Reread Credit: Zero-Hyperparameter Token-Level Credit Assignment for Grounded RLVR",
+      "domain": "Token-Level RLVR Credit Assignment (cs.AI, cs.LG, cs.CL)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_outcome_gated_reread_rlvr_credit/NOTE.md",
+      "summary": "Verifies centered token credit conservation sum w_it = T, bounds w_it in [0, 2], and exact directional gap alpha(1-alpha)(mu_E - mu_S). Py ALL PASS (8c5e6cd89343) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "8c5e6cd893436a55dd5ac7591844e3cca27479357a1130051913bc1cd2d5318f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20565",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11647",
+      "title": "Every Liter Has a ZIP Code: A Spatiotemporal Assessment of U.S. Data Center Water Consumption Across Subwatersheds",
+      "domain": "Data Center Watershed Footprint Accounting (cs.CY)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_datacenter_water_share_bounds/NOTE.md",
+      "summary": "Verifies subwatershed direct+grid water footprint share s = (W_on + e_DC E_DC)/(C_irr + C_ps + e_US G_US) in [0, 1] and WUE monotonicity. Py ALL PASS (487eba31ba25) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "487eba31ba2519d79b2c54b0aac3ead2f7b9c26365307021750938943196525e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20566",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11648",
+      "title": "BrainGraphFormer: Anatomy-Aware Image-to-Graph Prediction of Brain Connectivity from T1-weighted MRI",
+      "domain": "Neuroimaging Connectome Graph Prediction (cs.CV, cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_braingraphformer_symmetric_adjacency/NOTE.md",
+      "summary": "Verifies zero-diagonal symmetric connectome matrix A_{ij}=A_{ji}, zero-sum edge standardization, edge count E=N(N-1)/2, and Frobenius symmetry. Py ALL PASS (16228bf78176) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "16228bf781761a0e7294d23565481b2a512f278547f6d6a5bbbdded128e1dac1",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T19:06:29Z",
-  "total_opportunities": 20568
+  "updated_at": "2026-12-08T19:12:14Z",
+  "total_opportunities": 20573
 }
