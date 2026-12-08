@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T15:12:27Z",
+  "updated_utc": "2026-12-08T15:19:02Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -188762,8 +188762,73 @@
       "certificate_sha256": "3608e6bed4d7576d17ff4b7773d495ceaa19a4ef8c4be978c3f9d6277a928ef2",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19952",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11055",
+      "title": "Obstructions to local null controllability of the KdV equation at all critical lengths",
+      "domain": "Control PDEs & Eisenstein Arithmetic (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_kdv_critical_lengths_controllability/NOTE.md",
+      "summary": "Shows KdV fails local small-time null controllability at every critical length via Eisenstein-norm quadratic obstructions k^2 + k l + l^2 = q and cubic resonance cancellation. Py ALL PASS (45e0a116339d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "45e0a116339d9ae81cabed38c4da7441db1d548c6fc2591e6a00dd2b473af3bd",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19953",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11040",
+      "title": "Optimal boundary partitions for the first Steklov-Neumann eigenvalue of the disk",
+      "domain": "Spectral Geometry (math.SP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_steklov_neumann_disk_partition/NOTE.md",
+      "summary": "Maximizes and minimizes the first mixed Steklov-Neumann eigenvalue sigma_1 on the unit disk via symmetric two-arc Fourier rearrangements and Rayleigh quotients. Py ALL PASS (dfac7898355d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "dfac7898355db0ed1ae0010dd9e24c7067941067e391faf375c6492ff7f90999",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19954",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11054",
+      "title": "Spectral circles for strongly continuous semigroups on Banach spaces",
+      "domain": "Operator Semigroups & Spectral Theory (math.FA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_spectral_circles_c0_semigroups/NOTE.md",
+      "summary": "Introduces spectral circles rho(T(t)) on Banach spaces to unify Gearhart-Pruss stability, boundedness, and almost periodicity of C_0-semigroups via resolvent commutators. Py ALL PASS (cab90eea5200) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "cab90eea520098d97f31fd5216452d7bec0276afa1017b392bae6fa62862b607",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19955",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11082",
+      "title": "On the location of the maximum horizontal velocity in irrotational capillary-gravity waves",
+      "domain": "Fluid Mechanics & Free Boundary PDEs (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_capillary_gravity_max_velocity/NOTE.md",
+      "summary": "Pinpoints critical Bond/depth threshold d_* = (1/2) ln 3 (mu_1 = 2, sinh^2(d_*) = 1/3, lambda_* = 6g/11) governing interior vs surface maxima of horizontal velocity in capillary-gravity Stokes waves. Py ALL PASS (96091252589c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "96091252589cbd07a74931bc791b99388a664a4dc7f1aa4ddbcfbcac23956982",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19956",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11039",
+      "title": "Local Correction Mitigates Neural Constructive Suboptimality in Flexible Job-Shop Scheduling",
+      "domain": "Combinatorial Optimization & Neural Scheduling (math.OC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_neural_fjsp_local_correction/NOTE.md",
+      "summary": "Proves factor-2 regime separation q^dagger = d_2/(2 d_1) < Q^* = d_2/d_1 and exact potential descent for PIPS post-hoc local correction in neural constructive FJSP. Py ALL PASS (e790d9f5ffdc) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e790d9f5ffdc3cd005d25821fb54b564b70192051d92476d791e0ab9437053ee",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T15:12:27Z",
-  "total_opportunities": 19958
+  "updated_at": "2026-12-08T15:19:02Z",
+  "total_opportunities": 19963
 }

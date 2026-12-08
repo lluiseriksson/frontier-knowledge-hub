@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T15:12:27Z",
+  "updated_utc": "2026-12-08T15:19:02Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -427801,8 +427801,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "3608e6bed4d7576d17ff4b7773d495ceaa19a4ef8c4be978c3f9d6277a928ef2"
+    },
+    {
+      "id": "LEM-2026-12-08-778178144",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11055",
+      "name": "eisenstein_norm_pos_sum",
+      "statement": "Constructive quadratic Eisenstein-norm bounds for KdV critical-length controllability obstructions.",
+      "verifier": "contributions/2026-12-08_kdv_critical_lengths_controllability/verify_kdv_critical_lengths_controllability.py",
+      "lean_file": "contributions/2026-12-08_kdv_critical_lengths_controllability/lean/KdvCriticalLengthsControllability.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "45e0a116339d9ae81cabed38c4da7441db1d548c6fc2591e6a00dd2b473af3bd"
+    },
+    {
+      "id": "LEM-2026-12-08-411855912",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11040",
+      "name": "rayleigh_inverse_le_one",
+      "statement": "nQuad <= l2Sq -> 0 <= l2Sq - nQuad bounding mixed Steklov-Neumann Rayleigh quotients on disk partitions.",
+      "verifier": "contributions/2026-12-08_steklov_neumann_disk_partition/verify_steklov_neumann_disk_partition.py",
+      "lean_file": "contributions/2026-12-08_steklov_neumann_disk_partition/lean/SteklovNeumannDiskPartition.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "dfac7898355db0ed1ae0010dd9e24c7067941067e391faf375c6492ff7f90999"
+    },
+    {
+      "id": "LEM-2026-12-08-849313038",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11054",
+      "name": "resolvent_denominator_pos",
+      "statement": "re != 0 -> 0 < re * re + im * im guaranteeing well-defined resolvent norms away from the imaginary axis.",
+      "verifier": "contributions/2026-12-08_spectral_circles_c0_semigroups/verify_spectral_circles_c0_semigroups.py",
+      "lean_file": "contributions/2026-12-08_spectral_circles_c0_semigroups/lean/SpectralCirclesC0Semigroups.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "cab90eea520098d97f31fd5216452d7bec0276afa1017b392bae6fa62862b607"
+    },
+    {
+      "id": "LEM-2026-12-08-421938992",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11082",
+      "name": "hyp_pythagorean_exact",
+      "statement": "coshSqNum n = sinhSqNum n + hypDen n certifying exact rational hyperbolic normalization at exp(2 d_*) = 3.",
+      "verifier": "contributions/2026-12-08_capillary_gravity_max_velocity/verify_capillary_gravity_max_velocity.py",
+      "lean_file": "contributions/2026-12-08_capillary_gravity_max_velocity/lean/CapillaryGravityMaxVelocity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "96091252589cbd07a74931bc791b99388a664a4dc7f1aa4ddbcfbcac23956982"
+    },
+    {
+      "id": "LEM-2026-12-08-845785211",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11039",
+      "name": "logistic_max_identity",
+      "statement": "D * D - 4 * gScaled q D = (2 * q - D) * (2 * q - D) proving exact quadratic optimality gap of logistic sensitivity.",
+      "verifier": "contributions/2026-12-08_neural_fjsp_local_correction/verify_neural_fjsp_local_correction.py",
+      "lean_file": "contributions/2026-12-08_neural_fjsp_local_correction/lean/NeuralFjspLocalCorrection.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e790d9f5ffdc3cd005d25821fb54b564b70192051d92476d791e0ab9437053ee"
     }
   ],
-  "updated_at": "2026-12-08T15:12:27Z",
-  "total_lemmas": 38280
+  "updated_at": "2026-12-08T15:19:02Z",
+  "total_lemmas": 38285
 }
