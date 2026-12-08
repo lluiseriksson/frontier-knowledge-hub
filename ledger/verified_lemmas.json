@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T21:09:37Z",
+  "updated_utc": "2026-12-08T21:14:42Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -441251,8 +441251,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "4059e83c7c09b00ad2a137ecf7481128168c288790ab71226ca758f9bca19416"
+    },
+    {
+      "id": "LEM-2026-12-08-848412103",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11232",
+      "name": "ports_sum_conserved",
+      "statement": "Exact coupled-mode conservation of upward and downward radiation ports |d_u|^2 + |d_d|^2 = 2 gamma under lossless S-matrix unitarity.",
+      "verifier": "contributions/2026-12-08_ugr_port_coupling_unitarity/verify_ugr_port_coupling_unitarity.py",
+      "lean_file": "contributions/2026-12-08_ugr_port_coupling_unitarity/lean/UgrPortCouplingUnitarity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5d46586f2e235409a4e086d67d75d860b03c77abe85c2d3399b52576508b5035"
+    },
+    {
+      "id": "LEM-2026-12-08-322188134",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11234",
+      "name": "transv_dot_zero",
+      "statement": "Exact transversality orthogonality q . P(v) = 0 of the Landau-gauge Schwinger-Dyson momentum projector.",
+      "verifier": "contributions/2026-12-08_qcd_transverse_projector_momentum/verify_qcd_transverse_projector_momentum.py",
+      "lean_file": "contributions/2026-12-08_qcd_transverse_projector_momentum/lean/QcdTransverseProjectorMomentum.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ccd35cf8b600b0947bc736c999be657505a341dc58f7f88e4c686e29855562a1"
+    },
+    {
+      "id": "LEM-2026-12-08-252636892",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11231",
+      "name": "chiDen_ge_k",
+      "statement": "Positivity and memory-damping lower bound k <= k + gamma s + s K(s) guaranteeing 0 < chi(s) <= 1/k.",
+      "verifier": "contributions/2026-12-08_kovacs_gle_force_piecewise/verify_kovacs_gle_force_piecewise.py",
+      "lean_file": "contributions/2026-12-08_kovacs_gle_force_piecewise/lean/KovacsGleForcePiecewise.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5e826b84d021c20b9574d6839a4703ec1ed96f39bf33ee5a5f4f4f96f7bf58a5"
+    },
+    {
+      "id": "LEM-2026-12-08-331600277",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11236",
+      "name": "gateBlend_ge_loc",
+      "statement": "Convex lower-enclosure bound and gate monotonicity for AHEAD dual-pathway temporal knowledge graph fusion.",
+      "verifier": "contributions/2026-12-08_ahead_gated_dual_pathway_blend/verify_ahead_gated_dual_pathway_blend.py",
+      "lean_file": "contributions/2026-12-08_ahead_gated_dual_pathway_blend/lean/AheadGatedDualPathwayBlend.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3b24fc277c82cb7dcf1d23ec054bb8c9630fb1f4aabfa20af7edb43362b12e2f"
+    },
+    {
+      "id": "LEM-2026-12-08-925893026",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11238",
+      "name": "otPath_eq_drift",
+      "statement": "Exact equivalence of linear interpolation and constant-drift OT parameterization in latent flow matching.",
+      "verifier": "contributions/2026-12-08_flow_matching_dual_velocity/verify_flow_matching_dual_velocity.py",
+      "lean_file": "contributions/2026-12-08_flow_matching_dual_velocity/lean/FlowMatchingDualVelocity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "07d4f06fb2f4b4192308655b27a7f38e2e005dbffd2b78ecd2f772582c408c58"
     }
   ],
-  "updated_at": "2026-12-08T21:09:37Z",
-  "total_lemmas": 39475
+  "updated_at": "2026-12-08T21:14:42Z",
+  "total_lemmas": 39480
 }
