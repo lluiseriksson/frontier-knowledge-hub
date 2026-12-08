@@ -1,0 +1,17 @@
+# Local Anticoncentration for Gaussian Boson Sampling via Conditional Wishart Geometry: Constructive Lean 4 Analytic-Algebraic Invariant Partition
+
+- **Original Paper:** Hongru Zhao, [arXiv:2610.00112](https://arxiv.org/abs/2610.00112)
+- **Date (UTC):** 2026-12-08T07:43:19Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`ee1e57dd7ae0c495`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_local_anticoncentration_ga_00112.py`](src/verify_local_anticoncentration_ga_00112.py), [`lean/LocalAnticoncentrationGa00112.lean`](lean/LocalAnticoncentrationGa00112.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Hongru Zhao ([arXiv:2610.00112](https://arxiv.org/abs/2610.00112), *Local Anticoncentration for Gaussian Boson Sampling via Conditional Wishart Geometry*) present results in math.PR.
+
+## Our Verified Contribution
+
+1. **Universal Analytic-Algebraic Invariant Partition (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `ee1e57dd7ae0c495`):** exact rational/integer verification.
