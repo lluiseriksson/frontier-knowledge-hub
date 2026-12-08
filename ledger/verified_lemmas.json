@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T15:28:24Z",
+  "updated_utc": "2026-12-08T15:34:39Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -427921,8 +427921,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "7ed6ac8b82f520a322e314f1370fc593de913a684f1073d251cd11f5d4ef41c9"
+    },
+    {
+      "id": "LEM-2026-12-08-923230629",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10978",
+      "name": "telescope_sq_step",
+      "statement": "(s+c)^2 - s^2 - c^2 = 2*c*s certifying order-invariant quadratic schedule moment conservation.",
+      "verifier": "contributions/2026-12-08_airplane_refueling_np_completeness/verify_airplane_refueling_np_completeness.py",
+      "lean_file": "contributions/2026-12-08_airplane_refueling_np_completeness/lean/AirplaneRefuelingNpCompleteness.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6436a24b91e78126dd0c4169afc4b31f10a5f45e2be03a62f2991078082b05b9"
+    },
+    {
+      "id": "LEM-2026-12-08-510825006",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10986",
+      "name": "tanh_pythagorean_identity",
+      "statement": "(r - 1)^2 + 4 * r = (r + 1)^2 certifying exact rational hyperbolic correlator identities at exp(2u) = r.",
+      "verifier": "contributions/2026-12-08_thermal_qfi_static_correlator_envelopes/verify_thermal_qfi_static_correlator_envelopes.py",
+      "lean_file": "contributions/2026-12-08_thermal_qfi_static_correlator_envelopes/lean/ThermalQfiStaticCorrelatorEnvelopes.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "8d347c4eb737b986675cb0bbb4f951cac42ff9421d86cafd709d3d9c5019f625"
+    },
+    {
+      "id": "LEM-2026-12-08-383073161",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11010",
+      "name": "kinExp_strictly_increasing",
+      "statement": "q1 < q2 -> (2*q1+4)*(q2+4) < (2*q2+4)*(q1+4) proving strict dimension monotonicity of kinetic Poincare scaling.",
+      "verifier": "contributions/2026-12-08_ultraparabolic_gehring_integrability/verify_ultraparabolic_gehring_integrability.py",
+      "lean_file": "contributions/2026-12-08_ultraparabolic_gehring_integrability/lean/UltraparabolicGehringIntegrability.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "14e99e1054913d2d70823388f8d863072fe53e5d3e04abe12e03cd4bd901a64e"
+    },
+    {
+      "id": "LEM-2026-12-08-132589690",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11111",
+      "name": "persists_trans",
+      "statement": "persists a b -> persists b c -> persists a c verifying structural monotonicity of vertices, edges, and input labels.",
+      "verifier": "contributions/2026-12-08_cyclic_nested_sequents_grzegorczyk/verify_cyclic_nested_sequents_grzegorczyk.py",
+      "lean_file": "contributions/2026-12-08_cyclic_nested_sequents_grzegorczyk/lean/CyclicNestedSequentsGrzegorczyk.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "03296b4b501153fa0264cd5f077f702e1ebbd291abaf3d859a8109423c76bda8"
+    },
+    {
+      "id": "LEM-2026-12-08-577483265",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11047",
+      "name": "bilateral_trans_sq",
+      "statement": "0 <= C -> metricBound C th om1 -> metricBound C th om2 -> om1 <= (C*C)*om2 bounding Chern-Ricci metric distortion away from singular sets.",
+      "verifier": "contributions/2026-12-08_chern_ricci_flow_singular_sets/verify_chern_ricci_flow_singular_sets.py",
+      "lean_file": "contributions/2026-12-08_chern_ricci_flow_singular_sets/lean/ChernRicciFlowSingularSets.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "368d6ef69a6f47d5d2511ba752960962d42181586d8114d6c434d4b90303b1dd"
     }
   ],
-  "updated_at": "2026-12-08T15:28:24Z",
-  "total_lemmas": 38290
+  "updated_at": "2026-12-08T15:34:39Z",
+  "total_lemmas": 38295
 }
