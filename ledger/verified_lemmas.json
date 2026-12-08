@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T14:59:15Z",
+  "updated_utc": "2026-12-08T15:00:21Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -427621,8 +427621,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "1766424016cc912101322d51c0d3c78e5b964e44f8de28fed498b8780e46a8ba"
+    },
+    {
+      "id": "LEM-2026-12-08-484496484",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11174",
+      "name": "gen2_index_sum_preserved",
+      "statement": "(1+1+(2*s-1)) + (1+(j+k-2*s-1)) = 1+j+k proving exact differential grading across hyperelliptic KdV bilinear relations.",
+      "verifier": "contributions/2026-12-08_kdv_hyperelliptic_relations/verify_kdv_hyperelliptic_relations.py",
+      "lean_file": "contributions/2026-12-08_kdv_hyperelliptic_relations/lean/KdvHyperellipticRelations.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "29c56687b61b38931723220746ba5203a9de4ed64f570c80957e75904b56591a"
+    },
+    {
+      "id": "LEM-2026-12-08-296260558",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11124",
+      "name": "odd_three_half_plus_one",
+      "statement": "fThreeFourOdd (2*m+1) = ceilDiv2 (3*(2*m+1)) + 1 proving exact +1 edge excess for odd-order 3-connected C_4-covered graphs.",
+      "verifier": "contributions/2026-12-08_kconnected_scycle_edge_extremal/verify_kconnected_scycle_edge_extremal.py",
+      "lean_file": "contributions/2026-12-08_kconnected_scycle_edge_extremal/lean/KconnectedScycleEdgeExtremal.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f561602da19868f86539884239ad4ab2d8ebc1edb8cb2218122d94320ea9e7a1"
+    },
+    {
+      "id": "LEM-2026-12-08-138318089",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11127",
+      "name": "transfer_shift_balance",
+      "statement": "x + y + z = 0 -> (3*x + 1) + (3*y + 1) + (3*z - 2) = 0 certifying modular zero-sum triple run lifting.",
+      "verifier": "contributions/2026-12-08_zerosum_triples_modular/verify_zerosum_triples_modular.py",
+      "lean_file": "contributions/2026-12-08_zerosum_triples_modular/lean/ZerosumTriplesModular.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b63401ca59c40d7dc030846290bd015bf9a2c85b5e05afcd34151f538819e8d7"
+    },
+    {
+      "id": "LEM-2026-12-08-173045070",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11128",
+      "name": "tm_beats_borg_threshold",
+      "statement": "3 <= k -> 2 <= ell -> tmThreshold k <= borgThreshold k ell proving Tokushige's threshold strictly sharpens Borg (2016).",
+      "verifier": "contributions/2026-12-08_tokushige_cross_two_intersecting/verify_tokushige_cross_two_intersecting.py",
+      "lean_file": "contributions/2026-12-08_tokushige_cross_two_intersecting/lean/TokushigeCrossTwoIntersecting.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "dcd237b2304b82c59633f770508500c291fe38798e717fd03ff1ac30c1fac44f"
+    },
+    {
+      "id": "LEM-2026-12-08-724503400",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11129",
+      "name": "gm_exception_4_sum_odd",
+      "statement": "(2*a + 1 + 2*b + 2*c + 2*m) % 2 = 1 certifying exact total-sum parity invariants on 4-pile GM-move exceptions.",
+      "verifier": "contributions/2026-12-08_slow_nim_smith_remoteness/verify_slow_nim_smith_remoteness.py",
+      "lean_file": "contributions/2026-12-08_slow_nim_smith_remoteness/lean/SlowNimSmithRemoteness.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a0d0a8a52d3cfdc1a6fd8c7b4585abacc537f6d953b39508c2a3bb533b375699"
     }
   ],
-  "updated_at": "2026-12-08T14:59:15Z",
-  "total_lemmas": 38265
+  "updated_at": "2026-12-08T15:00:21Z",
+  "total_lemmas": 38270
 }

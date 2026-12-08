@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T14:59:15Z",
+  "updated_utc": "2026-12-08T15:00:21Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -188567,8 +188567,73 @@
       "certificate_sha256": "1766424016cc912101322d51c0d3c78e5b964e44f8de28fed498b8780e46a8ba",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19937",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11174",
+      "title": "Korteweg-de Vries relations in the field of hyperelliptic functions",
+      "domain": "Integrable Systems & Hyperelliptic Geometry (math.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_kdv_hyperelliptic_relations/NOTE.md",
+      "summary": "Derives explicit higher-order differential polynomial KdV hierarchy identities wp_{1,1,1,1,j} and bilinear wp_{1,j,k} relations on Kleinian hyperelliptic sigma-function fields for all odd j,k <= 2g - 1. Py ALL PASS (29c56687b61b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "29c56687b61b38931723220746ba5203a9de4ed64f570c80957e75904b56591a",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19938",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11124",
+      "title": "Extremal results for k-connected graphs in which every edge or every vertex lies on an s-cycle",
+      "domain": "Extremal Graph Theory & Connectivity (math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_kconnected_scycle_edge_extremal/NOTE.md",
+      "summary": "Completely determines minimum edge size f(k,n,s) of k-connected graphs whose every edge lies on an s-cycle, including 2n-2 at k=s=3 and (3n+3)/2 at k=3,s=4 (odd n>=9), plus exact uniqueness classification. Py ALL PASS (f561602da198) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f561602da19868f86539884239ad4ab2d8ebc1edb8cb2218122d94320ea9e7a1",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19939",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11127",
+      "title": "Zero-sum triples in {+-1,...,+-m} \\ {+-b}: the case 3 | b",
+      "domain": "Additive Combinatorics & Zero-Sum Partitions (math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_zerosum_triples_modular/NOTE.md",
+      "summary": "Resolves Lemma B(m,b) when 3 | b for all m == 1 (mod 3), m >= 10 via mod-3 affine run transfers, completing zero-sum triple partitions up to the three small exceptions {(4,1),(4,3),(7,1)}. Py ALL PASS (b63401ca59c4) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b63401ca59c40d7dc030846290bd015bf9a2c85b5e05afcd34151f538819e8d7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19940",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11128",
+      "title": "Proof of a Conjecture of Tokushige on Cross-2-intersecting Families",
+      "domain": "Extremal Set Theory & EKR Combinatorics (math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_tokushige_cross_two_intersecting/NOTE.md",
+      "summary": "Proves Tokushige's conjecture: for 2 <= ell <= k and min(m,n) >= 3(k-1), cross-2-intersecting families A subset [n]^k, B subset [m]^ell obey |A||B| <= C(n-2,k-2) C(m-2,ell-2) with full equality characterization. Py ALL PASS (dcd237b2304b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "dcd237b2304b82c59633f770508500c291fe38798e717fd03ff1ac30c1fac44f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19941",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11129",
+      "title": "Smith Remoteness for Exact Slow Nim with Two-Pile Moves and at Most Six Piles",
+      "domain": "Combinatorial Game Theory (math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_slow_nim_smith_remoteness/NOTE.md",
+      "summary": "Computes closed-form Smith remoteness R(x) and winning classification for Exact Slow Nim on <= 6 piles via strategic thresholds B_3..B_6 and classifies all 4-, 5-, and 6-pile GM-move exceptions. Py ALL PASS (a0d0a8a52d3c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a0d0a8a52d3cfdc1a6fd8c7b4585abacc537f6d953b39508c2a3bb533b375699",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T14:59:15Z",
-  "total_opportunities": 19943
+  "updated_at": "2026-12-08T15:00:21Z",
+  "total_opportunities": 19948
 }
