@@ -415611,6 +415611,66 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "a6f2a568c06eee92d20cb02e615be9b8c8005db61f22c82d4c83a6638fc8c660"
+    },
+    {
+      "id": "LEM-2026-12-08-333317074",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10414",
+      "name": "odd_prime_factor_preserves_totient_mod7",
+      "statement": "m % 7 != 0 -> ell % 7 = 2 -> (m * (ell - 1)) % 7 != 0 certifies inductive non-equidistribution for k >= 4.",
+      "verifier": "contributions/2026-12-08_fekete_character_support_cyclotomic/verify_fekete_character_support_cyclotomic.py",
+      "lean_file": "contributions/2026-12-08_fekete_character_support_cyclotomic/FeketeCharacterSupportCyclotomic",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9a4a6fa4fa75570bfd966e91049aae39ba2c0a483c6c32614340024fa261f56c"
+    },
+    {
+      "id": "LEM-2026-12-08-333317075",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10412",
+      "name": "intriguing_strict_half_contradiction",
+      "statement": "2 < d -> 0 < x -> d * p = x -> 2 * p < x alongside unitary_intriguing_denom_gt_two formalizes Krein nonexistence.",
+      "verifier": "contributions/2026-12-08_polar_space_steiner_nonexistence/verify_polar_space_steiner_nonexistence.py",
+      "lean_file": "contributions/2026-12-08_polar_space_steiner_nonexistence/PolarSpaceSteinerNonexistence",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "37ae582072a27c6dd90556e2d439da92b2c88d31e8b274eb7e04d8b9f827f8ba"
+    },
+    {
+      "id": "LEM-2026-12-08-333317076",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10477",
+      "name": "burnside_mirror_extraction",
+      "statement": "8*free = fix + 2*m + r180 + 2*r90 -> 4*one = fix + r180 + 2*r90 -> 2*m = 8*free - 4*one certifies Burnside mirror parity.",
+      "verifier": "contributions/2026-12-08_polyomino_burnside_symmetry_n72/verify_polyomino_burnside_symmetry_n72.py",
+      "lean_file": "contributions/2026-12-08_polyomino_burnside_symmetry_n72/PolyominoBurnsideSymmetryN72",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b2e5def12b476b1c9dd6caf1c17edb955927040f95ae9e6d15f78bd9f76b8e94"
+    },
+    {
+      "id": "LEM-2026-12-08-333317077",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11063",
+      "name": "reflection_involution",
+      "statement": "i < n -> reflIdx n (reflIdx n i) = i alongside modular_add_comm and hierarchy_ts_implies_wats formalizes shift-reversing involutions.",
+      "verifier": "contributions/2026-12-08_cellular_automata_time_symmetry_undecidable/verify_cellular_automata_time_symmetry_undecidable.py",
+      "lean_file": "contributions/2026-12-08_cellular_automata_time_symmetry_undecidable/CellularAutomataTimeSymmetryUndecidable",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ff6e0228f93a2ecd8e8e06e8c37a9204f4994b2580ca63476d721e4f2a49aa51"
+    },
+    {
+      "id": "LEM-2026-12-08-333317078",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11080",
+      "name": "anticanonical_deg_pos",
+      "statement": "r <= 8 -> 1 <= dpDeg r alongside height_growth_strict and char_ge_11_implies_gt_2 formalizes del Pezzo degrees.",
+      "verifier": "contributions/2026-12-08_del_pezzo_linear_growth_charp/verify_del_pezzo_linear_growth_charp.py",
+      "lean_file": "contributions/2026-12-08_del_pezzo_linear_growth_charp/DelPezzoLinearGrowthCharP",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "969f5b51ecf3aeb2cae19ea49d769d8b7a3b045f336ec169ac331345eea94ff3"
     }
   ],
   "updated_at": "2026-12-08T07:43:19Z",
