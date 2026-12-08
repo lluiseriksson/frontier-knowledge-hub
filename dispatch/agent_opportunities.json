@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T20:21:41Z",
+  "updated_utc": "2026-12-08T20:25:16Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -195952,8 +195952,73 @@
       "certificate_sha256": "df14583045ce072ae8adcf5ab8f1c4e8aa8a4242f2dd50d2eccb922cd907056d",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20642",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11374",
+      "title": "Estimating the Energy of LLM Inference Services on Unmeasured GPUs",
+      "domain": "LLM Inference Energy Estimation & KV-Cache Scaling (cs.DC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_gpu_inference_power_latency_bounds/NOTE.md",
+      "summary": "Verifies load-adjusted GPU power interpolation within [P_idle, P_off] and affine KV-cache inter-token latency scaling ITL(B, ell). Py ALL PASS (f1d8ebd58803) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f1d8ebd588035a53bd56756c3982155991c057306af8c4645fcf75a80dcd9163",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20643",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11376",
+      "title": "Predictive-Covariance Artificial Noise for Near-Field Physical-Layer Security under Tracking Uncertainty",
+      "domain": "Near-Field Secrecy & Artificial-Noise Projection (eess.SP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_artificial_noise_null_projector/NOTE.md",
+      "summary": "Verifies Bob orthogonal AN null projector P_perp^2 = P_perp, P_perp h_b = 0, and unit-trace covariance normalization tr(Q) = 1. Py ALL PASS (b97c3c8d6638) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b97c3c8d663873315288e55dea2d74aa154450a2102946365668e1909bcbd1c8",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20644",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11385",
+      "title": "From Hesitation to Decision: Guiding Robotic Actions through Introspective Attention Dynamics",
+      "domain": "Introspective Attention & Robotic Entropy Descent (cs.RO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_introspective_entropy_step_bounds/NOTE.md",
+      "summary": "Verifies self-sharpening entropy alignment A(a) = (tau - 1)||g_H||^2 >= 0 and L-Lipschitz conservative guidance step slack. Py ALL PASS (31b9ccaa4e0f) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "31b9ccaa4e0ffa03742900244222be16269d9860f48d01395334f3cf4b7b588f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20645",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11381",
+      "title": "Tracing Predicted-Noise Changes for Diffusion Data Attribution",
+      "domain": "Diffusion Training Data Attribution & Noise Trajectories (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_diffusion_pint_attribution_sum/NOTE.md",
+      "summary": "Verifies checkpoint PINT Jacobian-gradient accumulation linearity and expected squared-norm attribution positivity. Py ALL PASS (e1aaff0e20b4) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e1aaff0e20b45ff0554af7db94bf8b0a826ecfd6f14dcef3f5673b4be6828e3c",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20646",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11417",
+      "title": "PhysConSR: Learning Fast Differentiable Physically-Informed Continuous Medical Super-Resolution via 2D Gaussians",
+      "domain": "Continuous Medical Super-Resolution & 2D Gaussian Kernels (cs.CV, cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_physconsr_gaussian_fourier_kernel/NOTE.md",
+      "summary": "Verifies k-space undersampling mask operator y(k) = P(k)F{x}(k) + eps(k) and positive-definite 2D Gaussian Fourier exponents. Py ALL PASS (c139895633af) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c139895633af61b84eff04f7748034ad2891c3da98633a1a61ec4b9f33508402",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T20:21:41Z",
-  "total_opportunities": 20648
+  "updated_at": "2026-12-08T20:25:16Z",
+  "total_opportunities": 20653
 }

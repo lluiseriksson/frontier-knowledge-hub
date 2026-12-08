@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T20:21:41Z",
+  "updated_utc": "2026-12-08T20:25:16Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -440531,8 +440531,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "df14583045ce072ae8adcf5ab8f1c4e8aa8a4242f2dd50d2eccb922cd907056d"
+    },
+    {
+      "id": "LEM-2026-12-08-890356965",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11374",
+      "name": "loadPower_mono_idle",
+      "statement": "Monotonicity of load-adjusted GPU inference power with respect to idle baseline across normalized utilizations u <= 1.",
+      "verifier": "contributions/2026-12-08_gpu_inference_power_latency_bounds/verify_gpu_inference_power_latency_bounds.py",
+      "lean_file": "contributions/2026-12-08_gpu_inference_power_latency_bounds/lean/GpuInferencePowerLatencyBounds.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f1d8ebd588035a53bd56756c3982155991c057306af8c4645fcf75a80dcd9163"
+    },
+    {
+      "id": "LEM-2026-12-08-792849273",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11376",
+      "name": "projBob2_null",
+      "statement": "Exact null-space orthogonality P_perp h_b = 0 eliminating artificial-noise interference at the legitimate receiver.",
+      "verifier": "contributions/2026-12-08_artificial_noise_null_projector/verify_artificial_noise_null_projector.py",
+      "lean_file": "contributions/2026-12-08_artificial_noise_null_projector/lean/ArtificialNoiseNullProjector.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b97c3c8d663873315288e55dea2d74aa154450a2102946365668e1909bcbd1c8"
+    },
+    {
+      "id": "LEM-2026-12-08-597965850",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11385",
+      "name": "descSlack2_nonneg",
+      "statement": "Conservative step-size interval guarantee ensuring nonnegative first-order entropy descent under L-Lipschitz gradients.",
+      "verifier": "contributions/2026-12-08_introspective_entropy_step_bounds/verify_introspective_entropy_step_bounds.py",
+      "lean_file": "contributions/2026-12-08_introspective_entropy_step_bounds/lean/IntrospectiveEntropyStepBounds.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "31b9ccaa4e0ffa03742900244222be16269d9860f48d01395334f3cf4b7b588f"
+    },
+    {
+      "id": "LEM-2026-12-08-452824136",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11381",
+      "name": "pintStep_add_lr",
+      "statement": "Exact linearity of checkpoint path-integral diffusion attribution under learning-rate schedule decomposition.",
+      "verifier": "contributions/2026-12-08_diffusion_pint_attribution_sum/verify_diffusion_pint_attribution_sum.py",
+      "lean_file": "contributions/2026-12-08_diffusion_pint_attribution_sum/lean/DiffusionPintAttributionSum.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e1aaff0e20b45ff0554af7db94bf8b0a826ecfd6f14dcef3f5673b4be6828e3c"
+    },
+    {
+      "id": "LEM-2026-12-08-171775807",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11417",
+      "name": "diagQuad2_even",
+      "statement": "Exact conjugate reflection symmetry of diagonal 2D Gaussian Fourier quadratic exponents.",
+      "verifier": "contributions/2026-12-08_physconsr_gaussian_fourier_kernel/verify_physconsr_gaussian_fourier_kernel.py",
+      "lean_file": "contributions/2026-12-08_physconsr_gaussian_fourier_kernel/lean/PhysconsrGaussianFourierKernel.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c139895633af61b84eff04f7748034ad2891c3da98633a1a61ec4b9f33508402"
     }
   ],
-  "updated_at": "2026-12-08T20:21:41Z",
-  "total_lemmas": 39415
+  "updated_at": "2026-12-08T20:25:16Z",
+  "total_lemmas": 39420
 }
