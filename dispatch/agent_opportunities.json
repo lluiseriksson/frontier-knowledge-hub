@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T16:59:51Z",
+  "updated_utc": "2026-12-08T17:05:04Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -189542,8 +189542,73 @@
       "certificate_sha256": "f4554abb872a794109096950c2edcb4b57d8520fd7a9bcc23a56181193e11168",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20012",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11219",
+      "title": "Extension properties of solutions to the Helmholtz equation in R^3 and approximation by rescaled toral eigenfunctions",
+      "domain": "Analysis of PDEs & Harmonic Approximation (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_helmholtz_toral_eigenfunction_approx/NOTE.md",
+      "summary": "Approximates 3D Helmholtz solutions via rescaled toral Laplacian eigenfunctions on Legendre three-square shells |k|^2 = k1^2 + k2^2 + k3^2. Py ALL PASS (a35fd0255f00) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a35fd0255f00348558742374bb50cb30c90a30a61d52ec02c98b4b77de1ce6ee",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20013",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11246",
+      "title": "Field-Induced Neel Vector Rotation and Magnon Gap in the Frustrated Antiferromagnet GdIn3",
+      "domain": "Strongly Correlated Electrons & Frustrated Magnetism (cond-mat.str-el)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_frustrated_antiferromagnet_magnon_gap/NOTE.md",
+      "summary": "Determines J1-J2-J3 mean-field Neel ordering T_N = 2S(S+1)/(3k_B)(2J1+4J2-8J3), easy-axis Zeeman reversal invariants, and spin-flop critical fields. Py ALL PASS (dc1748f93003) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "dc1748f93003840fa0c4a1cb9ed88b5f0f4c1cc72bf8371d5d172588435b27fb",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20014",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11271",
+      "title": "Fisher Information Geometry and Scaling of Nonequilibrium Phase Transitions in Active Matter",
+      "domain": "Statistical Mechanics & Active Matter Geometry (cond-mat.stat-mech)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_active_matter_fisher_geometry/NOTE.md",
+      "summary": "Characterizes nonequilibrium phase transitions via positive-semidefinite Fisher metrics G_ij and quadratic mixing scaling G_mix = N^2 [phi'(mu)]^2 w(1-w). Py ALL PASS (901fb6664680) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "901fb666468011f30e5c8eaf2215ba4a4d3e55c76525a0b2dbd28607dc572a18",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20015",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11217",
+      "title": "Gradient descent algorithm for lower-level constrained bilevel optimisation",
+      "domain": "Optimization, Control & Constrained Bilevel Learning (math.OC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_bilevel_constrained_hypergradient/NOTE.md",
+      "summary": "Derives generalized Clarke hypergradients h(x, A) = dx f - A_x^T A_y^{-T} dy f, submultiplicative inverse-matrix stability, and O(1/T) strongly semismooth descent. Py ALL PASS (11133f7d0dec) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "11133f7d0deca78360f05735e6b10ac4e5b81dfbea3cd97e141520abe84501be",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20016",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11303",
+      "title": "Activation Space Learning for Out-of-Distribution Detection",
+      "domain": "Machine Learning & Out-of-Distribution Detection (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_activation_space_ood_detection/NOTE.md",
+      "summary": "Normalizes intermediate layer feature maps by channel-weight norms ||w_{i,l,j}||_2 + eps and aggregates partitioned network projections h(f_i) = (1/p) sum g_theta(f_i^j). Py ALL PASS (146d9a44c12c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "146d9a44c12c573e95aea711c56e0d45262f4dd81af4112a205ab3c2991f3cf0",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T16:59:51Z",
-  "total_opportunities": 20018
+  "updated_at": "2026-12-08T17:05:04Z",
+  "total_opportunities": 20023
 }
