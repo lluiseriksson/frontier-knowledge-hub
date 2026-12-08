@@ -1,0 +1,10 @@
+# Contribution #1471: Loss-Compensated Cavities for Quantum-Limited Precision Measurement
+
+- **Original Paper:** Zhouning Liu, Liang Zhang, *Loss-Compensated Cavities for Quantum-Limited Precision Measurement: Linewidth Narrowing and Sensitivity Analysis*, [arXiv:2612.07838](https://arxiv.org/abs/2612.07838) (`quant-ph`)
+- **Verified Scope:**
+  1. **Dissipation-Port Input–Output Transfer & Commutation Unitarity:** Closing an auxiliary loss port $\kappa_2$ with loop gain $G > 1$ and phase $\varphi$ compresses the effective linewidth to $\kappa_{\mathrm{eff}} = \kappa_0 + \kappa_1 - \frac{\sqrt{G}e^{i\varphi}+1}{\sqrt{G}e^{i\varphi}-1}\kappa_2$, preserving the Bogoliubov output commutation identity $|M_1|^2 + |M_0|^2 - |M_b|^2 = 1$ across the reflected probe ($M_1$), intrinsic loss ($M_0$), and amplified idler noise ($M_b$) channels.
+  2. **Gain-Saturated Loop Noise Floor:** Unlike in-loop amplification, the injected loop noise transfer $C_L = \frac{(G-1)\kappa_1\kappa_2}{|\sqrt{G}e^{i\varphi}-1|^2}$ approaches the finite plateau $\kappa_1\kappa_2$ as $G \to \infty$ ($\varphi=0$), rather than diverging proportionally with gain $G$.
+  3. **Quantum Fisher Information (QFI) & Critical Compensation Criterion:** On resonance ($\Delta + \varepsilon = 0$, $\varphi=0$), $F_\varepsilon \simeq \frac{8\kappa_1^2 \beta^2}{\kappa_{\mathrm{eff}}^2 N_0}$ scales as $1/\kappa_{\mathrm{eff}}^2 \propto Q_{\mathrm{eff}}^2$. Loss compensation beats the passive cavity sensitivity iff $|\kappa_{\mathrm{eff}}| < \kappa_{\mathrm{eff}}^{\mathrm{crit}} = (\kappa_0 + \kappa_1)\sqrt{N_p / N_0}$, with $N_0 = (\frac{\kappa'_{\mathrm{eff}}}{2})^2(n_a + \frac{1}{2}) + \kappa_0\kappa_1(n_{\mathrm{th}}+\frac{1}{2}) + C_L(n_b + \frac{1}{2})$ and passive reference $N_p = (\frac{\kappa_0-\kappa_1}{2})^2(n_a+\frac{1}{2}) + \kappa_0\kappa_1(n_{\mathrm{th}}+\frac{1}{2})$.
+- **Verification Artifacts:**
+  - Pure stdlib exact-rational / $\mathbb{Q}[i]$ Python verifier (`verify_loss_compensated_cavity_qfi.py`, zero `float`).
+  - Zero-import constructive Lean 4.36.0 formalization (`lean/LossCompensatedCavityQfi.lean`, 20 theorems, `-DwarningAsError=true`, core axioms only).
