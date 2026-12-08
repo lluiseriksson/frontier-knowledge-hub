@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T19:26:46Z",
+  "updated_utc": "2026-12-08T19:30:07Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -195172,8 +195172,73 @@
       "certificate_sha256": "cd78e15cc8896b38df10d95f7ce8e6278df589cb0dddd84f68effd3fcfc3330b",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20582",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11687",
+      "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
+      "domain": "Clinical Decision Graphs & Minimax Coding (cs.CL, cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_mednav_exclusive_guideline_coding/NOTE.md",
+      "summary": "Verifies exhaustive tri-outcome surgical guideline state partition (code/ask/refer/multi) and minimax branch splitting candidate reduction. Py ALL PASS (43de1c186a16) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "43de1c186a162d9930f7d683ec63132961ede3c70d64cbb7ed7d2a9c1fe0aa11",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20583",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11688",
+      "title": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL",
+      "domain": "Retrieval-Augmented Text-to-SQL & Groundedness (cs.IR, cs.AI, cs.DB)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_grounded_sql_unfaithfulness_gap/NOTE.md",
+      "summary": "Verifies grounded data-match implication GDM(c) <= dm(c) and exact unfaithfulness rate decomposition U in [0, mean(dm)]. Py ALL PASS (564e881eadd4) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "564e881eadd40ec759158c5c843347c06b9605c5bbbb3f96d22b88c7f728968d",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20584",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11691",
+      "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
+      "domain": "Policy Gradient Weight Ordering & Selection Dynamics (cs.LG, cs.AI, cs.CL)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_imitation_selection_entrenchment_weights/NOTE.md",
+      "summary": "Verifies strict per-update gradient weight hierarchy w_RL(p, k) <= w_rej(p, k) <= w_imit(p) and exact centered advantage cancellation. Py ALL PASS (58791fff62b2) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "58791fff62b2e214671898b0801a192acf9337e1864283db9960c98e077b63da",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20585",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11557",
+      "title": "Video Forensic Self-Descriptions: Leveraging Temporally Distributed Forensic Microstructures for Zero-Shot Detection of AI-Generated Videos",
+      "domain": "Video Forensics & Residual Signal Decomposition (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_video_forensic_residual_bounds/NOTE.md",
+      "summary": "Verifies exact residual decomposition r_t = eps_t + sigma_t and quadratic energy upper bound ||r_t||^2 <= 2(||eps_t||^2 + ||sigma_t||^2). Py ALL PASS (0833eabd9b09) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "0833eabd9b098b63c0501b1ee00073e34725c732c0483c175b83958a00267375",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20586",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11610",
+      "title": "Relaxation-Aware Artificial Neural Network Training for Deterministic Global Optimization",
+      "domain": "Deterministic Global Optimization & McCormick Envelopes (math.OC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_mccormick_relaxation_tightness_gap/NOTE.md",
+      "summary": "Verifies bilinear McCormick convex/concave enclosure f^cv(x, y) <= x*y <= f^cc(x, y) and nonnegative mean relaxation tightness gap. Py ALL PASS (b1c783a92824) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b1c783a92824889da9146411b702e76f9f2f1fc2eb1538bf81b710eb4709a467",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T19:26:46Z",
-  "total_opportunities": 20588
+  "updated_at": "2026-12-08T19:30:07Z",
+  "total_opportunities": 20593
 }

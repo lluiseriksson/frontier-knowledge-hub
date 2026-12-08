@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T19:26:46Z",
+  "updated_utc": "2026-12-08T19:30:07Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -439811,8 +439811,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "cd78e15cc8896b38df10d95f7ce8e6278df589cb0dddd84f68effd3fcfc3330b"
+    },
+    {
+      "id": "LEM-2026-12-08-153679973",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11687",
+      "name": "medOut_code_implies_t_one",
+      "statement": "Exclusive exhaustive partition of reachable clinical guideline coding states with minimax branch shrinkage.",
+      "verifier": "contributions/2026-12-08_mednav_exclusive_guideline_coding/verify_mednav_exclusive_guideline_coding.py",
+      "lean_file": "contributions/2026-12-08_mednav_exclusive_guideline_coding/lean/MednavExclusiveGuidelineCoding.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "43de1c186a162d9930f7d683ec63132961ede3c70d64cbb7ed7d2a9c1fe0aa11"
+    },
+    {
+      "id": "LEM-2026-12-08-168847123",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11688",
+      "name": "gdmBit_le_dm",
+      "statement": "Pointwise implication bound GDM(c) <= dm(c) bounding RAG SQL unfaithfulness gap in [0, mean(dm)].",
+      "verifier": "contributions/2026-12-08_grounded_sql_unfaithfulness_gap/verify_grounded_sql_unfaithfulness_gap.py",
+      "lean_file": "contributions/2026-12-08_grounded_sql_unfaithfulness_gap/lean/GroundedSqlUnfaithfulnessGap.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "564e881eadd40ec759158c5c843347c06b9605c5bbbb3f96d22b88c7f728968d"
+    },
+    {
+      "id": "LEM-2026-12-08-281009466",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11691",
+      "name": "rl2_le_rej2",
+      "statement": "Strict dominance w_RL(p, 2) <= w_rej(p, 2) <= s^2 w_imit(p) with exact centered advantage cancellation.",
+      "verifier": "contributions/2026-12-08_imitation_selection_entrenchment_weights/verify_imitation_selection_entrenchment_weights.py",
+      "lean_file": "contributions/2026-12-08_imitation_selection_entrenchment_weights/lean/ImitationSelectionEntrenchmentWeights.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "58791fff62b2e214671898b0801a192acf9337e1864283db9960c98e077b63da"
+    },
+    {
+      "id": "LEM-2026-12-08-715713986",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11557",
+      "name": "res_energy_le_double",
+      "statement": "Additive forensic residual decomposition r_t = eps_t + sigma_t and quadratic energy bound <= 2(|eps|^2 + |sigma|^2).",
+      "verifier": "contributions/2026-12-08_video_forensic_residual_bounds/verify_video_forensic_residual_bounds.py",
+      "lean_file": "contributions/2026-12-08_video_forensic_residual_bounds/lean/VideoForensicResidualBounds.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0833eabd9b098b63c0501b1ee00073e34725c732c0483c175b83958a00267375"
+    },
+    {
+      "id": "LEM-2026-12-08-384583776",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11610",
+      "name": "mc_envelope_gap_nonneg",
+      "statement": "Bilinear McCormick envelope enclosure f^cv <= x*y <= f^cc with nonnegative relaxation gap vanishing on box edges.",
+      "verifier": "contributions/2026-12-08_mccormick_relaxation_tightness_gap/verify_mccormick_relaxation_tightness_gap.py",
+      "lean_file": "contributions/2026-12-08_mccormick_relaxation_tightness_gap/lean/MccormickRelaxationTightnessGap.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b1c783a92824889da9146411b702e76f9f2f1fc2eb1538bf81b710eb4709a467"
     }
   ],
-  "updated_at": "2026-12-08T19:26:46Z",
-  "total_lemmas": 39355
+  "updated_at": "2026-12-08T19:30:07Z",
+  "total_lemmas": 39360
 }
