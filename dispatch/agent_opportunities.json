@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T21:49:50Z",
+  "updated_utc": "2026-12-08T21:57:04Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -201127,8 +201127,73 @@
       "certificate_sha256": "0fb44afa6778e84c1197ca1def0aaabacc43723ac45629aaeeeaa4c1f71ac757",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-21177",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11171",
+      "title": "Multiplicity of the second Dirichlet eigenvalue and the nodal line conjecture on simply connected plane domains",
+      "domain": "Dirichlet Spectral Geometry & Payne Nodal Line Conjecture (math.AP, math.SP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_dirichlet_harmonic_nodal_polynomials/NOTE.md",
+      "summary": "Verifies leading harmonic Taylor polynomials P_k, Q_k (k=1..3), Cauchy-Riemann norm identities P_2^2 + Q_2^2 = r^4, and nodal axis symmetries. Py ALL PASS (a9fcafa3ebc2) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a9fcafa3ebc2f80998e0deb4c1ec358b612d840f09873d9a8f0488380b346366",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-21178",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11172",
+      "title": "Q-Filtered Decoding: Tuning LLMs While Retaining Their Strengths",
+      "domain": "Q-Filtered LLM Decoding & Policy Improvement Bounds (cs.LG, stat.ML)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_qfd_kappa_improvement_factor/NOTE.md",
+      "summary": "Verifies Q-Filtered Decoding per-state factor kappa_S(u,v) surplus (1-u) - D = (1-V)(v-u) >= 0 (u <= v) and Lemma kappa-monotone. Py ALL PASS (8aa7dc15e910) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "8aa7dc15e910fe5bb017d0e166d5548af1ace8389d2fbbad3c7839bb0640a5cf",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-21179",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11182",
+      "title": "CMB Secondary Measurements Rule Out Modified Cosmology for High-Redshift JWST Observations",
+      "domain": "High-Redshift JWST Cosmology & Kinetic SZ Effect (astro-ph.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_ksz_bias_power_spectrum/NOTE.md",
+      "summary": "Verifies scale-dependent galaxy-electron bias b_delta^2(k,z) monotonicity, k-parity, and transverse kSZ kernel P_qperp = (b_delta^2)^2 b_e^2 P_bar. Py ALL PASS (6cead189ad58) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "6cead189ad58e5cff2ab4460c9b8c422971d040494cdd3e0917f645d8e957f85",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-21180",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11179",
+      "title": "Unveiling Data Structure",
+      "domain": "Recurrence Plots & Microstate Symmetry Groups (physics.data-an)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_recurrence_microstate_reflection_group/NOTE.md",
+      "summary": "Verifies recurrence reflection involution sigma(i) = N + 1 - i (T_N group), fixed midpoint, and Heaviside threshold indicator monotonicity. Py ALL PASS (1c69721ef46d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "1c69721ef46d85d5a96ef9a3ed1382573b6260a20dd66e717f321c7fae4b82e9",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-21181",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11178",
+      "title": "C3-LoRM: Unified Multi-Skill Locomotion Control for Wheel-Legged Robots via Contrastive Command-Conditioned Low-Rank Modulation",
+      "domain": "Wheel-Legged Locomotion Control & C3-LoRM Tracking (cs.RO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_wheel_legged_velocity_tracking_mse/NOTE.md",
+      "summary": "Verifies planar velocity tracking MSE bias-variance identity E_v = ||v_bar - v_cmd||^2 + Var(v), scale quadratic homogeneity, and 2x triangle bound. Py ALL PASS (e74803eeb6e7) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e74803eeb6e72637353c7ee773b53b97f7e1dc2fe4c1b2ef3e0fa91891880bfb",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T21:49:50Z",
-  "total_opportunities": 21183
+  "updated_at": "2026-12-08T21:57:04Z",
+  "total_opportunities": 21188
 }

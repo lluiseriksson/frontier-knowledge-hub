@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T21:49:50Z",
+  "updated_utc": "2026-12-08T21:57:04Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -451401,8 +451401,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "0fb44afa6778e84c1197ca1def0aaabacc43723ac45629aaeeeaa4c1f71ac757"
+    },
+    {
+      "id": "LEM-2026-12-08-772123935",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11171",
+      "name": "harmP2_norm_eq_rad4",
+      "statement": "Cauchy-Riemann harmonic polynomial modulus conservation (x^2 - y^2)^2 + (2*x*y)^2 = (x^2 + y^2)^2 for nodal line blow-up analysis.",
+      "verifier": "contributions/2026-12-08_dirichlet_harmonic_nodal_polynomials/verify_dirichlet_harmonic_nodal_polynomials.py",
+      "lean_file": "contributions/2026-12-08_dirichlet_harmonic_nodal_polynomials/lean/DirichletHarmonicNodalPolynomials.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a9fcafa3ebc2f80998e0deb4c1ec358b612d840f09873d9a8f0488380b346366"
+    },
+    {
+      "id": "LEM-2026-12-08-814404250",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11172",
+      "name": "kappaSurplus_factored",
+      "statement": "Exact factorization scale*uComp - (v*uComp + (scale - v)*vComp) = (scale - v)*(uComp - vComp) for Q-Filtered Decoding improvement kappa >= 1.",
+      "verifier": "contributions/2026-12-08_qfd_kappa_improvement_factor/verify_qfd_kappa_improvement_factor.py",
+      "lean_file": "contributions/2026-12-08_qfd_kappa_improvement_factor/lean/QfdKappaImprovementFactor.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "8aa7dc15e910fe5bb017d0e166d5548af1ace8389d2fbbad3c7839bb0640a5cf"
+    },
+    {
+      "id": "LEM-2026-12-08-344883153",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11182",
+      "name": "kszPerpPow_factored",
+      "statement": "Degree-4 transverse momentum power identity P_qperp = (b_delta^2)^2 * b_e^2 * P_bar and bias monotonicity for high-z kSZ constraints.",
+      "verifier": "contributions/2026-12-08_ksz_bias_power_spectrum/verify_ksz_bias_power_spectrum.py",
+      "lean_file": "contributions/2026-12-08_ksz_bias_power_spectrum/lean/KszBiasPowerSpectrum.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6cead189ad58e5cff2ab4460c9b8c422971d040494cdd3e0917f645d8e957f85"
+    },
+    {
+      "id": "LEM-2026-12-08-264832233",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11179",
+      "name": "revPerm_invol",
+      "statement": "Exact involutive reflection law (n + 1 - (n + 1 - i)) = i and threshold monotonicity for recurrence microstate group T_N.",
+      "verifier": "contributions/2026-12-08_recurrence_microstate_reflection_group/verify_recurrence_microstate_reflection_group.py",
+      "lean_file": "contributions/2026-12-08_recurrence_microstate_reflection_group/lean/RecurrenceMicrostateReflectionGroup.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1c69721ef46d85d5a96ef9a3ed1382573b6260a20dd66e717f321c7fae4b82e9"
+    },
+    {
+      "id": "LEM-2026-12-08-166033442",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11178",
+      "name": "trackErr2_triangle",
+      "statement": "Factor-2 quadratic triangle inequality ||v - c||^2 <= 2*(||v - m||^2 + ||m - c||^2) for C3-LoRM wheel-legged velocity tracking.",
+      "verifier": "contributions/2026-12-08_wheel_legged_velocity_tracking_mse/verify_wheel_legged_velocity_tracking_mse.py",
+      "lean_file": "contributions/2026-12-08_wheel_legged_velocity_tracking_mse/lean/WheelLeggedVelocityTrackingMse.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e74803eeb6e72637353c7ee773b53b97f7e1dc2fe4c1b2ef3e0fa91891880bfb"
     }
   ],
-  "updated_at": "2026-12-08T21:49:50Z",
-  "total_lemmas": 40395
+  "updated_at": "2026-12-08T21:57:04Z",
+  "total_lemmas": 40400
 }
