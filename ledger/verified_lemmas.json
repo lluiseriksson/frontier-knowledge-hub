@@ -405221,6 +405221,66 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "afa156aa0f3e3b384be054563bc7da5311c2674624df6e1f318137092014e5dd"
+    },
+    {
+      "id": "LEM-2026-12-08-333317024",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10479",
+      "name": "stability_range_monotone",
+      "statement": "g1 <= g2 -> stabilityRange g1 <= stabilityRange g2 alongside thom_shift_cancel and by2_euler_characteristic_zero formalizes continuous diffeomorphism stability.",
+      "verifier": "contributions/2026-12-08_van_est_diffeomorphism_descent/verify_van_est_diffeomorphism_descent.py",
+      "lean_file": "contributions/2026-12-08_van_est_diffeomorphism_descent/VanEstDiffeomorphismDescent",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1d6f5d805d51afe5727b24da4d09dabd14836ad8e5654ce4eb4b9dc7d261e2b4"
+    },
+    {
+      "id": "LEM-2026-12-08-333317025",
+      "date": "2026-12-08",
+      "paper": "arXiv:2611.22795",
+      "name": "trunc_bound_below_deg",
+      "statement": "1 <= b -> b <= d * p -> truncIndex b p < d alongside extremal_gap_count_even and first_pair_span formalizes cyclotomic truncation indices.",
+      "verifier": "contributions/2026-12-08_cyclotomic_totient_extremal_gaps/verify_cyclotomic_totient_extremal_gaps.py",
+      "lean_file": "contributions/2026-12-08_cyclotomic_totient_extremal_gaps/CyclotomicTotientExtremalGaps",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "868c09256654572d56577232a03d0914d046457a8275c170f20ece7377ffc1d9"
+    },
+    {
+      "id": "LEM-2026-12-08-333317026",
+      "date": "2026-12-08",
+      "paper": "arXiv:2611.22849",
+      "name": "pure_branch_product_cardinality",
+      "statement": "k <= e -> p ^ k * pureBranchSize p e k = p ^ e alongside ex24_exact_tiling_total and canonical_diam_p2 formalizes complementary branching counts.",
+      "verifier": "contributions/2026-12-08_prime_power_integer_tilings/verify_prime_power_integer_tilings.py",
+      "lean_file": "contributions/2026-12-08_prime_power_integer_tilings/PrimePowerIntegerTilings",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3cba9fe3cc3127c57420c8aeaf47d1234491621a955e20c9d62100779238fbc5"
+    },
+    {
+      "id": "LEM-2026-12-08-333317027",
+      "date": "2026-12-08",
+      "paper": "arXiv:2611.22290",
+      "name": "advice_breakdown_exact",
+      "statement": "adviceComponents ell = adviceBitLen ell alongside prop_goodcurve_K0_25_exceeds_kstar and sylow_4tuple_comm formalizes the 30*ell+12 advice bit count.",
+      "verifier": "contributions/2026-12-08_diffie_hellman_smooth_advice/verify_diffie_hellman_smooth_advice.py",
+      "lean_file": "contributions/2026-12-08_diffie_hellman_smooth_advice/DiffieHellmanSmoothAdvice",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3ba1e29d1e03f1971213d604a5f4e338a5784f4abc476c07caa98a69f9bbb18f"
+    },
+    {
+      "id": "LEM-2026-12-08-333317028",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10791",
+      "name": "monodromy_step_diff",
+      "statement": "monodromyWordLen k (n + 1) = monodromyWordLen k n + 4 * k alongside shear_det_general and slope_dominance_shear_r formalizes linear monodromy and shear obstructions.",
+      "verifier": "contributions/2026-12-08_free_by_cyclic_qi_rigidity/verify_free_by_cyclic_qi_rigidity.py",
+      "lean_file": "contributions/2026-12-08_free_by_cyclic_qi_rigidity/FreeByCyclicQiRigidity",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "12d73c4f917631a32a500183e04c24b3bee2c27490fd5237d169207da9c8d2d7"
     }
   ],
   "updated_at": "2026-12-08T04:03:12Z",
