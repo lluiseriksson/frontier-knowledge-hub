@@ -404201,6 +404201,66 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "6ea6bd3f5f222a8595435361ab2fca577839fa52e00304d3278f3b76187db1b4"
+    },
+    {
+      "id": "LEM-2026-12-08-333316939",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.09777",
+      "name": "nodeComp_antisym_sum",
+      "statement": "nodeComp ha hb + nodeComp hb ha = 2 establishes exact antisymmetry of shifted {-1,0,+1} SCIP pairwise node comparison.",
+      "verifier": "contributions/2026-12-08_treecl_bnb_node_selection/verify_treecl_bnb_node_selection.py",
+      "lean_file": "contributions/2026-12-08_treecl_bnb_node_selection/TreeclBnbNodeSelection",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "44db01b68117463ed0caf67c09d635092c9d4b64e15d3e75f28696b2828b058d"
+    },
+    {
+      "id": "LEM-2026-12-08-333316940",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.09774",
+      "name": "universe_size_six_n",
+      "statement": "universeSize n = 6 * n establishes exact Pauli observable universe growth combining 3n single-qubit and 3n ring-neighbor correlations.",
+      "verifier": "contributions/2026-12-08_hqnn_qwc_readout_selection/verify_hqnn_qwc_readout_selection.py",
+      "lean_file": "contributions/2026-12-08_hqnn_qwc_readout_selection/HqnnQwcReadoutSelection",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9a5c2104645ff7ba47f52238e1ae8d9343dd9a0d81d94f4feaf2422b20dddef9"
+    },
+    {
+      "id": "LEM-2026-12-08-333316941",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.09770",
+      "name": "zero_excess_forces_unique_monomial",
+      "statement": "1 <= nb -> fiberExcess nb = 0 -> nb = 1 formalizes equivalence between zero cubic excess e(G_h) = 0 and 3-consistency.",
+      "verifier": "contributions/2026-12-08_reflexive_quadratic_triangulations/verify_reflexive_quadratic_triangulations.py",
+      "lean_file": "contributions/2026-12-08_reflexive_quadratic_triangulations/ReflexiveQuadraticTriangulations",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "688d5da7c9649950a559026eab8134a58d73464cdcd5db42fd98fc3999aff26b"
+    },
+    {
+      "id": "LEM-2026-12-08-333316942",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.09768",
+      "name": "triangular_rate_perfect_square",
+      "statement": "1 + 4 * k * (k + 1) = (2 * k + 1) * (2 * k + 1) resolves sqrt(1 + 8*lambda) cleanly into odd integers across all triangular stopping rates.",
+      "verifier": "contributions/2026-12-08_hyperbolic_brownian_hull_area/verify_hyperbolic_brownian_hull_area.py",
+      "lean_file": "contributions/2026-12-08_hyperbolic_brownian_hull_area/HyperbolicBrownianHullArea",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "428f2b8cbcdf6a0b8309b090567a638f7d3726184ecdebb8bc0c69cc521effdd"
+    },
+    {
+      "id": "LEM-2026-12-08-333316943",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.09767",
+      "name": "two_cluster_balance_dominates",
+      "statement": "b <= a -> d <= b -> (a + d) * (b - d) <= a * b proves balanced clusters strictly dominate skewed sizes under home-host product partition weighting.",
+      "verifier": "contributions/2026-12-08_home_host_bayesian_partition/verify_home_host_bayesian_partition.py",
+      "lean_file": "contributions/2026-12-08_home_host_bayesian_partition/HomeHostBayesianPartition",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5bfb5f354a38c6d05b624dbde2444dc3b68d07b2cea42ece72e84611fc187c99"
     }
   ],
   "updated_at": "2026-12-08T04:03:12Z",
