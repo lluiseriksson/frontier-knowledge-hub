@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T18:12:46Z",
+  "updated_utc": "2026-12-08T18:18:00Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -429181,8 +429181,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "70c791579e55b2ff9aeef3c0c8ff51be070262b94c8370ebe17787e8604b7223"
+    },
+    {
+      "id": "LEM-2026-12-08-521700426",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11709",
+      "name": "giouPenalty_upper_bound",
+      "statement": "Two-sided Generalized IoU matching penalty enclosure 0 <= 1 - GIoU <= 2 for 3D grounding loss.",
+      "verifier": "contributions/2026-12-08_worldground3d_monocular_lifting/verify_worldground3d_monocular_lifting.py",
+      "lean_file": "contributions/2026-12-08_worldground3d_monocular_lifting/lean/Worldground3dMonocularLifting.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5137146a5e52425798a3cd8e4ff1f06f88ae0f5ce72eb1f4ad55e7d4e56a8f17"
+    },
+    {
+      "id": "LEM-2026-12-08-973606632",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11710",
+      "name": "hybrid_seq_le_compute",
+      "statement": "Critical-path sequential depth bound D_seq <= M * D_seq across parallel breadth-depth inference budgets.",
+      "verifier": "contributions/2026-12-08_test_time_visual_scaling_tradeoffs/verify_test_time_visual_scaling_tradeoffs.py",
+      "lean_file": "contributions/2026-12-08_test_time_visual_scaling_tradeoffs/lean/TestTimeVisualScalingTradeoffs.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "853e6fb5eaaf278f86fe31900cee53b09d5a6566754cb28b93fb534d8362ec22"
+    },
+    {
+      "id": "LEM-2026-12-08-113509508",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11712",
+      "name": "translation_invariance_coord",
+      "statement": "Exact coordinate translation invariance (x + s) - (y + s) = x - y underlying rigid Chamfer symmetry.",
+      "verifier": "contributions/2026-12-08_code_any_shape_chamfer_symmetry/verify_code_any_shape_chamfer_symmetry.py",
+      "lean_file": "contributions/2026-12-08_code_any_shape_chamfer_symmetry/lean/CodeAnyShapeChamferSymmetry.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "bb07f0462a0beb95be5e09299fd34a34e3c8d0e575c9de4ac3253700567777bc"
+    },
+    {
+      "id": "LEM-2026-12-08-694350586",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11715",
+      "name": "stochastic_product_row_sum",
+      "statement": "Exact row-stochastic closure of LoopViM gather-broadcast cross-attention matrices preserving convex-hull value bounds.",
+      "verifier": "contributions/2026-12-08_loopvim_visual_memory_attention/verify_loopvim_visual_memory_attention.py",
+      "lean_file": "contributions/2026-12-08_loopvim_visual_memory_attention/lean/LoopvimVisualMemoryAttention.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "dff63650d8812fa7eef52536cf9da7170580727f475c0cc61ed2ce1a19c5b636"
+    },
+    {
+      "id": "LEM-2026-12-08-660879229",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11716",
+      "name": "accelDiff_affine_zero",
+      "statement": "Exact annihilation of second-order temporal smoothness regularizer Delta^2 r_k along affine motion trajectories.",
+      "verifier": "contributions/2026-12-08_evatalk_temporal_variational_geometry/verify_evatalk_temporal_variational_geometry.py",
+      "lean_file": "contributions/2026-12-08_evatalk_temporal_variational_geometry/lean/EvatalkTemporalVariationalGeometry.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "cee79365fc13ce5814d2e4ab7795bcf4e88c0a24c5c93fcb0eeda1b98936d55d"
     }
   ],
-  "updated_at": "2026-12-08T18:12:46Z",
-  "total_lemmas": 38395
+  "updated_at": "2026-12-08T18:18:00Z",
+  "total_lemmas": 38400
 }

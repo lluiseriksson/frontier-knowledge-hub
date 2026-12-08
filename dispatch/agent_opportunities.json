@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T18:12:46Z",
+  "updated_utc": "2026-12-08T18:18:00Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -190257,8 +190257,73 @@
       "certificate_sha256": "70c791579e55b2ff9aeef3c0c8ff51be070262b94c8370ebe17787e8604b7223",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20067",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11709",
+      "title": "WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild",
+      "domain": "Monocular 3D Grounding & Projective Geometry (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_worldground3d_monocular_lifting/NOTE.md",
+      "summary": "Verifies exact pinhole 3D back-projection lifting p = z K^{-1}[u,v,1]^T roundtrip, masked smooth-L1 lifting loss convexity, and GIoU matching bounds 1 - GIoU in [0, 2]. Py ALL PASS (5137146a5e52) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "5137146a5e52425798a3cd8e4ff1f06f88ae0f5ce72eb1f4ad55e7d4e56a8f17",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20068",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11710",
+      "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+      "domain": "Inference-Time Scaling & Order Statistics (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_test_time_visual_scaling_tradeoffs/NOTE.md",
+      "summary": "Verifies Best-of-N expected-maximum order-statistic monotonicity via exact CDF telescoping and depth-breadth compute frontier B_comp = M*D >= D_seq. Py ALL PASS (853e6fb5eaaf) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "853e6fb5eaaf278f86fe31900cee53b09d5a6566754cb28b93fb534d8362ec22",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20069",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11712",
+      "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+      "domain": "3D Program Synthesis & Chamfer Geometry (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_code_any_shape_chamfer_symmetry/NOTE.md",
+      "summary": "Verifies bidirectional Chamfer metric non-negativity, self-coincidence vanishing d(Q,Q)=0, exchange symmetry d(Q,Q*) = d(Q*,Q), and 3D shift invariance. Py ALL PASS (bb07f0462a0b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "bb07f0462a0beb95be5e09299fd34a34e3c8d0e575c9de4ac3253700567777bc",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20070",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11715",
+      "title": "LoopViM: Looped Visual Memory Transformer",
+      "domain": "Looped Attention & Markov Contraction (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_loopvim_visual_memory_attention/NOTE.md",
+      "summary": "Verifies gather-broadcast attention matrix closure (beta_r * alpha_r row-stochastic), value convex-hull enclosure, and looped oscillation diameter contraction. Py ALL PASS (dff63650d881) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "dff63650d8812fa7eef52536cf9da7170580727f475c0cc61ed2ce1a19c5b636",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20071",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11716",
+      "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
+      "domain": "3D Variational Dynamics & Finite Differences (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_evatalk_temporal_variational_geometry/NOTE.md",
+      "summary": "Verifies temporal acceleration operator Delta^2 r_k annihilation on affine trajectories r_0 + k*v, upper-face normalized L1 bounds, and lambda_KL-monotone ELBO loss. Py ALL PASS (cee79365fc13) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "cee79365fc13ce5814d2e4ab7795bcf4e88c0a24c5c93fcb0eeda1b98936d55d",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T18:12:46Z",
-  "total_opportunities": 20073
+  "updated_at": "2026-12-08T18:18:00Z",
+  "total_opportunities": 20078
 }
