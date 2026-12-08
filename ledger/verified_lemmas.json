@@ -404981,6 +404981,66 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "164cf2133944d371eb402e3d9e40727d7f45bbc40f0c565ebcf9d5a48cfa7ed5"
+    },
+    {
+      "id": "LEM-2026-12-08-333317004",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10969",
+      "name": "interlacing_index_within_bounds",
+      "statement": "i <= m -> m <= n -> i + (n - m) <= n constructively certifies Cauchy eigenvalue interlacing index bounds.",
+      "verifier": "contributions/2026-12-08_hoffman_spectral_clique_90/verify_hoffman_spectral_clique_90.py",
+      "lean_file": "contributions/2026-12-08_hoffman_spectral_clique_90/HoffmanSpectralClique90",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "058617ca652825e812eaeba6a704a077be0c6f8860c6a3dc5ba40723d0f66d50"
+    },
+    {
+      "id": "LEM-2026-12-08-333317005",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10953",
+      "name": "pg2_sharpness_polynomial_identity",
+      "statement": "pgPoints r + 5 * (r + 3) = (r + 3) * (r + 3) + 7 certifies projective-plane incidence clique lower bounds constructively.",
+      "verifier": "contributions/2026-12-08_forbidden_subgraphs_h_avoiding_coloring/verify_forbidden_subgraphs_h_avoiding_coloring.py",
+      "lean_file": "contributions/2026-12-08_forbidden_subgraphs_h_avoiding_coloring/ForbiddenSubgraphsHAvoidingColoring",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c895c56c4878eeb52d20617b08878a3d06b73c36b5e201ffcfa3258324d48a9d"
+    },
+    {
+      "id": "LEM-2026-12-08-333317006",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10936",
+      "name": "planar_triangulation_euler_identity",
+      "statement": "3 <= n -> n + planarTriFaces n = planarTriEdges n + 2 alongside outerplanar_to_planar_augmentation_gap checks triangulation invariants.",
+      "verifier": "contributions/2026-12-08_upward_planar_triangulation_treewidth/verify_upward_planar_triangulation_treewidth.py",
+      "lean_file": "contributions/2026-12-08_upward_planar_triangulation_treewidth/UpwardPlanarTriangulationTreewidth",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "021d0f9fe280766f91e5aada143f25f57629ebf9f584c511443d2ef661c621b1"
+    },
+    {
+      "id": "LEM-2026-12-08-333317007",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10934",
+      "name": "scaled_sequence_length_distributive",
+      "statement": "k * s1 + k * s2 + k * s3 = k * (s1 + s2 + s3) alongside first_column_strictly_increasing grounds s-partition scaling.",
+      "verifier": "contributions/2026-12-08_s_noncrossing_partitions_parking/verify_s_noncrossing_partitions_parking.py",
+      "lean_file": "contributions/2026-12-08_s_noncrossing_partitions_parking/SNoncrossingPartitionsParking",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "287d62dc38aaa7f29f11d4489a3818cc17f73d4ba8d68e37e7c1ea1823f0141c"
+    },
+    {
+      "id": "LEM-2026-12-08-333317008",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10868",
+      "name": "remark_contradiction_bound_scaled",
+      "statement": "3 <= h -> 2 * h + 2 < 3 * h certifies why even-step boundedness contradicts Theorem 1 across all h >= 3.",
+      "verifier": "contributions/2026-12-08_minimal_asymptotic_bases_nathanson/verify_minimal_asymptotic_bases_nathanson.py",
+      "lean_file": "contributions/2026-12-08_minimal_asymptotic_bases_nathanson/MinimalAsymptoticBasesNathanson",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "840b61346d628654cbc6a699d8a1457e261464a45d9a9809e3d15792fecefc42"
     }
   ],
   "updated_at": "2026-12-08T04:03:12Z",
