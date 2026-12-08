@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T12:52:28Z",
+  "updated_utc": "2026-12-08T12:57:16Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -426301,8 +426301,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "6ada75e79d6d045577ee0fa9d15b915ef475541eeabc29028440441db92d5ad2"
+    },
+    {
+      "id": "LEM-2026-12-08-673871044",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11512",
+      "name": "high_degree_gap_step",
+      "statement": "vanishingUpperStart (d + 1) = vanishingUpperStart d + 2 tracking the 2d+1 stable homology cutoff.",
+      "verifier": "contributions/2026-12-08_stable_homology_aut_fn_jacobi/verify_stable_homology_aut_fn_jacobi.py",
+      "lean_file": "contributions/2026-12-08_stable_homology_aut_fn_jacobi/lean/StableHomologyAutFnJacobi.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "259d8dc23dac475044a30ae8901c7601f17f2fa3348bb5a6e033692d3206a013"
+    },
+    {
+      "id": "LEM-2026-12-08-104049283",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11511",
+      "name": "gosset_norm_sq_exact",
+      "statement": "3*3 + 3*3 + 6*(-1)*(-1) = 24 verifying E_7 root-lattice norm in the R^8 zero-sum hyperplane.",
+      "verifier": "contributions/2026-12-08_fast_sliced_wasserstein_designs/verify_fast_sliced_wasserstein_designs.py",
+      "lean_file": "contributions/2026-12-08_fast_sliced_wasserstein_designs/lean/FastSlicedWassersteinDesigns.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e2ed34f19f2e2bed799973c6c40a00a7aad8af3f66631216208ee752d0bbee84"
+    },
+    {
+      "id": "LEM-2026-12-08-287725840",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11527",
+      "name": "modular_ineq_chain",
+      "statement": "a <= c -> Nat.max a (Nat.min b c) <= Nat.min (Nat.max a b) c formalizing Dedekind modularity.",
+      "verifier": "contributions/2026-12-08_exchange_principle_semirings/verify_exchange_principle_semirings.py",
+      "lean_file": "contributions/2026-12-08_exchange_principle_semirings/lean/ExchangePrincipleSemirings.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "62620ce6da646e2bea3a77e9682a00f2a9984b8235319c3c8b19476b4be19c6d"
+    },
+    {
+      "id": "LEM-2026-12-08-513768409",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11513",
+      "name": "weight_exp_neg_lt2",
+      "statement": "p < 2 -> weightExp p < 0 pinpointing the singular weight transition in sub-Hilbert Hardy spaces.",
+      "verifier": "contributions/2026-12-08_joint_nevanlinna_composition_hardy/verify_joint_nevanlinna_composition_hardy.py",
+      "lean_file": "contributions/2026-12-08_joint_nevanlinna_composition_hardy/lean/JointNevanlinnaCompositionHardy.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "539c3a47614aa97714fbb64b84cf4a974b5637815d2f947a713804a87642a9e3"
+    },
+    {
+      "id": "LEM-2026-12-08-544146924",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11529",
+      "name": "meusnier_half_radius_sq",
+      "statement": "4 * meusnierSqNum e2 e3 = sphereSqNum (2 * e2) (2 * e3) relating Meusnier circle and osculating sphere radii.",
+      "verifier": "contributions/2026-12-08_meusnier_circle_space_curves/verify_meusnier_circle_space_curves.py",
+      "lean_file": "contributions/2026-12-08_meusnier_circle_space_curves/lean/MeusnierCircleSpaceCurves.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6f63b7fc086406d43489b0d2254c587ffcd3f5a68517ec17cd30f510f84280be"
     }
   ],
-  "updated_at": "2026-12-08T12:52:28Z",
-  "total_lemmas": 38155
+  "updated_at": "2026-12-08T12:57:16Z",
+  "total_lemmas": 38160
 }

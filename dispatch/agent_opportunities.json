@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T12:52:28Z",
+  "updated_utc": "2026-12-08T12:57:16Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -187137,8 +187137,73 @@
       "certificate_sha256": "6ada75e79d6d045577ee0fa9d15b915ef475541eeabc29028440441db92d5ad2",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19827",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11512",
+      "title": "The Stable Homology of Aut(F_n) with Coefficients in the Spaces of Jacobi Diagrams",
+      "domain": "Algebraic Topology & Group Cohomology (math.AT, math.GR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_stable_homology_aut_fn_jacobi/NOTE.md",
+      "summary": "Proves stable homology lim_n H_i(Aut(F_n), A_d(n)) vanishes for i <= 2 and i >= 2d+1 via Djament Tor decomposition, resolving A_2, A_3, A_4 and Sym^{>0}(V) non-surjectivity at (5,3). Py ALL PASS (259d8dc23dac) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "259d8dc23dac475044a30ae8901c7601f17f2fa3348bb5a6e033692d3206a013",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19828",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11511",
+      "title": "Fast Approximation of Sliced Wasserstein Distances",
+      "domain": "Numerical Analysis & Spherical Designs (math.NA, stat.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_fast_sliced_wasserstein_designs/NOTE.md",
+      "summary": "Constructs deterministic spherical 5-design Sliced Wasserstein estimators via 6 icosahedral lines in R^3 (V <= 8 UnifOrtho) and 28 Gosset E_7 lines in S^6 (V <= 1.3 UnifOrtho). Py ALL PASS (e2ed34f19f2e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e2ed34f19f2e2bed799973c6c40a00a7aad8af3f66631216208ee752d0bbee84",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19829",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11527",
+      "title": "On the Exchange Principle for Semirings",
+      "domain": "Rings, Semirings & Lattice Algebra (math.RA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_exchange_principle_semirings/NOTE.md",
+      "summary": "Proves ideal-exchange equivalence on semirings and demirings with local units via join-semilattice semirings S_vee(L), pentagon N_5/diamond M_3 obstructions, and prime-ideal criteria. Py ALL PASS (62620ce6da64) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "62620ce6da646e2bea3a77e9682a00f2a9984b8235319c3c8b19476b4be19c6d",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19830",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11513",
+      "title": "Joint Nevanlinna Counting and Essential Norms for Differences of Composition Operators on Hardy Spaces",
+      "domain": "Complex Variables & Operator Theory (math.CV, math.FA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_joint_nevanlinna_composition_hardy/NOTE.md",
+      "summary": "Establishes ||C_phi - C_psi||_{e,H^p}^p via joint Nevanlinna counting functions for p >= 2 (optimal constant 2 at p=2) and proves failure of the upper estimate for 1 < p < 2. Py ALL PASS (539c3a47614a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "539c3a47614aa97714fbb64b84cf4a974b5637815d2f947a713804a87642a9e3",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19831",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11529",
+      "title": "The Circles of a Space Curve, Their Contact and Their Centres",
+      "domain": "Differential Geometry of Space Curves (math.DG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_meusnier_circle_space_curves/NOTE.md",
+      "summary": "Classifies X_{2,3}..X_{3,5} circle contact of generic space curves and proves the Meusnier circle c(t) has diameter [gamma(t), e(t)], half the osculating sphere radius, and contains o(t). Py ALL PASS (6f63b7fc0864) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "6f63b7fc086406d43489b0d2254c587ffcd3f5a68517ec17cd30f510f84280be",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T12:52:28Z",
-  "total_opportunities": 19833
+  "updated_at": "2026-12-08T12:57:16Z",
+  "total_opportunities": 19838
 }
