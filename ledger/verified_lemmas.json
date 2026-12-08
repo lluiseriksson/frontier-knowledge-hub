@@ -405101,6 +405101,66 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "cc18238c365e868a5ef61f6a30bbf479fadd61d47b486d9d758f1fdeae002a97"
+    },
+    {
+      "id": "LEM-2026-12-08-333317014",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10695",
+      "name": "imo2021_threshold_beats_half",
+      "statement": "2 <= N -> N / 2 <= grozevImoBound N alongside avg_coeff_beats_half and d3_binary_hadamard_exact certifies Grozev's subset-sum rank bounds.",
+      "verifier": "contributions/2026-12-08_ordered_dependence_subset_sum_rank/verify_ordered_dependence_subset_sum_rank.py",
+      "lean_file": "contributions/2026-12-08_ordered_dependence_subset_sum_rank/OrderedDependenceSubsetSumRank",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "08b0d53dac8c14c397ff0cb64a15a422abd5832f04f8fb71b584617dc0fbe155"
+    },
+    {
+      "id": "LEM-2026-12-08-333317015",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10525",
+      "name": "counter_code_state_recovery",
+      "statement": "i < M -> counterCode M i u v % M = i alongside schreier_matches_tuple_rank and integral_matrix_dim_formula certifies the halting reduction.",
+      "verifier": "contributions/2026-12-08_integral_matrix_free_generation/verify_integral_matrix_free_generation.py",
+      "lean_file": "contributions/2026-12-08_integral_matrix_free_generation/IntegralMatrixFreeGeneration",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ca8bdc39a0e42dca09626b09c877f2ad84c397ba667927bcf4965a80d85f6456"
+    },
+    {
+      "id": "LEM-2026-12-08-333317016",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10840",
+      "name": "div_thresh_exact_difference_odd",
+      "statement": "threshSquareDivMin (2*k+1) = threshSquareFreeMin (2*k+1) + (k+1)*((2*k+1)*(2*k+1)) captures the square-divisible vs squarefree threshold jump.",
+      "verifier": "contributions/2026-12-08_lemke_kleitman_index_one/verify_lemke_kleitman_index_one.py",
+      "lean_file": "contributions/2026-12-08_lemke_kleitman_index_one/LemkeKleitmanIndexOne",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a0dca1f0a89ee66a152b1bba5a0590e34f0f64594b87587cf6c4942bed105225"
+    },
+    {
+      "id": "LEM-2026-12-08-333317017",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10193",
+      "name": "mh_dim_decomposition_n3",
+      "statement": "mirabolicBlockDim 3 0 + ... + mirabolicBlockDim 3 3 = 34 alongside fock_binomial_n4_r3 formalizes the thin-flag matrix decomposition dimensions.",
+      "verifier": "contributions/2026-12-08_mirabolic_hecke_thin_flags/verify_mirabolic_hecke_thin_flags.py",
+      "lean_file": "contributions/2026-12-08_mirabolic_hecke_thin_flags/MirabolicHeckeThinFlags",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "49389826c52606ea5f81a867fd9885966c363f8a03cdbd613a320d0bc4c6b7a3"
+    },
+    {
+      "id": "LEM-2026-12-08-333317018",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10812",
+      "name": "odd_order_all_prime_edges",
+      "statement": "knMinusMatchingEdges (2 * k + 1) = 2 * k * k alongside manna_half_exponent_double certifies POE graph edge counts and bijections.",
+      "verifier": "contributions/2026-12-08_poe_equivalent_finite_groups/verify_poe_equivalent_finite_groups.py",
+      "lean_file": "contributions/2026-12-08_poe_equivalent_finite_groups/PoeEquivalentFiniteGroups",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "329662ebd4052230514e16fdd7e4c25fc54a59026e67bd1f018aab19210470d9"
     }
   ],
   "updated_at": "2026-12-08T04:03:12Z",
