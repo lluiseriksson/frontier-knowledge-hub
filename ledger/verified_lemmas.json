@@ -405041,6 +405041,66 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "840b61346d628654cbc6a699d8a1457e261464a45d9a9809e3d15792fecefc42"
+    },
+    {
+      "id": "LEM-2026-12-08-333317009",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10608",
+      "name": "rel_cubic_plus_factor_identity",
+      "statement": "1 <= r -> (r + 1) * relCubicPlusFactor r = r * r * r + 1 constructively formalizes relative-cubic torus quotients alongside cosets_partition_sum.",
+      "verifier": "contributions/2026-12-08_dickson_henderson_matthews/verify_dickson_henderson_matthews.py",
+      "lean_file": "contributions/2026-12-08_dickson_henderson_matthews/DicksonHendersonMatthews",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ab5822ef709c3abc7832254565f3715c3460e20187454a36f938bd0487ae03c1"
+    },
+    {
+      "id": "LEM-2026-12-08-333317010",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10662",
+      "name": "word_weight_append",
+      "statement": "wordWeight (u ++ v) = wordWeight u + wordWeight v alongside zero_count_append and swap_preserves_weight_sum certifies graded Hopf algebra additivity.",
+      "verifier": "contributions/2026-12-08_multiple_eisenstein_coproduct/verify_multiple_eisenstein_coproduct.py",
+      "lean_file": "contributions/2026-12-08_multiple_eisenstein_coproduct/MultipleEisensteinCoproduct",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3310fdee5dc21f57593ef1d2742f3779893df3f727fe02249b3bd0705b1313bd"
+    },
+    {
+      "id": "LEM-2026-12-08-333317011",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10169",
+      "name": "q0_conversion_balance",
+      "statement": "c*c*(e*e) + 16*t*t = 4*(e*e) + 4*t*t*(c*c) + b*b*(b*b) constructively verifies why conversion blocks cancel into b^2 in r(z)^2.",
+      "verifier": "contributions/2026-12-08_elliptic_super_r_matrix_c22/verify_elliptic_super_r_matrix_c22.py",
+      "lean_file": "contributions/2026-12-08_elliptic_super_r_matrix_c22/EllipticSuperRMatrixC22",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "8609e850f1aec5894f5f480a78263dcc5151e4c5cdec253a8036f23d25d38fc3"
+    },
+    {
+      "id": "LEM-2026-12-08-333317012",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10846",
+      "name": "bilinear_tq_quadratic_identity",
+      "statement": "2*m <= N -> (N-2*m)*(N-2*m) + 2*m*m + 4*N*m = N*N + 6*m*m constructively certifies bilinear TQ theta3 coefficient exponents.",
+      "verifier": "contributions/2026-12-08_xyz_spin_chain_q_system/verify_xyz_spin_chain_q_system.py",
+      "lean_file": "contributions/2026-12-08_xyz_spin_chain_q_system/XyzSpinChainQSystem",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5aeb306588cc735ecacd22d25c6d0d510024e60a11efe2df13c1d231a7fd2bd7"
+    },
+    {
+      "id": "LEM-2026-12-08-333317013",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10263",
+      "name": "scaled_timed_bound_monotone",
+      "statement": "h <= m -> h <= 7 -> scaledTimedLowerBound m <= scaledTimedLoss m h constructively certifies Proposition eq:timed for 3375 B >= 343m + 3577.",
+      "verifier": "contributions/2026-12-08_magic_t_state_tight_bounds/verify_magic_t_state_tight_bounds.py",
+      "lean_file": "contributions/2026-12-08_magic_t_state_tight_bounds/MagicTStateTightBounds",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "cc18238c365e868a5ef61f6a30bbf479fadd61d47b486d9d758f1fdeae002a97"
     }
   ],
   "updated_at": "2026-12-08T04:03:12Z",
