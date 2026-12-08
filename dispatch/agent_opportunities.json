@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T19:21:03Z",
+  "updated_utc": "2026-12-08T19:26:46Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -195107,8 +195107,73 @@
       "certificate_sha256": "cc86601638bfd876fd6cb2c3629b24183c803541ac6534d8c822997715f986c3",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20577",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11676",
+      "title": "Learning One Decision Tree Across Survival Prediction Horizons",
+      "domain": "Survival Analysis Trees & Quadrature Weights (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_survival_tree_trapezoidal_weights/NOTE.md",
+      "summary": "Verifies multi-horizon trapezoidal weight conservation sum alpha_k = 1 and closed-form optimal leaf Brier residual R - R^2/W >= 0. Py ALL PASS (fea86ff43117) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "fea86ff43117c9cfd5abbf6a53d5f04698550e4ea740afa9a2f6f0bce44ea071",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20578",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11680",
+      "title": "Gaia BH15: an ancient, massive, proto-Milky Way black hole",
+      "domain": "Milky Way Abundance Archaeology & Black Hole Hosts (astro-ph.GA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_gaia_bh15_metallicity_separator/NOTE.md",
+      "summary": "Verifies piecewise-linear [alpha/Fe]-[M/H] metallicity separator ramp s in [0.05, 0.15] monotonicity and exact plateau/knot transitions. Py ALL PASS (cdd5e5ef3d0e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "cdd5e5ef3d0e0361a55ee0f4fc838099f22a91aa787556297832b55445198af2",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20579",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11681",
+      "title": "BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack",
+      "domain": "Graph Backdoor Security & Bilevel Optimization (cs.LG, cs.CR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_badgnn_clipped_feature_perturbation/NOTE.md",
+      "summary": "Verifies box-clipped trigger feature admissibility in [X_min, X_max], clip idempotence, and bilevel clean/poison convex objective bounds. Py ALL PASS (5e4d158f575c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "5e4d158f575cb2adb2be933adf5ed04a4ba6a6f7c453c038a7728254497836bc",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20580",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11683",
+      "title": "STEMFly: Enhancing UAV Vision-Language Navigation via Sensor Grounding, Temporal Diversity and Episodic Memory",
+      "domain": "UAV Sensor Grounding & Altitude Deadband Safety (cs.RO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_stemfly_depth_safety_band/NOTE.md",
+      "summary": "Verifies depth safety ratio R_c in [0, 1] monotonicity wrt distance cutoff tau_dist and exact trichotomy over IMU altitude deadband [H_min, H_max]. Py ALL PASS (e9ca408423df) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e9ca408423df66d4f3e4a5b9e847a0b32016ba4a936fc2ec7433f4a49a7c725a",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20581",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11686",
+      "title": "WorldBind: Explicit Correspondence Makes 4D Composition Easy",
+      "domain": "4D Scene Composition & Rigid Geometry (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_worldbind_rigid_backproj_view_angle/NOTE.md",
+      "summary": "Verifies exact SO(3) rigid pinhole forward/inverse correspondence p = R^T(D K^{-1} u - t) and affine CFG multi-branch weight conservation. Py ALL PASS (cd78e15cc889) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "cd78e15cc8896b38df10d95f7ce8e6278df589cb0dddd84f68effd3fcfc3330b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T19:21:03Z",
-  "total_opportunities": 20583
+  "updated_at": "2026-12-08T19:26:46Z",
+  "total_opportunities": 20588
 }

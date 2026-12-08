@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T19:21:03Z",
+  "updated_utc": "2026-12-08T19:26:46Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -439751,8 +439751,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "cc86601638bfd876fd6cb2c3629b24183c803541ac6534d8c822997715f986c3"
+    },
+    {
+      "id": "LEM-2026-12-08-544866130",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11676",
+      "name": "trapNum3_telescope",
+      "statement": "Exact telescoping conservation sum alpha_k = 1 for trapezoidal multi-horizon survival tree weights.",
+      "verifier": "contributions/2026-12-08_survival_tree_trapezoidal_weights/verify_survival_tree_trapezoidal_weights.py",
+      "lean_file": "contributions/2026-12-08_survival_tree_trapezoidal_weights/lean/SurvivalTreeTrapezoidalWeights.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "fea86ff43117c9cfd5abbf6a53d5f04698550e4ea740afa9a2f6f0bce44ea071"
+    },
+    {
+      "id": "LEM-2026-12-08-725667275",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11680",
+      "name": "sepExact_anti",
+      "statement": "Monotone antitone piecewise-linear alpha-element abundance separator enclosure [0.05, 0.15].",
+      "verifier": "contributions/2026-12-08_gaia_bh15_metallicity_separator/verify_gaia_bh15_metallicity_separator.py",
+      "lean_file": "contributions/2026-12-08_gaia_bh15_metallicity_separator/lean/GaiaBh15MetallicitySeparator.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "cdd5e5ef3d0e0361a55ee0f4fc838099f22a91aa787556297832b55445198af2"
+    },
+    {
+      "id": "LEM-2026-12-08-132210163",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11681",
+      "name": "bilevelMix_upper",
+      "statement": "Convex enclosure of bilevel clean-vs-poisoned graph backdoor objective over alpha in [0, 1].",
+      "verifier": "contributions/2026-12-08_badgnn_clipped_feature_perturbation/verify_badgnn_clipped_feature_perturbation.py",
+      "lean_file": "contributions/2026-12-08_badgnn_clipped_feature_perturbation/lean/BadgnnClippedFeaturePerturbation.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5e4d158f575cb2adb2be933adf5ed04a4ba6a6f7c453c038a7728254497836bc"
+    },
+    {
+      "id": "LEM-2026-12-08-200196399",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11683",
+      "name": "imuGuidance_safe",
+      "statement": "Exhaustive ascend/deadband/descend UAV altitude trichotomy invariant on [H_min, H_max].",
+      "verifier": "contributions/2026-12-08_stemfly_depth_safety_band/verify_stemfly_depth_safety_band.py",
+      "lean_file": "contributions/2026-12-08_stemfly_depth_safety_band/lean/StemflyDepthSafetyBand.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e9ca408423df66d4f3e4a5b9e847a0b32016ba4a936fc2ec7433f4a49a7c725a"
+    },
+    {
+      "id": "LEM-2026-12-08-220580158",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11686",
+      "name": "cfgWeightNum_conservation",
+      "statement": "Exact unit-sum CFG velocity weight conservation alongside SO(3) pinhole round-trip norm invariance.",
+      "verifier": "contributions/2026-12-08_worldbind_rigid_backproj_view_angle/verify_worldbind_rigid_backproj_view_angle.py",
+      "lean_file": "contributions/2026-12-08_worldbind_rigid_backproj_view_angle/lean/WorldbindRigidBackprojViewAngle.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "cd78e15cc8896b38df10d95f7ce8e6278df589cb0dddd84f68effd3fcfc3330b"
     }
   ],
-  "updated_at": "2026-12-08T19:21:03Z",
-  "total_lemmas": 39350
+  "updated_at": "2026-12-08T19:26:46Z",
+  "total_lemmas": 39355
 }
