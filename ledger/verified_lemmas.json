@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T13:48:50Z",
+  "updated_utc": "2026-12-08T13:52:59Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -426901,8 +426901,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "3221feaaa1c6478f11d32611a94d6c25ed468a6ae7c8b545e883fb163ec1af53"
+    },
+    {
+      "id": "LEM-2026-12-08-593558111",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11375",
+      "name": "weighted_rq_bounded_by_max",
+      "statement": "d1 <= dmax -> d2 <= dmax -> weightedRqNum d1 d2 z1 z2 <= dmax * dualRqDen z1 z2 bounding dual Rayleigh quotients.",
+      "verifier": "contributions/2026-12-08_dual_norm_power_submodular/verify_dual_norm_power_submodular.py",
+      "lean_file": "contributions/2026-12-08_dual_norm_power_submodular/lean/DualNormPowerSubmodular.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "390df163a823142462597823b6d1e3ed38bf999763a96173ff1ee5b4a7a2132a"
+    },
+    {
+      "id": "LEM-2026-12-08-417984001",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11388",
+      "name": "cert_beats_anderson_weber",
+      "statement": "andersonWeberRefNum < rendezvousCertNum encoding the certified gap separating asymmetric rendezvous optimal limits from Anderson-Weber.",
+      "verifier": "contributions/2026-12-08_anderson_weber_symmetric_rendezvous/verify_anderson_weber_symmetric_rendezvous.py",
+      "lean_file": "contributions/2026-12-08_anderson_weber_symmetric_rendezvous/lean/AndersonWeberSymmetricRendezvous.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e7438b92ab561b21f7388b7970f9071ce9930e0a9d5a3c9976b9fa245955462c"
+    },
+    {
+      "id": "LEM-2026-12-08-361341018",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11372",
+      "name": "penalty_metric_dominates_dg",
+      "statement": "dg * dg <= penaltyMetricSq dg df proving uniform lower domination of penalty metrics g_f = g + df tensor df.",
+      "verifier": "contributions/2026-12-08_geodesic_confinement_penalty_metrics/verify_geodesic_confinement_penalty_metrics.py",
+      "lean_file": "contributions/2026-12-08_geodesic_confinement_penalty_metrics/lean/GeodesicConfinementPenaltyMetrics.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "cf42fd6d9824410c63e565038f55b52ee5a5fff152547aae119d1242b651b59b"
+    },
+    {
+      "id": "LEM-2026-12-08-555546891",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11373",
+      "name": "c_crsc_hessian_invariance",
+      "statement": "secondOrderLagrForm alpha alpha hDiag d1 = 0 encoding second-order directional invariance under constant-rank subspace CQs.",
+      "verifier": "contributions/2026-12-08_directional_rank_second_order_nlp/verify_directional_rank_second_order_nlp.py",
+      "lean_file": "contributions/2026-12-08_directional_rank_second_order_nlp/lean/DirectionalRankSecondOrderNlp.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "18da34e7d4ec811918c22388c2cd23220f12e4216c7ce161d799f01f81c4e78d"
+    },
+    {
+      "id": "LEM-2026-12-08-142209025",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11365",
+      "name": "gibbs_ratio_add_exp",
+      "statement": "b <= a -> c <= b -> gibbsRatioPow lam a c = gibbsRatioPow lam a b * gibbsRatioPow lam b c capturing transitive posterior contrast tilts.",
+      "verifier": "contributions/2026-12-08_model_aware_rate_distortion/verify_model_aware_rate_distortion.py",
+      "lean_file": "contributions/2026-12-08_model_aware_rate_distortion/lean/ModelAwareRateDistortion.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "675012a516682df951cd4e86ac52792c45d936116cc90eb901e45b11bb401a36"
     }
   ],
-  "updated_at": "2026-12-08T13:48:50Z",
-  "total_lemmas": 38205
+  "updated_at": "2026-12-08T13:52:59Z",
+  "total_lemmas": 38210
 }
