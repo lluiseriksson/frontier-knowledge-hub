@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T13:23:21Z",
+  "updated_utc": "2026-12-08T13:27:12Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -187462,8 +187462,73 @@
       "certificate_sha256": "fc3217d5e5f506f815ff6210ca2f8545ff9106daaae1fdefda5fcfea0663feca",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19852",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11436",
+      "title": "Sharp Coefficient Criteria for Volterra Operators on Hardy Spaces of Dirichlet Series",
+      "domain": "Functional Analysis & Dirichlet Series (math.FA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_volterra_dirichlet_hardy/NOTE.md",
+      "summary": "Proves sharp feasible weight bounds W_*(n) and Legendre-concave drop gaps 2L - E_L - Q(u_R) + alpha_L u_R >= 0 governing compactness of Volterra operators on H^2. Py ALL PASS (95bfcf45d428) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "95bfcf45d428626e2acdb4150e5545f3da8c1900e5e062e58589947362f963a8",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19853",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11459",
+      "title": "Degenerate Lusztig Integral Forms for Basic Classical Lie Superalgebras",
+      "domain": "Quantum Algebra & Lie Superalgebras (math.RT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_degenerate_lusztig_lie_superalgebras/NOTE.md",
+      "summary": "Constructs braid-invariant modified integral forms over A with signed exchange automorphisms varpi_p^2(z) = (-1)^{p(gamma)} z, idempotent inversion 1_mu -> 1_{-mu}, and parity-lift invariance. Py ALL PASS (1dd213f3c80b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "1dd213f3c80bda8a9ffc74b9f04119d5b8c78fe08366220299f73160afa2cc35",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19854",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11454",
+      "title": "Classical Eavesdroppers Break Public-Key Encryption from Quantum Random Oracles",
+      "domain": "Quantum Cryptography & Query Complexity (quant-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_classical_eavesdropper_qrom_pke/NOTE.md",
+      "summary": "Shows classical eavesdroppers break classical-key PKE from quantum random oracles with error <= eps_F + delta while pure quantum ciphertexts D_1 W D_0 W |b 0^{m-1}> resist classical queries. Py ALL PASS (020963950029) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "02096395002908375e4acecef4d11d64f29d7b63534c7177d09c709de7d28d97",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19855",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11446",
+      "title": "Computing Invariant Subspaces of Skew-Symmetric Matrices with Riemannian Optimization",
+      "domain": "Numerical Optimization & Stiefel Manifolds (math.OC, math.NA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_skew_symmetric_riemannian_subspaces/NOTE.md",
+      "summary": "Derives Real Spectral Decomposition Eckart-Young rank-2r approximations and horizontal Stiefel gradients -Omega V J + V sym(Omega_par J) over St(n,2r)/OSp. Py ALL PASS (0bdc16611b2e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "0bdc16611b2e2b30e7cc6ea5e75434e61d14f47050543bc0bce5422c1a1b3f7c",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19856",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11433",
+      "title": "Frank-Wolfe Method for Optimization Problems Under Generalized (H_0, H_1)-Smoothness",
+      "domain": "Convex & Nonconvex Optimization (math.OC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_frank_wolfe_h0_h1_smoothness/NOTE.md",
+      "summary": "Establishes Frank-Wolfe local trust-radius guarantees H_1 ||x^{k+1}-x^k||^2 <= gamma/2 <= 1/2 < 1, generalized quadratic upper bounds, and Levitin-Polyak linear convergence on strongly convex sets. Py ALL PASS (29dc05ffea5e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "29dc05ffea5e149223021ece852b87fb1f5dc6ba75dcaedc78844dba9de58ccb",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T13:23:21Z",
-  "total_opportunities": 19858
+  "updated_at": "2026-12-08T13:27:12Z",
+  "total_opportunities": 19863
 }

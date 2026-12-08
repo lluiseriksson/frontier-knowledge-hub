@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T13:23:21Z",
+  "updated_utc": "2026-12-08T13:27:12Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -426601,8 +426601,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "fc3217d5e5f506f815ff6210ca2f8545ff9106daaae1fdefda5fcfea0663feca"
+    },
+    {
+      "id": "LEM-2026-12-08-757272050",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11436",
+      "name": "volterra_feasible_scale",
+      "statement": "dirichletWeightSum b2 (k * w2) b3 (k * w3) = k * dirichletWeightSum b2 w2 b3 w3 scaling Dirichlet Volterra feasible norms.",
+      "verifier": "contributions/2026-12-08_volterra_dirichlet_hardy/verify_volterra_dirichlet_hardy.py",
+      "lean_file": "contributions/2026-12-08_volterra_dirichlet_hardy/lean/VolterraDirichletHardy.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "95bfcf45d428626e2acdb4150e5545f3da8c1900e5e062e58589947362f963a8"
+    },
+    {
+      "id": "LEM-2026-12-08-584448479",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11459",
+      "name": "lift_change_even_diff_step",
+      "statement": "parityMod2 (p + 2 * k) = parityMod2 p proving parity-lift invariance of Lusztig integral forms under even degree shifts.",
+      "verifier": "contributions/2026-12-08_degenerate_lusztig_lie_superalgebras/verify_degenerate_lusztig_lie_superalgebras.py",
+      "lean_file": "contributions/2026-12-08_degenerate_lusztig_lie_superalgebras/lean/DegenerateLusztigLieSuperalgebras.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1dd213f3c80bda8a9ffc74b9f04119d5b8c78fe08366220299f73160afa2cc35"
+    },
+    {
+      "id": "LEM-2026-12-08-900596900",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11454",
+      "name": "quantum_ct_decrypt_involutive_diag",
+      "statement": "f * f = 1 -> f * (f * x) = x proving involutive unitary sign-phase cancellation in quantum ciphertext decryption.",
+      "verifier": "contributions/2026-12-08_classical_eavesdropper_qrom_pke/verify_classical_eavesdropper_qrom_pke.py",
+      "lean_file": "contributions/2026-12-08_classical_eavesdropper_qrom_pke/lean/ClassicalEavesdropperQromPke.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "02096395002908375e4acecef4d11d64f29d7b63534c7177d09c709de7d28d97"
+    },
+    {
+      "id": "LEM-2026-12-08-142853073",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11446",
+      "name": "stiefel_rank_le_ambient",
+      "statement": "evenDim r <= n -> r <= rsdBlocks n proving 2r <= n implies r <= floor(n/2) for skew-symmetric Real Spectral Decomposition.",
+      "verifier": "contributions/2026-12-08_skew_symmetric_riemannian_subspaces/verify_skew_symmetric_riemannian_subspaces.py",
+      "lean_file": "contributions/2026-12-08_skew_symmetric_riemannian_subspaces/lean/SkewSymmetricRiemannianSubspaces.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0bdc16611b2e2b30e7cc6ea5e75434e61d14f47050543bc0bce5422c1a1b3f7c"
+    },
+    {
+      "id": "LEM-2026-12-08-984311408",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11433",
+      "name": "trust_radius_half_strict_one",
+      "statement": "2 * num <= denom -> 1 <= denom -> num < denom verifying strict < 1 generalized-smooth Frank-Wolfe trust-radius step bounds.",
+      "verifier": "contributions/2026-12-08_frank_wolfe_h0_h1_smoothness/verify_frank_wolfe_h0_h1_smoothness.py",
+      "lean_file": "contributions/2026-12-08_frank_wolfe_h0_h1_smoothness/lean/FrankWolfeH0H1Smoothness.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "29dc05ffea5e149223021ece852b87fb1f5dc6ba75dcaedc78844dba9de58ccb"
     }
   ],
-  "updated_at": "2026-12-08T13:23:21Z",
-  "total_lemmas": 38180
+  "updated_at": "2026-12-08T13:27:12Z",
+  "total_lemmas": 38185
 }
