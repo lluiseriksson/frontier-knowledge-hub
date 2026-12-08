@@ -415731,6 +415731,66 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "f1106285e88c84775b390c6ec06ae5a42ec5ced54ea34cc6028f1ceeb3be0f01"
+    },
+    {
+      "id": "LEM-2026-12-08-333317084",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.08065",
+      "name": "gv_boost_beats_baseline",
+      "statement": "1 <= c -> 2 <= n -> twoPowN * V < c * n * twoPowN * (1 + V) alongside parity_row_halves_ambient_dim.",
+      "verifier": "contributions/2026-12-08_gv_exceeding_odd_circuit_linear_codes/verify_gv_exceeding_odd_circuit_linear_codes.py",
+      "lean_file": "contributions/2026-12-08_gv_exceeding_odd_circuit_linear_codes/GvExceedingOddCircuitLinearCodes",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b6d812302b22306883d4b0a449bdcecd22d377af1fa46c240b7d32d8549b8649"
+    },
+    {
+      "id": "LEM-2026-12-08-333317085",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.08043",
+      "name": "hOrder_eq_dOrder_mul_hdOrder",
+      "statement": "hOrder (n + 1) = dOrder (n + 1) * hdOrder n certifying |H_{n+1}/D_{n+1}| = 2^n * n!.",
+      "verifier": "contributions/2026-12-08_crossed_simplicial_bo2_stiefel_whitney/verify_crossed_simplicial_bo2_stiefel_whitney.py",
+      "lean_file": "contributions/2026-12-08_crossed_simplicial_bo2_stiefel_whitney/CrossedSimplicialBo2StiefelWhitney",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "832cb6e66b21dfeb1b61025f393d8f89c48cf91a6a6378d5040e2b15fea4246e"
+    },
+    {
+      "id": "LEM-2026-12-08-333317086",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10373",
+      "name": "kms_pos_lt_gen",
+      "statement": "0 < pNum -> 0 < pDen -> 9*pNum < 32*pDen -> 9*pNum*(2*pDen)*pNum < pNum*(64*pDen*pDen) plus diff_type_kms_gap_nat.",
+      "verifier": "contributions/2026-12-08_fusion_bimodule_grothendieck_kms/verify_fusion_bimodule_grothendieck_kms.py",
+      "lean_file": "contributions/2026-12-08_fusion_bimodule_grothendieck_kms/FusionBimoduleGrothendieckKms",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5856333bad2f79c1811fff53c12d08d8c2c5737c2aad11185d30f3466cfffae1"
+    },
+    {
+      "id": "LEM-2026-12-08-333317087",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11067",
+      "name": "nonzero_chern_degree_not_self_dual_pos",
+      "statement": "0 < n -> Int.ofNat n != dualDegree (Int.ofNat n) alongside fpp_implies_dualizable_graph and cp_n_requires_unbounded_cover.",
+      "verifier": "contributions/2026-12-08_rigid_hilbert_bundles_modules/verify_rigid_hilbert_bundles_modules.py",
+      "lean_file": "contributions/2026-12-08_rigid_hilbert_bundles_modules/RigidHilbertBundlesModules",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c90668d3c5148bdb6f17a15eb3648deed81f452f624f46d7c712b0b4f756879a"
+    },
+    {
+      "id": "LEM-2026-12-08-333317088",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10462",
+      "name": "cover_even_isotopic",
+      "statement": "order2PowerTrivial (2 * k) = true and order2PowerTrivial (2 * k + 1) = false alongside straight_line_convex_positive.",
+      "verifier": "contributions/2026-12-08_four_torus_nonisotopic_symplectic_forms/verify_four_torus_nonisotopic_symplectic_forms.py",
+      "lean_file": "contributions/2026-12-08_four_torus_nonisotopic_symplectic_forms/FourTorusNonisotopicSymplecticForms",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "cd631b455d64ef856547c19a38c25bead45723b44f6012687d75da8828bb54b4"
     }
   ],
   "updated_at": "2026-12-08T07:43:19Z",
