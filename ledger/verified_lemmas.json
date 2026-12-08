@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T16:40:55Z",
+  "updated_utc": "2026-12-08T16:53:34Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -428401,8 +428401,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "a5fcd451e90df1054cd762417cc0b3d87aaf969aabd85f8555f88705cbf87a0d"
+    },
+    {
+      "id": "LEM-2026-12-08-909850702",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10993",
+      "name": "sagnacPhaseDiff_common_drift",
+      "statement": "sagnacPhaseDiff (phiCw + drift) (phiCcw + drift) = sagnacPhaseDiff phiCw phiCcw certifying common-path interferometer phase invariance.",
+      "verifier": "contributions/2026-12-08_phase_stable_oam_spectrum_detector/verify_phase_stable_oam_spectrum_detector.py",
+      "lean_file": "contributions/2026-12-08_phase_stable_oam_spectrum_detector/lean/PhaseStableOamSpectrumDetector.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3654e656ba30afa7e686a656245d773690f08ca58940ac36c544b52cb88cc8c3"
+    },
+    {
+      "id": "LEM-2026-12-08-734951537",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11018",
+      "name": "gtnSoftenFactor_expand",
+      "statement": "(1 - q1*f)^2 = 1 + q1^2*f^2 - 2*q1*f certifying exact Gurson-Tvergaard-Needleman void softening at sigma_h = 0.",
+      "verifier": "contributions/2026-12-08_void_conductivity_thermo_mech/verify_void_conductivity_thermo_mech.py",
+      "lean_file": "contributions/2026-12-08_void_conductivity_thermo_mech/lean/VoidConductivityThermoMech.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1329504cf8a445108dedaf83edfb51dc3b714214199aa7d622cdb1d01077f14d"
+    },
+    {
+      "id": "LEM-2026-12-08-720283240",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11068",
+      "name": "bigMSlack_nonneg",
+      "statement": "0 <= bigM * (2 - zi - zj) for zi, zj <= 1 certifying safe big-M interday chemotherapy precedence deactivation.",
+      "verifier": "contributions/2026-12-08_outpatient_chemo_milp_scheduling/verify_outpatient_chemo_milp_scheduling.py",
+      "lean_file": "contributions/2026-12-08_outpatient_chemo_milp_scheduling/lean/OutpatientChemoMilpScheduling.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "990c703dc68813098ec6a4c5338bacb40623c817595d260b51df67e80c750a27"
+    },
+    {
+      "id": "LEM-2026-12-08-183186074",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10875",
+      "name": "coreBlockingGap_scale",
+      "statement": "coreBlockingGap (k*uCoal) alpha (k*uCurr) = k * coreBlockingGap uCoal alpha uCurr certifying positive-homogeneity of core blocks.",
+      "verifier": "contributions/2026-12-08_approximating_core_pluralistic_alignment/verify_approximating_core_pluralistic_alignment.py",
+      "lean_file": "contributions/2026-12-08_approximating_core_pluralistic_alignment/lean/ApproximatingCorePluralisticAlignment.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "efd92f544d40b32dcbfdffd213a3df83a4f62cf6032021394055e60b4a6130d8"
+    },
+    {
+      "id": "LEM-2026-12-08-547235827",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11215",
+      "name": "commTrace2_vanishes",
+      "statement": "Tr([H, gamma]) = 0 certifying exact trace conservation along the quantum Hartree density-matrix evolution.",
+      "verifier": "contributions/2026-12-08_hartree_vlasov_semiclassical_scattering/verify_hartree_vlasov_semiclassical_scattering.py",
+      "lean_file": "contributions/2026-12-08_hartree_vlasov_semiclassical_scattering/lean/HartreeVlasovSemiclassicalScattering.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "20eae0cfbcfdca6ee3361e5c573bc74fa397a713fc6ac45f2341087b6d314427"
     }
   ],
-  "updated_at": "2026-12-08T16:40:55Z",
-  "total_lemmas": 38330
+  "updated_at": "2026-12-08T16:53:34Z",
+  "total_lemmas": 38335
 }
