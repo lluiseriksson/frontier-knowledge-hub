@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T19:30:07Z",
+  "updated_utc": "2026-12-08T19:37:02Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -439871,8 +439871,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "b1c783a92824889da9146411b702e76f9f2f1fc2eb1538bf81b710eb4709a467"
+    },
+    {
+      "id": "LEM-2026-12-08-627639236",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11518",
+      "name": "pathWt_mul_concat",
+      "statement": "Exact multiplicativity of DAG merge path product weights alongside convex overlap recursion bounds.",
+      "verifier": "contributions/2026-12-08_merge_calculus_overlap_laws/verify_merge_calculus_overlap_laws.py",
+      "lean_file": "contributions/2026-12-08_merge_calculus_overlap_laws/lean/MergeCalculusOverlapLaws.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "268d20f686b8c16720b5adae7583a7a5e16e2f8b43ddd9c3c1b51fcd696d77dc"
+    },
+    {
+      "id": "LEM-2026-12-08-943526848",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11515",
+      "name": "trophicTerm_shift",
+      "statement": "Global shift invariance and exact DAG zeroing of directed trophic incoherence energy F_0.",
+      "verifier": "contributions/2026-12-08_directed_magnetic_trophic_spectrum/verify_directed_magnetic_trophic_spectrum.py",
+      "lean_file": "contributions/2026-12-08_directed_magnetic_trophic_spectrum/lean/DirectedMagneticTrophicSpectrum.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "dad788ba640fa885f4685532ff91f5dab1a6a2d5b28cb5f8fc9e93652799cb2c"
+    },
+    {
+      "id": "LEM-2026-12-08-576774620",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11517",
+      "name": "costAf_le_full_vec",
+      "statement": "Clamped adaptive vector scan cost monotonicity and full-batch upper bound in T_AF(s, B).",
+      "verifier": "contributions/2026-12-08_triviumdb_scan_breakeven_bounds/verify_triviumdb_scan_breakeven_bounds.py",
+      "lean_file": "contributions/2026-12-08_triviumdb_scan_breakeven_bounds/lean/TriviumdbScanBreakevenBounds.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "7f02628e2e5c421a820565327d12ca86226aa2ae14bbb7fe86b9460f93a62a5"
+    },
+    {
+      "id": "LEM-2026-12-08-492589357",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11614",
+      "name": "util_drift_decomp",
+      "statement": "Exact additive environment-drift decomposition U(M, E0) - U(M, E1) = dSR_mem - dSR_base.",
+      "verifier": "contributions/2026-12-08_gui_memory_staleness_utility_drift/verify_gui_memory_staleness_utility_drift.py",
+      "lean_file": "contributions/2026-12-08_gui_memory_staleness_utility_drift/lean/GuiMemoryStalenessUtilityDrift.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ccc8accc1bbbaf69592e99dfe4c658c91174e5788c6acb8a6c6556b9a428e239"
+    },
+    {
+      "id": "LEM-2026-12-08-785867855",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11510",
+      "name": "eIso3_exact_cube",
+      "statement": "Exact cleared-cube adiabatic cocoon cooling identity and monotone jet off-axis energy decay ordering.",
+      "verifier": "contributions/2026-12-08_cocoon_xray_adiabatic_scaling/verify_cocoon_xray_adiabatic_scaling.py",
+      "lean_file": "contributions/2026-12-08_cocoon_xray_adiabatic_scaling/lean/CocoonXrayAdiabaticScaling.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ceaf31e86a2beeb354038c8bf621b07c4725851faa8a18ac798a270ef83acc70"
     }
   ],
-  "updated_at": "2026-12-08T19:30:07Z",
-  "total_lemmas": 39360
+  "updated_at": "2026-12-08T19:37:02Z",
+  "total_lemmas": 39365
 }
