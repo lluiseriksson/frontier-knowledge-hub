@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T18:21:33Z",
+  "updated_utc": "2026-12-08T18:26:53Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -190387,8 +190387,73 @@
       "certificate_sha256": "f451c1fa0dc8ffe94452340169da73e5ed6a9458abf5c0545a3f05178262a62a",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20077",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11530",
+      "title": "Interpretable Prediction of Human Drivers' Crossing Order and Pre-Entry Speed Reduction in Unprotected Left-Turn Interactions",
+      "domain": "Autonomous Driving & Mixture Prediction (cs.RO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_left_turn_clearance_mixture/NOTE.md",
+      "summary": "Verifies two-mode convex mixture speed-reduction enclosure D_hat in [min, max], normalized deceleration ratio in [0, 1], and clearance sign partitioning. Py ALL PASS (180efd6b3bbd) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "180efd6b3bbd0c023389c132c1138184dd42a0a81692abc57de55e6b01905d14",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20078",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11531",
+      "title": "R Packages for Optimal Stratified Sampling: A Comparative Review",
+      "domain": "Survey Sampling Theory & Optimal Allocation (stat.ME)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_stratified_sampling_neyman_variance/NOTE.md",
+      "summary": "Verifies finite-population stratified variance, take-all census zeroing (n_h = N_h => Var = 0), and Cauchy-Schwarz Neyman allocation optimality. Py ALL PASS (9bc529acde09) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "9bc529acde09d5b2e0231bb2cd71659a582c96fa3bdcb830368f7174c19ebbed",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20079",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11532",
+      "title": "Detection Is Not Protection: What Public Audits Certify After LLM Reranking",
+      "domain": "AI Safety Auditing & Linear Programming Fibers (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_llm_reranking_audit_failure_capacity/NOTE.md",
+      "summary": "Verifies Hall failure-capacity criterion rho(S) <= |Gamma_0(S)|/n => L_T = 0, odd-pool AUC = 1 - 1/(2m+2) separation, and basic endpoint sparsity <= rank(Psi). Py ALL PASS (e51ccebd0320) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e51ccebd0320be5ee2483be8a606729a10775068ae9f8a7e7cadd15b40c5be4d",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20080",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11533",
+      "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
+      "domain": "Speculative Decoding & Looped Transformers (cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_loopmax_speculative_acceptance/NOTE.md",
+      "summary": "Verifies unbiased speculative acceptance rate A = 1 - TV(s, q) via alpha(y) = min(1, s(y)/q(y)) and exact rejection-resampling target distribution recovery. Py ALL PASS (d22784c3271a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d22784c3271a58c3fcb7fd7027c765d5b1193978a1202fd27d153caaaef32266",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20081",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11534",
+      "title": "The Calculus of Majority Correctness under Organized Influence and Peer Communication",
+      "domain": "Social Choice & Birth-Death Markov Chains (physics.soc-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_majority_correctness_birth_death_chain/NOTE.md",
+      "summary": "Verifies exact detailed-balance stationary law pi_k P_{k,k+1} = pi_{k+1} P_{k+1,k}, neutral Binomial(n,1/2) reduction, and Condorcet majority amplification M_n > p > 1/2. Py ALL PASS (985a717ebd72) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "985a717ebd720e36704099d436485963c2bef874bf8d7875603cbe43b3417dde",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T18:21:33Z",
-  "total_opportunities": 20083
+  "updated_at": "2026-12-08T18:26:53Z",
+  "total_opportunities": 20088
 }

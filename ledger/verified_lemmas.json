@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T18:21:33Z",
+  "updated_utc": "2026-12-08T18:26:53Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -429301,8 +429301,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "f451c1fa0dc8ffe94452340169da73e5ed6a9458abf5c0545a3f05178262a62a"
+    },
+    {
+      "id": "LEM-2026-12-08-816924858",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11530",
+      "name": "mixVal_upper_bound",
+      "statement": "Two-sided convex mixture enclosure for interpretable crossing-order speed reduction predictions.",
+      "verifier": "contributions/2026-12-08_left_turn_clearance_mixture/verify_left_turn_clearance_mixture.py",
+      "lean_file": "contributions/2026-12-08_left_turn_clearance_mixture/lean/LeftTurnClearanceMixture.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "180efd6b3bbd0c023389c132c1138184dd42a0a81692abc57de55e6b01905d14"
+    },
+    {
+      "id": "LEM-2026-12-08-707261424",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11531",
+      "name": "neyman_proportional_zero_gap",
+      "statement": "Exact Cauchy-Schwarz gap vanishing at proportional Neyman sample allocation n_h = k * W_h S_h.",
+      "verifier": "contributions/2026-12-08_stratified_sampling_neyman_variance/verify_stratified_sampling_neyman_variance.py",
+      "lean_file": "contributions/2026-12-08_stratified_sampling_neyman_variance/lean/StratifiedSamplingNeymanVariance.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9bc529acde09d5b2e0231bb2cd71659a582c96fa3bdcb830368f7174c19ebbed"
+    },
+    {
+      "id": "LEM-2026-12-08-196304044",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11532",
+      "name": "auc_below_unit_gap",
+      "statement": "Calibration-protection separation AUC bound on odd-sized balanced reranking candidate pools.",
+      "verifier": "contributions/2026-12-08_llm_reranking_audit_failure_capacity/verify_llm_reranking_audit_failure_capacity.py",
+      "lean_file": "contributions/2026-12-08_llm_reranking_audit_failure_capacity/lean/LlmRerankingAuditFailureCapacity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e51ccebd0320be5ee2483be8a606729a10775068ae9f8a7e7cadd15b40c5be4d"
+    },
+    {
+      "id": "LEM-2026-12-08-561252727",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11533",
+      "name": "spec_identity_pointwise",
+      "statement": "Pointwise speculative acceptance-plus-residual identity q*min(1, s/q) + max(s-q, 0) = s certifying lossless distribution recovery.",
+      "verifier": "contributions/2026-12-08_loopmax_speculative_acceptance/verify_loopmax_speculative_acceptance.py",
+      "lean_file": "contributions/2026-12-08_loopmax_speculative_acceptance/lean/LoopmaxSpeculativeAcceptance.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d22784c3271a58c3fcb7fd7027c765d5b1193978a1202fd27d153caaaef32266"
+    },
+    {
+      "id": "LEM-2026-12-08-760777862",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11534",
+      "name": "majority_strict_over_half",
+      "statement": "Strict Condorcet majority threshold 2*(s+1) > 2s + 1 partitioning odd voting populations.",
+      "verifier": "contributions/2026-12-08_majority_correctness_birth_death_chain/verify_majority_correctness_birth_death_chain.py",
+      "lean_file": "contributions/2026-12-08_majority_correctness_birth_death_chain/lean/MajorityCorrectnessBirthDeathChain.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "985a717ebd720e36704099d436485963c2bef874bf8d7875603cbe43b3417dde"
     }
   ],
-  "updated_at": "2026-12-08T18:21:33Z",
-  "total_lemmas": 38405
+  "updated_at": "2026-12-08T18:26:53Z",
+  "total_lemmas": 38410
 }
