@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T16:32:57Z",
+  "updated_utc": "2026-12-08T16:40:55Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -189347,8 +189347,73 @@
       "certificate_sha256": "5d84ef29c7f8813a83beba98cd366dc4538f2c81dfb93bb23c254096b4d11d7d",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19997",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10917",
+      "title": "Quantum Spectral Adapter: Parameter-Efficient Fine-Tuning of Large Language Models via Spectral-Block Parameterized Quantum Circuits",
+      "domain": "Quantum Physics & PEFT Parameterized Quantum Circuits (quant-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_quantum_spectral_adapter_pqc/NOTE.md",
+      "summary": "Decomposes weight matrices W = W_rest + sum U_s Sigma_s V_s^T into orthogonal SVD spectral blocks adapted via PQCs while preserving inactive singular subspaces. Py ALL PASS (c79e27507d52) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c79e27507d524b496c40537c3914882317c26d9ae3a65e80c8f4bffc1f89c4c4",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19998",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10990",
+      "title": "Analysis and control of valley state initialization error in silicon spin qubits",
+      "domain": "Quantum Physics & Silicon Spin Qubits (quant-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_silicon_spin_valley_init_error/NOTE.md",
+      "summary": "Models 5-state valley-orbit singlet dynamics under relative valley phase Delta_phi_v, proving t_intra^2 + t_inter^2 = t_c^2 and decoupled dark-state subspaces. Py ALL PASS (14346aaa68dd) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "14346aaa68dd41e2b98c31c6fcedae296502b045c2a1ede355ead3c714e77d7f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19999",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11066",
+      "title": "Mathematical Modeling of Structural Vibrations with Memory Effects",
+      "domain": "Optimization, Control & Structural Memory Systems (math.OC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_fractional_structural_memory_pencil/NOTE.md",
+      "summary": "Analyzes regular matrix pencils P_alpha(s) = s^2 M + phi_alpha(s) C + K for fractional-memory damped structures via unimodular left-equivalence T(s)P_alpha(s) = A(s). Py ALL PASS (8724404d0a6d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "8724404d0a6d6b95bd416ace922cae0f9568657dbadd2ebeb5476178a3503932",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20000",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11095",
+      "title": "ExactLLM: Exhaustively Evaluated Language-Model Games for Benchmarking Shapley Value and Interaction Estimators",
+      "domain": "Machine Learning & Cooperative Game Attribution (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_exactllm_shapley_harsanyi_games/NOTE.md",
+      "summary": "Establishes exhaustive cooperative LLM attribution games verifying exact Mobius-Harsanyi Shapley values, second-order SII equivalence, efficiency, and RSE error bounds. Py ALL PASS (1309610ddd80) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "1309610ddd802d4e62324465f1c18e123fc704d9830beb692ab8a61acd094ab2",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20001",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11099",
+      "title": "Dynamic Feedback-Guided Anomaly Detection under Adaptive Threats",
+      "domain": "Machine Learning & Adversarial Anomaly Detection (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_feedback_anomaly_simplex_detector/NOTE.md",
+      "summary": "Combines probability-simplex ensembles s_t(x) = w_t^T c(x) with pairwise ranking losses, feedback centroids Gamma_mean(M_t), and nonnegative adaptive similarity bonuses. Py ALL PASS (a5fcd451e90d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a5fcd451e90df1054cd762417cc0b3d87aaf969aabd85f8555f88705cbf87a0d",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T16:32:57Z",
-  "total_opportunities": 20003
+  "updated_at": "2026-12-08T16:40:55Z",
+  "total_opportunities": 20008
 }

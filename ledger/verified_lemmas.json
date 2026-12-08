@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T16:32:57Z",
+  "updated_utc": "2026-12-08T16:40:55Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -428341,8 +428341,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "5d84ef29c7f8813a83beba98cd366dc4538f2c81dfb93bb23c254096b4d11d7d"
+    },
+    {
+      "id": "LEM-2026-12-08-898064385",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10917",
+      "name": "spectral_energy_split",
+      "statement": "residualEnergy (blkE + restE) blkE = restE certifying orthogonal Frobenius energy conservation across SVD spectral blocks.",
+      "verifier": "contributions/2026-12-08_quantum_spectral_adapter_pqc/verify_quantum_spectral_adapter_pqc.py",
+      "lean_file": "contributions/2026-12-08_quantum_spectral_adapter_pqc/lean/QuantumSpectralAdapterPqc.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c79e27507d524b496c40537c3914882317c26d9ae3a65e80c8f4bffc1f89c4c4"
+    },
+    {
+      "id": "LEM-2026-12-08-498524323",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10990",
+      "name": "singlet_trace_balanced",
+      "statement": "hamiltonianTrace5 eps (ev2 - ev1) (-(ev1 + ev2)) (ev1 + ev2) (ev1 - ev2) = eps certifying trace conservation.",
+      "verifier": "contributions/2026-12-08_silicon_spin_valley_init_error/verify_silicon_spin_valley_init_error.py",
+      "lean_file": "contributions/2026-12-08_silicon_spin_valley_init_error/lean/SiliconSpinValleyInitError.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "14346aaa68dd41e2b98c31c6fcedae296502b045c2a1ede355ead3c714e77d7f"
+    },
+    {
+      "id": "LEM-2026-12-08-255318348",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11066",
+      "name": "pencilSymbol_strict_pos_stiffness",
+      "statement": "0 < pencilSymbol s phi m c k under nonnegative memory/mass/damping and positive stiffness certifying regularity.",
+      "verifier": "contributions/2026-12-08_fractional_structural_memory_pencil/verify_fractional_structural_memory_pencil.py",
+      "lean_file": "contributions/2026-12-08_fractional_structural_memory_pencil/lean/FractionalStructuralMemoryPencil.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "8724404d0a6d6b95bd416ace922cae0f9568657dbadd2ebeb5476178a3503932"
+    },
+    {
+      "id": "LEM-2026-12-08-394795998",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11095",
+      "name": "pairDividend_reconstruction",
+      "statement": "v0 + (vi - v0) + (vj - v0) + pairDividend vij vi vj v0 = vij certifying exact Harsanyi Mobius reconstruction.",
+      "verifier": "contributions/2026-12-08_exactllm_shapley_harsanyi_games/verify_exactllm_shapley_harsanyi_games.py",
+      "lean_file": "contributions/2026-12-08_exactllm_shapley_harsanyi_games/lean/ExactLlmShapleyHarsanyiGames.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1309610ddd802d4e62324465f1c18e123fc704d9830beb692ab8a61acd094ab2"
+    },
+    {
+      "id": "LEM-2026-12-08-545980622",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11099",
+      "name": "adaptiveScore_ge_base",
+      "statement": "baseScore <= adaptiveScore baseScore simBonus for 0 <= simBonus certifying monotone threat-similarity scoring.",
+      "verifier": "contributions/2026-12-08_feedback_anomaly_simplex_detector/verify_feedback_anomaly_simplex_detector.py",
+      "lean_file": "contributions/2026-12-08_feedback_anomaly_simplex_detector/lean/FeedbackAnomalySimplexDetector.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a5fcd451e90df1054cd762417cc0b3d87aaf969aabd85f8555f88705cbf87a0d"
     }
   ],
-  "updated_at": "2026-12-08T16:32:57Z",
-  "total_lemmas": 38325
+  "updated_at": "2026-12-08T16:40:55Z",
+  "total_lemmas": 38330
 }
