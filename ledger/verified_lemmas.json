@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T13:31:20Z",
+  "updated_utc": "2026-12-08T13:36:37Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -426721,8 +426721,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "d2d6df294613c8c97e5ee351fa2b0eb337ec60aecf109cc973c4722288e119e0"
+    },
+    {
+      "id": "LEM-2026-12-08-140494327",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11408",
+      "name": "diff_of_squares_exp_witness",
+      "statement": "((2 ^ n : Int) + 3 ^ m) * ((2 ^ n : Int) - 3 ^ m) = (2 ^ n : Int) * (2 ^ n : Int) - (3 ^ m : Int) * (3 ^ m : Int) verifying 2D multi-recurrence polynomial division.",
+      "verifier": "contributions/2026-12-08_quotient_problem_multi_recurrences/verify_quotient_problem_multi_recurrences.py",
+      "lean_file": "contributions/2026-12-08_quotient_problem_multi_recurrences/lean/QuotientProblemMultiRecurrences.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "60a65400337c3a25cf3bfd3ed949728804b063a4c222bf2d731b16e42685397a"
+    },
+    {
+      "id": "LEM-2026-12-08-649431964",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11404",
+      "name": "sublinear_component_uniqueness",
+      "statement": "d <= 1 -> d = 0 v d = 1 characterizing unique nonzero minimal graph component under sublinear growth.",
+      "verifier": "contributions/2026-12-08_meeks_connected_graph_conjecture/verify_meeks_connected_graph_conjecture.py",
+      "lean_file": "contributions/2026-12-08_meeks_connected_graph_conjecture/lean/MeeksConnectedGraphConjecture.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2d1ab812a68ca4929580a9047e29de07046e500e8a3c09db26b33cbfd194e310"
+    },
+    {
+      "id": "LEM-2026-12-08-716465503",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11418",
+      "name": "shortfall_le_cap",
+      "statement": "discreteShortfallBound twoEta twoSqrtME M <= M proving uniform value capping of first-price auction shortfalls.",
+      "verifier": "contributions/2026-12-08_square_root_revenue_shortfall_fpa/verify_square_root_revenue_shortfall_fpa.py",
+      "lean_file": "contributions/2026-12-08_square_root_revenue_shortfall_fpa/lean/SquareRootRevenueShortfallFpa.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "967fa868f4697f1b7c6e6b21d60ee140883b1b9dc0d42f1a57d5c1778a756e31"
+    },
+    {
+      "id": "LEM-2026-12-08-474746079",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11405",
+      "name": "schreier_rank_strict_mono_m",
+      "statement": "2 <= d -> 2 <= p -> schreierRank d p m < schreierRank d p (m + 1) proving strict monotonicity along Schreier index towers.",
+      "verifier": "contributions/2026-12-08_profinite_groups_orbit_thinness/verify_profinite_groups_orbit_thinness.py",
+      "lean_file": "contributions/2026-12-08_profinite_groups_orbit_thinness/lean/ProfiniteGroupsOrbitThinness.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "32158e3bbc5a6b65ed544228e47819c12979a8d65777d54b5f92e9fd5e391bed"
+    },
+    {
+      "id": "LEM-2026-12-08-794259512",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11494",
+      "name": "ultrapower_exact_seq_reconstruct",
+      "statement": "ultrapowerDim k q - k = q proving exact kernel/quotient dimension split for tracial ultrapowers.",
+      "verifier": "contributions/2026-12-08_amenable_strongly_outer_cstar_actions/verify_amenable_strongly_outer_cstar_actions.py",
+      "lean_file": "contributions/2026-12-08_amenable_strongly_outer_cstar_actions/lean/AmenableStronglyOuterCstarActions.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6e4007363c170e4ece76ce1e82907e54a1545706c81b04d4f38b31926d0d567b"
     }
   ],
-  "updated_at": "2026-12-08T13:31:20Z",
-  "total_lemmas": 38190
+  "updated_at": "2026-12-08T13:36:37Z",
+  "total_lemmas": 38195
 }
