@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T14:43:30Z",
+  "updated_utc": "2026-12-08T14:50:45Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -427501,8 +427501,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "11b5f27bd401c0e44420aabc2a102dab20242b9f1904c84ddc215979de0bc038"
+    },
+    {
+      "id": "LEM-2026-12-08-853567736",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11199",
+      "name": "minor2_eq_factored",
+      "statement": "(3 + m) * (2 + 3 * m) - 2 * m = 3 * (1 + m) * (2 + m) verifying exact Hurwitz minor factoring across unbounded coefficient families.",
+      "verifier": "contributions/2026-12-08_uniform_hurwitz_stability_families/verify_uniform_hurwitz_stability_families.py",
+      "lean_file": "contributions/2026-12-08_uniform_hurwitz_stability_families/lean/UniformHurwitzStabilityFamilies.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f438628993cbbb2e71de92312fa93f15bb920e2b35fb1150072a934b2691b187"
+    },
+    {
+      "id": "LEM-2026-12-08-480989393",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11188",
+      "name": "quant_exit_implies_norm_bound",
+      "statement": "aNorm = 2 * supQ -> 4 * t * supQ <= invSq -> 2 * t * aNorm <= invSq linking exit-rate and generator-norm bounds in Kendall's theorem.",
+      "verifier": "contributions/2026-12-08_kendall_markov_group_conjecture/verify_kendall_markov_group_conjecture.py",
+      "lean_file": "contributions/2026-12-08_kendall_markov_group_conjecture/lean/KendallMarkovGroupConjecture.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "fd11101437782f1932882232396bb4413a9c0316326ff69f1f20cec44dfba163"
+    },
+    {
+      "id": "LEM-2026-12-08-937395126",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11201",
+      "name": "hajlasz_combined_dominates",
+      "statement": "dxz*(gx+gz) + dzy*(gz+gy) <= (dxz+dzy)*(gx+gz+gy) formalizing multi-hop Hajlasz upper gradient aggregation.",
+      "verifier": "contributions/2026-12-08_hajlasz_sobolev_extension_domains/verify_hajlasz_sobolev_extension_domains.py",
+      "lean_file": "contributions/2026-12-08_hajlasz_sobolev_extension_domains/lean/HajlaszSobolevExtensionDomains.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b3db6a1b6188322bb8852b2a53244fd549e4f97306a5854b757ebffb6f34ca12"
+    },
+    {
+      "id": "LEM-2026-12-08-859576278",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11194",
+      "name": "smoothness_improves_exp",
+      "statement": "1 <= r -> m * (m + 1 + r) < (m + 1) * (m + r) establishing strict improvement of optimal stability rate with source smoothness m.",
+      "verifier": "contributions/2026-12-08_inverse_tsource_fractional_diffusion/verify_inverse_tsource_fractional_diffusion.py",
+      "lean_file": "contributions/2026-12-08_inverse_tsource_fractional_diffusion/lean/InverseTsourceFractionalDiffusion.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "8afcec327b7d2a235642f8ab801ca1ca4ba49d921a01c69fe411a2f645001464"
+    },
+    {
+      "id": "LEM-2026-12-08-477234609",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11183",
+      "name": "bergman_threshold_qnu_gt_two",
+      "statement": "nStar < nu -> 2 * nStar < nu + nStar proving the strict lower threshold q_nu > 2 for tube-domain Bergman projections.",
+      "verifier": "contributions/2026-12-08_bergman_projections_tube_domains/verify_bergman_projections_tube_domains.py",
+      "lean_file": "contributions/2026-12-08_bergman_projections_tube_domains/lean/BergmanProjectionsTubeDomains.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "7d4b8f44ce2b190c5f74ff5fd1daab5233629cac66725e0337192d16f42e13ac"
     }
   ],
-  "updated_at": "2026-12-08T14:43:30Z",
-  "total_lemmas": 38255
+  "updated_at": "2026-12-08T14:50:45Z",
+  "total_lemmas": 38260
 }
