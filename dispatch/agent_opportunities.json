@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T18:43:33Z",
+  "updated_utc": "2026-12-08T18:49:07Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -190647,8 +190647,73 @@
       "certificate_sha256": "bd7e9533eb086885f99e2f6951f6e85d1cfb4573975f5cb324a501e7dba12fe8",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20097",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11582",
+      "title": "Fault-Tolerant Compilation of Guppy Programs",
+      "domain": "Fault-Tolerant Quantum Compilation & Steane QEC Policies (quant-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_guppy_qec_budget_accumulator/NOTE.md",
+      "summary": "Verifies per-block Steane QEC cost accumulator thresholds (Theta=15), reset invariants, and mirrored HHL 58-gate budget decomposition (3 rounds + residual 13). Py ALL PASS (d418a76431ba) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d418a76431ba975edb9e0270de6fab715b9184439fb8d5f023bfa6fa2e846b2e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20098",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11585",
+      "title": "Mobile 3-D Facial Phenotyping for Severe Obstructive Sleep Apnea: Prediction Model Development and Repeatability Assessment",
+      "domain": "Clinical Morphometric Phenotyping & Bias Correction (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_nuisance_regression_bias_correction/NOTE.md",
+      "summary": "Verifies repeat-anchored linear nuisance regression correction z^* = T(z) - (T(q)-q_0)^T beta, reference fixed points, and confounding shift invariance. Py ALL PASS (f223301a7cc2) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f223301a7cc2fa722978ef0ad1e9a74ef00095227a62feda9a68c0a28681f7ee",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20099",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11588",
+      "title": "Obfuscation as the Next Stage of Prompt Injections",
+      "domain": "Prompt Injection Optimization & Contrastive Losses (cs.CR, cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_trigger_clean_contrastive_objective/NOTE.md",
+      "summary": "Verifies composite triggered/clean-KL/post-KL objective L(delta), first-half linear warmup alpha_t in [0,1], and contrastive argument margin hinge monotonicity. Py ALL PASS (04c1537c62ca) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "04c1537c62ca222b6571f1dae4472e06743a2b8e839a8aaf3727a6de600a4a8e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20100",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11589",
+      "title": "Arbitrary Wave Compounding for 4D Transcranial Functional Ultrasound Imaging",
+      "domain": "Ultrafast Ultrasound Beamforming & 3D Wave Geometry (physics.med-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_arbitrary_wave_compounding_tof/NOTE.md",
+      "summary": "Verifies 3D time-of-flight delay-and-sum receive legs c^2 tau_rx^2 = ||r-r_i||^2, quadratic triangle bounds, and geometric transmit min-arrival enclosures. Py ALL PASS (38029b8859f2) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "38029b8859f20db291471a711b2f28558ea0664523f8587ddbf9839595897446",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20101",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11591",
+      "title": "TriBIT: Triangle Counting Using Binary Tensor Core Operations",
+      "domain": "GPU Binary Tensor Core Graph Algorithms (cs.DC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_tribit_binary_triangle_counting/NOTE.md",
+      "summary": "Verifies 6-fold adjacency trace triangle counting (1/6)sum a_ij a_jk a_ik == sum_{i<j<k} a_ij a_jk a_ik and 32-bit TCU upper-tile dot-product equivalence. Py ALL PASS (8d1286b54cc6) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "8d1286b54cc68a89f1424b98aeafaad782bd8f426a2aea5bbd06a0a513e3d441",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T18:43:33Z",
-  "total_opportunities": 20103
+  "updated_at": "2026-12-08T18:49:07Z",
+  "total_opportunities": 20108
 }

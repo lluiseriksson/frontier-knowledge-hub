@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T18:43:33Z",
+  "updated_utc": "2026-12-08T18:49:07Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -429541,8 +429541,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "bd7e9533eb086885f99e2f6951f6e85d1cfb4573975f5cb324a501e7dba12fe8"
+    },
+    {
+      "id": "LEM-2026-12-08-390808590",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11582",
+      "name": "qecReset_lt_thr",
+      "statement": "Per-block fault cost invariant strictly bounded below QEC trigger threshold Theta upon threshold reset.",
+      "verifier": "contributions/2026-12-08_guppy_qec_budget_accumulator/verify_guppy_qec_budget_accumulator.py",
+      "lean_file": "contributions/2026-12-08_guppy_qec_budget_accumulator/lean/GuppyQecBudgetAccumulator.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d418a76431ba975edb9e0270de6fab715b9184439fb8d5f023bfa6fa2e846b2e"
+    },
+    {
+      "id": "LEM-2026-12-08-435717916",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11585",
+      "name": "correct1_nuisance_invariant",
+      "statement": "Exact linear confounding cancellation invariant for repeat-anchored phenotypic nuisance regression.",
+      "verifier": "contributions/2026-12-08_nuisance_regression_bias_correction/verify_nuisance_regression_bias_correction.py",
+      "lean_file": "contributions/2026-12-08_nuisance_regression_bias_correction/lean/NuisanceRegressionBiasCorrection.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f223301a7cc2fa722978ef0ad1e9a74ef00095227a62feda9a68c0a28681f7ee"
+    },
+    {
+      "id": "LEM-2026-12-08-294142774",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11588",
+      "name": "marginHinge_anti",
+      "statement": "Antitone contrastive argument-margin hinge loss vanishing above separation threshold m.",
+      "verifier": "contributions/2026-12-08_trigger_clean_contrastive_objective/verify_trigger_clean_contrastive_objective.py",
+      "lean_file": "contributions/2026-12-08_trigger_clean_contrastive_objective/lean/TriggerCleanContrastiveObjective.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "04c1537c62ca222b6571f1dae4472e06743a2b8e839a8aaf3727a6de600a4a8e"
+    },
+    {
+      "id": "LEM-2026-12-08-793559172",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11589",
+      "name": "awc_triangle_sq1",
+      "statement": "Quadratic 3D delay triangle inequality bounding voxel-element ultrasound receive travel times.",
+      "verifier": "contributions/2026-12-08_arbitrary_wave_compounding_tof/verify_arbitrary_wave_compounding_tof.py",
+      "lean_file": "contributions/2026-12-08_arbitrary_wave_compounding_tof/lean/ArbitraryWaveCompoundingTof.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "38029b8859f20db291471a711b2f28558ea0664523f8587ddbf9839595897446"
+    },
+    {
+      "id": "LEM-2026-12-08-939821608",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11591",
+      "name": "sixFold_div_six",
+      "statement": "Exact 6-fold orientation symmetry between trace(A^3)/6 and upper-triangular 32-bit tensor-core triangle summation.",
+      "verifier": "contributions/2026-12-08_tribit_binary_triangle_counting/verify_tribit_binary_triangle_counting.py",
+      "lean_file": "contributions/2026-12-08_tribit_binary_triangle_counting/lean/TribitBinaryTriangleCounting.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "8d1286b54cc68a89f1424b98aeafaad782bd8f426a2aea5bbd06a0a513e3d441"
     }
   ],
-  "updated_at": "2026-12-08T18:43:33Z",
-  "total_lemmas": 38425
+  "updated_at": "2026-12-08T18:49:07Z",
+  "total_lemmas": 38430
 }
