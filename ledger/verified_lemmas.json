@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T20:28:08Z",
+  "updated_utc": "2026-12-08T20:30:57Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -440651,8 +440651,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "274a62b6bb14423ddcae21d6e55e7e98884a6678638c354f717b0d580bf43b65"
+    },
+    {
+      "id": "LEM-2026-12-08-814858137",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11352",
+      "name": "modBetaK_sum_conj",
+      "statement": "Exact conjugate-sector cancellation of rescaled charged modular Hamiltonians in von Neumann bimodules.",
+      "verifier": "contributions/2026-12-08_charged_sector_modular_offset/verify_charged_sector_modular_offset.py",
+      "lean_file": "contributions/2026-12-08_charged_sector_modular_offset/lean/ChargedSectorModularOffset.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "be78350b3eccbeb9ae268a7875b44db5af4f2d4cadcc4d0bd8dd9911d0746349"
+    },
+    {
+      "id": "LEM-2026-12-08-322334545",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11344",
+      "name": "mixVarExcess_swap",
+      "statement": "Exact label-switching invariance of the scaled two-component mixture variance excess p(1-p)(mu1 - mu2)^2.",
+      "verifier": "contributions/2026-12-08_gaussian_mixture_label_symmetry/verify_gaussian_mixture_label_symmetry.py",
+      "lean_file": "contributions/2026-12-08_gaussian_mixture_label_symmetry/lean/GaussianMixtureLabelSymmetry.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "8b4756d8845f94809e3d2fc4454dd16d2ed63f76a3869f031618d27461a593b0"
+    },
+    {
+      "id": "LEM-2026-12-08-432249349",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11355",
+      "name": "rectPower_subadd",
+      "statement": "Subadditivity and monotonicity of positive-rectified joint actuator power max(p, 0) in Cost-of-Transport evaluation.",
+      "verifier": "contributions/2026-12-08_humanoid_morphology_cot_bounds/verify_humanoid_morphology_cot_bounds.py",
+      "lean_file": "contributions/2026-12-08_humanoid_morphology_cot_bounds/lean/HumanoidMorphologyCotBounds.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "674c3dc09de3375aed1675c51cddf0a0f11b3a773e0f1458044f3eb1bfcb4a5c"
+    },
+    {
+      "id": "LEM-2026-12-08-355563575",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11360",
+      "name": "totalLoss2_ge_main",
+      "statement": "Monotonic lower domination of weighted canopy-height multimodal training objective by the primary loss.",
+      "verifier": "contributions/2026-12-08_sentinel_canopy_gated_fusion/verify_sentinel_canopy_gated_fusion.py",
+      "lean_file": "contributions/2026-12-08_sentinel_canopy_gated_fusion/lean/SentinelCanopyGatedFusion.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "bbecd235449178595d40900bddce9e720b345516d4ae9a33eb7172890287c480"
+    },
+    {
+      "id": "LEM-2026-12-08-419752110",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11347",
+      "name": "steerNormSq_eq_factor",
+      "statement": "Exact trigonometric norm factorization proving unit norm conservation of 3D maritime elevation-azimuth steering vectors.",
+      "verifier": "contributions/2026-12-08_fluid_antenna_ocean_steer_norm/verify_fluid_antenna_ocean_steer_norm.py",
+      "lean_file": "contributions/2026-12-08_fluid_antenna_ocean_steer_norm/lean/FluidAntennaOceanSteerNorm.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "cecd24c601a1d605d5a14f4c975e2b9f5948d8d8eeeb6b62ad32aa9c89672dce"
     }
   ],
-  "updated_at": "2026-12-08T20:28:08Z",
-  "total_lemmas": 39425
+  "updated_at": "2026-12-08T20:30:57Z",
+  "total_lemmas": 39430
 }
