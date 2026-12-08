@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T13:11:35Z",
+  "updated_utc": "2026-12-08T13:17:40Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -426481,8 +426481,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "263640075710d366ed5e1cb04eeeaeedf19687110cc39497da39a803ad9d01a7"
+    },
+    {
+      "id": "LEM-2026-12-08-977451379",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11460",
+      "name": "dominating_radius_pos",
+      "statement": "1 <= k -> 1 <= h -> 2 <= dominatingRadiusHop k L h verifying constructive positive hop-dominating radius bounds in HST Ramsey embeddings.",
+      "verifier": "contributions/2026-12-08_stochastic_hop_constrained_ramsey_trees/verify_stochastic_hop_constrained_ramsey_trees.py",
+      "lean_file": "contributions/2026-12-08_stochastic_hop_constrained_ramsey_trees/lean/StochasticHopConstrainedRamseyTrees.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "67813109ee350b6677c1df741d8af94be80a3ddb8d11f10d6d04b9e7b8b12054"
+    },
+    {
+      "id": "LEM-2026-12-08-168776475",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11486",
+      "name": "diff_eval_add",
+      "statement": "diffEval (f1 + g1) (f2 + g2) = diffEval f1 f2 + diffEval g1 g2 establishing additivity of difference Carleson evaluations on Hardy spaces.",
+      "verifier": "contributions/2026-12-08_difference_carleson_hardy_embeddings/verify_difference_carleson_hardy_embeddings.py",
+      "lean_file": "contributions/2026-12-08_difference_carleson_hardy_embeddings/lean/DifferenceCarlesonHardyEmbeddings.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f0da6a5f00c4913f13df180e162dab00badfbe9ab2366ac4251fafec6ee68268"
+    },
+    {
+      "id": "LEM-2026-12-08-547947015",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11500",
+      "name": "two_cycle_separation_margin",
+      "statement": "periodCycleOrdering a x b -> 2 <= b - a proving strict separation across 0 < a_lam < x_lam < b_lam for 2-cycles of f_lam.",
+      "verifier": "contributions/2026-12-08_infinitely_connected_periodic_fatou/verify_infinitely_connected_periodic_fatou.py",
+      "lean_file": "contributions/2026-12-08_infinitely_connected_periodic_fatou/lean/InfinitelyConnectedPeriodicFatou.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5cb454da4fa6a0a215744ff9644b5f97b1f5d94df3266f48b0ccb43739d34612"
+    },
+    {
+      "id": "LEM-2026-12-08-183066313",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11569",
+      "name": "tangent_generation_sufficient",
+      "statement": "dimY <= tangentSumDim dimOrb dimW -> dimY - dimOrb <= dimW encoding Cox realization tangent generation.",
+      "verifier": "contributions/2026-12-08_flexibility_total_coordinate_spaces/verify_flexibility_total_coordinate_spaces.py",
+      "lean_file": "contributions/2026-12-08_flexibility_total_coordinate_spaces/lean/FlexibilityTotalCoordinateSpaces.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1137676ebaea1aacaae7c2e519b7fe2c3f2cb8041ce5e92027cad3425a93ec38"
+    },
+    {
+      "id": "LEM-2026-12-08-932906398",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11462",
+      "name": "chain_upper_step_doubles",
+      "statement": "admissibleChainRadiusUpper r0 (k + 1) = admissibleChainRadiusUpper r0 k * 2 verifying exact geometric radius growth along admissible chains.",
+      "verifier": "contributions/2026-12-08_signorini_log_log_stability/verify_signorini_log_log_stability.py",
+      "lean_file": "contributions/2026-12-08_signorini_log_log_stability/lean/SignoriniLogLogStability.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d0715558d383eaf4968e069039f572bc24a960f4ebcaa6df55013345bfcfb680"
     }
   ],
-  "updated_at": "2026-12-08T13:11:35Z",
-  "total_lemmas": 38170
+  "updated_at": "2026-12-08T13:17:40Z",
+  "total_lemmas": 38175
 }
