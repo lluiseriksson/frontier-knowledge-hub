@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T20:52:56Z",
+  "updated_utc": "2026-12-08T20:55:17Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -196472,8 +196472,73 @@
       "certificate_sha256": "3cf2f6c87a31b8d43db9582566d435f74dcd160441bdc95cd225be0bbe2c6eba",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20682",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11279",
+      "title": "Nearest-Neighbor Acceleration of Kullback-Leibler Gaussian Mixture Reduction",
+      "domain": "Kullback-Leibler Gaussian Mixture Reduction (eess.SY)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_runnalls_gaussian_merge_moments/NOTE.md",
+      "summary": "Verifies exact Runnalls moment-matching merge variance excess w_i w_j (m_i - m_j)^2 >= 0, translation invariance, and second-moment conservation. Py ALL PASS (99d42049752c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "99d42049752cf445181bb1af6b2e0d09c061489baf82020caca0657beb5d1008",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20683",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11278",
+      "title": "Enhanced dynamical modeling of low-energy science orbits in the Saturnian multi-moon system",
+      "domain": "CR3BP Astrodynamics & Saturnian Multi-Moon Orbits (nlin.CD, astro-ph.EP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_saturnian_synodic_barycenter_frame/NOTE.md",
+      "summary": "Verifies exact synodic barycenter equilibrium m_1 r_1 + m_2 r_2 = 0, separation r_1 - r_2 = D, and reduced-mass inertia identity. Py ALL PASS (a4014d6d7a7f) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a4014d6d7a7f7fc583b7e0c727c34b45c1167294132b1a40ec0d73117aadf33f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20684",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11275",
+      "title": "Time-dependent population statistics of gravitational-wave driven compact binaries",
+      "domain": "Gravitational-Wave Compact Binary Populations (gr-qc)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_peters_mathews_eccentric_decay/NOTE.md",
+      "summary": "Verifies Peters-Mathews quadrupole eccentricity enhancement polynomial 96 <= pmPoly(u) <= 425 and symmetric binary mass chirp factor. Py ALL PASS (cf6684717321) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "cf6684717321e5ee9d75212cf95b18c18961a4e0c3e9378c402fa35640bf7f51",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20685",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11273",
+      "title": "MVC-EM: Adapting Semantic Segmentation for Multi-View Consistency via LiDAR Geometry and Cross-View Self-Training",
+      "domain": "Multi-View Semantic Segmentation & LiDAR Consensus (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_multiview_semantic_consistency_bounds/NOTE.md",
+      "summary": "Verifies MVC-EM cross-view flip conservation stable + flips = valid and pigeonhole plurality vote lower bound k * maxCnt >= votes. Py ALL PASS (f604921962bd) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f604921962bdb6c47771a6f4159b4db230c9993ef368754b94660e23ababd84d",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20686",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11389",
+      "title": "Just Point Transformers",
+      "domain": "Point Cloud Transformers & Linearized Attention Complexity (cs.CV, cs.GR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_point_transformer_cross_attn_bridge/NOTE.md",
+      "summary": "Verifies anchor cross-attention bridge complexity 2 N_in N_A + L N_A^2 <= N_in^2 under capacity cap (2 + L) N_A <= N_in. Py ALL PASS (bc6bd703addb) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "bc6bd703addb4d22d415ef5494418004cefb31df6f3f4e8e4ed687048158a9e8",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T20:52:56Z",
-  "total_opportunities": 20688
+  "updated_at": "2026-12-08T20:55:17Z",
+  "total_opportunities": 20693
 }

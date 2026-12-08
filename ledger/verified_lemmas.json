@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T20:52:56Z",
+  "updated_utc": "2026-12-08T20:55:17Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -441011,8 +441011,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "3cf2f6c87a31b8d43db9582566d435f74dcd160441bdc95cd225be0bbe2c6eba"
+    },
+    {
+      "id": "LEM-2026-12-08-669645480",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11279",
+      "name": "excessVarScaled_nonneg",
+      "statement": "Non-negativity and shift invariance of Runnalls Kullback-Leibler Gaussian merge variance excess.",
+      "verifier": "contributions/2026-12-08_runnalls_gaussian_merge_moments/verify_runnalls_gaussian_merge_moments.py",
+      "lean_file": "contributions/2026-12-08_runnalls_gaussian_merge_moments/lean/RunnallsGaussianMergeMoments.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "99d42049752cf445181bb1af6b2e0d09c061489baf82020caca0657beb5d1008"
+    },
+    {
+      "id": "LEM-2026-12-08-327784133",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11278",
+      "name": "inertiaScaled_exact",
+      "statement": "Exact reduced-mass moment of inertia identity for CR3BP synodic primaries.",
+      "verifier": "contributions/2026-12-08_saturnian_synodic_barycenter_frame/verify_saturnian_synodic_barycenter_frame.py",
+      "lean_file": "contributions/2026-12-08_saturnian_synodic_barycenter_frame/lean/SaturnianSynodicBarycenterFrame.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a4014d6d7a7f7fc583b7e0c727c34b45c1167294132b1a40ec0d73117aadf33f"
+    },
+    {
+      "id": "LEM-2026-12-08-767817627",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11275",
+      "name": "pmPoly_mono",
+      "statement": "Monotonicity and exact [96, 425] range bound on the Peters-Mathews quadrupole eccentricity polynomial.",
+      "verifier": "contributions/2026-12-08_peters_mathews_eccentric_decay/verify_peters_mathews_eccentric_decay.py",
+      "lean_file": "contributions/2026-12-08_peters_mathews_eccentric_decay/lean/PetersMathewsEccentricDecay.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "cf6684717321e5ee9d75212cf95b18c18961a4e0c3e9378c402fa35640bf7f51"
+    },
+    {
+      "id": "LEM-2026-12-08-270573675",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11273",
+      "name": "unanimous_classes_excess",
+      "statement": "Pigeonhole consensus plurality lower bound k * maxCount >= votes across multi-view LiDAR-projected labels.",
+      "verifier": "contributions/2026-12-08_multiview_semantic_consistency_bounds/verify_multiview_semantic_consistency_bounds.py",
+      "lean_file": "contributions/2026-12-08_multiview_semantic_consistency_bounds/lean/MultiviewSemanticConsistencyBounds.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f604921962bdb6c47771a6f4159b4db230c9993ef368754b94660e23ababd84d"
+    },
+    {
+      "id": "LEM-2026-12-08-717779224",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11389",
+      "name": "bridgeCost_le_quad",
+      "statement": "Exact quadratic-attention complexity dominance theorem for anchor-bridged point transformers.",
+      "verifier": "contributions/2026-12-08_point_transformer_cross_attn_bridge/verify_point_transformer_cross_attn_bridge.py",
+      "lean_file": "contributions/2026-12-08_point_transformer_cross_attn_bridge/lean/PointTransformerCrossAttnBridge.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "bc6bd703addb4d22d415ef5494418004cefb31df6f3f4e8e4ed687048158a9e8"
     }
   ],
-  "updated_at": "2026-12-08T20:52:56Z",
-  "total_lemmas": 39455
+  "updated_at": "2026-12-08T20:55:17Z",
+  "total_lemmas": 39460
 }
