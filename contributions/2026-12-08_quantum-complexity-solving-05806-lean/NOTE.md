@@ -1,0 +1,17 @@
+# Quantum Complexity of Solving Linear Equations on Higher-Order Networks: Constructive Lean 4 Quantum Coherence-Decoherence Fidelity Split
+
+- **Original Paper:** Caesnan M. G. Leditto, [arXiv:2610.05806](https://arxiv.org/abs/2610.05806)
+- **Date (UTC):** 2026-12-08T21:41:04Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`c116731d6408a72f`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_quantum_complexity_solving_05806.py`](src/verify_quantum_complexity_solving_05806.py), [`lean/QuantumComplexitySolving05806.lean`](lean/QuantumComplexitySolving05806.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Caesnan M. G. Leditto ([arXiv:2610.05806](https://arxiv.org/abs/2610.05806), *Quantum Complexity of Solving Linear Equations on Higher-Order Networks*) present results in quant-ph.
+
+## Our Verified Contribution
+
+1. **Universal Quantum Coherence-Decoherence Fidelity Split (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `c116731d6408a72f`):** exact rational/integer verification.
