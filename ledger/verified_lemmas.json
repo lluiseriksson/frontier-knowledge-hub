@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T11:11:30Z",
+  "updated_utc": "2026-12-08T11:15:25Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -416211,8 +416211,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "bc1067788eb9080a41cd6a7c7624c08ab09901530079d2714d753301023e60a4"
+    },
+    {
+      "id": "LEM-2026-12-08-790157243",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11616",
+      "name": "stein_cos_identity",
+      "statement": "p * p - 4 * (p - 1) = (p - 2) * (p - 2) governing Stein optimal L^p sector width.",
+      "verifier": "contributions/2026-12-08_l1_analyticity_diffusion_semigroups/verify_l1_analyticity_diffusion_semigroups.py",
+      "lean_file": "contributions/2026-12-08_l1_analyticity_diffusion_semigroups/lean/L1AnalyticityDiffusionSemigroups.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9e4130963712b5078781b11f5cc29c5e652366e51f3f08a8d485d1d5f74c08b8"
+    },
+    {
+      "id": "LEM-2026-12-08-701275887",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11615",
+      "name": "epps_boundary_match",
+      "statement": "eppsGapLarge b b = eppsNumSmall b b ensuring continuity of delayed Epps integral at Delta = B.",
+      "verifier": "contributions/2026-12-08_common_shock_multivariate_hawkes/verify_common_shock_multivariate_hawkes.py",
+      "lean_file": "contributions/2026-12-08_common_shock_multivariate_hawkes/lean/CommonShockMultivariateHawkes.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "fb0a717f504062568bdfeffaf063513199b96d27c5f0f3952d25766d73e51f78"
+    },
+    {
+      "id": "LEM-2026-12-08-161039026",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11608",
+      "name": "ppe_le_transitive",
+      "statement": "ppeLe a b -> ppeLe b c -> ppeLe a c establishing directed limit ordering on PPE-sentences.",
+      "verifier": "contributions/2026-12-08_first_order_ae_approximations/verify_first_order_ae_approximations.py",
+      "lean_file": "contributions/2026-12-08_first_order_ae_approximations/lean/FirstOrderAeApproximations.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "28fb76c5722326ef13a6fe18f15e8a0f383cdf99e9283690ef90323ab8075c03"
+    },
+    {
+      "id": "LEM-2026-12-08-856317595",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11603",
+      "name": "band_width_identity",
+      "statement": "pe <= n -> n - 2 * (n - pe) = 2 * pe - n for central binomial bands.",
+      "verifier": "contributions/2026-12-08_central_binomial_gcd_coprime/verify_central_binomial_gcd_coprime.py",
+      "lean_file": "contributions/2026-12-08_central_binomial_gcd_coprime/lean/CentralBinomialGcdCoprime.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d4936651bcf1387a936ca94bfb9194aa4e8fd3272c2a855d17d9d5a2f44c90e0"
+    },
+    {
+      "id": "LEM-2026-12-08-423301997",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11596",
+      "name": "scalar_extension_retraction",
+      "statement": "gker = 0 -> fval = 1 -> extensionEval fv gker fval = fv.",
+      "verifier": "contributions/2026-12-08_bases_fixed_field_axiom_of_choice/verify_bases_fixed_field_axiom_of_choice.py",
+      "lean_file": "contributions/2026-12-08_bases_fixed_field_axiom_of_choice/lean/BasesFixedFieldAxiomOfChoice.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "75a6ffebcae91d47700cf4d390b663d304a3e28e90b20c0e53bd94a3bb1420af"
     }
   ],
-  "updated_at": "2026-12-08T11:11:30Z",
-  "total_lemmas": 37240
+  "updated_at": "2026-12-08T11:15:25Z",
+  "total_lemmas": 37245
 }
