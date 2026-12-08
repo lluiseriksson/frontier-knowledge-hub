@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T16:02:21Z",
+  "updated_utc": "2026-12-08T16:10:01Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -428221,8 +428221,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "ff017cc439c222c835511302aec7f509d1f606086aa08257ce0a6c2c11b6134b"
+    },
+    {
+      "id": "LEM-2026-12-08-593416936",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10882",
+      "name": "dn_eigenvalue_spectral_gap",
+      "statement": "ener <= k * ener for integer DN spherical harmonic eigenvalue k >= 1 certifying positive spectral gap.",
+      "verifier": "contributions/2026-12-08_sharp_sobolev_trace_unit_ball/verify_sharp_sobolev_trace_unit_ball.py",
+      "lean_file": "contributions/2026-12-08_sharp_sobolev_trace_unit_ball/lean/SharpSobolevTraceUnitBall.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2198f17b430ff9695c92c6b9a173f6e113dc6bd71f2c8c8bdaf1fff84afc48d4"
+    },
+    {
+      "id": "LEM-2026-12-08-374900915",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10889",
+      "name": "concBound_anti_mono",
+      "statement": "concBound N n2 <= concBound N n1 for n1 <= n2 certifying Jacobian rank concentration monotonicity.",
+      "verifier": "contributions/2026-12-08_heralded_gkp_stellar_rank_activation/verify_heralded_gkp_stellar_rank_activation.py",
+      "lean_file": "contributions/2026-12-08_heralded_gkp_stellar_rank_activation/lean/HeraldedGkpStellarRankActivation.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b77e49c3688bf56a48a4583f54b3dd59bb8002cbc339e67f240704f43815562a"
+    },
+    {
+      "id": "LEM-2026-12-08-729844453",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10938",
+      "name": "maxwell_rigid_motion_floor",
+      "statement": "m <= maxwellIndex d N nB whenever nB <= d * N - m certifying rigid-motion floppy-mode lower bounds.",
+      "verifier": "contributions/2026-12-08_mechanical_duality_hidden_symmetry/verify_mechanical_duality_hidden_symmetry.py",
+      "lean_file": "contributions/2026-12-08_mechanical_duality_hidden_symmetry/lean/MechanicalDualityHiddenSymmetry.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "67c1c1fc7fcea6658a85552f2a8997b8a3d5c0e983b9f904cb841a0caba89c6b"
+    },
+    {
+      "id": "LEM-2026-12-08-184578285",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10907",
+      "name": "affine_hash_diff_congruence",
+      "statement": "(a * x1 + b) - (a * x2 + b) = a * (x1 - x2) certifying shift-cancellation in linear affine field hashing.",
+      "verifier": "contributions/2026-12-08_three_sum_selected_subset_conv/verify_three_sum_selected_subset_conv.py",
+      "lean_file": "contributions/2026-12-08_three_sum_selected_subset_conv/lean/ThreeSumSelectedSubsetConv.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0d2baf8769ee953fdfee339c49cbf2acd5047ff5dad8349159bd1ccec56d687d"
+    },
+    {
+      "id": "LEM-2026-12-08-724716745",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10895",
+      "name": "discDeriv_pair_sum_zero",
+      "statement": "discDeriv fPos fNeg + discDeriv fNeg fPos = 0 certifying exact zero-mean involution of Boolean clause derivatives.",
+      "verifier": "contributions/2026-12-08_semirandom_max_kcsp_subexp/verify_semirandom_max_kcsp_subexp.py",
+      "lean_file": "contributions/2026-12-08_semirandom_max_kcsp_subexp/lean/SemirandomMaxKcspSubexp.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5feb7813c8ae3b254c1d5a1da240c40f9bb439d24640c0703d048fc3177333ca"
     }
   ],
-  "updated_at": "2026-12-08T16:02:21Z",
-  "total_lemmas": 38315
+  "updated_at": "2026-12-08T16:10:01Z",
+  "total_lemmas": 38320
 }
