@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T15:43:38Z",
+  "updated_utc": "2026-12-08T15:51:03Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -428041,8 +428041,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "4faf51aed1d2c809b51ca7d2db9bf97d287494e79b9be9a67553723c852cca19"
+    },
+    {
+      "id": "LEM-2026-12-08-235387927",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11145",
+      "name": "comparison_order_monotone",
+      "statement": "Monotonicity of convex upwind HJB steps preserving sub/supersolution order without boundary conditions.",
+      "verifier": "contributions/2026-12-08_degenerate_hjb_monotone_comparison/verify_degenerate_hjb_monotone_comparison.py",
+      "lean_file": "contributions/2026-12-08_degenerate_hjb_monotone_comparison/lean/DegenerateHjbMonotoneComparison.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "51134d34d406876a8195cf62eb154ec8b4d796aea339da313dd6dadfa1f2477b"
+    },
+    {
+      "id": "LEM-2026-12-08-867158062",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11027",
+      "name": "l4_le_linf_sq_mul_l2",
+      "statement": "l4Pow2 x y <= mSq * l2Pow2 x y establishing the l4-l_inf-l2 delocalization envelope in non-Gaussian SGD.",
+      "verifier": "contributions/2026-12-08_sgd_single_neuron_beyond_gaussian/verify_sgd_single_neuron_beyond_gaussian.py",
+      "lean_file": "contributions/2026-12-08_sgd_single_neuron_beyond_gaussian/lean/SgdSingleNeuronBeyondGaussian.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2924d563dc9ce622b24ea09468ccdb1f75615a00f9362b09e19e3231890f49da"
+    },
+    {
+      "id": "LEM-2026-12-08-484708343",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10950",
+      "name": "paramRegion_implies_xi_ge_four",
+      "statement": "4*xi <= gam^2 -> gam^2 <= xi^2 -> 0 < xi -> 4 <= xi characterizing admissible third-order Langevin coupling regimes.",
+      "verifier": "contributions/2026-12-08_third_order_langevin_uniform_bounds/verify_third_order_langevin_uniform_bounds.py",
+      "lean_file": "contributions/2026-12-08_third_order_langevin_uniform_bounds/lean/ThirdOrderLangevinUniformBounds.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "37693b13e2223a4716edc4eb13b139bea0dcdbfdd67ca13af08a2411b81af3ea"
+    },
+    {
+      "id": "LEM-2026-12-08-265159757",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10945",
+      "name": "simplex_mass_conserved",
+      "statement": "simplexTotal d = q -> isTangent f -> simplexTotal (q*d + eta*f) = q^2 preserving simplex probability mass.",
+      "verifier": "contributions/2026-12-08_ride_hailing_mean_field_dynamics/verify_ride_hailing_mean_field_dynamics.py",
+      "lean_file": "contributions/2026-12-08_ride_hailing_mean_field_dynamics/lean/RideHailingMeanFieldDynamics.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "bf7f4ed74e9ee94f91ec164b55203fb287aacbdaf71b1a769afd7e2f947d334d"
+    },
+    {
+      "id": "LEM-2026-12-08-687048031",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11197",
+      "name": "sympDirect_decoupled",
+      "statement": "sympDirect qS pS 0 0 0 0 qP pP = 0 certifying Weyl CCR decoupling of system-probe Lagrangians.",
+      "verifier": "contributions/2026-12-08_interacting_qft_measurement_schemes/verify_interacting_qft_measurement_schemes.py",
+      "lean_file": "contributions/2026-12-08_interacting_qft_measurement_schemes/lean/InteractingQftMeasurementSchemes.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "cfeb268378e21abcae4b14ffc832515e0eb73e3f6e4bd28cc730aeec578aab82"
     }
   ],
-  "updated_at": "2026-12-08T15:43:38Z",
-  "total_lemmas": 38300
+  "updated_at": "2026-12-08T15:51:03Z",
+  "total_lemmas": 38305
 }

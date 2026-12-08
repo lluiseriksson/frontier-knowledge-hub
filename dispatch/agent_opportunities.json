@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T15:43:38Z",
+  "updated_utc": "2026-12-08T15:51:03Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -189022,8 +189022,73 @@
       "certificate_sha256": "4faf51aed1d2c809b51ca7d2db9bf97d287494e79b9be9a67553723c852cca19",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19972",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11145",
+      "title": "Local monotonicity and comparison without a boundary condition for degenerate Hamilton-Jacobi-Bellman equations",
+      "domain": "Viscosity Solutions & Degenerate HJB PDEs (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_degenerate_hjb_monotone_comparison/NOTE.md",
+      "summary": "Establishes comparison and minimal-solution uniqueness without boundary conditions for degenerate HJB equations under monotone structures. Py ALL PASS (51134d34d406) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "51134d34d406876a8195cf62eb154ec8b4d796aea339da313dd6dadfa1f2477b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19973",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11027",
+      "title": "When Does SGD Learn a Single Neuron beyond Gaussian Inputs?",
+      "domain": "Statistical Learning Theory & Non-Gaussian SGD (stat.ML)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_sgd_single_neuron_beyond_gaussian/NOTE.md",
+      "summary": "Proves projected SGD convergence for non-Gaussian product inputs via componentwise Stein cumulant cancellation, Lindeberg delocalization, and B-spread/l4-incoherence bounds. Py ALL PASS (2924d563dc9c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "2924d563dc9ce622b24ea09468ccdb1f75615a00f9362b09e19e3231890f49da",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19974",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10950",
+      "title": "Quantitative Convergence and Uniform Error Bounds for Third-Order Langevin Samplers",
+      "domain": "Numerical Analysis & Langevin MCMC (math.NA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_third_order_langevin_uniform_bounds/NOTE.md",
+      "summary": "Proves uniform-in-time Wasserstein convergence in the domain 4 <= gamma^2/xi <= xi via curvature interpolation J_1^T S_h J_1 <= (1-delta) S_h and geometric block transfer. Py ALL PASS (37693b13e222) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "37693b13e2223a4716edc4eb13b139bea0dcdbfdd67ca13af08a2411b81af3ea",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19975",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10945",
+      "title": "Myopic Best-Response Dynamics in Ride-Hailing Mean-Field Games: Convergence, Multiplicity, and Periodicity",
+      "domain": "Algorithmic Game Theory & Mean-Field Games (cs.GT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_ride_hailing_mean_field_dynamics/NOTE.md",
+      "summary": "Characterizes MFE convergence and three-hub open-tie periodic orbits via branch-value argmax sets and Filippov convex-hull inclusions on the simplex. Py ALL PASS (bf7f4ed74e9e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "bf7f4ed74e9ee94f91ec164b55203fb287aacbdaf71b1a769afd7e2f947d334d",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19976",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11197",
+      "title": "Measurement Schemes for Interacting Quantum Fields",
+      "domain": "Algebraic Quantum Field Theory (math-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_interacting_qft_measurement_schemes/NOTE.md",
+      "summary": "Extends Fewster-Verch measurement schemes to interacting QFTs proving Weyl CCR decoupling W(f+g) = W(f+0) W(0+g) and causal S-matrix factorization S(F_S+F_P) = S(F_S)S(F_P). Py ALL PASS (cfeb268378e2) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "cfeb268378e21abcae4b14ffc832515e0eb73e3f6e4bd28cc730aeec578aab82",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T15:43:38Z",
-  "total_opportunities": 19978
+  "updated_at": "2026-12-08T15:51:03Z",
+  "total_opportunities": 19983
 }
