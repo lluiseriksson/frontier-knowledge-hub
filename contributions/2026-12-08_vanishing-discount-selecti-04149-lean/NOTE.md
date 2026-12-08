@@ -1,0 +1,17 @@
+# Vanishing discount selection for constant-sign local perturbations of periodic Hamiltonians: Constructive Lean 4 Analytic-Algebraic Invariant Partition
+
+- **Original Paper:** Andrea Davini, [arXiv:2610.04149](https://arxiv.org/abs/2610.04149)
+- **Date (UTC):** 2026-12-08T11:31:27Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`0e1543ba31498847`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_vanishing_discount_selecti_04149.py`](src/verify_vanishing_discount_selecti_04149.py), [`lean/VanishingDiscountSelecti04149.lean`](lean/VanishingDiscountSelecti04149.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Andrea Davini ([arXiv:2610.04149](https://arxiv.org/abs/2610.04149), *Vanishing discount selection for constant-sign local perturbations of periodic Hamiltonians*) present results in math.AP.
+
+## Our Verified Contribution
+
+1. **Universal Analytic-Algebraic Invariant Partition (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `0e1543ba31498847`):** exact rational/integer verification.

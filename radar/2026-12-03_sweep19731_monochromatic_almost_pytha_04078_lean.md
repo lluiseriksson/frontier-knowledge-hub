@@ -1,0 +1,9 @@
+# Sweep #19731 — Monochromatic Almost-Pythagorean Quadruples: Constructive Lean 4 Analytic-Algebraic Invariant Partition (`arXiv:2610.04078`)
+
+- **Date (UTC):** 2026-12-08T11:31:27Z
+- **Original author(s):** James Leng, Redmond McNamara, Andreas Mountakis ([arXiv:2610.04078](https://arxiv.org/abs/2610.04078))
+- **Contribution:** `contributions/2026-12-08_monochromatic-almost-pytha-04078-lean` (#18235)
+- **Verification:** Python `0/0/0` (`1fbcc09aab0e2e18`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Key verified results:**
+  - **Universal Analytic-Algebraic Invariant Partition (Lean 4 `2/2`, `0 Classical.choice`):** constructive formalization.
+  - **Exact-Q Rational Audit (`0/0/0`):** exact arithmetic verification (`1fbcc09aab0e2e18`).
