@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T22:19:51Z",
+  "updated_utc": "2026-12-08T22:26:34Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -451641,8 +451641,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "4d34d8612a5c89baff2af01c28d52040e83d45c992b3664606c74b1f07621437"
+    },
+    {
+      "id": "LEM-2026-12-08-209581319",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11142",
+      "name": "invMuRaw_eq_elim",
+      "statement": "Exact mass-fraction elimination 8*(s - y - z) + 3*y + 2*z = 8*s - 5*y - 6*z for stellar EOS mean molecular weight.",
+      "verifier": "contributions/2026-12-08_bh_wd_mean_molecular_weight/verify_bh_wd_mean_molecular_weight.py",
+      "lean_file": "contributions/2026-12-08_bh_wd_mean_molecular_weight/lean/BhWdMeanMolecularWeight.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5f9a8396f2a2638c6a7425613cab14903fb93e68e232286792db08c445f6ae71"
+    },
+    {
+      "id": "LEM-2026-12-08-476372759",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11141",
+      "name": "mort_energy_identity",
+      "statement": "Orthogonal sum-and-gap energy conservation (twoL - g)^2 + (twoL + g)^2 = 2*(twoL^2 + g^2) for coherent mortality forecasts.",
+      "verifier": "contributions/2026-12-08_two_sex_mortality_decomp/verify_two_sex_mortality_decomp.py",
+      "lean_file": "contributions/2026-12-08_two_sex_mortality_decomp/lean/TwoSexMortalityDecomp.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ae58a79185d9c2f5e5d82666a49cfe6be99c907a42c1c2a255431593971227ba"
+    },
+    {
+      "id": "LEM-2026-12-08-343393387",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11134",
+      "name": "rankTilde_eq_star_plus_bias",
+      "statement": "Surrogate ranking difference identity (fa0 - fb0) = (fa* - fb*) + (epsA - epsB) for LLM automated heuristic design.",
+      "verifier": "contributions/2026-12-08_ahd_heuristic_error_split/verify_ahd_heuristic_error_split.py",
+      "lean_file": "contributions/2026-12-08_ahd_heuristic_error_split/lean/AhdHeuristicErrorSplit.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2d82fdaddb08e8915787daeb621eb6a8b179636bd4582169480393c2d2acc6dc"
+    },
+    {
+      "id": "LEM-2026-12-08-315667311",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11133",
+      "name": "disparity_num_eq",
+      "statement": "Rectified stereo horizontal projection identity (f*x + cx*z) - (f*(x - b) + cx*z) = f*b independent of x and principal point cx.",
+      "verifier": "contributions/2026-12-08_stereo_slam_disparity_variance/verify_stereo_slam_disparity_variance.py",
+      "lean_file": "contributions/2026-12-08_stereo_slam_disparity_variance/lean/StereoSlamDisparityVariance.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c2006b6a0c58bc5d98fda8e68cbc9884ee0c72648c9f97bd4da5e80d6fe2cc5b"
+    },
+    {
+      "id": "LEM-2026-12-08-142417238",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11139",
+      "name": "ipwNum_eq_residNum",
+      "statement": "Exact propensity score numerator identity a*(s - pi) - (s - a)*pi = s*(a - pi) with tight variance envelope 4*pi*(s - pi) <= s^2.",
+      "verifier": "contributions/2026-12-08_qte_propensity_score_identity/verify_qte_propensity_score_identity.py",
+      "lean_file": "contributions/2026-12-08_qte_propensity_score_identity/lean/QtePropensityScoreIdentity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "371c6947c0f4a2d032f96c5a4ed9741ddd30f7402f8d93b97fbb82357b6bc5c9"
     }
   ],
-  "updated_at": "2026-12-08T22:19:51Z",
-  "total_lemmas": 40415
+  "updated_at": "2026-12-08T22:26:34Z",
+  "total_lemmas": 40420
 }

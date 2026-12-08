@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T22:19:51Z",
+  "updated_utc": "2026-12-08T22:26:34Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -201387,8 +201387,73 @@
       "certificate_sha256": "4d34d8612a5c89baff2af01c28d52040e83d45c992b3664606c74b1f07621437",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-21197",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11142",
+      "title": "A path to a wide black hole-white dwarf binary: a 25 M_sun progenitor for the white dwarf",
+      "domain": "Stellar Astrophysics & Black Hole-White Dwarf Progenitors (astro-ph.SR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_bh_wd_mean_molecular_weight/NOTE.md",
+      "summary": "Verifies fully-ionized stellar EOS inverse mean molecular weight 1/mu = 2X + (3/4)Y + (1/2)Z = 2 - (5/4)Y - (3/2)Z and Roche mass-transfer rate exponents. Py ALL PASS (5f9a8396f2a2) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "5f9a8396f2a2638c6a7425613cab14903fb93e68e232286792db08c445f6ae71",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-21198",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11141",
+      "title": "Coherent Bayesian two-sex mortality forecasts for annuities and retirement ages",
+      "domain": "Actuarial Two-Sex Mortality Modeling (stat.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_two_sex_mortality_decomp/NOTE.md",
+      "summary": "Verifies coherent two-sex mortality level-gap identity (l - g/2)^2 + (l + g/2)^2 = 2 l^2 + g^2/2 and Kronecker GMRF precision weights. Py ALL PASS (ae58a79185d9) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ae58a79185d9c2f5e5d82666a49cfe6be99c907a42c1c2a255431593971227ba",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-21199",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11134",
+      "title": "Enhancing Structural Fitness Evaluation Fidelity in LLM-driven Automated Heuristic Design via Affordable Parameter Optimization",
+      "domain": "LLM Automated Heuristic Design & Determinantal Diversity (cs.AI, cs.SE)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_ahd_heuristic_error_split/NOTE.md",
+      "summary": "Verifies surrogate heuristic fitness evaluation bias delta_tilde = delta_star + eps_A - eps_B and Cholesky residual variance floor d_h <= S_hh. Py ALL PASS (2d82fdaddb08) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "2d82fdaddb08e8915787daeb621eb6a8b179636bd4582169480393c2d2acc6dc",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-21200",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11133",
+      "title": "TSDF Surface Verification in Stereo SLAM",
+      "domain": "Stereo SLAM & TSDF Surface Uncertainty (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_stereo_slam_disparity_variance/NOTE.md",
+      "summary": "Verifies rectified stereo projection disparity u_L - u_R = f*B/z principal-point cancellation and TSDF measurement variance floor. Py ALL PASS (c2006b6a0c58) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c2006b6a0c58bc5d98fda8e68cbc9884ee0c72648c9f97bd4da5e80d6fe2cc5b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-21201",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11139",
+      "title": "Efficient Inference for Quantile Treatment Effects under Right Censoring",
+      "domain": "Right-Censored Quantile Treatment Effects & Semiparametric Efficiency (stat.ME)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_qte_propensity_score_identity/NOTE.md",
+      "summary": "Verifies doubly-robust propensity score weight identity A/pi - (1-A)/(1-pi) = (A - pi)/(pi(1-pi)) and sharp variance envelope 4*pi*(1-pi) <= 1. Py ALL PASS (371c6947c0f4) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "371c6947c0f4a2d032f96c5a4ed9741ddd30f7402f8d93b97fbb82357b6bc5c9",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T22:19:51Z",
-  "total_opportunities": 21203
+  "updated_at": "2026-12-08T22:26:34Z",
+  "total_opportunities": 21208
 }
