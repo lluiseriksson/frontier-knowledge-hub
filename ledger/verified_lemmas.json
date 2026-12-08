@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T22:11:42Z",
+  "updated_utc": "2026-12-08T22:19:51Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -451581,8 +451581,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "6f96745d451c7bdc7fdc31379b7c37db7f503e558b2bb900696978a073b4cc1d"
+    },
+    {
+      "id": "LEM-2026-12-08-239466632",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11143",
+      "name": "indVarNum_quad_max",
+      "statement": "Sharp Bessel variance completion 4*(n*k - k^2) + (2*k - n)^2 = n^2 proving 0 <= xi <= 1 in metric-space directional dependence.",
+      "verifier": "contributions/2026-12-08_metric_space_dependence_bounds/verify_metric_space_dependence_bounds.py",
+      "lean_file": "contributions/2026-12-08_metric_space_dependence_bounds/lean/MetricSpaceDependenceBounds.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ab753f2ed637cf7664841455c169dcc1bd54e2551e10377fa63ebc08075b7c02"
+    },
+    {
+      "id": "LEM-2026-12-08-760199641",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11147",
+      "name": "mahalanobis2_eq_schur_split",
+      "statement": "Rank-1 Schur-complement Mahalanobis block identity dps^2*(ss*ff - fs^2) + (ss*dpf - fs*dps)^2 = ss * mahalanobis2Num for DUEL selection.",
+      "verifier": "contributions/2026-12-08_duel_mahalanobis_schur_gain/verify_duel_mahalanobis_schur_gain.py",
+      "lean_file": "contributions/2026-12-08_duel_mahalanobis_schur_gain/lean/DuelMahalanobisSchurGain.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0566c4c723394d28518dc612e1cac3abcd00556953eafe9f1d4a938b6002942d"
+    },
+    {
+      "id": "LEM-2026-12-08-312240387",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11153",
+      "name": "binProb_tail_conservation",
+      "statement": "Exact ordinal survival telescoping identity (S0 - S1) + (S1 - S2) + (S2 - S3) + S3 = S0 for LTV-GPT token probabilities.",
+      "verifier": "contributions/2026-12-08_ltv_gpt_ordinal_survival_telescoping/verify_ltv_gpt_ordinal_survival_telescoping.py",
+      "lean_file": "contributions/2026-12-08_ltv_gpt_ordinal_survival_telescoping/lean/LtvGptOrdinalSurvivalTelescoping.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9452db1590a3082b1835cc70479ca208955b1ce41135a6d7aed1f2f56c6c016a"
+    },
+    {
+      "id": "LEM-2026-12-08-812113836",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11155",
+      "name": "obsFluxDiff_factored",
+      "statement": "Exact icy-mirror transmission bias R*tAst*fSa - R*tSa*fSa = R*(tAst - tSa)*fSa in Gaia DR4 asteroid spectra.",
+      "verifier": "contributions/2026-12-08_gaia_asteroid_reflectance_ratio/verify_gaia_asteroid_reflectance_ratio.py",
+      "lean_file": "contributions/2026-12-08_gaia_asteroid_reflectance_ratio/lean/GaiaAsteroidReflectanceRatio.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b4b832df716a7b1be0c82bea60a51a8ea3cb9ddf988d0191085e7cb5b87c1dce"
+    },
+    {
+      "id": "LEM-2026-12-08-412857957",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11150",
+      "name": "revGap_decomp",
+      "statement": "Exact discrete revenue decomposition p2*q2 - p1*q1 = (p2 - p1)*q2 + p1*(q2 - q1) and Slutsky-signed demand antitonicity.",
+      "verifier": "contributions/2026-12-08_agentic_demand_curve_antitonicity/verify_agentic_demand_curve_antitonicity.py",
+      "lean_file": "contributions/2026-12-08_agentic_demand_curve_antitonicity/lean/AgenticDemandCurveAntitonicity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "4d34d8612a5c89baff2af01c28d52040e83d45c992b3664606c74b1f07621437"
     }
   ],
-  "updated_at": "2026-12-08T22:11:42Z",
-  "total_lemmas": 40410
+  "updated_at": "2026-12-08T22:19:51Z",
+  "total_lemmas": 40415
 }
