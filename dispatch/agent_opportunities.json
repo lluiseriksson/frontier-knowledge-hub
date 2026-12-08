@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T16:10:01Z",
+  "updated_utc": "2026-12-08T16:32:57Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -189282,8 +189282,73 @@
       "certificate_sha256": "5feb7813c8ae3b254c1d5a1da240c40f9bb439d24640c0703d048fc3177333ca",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19992",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10904",
+      "title": "The Dynamic DRF Family: Rollback, Catch-up, and Precomputed Allocation",
+      "domain": "Distributed, Parallel, and Cluster Computing (cs.DC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_dynamic_drf_rollback_catchup/NOTE.md",
+      "summary": "Proves Rollback DDRF converges to fresh Static DRF allocation under fixed tie-breaking while minimizing total task stops to the L1- feasibility lower bound. Py ALL PASS (979d126cea81) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "979d126cea81aa0babbce556802e3d385eea3709e4c097412da58cf329249d2a",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19993",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10912",
+      "title": "Population Robustness and Uncertainty Quantification under Local Tilts",
+      "domain": "Statistics Theory (math.ST)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_local_tilt_population_robustness/NOTE.md",
+      "summary": "Quantifies worst-case local distribution shifts via directional influence functional nabla theta_0[h] = -H_0^{-1} P[h nabla ell], Glivenko-Cantelli product polarization, and quadratic convexity gaps. Py ALL PASS (2f2a561a8246) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "2f2a561a8246ef3d373cac487c7cda6be45d06cf53e49e7746291049e4a08105",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19994",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10914",
+      "title": "FedInteract: Shapley Interactions Shape Learning Coalitions in Federated Learning",
+      "domain": "Machine Learning (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_fedinteract_shapley_coalitions/NOTE.md",
+      "summary": "Shapes federated learning coalitions via second-order Shapley Interaction Index I^{SII}({i,j}) weighting discrete coalition derivatives delta_S^v({i,j}). Py ALL PASS (fe5ea591c247) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "fe5ea591c24750bd52fc49cef52fb1203af1ffacfff01ffff546b49327dae0da",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19995",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10948",
+      "title": "Full-parameter Extraction of GPT-2",
+      "domain": "Cryptography and Security (cs.CR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_gpt2_layernorm_extraction/NOTE.md",
+      "summary": "Reduces GPT-2 residual LayerNorm and attention weights to canonical centered gauge equivalence and rank-(d-2) tangent projectors D_u = Pi - (1/d) u u^T under large-scale lambda flattening. Py ALL PASS (52dd17bfec1f) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "52dd17bfec1f1d0a089ab64f3258ed28f79425fe551400c8f855ef2dc90858bb",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19996",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10976",
+      "title": "deblais: A Network Simplex for Exact Optimal Transport in Linear Memory",
+      "domain": "Optimization and Control (math.OC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_deblais_network_simplex_ot/NOTE.md",
+      "summary": "Computes exact discrete Kantorovich OT in linear O(n+m) basis memory via spanning-tree simplex potentials, translation-centered quadratic costs, and box reduced-cost lower bounds. Py ALL PASS (5d84ef29c7f8) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "5d84ef29c7f8813a83beba98cd366dc4538f2c81dfb93bb23c254096b4d11d7d",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T16:10:01Z",
-  "total_opportunities": 19998
+  "updated_at": "2026-12-08T16:32:57Z",
+  "total_opportunities": 20003
 }

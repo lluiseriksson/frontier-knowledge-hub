@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T16:10:01Z",
+  "updated_utc": "2026-12-08T16:32:57Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -428281,8 +428281,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "5feb7813c8ae3b254c1d5a1da240c40f9bb439d24640c0703d048fc3177333ca"
+    },
+    {
+      "id": "LEM-2026-12-08-385222510",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10904",
+      "name": "rollback_minimality_lb",
+      "statement": "rollbackStops cur tgt <= cur - rem for any common feasible remainder rem <= cur, tgt certifying L1- stop optimality.",
+      "verifier": "contributions/2026-12-08_dynamic_drf_rollback_catchup/verify_dynamic_drf_rollback_catchup.py",
+      "lean_file": "contributions/2026-12-08_dynamic_drf_rollback_catchup/lean/DynamicDrfRollbackCatchup.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "979d126cea81aa0babbce556802e3d385eea3709e4c097412da58cf329249d2a"
+    },
+    {
+      "id": "LEM-2026-12-08-270596463",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10912",
+      "name": "polarization_product_exact",
+      "statement": "2*(f*g) = (f+g)*(f+g) - f*f - g*g proving exact quadratic polarization for Glivenko-Cantelli product classes.",
+      "verifier": "contributions/2026-12-08_local_tilt_population_robustness/verify_local_tilt_population_robustness.py",
+      "lean_file": "contributions/2026-12-08_local_tilt_population_robustness/lean/LocalTiltPopulationRobustness.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2f2a561a8246ef3d373cac487c7cda6be45d06cf53e49e7746291049e4a08105"
+    },
+    {
+      "id": "LEM-2026-12-08-203075203",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10914",
+      "name": "discreteDeriv2_additive_vanishes",
+      "statement": "discreteDeriv2 (b+ui+uj) (b+ui) (b+uj) b = 0 proving exact zero cross-interaction for additive utilities.",
+      "verifier": "contributions/2026-12-08_fedinteract_shapley_coalitions/verify_fedinteract_shapley_coalitions.py",
+      "lean_file": "contributions/2026-12-08_fedinteract_shapley_coalitions/lean/FedInteractShapleyCoalitions.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "fe5ea591c24750bd52fc49cef52fb1203af1ffacfff01ffff546b49327dae0da"
+    },
+    {
+      "id": "LEM-2026-12-08-131656688",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10948",
+      "name": "centeredCoord_shift_invariant",
+      "statement": "centeredCoord d (x+c) (sumAll + d*c) = centeredCoord d x sumAll certifying constant-shift gauge invariance in LayerNorm.",
+      "verifier": "contributions/2026-12-08_gpt2_layernorm_extraction/verify_gpt2_layernorm_extraction.py",
+      "lean_file": "contributions/2026-12-08_gpt2_layernorm_extraction/lean/Gpt2LayerNormExtraction.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "52dd17bfec1f1d0a089ab64f3258ed28f79425fe551400c8f855ef2dc90858bb"
+    },
+    {
+      "id": "LEM-2026-12-08-692752144",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10976",
+      "name": "dual_potential_shift_preserves_rc",
+      "statement": "reducedCost (c+s+t) (f+s) (g+t) = reducedCost c f g proving dual reduced-cost invariance under OT centering.",
+      "verifier": "contributions/2026-12-08_deblais_network_simplex_ot/verify_deblais_network_simplex_ot.py",
+      "lean_file": "contributions/2026-12-08_deblais_network_simplex_ot/lean/DeblaisNetworkSimplexOt.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5d84ef29c7f8813a83beba98cd366dc4538f2c81dfb93bb23c254096b4d11d7d"
     }
   ],
-  "updated_at": "2026-12-08T16:10:01Z",
-  "total_lemmas": 38320
+  "updated_at": "2026-12-08T16:32:57Z",
+  "total_lemmas": 38325
 }
