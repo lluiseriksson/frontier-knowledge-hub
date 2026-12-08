@@ -404561,6 +404561,66 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "076afd9b5d12abdcb3c2f42b86ae6160fb7b3c17798d1b4044bb602b60fa8b6d"
+    },
+    {
+      "id": "LEM-2026-12-08-333316969",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.09732",
+      "name": "theta_cyclomatic_rank_two",
+      "statement": "thetaEdges l1 l2 l3 + 1 - thetaVertices l1 l2 l3 = 2 certifies exact cycle-space invariant 2 across all generalized 3-path theta graphs.",
+      "verifier": "contributions/2026-12-08_knrs_weighted_smoothness_graphs/verify_knrs_weighted_smoothness_graphs.py",
+      "lean_file": "contributions/2026-12-08_knrs_weighted_smoothness_graphs/KnrsWeightedSmoothnessGraphs",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "51701082501e2ac1870824bcf2f64ce816f14d9fde4e3440cfeb3cef66d5f259"
+    },
+    {
+      "id": "LEM-2026-12-08-333316970",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.09735",
+      "name": "particle_count_le_config_norm",
+      "statement": "n <= configNorm n S proves each active antichain particle contributes unit mass separation in (E, d_E).",
+      "verifier": "contributions/2026-12-08_unbalanced_ot_branching_diffusion/verify_unbalanced_ot_branching_diffusion.py",
+      "lean_file": "contributions/2026-12-08_unbalanced_ot_branching_diffusion/UnbalancedOtBranchingDiffusion",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "fbd6094da291291125d66bf6dfd3cc011aaa2a4927acc34ee05deb5ad55f65e3"
+    },
+    {
+      "id": "LEM-2026-12-08-333316971",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.09734",
+      "name": "overlapLen_exact",
+      "statement": "1 <= m -> overlapLen m = 2 * m - 1 alongside shift_within_double_word formalizes overlap alignment bounds for D(u) constructively.",
+      "verifier": "contributions/2026-12-08_infinite_picture_cover_computability/verify_infinite_picture_cover_computability.py",
+      "lean_file": "contributions/2026-12-08_infinite_picture_cover_computability/InfinitePictureCoverComputability",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c5172fe79b6bc0c4472ff03c1c9dcd90e29122cddf15bf44e5b5bf3e5d4470c0"
+    },
+    {
+      "id": "LEM-2026-12-08-333316972",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.09733",
+      "name": "tangent_step_smaller_norm_than_radial",
+      "statement": "1 <= r -> 1 <= d -> r*r + d*d < (r + d)*(r + d) formally isolates matched-dose orthogonal vs radial sensitivity.",
+      "verifier": "contributions/2026-12-08_transformer_direction_radius_law/verify_transformer_direction_radius_law.py",
+      "lean_file": "contributions/2026-12-08_transformer_direction_radius_law/TransformerDirectionRadiusLaw",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f6f34e26dab56e019d8a539c3c49c6704cb2fba54159002833de501c81844ced"
+    },
+    {
+      "id": "LEM-2026-12-08-333316973",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.09736",
+      "name": "overlap_penalty_antitone",
+      "statement": "p1 <= p2 -> crispObjective R p2 <= crispObjective R p1 proves cross-cluster semantic overlap monotonically penalizes diluted labels.",
+      "verifier": "contributions/2026-12-08_crisp_topic_dilution_refinement/verify_crisp_topic_dilution_refinement.py",
+      "lean_file": "contributions/2026-12-08_crisp_topic_dilution_refinement/CrispTopicDilutionRefinement",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0ce7485a1d52ff0b046fc80d53b0ab2f873d6cfb84b5b756c481194096c0db9c"
     }
   ],
   "updated_at": "2026-12-08T04:03:12Z",
