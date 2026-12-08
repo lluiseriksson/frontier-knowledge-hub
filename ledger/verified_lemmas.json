@@ -404621,6 +404621,66 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "0ce7485a1d52ff0b046fc80d53b0ab2f873d6cfb84b5b756c481194096c0db9c"
+    },
+    {
+      "id": "LEM-2026-12-08-333316974",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.09730",
+      "name": "odd_viscosity_ccw_cw_balance",
+      "statement": "eta_o * v_t <= p_inf * radius -> oddStressDrop + oddStressLift = 2 * (p_inf * radius) alongside additive_attraction_exact_identity and wca_polynomial_identity.",
+      "verifier": "contributions/2026-12-08_odd_viscosity_spinner_separation/verify_odd_viscosity_spinner_separation.py",
+      "lean_file": "contributions/2026-12-08_odd_viscosity_spinner_separation/OddViscositySpinnerSeparation",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a06c568de76c8c10a022c0e30d1725ad1b410bd30e8d80c8cf122864bec08e2b"
+    },
+    {
+      "id": "LEM-2026-12-08-333316975",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.09725",
+      "name": "tf_denom_upper_sandwich",
+      "statement": "scale * chi_gap <= eps_num * k_sq -> scale * fullDenom <= (scale + eps_num) * tfDenom proves the uniform finite-momentum screening sandwich constructively.",
+      "verifier": "contributions/2026-12-08_lifshitz_holographic_disorder/verify_lifshitz_holographic_disorder.py",
+      "lean_file": "contributions/2026-12-08_lifshitz_holographic_disorder/LifshitzHolographicDisorder",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "33efcb1454279bfbc0df809a60fc1704e4dd4469c1734fdd034b841c1c119bb0"
+    },
+    {
+      "id": "LEM-2026-12-08-333316976",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.09729",
+      "name": "higher_diffuse_lowers_hadronic_fraction",
+      "statement": "totalFluxScaled d_std 15 src = totalFluxScaled d_mod 13 src -> 100 * d_std + 2 * src = 100 * d_mod certifies the diffuse-vs-hadronic tradeoff cleanly.",
+      "verifier": "contributions/2026-12-08_icecube_galactic_hadronic_fraction/verify_icecube_galactic_hadronic_fraction.py",
+      "lean_file": "contributions/2026-12-08_icecube_galactic_hadronic_fraction/IcecubeGalacticHadronicFraction",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "479651a72cae4ffe558360796824ee05bce68cc5cb288d7b808bb1774e310607"
+    },
+    {
+      "id": "LEM-2026-12-08-333316977",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.09728",
+      "name": "warped_step_telescope",
+      "statement": "i + 1 <= n -> warpedNum n i + warpedStepNum n i = warpedNum n (i + 1) along with warped_step_shrinks_strictly proves exact quadratic Euler resolution near tau = 1.",
+      "verifier": "contributions/2026-12-08_plasmaflow_tokamak_elm_flow/verify_plasmaflow_tokamak_elm_flow.py",
+      "lean_file": "contributions/2026-12-08_plasmaflow_tokamak_elm_flow/PlasmaflowTokamakElmFlow",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6acadf60f557c4d3ef4a76201cadd51e995f699a3f2c3667d3c62712e2dd9d4d"
+    },
+    {
+      "id": "LEM-2026-12-08-333316978",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.09727",
+      "name": "probing_weights_sum_to_one",
+      "statement": "s_pct <= 100 -> beta_pct <= 100 -> weightRGB s_pct + weightD s_pct beta_pct + weightTIR s_pct beta_pct = 10000 alongside active_dwell_blocks_exit.",
+      "verifier": "contributions/2026-12-08_response_guided_content_takeover/verify_response_guided_content_takeover.py",
+      "lean_file": "contributions/2026-12-08_response_guided_content_takeover/ResponseGuidedContentTakeover",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f4f66cfeceb25faada59d4b03d33ae5060ce07de474eef5c85b124e289437abb"
     }
   ],
   "updated_at": "2026-12-08T04:03:12Z",
