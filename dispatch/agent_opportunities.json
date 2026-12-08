@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T18:09:50Z",
+  "updated_utc": "2026-12-08T18:12:46Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -190192,8 +190192,73 @@
       "certificate_sha256": "f26733bbba0ea9d6b0f3bcd11c1568716a5bc6e6e395051e2448858abf345462",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20062",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11706",
+      "title": "Physics First, Aesthetics Later: Efficient Inference-Time Reward Alignment for Video Generation",
+      "domain": "Video Generation Reward Alignment & Graph Smoothing (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_pala_denoising_compute_allocation/NOTE.md",
+      "summary": "Verifies temporal Laplacian Tikhonov smoothing (I + mu L) v = g normal optimality, Kendall rank stability kappa in [-1, 1], and cosine surprise bounds S(x) in [0, 2]. Py ALL PASS (78f1026ac02f) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "78f1026ac02f7988693595c89ec3519ddf1193eef6437fe272a1080121d6bb67",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20063",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11707",
+      "title": "StayPut: Activation Offloading on CPU--GPU Superchips Under Write-Out, CPU and Read-Back Limits",
+      "domain": "Superchip Systems & Offloading Roofline Bounds (cs.DC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_stayput_superchip_activation_offloading/NOTE.md",
+      "summary": "Verifies NVLink-C2C write-out offload ceiling f_out = min(1, W_d2h * T_F / A), retained HBM conservation 1 - f_out, and read-back roofline ratio beta_k. Py ALL PASS (adb7661ff21e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "adb7661ff21eb34d9d1c74e20de68084528c912e39769b3518e6e7d1a35e0866",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20064",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11713",
+      "title": "Online Neural Postselection of Fault-Tolerant Quantum Resources",
+      "domain": "Fault-Tolerant Quantum Postselection & Bayes Bounds (quant-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_neural_postselection_ftqc_bounds/NOTE.md",
+      "summary": "Verifies posterior log-odds threshold p/(1-p) > 1 <=> p > 1/2 and hidden-syndrome Jensen inequality max_l sum_h P(h|vis) P(l|S) <= sum_h P(h|vis) max_l P(l|S). Py ALL PASS (b303df8c50fa) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b303df8c50fa9435591389689de2d5f36531abd92ff173d5ca093eb8494db12a",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20065",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11714",
+      "title": "Low-overhead quantum memories with higher-weight stabilizers",
+      "domain": "Quantum LDPC Codes & Abelian Shift Algebra (quant-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_higher_weight_quantum_memory_even_distance/NOTE.md",
+      "summary": "Verifies F_2 shift commutation H_X H_Z^T = 0 on twisted torus quotients Z^2/<(l,s),(0,m)> and Even Distance Theorem forcing even Hamming weight in ker H_X, ker H_Z. Py ALL PASS (6433ca3736df) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "6433ca3736dfbc0383442fd0de631f601d20de44fedb1bf1e973bcb674720b0f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20066",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11711",
+      "title": "Action Decision Models for Computer Use",
+      "domain": "Computer-Use Agents & Equivalence-Class RL Baselines (cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_adm_equivalent_action_baseline/NOTE.md",
+      "summary": "Verifies uniform equivalent-action soft targets on simplex Delta^{K-1}, unbiased zero-mean RLOO/equivalence baselines b_t^{eq} = 1[c~c'] - M_t/K, and normalized weights. Py ALL PASS (70c791579e55) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "70c791579e55b2ff9aeef3c0c8ff51be070262b94c8370ebe17787e8604b7223",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T18:09:50Z",
-  "total_opportunities": 20068
+  "updated_at": "2026-12-08T18:12:46Z",
+  "total_opportunities": 20073
 }

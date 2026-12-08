@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T18:09:50Z",
+  "updated_utc": "2026-12-08T18:12:46Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -429121,8 +429121,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "f26733bbba0ea9d6b0f3bcd11c1568716a5bc6e6e395051e2448858abf345462"
+    },
+    {
+      "id": "LEM-2026-12-08-609309961",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11706",
+      "name": "surpriseGap_upper",
+      "statement": "Two-sided cosine terminal-surprise bound 0 <= 1 - cos <= 2 in constructive integer form.",
+      "verifier": "contributions/2026-12-08_pala_denoising_compute_allocation/verify_pala_denoising_compute_allocation.py",
+      "lean_file": "contributions/2026-12-08_pala_denoising_compute_allocation/lean/PalaDenoisingComputeAllocation.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "78f1026ac02f7988693595c89ec3519ddf1193eef6437fe272a1080121d6bb67"
+    },
+    {
+      "id": "LEM-2026-12-08-450053941",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11707",
+      "name": "offload_full_when_within_cap",
+      "statement": "Exact overlap threshold certifying full activation offload whenever volume A <= W_d2h * T_F.",
+      "verifier": "contributions/2026-12-08_stayput_superchip_activation_offloading/verify_stayput_superchip_activation_offloading.py",
+      "lean_file": "contributions/2026-12-08_stayput_superchip_activation_offloading/lean/StayputSuperchipActivationOffloading.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "adb7661ff21eb34d9d1c74e20de68084528c912e39769b3518e6e7d1a35e0866"
+    },
+    {
+      "id": "LEM-2026-12-08-259538757",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11713",
+      "name": "jensen_max2_two_state",
+      "statement": "Exact Jensen max-sum inequality bounding marginal visible-syndrome success probability below full-syndrome Bayes optimality.",
+      "verifier": "contributions/2026-12-08_neural_postselection_ftqc_bounds/verify_neural_postselection_ftqc_bounds.py",
+      "lean_file": "contributions/2026-12-08_neural_postselection_ftqc_bounds/lean/NeuralPostselectionFtqcBounds.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b303df8c50fa9435591389689de2d5f36531abd92ff173d5ca093eb8494db12a"
+    },
+    {
+      "id": "LEM-2026-12-08-193939051",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11714",
+      "name": "f2_odd_plus_odd_even",
+      "statement": "F_2 parity closure guaranteeing even logical Hamming weight from odd-cardinality stabilizer supports.",
+      "verifier": "contributions/2026-12-08_higher_weight_quantum_memory_even_distance/verify_higher_weight_quantum_memory_even_distance.py",
+      "lean_file": "contributions/2026-12-08_higher_weight_quantum_memory_even_distance/lean/HigherWeightQuantumMemoryEvenDistance.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6433ca3736dfbc0383442fd0de631f601d20de44fedb1bf1e973bcb674720b0f"
+    },
+    {
+      "id": "LEM-2026-12-08-478804151",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11711",
+      "name": "uniform_equiv_sum_zero",
+      "statement": "Exact zero-expectation identity for the M_t/K equivalence-class advantage baseline across K action candidates.",
+      "verifier": "contributions/2026-12-08_adm_equivalent_action_baseline/verify_adm_equivalent_action_baseline.py",
+      "lean_file": "contributions/2026-12-08_adm_equivalent_action_baseline/lean/AdmEquivalentActionBaseline.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "70c791579e55b2ff9aeef3c0c8ff51be070262b94c8370ebe17787e8604b7223"
     }
   ],
-  "updated_at": "2026-12-08T18:09:50Z",
-  "total_lemmas": 38390
+  "updated_at": "2026-12-08T18:12:46Z",
+  "total_lemmas": 38395
 }
