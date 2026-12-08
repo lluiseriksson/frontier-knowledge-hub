@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T20:34:45Z",
+  "updated_utc": "2026-12-08T20:37:50Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -196212,8 +196212,73 @@
       "certificate_sha256": "0d993f5f9f87d057a5b08ae92fb715eb97180b144c9d5b99c9c5d6f2f1d78566",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20662",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11319",
+      "title": "VidPhysOracle: Benchmarking Video World Models Against Physically Grounded Futures",
+      "domain": "Physical Video World Models & Verification Metrics (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_vidphys_oracle_fractions_skill/NOTE.md",
+      "summary": "Verifies Fractions Skill Score unit interval bounds FSS in [0, 1], pointwise error inequality (p - g)^2 <= p^2 + g^2, and Jaccard IoU symmetry. Py ALL PASS (cab77db2c62e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "cab77db2c62edbf50c9dadad357f46f198c12ddf04f01bd066bc873f3e6ddad6",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20663",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11321",
+      "title": "TriCal: Joint Risk-Controlled Calibration of Sampling and Prediction Sets for Open-Ended Language Generation",
+      "domain": "Conformal Risk Control & Open-Ended Language Generation (cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_trical_stability_risk_control/NOTE.md",
+      "summary": "Verifies smooth conformal cluster penalty bounds S_M(c) in [0, 1] and joint sampling-set cost monotonicity J_beta(M, tau) >= M. Py ALL PASS (9b4ac2840c6c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "9b4ac2840c6c11dc768dd6332209342bf616aac9fc8775ae40c9688782e5bc92",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20664",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11317",
+      "title": "LQ-Molecule: Modeling all-atom biomolecular dynamics",
+      "domain": "All-Atom Biomolecular Dynamics & Weighted Multitask Objectives (q-bio.BM)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_lq_molecule_static_dyn_balance/NOTE.md",
+      "summary": "Verifies multi-term molecular dynamics loss dominance L_total >= w_EDM L_EDM and RMS-matched dynamic gate preservation at alpha_z = 0. Py ALL PASS (7cb0303a0aaa) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "7cb0303a0aaa71e1138093062b5ec55db3f9ba227881b1fe87cf5ebbe3622625",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20665",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11320",
+      "title": "Label-efficient active learning for early transient classification",
+      "domain": "Active Learning & Astronomical Transients (astro-ph.IM)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_transient_active_bald_gain/NOTE.md",
+      "summary": "Verifies batch Fisher information trace reduction under labeling, positive regularized Fisher denominator >= 1, and exact quadratic BALD Jensen identity. Py ALL PASS (7850e6c43d83) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "7850e6c43d839936775604c75a3e8a7d833bddebbc5c57d3e1699a1cca625af6",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20666",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11327",
+      "title": "Pretrained Vision Transformers for Wood Microscopy via Masked Siamese Networks",
+      "domain": "Masked Siamese ViTs & Balanced Species Classification (cs.LG, cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_wood_microscopy_msn_simplex/NOTE.md",
+      "summary": "Verifies Masked Siamese mean prototype simplex closure sum p_bar = 1, quadratic uniform regularizer bounds, and macro balanced accuracy. Py ALL PASS (abc3c9e3532d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "abc3c9e3532d0f7dc12b82ad093a572d0040eb59475b4ee5a32952f1e34e431d",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T20:34:45Z",
-  "total_opportunities": 20668
+  "updated_at": "2026-12-08T20:37:50Z",
+  "total_opportunities": 20673
 }

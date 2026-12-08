@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T20:34:45Z",
+  "updated_utc": "2026-12-08T20:37:50Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -440771,8 +440771,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "0d993f5f9f87d057a5b08ae92fb715eb97180b144c9d5b99c9c5d6f2f1d78566"
+    },
+    {
+      "id": "LEM-2026-12-08-108253664",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11319",
+      "name": "fssErr_le_energy",
+      "statement": "Pointwise nonnegativity dominance (p - g)^2 <= p^2 + g^2 ensuring normalized Fractions Skill Score lies in [0, 1].",
+      "verifier": "contributions/2026-12-08_vidphys_oracle_fractions_skill/verify_vidphys_oracle_fractions_skill.py",
+      "lean_file": "contributions/2026-12-08_vidphys_oracle_fractions_skill/lean/VidphysOracleFractionsSkill.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "cab77db2c62edbf50c9dadad357f46f198c12ddf04f01bd066bc873f3e6ddad6"
+    },
+    {
+      "id": "LEM-2026-12-08-347254840",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11321",
+      "name": "jointCost_ge_m",
+      "statement": "Lower bound M <= M + beta E[|C|] preserving sampling budget monotonicity in TriCal joint optimization.",
+      "verifier": "contributions/2026-12-08_trical_stability_risk_control/verify_trical_stability_risk_control.py",
+      "lean_file": "contributions/2026-12-08_trical_stability_risk_control/lean/TricalStabilityRiskControl.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9b4ac2840c6c11dc768dd6332209342bf616aac9fc8775ae40c9688782e5bc92"
+    },
+    {
+      "id": "LEM-2026-12-08-507709998",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11317",
+      "name": "lqLoss_scale_weights",
+      "statement": "Homogeneous weight scaling law across composite EDM, LDDT, and bond energy training losses.",
+      "verifier": "contributions/2026-12-08_lq_molecule_static_dyn_balance/verify_lq_molecule_static_dyn_balance.py",
+      "lean_file": "contributions/2026-12-08_lq_molecule_static_dyn_balance/lean/LqMoleculeStaticDynBalance.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "7cb0303a0aaa71e1138093062b5ec55db3f9ba227881b1fe87cf5ebbe3622625"
+    },
+    {
+      "id": "LEM-2026-12-08-988992777",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11320",
+      "name": "baldGap2_eq_jensen",
+      "statement": "Exact two-member quadratic Jensen gap identity equating Gini-BALD disagreement to pairwise squared difference.",
+      "verifier": "contributions/2026-12-08_transient_active_bald_gain/verify_transient_active_bald_gain.py",
+      "lean_file": "contributions/2026-12-08_transient_active_bald_gain/lean/TransientActiveBaldGain.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "7850e6c43d839936775604c75a3e8a7d833bddebbc5c57d3e1699a1cca625af6"
+    },
+    {
+      "id": "LEM-2026-12-08-475255408",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11327",
+      "name": "speciesErr_nonneg",
+      "statement": "Nonnegativity and monotonicity of species classification error counts behind macro-balanced accuracy.",
+      "verifier": "contributions/2026-12-08_wood_microscopy_msn_simplex/verify_wood_microscopy_msn_simplex.py",
+      "lean_file": "contributions/2026-12-08_wood_microscopy_msn_simplex/lean/WoodMicroscopyMsnSimplex.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "abc3c9e3532d0f7dc12b82ad093a572d0040eb59475b4ee5a32952f1e34e431d"
     }
   ],
-  "updated_at": "2026-12-08T20:34:45Z",
-  "total_lemmas": 39435
+  "updated_at": "2026-12-08T20:37:50Z",
+  "total_lemmas": 39440
 }
