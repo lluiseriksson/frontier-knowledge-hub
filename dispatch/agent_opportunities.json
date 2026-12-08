@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T19:12:14Z",
+  "updated_utc": "2026-12-08T19:19:32Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -194977,8 +194977,73 @@
       "certificate_sha256": "16228bf781761a0e7294d23565481b2a512f278547f6d6a5bbbdded128e1dac1",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20567",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11649",
+      "title": "The Case for Synthesizing Dataset-Specific Indexes",
+      "domain": "Synthesized Learned Indexes & Hoare Contracts (cs.DB)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_learned_index_lower_bound_contract/NOTE.md",
+      "summary": "Verifies binary-search lower-bound Hoare postcondition CorrectLB(A, k, p) on sorted arrays, midpoint strict interval shrink, and prefix/suffix bounds. Py ALL PASS (aa28816a924d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "aa28816a924d62aeda957752b4642b90580669f6b6493c1902cabe87dcd5bb86",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20568",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11650",
+      "title": "From Words to Rows: Prompt-Conditioned Real-Time Semantic Mapping for Agricultural Robots",
+      "domain": "Agricultural Semantic Mapping & Pinhole Fusion (cs.RO, cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_agri_semantic_mapping_max_fusion/NOTE.md",
+      "summary": "Verifies temporal max-score fusion m_t = max(m_{t-1}, a_t) monotonicity/commutativity, pinhole centering, and depth MAE invariance. Py ALL PASS (7eb314aa6ea1) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "7eb314aa6ea17a3fafad69ac98a3e5700b9ab273b9c8dacf4ad7b03adbc317c6",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20569",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11654",
+      "title": "Beyond Terminal Objectives: Bayesian Experimental Design with Multistep Actions & Losses",
+      "domain": "Bayesian Experimental Design & Multistep Risk (stat.ML, cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_multistep_bed_policy_lifting/NOTE.md",
+      "summary": "Verifies exact pointwise multistep EFL_{ell, lambda} = inf_{pi_a} E[L_{ell, lambda}] policy lifting equivalence and Blackwell risk subadditivity. Py ALL PASS (5ef73a81e574) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "5ef73a81e57438036474b1bdcc7f18fce002fc5ce7b643534a0cb72bd745a6e2",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20570",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11656",
+      "title": "UniWAVE: Unifying World as Video for Embodied Intelligence",
+      "domain": "Embodied World Video & Coordinate Fusion (cs.RO, cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_uniwave_clip_norm_coordinate_fusion/NOTE.md",
+      "summary": "Verifies clipped bipolar normalization nu(x) in [-1, 1] and inverse-variance weighted coordinate fusion q_hat in [min(q_h,q_v), max(q_h,q_v)]. Py ALL PASS (3f84d3835261) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "3f84d3835261cfad1628111f283a7bf0375392cff966cb2e125e65c34c5c4dd7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20571",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11663",
+      "title": "A Reciprocal Approach to Coupling Design: Tuning the Brightness of Modes and the Influence of Silent Modes",
+      "domain": "Resonator Coupling Physics & Quality-Factor Laws (physics.chem-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_reciprocal_resonator_q_coupling/NOTE.md",
+      "summary": "Verifies reciprocal loaded Q-factor law 1/Q_c = 1/Q_u + 1/Q_r, strict bound Q_c < min(Q_u, Q_r), and coupling beta = Q_u/Q_c - 1. Py ALL PASS (764290a4e75a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "764290a4e75a27ee236d38f26de3fdaeabb479a9b726b9505862b8157d021768",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T19:12:14Z",
-  "total_opportunities": 20573
+  "updated_at": "2026-12-08T19:19:32Z",
+  "total_opportunities": 20578
 }

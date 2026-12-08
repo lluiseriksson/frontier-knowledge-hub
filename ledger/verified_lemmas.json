@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T19:12:14Z",
+  "updated_utc": "2026-12-08T19:19:32Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -439631,8 +439631,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "16228bf781761a0e7294d23565481b2a512f278547f6d6a5bbbdded128e1dac1"
+    },
+    {
+      "id": "LEM-2026-12-08-342255086",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11649",
+      "name": "midpointNat_strict_left",
+      "statement": "Strict interval termination invariant for dataset-specific lower-bound search bisection.",
+      "verifier": "contributions/2026-12-08_learned_index_lower_bound_contract/verify_learned_index_lower_bound_contract.py",
+      "lean_file": "contributions/2026-12-08_learned_index_lower_bound_contract/lean/LearnedIndexLowerBoundContract.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "aa28816a924d62aeda957752b4642b90580669f6b6493c1902cabe87dcd5bb86"
+    },
+    {
+      "id": "LEM-2026-12-08-386485248",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11650",
+      "name": "maxFuse_comm",
+      "statement": "Commutative, idempotent, monotone temporal semantic confidence max-fusion invariant.",
+      "verifier": "contributions/2026-12-08_agri_semantic_mapping_max_fusion/verify_agri_semantic_mapping_max_fusion.py",
+      "lean_file": "contributions/2026-12-08_agri_semantic_mapping_max_fusion/lean/AgriSemanticMappingMaxFusion.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "7eb314aa6ea17a3fafad69ac98a3e5700b9ab273b9c8dacf4ad7b03adbc317c6"
+    },
+    {
+      "id": "LEM-2026-12-08-556565753",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11654",
+      "name": "minRisk2_split_subadd",
+      "statement": "Blackwell refinement Bayes-risk subadditivity across nested multistep information filtrations.",
+      "verifier": "contributions/2026-12-08_multistep_bed_policy_lifting/verify_multistep_bed_policy_lifting.py",
+      "lean_file": "contributions/2026-12-08_multistep_bed_policy_lifting/lean/MultistepBedPolicyLifting.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5ef73a81e57438036474b1bdcc7f18fce002fc5ce7b643534a0cb72bd745a6e2"
+    },
+    {
+      "id": "LEM-2026-12-08-199661938",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11656",
+      "name": "bipolarNum_upper",
+      "statement": "Exact two-sided [-1, 1] enclosure and monotonicity for clipped action/state normalizers.",
+      "verifier": "contributions/2026-12-08_uniwave_clip_norm_coordinate_fusion/verify_uniwave_clip_norm_coordinate_fusion.py",
+      "lean_file": "contributions/2026-12-08_uniwave_clip_norm_coordinate_fusion/lean/UniwaveClipNormCoordinateFusion.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3f84d3835261cfad1628111f283a7bf0375392cff966cb2e125e65c34c5c4dd7"
+    },
+    {
+      "id": "LEM-2026-12-08-222237815",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11663",
+      "name": "beta_identity_cross",
+      "statement": "Exact rational resonator coupling coefficient identity Q_u/Q_r == Q_u/Q_c - 1.",
+      "verifier": "contributions/2026-12-08_reciprocal_resonator_q_coupling/verify_reciprocal_resonator_q_coupling.py",
+      "lean_file": "contributions/2026-12-08_reciprocal_resonator_q_coupling/lean/ReciprocalResonatorQCoupling.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "764290a4e75a27ee236d38f26de3fdaeabb479a9b726b9505862b8157d021768"
     }
   ],
-  "updated_at": "2026-12-08T19:12:14Z",
-  "total_lemmas": 39340
+  "updated_at": "2026-12-08T19:19:32Z",
+  "total_lemmas": 39345
 }
