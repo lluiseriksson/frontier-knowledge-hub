@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T13:36:37Z",
+  "updated_utc": "2026-12-08T13:44:18Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -426781,8 +426781,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "6e4007363c170e4ece76ce1e82907e54a1545706c81b04d4f38b31926d0d567b"
+    },
+    {
+      "id": "LEM-2026-12-08-780855954",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11409",
+      "name": "tri_mod_four_shift",
+      "statement": "triModFour (m + 4) = triModFour m proving period-4 symmetry of Hardy Z-function stationary-phase signs (-1)^{m(m+1)/2}.",
+      "verifier": "contributions/2026-12-08_two_clts_riemann_zeta/verify_two_clts_riemann_zeta.py",
+      "lean_file": "contributions/2026-12-08_two_clts_riemann_zeta/lean/TwoCltsRiemannZeta.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "13a23aa4e8f74bebc52b83cc8c74d68ce9a564ac4183b4fab051f6cec648081f"
+    },
+    {
+      "id": "LEM-2026-12-08-445321748",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11402",
+      "name": "jensen_square_int",
+      "statement": "(x + y) * (x + y) <= 2 * (x * x + y * y) proving constructive quadratic Jensen convexity over Z.",
+      "verifier": "contributions/2026-12-08_lp_oscillatory_integral_decay/verify_lp_oscillatory_integral_decay.py",
+      "lean_file": "contributions/2026-12-08_lp_oscillatory_integral_decay/lean/LpOscillatoryIntegralDecay.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e4668aba330b5fb6d4ff4bbdd3fe2724ba4f841b8d86713a9b7318228b08b30c"
+    },
+    {
+      "id": "LEM-2026-12-08-703740773",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11397",
+      "name": "poisson_antisymm",
+      "statement": "poissonPairing2D fq1 fq2 fp1 fp2 gq1 gq2 gp1 gp2 = -poissonPairing2D gq1 gq2 gp1 gp2 fq1 fq2 fp1 fp2 proving symplectic skew-symmetry.",
+      "verifier": "contributions/2026-12-08_killing_tensors_symmetric_spaces/verify_killing_tensors_symmetric_spaces.py",
+      "lean_file": "contributions/2026-12-08_killing_tensors_symmetric_spaces/lean/KillingTensorsSymmetricSpaces.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e89f14559a3b723ffd20caf94823e41d05deeb1c368f33868ebb30d7c50b2e0b"
+    },
+    {
+      "id": "LEM-2026-12-08-177126850",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11390",
+      "name": "pythagorean_rational_circle_identity",
+      "statement": "pythagoreanCircleNum t = pythagoreanCircleDen t proving exact rational normalization for conformal p-Green model spheres.",
+      "verifier": "contributions/2026-12-08_conformal_p_green_monotonicity/verify_conformal_p_green_monotonicity.py",
+      "lean_file": "contributions/2026-12-08_conformal_p_green_monotonicity/lean/ConformalPGreenMonotonicity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "56d6f2d3200d484f8d4d61233f640d158b5923c42d68b200e895c7951cad495d"
+    },
+    {
+      "id": "LEM-2026-12-08-891549151",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11392",
+      "name": "orthogonal_dim_conservation",
+      "statement": "2 <= n -> orthogonalDimPair n = 2 * n - 1 verifying dual Sp_{2n-4} + SO_3 rank balance in Bessel-GGP theta lifts.",
+      "verifier": "contributions/2026-12-08_bessel_periods_theta_orthogonal/verify_bessel_periods_theta_orthogonal.py",
+      "lean_file": "contributions/2026-12-08_bessel_periods_theta_orthogonal/lean/BesselPeriodsThetaOrthogonal.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1daed483a4980e9b345be2f078369917bc800985bbd980c5d0abf1807ee1ccf4"
     }
   ],
-  "updated_at": "2026-12-08T13:36:37Z",
-  "total_lemmas": 38195
+  "updated_at": "2026-12-08T13:44:18Z",
+  "total_lemmas": 38200
 }
