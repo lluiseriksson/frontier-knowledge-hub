@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T19:58:23Z",
+  "updated_utc": "2026-12-08T20:03:51Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -440231,8 +440231,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "590ebcbd5d0f44dd9eaccf4d298c0613072f7aa496dc041b5157cc65504abf2d"
+    },
+    {
+      "id": "LEM-2026-12-08-178053847",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11455",
+      "name": "mixSimplex_sum_conserve",
+      "statement": "Exact probability-simplex sum conservation under sparse graph consensus mixing.",
+      "verifier": "contributions/2026-12-08_sparse_topology_simplex_consensus/verify_sparse_topology_simplex_consensus.py",
+      "lean_file": "contributions/2026-12-08_sparse_topology_simplex_consensus/lean/SparseTopologySimplexConsensus.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "8030fc261f205fe2bb61f9ae97d73af183dddcbdd46bd89f66fa0e76cf3abaa5"
+    },
+    {
+      "id": "LEM-2026-12-08-583979390",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11449",
+      "name": "dMid2_eq_dAx2_plus_sq",
+      "statement": "Exact 5D Myers-Perry midpoint-vs-axis harmonic separation identity d_mid >= d_ax.",
+      "verifier": "contributions/2026-12-08_myers_perry_ergoregion_axis_bounds/verify_myers_perry_ergoregion_axis_bounds.py",
+      "lean_file": "contributions/2026-12-08_myers_perry_ergoregion_axis_bounds/lean/MyersPerryErgoregionAxisBounds.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "8cbc76ae7f970e4438daaf8d5e5ae9423e213b73b06f0b7d5508badf55ad6cee"
+    },
+    {
+      "id": "LEM-2026-12-08-429374500",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11443",
+      "name": "charPolyFixed_factor",
+      "statement": "Exact factorization of Exner fixed-bed characteristic polynomial yielding wave speeds {0, u +/- c}.",
+      "verifier": "contributions/2026-12-08_exner_riemann_path_fluctuation/verify_exner_riemann_path_fluctuation.py",
+      "lean_file": "contributions/2026-12-08_exner_riemann_path_fluctuation/lean/ExnerRiemannPathFluctuation.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "be7e77c3181ca590ee6c5cc011625ca22230bed6b74733a9c4dd692ef62248cd"
+    },
+    {
+      "id": "LEM-2026-12-08-652227652",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11451",
+      "name": "curveTheta_diff",
+      "statement": "Exact arc-length linearity and [0, max] enclosure for normalized driving curve phase.",
+      "verifier": "contributions/2026-12-08_curve_phase_driving_reference/verify_curve_phase_driving_reference.py",
+      "lean_file": "contributions/2026-12-08_curve_phase_driving_reference/lean/CurvePhaseDrivingReference.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f4b67a762ce7fc7f1c8197c0b8e6fe5856320d46452d77f822955dac936acb15"
+    },
+    {
+      "id": "LEM-2026-12-08-998116857",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11445",
+      "name": "trackErr_avg_gap_nonneg",
+      "statement": "Exact quadratic homeostatic tracking variance inequality 2(a^2 + b^2) >= (a + b)^2.",
+      "verifier": "contributions/2026-12-08_homeostatic_tracking_error_bounds/verify_homeostatic_tracking_error_bounds.py",
+      "lean_file": "contributions/2026-12-08_homeostatic_tracking_error_bounds/lean/HomeostaticTrackingErrorBounds.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1a6cc8c425a12800a02d74dfa6bc1decf5293daf244d188eaaa7476d51d7e513"
     }
   ],
-  "updated_at": "2026-12-08T19:58:23Z",
-  "total_lemmas": 39390
+  "updated_at": "2026-12-08T20:03:51Z",
+  "total_lemmas": 39395
 }

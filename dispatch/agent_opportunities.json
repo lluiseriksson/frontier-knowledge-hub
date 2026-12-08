@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T19:58:23Z",
+  "updated_utc": "2026-12-08T20:03:51Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -195627,8 +195627,73 @@
       "certificate_sha256": "590ebcbd5d0f44dd9eaccf4d298c0613072f7aa496dc041b5157cc65504abf2d",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20617",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11455",
+      "title": "Collaboration without Representation Alignment: Sparse Prediction Topology Learning for Vertical Graph Views",
+      "domain": "Vertical Graph Consensus & Simplex Preservation (cs.LG, cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_sparse_topology_simplex_consensus/NOTE.md",
+      "summary": "Verifies reliability-clipped positive weights r_bar = max(r, eps) and consensus update simplex conservation across graph topologies. Py ALL PASS (8030fc261f20) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "8030fc261f205fe2bb61f9ae97d73af183dddcbdd46bd89f66fa0e76cf3abaa5",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20618",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11449",
+      "title": "Ergoregion Mergers in a New Light: Five-Dimensional Myers-Perry Binaries",
+      "domain": "5D Black Hole Binaries & Ergoregion Mergers (gr-qc, hep-th)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_myers_perry_ergoregion_axis_bounds/NOTE.md",
+      "summary": "Verifies axis harmonic inequality d_mid = d_ax + (alpha - beta)^2 / 2 >= d_ax and exact convex vertex decomposition A + (1-A+B)/2 + (1-A-B)/2 = 1. Py ALL PASS (8cbc76ae7f97) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "8cbc76ae7f970e4438daaf8d5e5ae9423e213b73b06f0b7d5508badf55ad6cee",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20619",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11443",
+      "title": "A hierarchical linearised Riemann solver for the shallow-water-Exner equations",
+      "domain": "Shallow-Water-Exner Riemann Solvers & Conservation (physics.flu-dyn)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_exner_riemann_path_fluctuation/NOTE.md",
+      "summary": "Verifies DOT path-conservative fluctuation splitting D^- + D^+ = D_total, jump dissipation D^+ - D^- = |A| dQ, and exact wave roots {0, u-c, u+c}. Py ALL PASS (be7e77c3181c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "be7e77c3181ca590ee6c5cc011625ca22230bed6b74733a9c4dd692ef62248cd",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20620",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11451",
+      "title": "Online Learning of Driver-Preferred Lateral References for Personalized Automated Driving",
+      "domain": "Automated Driving Curve Phase & Lateral Dynamics (cs.RO, eess.SY)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_curve_phase_driving_reference/NOTE.md",
+      "summary": "Verifies normalized curve-phase bounds tau_c(s) in [0, 1] and monotone lateral discrete-time affine state transitions. Py ALL PASS (f4b67a762ce7) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f4b67a762ce7fc7f1c8197c0b8e6fe5856320d46452d77f822955dac936acb15",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20621",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11445",
+      "title": "Homeostatic control strategies under biophysical constraints",
+      "domain": "Biophysical Homeostatic Control & Tracking Variance (physics.bio-ph, nlin.AO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_homeostatic_tracking_error_bounds/NOTE.md",
+      "summary": "Verifies exact bias-variance tracking decomposition D = Var(x) + (mean - x0)^2 >= Var(x) and push-pull steady-state drift balance. Py ALL PASS (1a6cc8c425a1) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "1a6cc8c425a12800a02d74dfa6bc1decf5293daf244d188eaaa7476d51d7e513",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T19:58:23Z",
-  "total_opportunities": 20623
+  "updated_at": "2026-12-08T20:03:51Z",
+  "total_opportunities": 20628
 }
