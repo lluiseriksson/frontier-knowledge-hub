@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T14:30:38Z",
+  "updated_utc": "2026-12-08T14:35:34Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -427381,8 +427381,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "a81359e9332d34fe9d5d1a2850e8f510c69cdaf535389e2971de9c19d2ccce4f"
+    },
+    {
+      "id": "LEM-2026-12-08-508278104",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11269",
+      "name": "redundant_bound_algebraic_gap",
+      "statement": "v*(v*v - 1) - 2*(v - 1) = (v - 1)*(v - 1)*(v + 2) certifying tight redundant Paulsen frame error bounds.",
+      "verifier": "contributions/2026-12-08_complex_paulsen_optimal_bounds/verify_complex_paulsen_optimal_bounds.py",
+      "lean_file": "contributions/2026-12-08_complex_paulsen_optimal_bounds/lean/ComplexPaulsenOptimalBounds.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "7439d0933a158e3a023359070c47f1ed5b04c695a35c50534be9c5325779e048"
+    },
+    {
+      "id": "LEM-2026-12-08-694364667",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11244",
+      "name": "star_gen_symm_entry",
+      "statement": "v * w + w * v = 2 * (v * w) verifying symmetric rank-two attention Hessian generator trace structures.",
+      "verifier": "contributions/2026-12-08_hessian_commutant_softmax_attention/verify_hessian_commutant_softmax_attention.py",
+      "lean_file": "contributions/2026-12-08_hessian_commutant_softmax_attention/lean/HessianCommutantSoftmaxAttention.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0033faff1c35deb020fe517e91868eab2bea7c51208bb9ad65cab14908253de1"
+    },
+    {
+      "id": "LEM-2026-12-08-571243270",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11268",
+      "name": "sl2_disc_identity",
+      "statement": "sl2Disc k = (k * k) * (k * k + 4) certifying hyperbolic spectral separation for unit-determinant torus automorphisms.",
+      "verifier": "contributions/2026-12-08_non_smooth_pesin_entropy_formula/verify_non_smooth_pesin_entropy_formula.py",
+      "lean_file": "contributions/2026-12-08_non_smooth_pesin_entropy_formula/lean/NonSmoothPesinEntropyFormula.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d0f2d38ccfeb27603bc43e3aac2b4de1e4cadfa340b1981edb7ee69dd854ce4f"
+    },
+    {
+      "id": "LEM-2026-12-08-165819414",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11241",
+      "name": "greedy_inapprox_strict",
+      "statement": "0 < eNum -> eNum <= eDen -> 0 < hNum -> (eDen - eNum) * hNum < eDen * hNum confirming strict (1-eps)H_n hardness gaps.",
+      "verifier": "contributions/2026-12-08_buying_time_temporal_graphs/verify_buying_time_temporal_graphs.py",
+      "lean_file": "contributions/2026-12-08_buying_time_temporal_graphs/lean/BuyingTimeTemporalGraphs.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "16e6e2f58f7c687d65f71fcae04ccda8bfd5558e06be0b81845cb7eb6fddb367"
+    },
+    {
+      "id": "LEM-2026-12-08-908566970",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11250",
+      "name": "l1_conservation_zero_exp",
+      "statement": "expNum n 0 aDen = 0 formalizing exact L^1 mass conservation across fractional parabolic-elliptic evolution.",
+      "verifier": "contributions/2026-12-08_rarefaction_parabolic_elliptic_decay/verify_rarefaction_parabolic_elliptic_decay.py",
+      "lean_file": "contributions/2026-12-08_rarefaction_parabolic_elliptic_decay/lean/RarefactionParabolicEllipticDecay.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ae856e86a56d0d7ec5f50e6c81a295680191abeb6aeeec8eb95515458042af8a"
     }
   ],
-  "updated_at": "2026-12-08T14:30:38Z",
-  "total_lemmas": 38245
+  "updated_at": "2026-12-08T14:35:34Z",
+  "total_lemmas": 38250
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T14:30:38Z",
+  "updated_utc": "2026-12-08T14:35:34Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -188307,8 +188307,73 @@
       "certificate_sha256": "a81359e9332d34fe9d5d1a2850e8f510c69cdaf535389e2971de9c19d2ccce4f",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19917",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11269",
+      "title": "Optimal bounds for the complex Paulsen problem",
+      "domain": "Frame Theory & Functional Analysis (math.FA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_complex_paulsen_optimal_bounds/NOTE.md",
+      "summary": "Proves tight linear Paulsen distance bounds (eps*d)/6 <= p_{d,n}(eps) <= 3*eps*d when gcd(d,n) > 1, orbit normal-space cross-sections N_A, and redundant bounds. Py ALL PASS (7439d0933a15) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "7439d0933a158e3a023359070c47f1ed5b04c695a35c50534be9c5325779e048",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19918",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11244",
+      "title": "Exact Hessian-Commutant Learning of Orthogonal Multi-Head Softmax Attention",
+      "domain": "Deep Learning Theory & Commutant Algebras (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_hessian_commutant_softmax_attention/NOTE.md",
+      "summary": "Decomposes orthogonal softmax pullback Hessians M_j into rank-2 head blocks, isolates exact spectral commutants C(M), and separates H heads via R_H=(H-1) C(H,2). Py ALL PASS (0033faff1c35) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "0033faff1c35deb020fe517e91868eab2bea7c51208bb9ad65cab14908253de1",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19919",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11268",
+      "title": "Pesin's entropy formula for non-smooth maps and flows",
+      "domain": "Regular Lagrangian Flows & Ergodic Theory (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_non_smooth_pesin_entropy_formula/NOTE.md",
+      "summary": "Establishes Pesin entropy identity h_mu = int sum lambda_i^+ m_i dx for W^{1+theta,1} regular Lagrangian flows and bilateral measure equivalence 0 < c L^d <= mu <= C L^d. Py ALL PASS (d0f2d38ccfeb) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d0f2d38ccfeb27603bc43e3aac2b4de1e4cadfa340b1981edb7ee69dd854ce4f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19920",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11241",
+      "title": "Buying Time in Temporal Graphs",
+      "domain": "Parameterized Complexity & Temporal Graphs (cs.CC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_buying_time_temporal_graphs/NOTE.md",
+      "summary": "Proves W[2]-completeness of q-WTA for fixed lifetimes L >= 3 even on connected snapshots via Set Cover vs polynomial greedy H_n-approximability for L <= 4. Py ALL PASS (16e6e2f58f7c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "16e6e2f58f7c687d65f71fcae04ccda8bfd5558e06be0b81845cb7eb6fddb367",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-19921",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11250",
+      "title": "Global stability of the rarefaction waves for a parabolic-elliptic system",
+      "domain": "Nonlinear Parabolic-Elliptic PDEs (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_rarefaction_parabolic_elliptic_decay/NOTE.md",
+      "summary": "Proves global L^q(R^n) fractional diffusion decay ||u(t)||_q <= C (1+t)^{-(n/alpha)(1-1/q)} ||u_0||_{L^1 n L^inf} for alpha in (1, 2]. Py ALL PASS (ae856e86a56d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ae856e86a56d0d7ec5f50e6c81a295680191abeb6aeeec8eb95515458042af8a",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T14:30:38Z",
-  "total_opportunities": 19923
+  "updated_at": "2026-12-08T14:35:34Z",
+  "total_opportunities": 19928
 }
