@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T20:13:46Z",
+  "updated_utc": "2026-12-08T20:17:27Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -440411,8 +440411,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "de5f40623dca60f99a25fc02a23c582ec59431966be6183bcb0d0cdfd357b1c8"
+    },
+    {
+      "id": "LEM-2026-12-08-756947111",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11401",
+      "name": "ecComp_two_steps",
+      "statement": "Exact two-step affine composition law enabling logarithmic-depth parallel scan inference in probabilistic Event Calculus.",
+      "verifier": "contributions/2026-12-08_parallelised_event_calculus_tensor/verify_parallelised_event_calculus_tensor.py",
+      "lean_file": "contributions/2026-12-08_parallelised_event_calculus_tensor/lean/ParallelisedEventCalculusTensor.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "7a4200929da35549fb5ed5395dcc6958c5287e77bc327c83c20f27a97e7fbd03"
+    },
+    {
+      "id": "LEM-2026-12-08-802378812",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11407",
+      "name": "ratio_cross_cancel",
+      "statement": "Exact coupling-independent cross-cancellation of normalized cosmic birefringence ratios.",
+      "verifier": "contributions/2026-12-08_cosmic_birefringence_crosses_ratio/verify_cosmic_birefringence_crosses_ratio.py",
+      "lean_file": "contributions/2026-12-08_cosmic_birefringence_crosses_ratio/lean/CosmicBirefringenceCrossesRatio.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1ca359e4b2f7facd1a1d5433d9fadc329831eac7d99e93886b073c046d703a65"
+    },
+    {
+      "id": "LEM-2026-12-08-697977664",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11406",
+      "name": "exoGradNum_nonneg",
+      "statement": "Global nonnegativity and monotonicity of tilted exogenous residual objective gradients.",
+      "verifier": "contributions/2026-12-08_exomend_plugin_residual_drift/verify_exomend_plugin_residual_drift.py",
+      "lean_file": "contributions/2026-12-08_exomend_plugin_residual_drift/lean/ExomendPluginResidualDrift.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "abac95670eba0a2dcea0f55e148175a785a76c8a520723468ad57ec09712f06d"
+    },
+    {
+      "id": "LEM-2026-12-08-735184724",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11452",
+      "name": "ymField_antisymm",
+      "statement": "Exact non-Abelian antisymmetry of SU(2) Yang-Mills curvature under covariant index exchange and Lie bracket sign flip.",
+      "verifier": "contributions/2026-12-08_sphaleron_electroweak_yang_mills_curvature/verify_sphaleron_electroweak_yang_mills_curvature.py",
+      "lean_file": "contributions/2026-12-08_sphaleron_electroweak_yang_mills_curvature/lean/SphaleronElectroweakYangMillsCurvature.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1f4a410286a8d856df16c81b728827a41330b48a327a01954ad6a23f95aa16ee"
+    },
+    {
+      "id": "LEM-2026-12-08-644423145",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11403",
+      "name": "metric_gap_invariant",
+      "statement": "Exact cancellation of longitudinal gravitational potential Psi in the spatial-temporal conformal metric difference.",
+      "verifier": "contributions/2026-12-08_pbh_acoustic_horizon_threshold/verify_pbh_acoustic_horizon_threshold.py",
+      "lean_file": "contributions/2026-12-08_pbh_acoustic_horizon_threshold/lean/PbhAcousticHorizonThreshold.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "eff1beb61541da48343006025501d9a3d3b7763cde3e5516c326653f0628cc75"
     }
   ],
-  "updated_at": "2026-12-08T20:13:46Z",
-  "total_lemmas": 39405
+  "updated_at": "2026-12-08T20:17:27Z",
+  "total_lemmas": 39410
 }
