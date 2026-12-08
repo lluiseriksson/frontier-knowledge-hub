@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T16:53:34Z",
+  "updated_utc": "2026-12-08T16:59:51Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -189477,8 +189477,73 @@
       "certificate_sha256": "20eae0cfbcfdca6ee3361e5c573bc74fa397a713fc6ac45f2341087b6d314427",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20007",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10981",
+      "title": "Auditing and Extending Constant-Memory Hybrid Reasoning Models: Theory, Intervention-Based Diagnostics, and Transactional Serving on EdgeRock-4B",
+      "domain": "Machine Learning & Hybrid Recurrent Reasoning (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_edgerock_hybrid_memory_invariants/NOTE.md",
+      "summary": "Derives immutable top-K merge associativity, nondecreasing full-bank thresholds, and SO(2) RoPE relative-position bilinear invariants in constant-memory hybrid LLMs. Py ALL PASS (41837869e852) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "41837869e852e20def7f9457e41ecdb779038d9c8728db44f9bf21681ea3e3f0",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20008",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11151",
+      "title": "Multiobjective Aerodynamic DesignOptimization Across Operating Conditions with Decoupled Evaluations",
+      "domain": "Optimization, Control & Multiobjective GP Surrogates (math.OC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_multiobjective_gp_pareto_design/NOTE.md",
+      "summary": "Proves Schur-complement GP posterior variance reduction across decoupled operating conditions paired with partial-order Pareto dominance invariants. Py ALL PASS (20b2b21ed8fe) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "20b2b21ed8fecb81c0351f6154b3cc91a4d0ec611bc4bebd27bfaf9054186fd7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20009",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11162",
+      "title": "Actively Learned Residual Manifold Surrogates of Coupled Multidisciplinary Systems",
+      "domain": "Optimization, Control & Coupled Multidisciplinary Systems (math.OC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_residual_manifold_multidisciplinary/NOTE.md",
+      "summary": "Establishes zero-residual multidisciplinary fixed-point characterizations r_i(x, y) = y_i - f_i(x, y_{-i}) = 0 and Banach contraction geometric convergence. Py ALL PASS (19a63574e515) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "19a63574e51583801b3b017911b03eb45a7ca6a1bcaa9f6b4808b06ccbbb0af5",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20010",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11257",
+      "title": "Support Vector Machines as Degenerate Fermi and Bose Systems: Exclusion, Residual Entropy and Condensation in Margin Classifiers",
+      "domain": "Machine Learning & Statistical Mechanics Classifiers (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_svm_fermi_bose_exclusion/NOTE.md",
+      "summary": "Maps box-constrained SVM dual variables 0 <= alpha_i <= C onto Fermi-Dirac exclusion levels with complementary occupancy symmetry and Bose partition condensation. Py ALL PASS (63f08e6ff601) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "63f08e6ff60183df032c41f9ef23dbe59b432f81a78847fce31b10a5f9dc7d65",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20011",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11242",
+      "title": "Proving Nonidentifiability in Causal Inference and Missing Data Problems by Extending Elementary Constructions",
+      "domain": "Machine Learning & Causal Identifiability (stat.ML)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_causal_nonidentifiability_scm_pairs/NOTE.md",
+      "summary": "Constructs positive structural causal model pairs (M_1, M_2) matching joint observational distributions while separating do-interventions under DAG extensions. Py ALL PASS (f4554abb872a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f4554abb872a794109096950c2edcb4b57d8520fd7a9bcc23a56181193e11168",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T16:53:34Z",
-  "total_opportunities": 20013
+  "updated_at": "2026-12-08T16:59:51Z",
+  "total_opportunities": 20018
 }

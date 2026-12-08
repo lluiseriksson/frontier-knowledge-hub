@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T16:53:34Z",
+  "updated_utc": "2026-12-08T16:59:51Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -428461,8 +428461,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "20eae0cfbcfdca6ee3361e5c573bc74fa397a713fc6ac45f2341087b6d314427"
+    },
+    {
+      "id": "LEM-2026-12-08-298298925",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10981",
+      "name": "rotNormSq2_identity",
+      "statement": "(c*x - s*y)^2 + (s*x + c*y)^2 = (c^2 + s^2)*(x^2 + y^2) certifying exact SO(2) RoPE vector norm preservation.",
+      "verifier": "contributions/2026-12-08_edgerock_hybrid_memory_invariants/verify_edgerock_hybrid_memory_invariants.py",
+      "lean_file": "contributions/2026-12-08_edgerock_hybrid_memory_invariants/lean/EdgeRockHybridMemoryInvariants.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "41837869e852e20def7f9457e41ecdb779038d9c8728db44f9bf21681ea3e3f0"
+    },
+    {
+      "id": "LEM-2026-12-08-108007472",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11151",
+      "name": "weakDominates2_trans",
+      "statement": "weakDominates2 a1 a2 b1 b2 -> weakDominates2 b1 b2 c1 c2 -> weakDominates2 a1 a2 c1 c2 certifying Pareto frontier transitivity.",
+      "verifier": "contributions/2026-12-08_multiobjective_gp_pareto_design/verify_multiobjective_gp_pareto_design.py",
+      "lean_file": "contributions/2026-12-08_multiobjective_gp_pareto_design/lean/MultiobjectiveGpParetoDesign.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "20b2b21ed8fecb81c0351f6154b3cc91a4d0ec611bc4bebd27bfaf9054186fd7"
+    },
+    {
+      "id": "LEM-2026-12-08-616577096",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11162",
+      "name": "coupResidual_shift",
+      "statement": "coupResidual (y + shift) (fVal + shift) = coupResidual y fVal certifying affine residual invariance.",
+      "verifier": "contributions/2026-12-08_residual_manifold_multidisciplinary/verify_residual_manifold_multidisciplinary.py",
+      "lean_file": "contributions/2026-12-08_residual_manifold_multidisciplinary/lean/ResidualManifoldMultidisciplinary.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "19a63574e51583801b3b017911b03eb45a7ca6a1bcaa9f6b4808b06ccbbb0af5"
+    },
+    {
+      "id": "LEM-2026-12-08-292258814",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11257",
+      "name": "pauliBoxPoly_four_le_sq",
+      "statement": "4 * (a * (cap - a)) <= cap * cap certifying exact quadratic ceiling of Fermi-Dirac box exclusion.",
+      "verifier": "contributions/2026-12-08_svm_fermi_bose_exclusion/verify_svm_fermi_bose_exclusion.py",
+      "lean_file": "contributions/2026-12-08_svm_fermi_bose_exclusion/lean/SvmFermiBoseExclusion.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "63f08e6ff60183df032c41f9ef23dbe59b432f81a78847fce31b10a5f9dc7d65"
+    },
+    {
+      "id": "LEM-2026-12-08-924401484",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11242",
+      "name": "obsMixture_invariant_balanced_shift",
+      "statement": "obsMixture 1 (p0 + 3*d) 3 (p1 - d) = obsMixture 1 p0 3 p1 certifying observationally equivalent SCM perturbations.",
+      "verifier": "contributions/2026-12-08_causal_nonidentifiability_scm_pairs/verify_causal_nonidentifiability_scm_pairs.py",
+      "lean_file": "contributions/2026-12-08_causal_nonidentifiability_scm_pairs/lean/CausalNonidentifiabilityScmPairs.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f4554abb872a794109096950c2edcb4b57d8520fd7a9bcc23a56181193e11168"
     }
   ],
-  "updated_at": "2026-12-08T16:53:34Z",
-  "total_lemmas": 38335
+  "updated_at": "2026-12-08T16:59:51Z",
+  "total_lemmas": 38340
 }
