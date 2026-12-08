@@ -405281,6 +405281,66 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "12d73c4f917631a32a500183e04c24b3bee2c27490fd5237d169207da9c8d2d7"
+    },
+    {
+      "id": "LEM-2026-12-08-333317029",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.08455",
+      "name": "reduction_step_stays_ge_3k",
+      "statement": "4 * k <= n -> 3 * k <= reductionStep n k alongside aux_2k_plus_1_half_bound and variance_j2_eig_gt_j1 formalizes MMS inductive complement reductions.",
+      "verifier": "contributions/2026-12-08_mms_conjecture_proof/verify_mms_conjecture_proof.py",
+      "lean_file": "contributions/2026-12-08_mms_conjecture_proof/MmsConjectureProof",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "bb2d4782b997a40e15e0a9036183e5d3128b47769316b88e4b85c3612604aee0"
+    },
+    {
+      "id": "LEM-2026-12-08-333317030",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.08238",
+      "name": "pairs_plus_singletons_sum",
+      "statement": "k <= n -> n <= 2 * k -> 2 * pairsCount n k + singletonsCount n k = n alongside deficiency_parity_mod_2 and parity_lemma_gt_implies_ge_plus_2 formalizes conformability padding.",
+      "verifier": "contributions/2026-12-08_conformability_total_coloring/verify_conformability_total_coloring.py",
+      "lean_file": "contributions/2026-12-08_conformability_total_coloring/ConformabilityTotalColoring",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e8be2591224508198c020d686545e431c34d1ed617516724a09596671ddab46d"
+    },
+    {
+      "id": "LEM-2026-12-08-333317031",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.08266",
+      "name": "even_div4_zero_pairing",
+      "statement": "1 <= k -> (4 * k) ∣ (2 * k) ^ (4 * k - 1) alongside p_square_div_diff_forces_mod and carmichael_odd_condition formalizes Giuga parity & local divisibility.",
+      "verifier": "contributions/2026-12-08_giuga_primality_size_counting/verify_giuga_primality_size_counting.py",
+      "lean_file": "contributions/2026-12-08_giuga_primality_size_counting/GiugaPrimalitySizeCounting",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "54413c85afc488df42da7845f9269de06e4ed231c5307ad445b195baee38b6d7"
+    },
+    {
+      "id": "LEM-2026-12-08-333317032",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.08505",
+      "name": "j_invariant_relation_delta",
+      "statement": "(4921 : Int) ^ 3 - (-316781 : Int) ^ 2 = 16 * 1728 * 680625 alongside weierstrass_roots_transform and cremona_330e2_torsion_check formalizes the size-12 curve invariants.",
+      "verifier": "contributions/2026-12-08_eisenstein_pte_ideal_solutions/verify_eisenstein_pte_ideal_solutions.py",
+      "lean_file": "contributions/2026-12-08_eisenstein_pte_ideal_solutions/EisensteinPteIdealSolutions",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1f0ba61d6c5dce3bcb29530e6235047c568137e2afe0b3481eef5ec771a82550"
+    },
+    {
+      "id": "LEM-2026-12-08-333317033",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.08440",
+      "name": "integral_level_singular_weight",
+      "statement": "lv <= k -> lv + singVecHeightDiff k lv = k + 1 alongside sing_vec_r_lambda_pos and dual_shifted_level_sum formalizes admissible singular-vector weight offsets.",
+      "verifier": "contributions/2026-12-08_admissible_kz_kazhdan_lusztig/verify_admissible_kz_kazhdan_lusztig.py",
+      "lean_file": "contributions/2026-12-08_admissible_kz_kazhdan_lusztig/AdmissibleKzKazhdanLusztig",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "20d1d14f270072f8b2ed41b29b8158f3c9ac9f259197559850ed1337ea205021"
     }
   ],
   "updated_at": "2026-12-08T04:03:12Z",
