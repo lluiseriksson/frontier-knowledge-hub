@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T13:04:17Z",
+  "updated_utc": "2026-12-08T13:11:35Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -426421,8 +426421,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "5eb87d3bfd8f635a2f0c50149e7d057ee558d0c8d7098d3736e182131dc83fa1"
+    },
+    {
+      "id": "LEM-2026-12-08-814045351",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11480",
+      "name": "diag_desnanot_jacobi",
+      "statement": "adjPairDet a 0 0 y 0 e = 2 * a * symMatDet a 0 0 y 0 e establishing diagonal Desnanot-Jacobi resolvent factorization.",
+      "verifier": "contributions/2026-12-08_counting_d4_quartic_polynomials/verify_counting_d4_quartic_polynomials.py",
+      "lean_file": "contributions/2026-12-08_counting_d4_quartic_polynomials/lean/CountingD4QuarticPolynomials.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d5f73dca536c2742c50d65f156d1e748e659e96f2d8a3e34e744bd115d5b4c2d"
+    },
+    {
+      "id": "LEM-2026-12-08-376270682",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11479",
+      "name": "extreme_rank_gap_one",
+      "statement": "r + 1 = n -> kernelDimFromRank n r = 1 capturing the exact one-dimensional kernel characterization of extreme Bernoulli PMFs.",
+      "verifier": "contributions/2026-12-08_frechet_classes_bernoulli/verify_frechet_classes_bernoulli.py",
+      "lean_file": "contributions/2026-12-08_frechet_classes_bernoulli/lean/FrechetClassesBernoulli.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5c11d9d71ba0950d536212cd92d1c6bcd75d2fa41f42d479a69a630f9c40936b"
+    },
+    {
+      "id": "LEM-2026-12-08-674406404",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11461",
+      "name": "three_party_lifts_two_party",
+      "statement": "0 <= epsC -> twoPartyOtSum epsA epsB <= threePartyOtSum epsA epsB epsC lifting classical 2-party OT bounds to 3-party protocols.",
+      "verifier": "contributions/2026-12-08_quantum_advantage_oblivious_transfer/verify_quantum_advantage_oblivious_transfer.py",
+      "lean_file": "contributions/2026-12-08_quantum_advantage_oblivious_transfer/lean/QuantumAdvantageObliviousTransfer.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e3a7247564644e85625ed6529f1e59d94c19fad9242666e6f60813af58ab9901"
+    },
+    {
+      "id": "LEM-2026-12-08-141079670",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11469",
+      "name": "dim_ratio_strict_mono",
+      "statement": "1 <= n -> (n - 1) * (n + 1) < n * n proving strict monotonicity of normalized p-Laplacian dimension ratios.",
+      "verifier": "contributions/2026-12-08_neumann_eigenvalue_p_laplacian/verify_neumann_eigenvalue_p_laplacian.py",
+      "lean_file": "contributions/2026-12-08_neumann_eigenvalue_p_laplacian/lean/NeumannEigenvaluePLaplacian.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "16d3ff65d4c8e55bc08d311413f5e3e4c775172be7c1655f94574141b6d3f3e8"
+    },
+    {
+      "id": "LEM-2026-12-08-294446593",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11505",
+      "name": "atypicality_comm",
+      "statement": "atypicalityMax m n = atypicalityMax n m proving symmetry of maximal gl(m|n) atypicality.",
+      "verifier": "contributions/2026-12-08_categorical_complexity_glmn/verify_categorical_complexity_glmn.py",
+      "lean_file": "contributions/2026-12-08_categorical_complexity_glmn/lean/CategoricalComplexityGlmn.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "263640075710d366ed5e1cb04eeeaeedf19687110cc39497da39a803ad9d01a7"
     }
   ],
-  "updated_at": "2026-12-08T13:04:17Z",
-  "total_lemmas": 38165
+  "updated_at": "2026-12-08T13:11:35Z",
+  "total_lemmas": 38170
 }
