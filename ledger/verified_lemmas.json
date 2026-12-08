@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T13:44:18Z",
+  "updated_utc": "2026-12-08T13:48:50Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -426841,8 +426841,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "1daed483a4980e9b345be2f078369917bc800985bbd980c5d0abf1807ee1ccf4"
+    },
+    {
+      "id": "LEM-2026-12-08-190277426",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11396",
+      "name": "degree_d_gcd_chain_divides",
+      "statement": "a % g = 0 -> g * (a / g) = a encoding exact divisibility for KMW Grassmann scheme Fourier expectations.",
+      "verifier": "contributions/2026-12-08_low_degree_boolean_grassmann_graphs/verify_low_degree_boolean_grassmann_graphs.py",
+      "lean_file": "contributions/2026-12-08_low_degree_boolean_grassmann_graphs/lean/LowDegreeBooleanGrassmannGraphs.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b9d4ef98c97c4f5f78fdbb518536e91513b1e4c361b47795a019bf26eb741ca8"
+    },
+    {
+      "id": "LEM-2026-12-08-199675133",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11384",
+      "name": "det_subgroup_anti_wires",
+      "statement": "1 <= p -> n1 <= n2 -> detSubgroupOrderOdd p k n2 <= detSubgroupOrderOdd p k n1 bounding ancilla-free determinant groups.",
+      "verifier": "contributions/2026-12-08_arithmetic_clifford_cyclotomic_circuits/verify_arithmetic_clifford_cyclotomic_circuits.py",
+      "lean_file": "contributions/2026-12-08_arithmetic_clifford_cyclotomic_circuits/lean/ArithmeticCliffordCyclotomicCircuits.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "03f5c965137f3f0568004f6aca48d319e91bfe62f535bc8accde8e4779c6d378"
+    },
+    {
+      "id": "LEM-2026-12-08-760812342",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11387",
+      "name": "linearize_step_decrements",
+      "statement": "p + 1 <= degX -> linearizeDegreeX degX (p + 1) + 1 = linearizeDegreeX degX p proving step-by-step p-th linearization degree decrement.",
+      "verifier": "contributions/2026-12-08_vanishing_peirce_polynomials/verify_vanishing_peirce_polynomials.py",
+      "lean_file": "contributions/2026-12-08_vanishing_peirce_polynomials/lean/VanishingPeircePolynomials.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "bc49d82a64cc87a5f2f07e25e746c356a96b2a18af8dd45041e0fe0b0cb9ce43"
+    },
+    {
+      "id": "LEM-2026-12-08-753813397",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11386",
+      "name": "mixture_bounded_below",
+      "statement": "theta <= denom -> l1 <= l2 -> denom * l1 <= mixtureNum theta l1 l2 denom establishing minimax vertex optimality for reliability mixtures.",
+      "verifier": "contributions/2026-12-08_bayesian_reliability_continual_learning/verify_bayesian_reliability_continual_learning.py",
+      "lean_file": "contributions/2026-12-08_bayesian_reliability_continual_learning/lean/BayesianReliabilityContinualLearning.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ef813d13dd20a121d298d6cf9d482fefd2b6aaa820af8fc952a3de37dac6d855"
+    },
+    {
+      "id": "LEM-2026-12-08-278075386",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11382",
+      "name": "unified_upper_tight_at_n2_d1",
+      "statement": "unifiedUpperNum 2 1 = 3 * unifiedUpperDen proving exact attainment of the unified fewnomial bound (3/2) 2^{C(d,2)} n^d = 3 at (n,d)=(2,1).",
+      "verifier": "contributions/2026-12-08_positive_roots_fewnomial_systems/verify_positive_roots_fewnomial_systems.py",
+      "lean_file": "contributions/2026-12-08_positive_roots_fewnomial_systems/lean/PositiveRootsFewnomialSystems.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3221feaaa1c6478f11d32611a94d6c25ed468a6ae7c8b545e883fb163ec1af53"
     }
   ],
-  "updated_at": "2026-12-08T13:44:18Z",
-  "total_lemmas": 38200
+  "updated_at": "2026-12-08T13:48:50Z",
+  "total_lemmas": 38205
 }
