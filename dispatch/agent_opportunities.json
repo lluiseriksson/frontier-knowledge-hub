@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T19:49:10Z",
+  "updated_utc": "2026-12-08T19:53:17Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -195497,8 +195497,73 @@
       "certificate_sha256": "93412e004a9a719b65d4085cac7c3ca95bf4c467c5ecf2252bbf1ae319b4c17f",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20607",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11476",
+      "title": "Optimal-Value Estimation in Linear Bandits: Geometry, Randomization, and Adaptivity",
+      "domain": "Linear Bandits & Convex Support Geometry (cs.LG, stat.ML)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_linear_bandit_support_function/NOTE.md",
+      "summary": "Verifies linear bandit support function subadditivity, positive scaling, cube L1 equivalence, and degree-2 Chebyshev proxy error 1/8. Py ALL PASS (aa3bd306abe1) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "aa3bd306abe154b5adb3ff17a8f396eaac7c167af046e55713820d57b57d36a9",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20608",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11475",
+      "title": "Dark matter as an isopartner of normal matter",
+      "domain": "BSM Gauge Quantization & Dark Isopartners (hep-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_isopartner_hypercharge_quantization/NOTE.md",
+      "summary": "Verifies exact generalized U(1) quantization Q = T3L + T3H + X, dark charge D = T3H + M, and Q - D gap conservation across SM/DM multiplets. Py ALL PASS (fa8677d74ec0) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "fa8677d74ec08e92ba38141995d7cf17d08e1303c1db21f04a336d727b9fe704",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20609",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11472",
+      "title": "Suppressed Visual Representations Resurge via Knowledge Internalization in Multimodal Reinforcement Learning",
+      "domain": "Safe Multimodal RL & Control Barrier Functions (cs.CV, cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_cbf_multimodal_action_filter/NOTE.md",
+      "summary": "Verifies discrete-time control barrier forward-invariance h(x') >= (1 - alpha) h(x) >= 0 under psi(x, a) >= 0 fallback filter. Py ALL PASS (67b201d873fa) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "67b201d873fad6f317f477278905e37d1b9f9711141878a86f232311f122f49a",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20610",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11470",
+      "title": "One Character at a Time: Frustratingly Simple and Cost-Efficient Black-Box Model Equality Testing",
+      "domain": "Black-Box Model Equality Testing & Softmax Invariance (cs.LG, cs.CR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_model_equality_flip_probability/NOTE.md",
+      "summary": "Verifies paired Bernoulli disagreement rate r in [0, 1], squared separation bound r >= (p0 - p1)^2, and column-shift softmax logit invariance. Py ALL PASS (f3008ec70eff) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f3008ec70eff9c30046d82fba34c270d888818ced52203f4eca7e7e109f1ea67",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20611",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11466",
+      "title": "Syntheto: Optimizing the Utility of Differentially Private Synthetic Text with Pipeline Search",
+      "domain": "Differential Privacy Search & Synthetic Text Calibration (cs.CR, cs.CL, stat.ML)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_dp_search_budget_privacy_bounds/NOTE.md",
+      "summary": "Verifies truncated geometric search expectation E[K] in [1, eta], proposal likelihood ratio band c*pi0 <= pi_j <= C*pi0, and delta composition m C delta_c. Py ALL PASS (b2cde7aa2282) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b2cde7aa2282e9f535ad3725e2f6c0648a17f2a9800f303abe44f14f51361979",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T19:49:10Z",
-  "total_opportunities": 20613
+  "updated_at": "2026-12-08T19:53:17Z",
+  "total_opportunities": 20618
 }

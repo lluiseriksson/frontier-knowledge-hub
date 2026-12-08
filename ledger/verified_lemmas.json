@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T19:49:10Z",
+  "updated_utc": "2026-12-08T19:53:17Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -440111,8 +440111,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "93412e004a9a719b65d4085cac7c3ca95bf4c467c5ecf2252bbf1ae319b4c17f"
+    },
+    {
+      "id": "LEM-2026-12-08-782286573",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11476",
+      "name": "sup2_subadd",
+      "statement": "Subadditivity and positive homogeneity of convex linear bandit support functions.",
+      "verifier": "contributions/2026-12-08_linear_bandit_support_function/verify_linear_bandit_support_function.py",
+      "lean_file": "contributions/2026-12-08_linear_bandit_support_function/lean/LinearBanditSupportFunction.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "aa3bd306abe154b5adb3ff17a8f396eaac7c167af046e55713820d57b57d36a9"
+    },
+    {
+      "id": "LEM-2026-12-08-718574330",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11475",
+      "name": "qCharge_diff_dCharge",
+      "statement": "Exact Gell-Mann-Nishijima electric-vs-dark U(1) charge difference conservation.",
+      "verifier": "contributions/2026-12-08_isopartner_hypercharge_quantization/verify_isopartner_hypercharge_quantization.py",
+      "lean_file": "contributions/2026-12-08_isopartner_hypercharge_quantization/lean/IsopartnerHyperchargeQuantization.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "fa8677d74ec08e92ba38141995d7cf17d08e1303c1db21f04a336d727b9fe704"
+    },
+    {
+      "id": "LEM-2026-12-08-414204462",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11472",
+      "name": "cbf_next_nonneg",
+      "statement": "Discrete control barrier forward-invariance h(x') >= (1 - alpha) h(x) >= 0 under fallback safety filter.",
+      "verifier": "contributions/2026-12-08_cbf_multimodal_action_filter/verify_cbf_multimodal_action_filter.py",
+      "lean_file": "contributions/2026-12-08_cbf_multimodal_action_filter/lean/CbfMultimodalActionFilter.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "67b201d873fad6f317f477278905e37d1b9f9711141878a86f232311f122f49a"
+    },
+    {
+      "id": "LEM-2026-12-08-425820227",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11470",
+      "name": "flipNum_diff_sq_gap",
+      "statement": "Exact polynomial discrepancy identity confirming paired disagreement rate r >= (p0 - p1)^2.",
+      "verifier": "contributions/2026-12-08_model_equality_flip_probability/verify_model_equality_flip_probability.py",
+      "lean_file": "contributions/2026-12-08_model_equality_flip_probability/lean/ModelEqualityFlipProbability.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f3008ec70eff9c30046d82fba34c270d888818ced52203f4eca7e7e109f1ea67"
+    },
+    {
+      "id": "LEM-2026-12-08-603949357",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11466",
+      "name": "deltaComp_ge_dc",
+      "statement": "Monotone privacy failure composition delta = m C delta_c >= delta_c under proposal ratio bounds.",
+      "verifier": "contributions/2026-12-08_dp_search_budget_privacy_bounds/verify_dp_search_budget_privacy_bounds.py",
+      "lean_file": "contributions/2026-12-08_dp_search_budget_privacy_bounds/lean/DpSearchBudgetPrivacyBounds.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b2cde7aa2282e9f535ad3725e2f6c0648a17f2a9800f303abe44f14f51361979"
     }
   ],
-  "updated_at": "2026-12-08T19:49:10Z",
-  "total_lemmas": 39380
+  "updated_at": "2026-12-08T19:53:17Z",
+  "total_lemmas": 39385
 }
