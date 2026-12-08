@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T18:26:53Z",
+  "updated_utc": "2026-12-08T18:31:31Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -190452,8 +190452,73 @@
       "certificate_sha256": "985a717ebd720e36704099d436485963c2bef874bf8d7875603cbe43b3417dde",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20082",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11540",
+      "title": "Spinning Sidewinding: Gravity-Assisted Rolling for Rapid Snake Robot Locomotion",
+      "domain": "Bio-Inspired Locomotion & Quadrature Kinematics (cs.RO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_snake_robot_sidewinding_phase/NOTE.md",
+      "summary": "Verifies elliptic quadrature rolling conservation (alpha_y/A_y)^2 + (alpha_p/A_p)^2 = 1 and discrete rotational-orbit wave orthogonality. Py ALL PASS (d4ed033745e2) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d4ed033745e2dec3f85f7b588081c701910e27c5d013ffa0cd9cd82b0906f46d",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20083",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11542",
+      "title": "Learning from Relative Difficulty: Reducing the Sample-Noise Confound in Diffusion Models",
+      "domain": "Diffusion Flow Matching & Confound Mitigation (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_diffusion_relative_difficulty_confound/NOTE.md",
+      "summary": "Verifies linear rectified-flow constant velocity u_t = eps - x_0 and delta-clamped scale-invariant relative pair difficulty Delta_k. Py ALL PASS (00d4787a7f7c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "00d4787a7f7c772139622b43aa445555566fa58857e48f7fef6c9d56f6d8dde6",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20084",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11544",
+      "title": "A matrix-free differentiable framework for soft elastohydrodynamic lubrication",
+      "domain": "Soft Elastohydrodynamics & Finite-Volume PDEs (physics.flu-dyn)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_soft_ehl_harmonic_reynolds_flux/NOTE.md",
+      "summary": "Verifies harmonic face mobility HM-AM inequality min(h^3) <= m_e <= AM(h^3), 2D finite-volume flux telescoping, and symmetric compliance inner products. Py ALL PASS (e3760ae9c70c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e3760ae9c70c74551bef6957a488315e7798bd0f84c73a208f5a8be0f554a63e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20085",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11545",
+      "title": "SpyCraft: Learning Image Retouching Agents through Asymmetric-Information Self-Play",
+      "domain": "Asymmetric Self-Play & Unbiased EMA Baselines (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_spycraft_geometric_crafteval_bias/NOTE.md",
+      "summary": "Verifies exact EMA zero-initialization debiasing b^{(t)}/(1 - lambda^t) = R on stationary rewards and CraftEval 4-way AM-GM bounds. Py ALL PASS (e8e1effd3fa7) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e8e1effd3fa735373c532e4c72ea8c5083608735aa4e8c387a12196252c86715",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20086",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11546",
+      "title": "Surface-Structured Deformation Graphs for Dynamic 3D Gaussian Splatting in Colonoscopy",
+      "domain": "Dynamic 3DGS Deformation & Bhattacharyya Metrics (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_colonoscopy_deformation_bhattacharyya_overlap/NOTE.md",
+      "summary": "Verifies Bhattacharyya support overlap s_ij in [0, 1], strictly positive regularized edge stiffness h_ij in [eps_s, 1], and volume-rendered depth enclosure. Py ALL PASS (244a8299f546) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "244a8299f5463ed0c4f1daadcdb3aee39ef755e0422cb33c0a5b46d0a4a964fc",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T18:26:53Z",
-  "total_opportunities": 20088
+  "updated_at": "2026-12-08T18:31:31Z",
+  "total_opportunities": 20093
 }

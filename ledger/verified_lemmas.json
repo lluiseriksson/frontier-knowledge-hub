@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T18:26:53Z",
+  "updated_utc": "2026-12-08T18:31:31Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -429361,8 +429361,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "985a717ebd720e36704099d436485963c2bef874bf8d7875603cbe43b3417dde"
+    },
+    {
+      "id": "LEM-2026-12-08-858002503",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11540",
+      "name": "orbit_quad_dot_zero",
+      "statement": "Exact quadrature sin*cos cancellation across rotational 4-orbit snake sidewinding gaits.",
+      "verifier": "contributions/2026-12-08_snake_robot_sidewinding_phase/verify_snake_robot_sidewinding_phase.py",
+      "lean_file": "contributions/2026-12-08_snake_robot_sidewinding_phase/lean/SnakeRobotSidewindingPhase.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d4ed033745e2dec3f85f7b588081c701910e27c5d013ffa0cd9cd82b0906f46d"
+    },
+    {
+      "id": "LEM-2026-12-08-254344466",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11542",
+      "name": "flowPoint_diff_factor",
+      "statement": "Exact constant-velocity algebraic identity x_{t2} - x_{t1} = (t2 - t1)*(eps - x_0) along rectified flows.",
+      "verifier": "contributions/2026-12-08_diffusion_relative_difficulty_confound/verify_diffusion_relative_difficulty_confound.py",
+      "lean_file": "contributions/2026-12-08_diffusion_relative_difficulty_confound/lean/DiffusionRelativeDifficultyConfound.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "00d4787a7f7c772139622b43aa445555566fa58857e48f7fef6c9d56f6d8dde6"
+    },
+    {
+      "id": "LEM-2026-12-08-958033399",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11544",
+      "name": "flux_telescoping_three",
+      "statement": "Exact discrete finite-volume Reynolds flux cancellation across adjacent lubrication grid cells.",
+      "verifier": "contributions/2026-12-08_soft_ehl_harmonic_reynolds_flux/verify_soft_ehl_harmonic_reynolds_flux.py",
+      "lean_file": "contributions/2026-12-08_soft_ehl_harmonic_reynolds_flux/lean/SoftEhlHarmonicReynoldsFlux.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e3760ae9c70c74551bef6957a488315e7798bd0f84c73a208f5a8be0f554a63e"
+    },
+    {
+      "id": "LEM-2026-12-08-113807191",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11545",
+      "name": "ema_weight_complement_one",
+      "statement": "Inductive complement identity lam*(1 - lam^k) + (1 - lam) = 1 - lam^{k+1} certifying unbiased EMA baselines.",
+      "verifier": "contributions/2026-12-08_spycraft_geometric_crafteval_bias/verify_spycraft_geometric_crafteval_bias.py",
+      "lean_file": "contributions/2026-12-08_spycraft_geometric_crafteval_bias/lean/SpycraftGeometricCraftevalBias.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e8e1effd3fa735373c532e4c72ea8c5083608735aa4e8c387a12196252c86715"
+    },
+    {
+      "id": "LEM-2026-12-08-773629343",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11546",
+      "name": "hScale_pos",
+      "statement": "Strict positivity and [eps_s, 1] enclosure of Bhattacharyya-regularized deformation edge stiffness.",
+      "verifier": "contributions/2026-12-08_colonoscopy_deformation_bhattacharyya_overlap/verify_colonoscopy_deformation_bhattacharyya_overlap.py",
+      "lean_file": "contributions/2026-12-08_colonoscopy_deformation_bhattacharyya_overlap/lean/ColonoscopyDeformationBhattacharyyaOverlap.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "244a8299f5463ed0c4f1daadcdb3aee39ef755e0422cb33c0a5b46d0a4a964fc"
     }
   ],
-  "updated_at": "2026-12-08T18:26:53Z",
-  "total_lemmas": 38410
+  "updated_at": "2026-12-08T18:31:31Z",
+  "total_lemmas": 38415
 }
