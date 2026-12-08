@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T21:00:13Z",
+  "updated_utc": "2026-12-08T21:05:49Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -196602,8 +196602,73 @@
       "certificate_sha256": "e6696c40b02d1567395b58c69b75c936e2ef561cb921628aa75526d6ff04dac5",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20692",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11259",
+      "title": "OSG: Training-Free Objectness, Semantics, and Geometry Fusion for Zero-Shot Referring Expression Comprehension",
+      "domain": "Zero-Shot Referring Expression Fusion & Rank Concordance (cs.CV, cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_osg_kendall_distinctiveness_fusion/NOTE.md",
+      "summary": "Verifies candidate score distinctiveness D_m = max s - mean s >= 0, shift invariance, and Kendall rank independence bounds. Py ALL PASS (53b0194f28c6) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "53b0194f28c66fc4e43a83315323690f4ea54a1b597b0b042b1d1c6bd639f4e3",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20693",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11253",
+      "title": "Cosmological Constraints from Two-Point Clustering Statistics with Multiple Radial Binning Windows",
+      "domain": "Cosmological Two-Point Correlation Estimators (astro-ph.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_landy_szalay_variance_estimator/NOTE.md",
+      "summary": "Verifies Landy-Szalay baseline cancellation DD - 2DR + RR = (D - R)^2 >= 0 and exact Poisson unclustered vanishing. Py ALL PASS (6071b272fe6c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "6071b272fe6cd7160ba8e6d0b30b2e411e4fff38cdd5b1bf0db8c65b94ce6c80",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20694",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11251",
+      "title": "Cross-Token Linear Adapter Modules for Efficient Text-to-Image Finetuning of Diffusion Transformers",
+      "domain": "Diffusion Transformer Linear Adapters & Gated Delta Rules (cs.CV, cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_gated_delta_rule_adjoint/NOTE.md",
+      "summary": "Verifies equivalence alpha S(1 - beta) + beta v = alpha S + beta(v - alpha S) and exact residual contraction (1 - beta)(v - alpha S). Py ALL PASS (5a790519eda3) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "5a790519eda3db6e31a6ab9d4a46a6c01bf66d469a92f99f05185b36b4d8c638",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20695",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11260",
+      "title": "LOL: A Lightweight Vision Backbone with Overview-Guided Context Integration",
+      "domain": "Vision Backbones & Overview-Focus Joint Attention (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_overview_focus_sequence_concat/NOTE.md",
+      "summary": "Verifies overview-focus concatenated sequence attention partition (N_o + N_f)^2 = N_o^2 + 2 N_o N_f + N_f^2 and auxiliary loss dominance. Py ALL PASS (8478d45b2b2e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "8478d45b2b2e70c5b4d9fd9831001c7380553c37bd70963ef7771ae44e9ad848",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-20696",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11254",
+      "title": "Unpolarized, Helicity, and Transversity TMDPDFs of Proton: Lattice QCD results with Chiral Fermions at Physical Quark Masses",
+      "domain": "Lattice QCD Proton TMDPDF Spin Projectors (hep-lat, hep-ph, nucl-th)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_dirac_projector_tmdpdf_idempotence/NOTE.md",
+      "summary": "Verifies Clifford Dirac spin projector idempotence P_+^2 = P_+, orthogonality P_+ P_- = 0, and trace norm factorization. Py ALL PASS (eaa43eada443) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "eaa43eada443914ba25771ebf3ab4b0ca229de4c8e66239d76a24ec38a2fd98e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T21:00:13Z",
-  "total_opportunities": 20698
+  "updated_at": "2026-12-08T21:05:49Z",
+  "total_opportunities": 20703
 }

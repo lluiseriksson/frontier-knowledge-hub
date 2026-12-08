@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T21:00:13Z",
+  "updated_utc": "2026-12-08T21:05:49Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -441131,8 +441131,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "e6696c40b02d1567395b58c69b75c936e2ef561cb921628aa75526d6ff04dac5"
+    },
+    {
+      "id": "LEM-2026-12-08-376482012",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11259",
+      "name": "distinct3_nonneg",
+      "statement": "Non-negativity and uniform translation invariance of OSG candidate distinctiveness gap D_m = max s - mean s.",
+      "verifier": "contributions/2026-12-08_osg_kendall_distinctiveness_fusion/verify_osg_kendall_distinctiveness_fusion.py",
+      "lean_file": "contributions/2026-12-08_osg_kendall_distinctiveness_fusion/lean/OsgKendallDistinctivenessFusion.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "53b0194f28c66fc4e43a83315323690f4ea54a1b597b0b042b1d1c6bd639f4e3"
+    },
+    {
+      "id": "LEM-2026-12-08-953354202",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11253",
+      "name": "lsNum_separable_eq_sq",
+      "statement": "Exact factorization DD - 2 DR + RR = (D - R)^2 establishing Landy-Szalay Poisson baseline cancellation.",
+      "verifier": "contributions/2026-12-08_landy_szalay_variance_estimator/verify_landy_szalay_variance_estimator.py",
+      "lean_file": "contributions/2026-12-08_landy_szalay_variance_estimator/lean/LandySzalayVarianceEstimator.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6071b272fe6cd7160ba8e6d0b30b2e411e4fff38cdd5b1bf0db8c65b94ce6c80"
+    },
+    {
+      "id": "LEM-2026-12-08-626911142",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11251",
+      "name": "gdr_two_forms_eq",
+      "statement": "Exact algebraic equivalence of gated convex-blend and residual-delta update forms in linear DiT adapters.",
+      "verifier": "contributions/2026-12-08_gated_delta_rule_adjoint/verify_gated_delta_rule_adjoint.py",
+      "lean_file": "contributions/2026-12-08_gated_delta_rule_adjoint/lean/GatedDeltaRuleAdjoint.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5a790519eda3db6e31a6ab9d4a46a6c01bf66d469a92f99f05185b36b4d8c638"
+    },
+    {
+      "id": "LEM-2026-12-08-519411485",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11260",
+      "name": "jointAttnPairs_eq_decomp",
+      "statement": "Exact block decomposition (N_o + N_f)^2 = N_o^2 + 2 N_o N_f + N_f^2 for overview-focus joint self-attention.",
+      "verifier": "contributions/2026-12-08_overview_focus_sequence_concat/verify_overview_focus_sequence_concat.py",
+      "lean_file": "contributions/2026-12-08_overview_focus_sequence_concat/lean/OverviewFocusSequenceConcat.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "8478d45b2b2e70c5b4d9fd9831001c7380553c37bd70963ef7771ae44e9ad848"
+    },
+    {
+      "id": "LEM-2026-12-08-415532780",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11254",
+      "name": "dNorm_split_proj",
+      "statement": "Exact spin-projector norm factorization (a + b)(a - b) = a^2 - b^2 in the Lattice QCD Dirac projector algebra.",
+      "verifier": "contributions/2026-12-08_dirac_projector_tmdpdf_idempotence/verify_dirac_projector_tmdpdf_idempotence.py",
+      "lean_file": "contributions/2026-12-08_dirac_projector_tmdpdf_idempotence/lean/DiracProjectorTmdpdfIdempotence.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "eaa43eada443914ba25771ebf3ab4b0ca229de4c8e66239d76a24ec38a2fd98e"
     }
   ],
-  "updated_at": "2026-12-08T21:00:13Z",
-  "total_lemmas": 39465
+  "updated_at": "2026-12-08T21:05:49Z",
+  "total_lemmas": 39470
 }
