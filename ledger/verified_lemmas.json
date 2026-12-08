@@ -404801,6 +404801,66 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "820ea7188c5f29fedfd2b135daab21b690eccc382511f147bed9918b2caf6efb"
+    },
+    {
+      "id": "LEM-2026-12-08-333316989",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.09129",
+      "name": "langmuir_strictly_below_saturation",
+      "statement": "1 <= s0 -> 1 <= k_co -> 1 < one_plus_gamma -> s0 * (k_co + one_plus_gamma * r_co) < (s0 * one_plus_gamma) * (k_co + r_co).",
+      "verifier": "contributions/2026-12-08_co2_ice_segregation/verify_co2_ice_segregation.py",
+      "lean_file": "contributions/2026-12-08_co2_ice_segregation/Co2IceSegregation",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "741cbf059d48b89a32b1ad397f7307103aefe4f97aeb3c953596a7c17c02bb6a"
+    },
+    {
+      "id": "LEM-2026-12-08-333316990",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.09222",
+      "name": "balanced_type_weight_equality",
+      "statement": "1 <= q1 -> 1 <= q2 -> q1 / q1 = q2 / q2 with fewer_types_higher_per_type_share formally verifies observation-type balancing.",
+      "verifier": "contributions/2026-12-08_deepehr_icu_foundation/verify_deepehr_icu_foundation.py",
+      "lean_file": "contributions/2026-12-08_deepehr_icu_foundation/DeepehrIcuFoundation",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c8d2142d8e6a89f8f159d43a969c944356d80463bb1f079b482cc89ca747a3a1"
+    },
+    {
+      "id": "LEM-2026-12-08-333316991",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.09139",
+      "name": "extrusion_clamp_within_bounds",
+      "statement": "20 <= clampExtrusion e /\\ clampExtrusion e <= 250 alongside under_extrusion_polarity certifies hardware safety bounds constructively.",
+      "verifier": "contributions/2026-12-08_bioprinting_rl_control/verify_bioprinting_rl_control.py",
+      "lean_file": "contributions/2026-12-08_bioprinting_rl_control/BioprintingRlControl",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "19d195fc07b58cb9087fc9094e89e7aa34d062387bb1834f094087c5e8a8c0a5"
+    },
+    {
+      "id": "LEM-2026-12-08-333316992",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.09218",
+      "name": "strict_shrink_when_outliers_present",
+      "statement": "1 <= out_cnt -> pruneCount keep_cnt out_cnt < keep_cnt + out_cnt certifies finite fixed-point termination of Gaze_Loc.",
+      "verifier": "contributions/2026-12-08_xr_gaze_group_pairing/verify_xr_gaze_group_pairing.py",
+      "lean_file": "contributions/2026-12-08_xr_gaze_group_pairing/XrGazeGroupPairing",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d4a2924fed70c959b3d87519e20f01060997a5e0856488e4ca3da2cffe4bfc88"
+    },
+    {
+      "id": "LEM-2026-12-08-333316993",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.09751",
+      "name": "accept_preserves_ber_cap",
+      "statement": "acceptUpdate b_new b_cap f_new f_old = true -> b_new <= b_cap /\\ f_new < f_old certifies constrained compute-reducing self-evolution.",
+      "verifier": "contributions/2026-12-08_agentic_self_evolving_wireless/verify_agentic_self_evolving_wireless.py",
+      "lean_file": "contributions/2026-12-08_agentic_self_evolving_wireless/AgenticSelfEvolvingWireless",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3334f30d7c32546378c76ee440a1ab6e1e961da3c609d317413978b440892f29"
     }
   ],
   "updated_at": "2026-12-08T04:03:12Z",
