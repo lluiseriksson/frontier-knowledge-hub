@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T15:51:03Z",
+  "updated_utc": "2026-12-08T15:56:26Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -428101,8 +428101,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "cfeb268378e21abcae4b14ffc832515e0eb73e3f6e4bd28cc730aeec578aab82"
+    },
+    {
+      "id": "LEM-2026-12-08-186155434",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10925",
+      "name": "pell_identity_unit_square",
+      "statement": "pellNorm (m + 2*n) (m + n) = -pellNorm m n preserving unit Pell Diophantine stability across Z + Z*sqrt(2).",
+      "verifier": "contributions/2026-12-08_quasiperiodic_gravity_capillary_waves/verify_quasiperiodic_gravity_capillary_waves.py",
+      "lean_file": "contributions/2026-12-08_quasiperiodic_gravity_capillary_waves/lean/QuasiperiodicGravityCapillaryWaves.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9453b47ac5dc4ae0daa4c163eb95a25dca71f55df736d441d44eb1e895112cd1"
+    },
+    {
+      "id": "LEM-2026-12-08-634599676",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10915",
+      "name": "barrier_nondecreasing_step",
+      "statement": "b <= x0 + t0 -> -dt <= u*dt -> b <= x1 + t1 establishing moving hyperplane barriers for bounded-speed swimmers.",
+      "verifier": "contributions/2026-12-08_turbulence_feeble_fish_reachability/verify_turbulence_feeble_fish_reachability.py",
+      "lean_file": "contributions/2026-12-08_turbulence_feeble_fish_reachability/lean/TurbulenceFeebleFishReachability.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ea3fb1d89f0bd81a215290c635ddd9e76d726e9daab51c59009135174b624261"
+    },
+    {
+      "id": "LEM-2026-12-08-605245752",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10930",
+      "name": "regimeOne_p_lt_two",
+      "statement": "regimeOne q p a D -> p < 2 * D certifying exponent admissibility in inertial Tikhonov optimization.",
+      "verifier": "contributions/2026-12-08_inertial_tikhonov_strong_convergence/verify_inertial_tikhonov_strong_convergence.py",
+      "lean_file": "contributions/2026-12-08_inertial_tikhonov_strong_convergence/lean/InertialTikhonovStrongConvergence.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a041db27d3f8b05500b44f6eea44648c1c3089cdb664209620bc60e2fb0f547c"
+    },
+    {
+      "id": "LEM-2026-12-08-349936635",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10941",
+      "name": "dirichlet_series_monotone_conv",
+      "statement": "0 <= z1 -> z1 <= z2 -> p + z1*z1 <= p + z2*z2 verifying quadratic Catalan generating series monotonicity.",
+      "verifier": "contributions/2026-12-08_prime_leaf_tree_multiplication/verify_prime_leaf_tree_multiplication.py",
+      "lean_file": "contributions/2026-12-08_prime_leaf_tree_multiplication/lean/PrimeLeafTreeMultiplication.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "502935bd1d7016a46bc3df91aef8f765d11c87544dab91094f65d4e87b144278"
+    },
+    {
+      "id": "LEM-2026-12-08-175249085",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.10926",
+      "name": "depol_semigroup_compose",
+      "statement": "D*D - (D-P1)*(D-P2) = D*P1 + D*P2 - P1*P2 certifying exact semigroup closure of qudit depolarizing channels.",
+      "verifier": "contributions/2026-12-08_quantum_secret_sharing_depolarizing/verify_quantum_secret_sharing_depolarizing.py",
+      "lean_file": "contributions/2026-12-08_quantum_secret_sharing_depolarizing/lean/QuantumSecretSharingDepolarizing.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2de3136a6dab2940c31b6bd164d73af7e429960dec655993cc9cdcd767e83106"
     }
   ],
-  "updated_at": "2026-12-08T15:51:03Z",
-  "total_lemmas": 38305
+  "updated_at": "2026-12-08T15:56:26Z",
+  "total_lemmas": 38310
 }
