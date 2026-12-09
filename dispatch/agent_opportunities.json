@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T12:19:08Z",
+  "updated_utc": "2026-12-09T12:30:17Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -210892,8 +210892,73 @@
       "certificate_sha256": "4023b702686e8e9c713a34a6ac56271a0c8fc8a4db4cf45358cd2250349d8ae3",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22202",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10859",
+      "title": "Recovering Predictions without Regretting Decisions: A Cone-constrained Prediction Recovery for Decision-Focused Learning",
+      "domain": "Cone-Constrained Decision-Focused Learning & Regret Recovery (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_dfl_cone_regret_bound/NOTE.md",
+      "summary": "Verifies normal-cone optimality regret lower bound M_irr >= R^2 / (2 D_Z^2) via exact Lagrange Cauchy-Schwarz identity and orthogonal cone projection. Py ALL PASS (4248451c7306) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "4248451c730696fa04462fd047f56b5386284a48ce61151ca023163dd4c25439",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22203",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10857",
+      "title": "Proximal Actor-Critic",
+      "domain": "Proximal Actor-Critic Pinsker Trajectory Value Bounds (cs.LG, cs.AI, cs.CL)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_proximal_actor_critic_pinsker/NOTE.md",
+      "summary": "Verifies Pinsker policy-step value difference bound 2*(V_k - V_{k-1})^2 <= D_KL, two-step chaining, and critic Bregman minimum. Py ALL PASS (025e04420f43) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "025e04420f438c901d227fe22e46dbe6b3f025705afdf0899ab90fcaadb8b601",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22204",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10856",
+      "title": "Metric characterizations of Transport Trace Divergences",
+      "domain": "Bures-Wasserstein & Transport Trace Divergences (math.FA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_bures_wasserstein_trace_div/NOTE.md",
+      "summary": "Verifies Bures-Wasserstein trace divergence BW^2 = Tr(A)+Tr(B)-2F(A,B) = ||X-Y||_F^2 >= 0 and variational fidelity infimum. Py ALL PASS (d35c054bc52d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d35c054bc52d7eae84cba35097b95051b0e05b9bd2d238050c3e895c5eeecb95",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22205",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10855",
+      "title": "Epicyclic Dynamics and Stability of Particle Motion in Wormhole Spacetime",
+      "domain": "Hernquist Dark-Matter Wormhole Epicyclic Stability (gr-qc)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_hernquist_wormhole_epicyclic/NOTE.md",
+      "summary": "Verifies Hernquist enclosed-mass identity M(r) = M_inf * r^2/(a+r)^2 < M_inf, exact radial monotonicity, and wormhole flare-out metric. Py ALL PASS (0d3b31ee362e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "0d3b31ee362e31b8f85426fbf36af56a52691e6f2b9b7b1dd63b48fb9ba6fd02",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22206",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10854",
+      "title": "Pattern formation driven by non-local intra- and interspecific competition in two-population systems",
+      "domain": "Non-Local Intra/Interspecific Competition Turing Patterns (nlin.PS, math.AP, nlin.AO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_nonlocal_turing_dispersion/NOTE.md",
+      "summary": "Verifies non-local competition dispersion threshold D > D_max spectral stability and negative Fourier kernel Turing instability necessity. Py ALL PASS (4494d7b0842c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "4494d7b0842c69ee2ae415712aea05c56ed209eda437e0227a5062d2338538fc",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T12:19:08Z",
-  "total_opportunities": 22208
+  "updated_at": "2026-12-09T12:30:17Z",
+  "total_opportunities": 22213
 }

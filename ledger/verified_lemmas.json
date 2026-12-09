@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T12:19:08Z",
+  "updated_utc": "2026-12-09T12:30:17Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -472601,8 +472601,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "4023b702686e8e9c713a34a6ac56271a0c8fc8a4db4cf45358cd2250349d8ae3"
+    },
+    {
+      "id": "LEM-2026-12-09-423485724",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10859",
+      "name": "cauchy_lagrange_id",
+      "statement": "Constructive Lagrange Cauchy-Schwarz identity backing cone-constrained DFL irreducible error regret lower bound M_irr * D_Z^2 * 2 >= reg^2.",
+      "verifier": "contributions/2026-12-09_dfl_cone_regret_bound/verify_dfl_cone_regret_bound.py",
+      "lean_file": "contributions/2026-12-09_dfl_cone_regret_bound/lean/DflConeRegretBound.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "4248451c730696fa04462fd047f56b5386284a48ce61151ca023163dd4c25439"
+    },
+    {
+      "id": "LEM-2026-12-09-600344470",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10857",
+      "name": "two_step_pinsker_bound",
+      "statement": "Constructive two-step Pinsker value telescoping bound (V_2 - V_0)^2 <= klStep k_1 k_2 across policy updates.",
+      "verifier": "contributions/2026-12-09_proximal_actor_critic_pinsker/verify_proximal_actor_critic_pinsker.py",
+      "lean_file": "contributions/2026-12-09_proximal_actor_critic_pinsker/lean/ProximalActorCriticPinsker.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "025e04420f438c901d227fe22e46dbe6b3f025705afdf0899ab90fcaadb8b601"
+    },
+    {
+      "id": "LEM-2026-12-09-172118013",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10856",
+      "name": "frobDiffSq_eq_bw_diag",
+      "statement": "Constructive Bures-Wasserstein factor identity ||x - y||^2 = Tr(x^2) + Tr(y^2) - 2*fid(x,y) and AM-GM fidelity inequality.",
+      "verifier": "contributions/2026-12-09_bures_wasserstein_trace_div/verify_bures_wasserstein_trace_div.py",
+      "lean_file": "contributions/2026-12-09_bures_wasserstein_trace_div/lean/BuresWassersteinTraceDiv.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d35c054bc52d7eae84cba35097b95051b0e05b9bd2d238050c3e895c5eeecb95"
+    },
+    {
+      "id": "LEM-2026-12-09-858822927",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10855",
+      "name": "enclosedMass_ratio_mono",
+      "statement": "Constructive Hernquist enclosed-mass radial monotonicity r1^2*(a+r2)^2 <= r2^2*(a+r1)^2 for 0 <= a, 0 <= r1 <= r2.",
+      "verifier": "contributions/2026-12-09_hernquist_wormhole_epicyclic/verify_hernquist_wormhole_epicyclic.py",
+      "lean_file": "contributions/2026-12-09_hernquist_wormhole_epicyclic/lean/HernquistWormholeEpicyclic.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0d3b31ee362e31b8f85426fbf36af56a52691e6f2b9b7b1dd63b48fb9ba6fd02"
+    },
+    {
+      "id": "LEM-2026-12-09-760690816",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10854",
+      "name": "dispRate_nonpos_when_stable",
+      "statement": "Constructive non-local dispersion spectral stability: sup-mode cap <= 0 implies all Fourier modes have growth rate <= 0.",
+      "verifier": "contributions/2026-12-09_nonlocal_turing_dispersion/verify_nonlocal_turing_dispersion.py",
+      "lean_file": "contributions/2026-12-09_nonlocal_turing_dispersion/lean/NonlocalTuringDispersion.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "4494d7b0842c69ee2ae415712aea05c56ed209eda437e0227a5062d2338538fc"
     }
   ],
-  "updated_at": "2026-12-09T12:19:08Z",
-  "total_lemmas": 42310
+  "updated_at": "2026-12-09T12:30:17Z",
+  "total_lemmas": 42315
 }
