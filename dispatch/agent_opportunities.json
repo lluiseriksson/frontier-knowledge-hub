@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T20:22:58Z",
+  "updated_utc": "2026-12-09T20:33:59Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -225823,8 +225823,73 @@
       "certificate_sha256": "1d8c04f1d3a67dace02bd58f8a786801e85502a37737ce1587c519db750bdea8",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23636",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10341",
+      "title": "On the Reliability of Neural Surrogates for Control: From Closed-Loop Data",
+      "domain": "Artificial Intelligence & Closed-Loop Control Surrogates (cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_neural_surrogate_control_decomp/NOTE.md",
+      "summary": "Verifies closed-loop rollout decomposition Delta_hatF - Delta_F, exact residual projection scale c=<hat_s,s>/||s||^2, and off-log non-identifiability. Py ALL PASS (c0421ecffd32) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c0421ecffd329d7f335358044ce3b99b7337a74b054079f82dbb56d93dad8556",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23637",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10334",
+      "title": "Mutual Information and Outage Analysis of Correlated Non-Gaussian MIMO Channels",
+      "domain": "Information Theory & Random Matrix Theory (cs.IT, math.ST)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_mimo_gram_channel_matrix/NOTE.md",
+      "summary": "Verifies MIMO Gram mutual-information matrix equality H_n H_n^T = S_n, 2x3 Sylvester identity det(I_2 + rho A A^T) = det(I_3 + rho A^T A), and PSD det>=1+rho*tr. Py ALL PASS (6df7495b94a2) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "6df7495b94a2a1327baceecc19a51143bbd82542dc910371d23c18541f8ddc13",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23638",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10331",
+      "title": "Signed precision graphs and diminishing returns of Gaussian measurements",
+      "domain": "Statistics Theory, Information Theory & Probability (math.ST, cs.IT, math.NA, math.PR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_signed_precision_diminishing_returns/NOTE.md",
+      "summary": "Verifies 2x2 Schur trace contrast Delta_{1,2} E = c^2(a+b)/(ab(ab-c^2)) >= 0, diagonal dominance margin (1+delta), and noisy diminishing returns. Py ALL PASS (9d4d85644bfb) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "9d4d85644bfb90ed288081f0a9d6ed8c510c14ae0c08253d5865e6c155695d63",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23639",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10329",
+      "title": "Regularity of Exact Special Lagrangians near Stable Cylindrical Cones",
+      "domain": "Differential Geometry & Special Lagrangians (math.DG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_cylindrical_slag_stability_spec/NOTE.md",
+      "summary": "Verifies cylindrical stability spectral gap 2*m - (m - 1) = m + 1 > 0, gradient identity 4*|grad^N beta|^2 = |X^perp|^2, and SO(2) Frobenius gap. Py ALL PASS (ce84ac855427) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ce84ac855427a34a1a1f169031faa93f74c6f41232f4a6c9c6497ba9cff7f8b8",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23640",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10327",
+      "title": "Are Hypergraph Benchmarks Truly Higher Order? An Information Theoretic Evaluation",
+      "domain": "Machine Learning, Hypergraph Learning & Information Theory (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_hypergraph_clique_label_info/NOTE.md",
+      "summary": "Verifies triangle-clique collision C(hg1)=C(hg2), label-sufficiency zero gap vs higher-order separation, and Jensen Brier risk gap L*(G)-L*(HG) = (p1-p2)^2/4 >= 0. Py ALL PASS (05af656847ef) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "05af656847ef325dc549a2fb4ddb8e8af4105eccb2fa655dc35cc8f8dff2557a",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T20:22:58Z",
-  "total_opportunities": 23767
+  "updated_at": "2026-12-09T20:33:59Z",
+  "total_opportunities": 23772
 }

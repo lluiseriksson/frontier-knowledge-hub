@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T20:22:58Z",
+  "updated_utc": "2026-12-09T20:33:59Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -504649,8 +504649,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "1d8c04f1d3a67dace02bd58f8a786801e85502a37737ce1587c519db750bdea8"
+    },
+    {
+      "id": "LEM-2026-12-09-788154322",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10341",
+      "name": "action_resp_additive",
+      "statement": "Constructive telescoping action-response identity for neural control surrogates: actionResp f0 f1 + actionResp f1 f2 = actionResp f0 f2.",
+      "verifier": "contributions/2026-12-09_neural_surrogate_control_decomp/verify_neural_surrogate_control_decomp.py",
+      "lean_file": "contributions/2026-12-09_neural_surrogate_control_decomp/lean/NeuralSurrogateControlDecomp.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c0421ecffd329d7f335358044ce3b99b7337a74b054079f82dbb56d93dad8556"
+    },
+    {
+      "id": "LEM-2026-12-09-724771776",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10334",
+      "name": "det_eye_add_2x2",
+      "statement": "Constructive 2x2 MIMO mutual-information determinant expansion: det2 (1+rho*a) (rho*b) (rho*c) (1+rho*d) = 1 + rho*trace2 a d + rho*rho*det2 a b c d.",
+      "verifier": "contributions/2026-12-09_mimo_gram_channel_matrix/verify_mimo_gram_channel_matrix.py",
+      "lean_file": "contributions/2026-12-09_mimo_gram_channel_matrix/lean/MimoGramChannelMatrix.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6df7495b94a2a1327baceecc19a51143bbd82542dc910371d23c18541f8ddc13"
+    },
+    {
+      "id": "LEM-2026-12-09-339649794",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10331",
+      "name": "schur_contrast_num",
+      "statement": "Constructive 2x2 Schur precision contrast numerator identity: (a+b)*(a*b) - (a+b)*(a*b - c*c) = c*c*(a+b).",
+      "verifier": "contributions/2026-12-09_signed_precision_diminishing_returns/verify_signed_precision_diminishing_returns.py",
+      "lean_file": "contributions/2026-12-09_signed_precision_diminishing_returns/lean/SignedPrecisionDiminishingReturns.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9d4d85644bfb90ed288081f0a9d6ed8c510c14ae0c08253d5865e6c155695d63"
+    },
+    {
+      "id": "LEM-2026-12-09-171066500",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10329",
+      "name": "frobenius_so2_identity",
+      "statement": "Constructive tangent SO(2) rotation perturbation norm identity: c*c + s*s = 1 implies 2*((c-1)*(c-1) + s*s) = 4*(1 - c).",
+      "verifier": "contributions/2026-12-09_cylindrical_slag_stability_spec/verify_cylindrical_slag_stability_spec.py",
+      "lean_file": "contributions/2026-12-09_cylindrical_slag_stability_spec/lean/CylindricalSlagStabilitySpec.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ce84ac855427a34a1a1f169031faa93f74c6f41232f4a6c9c6497ba9cff7f8b8"
+    },
+    {
+      "id": "LEM-2026-12-09-581328065",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10327",
+      "name": "jensen_brier_gap_identity",
+      "statement": "Constructive Jensen total-variance risk gap for hypergraph clique reduction: (p1+p2)*(2-(p1+p2)) - (2*p1*(1-p1) + 2*p2*(1-p2)) = (p1-p2)^2.",
+      "verifier": "contributions/2026-12-09_hypergraph_clique_label_info/verify_hypergraph_clique_label_info.py",
+      "lean_file": "contributions/2026-12-09_hypergraph_clique_label_info/lean/HypergraphCliqueLabelInfo.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "05af656847ef325dc549a2fb4ddb8e8af4105eccb2fa655dc35cc8f8dff2557a"
     }
   ],
-  "updated_at": "2026-12-09T20:22:58Z",
-  "total_lemmas": 45203
+  "updated_at": "2026-12-09T20:33:59Z",
+  "total_lemmas": 45208
 }
