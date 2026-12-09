@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T16:03:01Z",
+  "updated_utc": "2026-12-09T16:32:15Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -493359,8 +493359,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "35be2f2a7fa5b8ff1819f20ba323e66b0eadcd5f3bac09ac89f760e185b0f3a6"
+    },
+    {
+      "id": "LEM-2026-12-09-255114205",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10673",
+      "name": "a2_cauchy_schwarz_two",
+      "statement": "Constructive 2-weight Muckenhoupt A_2 Cauchy-Schwarz bound: 4 * (x * y) <= (x + y)^2 with equality at x = y.",
+      "verifier": "contributions/2026-12-09_szego_holder_conjugate_duality/verify_szego_holder_conjugate_duality.py",
+      "lean_file": "contributions/2026-12-09_szego_holder_conjugate_duality/lean/SzegoHolderConjugateDuality.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "22187dee92c50f807ba25440bd7814c121c2cec0ac7bd84f5efc34772fea5e3c"
+    },
+    {
+      "id": "LEM-2026-12-09-625510166",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10671",
+      "name": "bern_quad_reflection",
+      "statement": "Constructive elliptic Bernoulli reflection invariance: bernQuadNum (w1 + w2 - y) w1 w2 = bernQuadNum y w1 w2.",
+      "verifier": "contributions/2026-12-09_elliptic_bernoulli_reflection/verify_elliptic_bernoulli_reflection.py",
+      "lean_file": "contributions/2026-12-09_elliptic_bernoulli_reflection/lean/EllipticBernoulliReflection.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "043b5711a562f2cf0428198853d19cfd29083bf5182cbd466160e7b899e48ac8"
+    },
+    {
+      "id": "LEM-2026-12-09-811346712",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10674",
+      "name": "diga_cumulant_exact",
+      "statement": "Constructive dilute-instanton kurtosis defect identity: digaKurtDefect (3*q2^2 + q2) q2 = q2.",
+      "verifier": "contributions/2026-12-09_qcd_axion_cumulant_kurtosis/verify_qcd_axion_cumulant_kurtosis.py",
+      "lean_file": "contributions/2026-12-09_qcd_axion_cumulant_kurtosis/lean/QcdAxionCumulantKurtosis.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "04f7d7e30f07ac7ab50cd769896103a03ae430c9cfe5b6cd6a43bdc095a30fe6"
+    },
+    {
+      "id": "LEM-2026-12-09-483557512",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10675",
+      "name": "two_point_anova_split",
+      "statement": "Constructive 2-point Fisher variance decomposition: 4 * ((x1-g)^2 + (x2-g)^2)/2 = (x1-x2)^2 + (x1+x2-2g)^2.",
+      "verifier": "contributions/2026-12-09_fisher_scatter_whitening_ratio/verify_fisher_scatter_whitening_ratio.py",
+      "lean_file": "contributions/2026-12-09_fisher_scatter_whitening_ratio/lean/FisherScatterWhiteningRatio.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "95b80b01ad7e1c1363e4650b7b2b9d9d2503af2068d7b3245ee6b017cc65e476"
+    },
+    {
+      "id": "LEM-2026-12-09-870823436",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10670",
+      "name": "joint_score_sum",
+      "statement": "Constructive bridge/delete score conservation: bridgeScore ac ah + deleteScore ac ah = 2 * ac.",
+      "verifier": "contributions/2026-12-09_augmented_forman_ricci_curvature/verify_augmented_forman_ricci_curvature.py",
+      "lean_file": "contributions/2026-12-09_augmented_forman_ricci_curvature/lean/AugmentedFormanRicciCurvature.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e1e167472a25381eb946cd39eb6fc477d6f215e67a758e0c6295d2deb6ae9732"
     }
   ],
-  "updated_at": "2026-12-09T16:03:01Z",
-  "total_lemmas": 44188
+  "updated_at": "2026-12-09T16:32:15Z",
+  "total_lemmas": 44193
 }
