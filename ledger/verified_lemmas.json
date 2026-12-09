@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T05:00:47Z",
+  "updated_utc": "2026-12-09T05:09:08Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -461671,8 +461671,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "9306b2f9e797d6893c2a66ce85c799cc8f9202222a1bfac314c722ca5c67c48c"
+    },
+    {
+      "id": "LEM-2026-12-09-661329108",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11090",
+      "name": "dispAdd_telescope",
+      "statement": "Exact two-band dispersion delay telescoping identity dispNum(nu,mid)*ref^2 + dispNum(mid,ref)*nu^2 = dispNum(nu,ref)*mid^2.",
+      "verifier": "contributions/2026-12-09_pulsar_dispersion_delay_law/verify_pulsar_dispersion_delay_law.py",
+      "lean_file": "contributions/2026-12-09_pulsar_dispersion_delay_law/lean/PulsarDispersionDelayLaw.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "97cefce06aa87cfa8aca406e47d86992fbe130b46c4adbce99ba71d4d591d19a"
+    },
+    {
+      "id": "LEM-2026-12-09-903710870",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11089",
+      "name": "stepRight_conserves",
+      "statement": "Exact tape-cell conservation tapeCells(l + 1, r - 1) = tapeCells(l, r) = tapeCells(l - 1, r + 1) and 2*|Q|*|Gamma| >= 4 UTM rule budget bound.",
+      "verifier": "contributions/2026-12-09_dnr_turing_rule_bounds/verify_dnr_turing_rule_bounds.py",
+      "lean_file": "contributions/2026-12-09_dnr_turing_rule_bounds/lean/DnrTuringRuleBounds.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "41da9a4e9fc32b453f4d4f3823e7b3987f1a159d73f6826bc1343d8f94c25a60"
+    },
+    {
+      "id": "LEM-2026-12-09-838021089",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11088",
+      "name": "chen_identity_1d",
+      "statement": "Exact level-2 rough signature Chen identity (c - a)^2 = (b - a)^2 + (c - b)^2 + 2*(b - a)*(c - b) <= 2*((b - a)^2 + (c - b)^2).",
+      "verifier": "contributions/2026-12-09_rough_path_chen_signature/verify_rough_path_chen_signature.py",
+      "lean_file": "contributions/2026-12-09_rough_path_chen_signature/lean/RoughPathChenSignature.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "90008ee691ead6fd64a6aa99c38d41877ce925e8920e15209de9f1c02368cee6"
+    },
+    {
+      "id": "LEM-2026-12-09-189029054",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11086",
+      "name": "cfgComb_diff_s",
+      "statement": "Exact classifier-free guidance sensitivity identity cfgComb(u,s2,d0,dc) - cfgComb(u,s1,d0,dc) = (s2 - s1)*(dc - d0).",
+      "verifier": "contributions/2026-12-09_diffusion_cfg_affine_guidance/verify_diffusion_cfg_affine_guidance.py",
+      "lean_file": "contributions/2026-12-09_diffusion_cfg_affine_guidance/lean/DiffusionCfgAffineGuidance.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "34e9d685a2d943ef034942d73ff921905e7661595c3fb7f3336da2c66c079728"
+    },
+    {
+      "id": "LEM-2026-12-09-142263648",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11085",
+      "name": "rot_norm_identity",
+      "statement": "Exact equivariant Euclidean norm conservation (c*x - s*y)^2 + (s*x + c*y)^2 = (c^2 + s^2)*(x^2 + y^2) and linear commutation.",
+      "verifier": "contributions/2026-12-09_prism_equiv_rotation_group/verify_prism_equiv_rotation_group.py",
+      "lean_file": "contributions/2026-12-09_prism_equiv_rotation_group/lean/PrismEquivRotationGroup.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e486378d52ad60caf3f26c02d93210accfad9a238a3dbbc8046c19417be4fb5e"
     }
   ],
-  "updated_at": "2026-12-09T05:00:47Z",
-  "total_lemmas": 41325
+  "updated_at": "2026-12-09T05:09:08Z",
+  "total_lemmas": 41330
 }

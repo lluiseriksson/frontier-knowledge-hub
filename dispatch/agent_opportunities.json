@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T05:00:47Z",
+  "updated_utc": "2026-12-09T05:09:08Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -205652,8 +205652,73 @@
       "certificate_sha256": "9306b2f9e797d6893c2a66ce85c799cc8f9202222a1bfac314c722ca5c67c48c",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-21662",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11090",
+      "title": "A wideband pulse-broadening--dispersion-measure relation for 39 southern pulsars from 704 to 4032 MHz",
+      "domain": "Wideband Pulsar Timing & Dispersion Measure (astro-ph.HE, astro-ph.GA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_pulsar_dispersion_delay_law/NOTE.md",
+      "summary": "Verifies wideband dispersion delay numerator factorization ref^2 - nu^2 = (ref - nu)*(ref + nu), exact two-band telescoping dispAdd, and doubling/tripling delay ratios. Py ALL PASS (97cefce06aa8) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "97cefce06aa87cfa8aca406e47d86992fbe130b46c4adbce99ba71d4d591d19a",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-21663",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11089",
+      "title": "declarativeNetRequest is Turing-complete",
+      "domain": "Browser Rule Engines & Turing Completeness (cs.PL, cs.CC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_dnr_turing_rule_bounds/NOTE.md",
+      "summary": "Verifies DNR Turing simulation rule budget 2*|Q|*|Gamma| >= 4 for UTM alphabets and exact non-blank tape cell conservation l + 1 + r under L/R head steps. Py ALL PASS (41da9a4e9fc3) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "41da9a4e9fc32b453f4d4f3823e7b3987f1a159d73f6826bc1343d8f94c25a60",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-21664",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11088",
+      "title": "Averaging principle for slow-fast systems of rough stochastic differential equations",
+      "domain": "Rough Stochastic Differential Equations & Signatures (math.PR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_rough_path_chen_signature/NOTE.md",
+      "summary": "Verifies exact level-2 Chen signature concatenation sig2(a,c) = sig2(a,b) + sig2(b,c) + 2*inc(a,b)*inc(b,c), Levy area antisymmetry, and Holder envelope. Py ALL PASS (90008ee691ea) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "90008ee691ead6fd64a6aa99c38d41877ce925e8920e15209de9f1c02368cee6",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-21665",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11086",
+      "title": "Temperature Guidance For Robust Reward Conditioning In Diffusion Planning",
+      "domain": "Diffusion Planning & Classifier-Free Guidance (cs.LG, cs.AI, cs.RO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_diffusion_cfg_affine_guidance/NOTE.md",
+      "summary": "Verifies CFG affine guidance identity (u - s)*d0 + s*dc = u*d0 + s*(dc - d0), convexity vs extrapolation envelopes, and quadratic target risk split. Py ALL PASS (34e9d685a2d9) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "34e9d685a2d943ef034942d73ff921905e7661595c3fb7f3336da2c66c079728",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-21666",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11085",
+      "title": "PRISM: Prompt-Queried Rotation-Equivariant Representations for Outdoor Point Cloud Registration under Large Rotations",
+      "domain": "Rotation-Equivariant Point Cloud Registration (cs.RO, cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_prism_equiv_rotation_group/NOTE.md",
+      "summary": "Verifies PRISM rotation-equivariant linear commutation W(R F) = R W(F), exact Euclidean norm preservation |R x|^2 = (c^2 + s^2)|x|^2, and exact inverse. Py ALL PASS (e486378d52ad) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e486378d52ad60caf3f26c02d93210accfad9a238a3dbbc8046c19417be4fb5e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T05:00:47Z",
-  "total_opportunities": 21668
+  "updated_at": "2026-12-09T05:09:08Z",
+  "total_opportunities": 21673
 }
