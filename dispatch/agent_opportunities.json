@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T21:24:43Z",
+  "updated_utc": "2026-12-09T21:31:24Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -230283,8 +230283,73 @@
       "certificate_sha256": "d228114cbc6ce6eb8cd51231fa20cd64f77eaeb6f624789916a686578a9b6eb2",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24116",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10234",
+      "title": "Bounds and extremal structure of codes with consecutive even distances in Hamming spaces",
+      "domain": "Combinatorics & Information Theory, Hamming Codes (math.CO, cs.IT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_even_distance_hamming_ball_bounds/NOTE.md",
+      "summary": "Verifies parity-extension distance identity d_H(phi(u), phi(v)) = h + (h mod 2) = 2*ceil(h/2), Kleitman diameter bounds, and A_2(n, D_t) phase transition. Py ALL PASS (fbb65aef308d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "fbb65aef308de4f8f196054fc566c08195ff5dc98cee9ec1aed74ba03499d639",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24117",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10229",
+      "title": "On fixed-point subgroups of automorphisms of ZM-groups",
+      "domain": "Group Theory, Finite Metacyclic ZM-Groups (math.GR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_zm_group_automorphism_fixed_lattice/NOTE.md",
+      "summary": "Verifies ZM(m,n,r) fixed-point sublattice criterion d^2 | n (d*e = n/d), bottom generator L = <b^{de}>, and subgroup index divisibility. Py ALL PASS (28b06a5663cc) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "28b06a5663cc6a89f1168ce483c4406220a69df3071e6b4cd022e2d367cc2b4f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24118",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10227",
+      "title": "Heavy-ball acceleration beyond quadratics via Verlet energies",
+      "domain": "Optimization and Control, Symplectic Verlet Momentum (math.OC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_heavy_ball_verlet_modified_energy/NOTE.md",
+      "summary": "Verifies gradient inequality ||grad U||^2 <= 2*U for 1-smooth potentials, modified Verlet energy coercivity H_h >= (1 - h^2/4)*H, and exact harmonic conservation. Py ALL PASS (0d26da5f7b8c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "0d26da5f7b8c79955afd156c056e26b34370531cd671f6a1685c50793bfdee36",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24119",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10225",
+      "title": "The Sharp Damping Threshold for Point Convergence of Nesterov Flow",
+      "domain": "Optimization and Control & Machine Learning (math.OC, cs.LG, stat.ML)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_nesterov_flow_damping_threshold/NOTE.md",
+      "summary": "Verifies Nesterov critical exponent alpha_p = 1 + 2/p in [2, 3), subcritical threshold witnesses p = 4/(1+alpha) in (1, 2), and smooth bump mirror symmetry. Py ALL PASS (4d605de79766) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "4d605de797667a058d4fb0b5eaa58410a50ecd5b0cafa3b06b13f82a309f33b8",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24120",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10218",
+      "title": "Explicit Delta(1232) excitation in inclusive electron-12C scattering",
+      "domain": "Nuclear Theory, Electroweak Delta(1232) Form Factors (nucl-th)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_delta1232_sachs_form_factor/NOTE.md",
+      "summary": "Verifies vector transition relation M_Delta*C_4^V + M_N*C_3^V = 0, dipole-modified denominator (1+r)^2*(1+r/4) >= 1 + (9/4)r, and Rosenbluth linearity. Py ALL PASS (dd16cc67910a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "dd16cc67910ada21205d0f919cf4fcc43a60f06940bff9758dfc7d2128570767",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T21:24:43Z",
-  "total_opportunities": 24247
+  "updated_at": "2026-12-09T21:31:24Z",
+  "total_opportunities": 24252
 }

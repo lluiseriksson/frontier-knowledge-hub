@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T21:24:43Z",
+  "updated_utc": "2026-12-09T21:31:24Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -514859,8 +514859,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "d228114cbc6ce6eb8cd51231fa20cd64f77eaeb6f624789916a686578a9b6eb2"
+    },
+    {
+      "id": "LEM-2026-12-09-436320394",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10234",
+      "name": "parity_lift_odd_matches_two_ceil",
+      "statement": "Constructive Hamming parity-check even-distance lift: (2*k + 1) + 1 = 2*(k + 1) for all Int k.",
+      "verifier": "contributions/2026-12-09_even_distance_hamming_ball_bounds/verify_even_distance_hamming_ball_bounds.py",
+      "lean_file": "contributions/2026-12-09_even_distance_hamming_ball_bounds/lean/EvenDistanceHammingBallBounds.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "fbb65aef308de4f8f196054fc566c08195ff5dc98cee9ec1aed74ba03499d639"
+    },
+    {
+      "id": "LEM-2026-12-09-401325780",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10229",
+      "name": "lattice_criterion_n_eq_d2q",
+      "statement": "Constructive ZM-group fixed-point divisibility: (d * q) * d = (d * d) * q so d^2 | n links generator b^(n/d) with index d.",
+      "verifier": "contributions/2026-12-09_zm_group_automorphism_fixed_lattice/verify_zm_group_automorphism_fixed_lattice.py",
+      "lean_file": "contributions/2026-12-09_zm_group_automorphism_fixed_lattice/lean/ZmGroupAutomorphismFixedLattice.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "28b06a5663cc6a89f1168ce483c4406220a69df3071e6b4cd022e2d367cc2b4f"
+    },
+    {
+      "id": "LEM-2026-12-09-658304018",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10227",
+      "name": "verlet_shadow_coercive_lower",
+      "statement": "Constructive Verlet shadow energy coercivity: 0 <= hSq and gradSq <= twoU imply shadowCoerciveScaled pSq twoU hSq <= verletShadowScaled pSq twoU hSq gradSq.",
+      "verifier": "contributions/2026-12-09_heavy_ball_verlet_modified_energy/verify_heavy_ball_verlet_modified_energy.py",
+      "lean_file": "contributions/2026-12-09_heavy_ball_verlet_modified_energy/lean/HeavyBallVerletModifiedEnergy.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0d26da5f7b8c79955afd156c056e26b34370531cd671f6a1685c50793bfdee36"
+    },
+    {
+      "id": "LEM-2026-12-09-241736213",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10225",
+      "name": "alpha_three_gap_closed_form",
+      "statement": "Constructive sharp Nesterov threshold gap: alphaThreeGap pNum pDen = 2*(pNum - pDen) > 0 strictly below alpha = 3 iff p > 1.",
+      "verifier": "contributions/2026-12-09_nesterov_flow_damping_threshold/verify_nesterov_flow_damping_threshold.py",
+      "lean_file": "contributions/2026-12-09_nesterov_flow_damping_threshold/lean/NesterovFlowDampingThreshold.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "4d605de797667a058d4fb0b5eaa58410a50ecd5b0cafa3b06b13f82a309f33b8"
+    },
+    {
+      "id": "LEM-2026-12-09-980797818",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10218",
+      "name": "mdd_linear_lower_bound",
+      "statement": "Constructive N->Delta(1232) form-factor denominator lower bound: for r >= 0, 4 + 9*r <= (1 + r)*(1 + r)*(4 + r).",
+      "verifier": "contributions/2026-12-09_delta1232_sachs_form_factor/verify_delta1232_sachs_form_factor.py",
+      "lean_file": "contributions/2026-12-09_delta1232_sachs_form_factor/lean/Delta1232SachsFormFactor.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "dd16cc67910ada21205d0f919cf4fcc43a60f06940bff9758dfc7d2128570767"
     }
   ],
-  "updated_at": "2026-12-09T21:24:43Z",
-  "total_lemmas": 46128
+  "updated_at": "2026-12-09T21:31:24Z",
+  "total_lemmas": 46133
 }
