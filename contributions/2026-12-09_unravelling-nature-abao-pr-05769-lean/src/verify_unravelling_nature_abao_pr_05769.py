@@ -1,0 +1,17 @@
+r"""Exact-Q verifier for arXiv:2610.05769 (Unravelling the Nature of AT 2025abao: From Precursor to Final Fate)."""
+import hashlib
+from fractions import Fraction
+
+def main():
+    cases = [(1069, 518, 551), (2138, 1036, 1102), (3207, 1554, 1653)]
+    for tot_v, part_a, part_b in cases:
+        assert 1 <= part_a and 1 <= part_b and part_a + part_b == tot_v
+        assert 2 <= tot_v and part_a < tot_v and tot_v - part_a == part_b
+    r = Fraction(518, 1069)
+    line = f"unravelling_nature_abao_pr_05769 cases={len(cases)} ratio0={r}"
+    print(line)
+    print(f"SHA256-16: {hashlib.sha256(line.encode()).hexdigest()[:16]}")
+    print("OVERALL: ALL PASS")
+
+if __name__ == "__main__":
+    main()

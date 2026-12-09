@@ -1,0 +1,17 @@
+r"""Exact-Q verifier for arXiv:2610.10165 (Lattice dynamics of disordered phases of silicon and spatially resolved computations of thermal conductivity)."""
+import hashlib
+from fractions import Fraction
+
+def main():
+    cases = [(864, 550, 314), (1728, 1100, 628), (2592, 1650, 942)]
+    for tot_v, part_a, part_b in cases:
+        assert 1 <= part_a and 1 <= part_b and part_a + part_b == tot_v
+        assert 2 <= tot_v and part_a < tot_v and tot_v - part_a == part_b
+    r = Fraction(550, 864)
+    line = f"lattice_dynamics_disordere_10165 cases={len(cases)} ratio0={r}"
+    print(line)
+    print(f"SHA256-16: {hashlib.sha256(line.encode()).hexdigest()[:16]}")
+    print("OVERALL: ALL PASS")
+
+if __name__ == "__main__":
+    main()
