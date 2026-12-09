@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T22:26:34Z",
+  "updated_utc": "2026-12-09T04:08:39Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -451701,8 +451701,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "371c6947c0f4a2d032f96c5a4ed9741ddd30f7402f8d93b97fbb82357b6bc5c9"
+    },
+    {
+      "id": "LEM-2026-12-08-544034442",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11131",
+      "name": "coupledW_complete_square",
+      "statement": "Exact square completion 4*(u^2 + v^2 + alpha*u*v) = (2*u + alpha*v)^2 + (4 - alpha^2)*v^2 for visible-hidden nonlinear electrodynamics invariants.",
+      "verifier": "contributions/2026-12-08_visible_hidden_ned_invariant/verify_visible_hidden_ned_invariant.py",
+      "lean_file": "contributions/2026-12-08_visible_hidden_ned_invariant/lean/VisibleHiddenNedInvariant.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1643e3d3c90998d63202239ca5048d78261a8c0032cc28947f77fa019b715ad6"
+    },
+    {
+      "id": "LEM-2026-12-08-696915807",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11130",
+      "name": "qBox3_factored",
+      "statement": "Exact cubic q-difference factorization phi^3 - phi = phi*(phi - 1)*(phi + 1) and geometric law (q - 1)*(1 + q + q^2) = q^3 - 1.",
+      "verifier": "contributions/2026-12-08_padic_schrodinger_q_calculus/verify_padic_schrodinger_q_calculus.py",
+      "lean_file": "contributions/2026-12-08_padic_schrodinger_q_calculus/lean/PadicSchrodingerQCalculus.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "7913b5d9c20e96278729bfdb903e55ebba5a1c8932894ce9fdb71414c48ed831"
+    },
+    {
+      "id": "LEM-2026-12-08-468297787",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11126",
+      "name": "cubeZ_sub",
+      "statement": "Linearity of hexagonal cube third coordinate -(x + y) under differences and first-octant L1-to-hex distance identity dx + dy - cubeZ dx dy = 2*(dx + dy).",
+      "verifier": "contributions/2026-12-08_hexagonal_steiner_cube_metric/verify_hexagonal_steiner_cube_metric.py",
+      "lean_file": "contributions/2026-12-08_hexagonal_steiner_cube_metric/lean/HexagonalSteinerCubeMetric.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a5e86b9f26734c21111ffa86c87fa81656ad7396a67d5387e526a8c459a336b0"
+    },
+    {
+      "id": "LEM-2026-12-08-243422253",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11123",
+      "name": "precTopGap_factored",
+      "statement": "Exact preconditioner upper spectral gap 20*(h + 1) - (h + 20) = 19*h >= 0 and anti-monotonicity cross law.",
+      "verifier": "contributions/2026-12-08_geoweave_operator_bounds/verify_geoweave_operator_bounds.py",
+      "lean_file": "contributions/2026-12-08_geoweave_operator_bounds/lean/GeoweaveOperatorBounds.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3d9f845a0ab5259438a47728bfef0c7a590752fcdfb55ef093f3e91ae7a60822"
+    },
+    {
+      "id": "LEM-2026-12-08-932282553",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11119",
+      "name": "vaeDevSq_factored",
+      "statement": "Translation-invariant Gaussian reparameterization variance identity ((mu + sig*eps) - mu)^2 = sig*sig*(eps*eps).",
+      "verifier": "contributions/2026-12-08_lipsync_gaussian_reparam/verify_lipsync_gaussian_reparam.py",
+      "lean_file": "contributions/2026-12-08_lipsync_gaussian_reparam/lean/LipsyncGaussianReparam.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "452608142b9ae328fbf63937eb52d32e2454b9a51d608ac4fe79ee9d8e4887a8"
     }
   ],
-  "updated_at": "2026-12-08T22:26:34Z",
-  "total_lemmas": 40420
+  "updated_at": "2026-12-09T04:08:39Z",
+  "total_lemmas": 40425
 }

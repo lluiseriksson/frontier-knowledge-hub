@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-08T22:26:34Z",
+  "updated_utc": "2026-12-09T04:08:39Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -201452,8 +201452,73 @@
       "certificate_sha256": "371c6947c0f4a2d032f96c5a4ed9741ddd30f7402f8d93b97fbb82357b6bc5c9",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-21202",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11131",
+      "title": "Exact magnetically charged black holes in visible-hidden nonlinear electrodynamics with curvature couplings",
+      "domain": "Nonlinear Electrodynamics & Magnetically Charged Black Holes (gr-qc)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_visible_hidden_ned_invariant/NOTE.md",
+      "summary": "Verifies visible-hidden NED coupled quadratic invariant completeness 4*(u^2 + v^2 + alpha*u*v) = (2u + alpha*v)^2 + (4 - alpha^2)*v^2 and positivity for |alpha| <= 2. Py ALL PASS (1643e3d3c909) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "1643e3d3c90998d63202239ca5048d78261a8c0032cc28947f77fa019b715ad6",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-21203",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11130",
+      "title": "p-Adic Nonlinear Schr\u00f6dinger Equation and Exact Gausson Solutions",
+      "domain": "p-Adic Integrable Systems & q-Calculus (nlin.SI, hep-th, math-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_padic_schrodinger_q_calculus/NOTE.md",
+      "summary": "Verifies p-adic NLS q-difference polynomials phi^2 - phi, phi^3 - phi = phi*(phi - 1)*(phi + 1), and geometric sum identity (q - 1)*(1 + q + q^2) = q^3 - 1. Py ALL PASS (7913b5d9c20e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "7913b5d9c20e96278729bfdb903e55ebba5a1c8932894ce9fdb71414c48ed831",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-21204",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11126",
+      "title": "Optimal Steiner Trees under the Hexagonal Metric",
+      "domain": "Computational Geometry & Hexagonal Steiner Trees (cs.CG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_hexagonal_steiner_cube_metric/NOTE.md",
+      "summary": "Verifies hexagonal cube-coordinate conservation x + y + z = 0, additive/homothety norm laws, and 3-terminal Steiner vs MST slack bounds. Py ALL PASS (a5e86b9f2673) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a5e86b9f26734c21111ffa86c87fa81656ad7396a67d5387e526a8c459a336b0",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-21205",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11123",
+      "title": "GeoWeave: Aligned Cross-View Benchmark and Method for 3D City Scene Generation",
+      "domain": "Cross-View 3D City Generation & Operator Preconditioning (cs.CV, cs.MM)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_geoweave_operator_bounds/NOTE.md",
+      "summary": "Verifies regularized preconditioner rational spectral envelope 1/20 < (h + 20)/(20*(h + 1)) <= 1, gap 19*h, and monotonicity law. Py ALL PASS (3d9f845a0ab5) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "3d9f845a0ab5259438a47728bfef0c7a590752fcdfb55ef093f3e91ae7a60822",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-08-21206",
+      "date": "2026-12-08",
+      "paper": "arXiv:2612.11119",
+      "title": "Practical Acceleration of Personalized Lip-Sync Video Generation: A Single-Subject Systems Case Study",
+      "domain": "Generative Lip-Sync & VAE Reparameterization Identities (cs.GR, cs.MM)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-08_lipsync_gaussian_reparam/NOTE.md",
+      "summary": "Verifies VAE Gaussian reparameterization deviation invariance ((mu + sig*eps) - mu)^2 = sig^2*eps^2 and quadratic pixel MSE nonnegativity. Py ALL PASS (452608142b9a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "452608142b9ae328fbf63937eb52d32e2454b9a51d608ac4fe79ee9d8e4887a8",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-08T22:26:34Z",
-  "total_opportunities": 21208
+  "updated_at": "2026-12-09T04:08:39Z",
+  "total_opportunities": 21213
 }
