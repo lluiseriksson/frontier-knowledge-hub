@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T17:03:21Z",
+  "updated_utc": "2026-12-09T17:36:28Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -220453,8 +220453,73 @@
       "certificate_sha256": "0287fef65e5556e399a4d7c693b9ddadf76fa5a955805a0be1ae2f0e3d77434f",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22707",
+      "date": "2026-12-09",
+      "paper": "alphaXiv:2612.integral-diagonal-tensors",
+      "title": "A Local-Global Principle for Integral Diagonal Tensors and Their Finite Copy Complexity",
+      "domain": "Integral Diagonal Tensors, Local-Global Principle & Copy Complexity (math.NT, cs.CC, DOI:10.5281/zenodo.24992334)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_integral_diagonal_tensors/NOTE.md",
+      "summary": "Verifies Example 3.1 all 8 tensor entries D(30,154,273,715)->U_2, Theorem 1.8 local-global obstruction D(a,b)->D(1,ab), and exact DP routing failures beyond k<=250 up to k=360. Py ALL PASS (5922f788c195) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "5922f788c19543ad60d223ac72c3ff20c86adf1277d9736acd0631aacf078525",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22708",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10635",
+      "title": "FusedSpaceFed: Enhanced Federated Learning Through Dual-Space Data Fusion",
+      "domain": "Federated Learning Gradient Dispersion & Dual-Space Fusion (cs.LG, cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_fed_gradient_dispersion/NOTE.md",
+      "summary": "Verifies federated gradient dispersion identity Gamma_t = E||g_i||^2 - ||g_bar||^2 and necessary/sufficient reduction condition B_t + Phi_t < 0. Py ALL PASS (1fd2f3987606) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "1fd2f39876063c878dade0b3a346c5a7bf94647daa0aa89016c2126c84737188",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22709",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10633",
+      "title": "One person's background is another's signal: precision beta-spectroscopy with the 14C events of Borexino and JUNO",
+      "domain": "Neutrino Scintillator 14C Beta-Spectroscopy & Weak Magnetism (hep-ex, nucl-th)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_carbon14_beta_spectroscopy/NOTE.md",
+      "summary": "Verifies 14C beta endpoint phase factor (Q - T)^2, atomic screening shift E_e - V_0, and linear weak-magnetism shape factor C(E_e) = 1 + a*T. Py ALL PASS (218a58cdd437) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "218a58cdd437d2ba4821410dea001f38315543c55bc5569a75d8907547b0d8ae",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22710",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10632",
+      "title": "DNMPL: Dual-Negative Multimodal Prompt Learning for Few-Shot Out-of-Distribution Detection",
+      "domain": "Multimodal Prompt Learning & Dual-Negative OOD Detection (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_dual_negative_ood_margin/NOTE.md",
+      "summary": "Verifies dual-negative energy factorization E(x) = E_+(x)/(1+r_v(x)), pairwise log-margin ratio, and batch orthogonality deviation delta_bar. Py ALL PASS (90ba2803ce82) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "90ba2803ce82f8334866329103f79ab0887c9764c894e1b321a5c86420e15da2",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22711",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10636",
+      "title": "Study of the astrophysical S-factor and the rate of proton radiative capture by 20Ne reaction with the use of ab initio based approach",
+      "domain": "Nuclear Astrophysics 20Ne(p,gamma)21Na R-Matrix & S-Factor (nucl-th)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_ne20_proton_capture_rmatrix/NOTE.md",
+      "summary": "Verifies orthonormal channel Parseval weights sum w_k^2 = 1, exact reduced-mass kinematics mu = 20/21, and angular centrifugal monotonicity. Py ALL PASS (d1c5afb8d3c0) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d1c5afb8d3c07b199932dae06deb297b7a06607aa3b333a9028c8c2b35597987",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T17:03:21Z",
-  "total_opportunities": 23217
+  "updated_at": "2026-12-09T17:36:28Z",
+  "total_opportunities": 23222
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T17:03:21Z",
+  "updated_utc": "2026-12-09T17:36:28Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -493599,8 +493599,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "0287fef65e5556e399a4d7c693b9ddadf76fa5a955805a0be1ae2f0e3d77434f"
+    },
+    {
+      "id": "LEM-2026-12-09-990866505",
+      "date": "2026-12-09",
+      "paper": "alphaXiv:2612.integral-diagonal-tensors",
+      "name": "corollary1_3_size_gap",
+      "statement": "Constructive interpolation threshold bound: (d - 1)*(r - 1) + 2 + (d - 3) = (d - 1)*r relating local-global copy count to Corollary 1.3.",
+      "verifier": "contributions/2026-12-09_integral_diagonal_tensors/verify_integral_diagonal_tensors.py",
+      "lean_file": "contributions/2026-12-09_integral_diagonal_tensors/lean/IntegralDiagonalTensors.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5922f788c19543ad60d223ac72c3ff20c86adf1277d9736acd0631aacf078525"
+    },
+    {
+      "id": "LEM-2026-12-09-355820253",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10635",
+      "name": "fused_reduction_bwd",
+      "statement": "Constructive federated dispersion reduction equivalence: Gamma_orig + B_t + Phi_t < Gamma_orig implies B_t + Phi_t < 0.",
+      "verifier": "contributions/2026-12-09_fed_gradient_dispersion/verify_fed_gradient_dispersion.py",
+      "lean_file": "contributions/2026-12-09_fed_gradient_dispersion/lean/FedGradientDispersion.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1fd2f39876063c878dade0b3a346c5a7bf94647daa0aa89016c2126c84737188"
+    },
+    {
+      "id": "LEM-2026-12-09-340587130",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10633",
+      "name": "shape_factor_diff_linear",
+      "statement": "Constructive weak-magnetism spectral slope: shapeFactor a t2 - shapeFactor a t1 = a * (t2 - t1).",
+      "verifier": "contributions/2026-12-09_carbon14_beta_spectroscopy/verify_carbon14_beta_spectroscopy.py",
+      "lean_file": "contributions/2026-12-09_carbon14_beta_spectroscopy/lean/Carbon14BetaSpectroscopy.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "218a58cdd437d2ba4821410dea001f38315543c55bc5569a75d8907547b0d8ae"
+    },
+    {
+      "id": "LEM-2026-12-09-729911752",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10632",
+      "name": "id_ood_margin_identity",
+      "statement": "Constructive pairwise OOD log-margin split: (eIp - eOp) + (rO - rI) = (eIp + rO) - (eOp + rI).",
+      "verifier": "contributions/2026-12-09_dual_negative_ood_margin/verify_dual_negative_ood_margin.py",
+      "lean_file": "contributions/2026-12-09_dual_negative_ood_margin/lean/DualNegativeOodMargin.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "90ba2803ce82f8334866329103f79ab0887c9764c894e1b321a5c86420e15da2"
+    },
+    {
+      "id": "LEM-2026-12-09-530617549",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10636",
+      "name": "angular_centrifugal_monotone",
+      "statement": "Constructive partial-wave barrier monotonicity: 0 <= l1 <= l2 implies l1*(l1+1) <= l2*(l2+1).",
+      "verifier": "contributions/2026-12-09_ne20_proton_capture_rmatrix/verify_ne20_proton_capture_rmatrix.py",
+      "lean_file": "contributions/2026-12-09_ne20_proton_capture_rmatrix/lean/Ne20ProtonCaptureRMatrix.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d1c5afb8d3c07b199932dae06deb297b7a06607aa3b333a9028c8c2b35597987"
     }
   ],
-  "updated_at": "2026-12-09T17:03:21Z",
-  "total_lemmas": 44208
+  "updated_at": "2026-12-09T17:36:28Z",
+  "total_lemmas": 44213
 }
