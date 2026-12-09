@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T05:09:08Z",
+  "updated_utc": "2026-12-09T05:21:44Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -461731,8 +461731,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "e486378d52ad60caf3f26c02d93210accfad9a238a3dbbc8046c19417be4fb5e"
+    },
+    {
+      "id": "LEM-2026-12-09-432560290",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11079",
+      "name": "sylvRes_factored",
+      "statement": "Exact Sylvester Kronecker-sum residual factorization a*x + x*b - f = (a + b)*x - f and unique difference gap.",
+      "verifier": "contributions/2026-12-09_sylvester_pde_kron_solver/verify_sylvester_pde_kron_solver.py",
+      "lean_file": "contributions/2026-12-09_sylvester_pde_kron_solver/lean/SylvesterPdeKronSolver.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0e2e0513fd30f6720fe2b5caff6595b28badc71f9795463fdec097e070c358f4"
+    },
+    {
+      "id": "LEM-2026-12-09-403129440",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11064",
+      "name": "gradSumSq3_decomp",
+      "statement": "Exact 3-batch RLVR gradient square decomposition (g1 + g2 + g3)^2 = (g1^2 + g2^2 + g3^2) + 2*(g1*g2 + g2*g3 + g1*g3).",
+      "verifier": "contributions/2026-12-09_rlvr_unbiased_grad_norm/verify_rlvr_unbiased_grad_norm.py",
+      "lean_file": "contributions/2026-12-09_rlvr_unbiased_grad_norm/lean/RlvrUnbiasedGradNorm.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3b0fe1e6ead3882869e575a7789042879420a5582397c67e84a19b934730d88d"
+    },
+    {
+      "id": "LEM-2026-12-09-229849047",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11081",
+      "name": "kdLoss_shift_eq",
+      "statement": "Exact SHARD knowledge-distillation convex combination shift (u - a)*ce + a*kd = u*ce + a*(kd - ce) and bilayer MLP monotonicity.",
+      "verifier": "contributions/2026-12-09_shard_transformer_slice_bounds/verify_shard_transformer_slice_bounds.py",
+      "lean_file": "contributions/2026-12-09_shard_transformer_slice_bounds/lean/ShardTransformerSliceBounds.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "cffb08911c4e802606b964a60cb2f99c94691043ad05b041951a8e09dae11cde"
+    },
+    {
+      "id": "LEM-2026-12-09-939458622",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11072",
+      "name": "pairSpread2_parallel_axis",
+      "statement": "Exact two-point parallel-axis centroid scatter identity 2*((a - x)^2 + (b - x)^2) = (a - b)^2 + ((a + b) - 2*x)^2.",
+      "verifier": "contributions/2026-12-09_granular_ball_parallel_axis/verify_granular_ball_parallel_axis.py",
+      "lean_file": "contributions/2026-12-09_granular_ball_parallel_axis/lean/GranularBallParallelAxis.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1657d586f1d4bd079e276b8dc68bd5651b890de94da936081332271e9e615364"
+    },
+    {
+      "id": "LEM-2026-12-09-462918315",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11071",
+      "name": "resLift_proj",
+      "statement": "Exact projected subspace consistency p*(h + u*(f - p*h)) = f and sequential composition idempotence under p*u = 1.",
+      "verifier": "contributions/2026-12-09_director_residual_proj_lift/verify_director_residual_proj_lift.py",
+      "lean_file": "contributions/2026-12-09_director_residual_proj_lift/lean/DirectorResidualProjLift.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f4c84ecf7c9ba6618457fe7f4fab3ba4d7761dc89aef8416e9ecd541604c7cd5"
     }
   ],
-  "updated_at": "2026-12-09T05:09:08Z",
-  "total_lemmas": 41330
+  "updated_at": "2026-12-09T05:21:44Z",
+  "total_lemmas": 41335
 }

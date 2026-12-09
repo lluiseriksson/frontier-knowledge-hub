@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T05:09:08Z",
+  "updated_utc": "2026-12-09T05:21:44Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -205717,8 +205717,73 @@
       "certificate_sha256": "e486378d52ad60caf3f26c02d93210accfad9a238a3dbbc8046c19417be4fb5e",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-21667",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11079",
+      "title": "Efficient Solvers for Linear Matrix Equations arising from PDEs",
+      "domain": "Linear Matrix Equations & PDE Solvers (math.NA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_sylvester_pde_kron_solver/NOTE.md",
+      "summary": "Verifies Sylvester Kronecker-sum factorization a*x + x*b - f = (a + b)*x - f, unique solution separation, and spectral norm denominator bounds. Py ALL PASS (0e2e0513fd30) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "0e2e0513fd30f6720fe2b5caff6595b28badc71f9795463fdec097e070c358f4",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-21668",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11064",
+      "title": "Beyond Chance: Measuring and Reducing Within-Task Forgetting in RLVR",
+      "domain": "RLVR Gradient Variance & U-Statistic Estimators (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_rlvr_unbiased_grad_norm/NOTE.md",
+      "summary": "Verifies unbiased leave-diagonal-out gradient inner-product identity (sum g_b)^2 - sum g_b^2 = sum_{b!=c} <g_b, g_c> and cross-product upper bound. Py ALL PASS (3b0fe1e6ead3) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "3b0fe1e6ead3882869e575a7789042879420a5582397c67e84a19b934730d88d",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-21669",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11081",
+      "title": "SHARD: Sub-Transformer Harnessing for Adaptive Resource-Aware Deployment",
+      "domain": "Sub-Transformer Slicing & Adaptive Deployment (cs.LG, cs.AI, cs.CV, cs.PF)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_shard_transformer_slice_bounds/NOTE.md",
+      "summary": "Verifies SHARD QKV/MLP slice parameter monotonicity and knowledge-distillation convex loss envelope L_w = (1 - alpha)*L_CE + alpha*L_KD. Py ALL PASS (cffb08911c4e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "cffb08911c4e802606b964a60cb2f99c94691043ad05b041951a8e09dae11cde",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-21670",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11072",
+      "title": "LDP-GB-MST: A Granular Ball MST Clustering Algorithm for Large-Scale Datasets",
+      "domain": "Granular Ball Clustering & Minimum Spanning Trees (cs.LG, cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_granular_ball_parallel_axis/NOTE.md",
+      "summary": "Verifies granular ball parallel-axis centroid scatter law 2*((a-x)^2 + (b-x)^2) = (a-b)^2 + (a+b-2*x)^2 and density-inflated ED bounds. Py ALL PASS (1657d586f1d4) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "1657d586f1d4bd079e276b8dc68bd5651b890de94da936081332271e9e615364",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-21671",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11071",
+      "title": "LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction",
+      "domain": "Agentic Multimodal Video Projection Lifting (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_director_residual_proj_lift/NOTE.md",
+      "summary": "Verifies bottleneck projection-lifting residual update H + U*(f - P*H) satisfying P*H_out = f and exact idempotence when P*U = 1. Py ALL PASS (f4c84ecf7c9b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f4c84ecf7c9ba6618457fe7f4fab3ba4d7761dc89aef8416e9ecd541604c7cd5",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T05:09:08Z",
-  "total_opportunities": 21673
+  "updated_at": "2026-12-09T05:21:44Z",
+  "total_opportunities": 21678
 }
