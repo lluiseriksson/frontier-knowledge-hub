@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T18:32:09Z",
+  "updated_utc": "2026-12-09T18:38:13Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -224848,8 +224848,73 @@
       "certificate_sha256": "19cc4cb0d5d8ffe4adb2768ad21edc9e21f41f3bf9e8abd3098703df25c9a8df",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23561",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10563",
+      "title": "Absence of flat bands for generic periodic tensors",
+      "domain": "Spectral Theory, Periodic Elliptic Tensors & Bloch Flat-Band Absence (math.AP, math.SP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_periodic_tensor_no_flat_bands/NOTE.md",
+      "summary": "Verifies analytic S^1 unit-eigenbranch orthogonality u.u'=0, elliptic form monotonicity under rank-1 perturbations, and Bloch quadratic form shift. Py ALL PASS (59ba8805f05f) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "59ba8805f05ff63bcd73745fee656268a83c6e4cd4ca2ef32f428b0e63121360",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23562",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10565",
+      "title": "Weighted L_p-theory for degenerate and singular elliptic equations with variably partially BMO coefficients",
+      "domain": "Weighted Elliptic PDEs, Muckenhoupt A_p Weights & Partially BMO Coefficients (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_muckenhoupt_weighted_elliptic/NOTE.md",
+      "summary": "Verifies A_p power-weight characteristic bounds, doubling weight envelope stability, and Harnack-log psi(x)/psi(y) bounds. Py ALL PASS (af75290ff748) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "af75290ff74894924e44d52176fb691c683014b63c3162bf87758f2d51920c63",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23563",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10566",
+      "title": "Downlink Massive Random Access: Coding Overhead within 1 + log2(e) Bits or Even Completely Eliminated",
+      "domain": "Information Theory, Downlink Massive Random Access & Orthogonal Arrays (cs.IT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_downlink_random_access_oa/NOTE.md",
+      "summary": "Verifies index-unity orthogonal array OA(q^k; n, k, q, 1) zero-overhead achievability, Vandermonde F_q interpolation uniqueness, and DMRA expected length bound. Py ALL PASS (9a3a06d9bf6a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "9a3a06d9bf6ac6105ce4f87b937f7ef006657c8c7fe5a55736d8e2fac4c71a48",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23564",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10560",
+      "title": "Worst-Case Performance Guarantees for Channel Gain Map Reconstruction: A Minimax Approach",
+      "domain": "Signal Processing, Channel Gain Map Reconstruction & Minimax Estimation (eess.SP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_minimax_channel_gain_map/NOTE.md",
+      "summary": "Verifies exact L_inf midpoint minimax risk (h_hi - h_lo)/2 <= worst-case alt error, kappa condition ratio stability, and L_1 <= L_inf dominance. Py ALL PASS (710a041fc936) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "710a041fc9365dd868299a5d1fd5589e39f4b7d39ad183bd8ea1335d66e7e1f0",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23565",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10555",
+      "title": "MBAnalytica: Analytic Evaluation of Mellin-Barnes Integrals",
+      "domain": "Feynman Integrals, Mellin-Barnes Contours, Euler Beta & Multiple Polylogarithms (hep-ph, math-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_mellin_barnes_euler_mpl/NOTE.md",
+      "summary": "Verifies Gamma balance condition sum a_i e_{im} = sum b_j g_{jm}, exact Euler Beta Pascal recursion B(a+1,b)+B(a,b+1)=B(a,b), and MPL weight reduction. Py ALL PASS (68b9162e7c28) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "68b9162e7c2830768f82dd17d4006370c5781885ce05a57dbab9259c0062bb16",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T18:32:09Z",
-  "total_opportunities": 23692
+  "updated_at": "2026-12-09T18:38:13Z",
+  "total_opportunities": 23697
 }

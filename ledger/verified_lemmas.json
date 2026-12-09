@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T18:32:09Z",
+  "updated_utc": "2026-12-09T18:38:13Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -503749,8 +503749,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "19cc4cb0d5d8ffe4adb2768ad21edc9e21f41f3bf9e8abd3098703df25c9a8df"
+    },
+    {
+      "id": "LEM-2026-12-09-952659998",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10563",
+      "name": "flat_band_perturbation_monotone",
+      "statement": "Constructive monotonicity of perturbed Bloch Rayleigh-Ritz eigenvalue branches under nonnegative rank-1 tensor shift.",
+      "verifier": "contributions/2026-12-09_periodic_tensor_no_flat_bands/verify_periodic_tensor_no_flat_bands.py",
+      "lean_file": "contributions/2026-12-09_periodic_tensor_no_flat_bands/lean/PeriodicTensorNoFlatBands.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "59ba8805f05ff63bcd73745fee656268a83c6e4cd4ca2ef32f428b0e63121360"
+    },
+    {
+      "id": "LEM-2026-12-09-647004233",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10565",
+      "name": "muckenhoupt_char_ge_one",
+      "statement": "Constructive lower bound [w]_{A_p} >= 1 via Cauchy-Holder product bound in weighted L_p PDE theory.",
+      "verifier": "contributions/2026-12-09_muckenhoupt_weighted_elliptic/verify_muckenhoupt_weighted_elliptic.py",
+      "lean_file": "contributions/2026-12-09_muckenhoupt_weighted_elliptic/lean/MuckenhouptWeightedElliptic.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "af75290ff74894924e44d52176fb691c683014b63c3162bf87758f2d51920c63"
+    },
+    {
+      "id": "LEM-2026-12-09-344704620",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10566",
+      "name": "oa_tuple_count_monotone",
+      "statement": "Constructive monotonicity of orthogonal array index-unity codeword table size q^k across prime-power alphabets.",
+      "verifier": "contributions/2026-12-09_downlink_random_access_oa/verify_downlink_random_access_oa.py",
+      "lean_file": "contributions/2026-12-09_downlink_random_access_oa/lean/DownlinkRandomAccessOa.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9a3a06d9bf6ac6105ce4f87b937f7ef006657c8c7fe5a55736d8e2fac4c71a48"
+    },
+    {
+      "id": "LEM-2026-12-09-131237172",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10560",
+      "name": "minimax_midpoint_optimality",
+      "statement": "Constructive Chebyshev midpoint theorem: bandSpan(hi, lo) <= max(2a - 2lo, 2hi - 2a) for every estimator 2a.",
+      "verifier": "contributions/2026-12-09_minimax_channel_gain_map/verify_minimax_channel_gain_map.py",
+      "lean_file": "contributions/2026-12-09_minimax_channel_gain_map/lean/MinimaxChannelGainMap.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "710a041fc9365dd868299a5d1fd5589e39f4b7d39ad183bd8ea1335d66e7e1f0"
+    },
+    {
+      "id": "LEM-2026-12-09-710930599",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10555",
+      "name": "mb_contour_shift_gap",
+      "statement": "Constructive invariance of Mellin-Barnes contour strip gap under linear analytic continuation shift.",
+      "verifier": "contributions/2026-12-09_mellin_barnes_euler_mpl/verify_mellin_barnes_euler_mpl.py",
+      "lean_file": "contributions/2026-12-09_mellin_barnes_euler_mpl/lean/MellinBarnesEulerMpl.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "68b9162e7c2830768f82dd17d4006370c5781885ce05a57dbab9259c0062bb16"
     }
   ],
-  "updated_at": "2026-12-09T18:32:09Z",
-  "total_lemmas": 45128
+  "updated_at": "2026-12-09T18:38:13Z",
+  "total_lemmas": 45133
 }
