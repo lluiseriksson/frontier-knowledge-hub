@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T06:19:27Z",
+  "updated_utc": "2026-12-09T06:27:46Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -206107,8 +206107,73 @@
       "certificate_sha256": "7c5f13992eed580ea3e9fffb28f4c2e8f32eae5638102030e16323d2a9468f0a",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-21697",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11005",
+      "title": "Cavity-mediated nonlocality collapses Dirac cones without symmetry breaking",
+      "domain": "Cavity QED Chiral Dirac Cones (cond-mat.mes-hall, quant-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_cavity_dirac_cone_spectrum/NOTE.md",
+      "summary": "Verifies chiral Hartree-Fock Dirac cone dispersion E^2 = d_x^2 + d_y^2, gap collapse iff d_x = d_y = 0, and Brahmagupta-Dirac multiplicative norm identity. Py ALL PASS (c4720b13b3a8) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c4720b13b3a88f070c62d35846cfe15a44a7c377091846474df0dbb553b9e569",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-21698",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11000",
+      "title": "MIRROR: Motion-Internalized Reasoning with Reciprocal On-Policy Reinforcement for Unified Motion Generation and Understanding",
+      "domain": "Reciprocal Motion-Language On-Policy RL (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_mirror_reciprocal_reward_bounds/NOTE.md",
+      "summary": "Verifies MIRROR reciprocal GRPO clipped advantage lower bound and penalty-only jerk/foot-skating bound totalReward <= taskReward for r_phy <= 0. Py ALL PASS (a454ea5fb68e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a454ea5fb68eaf3f760e945a2fc7188153c07fd15258b67839fc22ec9f7c5ad3",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-21699",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10998",
+      "title": "MSESpace: Benchmarking Multi-Shot Video Editing",
+      "domain": "Multi-Shot Video Editing Evaluation (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_msespace_geom_amgm_bound/NOTE.md",
+      "summary": "Verifies CSEP geometric-arithmetic inequality 4*gamma*c <= (gamma + c)^2 with gap (gamma - c)^2 >= 0 and PSQ midpoint envelope bounds. Py ALL PASS (096791d43764) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "096791d43764e2453885b50029b54467bbf0e8c988cde314beea3673479d8440",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-21700",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10997",
+      "title": "Chirality and Diameter Selection in Peptide Nanotubes Arising from Microscopic Lattice Shear",
+      "domain": "Peptide Nanotube Cosserat Elasticity (cond-mat.soft)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_peptide_cosserat_elastic_energy/NOTE.md",
+      "summary": "Verifies peptide Cosserat elastic free energy F_elastic >= 0 and global equilibrium uniqueness (om, kap, eps) = (om0, 0, 0) for positive moduli. Py ALL PASS (65714ea4d6a5) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "65714ea4d6a5a8a7d895ccf2d0329359a96f27e95fdca2d74423471f489fd1f6",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-21701",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10995",
+      "title": "One Model, Every Size: Training-Free Compression with Weight Tiles as Random Points",
+      "domain": "Training-Free Weight-Tile Model Compression (cs.LG, cs.CL)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_weight_tile_nn_quant_error/NOTE.md",
+      "summary": "Verifies Euclidean nearest-neighbor tile reconstruction identity and Lagrange optimal projection error ||c||^2*||w||^2 - <w,c>^2 = (w1*c2 - w2*c1)^2 >= 0. Py ALL PASS (9142226340a2) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "9142226340a26b70d7b687a175f13ea9a24b1a674c1569c593cce751170f8426",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T06:19:27Z",
-  "total_opportunities": 21703
+  "updated_at": "2026-12-09T06:27:46Z",
+  "total_opportunities": 21708
 }

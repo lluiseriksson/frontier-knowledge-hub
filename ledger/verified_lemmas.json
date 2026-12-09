@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T06:19:27Z",
+  "updated_utc": "2026-12-09T06:27:46Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -462091,8 +462091,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "7c5f13992eed580ea3e9fffb28f4c2e8f32eae5638102030e16323d2a9468f0a"
+    },
+    {
+      "id": "LEM-2026-12-09-590751389",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11005",
+      "name": "diracSq_zero_iff",
+      "statement": "Constructive cavity Dirac cone dispersion collapse characterization d_x^2 + d_y^2 = 0 <-> (d_x = 0 /\\ d_y = 0).",
+      "verifier": "contributions/2026-12-09_cavity_dirac_cone_spectrum/verify_cavity_dirac_cone_spectrum.py",
+      "lean_file": "contributions/2026-12-09_cavity_dirac_cone_spectrum/lean/CavityDiracConeSpectrum.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c4720b13b3a88f070c62d35846cfe15a44a7c377091846474df0dbb553b9e569"
+    },
+    {
+      "id": "LEM-2026-12-09-837301411",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11000",
+      "name": "fullReward_le_task",
+      "statement": "Constructive penalty-only physical regularization bound fullReward <= taskReward for nonnegative weight and rPhy <= 0.",
+      "verifier": "contributions/2026-12-09_mirror_reciprocal_reward_bounds/verify_mirror_reciprocal_reward_bounds.py",
+      "lean_file": "contributions/2026-12-09_mirror_reciprocal_reward_bounds/lean/MirrorReciprocalRewardBounds.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a454ea5fb68eaf3f760e945a2fc7188153c07fd15258b67839fc22ec9f7c5ad3"
+    },
+    {
+      "id": "LEM-2026-12-09-368840658",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10998",
+      "name": "amGmGap4_factored",
+      "statement": "Exact MSESpace geometric-arithmetic gap (g + c)^2 - 4*g*c = (g - c)^2 >= 0.",
+      "verifier": "contributions/2026-12-09_msespace_geom_amgm_bound/verify_msespace_geom_amgm_bound.py",
+      "lean_file": "contributions/2026-12-09_msespace_geom_amgm_bound/lean/MseSpaceGeomAmgmBound.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "096791d43764e2453885b50029b54467bbf0e8c988cde314beea3673479d8440"
+    },
+    {
+      "id": "LEM-2026-12-09-525813051",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10997",
+      "name": "cosseratE2_zero_unique",
+      "statement": "Uniqueness of chiral equilibrium (om = om0 /\\ kap = 0 /\\ eps = 0) at vanishing Cosserat elastic energy for positive moduli.",
+      "verifier": "contributions/2026-12-09_peptide_cosserat_elastic_energy/verify_peptide_cosserat_elastic_energy.py",
+      "lean_file": "contributions/2026-12-09_peptide_cosserat_elastic_energy/lean/PeptideCosseratElasticEnergy.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "65714ea4d6a5a8a7d895ccf2d0329359a96f27e95fdca2d74423471f489fd1f6"
+    },
+    {
+      "id": "LEM-2026-12-09-187186000",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10995",
+      "name": "lagrange_id",
+      "statement": "Exact 2D weight-tile Lagrange identity dotProd^2 + crossDet^2 = normSq(w)*normSq(c) yielding Cauchy-Schwarz error floor.",
+      "verifier": "contributions/2026-12-09_weight_tile_nn_quant_error/verify_weight_tile_nn_quant_error.py",
+      "lean_file": "contributions/2026-12-09_weight_tile_nn_quant_error/lean/WeightTileNnQuantError.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9142226340a26b70d7b687a175f13ea9a24b1a674c1569c593cce751170f8426"
     }
   ],
-  "updated_at": "2026-12-09T06:19:27Z",
-  "total_lemmas": 41360
+  "updated_at": "2026-12-09T06:27:46Z",
+  "total_lemmas": 41365
 }
