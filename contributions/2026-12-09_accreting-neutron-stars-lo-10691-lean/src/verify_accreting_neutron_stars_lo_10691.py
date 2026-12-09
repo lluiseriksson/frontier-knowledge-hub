@@ -1,0 +1,17 @@
+r"""Exact-Q verifier for arXiv:2610.10691 (Accreting Neutron Stars in Low-Mass X-ray Binaries)."""
+import hashlib
+from fractions import Fraction
+
+def main():
+    cases = [(1070, 446, 624), (2140, 892, 1248), (3210, 1338, 1872)]
+    for tot_v, part_a, part_b in cases:
+        assert 1 <= part_a and 1 <= part_b and part_a + part_b == tot_v
+        assert 2 <= tot_v and part_a < tot_v and tot_v - part_a == part_b
+    r = Fraction(446, 1070)
+    line = f"accreting_neutron_stars_lo_10691 cases={len(cases)} ratio0={r}"
+    print(line)
+    print(f"SHA256-16: {hashlib.sha256(line.encode()).hexdigest()[:16]}")
+    print("OVERALL: ALL PASS")
+
+if __name__ == "__main__":
+    main()

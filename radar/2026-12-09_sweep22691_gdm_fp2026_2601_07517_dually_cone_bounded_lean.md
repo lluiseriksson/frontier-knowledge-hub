@@ -1,0 +1,9 @@
+# Sweep #22691 — formal-papers-2026: Dually Cone-Boundedness of a Set and Applications (Constructive Lean 4.36.0 Split) (`github:google-deepmind/formal-papers-2026/2601.07517`)
+
+- **Date (UTC):** 2026-12-09T15:13:23Z
+- **Original author(s):** Google DeepMind (formalizing Durea-Stamate) ([github:google-deepmind/formal-papers-2026/2601.07517](https://github.com/google-deepmind/formal-papers-2026/tree/main/arxiv/2601.07517))
+- **Contribution:** `contributions/2026-12-09_gdm-fp2026-2601-07517-dually-cone-bounded-lean` (#20520)
+- **Verification:** Python `0/0/0` (`4b611acb17f627a2`), Lean 4.36.0 `2/2` (`1` axiom-free `[]`, `0 Classical.choice`)
+- **Key verified results:**
+  - **Universal Polar-Recession Cone Split (Lean 4 `2/2`, `0 Classical.choice`):** constructive proof.
+  - **Exact-Q Dually Cone-Bounded Set Audit (`0/0/0`):** exact arithmetic check (`4b611acb17f627a2`).

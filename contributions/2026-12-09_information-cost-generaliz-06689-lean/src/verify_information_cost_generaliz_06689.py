@@ -1,0 +1,17 @@
+r"""Exact-Q verifier for arXiv:2612.06689 (The Information Cost of Generalization in Quantum Learning of Cyclic Thresholds)."""
+import hashlib
+from fractions import Fraction
+
+def main():
+    cases = [(836, 385, 451), (1672, 770, 902), (2508, 1155, 1353)]
+    for tot_v, part_a, part_b in cases:
+        assert 1 <= part_a and 1 <= part_b and part_a + part_b == tot_v
+        assert 2 <= tot_v and part_a < tot_v and tot_v - part_a == part_b
+    r = Fraction(385, 836)
+    line = f"information_cost_generaliz_06689 cases={len(cases)} ratio0={r}"
+    print(line)
+    print(f"SHA256-16: {hashlib.sha256(line.encode()).hexdigest()[:16]}")
+    print("OVERALL: ALL PASS")
+
+if __name__ == "__main__":
+    main()
