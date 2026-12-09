@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T13:57:39Z",
+  "updated_utc": "2026-12-09T14:11:17Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -482871,8 +482871,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "e3c19c5c4bd0a91b8fb46e1d6b9b24f9317a9011193ad7eb43956590f6cdbbb6"
+    },
+    {
+      "id": "LEM-2026-12-09-861757143",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10783",
+      "name": "ray_three_step_conservation",
+      "statement": "Constructive volumetric ray transmittance conservation over 3 voxels: s^2*hit(b1,x0) + s*hit(b2,pass(b1,x0)) + hit(b3,pass2) + pass3 = s^3*x0.",
+      "verifier": "contributions/2026-12-09_d2ogm_ray_transmittance/verify_d2ogm_ray_transmittance.py",
+      "lean_file": "contributions/2026-12-09_d2ogm_ray_transmittance/lean/D2OgmRayTransmittance.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a0239f4429f18ab09c7e837271668ad46e862c3ed980fc1d19b3f8643f08885b"
+    },
+    {
+      "id": "LEM-2026-12-09-522419973",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10782",
+      "name": "cal_gap_tp_tn_sum",
+      "statement": "Constructive noisy-channel calibration identity (s - beta) + (s - alpha) = s + calGap(s, alpha, beta) > s whenever alpha + beta < s.",
+      "verifier": "contributions/2026-12-09_interval_verifier_audit_dp/verify_interval_verifier_audit_dp.py",
+      "lean_file": "contributions/2026-12-09_interval_verifier_audit_dp/lean/IntervalVerifierAuditDp.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "555fd4072a6f78c2376ada17491ea75112b1c33107bbe9298f6a0f0bc4b8cc95"
+    },
+    {
+      "id": "LEM-2026-12-09-993334053",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10781",
+      "name": "w_eff_surplus_identity",
+      "statement": "Constructive reweighting amplification surplus identity wEffNum(a,g)*s - a*wEffDen(s,a,g) = a*(s - a)*(g - s) > 0 for 0 < a < s < g.",
+      "verifier": "contributions/2026-12-09_visuomotor_reweighting_trap/verify_visuomotor_reweighting_trap.py",
+      "lean_file": "contributions/2026-12-09_visuomotor_reweighting_trap/lean/VisuomotorReweightingTrap.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5a6f97225012a8118e41f73c5f8688e288c174182d19fa87cbd3e06afad485d2"
+    },
+    {
+      "id": "LEM-2026-12-09-945388677",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10777",
+      "name": "ess3_upper_identity",
+      "statement": "Constructive 3-particle SMC ESS Cauchy-Schwarz defect identity 3*sqSum3(w1,w2,w3) - sq(sum3(w1,w2,w3)) = (w1-w2)^2 + (w2-w3)^2 + (w3-w1)^2 >= 0.",
+      "verifier": "contributions/2026-12-09_smc_ess_tempering_bounds/verify_smc_ess_tempering_bounds.py",
+      "lean_file": "contributions/2026-12-09_smc_ess_tempering_bounds/lean/SmcEssTemperingBounds.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "79775cc0cb4c9216602d4add78f51685be616e7e0051f91f3799e11e694a7c38"
+    },
+    {
+      "id": "LEM-2026-12-09-522625222",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10775",
+      "name": "ia_shift_mul_both",
+      "statement": "Constructive IA automorphism multiplicativity iaShift(a + b, metaMul(x, y)) = metaMul(iaShift(a, x), iaShift(b, y)) in the free metabelian ring.",
+      "verifier": "contributions/2026-12-09_metabelian_poisson_ia_aut/verify_metabelian_poisson_ia_aut.py",
+      "lean_file": "contributions/2026-12-09_metabelian_poisson_ia_aut/lean/MetabelianPoissonIaAut.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e7e5afa0a27ad1f0b95370938d333322e182d2a67eb90677a761106112dee84e"
     }
   ],
-  "updated_at": "2026-12-09T13:57:39Z",
-  "total_lemmas": 43240
+  "updated_at": "2026-12-09T14:11:17Z",
+  "total_lemmas": 43245
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T13:57:39Z",
+  "updated_utc": "2026-12-09T14:11:17Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -215417,8 +215417,73 @@
       "certificate_sha256": "e3c19c5c4bd0a91b8fb46e1d6b9b24f9317a9011193ad7eb43956590f6cdbbb6",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22247",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10783",
+      "title": "D2-OGM: Dual-Domain Occupancy Grid Mapping",
+      "domain": "Dual-Domain Volumetric Ray Occupancy Mapping (cs.RO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_d2ogm_ray_transmittance/NOTE.md",
+      "summary": "Verifies exact multi-step ray hit/transmittance mass conservation sum(y_hat_k) + x_K = x_0 and ReLU boundary difference bounds. Py ALL PASS (a0239f4429f1) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a0239f4429f18ab09c7e837271668ad46e862c3ed980fc1d19b3f8643f08885b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22248",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10782",
+      "title": "How Much Should a Verifier Read at Once? Reliability-Aware Interval Search for Errors in Long Reasoning Traces",
+      "domain": "Noisy-Channel Interval Audit DP for Reasoning Traces (cs.CL)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_interval_verifier_audit_dp/NOTE.md",
+      "summary": "Verifies noisy-channel calibration gap 1 - alpha - beta > 0, linear audit cost sensitivity, and Bellman DP split envelope. Py ALL PASS (555fd4072a6f) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "555fd4072a6f78c2376ada17491ea75112b1c33107bbe9298f6a0f0bc4b8cc95",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22249",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10781",
+      "title": "The Illusion of Success: Why Valid Demonstrations Break Visuomotor Policies",
+      "domain": "Visuomotor Demonstration Reweighting & Execution Traps (cs.RO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_visuomotor_reweighting_trap/NOTE.md",
+      "summary": "Verifies exact reweighting amplification surplus w_eff - alpha = alpha(1-alpha)(gamma-1)/((1-alpha)+alpha*gamma) > 0 and horizon-clipped trap bounds. Py ALL PASS (5a6f97225012) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "5a6f97225012a8118e41f73c5f8688e288c174182d19fa87cbd3e06afad485d2",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22250",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10777",
+      "title": "Information Imbalance Characterises the Sensitivity of Parameter Space Directions from Analysis of Model Sloppiness",
+      "domain": "SMC Effective Sample Size & Model Sloppiness Information Imbalance (stat.ME)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_smc_ess_tempering_bounds/NOTE.md",
+      "summary": "Verifies exact Cauchy-Schwarz ESS upper/lower enclosure 1 <= (sum w_i)^2 / sum w_i^2 <= N, attainment at uniform/one-hot, and tempering telescoping. Py ALL PASS (79775cc0cb4c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "79775cc0cb4c9216602d4add78f51685be616e7e0051f91f3799e11e694a7c38",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22251",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10775",
+      "title": "IA Automorphisms of Free Metabelian Poisson Algebras",
+      "domain": "Free Metabelian Poisson Algebras & IA Automorphisms (math.RA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_metabelian_poisson_ia_aut/NOTE.md",
+      "summary": "Verifies metabelian derived-ideal product vanishing [a,b][c,d] = 0, abelian IA-automorphism shift homomorphism laws, and skew bilinear Poisson bracket identities. Py ALL PASS (e7e5afa0a27a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e7e5afa0a27ad1f0b95370938d333322e182d2a67eb90677a761106112dee84e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T13:57:39Z",
-  "total_opportunities": 22693
+  "updated_at": "2026-12-09T14:11:17Z",
+  "total_opportunities": 22698
 }
