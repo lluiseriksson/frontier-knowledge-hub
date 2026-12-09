@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T05:46:28Z",
+  "updated_utc": "2026-12-09T05:57:55Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -461911,8 +461911,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "146ae705a0fb9bf957f3790c086ed009b51c5faea44271a00fa492c1b19742b8"
+    },
+    {
+      "id": "LEM-2026-12-09-954797209",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11041",
+      "name": "voltSymDouble_eq_twice",
+      "statement": "Bilinear Volterra kernel symmetrization invariance voltSymDouble(h, v) = 2 * voltForm(h, v) and skew-kernel annihilation.",
+      "verifier": "contributions/2026-12-09_vfno_volterra_symm_kernel/verify_vfno_volterra_symm_kernel.py",
+      "lean_file": "contributions/2026-12-09_vfno_volterra_symm_kernel/lean/VfnoVolterraSymmKernel.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6fa80aaba4475e153dd842fb8cbf8d2652114e2fdaeda1c7b35f2cd8d5718844"
+    },
+    {
+      "id": "LEM-2026-12-09-764618505",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11038",
+      "name": "expLoss2_inf_concavity",
+      "statement": "Constructive Bayes action risk infimum concavity min_a E[L(a, y)] >= E[min_a L(a, y)] yielding EVSI >= 0.",
+      "verifier": "contributions/2026-12-09_action_design_evsi_concavity/verify_action_design_evsi_concavity.py",
+      "lean_file": "contributions/2026-12-09_action_design_evsi_concavity/lean/ActionDesignEvsiConcavity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e1ee65b3619c2ac255cf04fd51542a850fcdf173fdd7862a2981b1f91d4a82b4"
+    },
+    {
+      "id": "LEM-2026-12-09-925760120",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11031",
+      "name": "fSq_unit_eq_three_plus_g",
+      "statement": "Exact honeycomb lattice tight-binding dispersion identity fSq = 3 + gDisp on unit-circle phase vectors.",
+      "verifier": "contributions/2026-12-09_honeycomb_hubbard_dirac/verify_honeycomb_hubbard_dirac.py",
+      "lean_file": "contributions/2026-12-09_honeycomb_hubbard_dirac/lean/HoneycombHubbardDirac.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "52166364b6d679f064811fbb6ddf808143e66726667740dbe8ce1fb73768b51d"
+    },
+    {
+      "id": "LEM-2026-12-09-233641363",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11036",
+      "name": "wwMaxGap_factored",
+      "statement": "Exact Weizsacker-Williams flux quadratic envelope u^2 - 4*x*(u - x) = (u - 2*x)^2 >= 0.",
+      "verifier": "contributions/2026-12-09_photonuclear_ww_flux_bounds/verify_photonuclear_ww_flux_bounds.py",
+      "lean_file": "contributions/2026-12-09_photonuclear_ww_flux_bounds/lean/PhotonuclearWwFluxBounds.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f3b1f099894b20ac2943a370a65fc4e47da112b1e1c76b474269a4c9be68a41c"
+    },
+    {
+      "id": "LEM-2026-12-09-156075819",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11035",
+      "name": "trajPhi_split",
+      "statement": "Requirements interviewer trajectory regrouping trajPhi(s, a1, b1, a2, b2) = s + (a1 + a2) + (b1 + b2) and prefix monotonicity.",
+      "verifier": "contributions/2026-12-09_interviewer_skill_trajectory/verify_interviewer_skill_trajectory.py",
+      "lean_file": "contributions/2026-12-09_interviewer_skill_trajectory/lean/InterviewerSkillTrajectory.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "cfe390bf774632c0f098b32fcaddd5a31bcd75b3ff872154ba3c8e8274d2c1fb"
     }
   ],
-  "updated_at": "2026-12-09T05:46:28Z",
-  "total_lemmas": 41345
+  "updated_at": "2026-12-09T05:57:55Z",
+  "total_lemmas": 41350
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T05:46:28Z",
+  "updated_utc": "2026-12-09T05:57:55Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -205912,8 +205912,73 @@
       "certificate_sha256": "146ae705a0fb9bf957f3790c086ed009b51c5faea44271a00fa492c1b19742b8",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-21682",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11041",
+      "title": "VFNO: A Tensorized Volterra-Fourier Framework for Nonlinear Neural Operator Learning",
+      "domain": "Nonlinear Neural Operators & Volterra Kernels (cs.LG, cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_vfno_volterra_symm_kernel/NOTE.md",
+      "summary": "Verifies Volterra bilinear kernel symmetrization invariance 2*Q(H,v) = Q(H+H^T,v) and skew-part annihilation Q(H-H^T,v) = 0. Py ALL PASS (6fa80aaba447) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "6fa80aaba4475e153dd842fb8cbf8d2652114e2fdaeda1c7b35f2cd8d5718844",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-21683",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11038",
+      "title": "Robust Experimental Design Should Target Actions, Not Uncertainty",
+      "domain": "Bayesian Experimental Design & Decision Risk (stat.ML, cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_action_design_evsi_concavity/NOTE.md",
+      "summary": "Verifies Bayes action risk infimum concavity min_{a} E[L] >= E[min_{a} L] and nonnegativity of Expected Value of Sample Information (EVSI). Py ALL PASS (e1ee65b3619c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e1ee65b3619c2ac255cf04fd51542a850fcdf173fdd7862a2981b1f91d4a82b4",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-21684",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11031",
+      "title": "N\u00e9el and Mott transitions in the two-orbital Honeycomb Hubbard Model: role of Hund's coupling and next-nearest-neighbor hopping",
+      "domain": "Strongly Correlated Honeycomb Lattice & Dirac Dispersion (cond-mat.str-el)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_honeycomb_hubbard_dirac/NOTE.md",
+      "summary": "Verifies exact honeycomb hopping dispersion identity |f(k)|^2 = 3 + g(k) with g(k) >= -3 and Dirac bandwidth envelope. Py ALL PASS (52166364b6d6) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "52166364b6d679f064811fbb6ddf808143e66726667740dbe8ce1fb73768b51d",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-21685",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11036",
+      "title": "Exclusive vector-meson photoproduction in heavy-ion collisions with Sherpa",
+      "domain": "Ultraperipheral Collisions & Weizsacker-Williams Flux (hep-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_photonuclear_ww_flux_bounds/NOTE.md",
+      "summary": "Verifies Weizsacker-Williams photon flux symmetry f(x) = f(u-x) and exact quadratic envelope 4*x*(u - x) = u^2 - (u - 2*x)^2 <= u^2. Py ALL PASS (f3b1f099894b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f3b1f099894b20ac2943a370a65fc4e47da112b1e1c76b474269a4c9be68a41c",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-21686",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11035",
+      "title": "Practice Makes Perfect: Evolving Requirements Interviewer Agents via Skill Accumulation",
+      "domain": "Requirements Elicitation Agents & Trajectory Accumulation (cs.SE)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_interviewer_skill_trajectory/NOTE.md",
+      "summary": "Verifies skill-guided requirements trajectory additive regrouping and monotonicity under nonnegative interaction turns. Py ALL PASS (cfe390bf7746) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "cfe390bf774632c0f098b32fcaddd5a31bcd75b3ff872154ba3c8e8274d2c1fb",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T05:46:28Z",
-  "total_opportunities": 21688
+  "updated_at": "2026-12-09T05:57:55Z",
+  "total_opportunities": 21693
 }
