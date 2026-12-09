@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T21:13:54Z",
+  "updated_utc": "2026-12-09T21:20:04Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -230153,8 +230153,73 @@
       "certificate_sha256": "3d344470cc9b3b103339195749fd7f4a844bbfb87280c0881a642e19205f98a5",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24106",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10260",
+      "title": "Chaotic tumbling of a dielectric spheroid driven by optical radiative forces",
+      "domain": "Optics & Nonlinear Dynamics, Optical Radiative Torque (physics.optics)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_spheroid_optical_tumbling_torque/NOTE.md",
+      "summary": "Verifies dissipative pendulum energy decay dE/dtau = -b*omega^2 <= 0, critical damping C1^2 = 8*M0*I1, and modulated peak/trough envelope. Py ALL PASS (7ebb6e32fd01) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "7ebb6e32fd01d4efc2609f53c256a70bcd8bbbc3ba11a5b97f4064dd24fab589",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24107",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10254",
+      "title": "Spontaneous CP Violation in Split Supersymmetry",
+      "domain": "High Energy Physics - Phenomenology & Theory (hep-ph, hep-th)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_split_susy_no_scale_cp_potential/NOTE.md",
+      "summary": "Verifies no-scale F-term supergravity potential V_tree flatness at F_phi = 0, F_T = 3c^* decoupling, and complete-the-square lower bound. Py ALL PASS (9c00fff0a8c7) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "9c00fff0a8c7842f24d219ede89b32b27f1769c51ca48d2c9328cc51de5a6ce7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24108",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10249",
+      "title": "HERA: High Effective Rank Adaptation via Kronecker-Structured Bases for Parameter-Efficient Fine-Tuning",
+      "domain": "Machine Learning, Parameter-Efficient Fine-Tuning (cs.LG, stat.ML)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_hera_kronecker_rank_adaptation/NOTE.md",
+      "summary": "Verifies Kronecker orthonormal factor identity R^T R = (R1^T R1) x (R2^T R2) = I, mixed-product law, and parameter-saving bound. Py ALL PASS (af4b53059920) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "af4b53059920328675ce183e2beb48702e03e3565610035c98049b9334ea0c7f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24109",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10248",
+      "title": "Linear Hadamard ill-posedness of the 3D free-boundary incompressible ideal MHD at a rotating equilibrium",
+      "domain": "Analysis of PDEs, Free-Boundary Ideal MHD (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_hadamard_free_mhd_rotating_instability/NOTE.md",
+      "summary": "Verifies stationary rotating equilibrium force balance (u0.grad)u0 + grad P0 = H0.grad H0, interior sub-Alfvenic pressure P0 < 0, and Re(t) sector sign. Py ALL PASS (76d1d00b5abe) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "76d1d00b5abe4638ee10706c2467615ed050938789adcab532c5507c4cf15c09",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24110",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10246",
+      "title": "Stochastic Volatility Models with Long Memory: A Comprehensive Review of Theory, Inference and Applications",
+      "domain": "Statistics Applications, Stochastic Volatility & Long Memory (stat.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_stochastic_vol_long_memory_leverage/NOTE.md",
+      "summary": "Verifies leverage Cholesky variance conservation, 2x2 PD determinant sigma^2*(1 - rho^2) >= 0, AR(1) stationarity gap, and long-memory exponent (-1 < 2d - 1 < 0). Py ALL PASS (5fb71870faf9) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "5fb71870faf9b59399995ae503b8ce5fa8195c61fa426bb8350d5b7f022775c3",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T21:13:54Z",
-  "total_opportunities": 24237
+  "updated_at": "2026-12-09T21:20:04Z",
+  "total_opportunities": 24242
 }
