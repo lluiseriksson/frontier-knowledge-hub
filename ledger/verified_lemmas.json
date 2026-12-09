@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T13:39:21Z",
+  "updated_utc": "2026-12-09T13:50:54Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -482751,8 +482751,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "a1b6555576060bffb8c4e83d5d7b8962c590b307d7a45624af5fe67ed3610c7a"
+    },
+    {
+      "id": "LEM-2026-12-09-584637691",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10802",
+      "name": "symmFlux_eq_onsagerQuad",
+      "statement": "Exact Onsager thermoelectric dissipation identity e*(sigma*e+gamma*g) + g*(gamma*e+chi*g) = sigma*e^2 + 2*gamma*e*g + chi*g^2.",
+      "verifier": "contributions/2026-12-09_onsager_thermoelectric_disc/verify_onsager_thermoelectric_disc.py",
+      "lean_file": "contributions/2026-12-09_onsager_thermoelectric_disc/lean/OnsagerThermoelectricDisc.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c71606e99ef4badd6abb527ddf5552fc8e6dffdea87424ead7f5e41e0c3d38f3"
+    },
+    {
+      "id": "LEM-2026-12-09-938865731",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10801",
+      "name": "thSum2_diff2_sq_id",
+      "statement": "Constructive motor-space sum/difference parallelogram identity (t1+t2)^2 + (t1-t2)^2 = 2*(t1^2 + t2^2) for backstepping.",
+      "verifier": "contributions/2026-12-09_soft_robot_backstepping_sum_diff/verify_soft_robot_backstepping_sum_diff.py",
+      "lean_file": "contributions/2026-12-09_soft_robot_backstepping_sum_diff/lean/SoftRobotBacksteppingSumDiff.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1a0f9addd2db83de84b586b463e042803850fe63b82e57b8a1d11c0ceec6e93b"
+    },
+    {
+      "id": "LEM-2026-12-09-223253318",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10798",
+      "name": "frobSq2x2_traceless",
+      "statement": "Exact 2x2 traceless symmetric Frobenius norm identity q11^2 + 2*q12^2 + (-q11)^2 = 2*(q11^2 + q12^2).",
+      "verifier": "contributions/2026-12-09_beris_edwards_traceless_q/verify_beris_edwards_traceless_q.py",
+      "lean_file": "contributions/2026-12-09_beris_edwards_traceless_q/lean/BerisEdwardsTracelessQ.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2cc1bfd90f29a5e9324927c1414a95256cb1a468d8c66c4c2160fa0b7aec2205"
+    },
+    {
+      "id": "LEM-2026-12-09-733329997",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10797",
+      "name": "qCommGap_central_scale",
+      "statement": "Constructive non-commutative q-Weyl commutator preservation qCommGap(c*f, d*g, kappa) = 0 under central Backlund shifts.",
+      "verifier": "contributions/2026-12-09_noncomm_qpainleve_comm/verify_noncomm_qpainleve_comm.py",
+      "lean_file": "contributions/2026-12-09_noncomm_qpainleve_comm/lean/NoncommQPainleveComm.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "067a32efb6b2163e9114c68f1a92f5a51aa0ceaae58fb8589df4173c20623b54"
+    },
+    {
+      "id": "LEM-2026-12-09-424808819",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10795",
+      "name": "slaSlack_nonneg_of_feasible",
+      "statement": "Constructive edge-cloud SLA slack nonnegativity totalLatency <= B implies 0 <= slaSlack and monotone budget feasibility.",
+      "verifier": "contributions/2026-12-09_aperture_edge_cloud_latency/verify_aperture_edge_cloud_latency.py",
+      "lean_file": "contributions/2026-12-09_aperture_edge_cloud_latency/lean/ApertureEdgeCloudLatency.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3b41ee4feabbb238a069ae0aa5fcafa4f7989cdd5bcf57da397a68a9a7abebdc"
     }
   ],
-  "updated_at": "2026-12-09T13:39:21Z",
-  "total_lemmas": 43230
+  "updated_at": "2026-12-09T13:50:54Z",
+  "total_lemmas": 43235
 }

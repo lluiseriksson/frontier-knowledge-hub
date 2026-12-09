@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T13:39:21Z",
+  "updated_utc": "2026-12-09T13:50:54Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -215287,8 +215287,73 @@
       "certificate_sha256": "a1b6555576060bffb8c4e83d5d7b8962c590b307d7a45624af5fe67ed3610c7a",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22237",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10802",
+      "title": "Effective thermoelectric properties of a two-dimensional doubly periodic medium with restructuring",
+      "domain": "Effective Thermoelectric Onsager Media (cond-mat.mtrl-sci)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_onsager_thermoelectric_disc/NOTE.md",
+      "summary": "Verifies Onsager thermoelectric entropy-production PSD sigma*chi - gamma^2 >= 0, quadratic flux identity, and restructuring conductivity drop. Py ALL PASS (c71606e99ef4) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c71606e99ef4badd6abb527ddf5552fc8e6dffdea87424ead7f5e41e0c3d38f3",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22238",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10801",
+      "title": "Residual-based Composite Adaptive Backstepping Control for Articulated Soft Robots with Uncertain Elastic Model",
+      "domain": "Articulated Soft-Robot Adaptive Backstepping Control (cs.RO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_soft_robot_backstepping_sum_diff/NOTE.md",
+      "summary": "Verifies sum/difference motor coordinate bijection polarization (t1+t2)^2 + (t1-t2)^2 = 2*(t1^2+t2^2) and negative input gain l < 0. Py ALL PASS (1a0f9addd2db) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "1a0f9addd2db83de84b586b463e042803850fe63b82e57b8a1d11c0ceec6e93b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22239",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10798",
+      "title": "Global well-posedness and eigenvalue preservation for the initial-boundary value problem of the co-rotational Beris-Edwards system with sixth-order potential in dimension two",
+      "domain": "2D Co-Rotational Beris-Edwards Sixth-Order Q-Tensor PDEs (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_beris_edwards_traceless_q/NOTE.md",
+      "summary": "Verifies traceless Q-tensor deviator closure tr(Q^2 - tr(Q^2)/3*I) = 0, co-rotational skew orthogonality, and sixth-order coercivity. Py ALL PASS (2cc1bfd90f29) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "2cc1bfd90f29a5e9324927c1414a95256cb1a468d8c66c4c2160fa0b7aec2205",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22240",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10797",
+      "title": "A non-commutative sixth q-Painleve hierarchy",
+      "domain": "Non-Commutative Sixth q-Painleve Hierarchy (nlin.SI, math.RA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_noncomm_qpainleve_comm/NOTE.md",
+      "summary": "Verifies non-commutative q-Weyl group commutator f_j*f_{j+1} = kappa*f_{j+1}*f_j and Backlund shift commutator invariance. Py ALL PASS (067a32efb6b2) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "067a32efb6b2163e9114c68f1a92f5a51aa0ceaae58fb8589df4173c20623b54",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22241",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10795",
+      "title": "Aperture: A Zero-Streaming Edge-Cloud System for Open-World Video Queries",
+      "domain": "Edge-Cloud Video Query Latency SLA & Confidence Routing (cs.NI, cs.CV, cs.MM)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_aperture_edge_cloud_latency/NOTE.md",
+      "summary": "Verifies edge-cloud SLA latency budget monotonicity t_el + t_dev + t_up + t_rem <= B and threshold confidence routing bounds. Py ALL PASS (3b41ee4feabb) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "3b41ee4feabbb238a069ae0aa5fcafa4f7989cdd5bcf57da397a68a9a7abebdc",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T13:39:21Z",
-  "total_opportunities": 22683
+  "updated_at": "2026-12-09T13:50:54Z",
+  "total_opportunities": 22688
 }
