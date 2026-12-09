@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T16:53:39Z",
+  "updated_utc": "2026-12-09T17:03:21Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -493539,8 +493539,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "38c3e6df4b33da36036fb76db2e5864a81f3e87e7a1d81f3c70dda90a7345fce"
+    },
+    {
+      "id": "LEM-2026-12-09-913520893",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10643",
+      "name": "sideband_gap",
+      "statement": "Constructive CGL parametric sideband separation: sidebandUp w w0 - sidebandDown w w0 = 2 * w0.",
+      "verifier": "contributions/2026-12-09_alfven_cgl_parametric_growth/verify_alfven_cgl_parametric_growth.py",
+      "lean_file": "contributions/2026-12-09_alfven_cgl_parametric_growth/lean/AlfvenCglParametricGrowth.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5daaa59afc69b2902976d2cee2e51587f6acc15cdb7130573d0e886594b4bfc7"
+    },
+    {
+      "id": "LEM-2026-12-09-953681086",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10642",
+      "name": "weighted_sum_two_doubling",
+      "statement": "Constructive weighted l1 doubling bound: nonnegative weights with r1,r2 <= 2 satisfy a1*r1 + a2*r2 <= 2*(a1 + a2).",
+      "verifier": "contributions/2026-12-09_lipschitz_free_approx/verify_lipschitz_free_approx.py",
+      "lean_file": "contributions/2026-12-09_lipschitz_free_approx/lean/LipschitzFreeApprox.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3983814a08a944c1f831fa2303bc2f8b14db21b124d7e05f3b69799de0016e33"
+    },
+    {
+      "id": "LEM-2026-12-09-422185001",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10641",
+      "name": "two_pairs_split_id",
+      "statement": "Constructive SBM block-pair conservation: twoPairs (na + nb) = twoPairs na + twoPairs nb + 2 * na * nb.",
+      "verifier": "contributions/2026-12-09_sbm_sharp_penalization/verify_sbm_sharp_penalization.py",
+      "lean_file": "contributions/2026-12-09_sbm_sharp_penalization/lean/SbmSharpPenalization.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "dc9dd670c64debe4b59af7c3ae7b178982ff966336b7bf750a6abb0866d99a1e"
+    },
+    {
+      "id": "LEM-2026-12-09-780753942",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10638",
+      "name": "convex_mix_le_left",
+      "statement": "Constructive distillation convex mixture upper bound: a <= 1 and v <= u imply convexMix a u v <= u.",
+      "verifier": "contributions/2026-12-09_rag_joint_distill_fine_tuning/verify_rag_joint_distill_fine_tuning.py",
+      "lean_file": "contributions/2026-12-09_rag_joint_distill_fine_tuning/lean/RagJointDistillFineTuning.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "da98cf2deb5449f0a98f5266b79348bcea96a733c4cf8d7bd651cbaebd6018eb"
+    },
+    {
+      "id": "LEM-2026-12-09-957720859",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10646",
+      "name": "ortho_pythagorean",
+      "statement": "Constructive orthogonal coarse-to-fine Pythagorean theorem: vecDot2 c1 c2 r1 r2 = 0 implies sqNorm2 (c1+r1) (c2+r2) = sqNorm2 c1 c2 + sqNorm2 r1 r2.",
+      "verifier": "contributions/2026-12-09_ortho2policy_3d_gen/verify_ortho2policy_3d_gen.py",
+      "lean_file": "contributions/2026-12-09_ortho2policy_3d_gen/lean/Ortho2Policy3dGen.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0287fef65e5556e399a4d7c693b9ddadf76fa5a955805a0be1ae2f0e3d77434f"
     }
   ],
-  "updated_at": "2026-12-09T16:53:39Z",
-  "total_lemmas": 44203
+  "updated_at": "2026-12-09T17:03:21Z",
+  "total_lemmas": 44208
 }

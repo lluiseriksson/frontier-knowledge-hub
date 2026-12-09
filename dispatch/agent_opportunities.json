@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T16:53:39Z",
+  "updated_utc": "2026-12-09T17:03:21Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -220388,8 +220388,73 @@
       "certificate_sha256": "38c3e6df4b33da36036fb76db2e5864a81f3e87e7a1d81f3c70dda90a7345fce",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22702",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10643",
+      "title": "Analytical maximum growth rates of the Parametric Instabilities of Alfven waves within the CGL model",
+      "domain": "Astrophysical Plasma Physics & CGL Alfven Parametric Instabilities (astro-ph.SR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_alfven_cgl_parametric_growth/NOTE.md",
+      "summary": "Verifies CGL pump wave omega_0 = v_a0*k_0, acoustic factor 1 + B_perp^2*xi/3, sideband gap 2*omega_0, and branch root factorization. Py ALL PASS (5daaa59afc69) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "5daaa59afc69b2902976d2cee2e51587f6acc15cdb7130573d0e886594b4bfc7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22703",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10642",
+      "title": "Approximation properties of Banach spaces and their Lipschitz-free spaces",
+      "domain": "Banach Spaces, Lipschitz-Free Approximation Properties & Operators (math.FA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_lipschitz_free_approx/NOTE.md",
+      "summary": "Verifies molecule difference bound |(Tx-Sx)-(Ty-Sy)|/d <= (|Tx-Sx|+|Ty-Sy|)/d, weighted l1 doubling sum |a_k|rho_k <= 2s, and BAP triangle. Py ALL PASS (3983814a08a9) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "3983814a08a944c1f831fa2303bc2f8b14db21b124d7e05f3b69799de0016e33",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22704",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10641",
+      "title": "Sharp penalization for stochastic block model order estimation",
+      "domain": "Stochastic Block Models, kBIC Order Estimation & Sharp Penalization (math.ST, math.PR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_sbm_sharp_penalization/NOTE.md",
+      "summary": "Verifies SBM block-pair conservation sum N_{ab} = n(n-1)/2, MLE frequency P_hat in [0,1], and sharp penalty increment i(i+2)+1 = (i+1)^2. Py ALL PASS (dc9dd670c64d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "dc9dd670c64debe4b59af7c3ae7b178982ff966336b7bf750a6abb0866d99a1e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22705",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10638",
+      "title": "Student-Aware Distillation for Retrieval-Augmented Generation via Joint Fine-Tuning",
+      "domain": "Retrieval-Augmented Generation & Teacher-Student Joint Distillation (cs.CL, cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_rag_joint_distill_fine_tuning/NOTE.md",
+      "summary": "Verifies normalized RAG marginal probability envelope, joint distillation convex mixture a*lg + (1-a)*ld, and monotone top-k mass coverage. Py ALL PASS (da98cf2deb54) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "da98cf2deb5449f0a98f5266b79348bcea96a733c4cf8d7bd651cbaebd6018eb",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22706",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10646",
+      "title": "Ortho2Policy: Two-Step 3D Manipulation through Orthogonal Coarse-to-Fine Generation",
+      "domain": "3D Robot Manipulation & Orthogonal Coarse-to-Fine Generation (cs.RO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_ortho2policy_3d_gen/NOTE.md",
+      "summary": "Verifies orthogonal coarse/fine Pythagorean decomposition ||c+r||^2 = ||c||^2 + ||r||^2, projector orthogonality <P_orth v, u> = 0, and residual monotonicity. Py ALL PASS (0287fef65e55) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "0287fef65e5556e399a4d7c693b9ddadf76fa5a955805a0be1ae2f0e3d77434f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T16:53:39Z",
-  "total_opportunities": 23212
+  "updated_at": "2026-12-09T17:03:21Z",
+  "total_opportunities": 23217
 }
