@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T21:42:16Z",
+  "updated_utc": "2026-12-09T21:48:20Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -230478,8 +230478,73 @@
       "certificate_sha256": "48805606a1a0d84d37939f4d49f0af39569b7cc3794f3744553e7e2410155794",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24131",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10192",
+      "title": "Poset Orthogonal Arrays as Algebraic Designs in Multigraphs",
+      "domain": "Combinatorics & Information Theory, Poset Orthogonal Arrays (math.CO, cs.IT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_poset_orthogonal_array_degree/NOTE.md",
+      "summary": "Verifies poset ideal submodularity wt_P(S U T) + wt_P(S & T) <= wt_P(S) + wt_P(T), OA(4,3,2,2) uniform projection, and N-poset downsets. Py ALL PASS (f8f1d01f4c3b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f8f1d01f4c3b71179962bef7be72a38fa159da31cac91ce9e6bd94f198615c1a",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24132",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10191",
+      "title": "Proofs of the conjectures about the number of pairs of nondecreasing sequences subject to equality-of-zero-multiplicity and equality-of-sum constraints",
+      "domain": "Number Theory & Combinatorics, Integer Sequence Bijections (math.NT, math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_equality_zero_mult_sequence_bijection/NOTE.md",
+      "summary": "Verifies Theorem 28gh bijection S(n,k) <-> U(n,k), order-reversing sum cancellation (-a_n,...,-a_1,b_1,...,b_n), and closed T(n,1)/T(n,2) polynomials. Py ALL PASS (49d7e9c16c15) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "49d7e9c16c1543c6939a4a2a3e16856e8696760bc352c82497629b1a96bdeca5",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24133",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10189",
+      "title": "Thick embeddings in polynomial growth groups and symmetric spaces",
+      "domain": "Group Theory, Polynomial-Growth Nilpotent Groups (math.GR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_polynomial_growth_thick_embedding/NOTE.md",
+      "summary": "Verifies Bass-Guivarc'h degree p >= 3 ratio 1 < p/(p-1) <= 3/2, thick volume sandwich 1 <= 2*D_H, and Heisenberg unitriangular commutator law. Py ALL PASS (7cbfa56ff799) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "7cbfa56ff79953265e1f9d331f396063f4cf2cb6439929a27cef1c5f5fef4557",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24134",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10188",
+      "title": "Does gravity modify the equation of state inside neutron stars? A local-observer calculation for Dirac fermions",
+      "domain": "High Energy & Nuclear Physics, Curved-Spacetime EoS (hep-ph, astro-ph.HE, gr-qc, hep-th, nucl-th)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_curved_spacetime_dirac_eos_shift/NOTE.md",
+      "summary": "Verifies conformal coupling decoupling P_1 = P_2 = 0 at xi = 1/6, Painleve-Gullstrand lapse N^2 = e^nu + Phi^2, and Lorentz factor gamma^2*(1-v^2)=1. Py ALL PASS (571711e33d50) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "571711e33d5014fa2d47534594cb5cf47d34e608b62911fd1770938101a73a88",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24135",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10179",
+      "title": "Quasinormal modes of rotating black holes in astrophysical dark-matter halos",
+      "domain": "General Relativity & High Energy Astrophysics, Kerr QNMs in Halos (gr-qc, astro-ph.HE)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_dark_matter_halo_kerr_qnm_shift/NOTE.md",
+      "summary": "Verifies dark-matter halo redshift spin suppression chi_loc = e^{2*Phi}*chi_BH < chi_BH, Smarr horizon mass bound M_BH >= 2*Omega_H*J, and QNM scaling. Py ALL PASS (e69553957610) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e6955395761039bd15913aed3c72c98127e9757dcec255e7cf21f233a2809916",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T21:42:16Z",
-  "total_opportunities": 24262
+  "updated_at": "2026-12-09T21:48:20Z",
+  "total_opportunities": 24267
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T21:42:16Z",
+  "updated_utc": "2026-12-09T21:48:20Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -515039,8 +515039,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "48805606a1a0d84d37939f4d49f0af39569b7cc3794f3744553e7e2410155794"
+    },
+    {
+      "id": "LEM-2026-12-09-910131753",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10192",
+      "name": "poa_size_ge_qpow",
+      "statement": "Constructive Poset Orthogonal Array cardinality floor: 1 <= lam and 0 <= qPow imply qPow <= lam * qPow.",
+      "verifier": "contributions/2026-12-09_poset_orthogonal_array_degree/verify_poset_orthogonal_array_degree.py",
+      "lean_file": "contributions/2026-12-09_poset_orthogonal_array_degree/lean/PosetOrthogonalArrayDegree.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f8f1d01f4c3b71179962bef7be72a38fa159da31cac91ce9e6bd94f198615c1a"
+    },
+    {
+      "id": "LEM-2026-12-09-538572506",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10191",
+      "name": "bijection_zero_sum",
+      "statement": "Constructive Theorem 28gh sum cancellation: a1 + a2 = b1 + b2 iff ((-a2) + (-a1)) + (b1 + b2) = 0.",
+      "verifier": "contributions/2026-12-09_equality_zero_mult_sequence_bijection/verify_equality_zero_mult_sequence_bijection.py",
+      "lean_file": "contributions/2026-12-09_equality_zero_mult_sequence_bijection/lean/EqualityZeroMultSequenceBijection.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "49d7e9c16c1543c6939a4a2a3e16856e8696760bc352c82497629b1a96bdeca5"
+    },
+    {
+      "id": "LEM-2026-12-09-280392233",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10189",
+      "name": "growth_exp_ratio_le_three_halves",
+      "statement": "Constructive Bass-Guivarc'h exponent bound: for polynomial growth degree p >= 3, 2*p <= 3*(p - 1).",
+      "verifier": "contributions/2026-12-09_polynomial_growth_thick_embedding/verify_polynomial_growth_thick_embedding.py",
+      "lean_file": "contributions/2026-12-09_polynomial_growth_thick_embedding/lean/PolynomialGrowthThickEmbedding.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "7cbfa56ff79953265e1f9d331f396063f4cf2cb6439929a27cef1c5f5fef4557"
+    },
+    {
+      "id": "LEM-2026-12-09-892798044",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10188",
+      "name": "conformal_p1_vanishes",
+      "statement": "Constructive curved-spacetime Dirac EoS conformal invariance: at xi = 1/6, first-order curvature pressure shift P_1 vanishes identically.",
+      "verifier": "contributions/2026-12-09_curved_spacetime_dirac_eos_shift/verify_curved_spacetime_dirac_eos_shift.py",
+      "lean_file": "contributions/2026-12-09_curved_spacetime_dirac_eos_shift/lean/CurvedSpacetimeDiracEosShift.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "571711e33d5014fa2d47534594cb5cf47d34e608b62911fd1770938101a73a88"
+    },
+    {
+      "id": "LEM-2026-12-09-449803205",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10179",
+      "name": "halo_spin_strict_drop",
+      "statement": "Constructive dark-matter halo spin suppression: expNum < expDen and 0 < chiBh imply localSpinNum expNum chiBh < localSpinNum expDen chiBh.",
+      "verifier": "contributions/2026-12-09_dark_matter_halo_kerr_qnm_shift/verify_dark_matter_halo_kerr_qnm_shift.py",
+      "lean_file": "contributions/2026-12-09_dark_matter_halo_kerr_qnm_shift/lean/DarkMatterHaloKerrQnmShift.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e6955395761039bd15913aed3c72c98127e9757dcec255e7cf21f233a2809916"
     }
   ],
-  "updated_at": "2026-12-09T21:42:16Z",
-  "total_lemmas": 46143
+  "updated_at": "2026-12-09T21:48:20Z",
+  "total_lemmas": 46148
 }
