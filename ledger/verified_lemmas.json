@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T22:37:02Z",
+  "updated_utc": "2026-12-09T22:48:50Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -525369,8 +525369,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "243adf569901ff57851979e4bc6c017cfba0033df764dabf"
+    },
+    {
+      "id": "LEM-2026-12-09-614490041",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10078",
+      "name": "paramA_le_square",
+      "statement": "Constructive power-law vortex stability bound: paramA a1 a2 <= a2 * a2 from a2^2 - a1*(2*a2 - a1) = (a1 - a2)^2.",
+      "verifier": "contributions/2026-12-09_power_law_vortex_stability/verify_power_law_vortex.py",
+      "lean_file": "contributions/2026-12-09_power_law_vortex_stability/lean/PowerLawVortexStability.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b6bb6f33057e2dbb7f702f1b90e9ebb40455ed4eeb4bb233a55cb16130386975"
+    },
+    {
+      "id": "LEM-2026-12-09-482499344",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10077",
+      "name": "quadratic_stability_nonneg",
+      "statement": "Constructive no-superradiance cavity QED stability: 0 < c and b*b <= c*d imply 0 <= c*(a*a) + 2*b*a + d.",
+      "verifier": "contributions/2026-12-09_macroscopic_qed_static_limit/verify_macroscopic_qed.py",
+      "lean_file": "contributions/2026-12-09_macroscopic_qed_static_limit/lean/MacroscopicQEDStaticLimit.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "32538bd67a7c159e3a0650e54a8b070ec92f080a45ef9e023ee8f7aca96e1192"
+    },
+    {
+      "id": "LEM-2026-12-09-226895477",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10076",
+      "name": "truncShift_mul_formula",
+      "statement": "Constructive perverse truncation multiplicativity index shift: truncShift i dimB + truncShift j dimB - dimB = truncShift (i + j) dimB.",
+      "verifier": "contributions/2026-12-09_multiplicative_decomposition_quantization/verify_multiplicative_decomp.py",
+      "lean_file": "contributions/2026-12-09_multiplicative_decomposition_quantization/lean/MultiplicativeDecompositionQuant.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e974927bff03c2b0866c19668d21f328262f6caef349ebb1733890e994595c11"
+    },
+    {
+      "id": "LEM-2026-12-09-291502011",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10072",
+      "name": "hessian_split_exact_identity",
+      "statement": "Constructive block-diagonal Hessian splitting identity: hessianSplitL hBlk lam - hessianSplitR lam hOff = hBlk + hOff.",
+      "verifier": "contributions/2026-12-09_parareal_block_waveform_boosting/verify_parareal_boosting.py",
+      "lean_file": "contributions/2026-12-09_parareal_block_waveform_boosting/lean/PararealBlockWaveformBoosting.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f3a3787aceab26da501ddf7f6551abf6a7abd13c1f437bc1d2a8999243948567"
+    },
+    {
+      "id": "LEM-2026-12-09-260586106",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10070",
+      "name": "exact_one_winner_disjunction",
+      "statement": "Constructive Skat 120-eye dichotomy: eDec + eDef = 120 implies 61 <= eDec or 60 <= eDef, with zero_sum_threshold_margin_sum = -1.",
+      "verifier": "contributions/2026-12-09_skat_canonical_league_play/verify_skat_league.py",
+      "lean_file": "contributions/2026-12-09_skat_canonical_league_play/lean/SkatCanonicalLeaguePlay.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0b02a875f67acde93fae877638cf81bb20c05ef7fa1f039244a9fc6db80437da"
     }
   ],
-  "updated_at": "2026-12-09T22:37:02Z",
-  "total_lemmas": 47078
+  "updated_at": "2026-12-09T22:48:50Z",
+  "total_lemmas": 47083
 }

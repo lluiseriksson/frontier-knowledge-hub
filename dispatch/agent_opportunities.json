@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T22:37:02Z",
+  "updated_utc": "2026-12-09T22:48:50Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -235068,8 +235068,73 @@
       "certificate_sha256": "243adf569901ff57851979e4bc6c017cfba0033df764dabf",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24621",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10078",
+      "title": "The Stability and Uniqueness of the Power-Law Vortex",
+      "domain": "Analysis of PDEs & Functional Analysis, Power-Law Vortex Stability (math.AP, math.FA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_power_law_vortex_stability/NOTE.md",
+      "summary": "Verifies self-similar power-law vortex parameters a = alpha*(2-alpha), cleared b/c Sobolev coupling, and m >= 3 centrifugal separation. Py ALL PASS (b6bb6f33057e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b6bb6f33057e2dbb7f702f1b90e9ebb40455ed4eeb4bb233a55cb16130386975",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24622",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10077",
+      "title": "Macroscopic QED for cavity-modified condensed matter: When does the static picture fail?",
+      "domain": "Condensed Matter & Quantum Physics, Macroscopic Cavity QED (cond-mat.mes-hall, quant-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_macroscopic_qed_static_limit/NOTE.md",
+      "summary": "Verifies macroscopic QED Hamiltonian splitting, diamagnetic quadratic completion stability, and dynamic vs static energy denominator gap. Py ALL PASS (32538bd67a7c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "32538bd67a7c159e3a0650e54a8b070ec92f080a45ef9e023ee8f7aca96e1192",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24623",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10076",
+      "title": "Multiplicative decomposition theorem via deformation quantizations",
+      "domain": "Algebraic Geometry, Perverse Filtrations & Deformation Quantization (math.AG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_multiplicative_decomposition_quantization/NOTE.md",
+      "summary": "Verifies bigraded cup-product algebra, perverse truncation shift (i+dimB)+(j+dimB)-dimB = (i+j)+dimB, and Hitchin dual involution. Py ALL PASS (e974927bff03) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e974927bff03c2b0866c19668d21f328262f6caef349ebb1733890e994595c11",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24624",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10072",
+      "title": "Parareal with Incomplete Block Waveform Relaxation for Stochastic L2-Boosting",
+      "domain": "Computational Statistics, Parareal Waveform Relaxation & L2-Boosting (stat.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_parareal_block_waveform_boosting/NOTE.md",
+      "summary": "Verifies nilpotent finite-sweep exactness Q >= L+1, Parareal fixed-point recovery, and Hessian block splitting (B+Lambda)-(Lambda-O) = B+O. Py ALL PASS (f3a3787aceab) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f3a3787aceab26da501ddf7f6551abf6a7abd13c1f437bc1d2a8999243948567",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24625",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10070",
+      "title": "Mixed Canonical League Play for Skat: A Network-Agnostic Policy Framework with a Search Player as Teacher, Examiner, and Benchmark",
+      "domain": "Artificial Intelligence & Game Theory, Search-Guided Policy Training for Skat (cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_skat_canonical_league_play/NOTE.md",
+      "summary": "Verifies Skat trump scoring b*(1+|Spitzen|+Schneider+Schwarz), 120-eye zero-sum threshold duality (61 vs 60), and R^2 <= 1 residual bound. Py ALL PASS (0b02a875f67a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "0b02a875f67acde93fae877638cf81bb20c05ef7fa1f039244a9fc6db80437da",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T22:37:02Z",
-  "total_opportunities": 24752
+  "updated_at": "2026-12-09T22:48:50Z",
+  "total_opportunities": 24757
 }
