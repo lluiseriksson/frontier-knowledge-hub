@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T18:48:13Z",
+  "updated_utc": "2026-12-09T18:53:18Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -503929,8 +503929,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "deeaef301781a54a199186548473e8449e9bf2c7a58b1c1380028ac6cbd2e556"
+    },
+    {
+      "id": "LEM-2026-12-09-727164678",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10517",
+      "name": "cosine_three_point_1d",
+      "statement": "Constructive Hilbert three-point cosine identity (u-v)^2 + (u-w)^2 = (v-w)^2 + 2*(u-v)*(u-w).",
+      "verifier": "contributions/2026-12-09_primal_dual_hilbert_prox/verify_primal_dual_hilbert_prox.py",
+      "lean_file": "contributions/2026-12-09_primal_dual_hilbert_prox/lean/PrimalDualHilbertProx.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "fccc08a945907301f4344ef7c72202f7ce5f86603fbac9993cf7440a4f027359"
+    },
+    {
+      "id": "LEM-2026-12-09-474259587",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10514",
+      "name": "tarski_extremal_monotone",
+      "statement": "Constructive transitivity of extremal equilibrium shifts x^-(S) <= x^-(T) <= x^+(T) under monotone interventions.",
+      "verifier": "contributions/2026-12-09_opinion_game_potential/verify_opinion_game_potential.py",
+      "lean_file": "contributions/2026-12-09_opinion_game_potential/lean/OpinionGamePotential.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d791bf2edeabc970252402d656d43e47e68a9b0823b1e4faec54e6910c100b7e"
+    },
+    {
+      "id": "LEM-2026-12-09-613203373",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10510",
+      "name": "sec_cat_sandwich",
+      "statement": "Constructive cohomology nilpotency lower and upper dimensional bounds for parametrized m-sectional category.",
+      "verifier": "contributions/2026-12-09_parametrized_sectional_cat/verify_parametrized_sectional_cat.py",
+      "lean_file": "contributions/2026-12-09_parametrized_sectional_cat/lean/ParametrizedSectionalCat.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9fa64ad7ec779cdd77701d6e7e7d08ba3c735e15027decf9d45ccc1d58d32f08"
+    },
+    {
+      "id": "LEM-2026-12-09-612052420",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10509",
+      "name": "ctc_threshold_neg",
+      "statement": "Constructive metric signature reversal g_{phi phi} = r^2*(1 - term) < 0 whenever a^2*r^2*exp(-alpha*t) > 1.",
+      "verifier": "contributions/2026-12-09_cosmic_string_ctc_metric/verify_cosmic_string_ctc_metric.py",
+      "lean_file": "contributions/2026-12-09_cosmic_string_ctc_metric/lean/CosmicStringCtcMetric.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5f1e593e2aeeaca4283c7e16175c5be1ca199bff871a8e2ec5a273acfff1d8da"
+    },
+    {
+      "id": "LEM-2026-12-09-752517681",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10503",
+      "name": "demag_shifted_trace_zero",
+      "statement": "Constructive trace-zero ellipsoid demagnetization identity (3*n1 + 3*n2 + 3*n3) - 3*(n1 + n2 + n3) = 0.",
+      "verifier": "contributions/2026-12-09_lattice_dipole_demag/verify_lattice_dipole_demag.py",
+      "lean_file": "contributions/2026-12-09_lattice_dipole_demag/lean/LatticeDipoleDemag.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "46bb3b107d5063fe5646abd7c7910e3a85b13a21635b6da28d4e138032dbbf58"
     }
   ],
-  "updated_at": "2026-12-09T18:48:13Z",
-  "total_lemmas": 45143
+  "updated_at": "2026-12-09T18:53:18Z",
+  "total_lemmas": 45148
 }
