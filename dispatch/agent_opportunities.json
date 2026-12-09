@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T11:14:50Z",
+  "updated_utc": "2026-12-09T11:31:45Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -210632,8 +210632,73 @@
       "certificate_sha256": "0bd10c16561bd43ee4d5ebd014747a3567c91d8d5b00b55a6dfa3b525994f41c",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22182",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10898",
+      "title": "DiscoMol: A Novel Meta-Learning Framework for Discovering Training Rules of Molecular Property Predictors",
+      "domain": "Molecular Property Meta-Learning RL Clip & Reward Surrogates (cs.LG, cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_discomol_clip_imbalance/NOTE.md",
+      "summary": "Verifies DiscoMol clipped action enclosure [0, B-1] with idempotence, imbalance ratio rho >= 1, and bounded reward surrogate envelope [-1, 1]. Py ALL PASS (91b9c90f82e4) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "91b9c90f82e40bd704b64fd25820059191f8a5b020d3d6c5cc490d9b61660a83",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22183",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10897",
+      "title": "From Global to Dense Representational Convergence: Shared Semantic Geometry Simplifies Vision-Language Connection",
+      "domain": "Dense Vision-Language Alignment Geometry & CKA Residuals (cs.CV, cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_dense_vl_pythagorean_align/NOTE.md",
+      "summary": "Verifies normal-equation Pythagorean variance decomposition ||V||^2 = ||T W*||^2 + ||T W* - V||^2 and CKA = 1 - E* nonnegativity. Py ALL PASS (811d8a1f0487) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "811d8a1f048714b4864763710b2de9e76ab9e0aeeebb4b09f3ab9ecd29eb7e30",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22184",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10896",
+      "title": "WeaveFuse: Coordinate-Level Knowledge Fusion with Dual-Signal Knowledge-Integrity Screening for One-Shot Federated Learning",
+      "domain": "Federated Coordinate-Level Fusion & CUSUM Integrity Screening (cs.CR, cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_weavefuse_cusum_integrity/NOTE.md",
+      "summary": "Verifies WeaveFuse coordinate softmax fusion convex enclosure, non-negative CUSUM anomaly state S_t >= 0, and threshold floor tau >= tau_min. Py ALL PASS (928be193d32c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "928be193d32cdd6886735371daf8ab954fae037306ccceac11535c3ec8f3574f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22185",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10893",
+      "title": "Joint Interpretability-Guided Pruning and Near-Optimal Weight Quantisation for Deep Vehicular Channel Estimators",
+      "domain": "Channel Estimator Pruning & TurboQuant 4^b Quantisation Bounds (cs.LG, eess.SP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_turboquant_mse_decay/NOTE.md",
+      "summary": "Verifies TurboQuant geometric MSE bound step 4^b D_mse <= C induction step and pruned layer storage budget slack S_max - sum(n_i b_i) >= 0. Py ALL PASS (f0f9743477fa) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f0f9743477faf9ffcd30a9aad2b1e46196911f899b0ef5a9011104eb181c06fe",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22186",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10892",
+      "title": "Mixed-Integer Programming with LLM-Driven Solve-Time Algorithm Design",
+      "domain": "Mixed-Integer Programming Primal-Dual Bound Fusion & Cutting Planes (math.OC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_mip_bound_fusion_gap/NOTE.md",
+      "summary": "Verifies MIP dual-lower / primal-upper fusion consistency L_fused <= z* <= U_fused, strict gap tightening, and binary McCormick cut enclosure. Py ALL PASS (1f84645c8eed) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "1f84645c8eedb7a17d90484765c12b8bf4e749cc98a52ca7ce76082b47ebfcd8",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T11:14:50Z",
-  "total_opportunities": 22188
+  "updated_at": "2026-12-09T11:31:45Z",
+  "total_opportunities": 22193
 }

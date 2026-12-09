@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T11:14:50Z",
+  "updated_utc": "2026-12-09T11:31:45Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -472361,8 +472361,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "0bd10c16561bd43ee4d5ebd014747a3567c91d8d5b00b55a6dfa3b525994f41c"
+    },
+    {
+      "id": "LEM-2026-12-09-979601268",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10898",
+      "name": "clipUnit_idempotent",
+      "statement": "Constructive DiscoMol interval clip idempotence and [0, hi] enclosure for hi >= 0.",
+      "verifier": "contributions/2026-12-09_discomol_clip_imbalance/verify_discomol_clip_imbalance.py",
+      "lean_file": "contributions/2026-12-09_discomol_clip_imbalance/lean/DiscoMolClipImbalance.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "91b9c90f82e40bd704b64fd25820059191f8a5b020d3d6c5cc490d9b61660a83"
+    },
+    {
+      "id": "LEM-2026-12-09-718773492",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10897",
+      "name": "normSq2_pythagoras",
+      "statement": "Exact Vision-Language linear-map Pythagorean decomposition ||v||^2 = ||p||^2 + ||p - v||^2 under p .(p - v) = 0.",
+      "verifier": "contributions/2026-12-09_dense_vl_pythagorean_align/verify_dense_vl_pythagorean_align.py",
+      "lean_file": "contributions/2026-12-09_dense_vl_pythagorean_align/lean/DenseVlPythagoreanAlign.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "811d8a1f048714b4864763710b2de9e76ab9e0aeeebb4b09f3ab9ecd29eb7e30"
+    },
+    {
+      "id": "LEM-2026-12-09-881404208",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10896",
+      "name": "cusumState_calm",
+      "statement": "Constructive WeaveFuse CUSUM zero-alarm characterization S_t = 0 whenever S_{t-1} + g_t <= c.",
+      "verifier": "contributions/2026-12-09_weavefuse_cusum_integrity/verify_weavefuse_cusum_integrity.py",
+      "lean_file": "contributions/2026-12-09_weavefuse_cusum_integrity/lean/WeaveFuseCusumIntegrity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "928be193d32cdd6886735371daf8ab954fae037306ccceac11535c3ec8f3574f"
+    },
+    {
+      "id": "LEM-2026-12-09-324701848",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10893",
+      "name": "turboquant_bound_step",
+      "statement": "Inductive TurboQuant geometric contraction 4*D_{b+1} <= D_b -> 4^b D_b <= C -> 4^{b+1} D_{b+1} <= C.",
+      "verifier": "contributions/2026-12-09_turboquant_mse_decay/verify_turboquant_mse_decay.py",
+      "lean_file": "contributions/2026-12-09_turboquant_mse_decay/lean/TurboQuantMseDecay.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f0f9743477faf9ffcd30a9aad2b1e46196911f899b0ef5a9011104eb181c06fe"
+    },
+    {
+      "id": "LEM-2026-12-09-562927757",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10892",
+      "name": "fused_encloses_opt",
+      "statement": "Exact MIP primal-dual fusion enclosure max(l1,l2) <= z* <= min(u1,u2) with monotonic gap tightening.",
+      "verifier": "contributions/2026-12-09_mip_bound_fusion_gap/verify_mip_bound_fusion_gap.py",
+      "lean_file": "contributions/2026-12-09_mip_bound_fusion_gap/lean/MipBoundFusionGap.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1f84645c8eedb7a17d90484765c12b8bf4e749cc98a52ca7ce76082b47ebfcd8"
     }
   ],
-  "updated_at": "2026-12-09T11:14:50Z",
-  "total_lemmas": 42290
+  "updated_at": "2026-12-09T11:31:45Z",
+  "total_lemmas": 42295
 }
