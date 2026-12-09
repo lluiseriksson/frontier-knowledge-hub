@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T18:42:54Z",
+  "updated_utc": "2026-12-09T18:48:13Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -503869,8 +503869,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "f8d9d65f0dc55123ee1a5051a0da20e028a767dbfa24aa0b7c3f506aac682a48"
+    },
+    {
+      "id": "LEM-2026-12-09-425956592",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10536",
+      "name": "bulk_modulus_nonneg",
+      "statement": "Constructive compressible Navier-Stokes viscosity condition: 0 <= d*lambda + 2*mu.",
+      "verifier": "contributions/2026-12-09_compressible_ns_viscosity/verify_compressible_ns_viscosity.py",
+      "lean_file": "contributions/2026-12-09_compressible_ns_viscosity/lean/CompressibleNsViscosity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "90d00257e646856ed54b81fb898fcc60a56db84888e3a85e44e8a93647a6c33b"
+    },
+    {
+      "id": "LEM-2026-12-09-507274868",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10534",
+      "name": "poisson_skew_symm",
+      "statement": "Constructive skew-symmetry of symplectic Poisson brackets {F, G} + {G, F} = 0.",
+      "verifier": "contributions/2026-12-09_defocusing_nls_birkhoff/verify_defocusing_nls_birkhoff.py",
+      "lean_file": "contributions/2026-12-09_defocusing_nls_birkhoff/lean/DefocusingNlsBirkhoff.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "821b2acf048ce9518cd2493b8c0c94de32f5e00bc42edc7ab450eb51666b9728"
+    },
+    {
+      "id": "LEM-2026-12-09-654637573",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10530",
+      "name": "cauchy_schwarz_momentum_1d",
+      "statement": "Constructive heavy-ball momentum Cauchy-Schwarz bound a*b + a*b <= a*a + b*b.",
+      "verifier": "contributions/2026-12-09_ttt_heavy_ball_lyapunov/verify_ttt_heavy_ball_lyapunov.py",
+      "lean_file": "contributions/2026-12-09_ttt_heavy_ball_lyapunov/lean/TttHeavyBallLyapunov.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9b23ea37b04de8a3ae573b7f222f896815f80d4c6869ee8757e31e173112f77c"
+    },
+    {
+      "id": "LEM-2026-12-09-959924616",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10524",
+      "name": "fenchel_gap_nonneg",
+      "statement": "Constructive quadratic Fenchel-Young duality slack 0 <= (a + p)^2 for lifted control Hamiltonians.",
+      "verifier": "contributions/2026-12-09_mfg_control_fixed_point/verify_mfg_control_fixed_point.py",
+      "lean_file": "contributions/2026-12-09_mfg_control_fixed_point/lean/MfgControlFixedPoint.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a22164a5ac7451e9ab56ce36ed4797c1552c2240d3c0e267e0961a1bae1c56e3"
+    },
+    {
+      "id": "LEM-2026-12-09-186632581",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10522",
+      "name": "xy_barrier_nonneg",
+      "statement": "Constructive nonnegativity of the in-plane XY anisotropy energy barrier b0*(nx - ny) >= 0.",
+      "verifier": "contributions/2026-12-09_spin_orbit_anisotropy_energy/verify_spin_orbit_anisotropy_energy.py",
+      "lean_file": "contributions/2026-12-09_spin_orbit_anisotropy_energy/lean/SpinOrbitAnisotropyEnergy.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "deeaef301781a54a199186548473e8449e9bf2c7a58b1c1380028ac6cbd2e556"
     }
   ],
-  "updated_at": "2026-12-09T18:42:54Z",
-  "total_lemmas": 45138
+  "updated_at": "2026-12-09T18:48:13Z",
+  "total_lemmas": 45143
 }

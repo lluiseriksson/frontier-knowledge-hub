@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T18:42:54Z",
+  "updated_utc": "2026-12-09T18:48:13Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -224978,8 +224978,73 @@
       "certificate_sha256": "f8d9d65f0dc55123ee1a5051a0da20e028a767dbfa24aa0b7c3f506aac682a48",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23571",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10536",
+      "title": "Non-uniqueness from the rest state for the compressible Navier-Stokes equations with classical viscosity",
+      "domain": "Fluid PDEs, Compressible Navier-Stokes & Classical Viscosity (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_compressible_ns_viscosity/NOTE.md",
+      "summary": "Verifies Stokes bulk viscosity condition lambda + 2*mu/d >= 0, density band [3/4, 5/4], kinetic energy |m|^2/(2rho)+(rho-1)^2 >= 0, and regularity indices. Py ALL PASS (90d00257e646) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "90d00257e646856ed54b81fb898fcc60a56db84888e3a85e44e8a93647a6c33b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23572",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10534",
+      "title": "Failure of time almost periodicity for the defocusing cubic NLS with smooth limit-periodic initial data",
+      "domain": "Integrable PDEs, Defocusing Cubic NLS & Birkhoff Coordinates (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_defocusing_nls_birkhoff/NOTE.md",
+      "summary": "Verifies Poisson bracket skew symmetry {F,G} = -{G,F}, Hamiltonian positivity |dq/dx|^2 + |q|^4 >= 0, and Frechet C^k metric tail cap. Py ALL PASS (821b2acf048c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "821b2acf048ce9518cd2493b8c0c94de32f5e00bc42edc7ab450eb51666b9728",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23573",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10530",
+      "title": "Strict Stability Limits Reliable Counting with Test-Time Gradient Updates",
+      "domain": "Test-Time Training, Heavy-Ball Momentum & Strict Stability (cs.LG, cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_ttt_heavy_ball_lyapunov/NOTE.md",
+      "summary": "Verifies L_2 decay-regularization equivalence, heavy-ball Lyapunov inner product bound 2ab <= a^2+b^2, and strict stability margin b_eff < 2. Py ALL PASS (9b23ea37b04d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "9b23ea37b04de8a3ae573b7f222f896815f80d4c6869ee8757e31e173112f77c",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23574",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10524",
+      "title": "On the fixed-point problem in mean field games of control",
+      "domain": "Mean Field Games of Control & Optimal Transport Fixed Points (math.OC, math.PR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_mfg_control_fixed_point/NOTE.md",
+      "summary": "Verifies parabolic diffusion volatility (sigma^2+sigma_0^2)/2 >= 0, quadratic Fenchel-Young tightness, and W_1 empirical metric symmetry. Py ALL PASS (a22164a5ac74) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a22164a5ac7451e9ab56ce36ed4797c1552c2240d3c0e267e0961a1bae1c56e3",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23575",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10522",
+      "title": "A model study of type-XY spin-orbit torque switching under out-of-plane magnetic anisotropy",
+      "domain": "Spintronics, Spin-Orbit Torque Switching & Magnetic Anisotropy (cond-mat.mes-hall)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_spin_orbit_anisotropy_energy/NOTE.md",
+      "summary": "Verifies rational unit magnetization sphere m_x^2+m_y^2+m_z^2=1, in-plane XY barrier w_x-w_y=(1/2)B_0(N_x-N_y), and Gilbert damping positivity. Py ALL PASS (deeaef301781) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "deeaef301781a54a199186548473e8449e9bf2c7a58b1c1380028ac6cbd2e556",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T18:42:54Z",
-  "total_opportunities": 23702
+  "updated_at": "2026-12-09T18:48:13Z",
+  "total_opportunities": 23707
 }
