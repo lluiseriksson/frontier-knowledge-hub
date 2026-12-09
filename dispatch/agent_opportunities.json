@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T14:11:17Z",
+  "updated_utc": "2026-12-09T14:25:22Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -215482,8 +215482,73 @@
       "certificate_sha256": "e7e5afa0a27ad1f0b95370938d333322e182d2a67eb90677a761106112dee84e",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22252",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10774",
+      "title": "RegGraft: Region-Aware Block Reuse in Diffusion Transformers",
+      "domain": "Diffusion Transformer Block Reuse & CKA Similarity (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_reggraft_cka_index_map/NOTE.md",
+      "summary": "Verifies exact Lagrange Cauchy-Schwarz CKA bound ||X^T Y||^2 <= ||X||^2 ||Y||^2, collinear attainment, and stride-preserving block graft maps. Py ALL PASS (9a4fd65ed88c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "9a4fd65ed88cfaa58fc0291223d2dc21d0b87e88d0dbe5383cddd7712825c412",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22253",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10771",
+      "title": "Learning-Driven Energy-Latency Trade-off for Task Offloading in IoT-Fog-Cloud Networks",
+      "domain": "IoT-Fog-Cloud Task Offloading Power Model (cs.NI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_iot_fog_linear_power_tradeoff/NOTE.md",
+      "summary": "Verifies affine linear power envelope P_idle <= P(w) <= P_max, midpoint identity, and four-layer TPC additivity RNP+TNP+ENP+OSNP. Py ALL PASS (1136c6bfa103) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "1136c6bfa103010cda2e5f9ce39f81d66c0c0e36b1b850cc7d5ca917c6674e37",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22254",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10770",
+      "title": "The Height Function Bisection Theorem for Convex Tetrahedra",
+      "domain": "Convex Tetrahedron Height Bisection & Dihedral Angles (math.MG, math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_tetrahedron_dihedral_height/NOTE.md",
+      "summary": "Verifies orthogonal dihedral projection <perp(d), h> = 0, exact cross-product reduction, and obtuse-angle opposite-orientation criterion. Py ALL PASS (25f944def418) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "25f944def418d6e6b3f7f5c55926d9a03a19d6ac3a8cdbca782c9d8b2cf4b2ee",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22255",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10769",
+      "title": "Efficient tensor compression and optimization for the canonical polyadic decomposition",
+      "domain": "Householder Reflectors & MLSVD Tensor Compression (cs.MS)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_householder_mlsvd_compression/NOTE.md",
+      "summary": "Verifies cleared-denominator Householder symmetry, involution H^2 = ||v||^4 I, norm isometry, and SVD component clamping [1, I_l]. Py ALL PASS (cf025ac93ecd) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "cf025ac93ecdaf49c4c8cfc025c412ddd6de97bd464d259935a11cca3a5cf595",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22256",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10768",
+      "title": "Massive-particle probes and dark-matter spikes around the conformal regular black holes",
+      "domain": "Conformal Regular Black Holes & Dark-Matter Spikes (gr-qc)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_conformal_bh_spike_slope/NOTE.md",
+      "summary": "Verifies Gondolo-Silk spike slope decomposition gamma_sp = 2 + 1/(4 - gamma), conformal factor [1, 2] enclosure, and horizon shrinkage. Py ALL PASS (0e1fb7309040) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "0e1fb7309040d7509965f729aec548aa7a6ad479bb21893ec30cebe4008ee1c2",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T14:11:17Z",
-  "total_opportunities": 22698
+  "updated_at": "2026-12-09T14:25:22Z",
+  "total_opportunities": 22703
 }

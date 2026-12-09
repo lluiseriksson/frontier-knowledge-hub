@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T14:11:17Z",
+  "updated_utc": "2026-12-09T14:25:22Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -482931,8 +482931,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "e7e5afa0a27ad1f0b95370938d333322e182d2a67eb90677a761106112dee84e"
+    },
+    {
+      "id": "LEM-2026-12-09-354992786",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10774",
+      "name": "cka_defect_lagrange",
+      "statement": "Constructive 2D Frobenius Cauchy-Schwarz Lagrange defect norm2Sq(a)*norm2Sq(b) - dot2(a,b)^2 = (a1*b2 - a2*b1)^2 >= 0.",
+      "verifier": "contributions/2026-12-09_reggraft_cka_index_map/verify_reggraft_cka_index_map.py",
+      "lean_file": "contributions/2026-12-09_reggraft_cka_index_map/lean/ReggraftCkaIndexMap.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9a4fd65ed88cfaa58fc0291223d2dc21d0b87e88d0dbe5383cddd7712825c412"
+    },
+    {
+      "id": "LEM-2026-12-09-911876307",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10771",
+      "name": "power_midpoint_double",
+      "statement": "Constructive linear power midpoint law powerNum(pIdle, pMax, c, 2*c) = (pIdle + pMax) * c with envelope bounds.",
+      "verifier": "contributions/2026-12-09_iot_fog_linear_power_tradeoff/verify_iot_fog_linear_power_tradeoff.py",
+      "lean_file": "contributions/2026-12-09_iot_fog_linear_power_tradeoff/lean/IotFogLinearPowerTradeoff.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1136c6bfa103010cda2e5f9ce39f81d66c0c0e36b1b850cc7d5ca917c6674e37"
+    },
+    {
+      "id": "LEM-2026-12-09-731612529",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10770",
+      "name": "proj_inner_eq_norm_cross",
+      "statement": "Constructive dihedral normal inner product reduction dot2(proj(d,h), proj(e,h)) = ||h||^2 * cross2(h, d) * cross2(h, e).",
+      "verifier": "contributions/2026-12-09_tetrahedron_dihedral_height/verify_tetrahedron_dihedral_height.py",
+      "lean_file": "contributions/2026-12-09_tetrahedron_dihedral_height/lean/TetrahedronDihedralHeight.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "25f944def418d6e6b3f7f5c55926d9a03a19d6ac3a8cdbca782c9d8b2cf4b2ee"
+    },
+    {
+      "id": "LEM-2026-12-09-311307983",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10769",
+      "name": "hh_isometry_norm_sq",
+      "statement": "Constructive exact Householder reflector Euclidean norm isometry ||hh(v, x)||^2 = ||v||^4 * ||x||^2.",
+      "verifier": "contributions/2026-12-09_householder_mlsvd_compression/verify_householder_mlsvd_compression.py",
+      "lean_file": "contributions/2026-12-09_householder_mlsvd_compression/lean/HouseholderMlsvdCompression.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "cf025ac93ecdaf49c4c8cfc025c412ddd6de97bd464d259935a11cca3a5cf595"
+    },
+    {
+      "id": "LEM-2026-12-09-540320666",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10768",
+      "name": "spike_cross_monotone",
+      "statement": "Constructive Gondolo-Silk spike monotonicity identity (9 - 2*g2)*(4 - g1) - (9 - 2*g1)*(4 - g2) = g2 - g1.",
+      "verifier": "contributions/2026-12-09_conformal_bh_spike_slope/verify_conformal_bh_spike_slope.py",
+      "lean_file": "contributions/2026-12-09_conformal_bh_spike_slope/lean/ConformalBhSpikeSlope.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0e1fb7309040d7509965f729aec548aa7a6ad479bb21893ec30cebe4008ee1c2"
     }
   ],
-  "updated_at": "2026-12-09T14:11:17Z",
-  "total_lemmas": 43245
+  "updated_at": "2026-12-09T14:25:22Z",
+  "total_lemmas": 43250
 }
