@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T14:25:22Z",
+  "updated_utc": "2026-12-09T14:37:10Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -482991,8 +482991,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "0e1fb7309040d7509965f729aec548aa7a6ad479bb21893ec30cebe4008ee1c2"
+    },
+    {
+      "id": "LEM-2026-12-09-236845376",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10766",
+      "name": "e_rapidity_product_gap",
+      "statement": "Constructive Einstein addition Lorentz gap identity eDen(s,u,v)^2 - eNum(s,u,v)^2 = (s^2 - u^2)*(s^2 - v^2).",
+      "verifier": "contributions/2026-12-09_einstein_velocity_sym_poly/verify_einstein_velocity_sym_poly.py",
+      "lean_file": "contributions/2026-12-09_einstein_velocity_sym_poly/lean/EinsteinVelocitySymPoly.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "72dd60f7c90da8425f757b500d0f3130c4e311551b67bd0637b5dc04313966cb"
+    },
+    {
+      "id": "LEM-2026-12-09-632154734",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10765",
+      "name": "purity_lower_identity",
+      "statement": "Constructive two-state purity gap identity 2*purity2(p1,p2,c) - trace2(p1,p2)^2 = (p1 - p2)^2 + 4*c^2 >= 0.",
+      "verifier": "contributions/2026-12-09_neutrino_renyi_purity_plateau/verify_neutrino_renyi_purity_plateau.py",
+      "lean_file": "contributions/2026-12-09_neutrino_renyi_purity_plateau/lean/NeutrinoRenyiPurityPlateau.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "464847e64d3aa94fe0a0a1eb9eb4deb969d6354afaefddcb1cfcf9e46a72e5bf"
+    },
+    {
+      "id": "LEM-2026-12-09-133773887",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10763",
+      "name": "ep_return3_le_cap",
+      "statement": "Constructive discounted trajectory return enclosure epReturn3(g1,g2,g3,r1,r2,r3) <= 3 * (s * rMax).",
+      "verifier": "contributions/2026-12-09_conformal_shielding_return_bound/verify_conformal_shielding_return_bound.py",
+      "lean_file": "contributions/2026-12-09_conformal_shielding_return_bound/lean/ConformalShieldingReturnBound.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2722f8b44b20076ca9e7d0c120fd657360e0b0a74ea0d108dea301b2e85990b8"
+    },
+    {
+      "id": "LEM-2026-12-09-431244016",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10762",
+      "name": "total_form_strict_shift",
+      "statement": "Constructive strict Coulomb interaction shift totalForm(g1) < totalForm(g2) for g1 < g2 and nonzero density amplitude.",
+      "verifier": "contributions/2026-12-09_plasmon_coulomb_mode_shift/verify_plasmon_coulomb_mode_shift.py",
+      "lean_file": "contributions/2026-12-09_plasmon_coulomb_mode_shift/lean/PlasmonCoulombModeShift.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f99bdbbf206b041fa1f4adbe61afdadbcca665a0e1da7649a3343db4bc265e39"
+    },
+    {
+      "id": "LEM-2026-12-09-801812991",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10759",
+      "name": "ham2_translation_invariant",
+      "statement": "Constructive lattice Hamiltonian shift invariance ham2(p1,p2,q1+c,q2+c,q3+c) = ham2(p1,p2,q1,q2,q3).",
+      "verifier": "contributions/2026-12-09_np_lattice_ballistic_energy/verify_np_lattice_ballistic_energy.py",
+      "lean_file": "contributions/2026-12-09_np_lattice_ballistic_energy/lean/NpLatticeBallisticEnergy.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "774ad7d91c0b58c2cc7b32d6f0a7a31a8042aebf5e3fb22c19ace6de4a620e9d"
     }
   ],
-  "updated_at": "2026-12-09T14:25:22Z",
-  "total_lemmas": 43250
+  "updated_at": "2026-12-09T14:37:10Z",
+  "total_lemmas": 43255
 }

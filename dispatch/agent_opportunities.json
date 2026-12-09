@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T14:25:22Z",
+  "updated_utc": "2026-12-09T14:37:10Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -215547,8 +215547,73 @@
       "certificate_sha256": "0e1fb7309040d7509965f729aec548aa7a6ad479bb21893ec30cebe4008ee1c2",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22257",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10766",
+      "title": "Relativistic Velocity Addition, Symmetric Polynomials, and a Probabilistic Interpretation",
+      "domain": "Relativistic Velocity Addition & Symmetric Polynomials (math-ph, physics.data-an)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_einstein_velocity_sym_poly/NOTE.md",
+      "summary": "Verifies subluminal closure |u (+) v| < 1 via Cayley factorizations (s^2 + uv)^2 - s^2(u+v)^2 = (s^2 - u^2)(s^2 - v^2) and rapidity product law. Py ALL PASS (72dd60f7c90d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "72dd60f7c90da8425f757b500d0f3130c4e311551b67bd0637b5dc04313966cb",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22258",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10765",
+      "title": "Angle-locked R\u00e9nyi entropy plateau in wave-packet decoherence of neutrino oscillations: a population-preserving diagnostic",
+      "domain": "Neutrino Oscillation Wave-Packet Decoherence & Renyi-2 Entropy (hep-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_neutrino_renyi_purity_plateau/NOTE.md",
+      "summary": "Verifies exact two-state purity enclosure 1/2 <= Tr(rho^2) <= 1, decoherence monotonicity under fixed populations, and angle-locked plateau bounds. Py ALL PASS (464847e64d3a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "464847e64d3aa94fe0a0a1eb9eb4deb969d6354afaefddcb1cfcf9e46a72e5bf",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22259",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10763",
+      "title": "Online Conformal Shielding: Safe Adaptation under Coupled Distribution Shifts",
+      "domain": "Online Conformal Shielding & Safe RL Return Efficiency (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_conformal_shielding_return_bound/NOTE.md",
+      "summary": "Verifies discounted return upper bound J_T <= r_max * H, unit-interval safety scorer clamping, and terminal/nonterminal Bellman target bounds. Py ALL PASS (2722f8b44b20) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "2722f8b44b20076ca9e7d0c120fd657360e0b0a74ea0d108dea301b2e85990b8",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22260",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10762",
+      "title": "Anomalous plasmon mode shifts induced by varying nonlocal Coulomb interaction",
+      "domain": "Nonlocal Coulomb Interaction & Plasmon Mode Shift Monotonicity (cond-mat.mes-hall)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_plasmon_coulomb_mode_shift/NOTE.md",
+      "summary": "Verifies local Hubbard decomposition <rho|dV/dg|rho> = sum U_i |rho_i|^2 > 0, strict plasmon shift monotonicity, and dielectric kernel duality. Py ALL PASS (f99bdbbf206b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f99bdbbf206b041fa1f4adbe61afdadbcca665a0e1da7649a3343db4bc265e39",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22261",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10759",
+      "title": "Ballistic energy transport in lattice model with NP symmetric cubic and quartic nonlinearities",
+      "domain": "NP-Symmetric Ballistic Lattice Nonlinearities (physics.class-ph, nlin.CD)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_np_lattice_ballistic_energy/NOTE.md",
+      "summary": "Verifies lattice Hamiltonian nonnegativity, translation & parity invariances, odd-mode selector (1 - (-1)^r)/2, and cubic/quartic parity flips. Py ALL PASS (774ad7d91c0b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "774ad7d91c0b58c2cc7b32d6f0a7a31a8042aebf5e3fb22c19ace6de4a620e9d",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T14:25:22Z",
-  "total_opportunities": 22703
+  "updated_at": "2026-12-09T14:37:10Z",
+  "total_opportunities": 22708
 }
