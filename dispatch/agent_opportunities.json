@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T10:18:18Z",
+  "updated_utc": "2026-12-09T10:27:35Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -210437,8 +210437,73 @@
       "certificate_sha256": "888a8c2bf8f1168e8018faad7a8201b2e4b02fccd4439435c0559bf0de323b95",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22167",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10942",
+      "title": "Information-Theoretic Lower Bounds for Community Detection from Aggregated Relational Data",
+      "domain": "Aggregated Relational Data Community Detection (stat.ME, math.ST)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_ard_community_calib_bound/NOTE.md",
+      "summary": "Verifies ARD graph calibration mean mu_ji = b*s_i*q, proxy perturbation slack (d*eps)^2 - (nu - b*w)^2 >= 0, and sub-Gaussian denominator cvDenom = 16*(1+U_V) >= 16. Py ALL PASS (f82ca0ab6666) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f82ca0ab66667f1989000a5088b0d8a001f220a9df6f1976f8ca9f49e0507421",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22168",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10937",
+      "title": "JudgeFolio: Weighting LLM Judges Like a Portfolio with Training Priors Across Labeling Budgets",
+      "domain": "LLM Judge Portfolio Weighting & Cantelli Error Bounds (cs.CL, cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_judgefolio_cantelli_portfolio/NOTE.md",
+      "summary": "Verifies JudgeFolio Cantelli Sharpe bound sig^2/(sig^2 + (mu - h)^2) <= 1, precision-weighted posterior convex enclosure, and unit-sum tangency linear tilt. Py ALL PASS (b020d6dc9546) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b020d6dc95469d8633dfcff054a3167073ce17eedd5bb03f37dba67bf34dd1e7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22169",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10933",
+      "title": "Meta-Learning for Token-level Visual Evidence Selection in On-Policy Self-Distillation",
+      "domain": "Token-Level On-Policy Self-Distillation & Meta-Learning (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_opsd_token_gain_remainder/NOTE.md",
+      "summary": "Verifies OPSD paired virtual-step gain telescoping R(theta^on) - R(theta) = Delta + [R(theta^off) - R(theta)] and L_R quadratic smoothness remainder. Py ALL PASS (329bcda0cd59) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "329bcda0cd5989e6a308098ea570c71480dee7e1ba5a778fd5dc8ce1f6a11e88",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22170",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10932",
+      "title": "A compartmental radiobiological model of vascular damage and indirect cell death in hypofractionated radiotherapy",
+      "domain": "Compartmental Radiobiology & Hypofractionated Vascular Kinetics (physics.med-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_radiobio_compartment_conservation/NOTE.md",
+      "summary": "Verifies proliferating/hypoxic/inactive tumor compartment sum conservation N_P + N_H + N_I = N_tot, Michaelis-Menten oxygen saturation, and logistic repopulation symmetry. Py ALL PASS (6959e6856a36) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "6959e6856a3612948de6fb3b1fbdf079af0cae45f6440425626bd08e8266b479",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22171",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10935",
+      "title": "ManyUp: Multi-View Any Feature Upsampling",
+      "domain": "Multi-View Feature Upsampling & Scale-Normalized Consistency (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_manyup_multiview_consistency/NOTE.md",
+      "summary": "Verifies ManyUp 3D-neighborhood convex attention fusion enclosure, positive range margin rMax - rMin + eps >= eps, and Lagrange-certified scale-normalized cosine defect. Py ALL PASS (5ae16c73334a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "5ae16c73334ac28381c918bcce255cf6b20f7ce562049d30db7fc08ce2fa6d7a",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T10:18:18Z",
-  "total_opportunities": 22173
+  "updated_at": "2026-12-09T10:27:35Z",
+  "total_opportunities": 22178
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T10:18:18Z",
+  "updated_utc": "2026-12-09T10:27:35Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -472181,8 +472181,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "888a8c2bf8f1168e8018faad7a8201b2e4b02fccd4439435c0559bf0de323b95"
+    },
+    {
+      "id": "LEM-2026-12-09-309003566",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10942",
+      "name": "proxySlackSq_nonneg",
+      "statement": "Constructive ARD proxy mean perturbation enclosure |nu - b*w| <= d*eps => (d*eps)^2 - (nu - b*w)^2 >= 0.",
+      "verifier": "contributions/2026-12-09_ard_community_calib_bound/verify_ard_community_calib_bound.py",
+      "lean_file": "contributions/2026-12-09_ard_community_calib_bound/lean/ArdCommunityCalibBound.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f82ca0ab66667f1989000a5088b0d8a001f220a9df6f1976f8ca9f49e0507421"
+    },
+    {
+      "id": "LEM-2026-12-09-898870270",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10937",
+      "name": "cantelliNum_le_den",
+      "statement": "Exact JudgeFolio Cantelli inequality denominator enclosure sigSq <= sigSq + (mu - h)^2 with shift invariance.",
+      "verifier": "contributions/2026-12-09_judgefolio_cantelli_portfolio/verify_judgefolio_cantelli_portfolio.py",
+      "lean_file": "contributions/2026-12-09_judgefolio_cantelli_portfolio/lean/JudgeFolioCantelliPortfolio.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b020d6dc95469d8633dfcff054a3167073ce17eedd5bb03f37dba67bf34dd1e7"
+    },
+    {
+      "id": "LEM-2026-12-09-931435506",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10933",
+      "name": "stepGain_decompose",
+      "statement": "Exact virtual-step OPSD telescoping identity R(theta^on) - R(theta) = pairedGain + (R(theta^off) - R(theta)).",
+      "verifier": "contributions/2026-12-09_opsd_token_gain_remainder/verify_opsd_token_gain_remainder.py",
+      "lean_file": "contributions/2026-12-09_opsd_token_gain_remainder/lean/OpsdTokenGainRemainder.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "329bcda0cd5989e6a308098ea570c71480dee7e1ba5a778fd5dc8ce1f6a11e88"
+    },
+    {
+      "id": "LEM-2026-12-09-126483865",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10932",
+      "name": "compartment_sum",
+      "statement": "Exact radiobiological three-compartment conservation N_P + N_H + N_I(N_tot,N_P,N_H) = N_tot with strict Michaelis-Menten cap.",
+      "verifier": "contributions/2026-12-09_radiobio_compartment_conservation/verify_radiobio_compartment_conservation.py",
+      "lean_file": "contributions/2026-12-09_radiobio_compartment_conservation/lean/RadiobioCompartmentConservation.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6959e6856a3612948de6fb3b1fbdf079af0cae45f6440425626bd08e8266b479"
+    },
+    {
+      "id": "LEM-2026-12-09-139861472",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10935",
+      "name": "cosDefectScaled_eq",
+      "statement": "Exact ManyUp Lagrange identity ||a||^2 ||b||^2 - (a.b)^2 = cross(a,b)^2 >= 0 certifying scale-normalized feature consistency.",
+      "verifier": "contributions/2026-12-09_manyup_multiview_consistency/verify_manyup_multiview_consistency.py",
+      "lean_file": "contributions/2026-12-09_manyup_multiview_consistency/lean/ManyUpMultiViewConsistency.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5ae16c73334ac28381c918bcce255cf6b20f7ce562049d30db7fc08ce2fa6d7a"
     }
   ],
-  "updated_at": "2026-12-09T10:18:18Z",
-  "total_lemmas": 42275
+  "updated_at": "2026-12-09T10:27:35Z",
+  "total_lemmas": 42280
 }
