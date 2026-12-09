@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T22:12:00Z",
+  "updated_utc": "2026-12-09T22:17:26Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -515339,8 +515339,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "be1989350dc32805142589492753f32f14e4525bf5031ad7b7315ccf41edcd31"
+    },
+    {
+      "id": "LEM-2026-12-09-787859521",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10124",
+      "name": "bellman_gap_factorization",
+      "statement": "Constructive Bellman operator difference law: bellmanBackup r g d v1 - bellmanBackup r g d v2 = g * (v1 - v2).",
+      "verifier": "contributions/2026-12-09_soft_bellman_ev_q_learning/verify_soft_bellman_ev_q_learning.py",
+      "lean_file": "contributions/2026-12-09_soft_bellman_ev_q_learning/lean/SoftBellmanEvQLearning.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "389a94c6e25d96d95b90608cbed21ec6b54346ff1a1fcafdf0337f6973cdad30"
+    },
+    {
+      "id": "LEM-2026-12-09-490550436",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10122",
+      "name": "hodge_dimension_identity_scaled",
+      "statement": "Constructive triple-cover Hodge dimension identity: 3*d = n1 + 2*n2 implies 1 + d + (2*d - n2) = n1 + n2 + 1.",
+      "verifier": "contributions/2026-12-09_prym_triple_cover_genus_hodge/verify_prym_triple_cover_genus_hodge.py",
+      "lean_file": "contributions/2026-12-09_prym_triple_cover_genus_hodge/lean/PrymTripleCoverGenusHodge.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "7a295c5e18bf4b887fd1bc72b724384cd761f3810709290606e28da19ada03c6"
+    },
+    {
+      "id": "LEM-2026-12-09-522787293",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10120",
+      "name": "coup_stable_iff_mu_pos",
+      "statement": "Constructive network majority stability margin: pSize <= halfN implies 1 <= (halfN + 1) - pSize.",
+      "verifier": "contributions/2026-12-09_political_network_coup_stability/verify_political_network_coup_stability.py",
+      "lean_file": "contributions/2026-12-09_political_network_coup_stability/lean/PoliticalNetworkCoupStability.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "44a1de5db489ff1c50f658974ee4abe54d09f077b231d4f6f65c0875e2be5699"
+    },
+    {
+      "id": "LEM-2026-12-09-662815262",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10119",
+      "name": "score_sum_identity",
+      "statement": "Constructive photonic removal-score identity: totalRemovalScore p b - permEnergy p b = p.",
+      "verifier": "contributions/2026-12-09_photonic_permutation_energy/verify_photonic_permutation_energy.py",
+      "lean_file": "contributions/2026-12-09_photonic_permutation_energy/lean/PhotonicPermutationEnergy.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "634a5734d7f874012e10886633e6d46be5a3d53bdf5e48145a8e17a13bc0b049"
+    },
+    {
+      "id": "LEM-2026-12-09-226717006",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10117",
+      "name": "sos_two_terms_nonneg",
+      "statement": "Constructive CAT(0)-copositive quadratic nonnegativity: 0 <= c1 and 0 <= c2 imply 0 <= c1*x1^2 + c2*x2^2.",
+      "verifier": "contributions/2026-12-09_petersen_cat0_copositive/verify_petersen_cat0_copositive.py",
+      "lean_file": "contributions/2026-12-09_petersen_cat0_copositive/lean/PetersenCat0Copositive.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2e0cf625a24fe77367c60290d0374c393e80025dc731ecce990a7babc80fc24a"
     }
   ],
-  "updated_at": "2026-12-09T22:12:00Z",
-  "total_lemmas": 46168
+  "updated_at": "2026-12-09T22:17:26Z",
+  "total_lemmas": 46173
 }
