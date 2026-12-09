@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T20:03:58Z",
+  "updated_utc": "2026-12-09T20:22:58Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -504589,8 +504589,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "d7230266991d330e2c24a47217a113d61b11436449e705f1f3ec61a86210b042"
+    },
+    {
+      "id": "LEM-2026-12-09-441648891",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10358",
+      "name": "kinetic_cm_lagrange_identity",
+      "statement": "Constructive constituent-quark Lagrange center-of-mass kinetic identity: cmResidualScaled2 m1 m2 p1 p2 = (m2*p1 - m1*p2)^2.",
+      "verifier": "contributions/2026-12-09_heavy_dibaryon_color_model/verify_heavy_dibaryon_color_model.py",
+      "lean_file": "contributions/2026-12-09_heavy_dibaryon_color_model/lean/HeavyDibaryonColorModel.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c4b1e48508b9afef6863fa46ad68f211250be0c129d4ed110168726af9849191"
+    },
+    {
+      "id": "LEM-2026-12-09-820364490",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10355",
+      "name": "third_moment_num_factor",
+      "statement": "Constructive regular-simplex third-moment numerator factorization: (m + 1)*(m + 1) - 1 = m*(m + 2).",
+      "verifier": "contributions/2026-12-09_vietoris_rips_sphere_coindex/verify_vietoris_rips_sphere_coindex.py",
+      "lean_file": "contributions/2026-12-09_vietoris_rips_sphere_coindex/lean/VietorisRipsSphereCoindex.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1ee53fedb4fc9831017fffbb35b36558b1bf7e6463c4476846bbfcd7eb20d9f2"
+    },
+    {
+      "id": "LEM-2026-12-09-102595899",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10349",
+      "name": "complementary_exposure_sum",
+      "statement": "Constructive complementary event-contract liability conservation: n*p + n*(1 - p) = n.",
+      "verifier": "contributions/2026-12-09_event_contract_exposure_bounds/verify_event_contract_exposure_bounds.py",
+      "lean_file": "contributions/2026-12-09_event_contract_exposure_bounds/lean/EventContractExposureBounds.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d02ca8ff65cf349c5928128b5d413ff2bc50daeed96753a51f601fdadbe731b9"
+    },
+    {
+      "id": "LEM-2026-12-09-255208106",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10348",
+      "name": "certificate_drain_sufficiency",
+      "statement": "Constructive QueueRecall RoCE fabric fence certificate sufficiency: x <= kap and sumP + kap <= sumR imply x + sumP <= sumR.",
+      "verifier": "contributions/2026-12-09_queue_recall_gpu_exposure/verify_queue_recall_gpu_exposure.py",
+      "lean_file": "contributions/2026-12-09_queue_recall_gpu_exposure/lean/QueueRecallGpuExposure.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "598153d98d9836b490705412a6a5ea85c9ed1c3b31734b0b32f3bf81f36ad0bf"
+    },
+    {
+      "id": "LEM-2026-12-09-659351712",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10346",
+      "name": "bec_iff_expanded",
+      "statement": "Constructive Bollobas-Eldridge-Catlin threshold equivalence: (d1 + 1)*(d2 + 1) <= n + 1 iff d1*d2 + d1 + d2 <= n.",
+      "verifier": "contributions/2026-12-09_bec_asymptotic_graph_packing/verify_bec_asymptotic_graph_packing.py",
+      "lean_file": "contributions/2026-12-09_bec_asymptotic_graph_packing/lean/BecAsymptoticGraphPacking.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1d8c04f1d3a67dace02bd58f8a786801e85502a37737ce1587c519db750bdea8"
     }
   ],
-  "updated_at": "2026-12-09T20:03:58Z",
-  "total_lemmas": 45198
+  "updated_at": "2026-12-09T20:22:58Z",
+  "total_lemmas": 45203
 }
