@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T15:54:39Z",
+  "updated_utc": "2026-12-09T16:03:01Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -493299,8 +493299,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "61c6ab4ec143a30e0b2a5066671af3814d9274b51587eb8023c586bccf909342"
+    },
+    {
+      "id": "LEM-2026-12-09-164214045",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10682",
+      "name": "comp_depth_antitone_q",
+      "statement": "Constructive depth monotonicity: q1 <= q2 implies compDepth n mu c b q2 <= compDepth n mu c b q1.",
+      "verifier": "contributions/2026-12-09_complementary_edge_depth/verify_complementary_edge_depth.py",
+      "lean_file": "contributions/2026-12-09_complementary_edge_depth/lean/ComplementaryEdgeDepth.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "cea2931a20adad20d2d4092b1affdee9beeb4cd6ce240428344a4d1f83d3e8b3"
+    },
+    {
+      "id": "LEM-2026-12-09-353901972",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10683",
+      "name": "step_regret_monotone_choice",
+      "statement": "Constructive decision regret monotonicity: c1 <= c2 implies stepRegret pMax c2 <= stepRegret pMax c1.",
+      "verifier": "contributions/2026-12-09_btree_watermark_regret/verify_btree_watermark_regret.py",
+      "lean_file": "contributions/2026-12-09_btree_watermark_regret/lean/BtreeWatermarkRegret.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d03076ff6403e3c3c26360fed3acee28f7dae42d01537531c2d9b85e9b446535"
+    },
+    {
+      "id": "LEM-2026-12-09-273458683",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10680",
+      "name": "givens_norm_identity",
+      "statement": "Constructive orthogonal Givens norm preservation: c^2 + s^2 = 1 implies ||Q x||^2 = x1^2 + x2^2.",
+      "verifier": "contributions/2026-12-09_functional_rep_risk_bias/verify_functional_rep_risk_bias.py",
+      "lean_file": "contributions/2026-12-09_functional_rep_risk_bias/lean/FunctionalRepRiskBias.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "862d6f02482e4942291f597953c2b452c2bc9199eaa985168225ad7165b4a182"
+    },
+    {
+      "id": "LEM-2026-12-09-332148454",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10684",
+      "name": "set_cover_monotone",
+      "statement": "Constructive set-cover objective monotonicity: componentwise domination y_i <= z_i implies coverObj y <= coverObj z.",
+      "verifier": "contributions/2026-12-09_milp_motif_dag_cover/verify_milp_motif_dag_cover.py",
+      "lean_file": "contributions/2026-12-09_milp_motif_dag_cover/lean/MilpMotifDagCover.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "36231394bd698e288fe61294a72c4615621fe0c67c26346a713ae88b6dca174a"
+    },
+    {
+      "id": "LEM-2026-12-09-259917754",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10679",
+      "name": "reward_beats_format_fail",
+      "statement": "Constructive reward ladder separation: 0 <= alpha and 0 <= rProc guarantee -1 < rewardCorrect alpha rProc.",
+      "verifier": "contributions/2026-12-09_verifiable_reasoning_reward/verify_verifiable_reasoning_reward.py",
+      "lean_file": "contributions/2026-12-09_verifiable_reasoning_reward/lean/VerifiableReasoningReward.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "35be2f2a7fa5b8ff1819f20ba323e66b0eadcd5f3bac09ac89f760e185b0f3a6"
     }
   ],
-  "updated_at": "2026-12-09T15:54:39Z",
-  "total_lemmas": 44183
+  "updated_at": "2026-12-09T16:03:01Z",
+  "total_lemmas": 44188
 }
