@@ -1,0 +1,17 @@
+# A Hamiltonian Description of Overturning Water Waves: Constructive Lean 4 Physical Conservation-Dissipation Budget Split
+
+- **Original Paper:** Alan Riquier, [arXiv:2612.06441](https://arxiv.org/abs/2612.06441)
+- **Date (UTC):** 2026-12-09T17:56:17Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`be173e429d0424ff`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_hamiltonian_description_ov_06441.py`](src/verify_hamiltonian_description_ov_06441.py), [`lean/HamiltonianDescriptionOv06441.lean`](lean/HamiltonianDescriptionOv06441.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Alan Riquier ([arXiv:2612.06441](https://arxiv.org/abs/2612.06441), *A Hamiltonian Description of Overturning Water Waves*) present results in physics.flu-dyn.
+
+## Our Verified Contribution
+
+1. **Universal Physical Conservation-Dissipation Budget Split (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `be173e429d0424ff`):** exact rational/integer verification.

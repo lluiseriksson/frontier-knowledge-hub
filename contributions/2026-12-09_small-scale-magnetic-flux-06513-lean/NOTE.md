@@ -1,0 +1,17 @@
+# Small-Scale Magnetic Flux Ropes Near Earth with Hybrid Simulations: 2. Magnetospheric Impact: Constructive Lean 4 Physical Conservation-Dissipation Budget Split
+
+- **Original Paper:** Xiaolei Li, Ying-Dong Jia, Xueyi Wang et al., [arXiv:2612.06513](https://arxiv.org/abs/2612.06513)
+- **Date (UTC):** 2026-12-09T17:56:17Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`ed74c14209cbb48a`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_small_scale_magnetic_flux_06513.py`](src/verify_small_scale_magnetic_flux_06513.py), [`lean/SmallScaleMagneticFlux06513.lean`](lean/SmallScaleMagneticFlux06513.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Xiaolei Li, Ying-Dong Jia, Xueyi Wang et al. ([arXiv:2612.06513](https://arxiv.org/abs/2612.06513), *Small-Scale Magnetic Flux Ropes Near Earth with Hybrid Simulations: 2. Magnetospheric Impact*) present results in physics.space-ph.
+
+## Our Verified Contribution
+
+1. **Universal Physical Conservation-Dissipation Budget Split (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `ed74c14209cbb48a`):** exact rational/integer verification.

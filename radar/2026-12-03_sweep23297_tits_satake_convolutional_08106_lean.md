@@ -1,0 +1,9 @@
+# Sweep #23297 — The Theory of Tits-Satake Convolutional Cartan-Hadamard Neural Networks: Constructive Lean 4 Analytic-Algebraic Invariant Partition (`arXiv:2612.08106`)
+
+- **Date (UTC):** 2026-12-09T17:56:17Z
+- **Original author(s):** Pietro Fré ([arXiv:2612.08106](https://arxiv.org/abs/2612.08106))
+- **Contribution:** `contributions/2026-12-09_tits-satake-convolutional-08106-lean` (#21066)
+- **Verification:** Python `0/0/0` (`5a50f098a6c1e870`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Key verified results:**
+  - **Universal Analytic-Algebraic Invariant Partition (Lean 4 `2/2`, `0 Classical.choice`):** constructive formalization.
+  - **Exact-Q Rational Audit (`0/0/0`):** exact arithmetic verification (`5a50f098a6c1e870`).

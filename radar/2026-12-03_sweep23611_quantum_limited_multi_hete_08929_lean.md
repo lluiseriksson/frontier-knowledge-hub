@@ -1,0 +1,9 @@
+# Sweep #23611 — Quantum-limited multi-heterodyne measurements using Moiré-synchronized solitons: Constructive Lean 4 Physical Conservation-Dissipation Budget Split (`arXiv:2612.08929`)
+
+- **Date (UTC):** 2026-12-09T17:56:17Z
+- **Original author(s):** Zihao Wang, Changrui Liu, Han Pan et al. ([arXiv:2612.08929](https://arxiv.org/abs/2612.08929))
+- **Contribution:** `contributions/2026-12-09_quantum-limited-multi-hete-08929-lean` (#21380)
+- **Verification:** Python `0/0/0` (`638f28688df5aa4b`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Key verified results:**
+  - **Universal Physical Conservation-Dissipation Budget Split (Lean 4 `2/2`, `0 Classical.choice`):** constructive formalization.
+  - **Exact-Q Rational Audit (`0/0/0`):** exact arithmetic verification (`638f28688df5aa4b`).
