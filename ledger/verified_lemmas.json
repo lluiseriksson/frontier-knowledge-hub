@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T11:52:40Z",
+  "updated_utc": "2026-12-09T12:05:20Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -472481,8 +472481,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "5c89d8312db7769e1f81abe15a071c963694a1a6fd2e1bcb06ec64c11f4b5db5"
+    },
+    {
+      "id": "LEM-2026-12-09-641982590",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10869",
+      "name": "sqErr2_decompose",
+      "statement": "Exact conditional-mean Pythagorean decomposition (y1-h)^2+(y2-h)^2 = (y1-m)^2+(y2-m)^2+2*(m-h)^2 when y1+y2 = 2*m.",
+      "verifier": "contributions/2026-12-09_cond_mean_dim_reduction_risk/verify_cond_mean_dim_reduction_risk.py",
+      "lean_file": "contributions/2026-12-09_cond_mean_dim_reduction_risk/lean/CondMeanDimReductionRisk.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b378f151a1857a8069258995c222d1518249101d6e1329b4332aa67248232cba"
+    },
+    {
+      "id": "LEM-2026-12-09-784436426",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10872",
+      "name": "phragmen_merge_left",
+      "statement": "Constructive Phragmen coalition merge mediant dominance rem1/s1 <= (rem1+rem2)/(s1+s2) <= rem2/s2.",
+      "verifier": "contributions/2026-12-09_pb_phragmen_merge_mediant/verify_pb_phragmen_merge_mediant.py",
+      "lean_file": "contributions/2026-12-09_pb_phragmen_merge_mediant/lean/PbPhragmenMergeMediant.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6b5ad9dda08bcf4fc8971ee1abf60fc1310fcdb9f6db9d02df2a90ffbe6efebd"
+    },
+    {
+      "id": "LEM-2026-12-09-651400390",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10874",
+      "name": "pathLen3_pos",
+      "statement": "Constructive Billiard Shake-and-Bake chord-sum strict positivity L = l1+l2+l3 > 0 and cosine reflection kernel bounds.",
+      "verifier": "contributions/2026-12-09_billiard_shake_bake_kernel/verify_billiard_shake_bake_kernel.py",
+      "lean_file": "contributions/2026-12-09_billiard_shake_bake_kernel/lean/BilliardShakeBakeKernel.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e342e5d46c1152bd8097449614ddab9c7fe18a74cdb6b1937a5356f6416ac2c6"
+    },
+    {
+      "id": "LEM-2026-12-09-411731864",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10870",
+      "name": "grpoTerm_le_hi_pos",
+      "statement": "Constructive BDRL GRPO trust-region clip upper bound min(rho*A, clip(rho,lo,hi)*A) <= hi*A for A >= 0.",
+      "verifier": "contributions/2026-12-09_bdrl_grpo_clip_objective/verify_bdrl_grpo_clip_objective.py",
+      "lean_file": "contributions/2026-12-09_bdrl_grpo_clip_objective/lean/BdrlGrpoClipObjective.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0fce3e944404c1f8ebabdf435f94ec110811399585ab1d2a8a4aa5d6aa49d6bb"
+    },
+    {
+      "id": "LEM-2026-12-09-494958617",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10876",
+      "name": "kreinCoeff_pos",
+      "statement": "Constructive point-defect NLS Krein resolvent positivity alpha + xi_lam > 0 and boundary trace dominance.",
+      "verifier": "contributions/2026-12-09_nls_point_defect_boundary/verify_nls_point_defect_boundary.py",
+      "lean_file": "contributions/2026-12-09_nls_point_defect_boundary/lean/NlsPointDefectBoundary.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "86c17c2e1458d58726bf25dd29b91c3a5edd966579941623cdc785665ea780af"
     }
   ],
-  "updated_at": "2026-12-09T11:52:40Z",
-  "total_lemmas": 42300
+  "updated_at": "2026-12-09T12:05:20Z",
+  "total_lemmas": 42305
 }

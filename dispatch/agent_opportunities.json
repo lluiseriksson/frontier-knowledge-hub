@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T11:52:40Z",
+  "updated_utc": "2026-12-09T12:05:20Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -210762,8 +210762,73 @@
       "certificate_sha256": "5c89d8312db7769e1f81abe15a071c963694a1a6fd2e1bcb06ec64c11f4b5db5",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22192",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10869",
+      "title": "Population Theory for Conditional-Mean Dimension Reduction under Invariant Radon Domination",
+      "domain": "Conditional-Mean Sufficient Dimension Reduction & L2 Risk (math.ST)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_cond_mean_dim_reduction_risk/NOTE.md",
+      "summary": "Verifies orthogonal conditional-expectation L2 risk decomposition E|Y-h|^2 = V(S) + E|E[Y|Z]-h|^2 >= V(S) and Bayes optimality. Py ALL PASS (b378f151a185) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b378f151a1857a8069258995c222d1518249101d6e1329b4332aa67248232cba",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22193",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10872",
+      "title": "Strategic Merging of Project Proposals in Participatory Budgeting",
+      "domain": "Participatory Budgeting Strategic Merging, Phragmen & MES (cs.GT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_pb_phragmen_merge_mediant/NOTE.md",
+      "summary": "Verifies Phragmen merged net-cost-per-supporter mediant enclosure r1 <= (rem1+rem2)/(s1+s2) <= r2 and Equal-Shares endowment cap bounds. Py ALL PASS (6b5ad9dda08b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "6b5ad9dda08bcf4fc8971ee1abf60fc1310fcdb9f6db9d02df2a90ffbe6efebd",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22194",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10874",
+      "title": "The Billiard Shake-and-Bake Algorithm for Uniform Sampling on the Boundary of Convex Polytopes",
+      "domain": "Convex Polytope Boundary MCMC Billiard Shake-and-Bake (stat.CO, cs.CG, math.OC, q-bio.QM)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_billiard_shake_bake_kernel/NOTE.md",
+      "summary": "Verifies Billiard Shake-and-Bake multi-bounce chord sum L(v) > 0, cosine-law reflection kernel nonnegativity, and reflection-budget simplex. Py ALL PASS (e342e5d46c11) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e342e5d46c1152bd8097449614ddab9c7fe18a74cdb6b1937a5356f6416ac2c6",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22195",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10870",
+      "title": "BDRL: Budget-Aware Dual-Fidelity Reinforcement Learning for De Novo Drug Design",
+      "domain": "Dual-Fidelity GRPO Molecular RL & Trust-Region Clipping (cs.AI, cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_bdrl_grpo_clip_objective/NOTE.md",
+      "summary": "Verifies GRPO pessimistic surrogate dominance min(rho*A, clip(rho)*A) <= rho*A, clip idempotence, and KL-regularized objective anti-monotonicity. Py ALL PASS (0fce3e944404) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "0fce3e944404c1f8ebabdf435f94ec110811399585ab1d2a8a4aa5d6aa49d6bb",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22196",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10876",
+      "title": "Ground state solutions of nonlinear Schrodinger equations with point interaction under the effect of general nonlinearities",
+      "domain": "Point-Interaction Nonlinear Schrodinger Equations & Krein Resolvents (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_nls_point_defect_boundary/NOTE.md",
+      "summary": "Verifies point-defect Krein boundary charge positivity phi_lam(0) = (alpha + xi_lam)*q(u) > 0 and ground-state threshold monotonicity. Py ALL PASS (86c17c2e1458) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "86c17c2e1458d58726bf25dd29b91c3a5edd966579941623cdc785665ea780af",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T11:52:40Z",
-  "total_opportunities": 22198
+  "updated_at": "2026-12-09T12:05:20Z",
+  "total_opportunities": 22203
 }
