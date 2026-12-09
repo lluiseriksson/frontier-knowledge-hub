@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T05:57:55Z",
+  "updated_utc": "2026-12-09T06:09:17Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -461971,8 +461971,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "cfe390bf774632c0f098b32fcaddd5a31bcd75b3ff872154ba3c8e8274d2c1fb"
+    },
+    {
+      "id": "LEM-2026-12-09-853541270",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11029",
+      "name": "rankPass_full_catalog",
+      "statement": "Constructive DRAFT sampled fidelity equivalence rankPass vCat cnt tau vCat -> cnt <= tau and ABRA quadratic envelope (a+b)^2 <= 2*(a^2+b^2).",
+      "verifier": "contributions/2026-12-09_draft_rademacher_adjust/verify_draft_rademacher_adjust.py",
+      "lean_file": "contributions/2026-12-09_draft_rademacher_adjust/lean/DraftRademacherAdjust.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9c88416c817b63e47425456f6a3e2330613c226afe0bdb968b61e21ea71601c7"
+    },
+    {
+      "id": "LEM-2026-12-09-575664424",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11028",
+      "name": "totFrob9_pythagoras",
+      "statement": "Exact 3D MIS shear-bulk orthogonal decomposition 9*||M||_F^2 = shearFrob9 + 3*Tr(M)^2 with zero cross term.",
+      "verifier": "contributions/2026-12-09_mis_charm_shear_bulk/verify_mis_charm_shear_bulk.py",
+      "lean_file": "contributions/2026-12-09_mis_charm_shear_bulk/lean/MisCharmShearBulk.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "7561201b1a2086488daa3747b3ee376d188581c76fc1c687391863919d7a68aa"
+    },
+    {
+      "id": "LEM-2026-12-09-796718515",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11025",
+      "name": "fullRisk_mono",
+      "statement": "Monotonicity of composite SPARE delay-proximity risk envelope max(rho, max(prox, vel)) and antisymmetric hinge decomposition.",
+      "verifier": "contributions/2026-12-09_spare_shared_control_risk/verify_spare_shared_control_risk.py",
+      "lean_file": "contributions/2026-12-09_spare_shared_control_risk/lean/SpareSharedControlRisk.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c0e980db010de0676f71dfb305e7d81a890589f91bcaa665c354ed6c5bcbcb49"
+    },
+    {
+      "id": "LEM-2026-12-09-642964370",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11023",
+      "name": "totalPowNum_factored",
+      "statement": "Exact Rician fading power partition totalPowNum(k, g) = 2*(1 + k)*g across specular LoS and scattered NLoS components.",
+      "verifier": "contributions/2026-12-09_leo_rician_channel_power/verify_leo_rician_channel_power.py",
+      "lean_file": "contributions/2026-12-09_leo_rician_channel_power/lean/LeoRicianChannelPower.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "bb31313a1ff6adfbb251f136d8b46a67f37cbb9df867422be00483649d9d722f"
+    },
+    {
+      "id": "LEM-2026-12-09-985891054",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11022",
+      "name": "uniform_beats_gap",
+      "statement": "Exact InfoNCE partition dominance margin 3*s1 - (s1 + s2 + s3) = (s1 - s2) + (s1 - s3) and MI conservation.",
+      "verifier": "contributions/2026-12-09_state_guided_infonce_bound/verify_state_guided_infonce_bound.py",
+      "lean_file": "contributions/2026-12-09_state_guided_infonce_bound/lean/StateGuidedInfonceBound.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3d5b6eff8c358e3b3adbb0d5e5a22b67b9b289e8ad68d954f45b18f875ecc9ce"
     }
   ],
-  "updated_at": "2026-12-09T05:57:55Z",
-  "total_lemmas": 41350
+  "updated_at": "2026-12-09T06:09:17Z",
+  "total_lemmas": 41355
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T05:57:55Z",
+  "updated_utc": "2026-12-09T06:09:17Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -205977,8 +205977,73 @@
       "certificate_sha256": "cfe390bf774632c0f098b32fcaddd5a31bcd75b3ff872154ba3c8e8274d2c1fb",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-21687",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11029",
+      "title": "DRAFT: Recursive Self-Improvement in Sequential Recommendation via Distribution-Aware Score Adjustment and Rademacher-Sampled Fidelity Testing",
+      "domain": "Sequential Recommendation & Rademacher Sampling (cs.IR, cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_draft_rademacher_adjust/NOTE.md",
+      "summary": "Verifies distribution-aware score penalty y_tilde = y - lam*[pen]_+ <= y and finite-sample rank monotonicity |V|*cnt <= tau*L with quadratic ABRA bound. Py ALL PASS (9c88416c817b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "9c88416c817b63e47425456f6a3e2330613c226afe0bdb968b61e21ea71601c7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-21688",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11028",
+      "title": "M\u00fcller-Israel-Stewart versus Langevin description of charm-quark transport in an expanding quark-gluon plasma",
+      "domain": "Relativistic Heavy-Ion QGP & MIS Charm Transport (nucl-th, hep-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_mis_charm_shear_bulk/NOTE.md",
+      "summary": "Verifies MIS charm dissipative stress tensor orthogonal splitting delta M = pi_Q + Pi_Q*I_3 and Frobenius Pythagoras 9*||M||_F^2 = 9*||pi_Q||_F^2 + 3*Tr(M)^2. Py ALL PASS (7561201b1a20) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "7561201b1a2086488daa3747b3ee376d188581c76fc1c687391863919d7a68aa",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-21689",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11025",
+      "title": "SPARE: Learning Safety-Aware Shared Control of Quadrotors",
+      "domain": "Safety-Aware Quadrotor Shared Control (cs.RO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_spare_shared_control_risk/NOTE.md",
+      "summary": "Verifies SPARE paired relative risk hinge [rho_a - rho_u]_+ identities and full safety envelope max(rho_a, max(rho_prox, rho_vel)) monotonicity. Py ALL PASS (c0e980db010d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c0e980db010de0676f71dfb305e7d81a890589f91bcaa665c354ed6c5bcbcb49",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-21690",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11023",
+      "title": "Federated Learning Strategies for Scalable Distributed Beamforming in LEO Satellite Networks",
+      "domain": "LEO Satellite Distributed Beamforming (eess.SP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_leo_rician_channel_power/NOTE.md",
+      "summary": "Verifies Rician LoS/NLoS channel power conservation 2*(alpha_bar^2 + beta) = gamma and LoS dominance threshold kappa >= 1. Py ALL PASS (bb31313a1ff6) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "bb31313a1ff6adfbb251f136d8b46a67f37cbb9df867422be00483649d9d722f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-21691",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11022",
+      "title": "State-Assisted Guidance for Efficient Visual Reinforcement Learning",
+      "domain": "State-Guided Visual Reinforcement Learning (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_state_guided_infonce_bound/NOTE.md",
+      "summary": "Verifies InfoNCE probability partition conservation I_NCE + L_NCE = log N, uniform-score dominance gap, and dual-branch representation loss monotonicity. Py ALL PASS (3d5b6eff8c35) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "3d5b6eff8c358e3b3adbb0d5e5a22b67b9b289e8ad68d954f45b18f875ecc9ce",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T05:57:55Z",
-  "total_opportunities": 21693
+  "updated_at": "2026-12-09T06:09:17Z",
+  "total_opportunities": 21698
 }
