@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T19:27:25Z",
+  "updated_utc": "2026-12-09T19:36:57Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -225433,8 +225433,73 @@
       "certificate_sha256": "4f04c3d6bcb4b2e51a571d87bbd907bf60df9b90690bee1d19e427206ed48ce7",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23606",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10427",
+      "title": "Operator Content of the Quantum Wasserstein Distance Between Neighbouring Many-Body Ground States",
+      "domain": "Quantum Many-Body Information, Pauli Operators & Wasserstein Distance (cond-mat.str-el)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_quantum_wasserstein_pauli/NOTE.md",
+      "summary": "Verifies 2-qubit Pauli basis trace orthonormality, spectral operator-weight normalization sum q_k = 1, and traceless Hubbard particle-hole term. Py ALL PASS (a1dec629be65) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a1dec629be659f8a348feffa3b2c6279013bb211f651fb0eb40ebd53ce79dee5",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23607",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10426",
+      "title": "Enhanced dissipation of the sheared magnetic field for the two-dimensional MHD equations",
+      "domain": "Magnetohydrodynamics, Enhanced Dissipation & Sheared Magnetic Fields (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_sheared_mhd_enhanced_diss/NOTE.md",
+      "summary": "Verifies parallel Lorentz cross-coupling cancellation, torus zero-mean Pythagoras decomposition, and split vs unsplit Sobolev regularity bounds. Py ALL PASS (b0bc275f2f77) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b0bc275f2f77a5fe21d25015ae1e142a1c850b751360ddaca05270cfc0c14698",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23608",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10425",
+      "title": "Neutral pion mass and sigma spectrum in a magnetic field with a dynamical quark anomalous magnetic moment",
+      "domain": "Chiral QCD in Magnetic Fields, Landau Levels & Quark AMM (hep-ph, nucl-th)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_landau_anomalous_mag_moment/NOTE.md",
+      "summary": "Verifies spin-split Landau dispersion symmetry (r - a) + (r + a) = 2r, positive rational regulator R_N <= 1, and Goldstone spin-sum invariant. Py ALL PASS (51264348e569) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "51264348e569463b2e7b87b9628b1ab556367f4efd8f762a06b4e4e7cc0c96b0",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23609",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10423",
+      "title": "Resonance, Energy Transfer and Radiation Damping for Cubic Klein-Gordon Equations in 2D",
+      "domain": "Dispersive PDEs, 2D Cubic Klein-Gordon Resonance & Radiation Damping (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_klein_gordon_2d_resonance/NOTE.md",
+      "summary": "Verifies positive small-data Klein-Gordon Hamiltonian, Fermi Golden Rule 3*omega > m spectral radiation threshold, and Sobolev norm cap. Py ALL PASS (ade05f8ae914) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ade05f8ae91440bae9c3a2ead5ae40df41e9f6c759168834b396de284fd4a349",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23610",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10422",
+      "title": "Distributed Natural Policy Gradient Primal-Dual Methods for Constrained Multi-Agent Reinforcement Learning",
+      "domain": "Constrained Multi-Agent RL, Natural Policy Gradient & Primal-Dual Methods (cs.LG, cs.MA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_distributed_cmdp_primal_dual/NOTE.md",
+      "summary": "Verifies distributed global CMDP constraint gap averaging, exact geometric discounted return bound, and Fisher-Bregman small-step threshold. Py ALL PASS (0e467f131c71) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "0e467f131c71007b7c6a502a5ec8ff408a2ddefcbbd2e8459dbafe04c33c78ae",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T19:27:25Z",
-  "total_opportunities": 23737
+  "updated_at": "2026-12-09T19:36:57Z",
+  "total_opportunities": 23742
 }

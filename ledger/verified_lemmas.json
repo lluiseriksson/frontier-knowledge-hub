@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T19:27:25Z",
+  "updated_utc": "2026-12-09T19:36:57Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -504289,8 +504289,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "4f04c3d6bcb4b2e51a571d87bbd907bf60df9b90690bee1d19e427206ed48ce7"
+    },
+    {
+      "id": "LEM-2026-12-09-127836986",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10427",
+      "name": "hubbard_particle_hole_traceless",
+      "statement": "Constructive traceless particle-hole symmetry sum over all 4 site occupations of (n_up - 1/2)*(n_dn - 1/2).",
+      "verifier": "contributions/2026-12-09_quantum_wasserstein_pauli/verify_quantum_wasserstein_pauli.py",
+      "lean_file": "contributions/2026-12-09_quantum_wasserstein_pauli/lean/QuantumWassersteinPauli.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a1dec629be659f8a348feffa3b2c6279013bb211f651fb0eb40ebd53ce79dee5"
+    },
+    {
+      "id": "LEM-2026-12-09-772425035",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10426",
+      "name": "parallel_lorentz_exchange_zero",
+      "statement": "Constructive linearized MHD Lorentz-induction cross cancellation: (lam*uy)*ux - uy*(lam*ux) = 0.",
+      "verifier": "contributions/2026-12-09_sheared_mhd_enhanced_diss/verify_sheared_mhd_enhanced_diss.py",
+      "lean_file": "contributions/2026-12-09_sheared_mhd_enhanced_diss/lean/ShearedMhdEnhancedDiss.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b0bc275f2f77a5fe21d25015ae1e142a1c850b751360ddaca05270cfc0c14698"
+    },
+    {
+      "id": "LEM-2026-12-09-506828311",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10425",
+      "name": "spin_split_center",
+      "statement": "Constructive Zeeman-AMM Landau spin doublet center conservation: (r - a) + (r + a) = 2*r.",
+      "verifier": "contributions/2026-12-09_landau_anomalous_mag_moment/verify_landau_anomalous_mag_moment.py",
+      "lean_file": "contributions/2026-12-09_landau_anomalous_mag_moment/lean/LandauAnomalousMagMoment.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "51264348e569463b2e7b87b9628b1ab556367f4efd8f762a06b4e4e7cc0c96b0"
+    },
+    {
+      "id": "LEM-2026-12-09-735107537",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10423",
+      "name": "bound_state_below_mass",
+      "statement": "Constructive discrete eigenvalue gap below continuous mass threshold: w2 = m2 - lam with lam > 0 implies w2 < m2.",
+      "verifier": "contributions/2026-12-09_klein_gordon_2d_resonance/verify_klein_gordon_2d_resonance.py",
+      "lean_file": "contributions/2026-12-09_klein_gordon_2d_resonance/lean/KleinGordon2dResonance.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ade05f8ae91440bae9c3a2ead5ae40df41e9f6c759168834b396de284fd4a349"
+    },
+    {
+      "id": "LEM-2026-12-09-925541015",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10422",
+      "name": "global_gap_two_agents",
+      "statement": "Constructive multi-agent CMDP constraint gap additivity: (j1 - d) + (j2 - d) = (j1 + j2) - (d + d).",
+      "verifier": "contributions/2026-12-09_distributed_cmdp_primal_dual/verify_distributed_cmdp_primal_dual.py",
+      "lean_file": "contributions/2026-12-09_distributed_cmdp_primal_dual/lean/DistributedCmdpPrimalDual.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0e467f131c71007b7c6a502a5ec8ff408a2ddefcbbd2e8459dbafe04c33c78ae"
     }
   ],
-  "updated_at": "2026-12-09T19:27:25Z",
-  "total_lemmas": 45173
+  "updated_at": "2026-12-09T19:36:57Z",
+  "total_lemmas": 45178
 }
