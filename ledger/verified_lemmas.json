@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T19:42:29Z",
+  "updated_utc": "2026-12-09T19:50:22Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -504409,8 +504409,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "83aaa091895646be441a5852057dd4e0b50057172455b9d98722293aa82a7219"
+    },
+    {
+      "id": "LEM-2026-12-09-492623168",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10397",
+      "name": "long_visc_from_bulk_pos",
+      "statement": "Constructive spherical shock longitudinal viscosity positivity: 0 < mu and 0 <= 2*mu+3*lam imply 0 < 3*(2*mu+lam).",
+      "verifier": "contributions/2026-12-09_spherical_piston_viscous_shock/verify_spherical_piston_viscous_shock.py",
+      "lean_file": "contributions/2026-12-09_spherical_piston_viscous_shock/lean/SphericalPistonViscousShock.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "18f98d6fd76220cdb1aa3ef18c20fc3eb76ce2447c730345afe84dbd72354669"
+    },
+    {
+      "id": "LEM-2026-12-09-764626363",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10395",
+      "name": "clipped_norm_nonneg",
+      "statement": "Constructive normalized evaluation score nonnegativity: 0 <= span implies 0 <= min span (max 0 num).",
+      "verifier": "contributions/2026-12-09_auto_research_arena_clip_norm/verify_auto_research_arena_clip_norm.py",
+      "lean_file": "contributions/2026-12-09_auto_research_arena_clip_norm/lean/AutoResearchArenaClipNorm.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "4a6cb0ccc54c250848073fe8b1cf45f717379039dbf974094a6d1c391d341ac2"
+    },
+    {
+      "id": "LEM-2026-12-09-573627412",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10392",
+      "name": "matrix_trace_cyclic",
+      "statement": "Constructive cyclic trace identity for 2x2 QMC spin transfer matrices: Tr(A*B) = Tr(B*A).",
+      "verifier": "contributions/2026-12-09_qmc_loop_trace_spin_rotation/verify_qmc_loop_trace_spin_rotation.py",
+      "lean_file": "contributions/2026-12-09_qmc_loop_trace_spin_rotation/lean/QmcLoopTraceSpinRotation.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ba53ec9081c9c5f004cb2fe6a71498882691ef8d95d71deea9d4eceb9e88f6d2"
+    },
+    {
+      "id": "LEM-2026-12-09-421375986",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10390",
+      "name": "advance_reduces_remaining",
+      "statement": "Constructive MAPF-PC termination measure: m - (k + 1) < m - k on every event completion step.",
+      "verifier": "contributions/2026-12-09_mapf_precedence_dag_config/verify_mapf_precedence_dag_config.py",
+      "lean_file": "contributions/2026-12-09_mapf_precedence_dag_config/lean/MapfPrecedenceDagConfig.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "123c6b7578cd65fd403ce26f6d4f1d6d450f34944008ddf905f85d1230f45872"
+    },
+    {
+      "id": "LEM-2026-12-09-653500230",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10388",
+      "name": "cyclic_continuity_div_zero",
+      "statement": "Constructive finite-volume conservation identity across closed 3-cell flux stencils: (f0-f2)+(f1-f0)+(f2-f1) = 0.",
+      "verifier": "contributions/2026-12-09_exciton_bohm_quantum_hydro/verify_exciton_bohm_quantum_hydro.py",
+      "lean_file": "contributions/2026-12-09_exciton_bohm_quantum_hydro/lean/ExcitonBohmQuantumHydro.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "bfd6014bbebe222c6437b0a5cf74c6957ca8a99007c41009ca1000e0c3a5d7d5"
     }
   ],
-  "updated_at": "2026-12-09T19:42:29Z",
-  "total_lemmas": 45183
+  "updated_at": "2026-12-09T19:50:22Z",
+  "total_lemmas": 45188
 }

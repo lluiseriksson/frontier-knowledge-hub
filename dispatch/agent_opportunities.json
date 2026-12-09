@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T19:42:29Z",
+  "updated_utc": "2026-12-09T19:50:22Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -225563,8 +225563,73 @@
       "certificate_sha256": "83aaa091895646be441a5852057dd4e0b50057172455b9d98722293aa82a7219",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23616",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10397",
+      "title": "Viscous Asymptotic Profiles and Global Dynamics of Piston-Driven Spherical Shocks",
+      "domain": "Compressible Navier-Stokes, Spherical Shocks & Viscous Asymptotics (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_spherical_piston_viscous_shock/NOTE.md",
+      "summary": "Verifies compressible viscosity inequalities 2*mu+3*lambda>=0 and nu=2*mu+lambda>0, positive specific total energy, and self-similar piston scaling. Py ALL PASS (18f98d6fd762) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "18f98d6fd76220cdb1aa3ef18c20fc3eb76ce2447c730345afe84dbd72354669",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23617",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10395",
+      "title": "AutoResearch Arena: An Evidence-Linked Benchmark for Auto-research Agents",
+      "domain": "Automated Research Benchmarks, Monotone Traces & Clipped Metrics (cs.AI, cs.SE)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_auto_research_arena_clip_norm/NOTE.md",
+      "summary": "Verifies running-best monotonicity B_i = max_{j<=i} v_j, clipped utility g_t in [0, 1] normalization bounds, and trial validity rate checks. Py ALL PASS (4a6cb0ccc54c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "4a6cb0ccc54c250848073fe8b1cf45f717379039dbf974094a6d1c391d341ac2",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23618",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10392",
+      "title": "Loop-Trace Estimators for Multipoint Space-Time Correlations in Quantum Monte Carlo",
+      "domain": "Quantum Monte Carlo, SU(2) Spin Rotations & Loop-Trace Estimators (cond-mat.str-el)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_qmc_loop_trace_spin_rotation/NOTE.md",
+      "summary": "Verifies Pythagorean SU(2) rotation unitarity c^2+s^2||n||^2=1, traceless pi-flip Pauli operator, and cyclic 2x2 matrix trace invariance. Py ALL PASS (ba53ec9081c9) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ba53ec9081c9c5f004cb2fe6a71498882691ef8d95d71deea9d4eceb9e88f6d2",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23619",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10390",
+      "title": "A Scalable Configuration-Search Framework for Multi-Agent Path Finding with Precedence Constraints",
+      "domain": "Multi-Agent Path Finding, Precedence DAGs & Configuration Search (cs.MA, cs.RO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_mapf_precedence_dag_config/NOTE.md",
+      "summary": "Verifies strict acyclic event timing tau_Pi(u) < tau_Pi(v), monotone progress k_i <= k_i' <= m_i, and wait-free zero terminal cost. Py ALL PASS (123c6b7578cd) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "123c6b7578cd65fd403ce26f6d4f1d6d450f34944008ddf905f85d1230f45872",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23620",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10388",
+      "title": "Quantum hydrodynamics of excitons in atomic monolayers",
+      "domain": "2D Exciton Hydrodynamics, Bohm Quantum Potential & Wigner Corrections (cond-mat.mes-hall, quant-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_exciton_bohm_quantum_hydro/NOTE.md",
+      "summary": "Verifies exact Bohm pressure-force identity d_x P^Q = (n/m) d_x V_Q = -4/3 (hbar^2 a^2 x n / m^2), cyclic continuity divergence zero, and Wigner O(hbar^2). Py ALL PASS (bfd6014bbebe) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "bfd6014bbebe222c6437b0a5cf74c6957ca8a99007c41009ca1000e0c3a5d7d5",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T19:42:29Z",
-  "total_opportunities": 23747
+  "updated_at": "2026-12-09T19:50:22Z",
+  "total_opportunities": 23752
 }
