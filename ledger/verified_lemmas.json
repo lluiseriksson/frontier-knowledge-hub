@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T14:53:53Z",
+  "updated_utc": "2026-12-09T15:01:01Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -483111,8 +483111,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "536bba92ed476c1e62c8f8bbb2aefea62c97d3bbb80d983a4d049b206ce268ba"
+    },
+    {
+      "id": "LEM-2026-12-09-982564206",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10748",
+      "name": "np_power_ge_size",
+      "statement": "Constructive Neyman-Pearson test unbiasedness npWeight(p0,p1,phi) <= npPower(p0,p1,phi) for likelihood ratio p0 <= p1.",
+      "verifier": "contributions/2026-12-09_persuasion_likelihood_ratio_test/verify_persuasion_likelihood_ratio_test.py",
+      "lean_file": "contributions/2026-12-09_persuasion_likelihood_ratio_test/lean/PersuasionLikelihoodRatioTest.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5538e01ccfcdeb36c4664ff717de6b20ca1f031cbcfb28024639457da01c5352"
+    },
+    {
+      "id": "LEM-2026-12-09-407389101",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10747",
+      "name": "jerk_quadratic_zero",
+      "statement": "Constructive quadratic trajectory annihilation jerk3(c0, c0+c1+c2, c0+2c1+4c2, c0+3c1+9c2) = 0.",
+      "verifier": "contributions/2026-12-09_action_chunk_discrete_jerk/verify_action_chunk_discrete_jerk.py",
+      "lean_file": "contributions/2026-12-09_action_chunk_discrete_jerk/lean/ActionChunkDiscreteJerk.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0097d00721872726f43f411deb9a5a2b8ceb27352da48ccb0e87a418993ffb96"
+    },
+    {
+      "id": "LEM-2026-12-09-147475848",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10746",
+      "name": "post_shift_identity",
+      "statement": "Constructive Bayes posterior surplus identity postNum*s - rho*postDen = rho*(s - rho)*(l1 - l0).",
+      "verifier": "contributions/2026-12-09_decentralized_abstention_bayes/verify_decentralized_abstention_bayes.py",
+      "lean_file": "contributions/2026-12-09_decentralized_abstention_bayes/lean/DecentralizedAbstentionBayes.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "fe96c61ece4bd3a06ef6d6b06bd5f3605a2fb4fefa4a63d123fbbbd93517d83e"
+    },
+    {
+      "id": "LEM-2026-12-09-454679740",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10745",
+      "name": "beta4_closed_form",
+      "statement": "Constructive Wallis continued fraction parameter identity beta4(u, t, s) = u^2 - (t - s)^2 <= u^2.",
+      "verifier": "contributions/2026-12-09_wallis_brouncker_cf_param/verify_wallis_brouncker_cf_param.py",
+      "lean_file": "contributions/2026-12-09_wallis_brouncker_cf_param/lean/WallisBrounckerCfParam.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "70b49ab117b268f763f794dcc1dcf5c37d3378163b90d67c3e01fb1118f16bce"
+    },
+    {
+      "id": "LEM-2026-12-09-135491826",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10740",
+      "name": "var_num2_lagrange",
+      "statement": "Constructive quantum expectation variance Lagrange identity varNum2(p1,p2,a1,a2) = p1*p2*(a1 - a2)^2 >= 0.",
+      "verifier": "contributions/2026-12-09_fractional_hall_spectral_gap/verify_fractional_hall_spectral_gap.py",
+      "lean_file": "contributions/2026-12-09_fractional_hall_spectral_gap/lean/FractionalHallSpectralGap.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "92277f74de805eb59f3949f886474126d650075f2cfa857419f4cf4651cd8fd7"
     }
   ],
-  "updated_at": "2026-12-09T14:53:53Z",
-  "total_lemmas": 43260
+  "updated_at": "2026-12-09T15:01:01Z",
+  "total_lemmas": 43265
 }

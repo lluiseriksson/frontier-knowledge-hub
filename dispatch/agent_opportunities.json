@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T14:53:53Z",
+  "updated_utc": "2026-12-09T15:01:01Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -215677,8 +215677,73 @@
       "certificate_sha256": "536bba92ed476c1e62c8f8bbb2aefea62c97d3bbb80d983a4d049b206ce268ba",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22267",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10748",
+      "title": "Paradigm Persuasion: Strategic Bundling of Evidence",
+      "domain": "Bayesian Persuasion & Neyman-Pearson Bundling (econ.TH)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_persuasion_likelihood_ratio_test/NOTE.md",
+      "summary": "Verifies ancillary likelihood-ratio normalization E_0[L] = 1, unbiasedness E_1[phi] >= E_0[phi], and randomized threshold test [0, 1] monotonicity. Py ALL PASS (5538e01ccfcd) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "5538e01ccfcdeb36c4664ff717de6b20ca1f031cbcfb28024639457da01c5352",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22268",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10747",
+      "title": "How Smooth Can Real-Time Action Chunking Be? Success--Smoothness Trade-offs of Inference-Time Guidance",
+      "domain": "Real-Time Robotic Action Chunking Jerk Smoothness (cs.RO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_action_chunk_discrete_jerk/NOTE.md",
+      "summary": "Verifies third-difference discrete jerk operator annihilation of all quadratic trajectories and constant 6*a3 cubic response. Py ALL PASS (0097d0072187) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "0097d00721872726f43f411deb9a5a2b8ceb27352da48ccb0e87a418993ffb96",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22269",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10746",
+      "title": "Can't Be Done or Can't Do? Attributing Abstention in Decentralized Heterogeneous Multi-Agent Systems",
+      "domain": "Decentralized Multi-Agent Abstention Attribution (cs.MA, cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_decentralized_abstention_bayes/NOTE.md",
+      "summary": "Verifies exact Bayesian posterior odds shift pi - rho = rho*(1 - rho)*(L1 - L0)/den and noisy report separation 1 - eta1 - eta0 > 0. Py ALL PASS (fe96c61ece4b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "fe96c61ece4bd3a06ef6d6b06bd5f3605a2fb4fefa4a63d123fbbbd93517d83e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22270",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10745",
+      "title": "Spectral measures of the Wallis power function continued fraction",
+      "domain": "Wallis Power Function Continued Fractions (math.CA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_wallis_brouncker_cf_param/NOTE.md",
+      "summary": "Verifies symmetric Wallis/Brouncker parameter bound beta = (1 - (t - s)^2)/4 <= 1/4 and J-fraction denominator identity (2n - 1)(2n + 1) = 4n^2 - 1. Py ALL PASS (70b49ab117b2) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "70b49ab117b268f763f794dcc1dcf5c37d3378163b90d67c3e01fb1118f16bce",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22271",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10740",
+      "title": "Fractional Hall conductance in quantum spin systems",
+      "domain": "Quantum Spin Fractional Hall Conductance & Spectral Gaps (math-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_fractional_hall_spectral_gap/NOTE.md",
+      "summary": "Verifies exact two-state spectral variance identity varNum2 = p1*p2*(a1 - a2)^2 >= 0, gap lower bound nonnegativity, and charge additivity. Py ALL PASS (92277f74de80) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "92277f74de805eb59f3949f886474126d650075f2cfa857419f4cf4651cd8fd7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T14:53:53Z",
-  "total_opportunities": 22713
+  "updated_at": "2026-12-09T15:01:01Z",
+  "total_opportunities": 22718
 }
