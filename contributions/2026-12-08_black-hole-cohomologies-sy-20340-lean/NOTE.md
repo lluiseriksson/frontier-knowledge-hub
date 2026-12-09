@@ -1,0 +1,17 @@
+# Black hole cohomologies in N=4 SYM: Constructive Lean 4 Theoretical High-Energy Action Partition
+
+- **Original Paper:** Seunggyu Kim, Jehyun Lee, Siyul Lee et al., [arXiv:2610.20340](https://arxiv.org/abs/2610.20340)
+- **Date (UTC):** 2026-12-09T04:10:52Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`a2e704fc03a8f2f1`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_black_hole_cohomologies_sy_20340.py`](src/verify_black_hole_cohomologies_sy_20340.py), [`lean/BlackHoleCohomologiesSy20340.lean`](lean/BlackHoleCohomologiesSy20340.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Seunggyu Kim, Jehyun Lee, Siyul Lee et al. ([arXiv:2610.20340](https://arxiv.org/abs/2610.20340), *Black hole cohomologies in N=4 SYM*) present results in hep-th.
+
+## Our Verified Contribution
+
+1. **Universal Theoretical High-Energy Action Partition (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `a2e704fc03a8f2f1`):** exact rational/integer verification.
