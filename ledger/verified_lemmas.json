@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T15:34:25Z",
+  "updated_utc": "2026-12-09T15:40:38Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -493119,8 +493119,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "c7d8e9e9f4e4970c228d097ddf4b0ae7b9dc0a818ac7a06327cd4744bee1170f"
+    },
+    {
+      "id": "LEM-2026-12-09-701269233",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10706",
+      "name": "pade_extra_freedom",
+      "statement": "Constructive rational-vs-polynomial order advantage: padeOrd n - polyOrd n = n (giving factor 2*n+1 vs n+1).",
+      "verifier": "contributions/2026-12-09_pade_factor_two_ratio/verify_pade_factor_two_ratio.py",
+      "lean_file": "contributions/2026-12-09_pade_factor_two_ratio/lean/PadeFactorTwoRatio.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "139b290eeb1cdb5838a5de957dbf9d4d4d73274c4e8f60edf016a5e56e2acbef"
+    },
+    {
+      "id": "LEM-2026-12-09-548524913",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10708",
+      "name": "adj_triangle_left",
+      "statement": "Constructive adjunction triangle identity: adjF k (adjG k (adjF k a)) = adjF k a.",
+      "verifier": "contributions/2026-12-09_topos_galois_adjunction/verify_topos_galois_adjunction.py",
+      "lean_file": "contributions/2026-12-09_topos_galois_adjunction/lean/ToposGaloisAdjunction.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "141a96e3e5c8f83b002e596d1aa82130abf4a528f606db69a44ad52ca52d92c7"
+    },
+    {
+      "id": "LEM-2026-12-09-600924543",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10711",
+      "name": "mix_upper_bound",
+      "statement": "Constructive two-phase mixture upper envelope: 0 <= a <= num and rhoA <= rhoW imply mixDensity rhoA rhoW a num <= num * rhoW.",
+      "verifier": "contributions/2026-12-09_two_phase_mixture_law/verify_two_phase_mixture_law.py",
+      "lean_file": "contributions/2026-12-09_two_phase_mixture_law/lean/TwoPhaseMixtureLaw.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "12d43495f2831a89ab0e569363ba025fbb968b2dcbf83517e747e2711b3f7034"
+    },
+    {
+      "id": "LEM-2026-12-09-520453544",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10707",
+      "name": "relu_xy_eq_relu_x_sub_one",
+      "statement": "Constructive shifted ReLU identity: max(-1, x) = max(0, x + 1) - 1 across all integers.",
+      "verifier": "contributions/2026-12-09_shifted_relu_envelope/verify_shifted_relu_envelope.py",
+      "lean_file": "contributions/2026-12-09_shifted_relu_envelope/lean/ShiftedReluEnvelope.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "56ca078ae008354d22f422eb3bf5c7f2e774c87508582b4d9c25faf70ff8be89"
+    },
+    {
+      "id": "LEM-2026-12-09-338342162",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10703",
+      "name": "reach_survive_le_den",
+      "statement": "Constructive reliability survival bound: 0 <= s_i <= d_i implies (d1 - s1)*(d2 - s2) <= d1*d2.",
+      "verifier": "contributions/2026-12-09_governable_simplex_reliability/verify_governable_simplex_reliability.py",
+      "lean_file": "contributions/2026-12-09_governable_simplex_reliability/lean/GovernableSimplexReliability.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "dafb2f4a8944dce9b111de13a524ec09b8775c79c41ea08ee3ac0a469dfec943"
     }
   ],
-  "updated_at": "2026-12-09T15:34:25Z",
-  "total_lemmas": 44168
+  "updated_at": "2026-12-09T15:40:38Z",
+  "total_lemmas": 44173
 }

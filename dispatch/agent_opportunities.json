@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T15:34:25Z",
+  "updated_utc": "2026-12-09T15:40:38Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -219933,8 +219933,73 @@
       "certificate_sha256": "c7d8e9e9f4e4970c228d097ddf4b0ae7b9dc0a818ac7a06327cd4744bee1170f",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22667",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10706",
+      "title": "The factor of 2 in rational approximation",
+      "domain": "Rational Approximation & Diagonal Pade Factor-of-2 Theory (math.NA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_pade_factor_two_ratio/NOTE.md",
+      "summary": "Verifies exact diagonal [n/n] Pade exp(z) order 2n+1 vs polynomial n+1 factor-of-2 freedom, partial-fraction rational identities, and interpolation node accounting. Py ALL PASS (139b290eeb1c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "139b290eeb1cdb5838a5de957dbf9d4d4d73274c4e8f60edf016a5e56e2acbef",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22668",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10708",
+      "title": "Homotopy Type Theory as the Internal Language of Elementary infty-Toposes",
+      "domain": "Elementary Inf-Topos Internal Language & Galois Adjunctions (math.CT, cs.LO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_topos_galois_adjunction/NOTE.md",
+      "summary": "Verifies Galois adjunction unit/counit triangle identities f(g(f(a)))=f(a), bi-invertible inverse uniqueness, and lex pullback diagonal uniqueness. Py ALL PASS (141a96e3e5c8) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "141a96e3e5c8f83b002e596d1aa82130abf4a528f606db69a44ad52ca52d92c7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22669",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10711",
+      "title": "Operator inference reduced order model for two-phase free-surface flows",
+      "domain": "Two-Phase Free-Surface Operator Inference & Mixture Laws (physics.flu-dyn)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_two_phase_mixture_law/NOTE.md",
+      "summary": "Verifies convex mixture density/viscosity bounds rho_a <= rho(alpha) <= rho_w, inflow/outflow flux partitioning, and POD bilinear scaling. Py ALL PASS (12d43495f283) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "12d43495f2831a89ab0e569363ba025fbb968b2dcbf83517e747e2711b3f7034",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22670",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10707",
+      "title": "Activation Functions and Normalization in Deep Continual Learning",
+      "domain": "Deep Continual Learning Shifted ReLU Activations (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_shifted_relu_envelope/NOTE.md",
+      "summary": "Verifies exact shifted activation identities ReLU-XY(x) = ReLU-X(x)-1 = ReLU-Y(x+1), pointwise unit separation bands, and monotonicity. Py ALL PASS (56ca078ae008) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "56ca078ae008354d22f422eb3bf5c7f2e774c87508582b4d9c25faf70ff8be89",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22671",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10703",
+      "title": "MetaWriter: Turning Survey Generation from an Opaque Pipeline into a Governable Process",
+      "domain": "Governable Multi-Agent Pipeline Metrics & Reachability Reliability (cs.CL, cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_governable_simplex_reliability/NOTE.md",
+      "summary": "Verifies convex TCAS metric bounds, reachability reliability enclosure rho(v) = 1 - prod(1 - w*rho) in [0,1], and nonnegative shortfall monotonicity. Py ALL PASS (dafb2f4a8944) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "dafb2f4a8944dce9b111de13a524ec09b8775c79c41ea08ee3ac0a469dfec943",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T15:34:25Z",
-  "total_opportunities": 23177
+  "updated_at": "2026-12-09T15:40:38Z",
+  "total_opportunities": 23182
 }
