@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T12:42:06Z",
+  "updated_utc": "2026-12-09T12:50:58Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -215027,8 +215027,73 @@
       "certificate_sha256": "9688cc839e5bee9d42ce3da53015b787ea900eb6c1981da1e7ed54c0f31be838",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22217",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10838",
+      "title": "Additive Gaussian processes for two-way functional ANOVA: Application to a mineral flotation experiment",
+      "domain": "Additive Gaussian Processes & Two-Way Functional ANOVA (stat.ME, stat.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_functional_anova_kernel/NOTE.md",
+      "summary": "Verifies zero-sum two-way functional ANOVA orthogonal variance split ss_tot = ss_A + ss_B + ss_AB and correlated categorical kernel PSD. Py ALL PASS (c175ea2c5683) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c175ea2c56836e6282e9213213913ec42c0946f4f4e97729f3e5192c3f1fe81c",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22218",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10837",
+      "title": "Copula E-values for Conditional Independence, with Error Control on the Causal Skeleton",
+      "domain": "Copula E-Values & e-BH Causal Skeleton FDR Control (stat.ME)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_copula_evalue_fdr/NOTE.md",
+      "summary": "Verifies e-BH false discovery bound FDR <= q*|N|/m <= q and doubly-robust copula score product bias errX*errY = 0. Py ALL PASS (1f6e5d80082b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "1f6e5d80082b5de52d8eeffcaded6b9c1ef5f127fa849a80372716db8b4a7c6b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22219",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10835",
+      "title": "VORTEX: VLSI Architectures for Efficient FPGA Realization of Optimized DPD Recurrent Units",
+      "domain": "Digital Predistortion Recurrent Projection & Signal Processing (eess.SP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_vortex_dpd_projection/NOTE.md",
+      "summary": "Verifies linear-gain DPD projection G = <y,x>/<x,x> Pythagorean residual energy and quadratic gain sensitivity. Py ALL PASS (23b9000d29f2) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "23b9000d29f29f6812c52189f127b8b2500e9b0b5e1156b63e559354d4b8c15d",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22220",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10834",
+      "title": "How to Train Your Swarm: Counterfactual Credit for Scalable Communication",
+      "domain": "Multi-Agent Counterfactual Credit & Scalable Swarm Communication (cs.LG, cs.AI, cs.MA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_swarm_counterfactual_credit/NOTE.md",
+      "summary": "Verifies leave-one-out counterfactual advantage equivalence (N-1)*r_i - (sum_{j!=i} r_j) = N*r_i - sum_j r_j, zero-sum balance, and variance drop. Py ALL PASS (b2292dcafa6e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b2292dcafa6e711ecf3e6c5c01bc2bfe3d046961a2cd1fcf8e7eee24bab230d9",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22221",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10833",
+      "title": "HRFlowNet: Hierarchical Reaction-Driven GFlowNet for Million-Scale Building-Block Libraries",
+      "domain": "Hierarchical Reaction-Driven GFlowNet Trajectory Balance (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_hrflownet_trajectory_balance/NOTE.md",
+      "summary": "Verifies GFlowNet trajectory balance Z*P_F = R*P_B, multi-route molecular aggregation, and hierarchical branching partitions. Py ALL PASS (751d1769e4b8) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "751d1769e4b85f13e20faee1952973934232938a9edf301cabd37cfd398c8219",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T12:42:06Z",
-  "total_opportunities": 22663
+  "updated_at": "2026-12-09T12:50:58Z",
+  "total_opportunities": 22668
 }
