@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T05:37:07Z",
+  "updated_utc": "2026-12-09T05:46:28Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -205847,8 +205847,73 @@
       "certificate_sha256": "22c0b1d9641837f010e58a0d981063497e20abbf5f5c4690dda0e55a879669e6",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-21677",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11044",
+      "title": "Magnetic Eigenfields of Bound Electrons: Spectral Theory and Two Simple Model Systems",
+      "domain": "Diamagnetic Eigenfield Spectral Theory (physics.chem-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_diamagnetic_eigenfield_coercivity/NOTE.md",
+      "summary": "Verifies second-order diamagnetic energy Schur coercivity a*(a*x^2 + 2*b*x*y + d*y^2) = (a*x + b*y)^2 + (a*d - b^2)*y^2 >= 0 for positive principal minors. Py ALL PASS (304a128031b2) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "304a128031b264ba89d4218cc02695d3fd77893e251835daf020ddeb13705614",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-21678",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11048",
+      "title": "Contrastive Influence Score for Improving Midtraining on Multimodal Understanding",
+      "domain": "Contrastive Influence & Multimodal GRPO (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_contrastive_influence_cosine/NOTE.md",
+      "summary": "Verifies contrastive influence score bilinearity <G, q_+ - q_-> = <G, q_+> - <G, q_-> and Lagrange-Cauchy bound <G, q>^2 <= ||G||^2 ||q||^2. Py ALL PASS (68a53ef6faf7) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "68a53ef6faf7185934e0bca287bf40b60b4f387f2618467bc1aee662c37f0deb",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-21679",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11050",
+      "title": "Ground3: Large Multimodal Model for Grounded Detection across Optical, SAR, and Text Modalities",
+      "domain": "Optical-SAR Multimodal Detection & Soft-F1 Metrics (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_soft_f1_harmonic_bounds/NOTE.md",
+      "summary": "Verifies soft-F1 harmonic-arithmetic inequality 4*P*R <= (P + R)^2 with exact gap (P - R)^2 and DIoU matching score envelope. Py ALL PASS (67a0c255aaf6) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "67a0c255aaf6f631a2f574b03b840553eca34478240fa92755f6a2f90336c637",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-21680",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11043",
+      "title": "Deep FAST HI Observations of Low-Column-Density Gas across the Disk-Circumgalactic Medium Transition of NGC 3198",
+      "domain": "HI Circumgalactic Radio Astronomy & Error Propagation (astro-ph.GA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_residual_flux_error_prop/NOTE.md",
+      "summary": "Verifies HI residual fraction uncertainty propagation F_Tot^4 * sigma_res^2 = (F_Hal * sigma_Tot)^2 + (F_Tot * sigma_Hal)^2 >= (F_Tot * sigma_Hal)^2. Py ALL PASS (f75f0d45e8d6) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f75f0d45e8d69a6d6fa6834ec24a5df3daaf5a715c55f7b237cd57642baf9753",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-21681",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11042",
+      "title": "TAIL: Efficient Task-Specific Fine-Tuning Data Selection via Token-Level Attention-Guided In-Context Learning",
+      "domain": "Token-Level In-Context Utility & Data Selection (cs.CL, cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_tail_token_utility_sum/NOTE.md",
+      "summary": "Verifies token-level log-likelihood utility telescoping sum_{t} (z_t^+ - z_t^-) = sum z_t^+ - sum z_t^- and nonnegative attention mass weighting. Py ALL PASS (146ae705a0fb) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "146ae705a0fb9bf957f3790c086ed009b51c5faea44271a00fa492c1b19742b8",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T05:37:07Z",
-  "total_opportunities": 21683
+  "updated_at": "2026-12-09T05:46:28Z",
+  "total_opportunities": 21688
 }

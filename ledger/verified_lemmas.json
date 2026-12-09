@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T05:37:07Z",
+  "updated_utc": "2026-12-09T05:46:28Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -461851,8 +461851,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "22c0b1d9641837f010e58a0d981063497e20abbf5f5c4690dda0e55a879669e6"
+    },
+    {
+      "id": "LEM-2026-12-09-875643454",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11044",
+      "name": "quadForm_schur",
+      "statement": "Sylvester Schur completion identity a*(a*x^2 + 2*b*x*y + d*y^2) = (a*x + b*y)^2 + (a*d - b^2)*y^2 >= 0.",
+      "verifier": "contributions/2026-12-09_diamagnetic_eigenfield_coercivity/verify_diamagnetic_eigenfield_coercivity.py",
+      "lean_file": "contributions/2026-12-09_diamagnetic_eigenfield_coercivity/lean/DiamagneticEigenfieldCoercivity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "304a128031b264ba89d4218cc02695d3fd77893e251835daf020ddeb13705614"
+    },
+    {
+      "id": "LEM-2026-12-09-606118785",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11048",
+      "name": "inf_cauchy_schwarz",
+      "statement": "Constructive Lagrange-Cauchy bound infDot(g, q)^2 <= infNorm(g)*infNorm(q) and GRPO difference linearity.",
+      "verifier": "contributions/2026-12-09_contrastive_influence_cosine/verify_contrastive_influence_cosine.py",
+      "lean_file": "contributions/2026-12-09_contrastive_influence_cosine/lean/ContrastiveInfluenceCosine.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "68a53ef6faf7185934e0bca287bf40b60b4f387f2618467bc1aee662c37f0deb"
+    },
+    {
+      "id": "LEM-2026-12-09-998425221",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11050",
+      "name": "f1Gap_factored",
+      "statement": "Exact harmonic-arithmetic precision-recall gap (p + r)^2 - 4*p*r = (p - r)^2 >= 0.",
+      "verifier": "contributions/2026-12-09_soft_f1_harmonic_bounds/verify_soft_f1_harmonic_bounds.py",
+      "lean_file": "contributions/2026-12-09_soft_f1_harmonic_bounds/lean/SoftF1HarmonicBounds.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "67a0c255aaf6f631a2f574b03b840553eca34478240fa92755f6a2f90336c637"
+    },
+    {
+      "id": "LEM-2026-12-09-481228987",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11043",
+      "name": "resVarNum_ge_hal_floor",
+      "statement": "Exact HI residual variance lower floor (fTot*sigHal)^2 <= (fHal*sigTot)^2 + (fTot*sigHal)^2 and quadratic flux scaling.",
+      "verifier": "contributions/2026-12-09_residual_flux_error_prop/verify_residual_flux_error_prop.py",
+      "lean_file": "contributions/2026-12-09_residual_flux_error_prop/lean/ResidualFluxErrorProp.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f75f0d45e8d69a6d6fa6834ec24a5df3daaf5a715c55f7b237cd57642baf9753"
+    },
+    {
+      "id": "LEM-2026-12-09-692749458",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11042",
+      "name": "seqUtil3_sum_split",
+      "statement": "Exact token-level log-likelihood utility telescoping seqUtil3 = (zp1 + zp2 + zp3) - (zm1 + zm2 + zm3).",
+      "verifier": "contributions/2026-12-09_tail_token_utility_sum/verify_tail_token_utility_sum.py",
+      "lean_file": "contributions/2026-12-09_tail_token_utility_sum/lean/TailTokenUtilitySum.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "146ae705a0fb9bf957f3790c086ed009b51c5faea44271a00fa492c1b19742b8"
     }
   ],
-  "updated_at": "2026-12-09T05:37:07Z",
-  "total_lemmas": 41340
+  "updated_at": "2026-12-09T05:46:28Z",
+  "total_lemmas": 41345
 }
