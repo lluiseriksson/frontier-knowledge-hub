@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T18:07:10Z",
+  "updated_utc": "2026-12-09T18:23:13Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -503569,8 +503569,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "f85b151bd66de048e405ec9be7e62be699e57b904a21ea617e5f0e1371cca072"
+    },
+    {
+      "id": "LEM-2026-12-09-652534782",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10593",
+      "name": "discrete_hardy_two_terms",
+      "statement": "Constructive 2-term discrete L_2 Hardy inequality: (2*a1)^2 + (a1+a2)^2 <= 8*(a1^2 + a2^2).",
+      "verifier": "contributions/2026-12-09_hardy_lp_sharp_asymptotic/verify_hardy_lp_sharp_asymptotic.py",
+      "lean_file": "contributions/2026-12-09_hardy_lp_sharp_asymptotic/lean/HardyLpSharpAsymptotic.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "fd829fcdc7590ddb8a416d2f6e4a83a55ab9d080bf4f6288541494475e948377"
+    },
+    {
+      "id": "LEM-2026-12-09-925562424",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10592",
+      "name": "cs_two_term_resistance",
+      "statement": "Constructive weighted conductance Cauchy-Schwarz bound: (c1*c2)*(d1+d2)^2 <= (c1*d1^2 + c2*d2^2)*(c1 + c2).",
+      "verifier": "contributions/2026-12-09_uniform_spanning_forest_dirichlet/verify_uniform_spanning_forest_dirichlet.py",
+      "lean_file": "contributions/2026-12-09_uniform_spanning_forest_dirichlet/lean/UniformSpanningForestDirichlet.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "4215885eda76e3774c037da25b390b7a92ac5bf7230d466c7c1998d70aa33802"
+    },
+    {
+      "id": "LEM-2026-12-09-717578567",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10591",
+      "name": "box_containment_monotone",
+      "statement": "Constructive nested Brownian encounter box monotonicity: |x| <= r1 and r1 <= r2 imply |x| <= r2.",
+      "verifier": "contributions/2026-12-09_brownian_sir_markov_dynamics/verify_brownian_sir_markov_dynamics.py",
+      "lean_file": "contributions/2026-12-09_brownian_sir_markov_dynamics/lean/BrownianSirMarkovDynamics.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "92b9e547c6c93e139a94b1194295131ab4cf0951de09e542ef481c8926fa18d9"
+    },
+    {
+      "id": "LEM-2026-12-09-553609432",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10590",
+      "name": "apte_monotone",
+      "statement": "Constructive adaptive transfer min-rate monotonicity under tighter human or pooled bounds.",
+      "verifier": "contributions/2026-12-09_heterogeneous_judge_transfer_risk/verify_heterogeneous_judge_transfer_risk.py",
+      "lean_file": "contributions/2026-12-09_heterogeneous_judge_transfer_risk/lean/HeterogeneousJudgeTransferRisk.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "987759fd3a52ae887a7faea6d87edd3030b4ed8d957445d436adf855ca790646"
+    },
+    {
+      "id": "LEM-2026-12-09-890797274",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10595",
+      "name": "haldane_monotone_eta",
+      "statement": "Constructive Haldane Hamiltonian interpolation monotonicity across transition parameter eta.",
+      "verifier": "contributions/2026-12-09_fqh_zero_clustering_cross_entropy/verify_fqh_zero_clustering_cross_entropy.py",
+      "lean_file": "contributions/2026-12-09_fqh_zero_clustering_cross_entropy/lean/FqhZeroClusteringCrossEntropy.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "be8cf97664a71f23fcb392112d92bc4383a935dba92075a30f4ff192e2aa3e1e"
     }
   ],
-  "updated_at": "2026-12-09T18:07:10Z",
-  "total_lemmas": 45113
+  "updated_at": "2026-12-09T18:23:13Z",
+  "total_lemmas": 45118
 }
