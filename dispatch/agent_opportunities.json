@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T21:20:04Z",
+  "updated_utc": "2026-12-09T21:24:43Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -230218,8 +230218,73 @@
       "certificate_sha256": "5fb71870faf9b59399995ae503b8ce5fa8195c61fa426bb8350d5b7f022775c3",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24111",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10245",
+      "title": "CodeRouteBench: A Quality-Constrained Benchmark for Cost-Optimal Model Routing in Coding Assistants",
+      "domain": "Artificial Intelligence, LLM Coding Assistant Routing (cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_code_route_bench_cost_routing/NOTE.md",
+      "summary": "Verifies quality-constrained optimal cost routing m*(x), CORate bounds, fallback cost dominance, and token-pricing monotonicity. Py ALL PASS (387a988fa3f9) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "387a988fa3f968ee7548062e8c5386a106b0a143696ecbfa06f10199b80968d7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24112",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10244",
+      "title": "Scalable joint learning of shared and state-specific directed networks from multi-state count data",
+      "domain": "Machine Learning & Graphical Models (stat.ML, cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_latent_backbone_sparse_median/NOTE.md",
+      "summary": "Verifies prop:backbone-allocation sparse L1 median shrinkage c* = 0 when lam_W0 > s*lam_Delta, KKT median allocation, and delta reconstruction. Py ALL PASS (1bbda1cd61ff) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "1bbda1cd61ff01e659ad87553b23046c0501dc7f3ac5286432758898edc650b7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24113",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10241",
+      "title": "Koebe Radius for Typically Real and Complex Univalent Polynomials",
+      "domain": "Complex Variables, Univalent Polynomials & Koebe Radius (math.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_koebe_radius_brandt_polynomial/NOTE.md",
+      "summary": "Verifies Brandt typically-real Koebe radius chain b_1 = 1 > b_2 = 1/2 > b_4 = 1/3 > 1/4, Chebyshev U_k boundary roots, and Koebe k(-1) = -1/4. Py ALL PASS (28e49c48c5db) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "28e49c48c5dbdec646ea24b6fb542c7c529a77175a9a649f03d655af6ae62696",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24114",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10239",
+      "title": "Dynamic Consistent Proportionally Fair Clustering",
+      "domain": "Algorithmic Game Theory & Fair Clustering (cs.GT, cs.AI, cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_dynamic_prop_fair_clustering/NOTE.md",
+      "summary": "Verifies ball-doubling radius inequality 2*r_nkc < ballradius(G') <= 2*ballradius(G), alpha-PF coalition slack, and swap cardinality invariance. Py ALL PASS (3e469901fe88) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "3e469901fe88e2abbd3fb8c732e9975bc04e3fdb57de04e7748af50e476a12b5",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24115",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10236",
+      "title": "Polar quasinormal modes and quasibound states of black holes in quadratic gravity",
+      "domain": "General Relativity and Quantum Cosmology (gr-qc, hep-th)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_quadratic_gravity_spin2_qnm/NOTE.md",
+      "summary": "Verifies massive spin-2 mu^2 = 1/(2*alpha) & spin-0 m_0^2 = 1/(6*beta) mass duality, conformal trace-decoupling 3*beta = alpha, and FP mass positivity. Py ALL PASS (d228114cbc6c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d228114cbc6ce6eb8cd51231fa20cd64f77eaeb6f624789916a686578a9b6eb2",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T21:20:04Z",
-  "total_opportunities": 24242
+  "updated_at": "2026-12-09T21:24:43Z",
+  "total_opportunities": 24247
 }

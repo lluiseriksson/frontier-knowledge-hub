@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T21:20:04Z",
+  "updated_utc": "2026-12-09T21:24:43Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -514799,8 +514799,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "5fb71870faf9b59399995ae503b8ce5fa8195c61fa426bb8350d5b7f022775c3"
+    },
+    {
+      "id": "LEM-2026-12-09-466511390",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10245",
+      "name": "oracle_cost_le_fallback",
+      "statement": "Constructive quality-constrained fallback cost dominance: cOpt <= cBase implies 0 <= costSaving cBase cOpt.",
+      "verifier": "contributions/2026-12-09_code_route_bench_cost_routing/verify_code_route_bench_cost_routing.py",
+      "lean_file": "contributions/2026-12-09_code_route_bench_cost_routing/lean/CodeRouteBenchCostRouting.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "387a988fa3f968ee7548062e8c5386a106b0a143696ecbfa06f10199b80968d7"
+    },
+    {
+      "id": "LEM-2026-12-09-140245062",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10244",
+      "name": "shrinkage_zero_optimal",
+      "statement": "Constructive sparse backbone zero-threshold theorem (prop:backbone-allocation): 2*lamD <= lamW and 0 <= lamD imply pairObj lamW lamD b1 b2 0 <= pairObj lamW lamD b1 b2 c.",
+      "verifier": "contributions/2026-12-09_latent_backbone_sparse_median/verify_latent_backbone_sparse_median.py",
+      "lean_file": "contributions/2026-12-09_latent_backbone_sparse_median/lean/LatentBackboneSparseMedian.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1bbda1cd61ff01e659ad87553b23046c0501dc7f3ac5286432758898edc650b7"
+    },
+    {
+      "id": "LEM-2026-12-09-649116729",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10241",
+      "name": "koebe_partial_n1_exact",
+      "statement": "Constructive finite Koebe kernel identity: for all Int z, (1 - z)*(1 - z)*z = z - 2*(z*z) + z*(z*z).",
+      "verifier": "contributions/2026-12-09_koebe_radius_brandt_polynomial/verify_koebe_radius_brandt_polynomial.py",
+      "lean_file": "contributions/2026-12-09_koebe_radius_brandt_polynomial/lean/KoebeRadiusBrandtPolynomial.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "28e49c48c5dbdec646ea24b6fb542c7c529a77175a9a649f03d655af6ae62696"
+    },
+    {
+      "id": "LEM-2026-12-09-676188365",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10239",
+      "name": "ball_doubling_slack_pos",
+      "statement": "Constructive dynamic clustering ball-doubling slack: 2*rNkc < ballGp and ballGp <= 2*ballG imply 0 < 2*ballG - 2*rNkc.",
+      "verifier": "contributions/2026-12-09_dynamic_prop_fair_clustering/verify_dynamic_prop_fair_clustering.py",
+      "lean_file": "contributions/2026-12-09_dynamic_prop_fair_clustering/lean/DynamicPropFairClustering.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3e469901fe88e2abbd3fb8c732e9975bc04e3fdb57de04e7748af50e476a12b5"
+    },
+    {
+      "id": "LEM-2026-12-09-680439154",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10236",
+      "name": "conformal_balance_iff",
+      "statement": "Constructive quadratic gravity trace-decoupling equivalence: 3*beta - alpha = 0 implies alpha = 3*beta (degenerate spin-2/spin-0 mass regime).",
+      "verifier": "contributions/2026-12-09_quadratic_gravity_spin2_qnm/verify_quadratic_gravity_spin2_qnm.py",
+      "lean_file": "contributions/2026-12-09_quadratic_gravity_spin2_qnm/lean/QuadraticGravitySpin2Qnm.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d228114cbc6ce6eb8cd51231fa20cd64f77eaeb6f624789916a686578a9b6eb2"
     }
   ],
-  "updated_at": "2026-12-09T21:20:04Z",
-  "total_lemmas": 46123
+  "updated_at": "2026-12-09T21:24:43Z",
+  "total_lemmas": 46128
 }
