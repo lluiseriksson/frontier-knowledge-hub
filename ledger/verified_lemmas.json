@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T13:50:54Z",
+  "updated_utc": "2026-12-09T13:57:39Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -482811,8 +482811,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "3b41ee4feabbb238a069ae0aa5fcafa4f7989cdd5bcf57da397a68a9a7abebdc"
+    },
+    {
+      "id": "LEM-2026-12-09-598521020",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10793",
+      "name": "compGuard_enables_second",
+      "statement": "Constructive 3-VASS sequential reachability theorem: compGuard(g1, g2, eff1) <= x implies g2 <= x + eff1.",
+      "verifier": "contributions/2026-12-09_vass_guard_composition/verify_vass_guard_composition.py",
+      "lean_file": "contributions/2026-12-09_vass_guard_composition/lean/VassGuardComposition.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c2ba24b3ebc7e4513b2cfa64ca56633086d0b6f58f333472935490c3b8bcdc1e"
+    },
+    {
+      "id": "LEM-2026-12-09-948022249",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10792",
+      "name": "evmSq3_ge_evmSq2",
+      "statement": "Constructive cascade EVM monotonicity evmSq2(e1, e2) <= evmSq3(e1, e2, e3) and quadratic scaling.",
+      "verifier": "contributions/2026-12-09_phased_array_beam_evm/verify_phased_array_beam_evm.py",
+      "lean_file": "contributions/2026-12-09_phased_array_beam_evm/lean/PhasedArrayBeamEvm.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b2e2c7130a8141326c70e992f28ec61d5354d5e144f05b8ed4ee777a15872757"
+    },
+    {
+      "id": "LEM-2026-12-09-962477627",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10790",
+      "name": "mbdsSup2_splinter_one",
+      "statement": "Constructive derived-splinter sup-level closure: e1 <= 1 and e2 <= 1 imply mbdsSup2(e1, e2) <= 1.",
+      "verifier": "contributions/2026-12-09_birational_derived_splinters/verify_birational_derived_splinters.py",
+      "lean_file": "contributions/2026-12-09_birational_derived_splinters/lean/BirationalDerivedSplinters.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "faed13bc9e6b15d4f210dec72dc11758e20e50bafea1eb859475eee4ba46d5dc"
+    },
+    {
+      "id": "LEM-2026-12-09-732962169",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10788",
+      "name": "dimer_ratio_cross_mono",
+      "statement": "Constructive monotonicity of SSH waveguide dimer ratio 2*k2/(2*k2-1) <= 2*k1/(2*k1-1) for 1 <= k1 <= k2.",
+      "verifier": "contributions/2026-12-09_bic_waveguide_dimer_hopping/verify_bic_waveguide_dimer_hopping.py",
+      "lean_file": "contributions/2026-12-09_bic_waveguide_dimer_hopping/lean/BicWaveguideDimerHopping.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d03227314a6ea1f4cb731c2381419382d32cebd035c03d15c839f1e664953ca4"
+    },
+    {
+      "id": "LEM-2026-12-09-791503884",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10785",
+      "name": "pairInd_antisymm_sum",
+      "statement": "Constructive pairwise validity tournament conservation pairInd(a, b) + pairInd(b, a) <= 1 with exact equality = 1 on decisive pairs.",
+      "verifier": "contributions/2026-12-09_rsi4s_win_rate_balance/verify_rsi4s_win_rate_balance.py",
+      "lean_file": "contributions/2026-12-09_rsi4s_win_rate_balance/lean/Rsi4sWinRateBalance.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e3c19c5c4bd0a91b8fb46e1d6b9b24f9317a9011193ad7eb43956590f6cdbbb6"
     }
   ],
-  "updated_at": "2026-12-09T13:50:54Z",
-  "total_lemmas": 43235
+  "updated_at": "2026-12-09T13:57:39Z",
+  "total_lemmas": 43240
 }
