@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T21:37:17Z",
+  "updated_utc": "2026-12-09T21:42:16Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -514979,8 +514979,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "544e75548836e3bb2f123adf37f86ef35f6e891fd74b696caf0566363547d187"
+    },
+    {
+      "id": "LEM-2026-12-09-312758108",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10202",
+      "name": "polar_diag_doubling",
+      "statement": "Constructive dyadic quadratic lattice polarization law: Q(x + x) - Q(x) - Q(x) = 2*Q(x) identically, hence even modulo 2.",
+      "verifier": "contributions/2026-12-09_dyadic_quadratic_lattice_polar/verify_dyadic_quadratic_lattice_polar.py",
+      "lean_file": "contributions/2026-12-09_dyadic_quadratic_lattice_polar/lean/DyadicQuadraticLatticePolar.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "dbdabb7046768831d5193ab40b87a93be114f5c7533420546802884473740892"
+    },
+    {
+      "id": "LEM-2026-12-09-675898332",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10201",
+      "name": "clifford_midpoint_r",
+      "statement": "Constructive Clifford symmetry on Lagrangian self-shrinker quotient: at x = 2, n*B(2) = 2*n and n*R(2) = 4*n independently of (m, n).",
+      "verifier": "contributions/2026-12-09_lagrangian_self_shrinker_orbit/verify_lagrangian_self_shrinker_orbit.py",
+      "lean_file": "contributions/2026-12-09_lagrangian_self_shrinker_orbit/lean/LagrangianSelfShrinkerOrbit.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "42fd912e2ae35434e45183cae4fa3343b5b5fce73c4cf049bb9a5ae9946c0f35"
+    },
+    {
+      "id": "LEM-2026-12-09-949148120",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10199",
+      "name": "contraction_strictly_lt_one",
+      "statement": "Constructive annulus series convergence bound: 0 < r0 and r1 < r0 < r2 imply max(r1*r2, r0*r0) < r0*r2.",
+      "verifier": "contributions/2026-12-09_robin_shell_green_convergence/verify_robin_shell_green_convergence.py",
+      "lean_file": "contributions/2026-12-09_robin_shell_green_convergence/lean/RobinShellGreenConvergence.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "43ef25d2d2674a04a998f085fcbe2a66a8f55e6ee49180c9f6c34217faa8971f"
+    },
+    {
+      "id": "LEM-2026-12-09-872649937",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10196",
+      "name": "laplacian_two_node_equals_dirichlet",
+      "statement": "Constructive power-network Laplacian Dirichlet identity: v1*(w*(v1 - v2)) + v2*(w*(v2 - v1)) = w*((v1 - v2)*(v1 - v2)).",
+      "verifier": "contributions/2026-12-09_voltage_phasor_divider_graph/verify_voltage_phasor_divider_graph.py",
+      "lean_file": "contributions/2026-12-09_voltage_phasor_divider_graph/lean/VoltagePhasorDividerGraph.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6bb8a9d193ed8bbeaea1319ec67c5aa269cbb1fd023924988b78da711b2bc727"
+    },
+    {
+      "id": "LEM-2026-12-09-131852347",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10194",
+      "name": "dyadic_gap_halving",
+      "statement": "Constructive doubling-weight boundary halving: (2*rDen) - (rDen + rNum) = rDen - rNum, contracting distance to unit circle by 1/2.",
+      "verifier": "contributions/2026-12-09_bergman_orlicz_doubling_weight/verify_bergman_orlicz_doubling_weight.py",
+      "lean_file": "contributions/2026-12-09_bergman_orlicz_doubling_weight/lean/BergmanOrliczDoublingWeight.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "48805606a1a0d84d37939f4d49f0af39569b7cc3794f3744553e7e2410155794"
     }
   ],
-  "updated_at": "2026-12-09T21:37:17Z",
-  "total_lemmas": 46138
+  "updated_at": "2026-12-09T21:42:16Z",
+  "total_lemmas": 46143
 }
