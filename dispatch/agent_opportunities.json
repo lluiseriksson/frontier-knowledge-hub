@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T19:36:57Z",
+  "updated_utc": "2026-12-09T19:42:29Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -225498,8 +225498,73 @@
       "certificate_sha256": "0e467f131c71007b7c6a502a5ec8ff408a2ddefcbbd2e8459dbafe04c33c78ae",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23611",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10410",
+      "title": "The Missing Certificate: Sparse Sinkhorn for Semi-Relaxed Optimal Transport",
+      "domain": "Optimal Transport, Sparse Sinkhorn & Semi-Relaxed OT Certificates (cs.LG, stat.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_sparse_sinkhorn_srot/NOTE.md",
+      "summary": "Verifies SROT sampling weight alpha(tau) = tau/(1+2tau) in [0, 1/2), row-marginal transport conservation T*1 = a, and KL convexity lower bound. Py ALL PASS (a053963bf2fb) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a053963bf2fb33c8eac8fbb139e6f7855c311d123f6bae38f9c5ccd4dd9ddfba",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23612",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10409",
+      "title": "The History of Entropy: Primordial Black Hole Mischief?",
+      "domain": "Early-Universe Cosmology, Primordial Black Holes & Entropy Production (astro-ph.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_primordial_black_hole_entropy/NOTE.md",
+      "summary": "Verifies exact radiation entropy-energy ratio S_r/rho_r = 4/(3T), comoving conservation S*a^3 = const, and irreversible heating entropy growth. Py ALL PASS (0cb7e388506a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "0cb7e388506af7d5df4b89d45d38ceec7900ea95dfc18bc1875221874672beb1",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23613",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10408",
+      "title": "Stability of the 3D Boussinesq equations with horizontal viscosity and one-directional thermal diffusion",
+      "domain": "Stratified Fluid PDEs, 3D Boussinesq Equations & Anisotropic Dissipation (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_boussinesq_3d_horizontal_visc/NOTE.md",
+      "summary": "Verifies hydrostatic equilibrium P_he = x_3^2/2 balance, exact buoyancy-advection cancellation <theta,u3> - <u3,theta> = 0, and <z>^2 >= 1. Py ALL PASS (cdc7f39add32) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "cdc7f39add328a6364e16980232f52bc245a5eefb9b63b182df0ea11e86de57e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23614",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10407",
+      "title": "On the structure and asymptotic geometry of gravitational instantons, I",
+      "domain": "Ricci-Flat 4-Manifolds, Gravitational Instantons & Asymptotic Cones (math.DG, math-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_gravitational_instanton_cones/NOTE.md",
+      "summary": "Verifies quadratic curvature decay C*(1 + r)^{-2}, scale-invariant asymptotic cone annulus width W(R), and Bishop-Gromov non-collapsing. Py ALL PASS (446f5ab589ec) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "446f5ab589ecfd3b6d274b60ca0af90fe4024dece5514ecec6b99927846f7427",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23615",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10411",
+      "title": "Tolerance-Aware Reservoir Property Prediction from Wireline Logs: Representation Complementarity, Decision Sensitivity, and Offline Transfer",
+      "domain": "Petrophysical Decision Optimization & Tolerance-Aware Utility (cs.LG, cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_reservoir_tolerance_utility/NOTE.md",
+      "summary": "Verifies truncated tolerance utility U_t in [0, 1], composite portfolio score S <= 100 from 30+35+35 weights, and 3-task MSE bounds. Py ALL PASS (83aaa0918956) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "83aaa091895646be441a5852057dd4e0b50057172455b9d98722293aa82a7219",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T19:36:57Z",
-  "total_opportunities": 23742
+  "updated_at": "2026-12-09T19:42:29Z",
+  "total_opportunities": 23747
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T19:36:57Z",
+  "updated_utc": "2026-12-09T19:42:29Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -504349,8 +504349,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "0e467f131c71007b7c6a502a5ec8ff408a2ddefcbbd2e8459dbafe04c33c78ae"
+    },
+    {
+      "id": "LEM-2026-12-09-975083555",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10410",
+      "name": "alpha_strict_below_half",
+      "statement": "Constructive strict bound on semi-relaxed OT sampling exponent: 2*tau < 1 + 2*tau.",
+      "verifier": "contributions/2026-12-09_sparse_sinkhorn_srot/verify_sparse_sinkhorn_srot.py",
+      "lean_file": "contributions/2026-12-09_sparse_sinkhorn_srot/lean/SparseSinkhornSrot.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a053963bf2fb33c8eac8fbb139e6f7855c311d123f6bae38f9c5ccd4dd9ddfba"
+    },
+    {
+      "id": "LEM-2026-12-09-528947471",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10409",
+      "name": "comoving_vol_nonneg",
+      "statement": "Constructive nonnegativity of comoving cosmological horizon volume R*a^3.",
+      "verifier": "contributions/2026-12-09_primordial_black_hole_entropy/verify_primordial_black_hole_entropy.py",
+      "lean_file": "contributions/2026-12-09_primordial_black_hole_entropy/lean/PrimordialBlackHoleEntropy.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0cb7e388506af7d5df4b89d45d38ceec7900ea95dfc18bc1875221874672beb1"
+    },
+    {
+      "id": "LEM-2026-12-09-752113513",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10408",
+      "name": "buoyancy_advection_cancel",
+      "statement": "Constructive buoyancy-advection cancellation in stratified Boussinesq energy balance: th*u3 + (-u3)*th = 0.",
+      "verifier": "contributions/2026-12-09_boussinesq_3d_horizontal_visc/verify_boussinesq_3d_horizontal_visc.py",
+      "lean_file": "contributions/2026-12-09_boussinesq_3d_horizontal_visc/lean/Boussinesq3dHorizontalVisc.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "cdc7f39add328a6364e16980232f52bc245a5eefb9b63b182df0ea11e86de57e"
+    },
+    {
+      "id": "LEM-2026-12-09-769658024",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10407",
+      "name": "curv_decay_denom_monotone",
+      "statement": "Constructive radial monotonicity of quadratic Riemann curvature decay denominator (1 + r)^2.",
+      "verifier": "contributions/2026-12-09_gravitational_instanton_cones/verify_gravitational_instanton_cones.py",
+      "lean_file": "contributions/2026-12-09_gravitational_instanton_cones/lean/GravitationalInstantonCones.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "446f5ab589ecfd3b6d274b60ca0af90fe4024dece5514ecec6b99927846f7427"
+    },
+    {
+      "id": "LEM-2026-12-09-707343630",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10411",
+      "name": "portfolio_score_upper",
+      "statement": "Constructive upper bound for 30/35/35 reservoir decision portfolio score: 30*uPor + 35*uPerm + 35*uSw <= 100*cap.",
+      "verifier": "contributions/2026-12-09_reservoir_tolerance_utility/verify_reservoir_tolerance_utility.py",
+      "lean_file": "contributions/2026-12-09_reservoir_tolerance_utility/lean/ReservoirToleranceUtility.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "83aaa091895646be441a5852057dd4e0b50057172455b9d98722293aa82a7219"
     }
   ],
-  "updated_at": "2026-12-09T19:36:57Z",
-  "total_lemmas": 45178
+  "updated_at": "2026-12-09T19:42:29Z",
+  "total_lemmas": 45183
 }
