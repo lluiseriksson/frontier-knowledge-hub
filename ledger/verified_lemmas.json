@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T21:31:24Z",
+  "updated_utc": "2026-12-09T21:37:17Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -514919,8 +514919,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "dd16cc67910ada21205d0f919cf4fcc43a60f06940bff9758dfc7d2128570767"
+    },
+    {
+      "id": "LEM-2026-12-09-610749735",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10214",
+      "name": "horizon_delta_zero_iff",
+      "statement": "Constructive Kerr-Newman-AdS4 outer horizon polynomial vanishing: 2*m*rP = twoRpMass rP a q implies deltaR rP m a q = 0.",
+      "verifier": "contributions/2026-12-09_kerr_newman_ads_extremal_limit/verify_kerr_newman_ads_extremal_limit.py",
+      "lean_file": "contributions/2026-12-09_kerr_newman_ads_extremal_limit/lean/KerrNewmanAdsExtremalLimit.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b695e612c138529946a89e9249ef3c109ca85751a6817fd8db5f2245883ac363"
+    },
+    {
+      "id": "LEM-2026-12-09-167945771",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10213",
+      "name": "minty_nonexpansive_nonneg",
+      "statement": "Constructive Minty nonexpansive monotonicity: 0 <= normDz and normDt <= normDz imply 0 <= normDz*normDz - normDt*normDz.",
+      "verifier": "contributions/2026-12-09_monotone_operator_fine_grad_gap/verify_monotone_operator_fine_grad_gap.py",
+      "lean_file": "contributions/2026-12-09_monotone_operator_fine_grad_gap/lean/MonotoneOperatorFineGradGap.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d184bf27cbd5f7167385973bbc58dd103c945c511449e47139eb7cf927b6c42c"
+    },
+    {
+      "id": "LEM-2026-12-09-971772660",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10211",
+      "name": "shared_component_cancellation",
+      "statement": "Constructive contrastive pair cancellation: (c + a*v0 + etaP) - (c + etaM) = a*v0 + (etaP - etaM) independently of shared context c.",
+      "verifier": "contributions/2026-12-09_contrastive_persona_cosine_alignment/verify_contrastive_persona_cosine_alignment.py",
+      "lean_file": "contributions/2026-12-09_contrastive_persona_cosine_alignment/lean/ContrastivePersonaCosineAlignment.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "69265e0f7cfb0ec5b4851b7f03da58b1ed2c778a2df16f8d494bc68bdb4613f0"
+    },
+    {
+      "id": "LEM-2026-12-09-590664672",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10210",
+      "name": "sema_unit_upper_bound",
+      "statement": "Constructive smoothed span-F1 unit bound: a <= h and a <= g imply 2*(a + eps) <= h + g + 2*eps.",
+      "verifier": "contributions/2026-12-09_multidimensional_span_f1_agreement/verify_multidimensional_span_f1_agreement.py",
+      "lean_file": "contributions/2026-12-09_multidimensional_span_f1_agreement/lean/MultidimensionalSpanF1Agreement.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "64cb68e56d47d4389a2213ee5e3f409283a01bd6b2172e8ff5aab745d4312efb"
+    },
+    {
+      "id": "LEM-2026-12-09-631420616",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10207",
+      "name": "boot_poly_sign_at_brackets",
+      "statement": "Constructive rational bracket for inverse conductivity Holder threshold 17*alpha^2 - 74*alpha + 49 = 0: strictly positive at 13/17 > 3/4 and negative at 14/17 < 1.",
+      "verifier": "contributions/2026-12-09_holder_conductivity_bootstrap_bounds/verify_holder_conductivity_bootstrap_bounds.py",
+      "lean_file": "contributions/2026-12-09_holder_conductivity_bootstrap_bounds/lean/HolderConductivityBootstrapBounds.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "544e75548836e3bb2f123adf37f86ef35f6e891fd74b696caf0566363547d187"
     }
   ],
-  "updated_at": "2026-12-09T21:31:24Z",
-  "total_lemmas": 46133
+  "updated_at": "2026-12-09T21:37:17Z",
+  "total_lemmas": 46138
 }

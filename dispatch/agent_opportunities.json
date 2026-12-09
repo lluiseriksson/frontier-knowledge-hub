@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T21:31:24Z",
+  "updated_utc": "2026-12-09T21:37:17Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -230348,8 +230348,73 @@
       "certificate_sha256": "dd16cc67910ada21205d0f919cf4fcc43a60f06940bff9758dfc7d2128570767",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24121",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10214",
+      "title": "Complex saddles and near-extremal limits of Kerr--Newman--AdS4 black holes",
+      "domain": "High Energy Physics - Theory & General Relativity (hep-th, gr-qc)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_kerr_newman_ads_extremal_limit/NOTE.md",
+      "summary": "Verifies Kerr-Newman-AdS4 mass-radius relation 2*r_+*m = (r_+^2+a^2)(1+r_+^2)+q^2, horizon Delta_R(r_+)=0, and subextremal J <= E bound. Py ALL PASS (b695e612c138) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b695e612c138529946a89e9249ef3c109ca85751a6817fd8db5f2245883ac363",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24122",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10213",
+      "title": "Accelerated Second-Order Methods for Monotone Equations under Higher-Order Smoothness",
+      "domain": "Optimization and Control, Monotone Equations (math.OC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_monotone_operator_fine_grad_gap/NOTE.md",
+      "summary": "Verifies saddle-point skew cancellation <A(u)-A(v), u-v> = mu_f||dt||^2 + mu_g||dp||^2 >= 0 and Minty nonexpansive fixed-point coercivity. Py ALL PASS (d184bf27cbd5) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d184bf27cbd5f7167385973bbc58dd103c945c511449e47139eb7cf927b6c42c",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24123",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10211",
+      "title": "Finite-Sample Feature Recovery and Gradient-Aligned Activation Steering of Personas",
+      "domain": "Artificial Intelligence, Activation Steering & Linear Features (cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_contrastive_persona_cosine_alignment/NOTE.md",
+      "summary": "Verifies contrastive shared-context cancellation x_i^+ - x_i^- = a_i*v_0 + zeta_i, Pythagorean decomposition ||mu_hat||^2 = U_n^2 + Q_n, and alignment cosine. Py ALL PASS (69265e0f7cfb) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "69265e0f7cfb0ec5b4851b7f03da58b1ed2c778a2df16f8d494bc68bdb4613f0",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24124",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10210",
+      "title": "Towards Multidimensional Span-Level Summarization Evaluation",
+      "domain": "Computation and Language, Span Summarization Evaluation (cs.CL)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_multidimensional_span_f1_agreement/NOTE.md",
+      "summary": "Verifies SEMA_lambda harmonic F1 closed form 2*(A+eps)/(||H||+||G||+2*eps) in [0, 1], soft agreement bounds, and MBR utility bounds. Py ALL PASS (64cb68e56d47) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "64cb68e56d47d4389a2213ee5e3f409283a01bd6b2172e8ff5aab745d4312efb",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24125",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10207",
+      "title": "Boundary measurements and unique continuation for scalar Holder conductivities",
+      "domain": "Analysis of PDEs, Unique Continuation & Inverse Conductivities (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_holder_conductivity_bootstrap_bounds/NOTE.md",
+      "summary": "Verifies exact Holder threshold 3/4 < 13/17 < alpha_* = (37 - 2*sqrt(134))/17 < 14/17 < 1, gain p = 4*alpha - 3 > 0, and Alessandrini comparison gap. Py ALL PASS (544e75548836) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "544e75548836e3bb2f123adf37f86ef35f6e891fd74b696caf0566363547d187",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T21:31:24Z",
-  "total_opportunities": 24252
+  "updated_at": "2026-12-09T21:37:17Z",
+  "total_opportunities": 24257
 }
