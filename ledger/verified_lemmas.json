@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T18:38:13Z",
+  "updated_utc": "2026-12-09T18:42:54Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -503809,8 +503809,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "68b9162e7c2830768f82dd17d4006370c5781885ce05a57dbab9259c0062bb16"
+    },
+    {
+      "id": "LEM-2026-12-09-647197267",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10553",
+      "name": "fwd_diff_add",
+      "statement": "Constructive linearity of Mahler forward difference operator Delta(f+g) = Delta(f) + Delta(g).",
+      "verifier": "contributions/2026-12-09_mahler_padic_gamma/verify_mahler_padic_gamma.py",
+      "lean_file": "contributions/2026-12-09_mahler_padic_gamma/lean/MahlerPAdicGamma.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5fb831d35a779727bd337987dc07c4060bbbbebc398aaad712d59a25ac9daf96"
+    },
+    {
+      "id": "LEM-2026-12-09-330679907",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10552",
+      "name": "harada_gap_nonneg",
+      "statement": "Constructive nonnegativity of the Harada class-irrep gap C(G) - D(G) >= 0.",
+      "verifier": "contributions/2026-12-09_nilpotent_commuting_harada/verify_nilpotent_commuting_harada.py",
+      "lean_file": "contributions/2026-12-09_nilpotent_commuting_harada/lean/NilpotentCommutingHarada.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "80caf685f5561b05c33098f18e48bf46a4aa4a7d9160400808c42c03c22cbcc1"
+    },
+    {
+      "id": "LEM-2026-12-09-194866245",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10549",
+      "name": "ident_gap_eq_min",
+      "statement": "Constructive identity Gamma(D_w) = tot - max(w, tot - w) = min(w, tot - w) for cross-view identifiability.",
+      "verifier": "contributions/2026-12-09_counterfactual_ident_gap/verify_counterfactual_ident_gap.py",
+      "lean_file": "contributions/2026-12-09_counterfactual_ident_gap/lean/CounterfactualIdentGap.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e39fdfda209993eddea916a9e77f8ead697926a4e8980e95b6fa8ed97df6fe68"
+    },
+    {
+      "id": "LEM-2026-12-09-298603655",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10548",
+      "name": "skew_bilinear_antisymm",
+      "statement": "Constructive skew-symmetry x^T A y + y^T A x = 0 for mean-field antisymmetric attention fields.",
+      "verifier": "contributions/2026-12-09_antisymmetric_attention_rot/verify_antisymmetric_attention_rot.py",
+      "lean_file": "contributions/2026-12-09_antisymmetric_attention_rot/lean/AntisymmetricAttentionRot.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6965e8890a05a1289c4d4bd5bb1810c7235335e48b43263011b83cd9d8731a52"
+    },
+    {
+      "id": "LEM-2026-12-09-570328868",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10547",
+      "name": "conformal_ham_invariant",
+      "statement": "Constructive conformal symplectic scaling invariance (lam*g0)*(inv*h0) = g0*h0 for lam*inv = 1.",
+      "verifier": "contributions/2026-12-09_sphere_liouville_metric/verify_sphere_liouville_metric.py",
+      "lean_file": "contributions/2026-12-09_sphere_liouville_metric/lean/SphereLiouvilleMetric.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f8d9d65f0dc55123ee1a5051a0da20e028a767dbfa24aa0b7c3f506aac682a48"
     }
   ],
-  "updated_at": "2026-12-09T18:38:13Z",
-  "total_lemmas": 45133
+  "updated_at": "2026-12-09T18:42:54Z",
+  "total_lemmas": 45138
 }
