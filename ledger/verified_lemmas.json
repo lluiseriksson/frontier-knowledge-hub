@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T11:31:45Z",
+  "updated_utc": "2026-12-09T11:52:40Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -472421,8 +472421,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "1f84645c8eedb7a17d90484765c12b8bf4e749cc98a52ca7ce76082b47ebfcd8"
+    },
+    {
+      "id": "LEM-2026-12-09-115584319",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10888",
+      "name": "sig_cross_mono",
+      "statement": "Constructive ProxyEditor shifted schedule monotonicity sigNum(s,u1)*sigDen(s,u2) <= sigNum(s,u2)*sigDen(s,u1) and semigroup composition.",
+      "verifier": "contributions/2026-12-09_proxyeditor_shift_sigma/verify_proxyeditor_shift_sigma.py",
+      "lean_file": "contributions/2026-12-09_proxyeditor_shift_sigma/lean/ProxyEditorShiftSigma.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e8d4e2df5659a2e221d87a42fb0ef1913698a99f0f727b7ca6ae85d1fb624009"
+    },
+    {
+      "id": "LEM-2026-12-09-921136261",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10887",
+      "name": "enhNum_ge_losslessDen",
+      "statement": "Exact 229Th optical cavity enhancement factorization (1 - xr)*(1 + xr) >= (1 - xr)^2 with loss-induced denominator growth.",
+      "verifier": "contributions/2026-12-09_vuv_cavity_airy_enhancement/verify_vuv_cavity_airy_enhancement.py",
+      "lean_file": "contributions/2026-12-09_vuv_cavity_airy_enhancement/lean/VuvCavityAiryEnhancement.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5eb3558ba1376eb720de88a6d8b044229be120d34e8af6fde6283c4e7d8f2cb6"
+    },
+    {
+      "id": "LEM-2026-12-09-154106858",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10886",
+      "name": "transNum_le_den",
+      "statement": "Exact Landauer-Buttiker wide-band transmission unitarity 4*gL*gR <= (w - eps)^2 + (gL + gR)^2 via (gL - gR)^2 >= 0.",
+      "verifier": "contributions/2026-12-09_nambu_bdg_trace_selfenergy/verify_nambu_bdg_trace_selfenergy.py",
+      "lean_file": "contributions/2026-12-09_nambu_bdg_trace_selfenergy/lean/NambuBdgTraceSelfEnergy.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "8056c58a57b257029b7d3cef0ed0102f2b4cbc60ff0b0bf1087b98fda318f821"
+    },
+    {
+      "id": "LEM-2026-12-09-622742516",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10883",
+      "name": "phiMin_mirror_out",
+      "statement": "Exact Gaia DR4 retrograde-symmetric mutual inclination invariance Phi_min(180 - i_out, i_in) = Phi_min(i_out, i_in).",
+      "verifier": "contributions/2026-12-09_gaia_retrograde_inclination/verify_gaia_retrograde_inclination.py",
+      "lean_file": "contributions/2026-12-09_gaia_retrograde_inclination/lean/GaiaRetrogradeInclination.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "17ae92ba5b67b2f9eadbfd5bdefe0aabca431596131e8a8c48c75ab83a0efc3a"
+    },
+    {
+      "id": "LEM-2026-12-09-210644287",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10879",
+      "name": "totalNoiseVar_exact",
+      "statement": "Exact Noise Forcing shared-noising variance conservation (a*t)^2 + (s^2 - (a*t)^2) = s^2 and marginGap(s,t) = s - t.",
+      "verifier": "contributions/2026-12-09_noise_forcing_kl_contraction/verify_noise_forcing_kl_contraction.py",
+      "lean_file": "contributions/2026-12-09_noise_forcing_kl_contraction/lean/NoiseForcingKlContraction.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5c89d8312db7769e1f81abe15a071c963694a1a6fd2e1bcb06ec64c11f4b5db5"
     }
   ],
-  "updated_at": "2026-12-09T11:31:45Z",
-  "total_lemmas": 42295
+  "updated_at": "2026-12-09T11:52:40Z",
+  "total_lemmas": 42300
 }
