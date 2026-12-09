@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T19:08:42Z",
+  "updated_utc": "2026-12-09T19:14:12Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -504169,8 +504169,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "f4f7e37d5d9b14512e17c4c642272cd41303b2e6fb16d7ba16c91dda1c635a18"
+    },
+    {
+      "id": "LEM-2026-12-09-317837945",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10451",
+      "name": "simplicial_dd_zero",
+      "statement": "Constructive coarse simplicial boundary cancellation: (x2 - x1) - (x2 - x0) + (x1 - x0) = 0.",
+      "verifier": "contributions/2026-12-09_coarse_measured_boundary/verify_coarse_measured_boundary.py",
+      "lean_file": "contributions/2026-12-09_coarse_measured_boundary/lean/CoarseMeasuredBoundary.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "4102b0dbe4141f2f52fb687961863ece53934ec411f7a21a6b31c861c05e434f"
+    },
+    {
+      "id": "LEM-2026-12-09-558194915",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10444",
+      "name": "conv_term_assoc",
+      "statement": "Constructive associativity of groupoid convolution scalar multiplication factors: (a * b) * c = a * (b * c).",
+      "verifier": "contributions/2026-12-09_steinberg_groupoid_convolution/verify_steinberg_groupoid_convolution.py",
+      "lean_file": "contributions/2026-12-09_steinberg_groupoid_convolution/lean/SteinbergGroupoidConvolution.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ab77d457877166020b6b4dcf7ab3bbbd2a0a328738be118f6703c9a59c46b892"
+    },
+    {
+      "id": "LEM-2026-12-09-801478746",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10443",
+      "name": "midpoint_quadratic_residual",
+      "statement": "Constructive midpoint finite-difference quadratic residual identity: 2*a2*(x1+x2)^2 - 4*a2*(x1^2+x2^2) = -(2*a2*(x2-x1)^2).",
+      "verifier": "contributions/2026-12-09_pose_interp_midpoint_fd/verify_pose_interp_midpoint_fd.py",
+      "lean_file": "contributions/2026-12-09_pose_interp_midpoint_fd/lean/PoseInterpMidpointFd.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "52f93ed29f02ffd977eb5af71971dc0ecd67c5d8729bb5a1eabbb7004ee36940"
+    },
+    {
+      "id": "LEM-2026-12-09-537744632",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10441",
+      "name": "weighted_upper_monotone",
+      "statement": "Constructive weighted factor-tower entropy upper bound: a1*h1 + a2*h2 <= (a1 + a2)*h1 when h2 <= h1.",
+      "verifier": "contributions/2026-12-09_amenable_weighted_entropy/verify_amenable_weighted_entropy.py",
+      "lean_file": "contributions/2026-12-09_amenable_weighted_entropy/lean/AmenableWeightedEntropy.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "221361235f6d0d445e9dc675de663fc3ca64e524f28556c6c751ec836bddff43"
+    },
+    {
+      "id": "LEM-2026-12-09-757573386",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10439",
+      "name": "spacing_to_ordered_slack",
+      "statement": "Constructive simplex bijection spacing equivalence: y1 <= y2 and s2 = s1 + d1 imply d1 <= (s2 + y2) - (s1 + y1).",
+      "verifier": "contributions/2026-12-09_movable_antenna_simplex_map/verify_movable_antenna_simplex_map.py",
+      "lean_file": "contributions/2026-12-09_movable_antenna_simplex_map/lean/MovableAntennaSimplexMap.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9c2469d411af1ea752813845a8f47bfbef1e5602ca1f20ac1084332a86259418"
     }
   ],
-  "updated_at": "2026-12-09T19:08:42Z",
-  "total_lemmas": 45163
+  "updated_at": "2026-12-09T19:14:12Z",
+  "total_lemmas": 45168
 }

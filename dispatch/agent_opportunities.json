@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T19:08:42Z",
+  "updated_utc": "2026-12-09T19:14:12Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -225303,8 +225303,73 @@
       "certificate_sha256": "f4f7e37d5d9b14512e17c4c642272cd41303b2e6fb16d7ba16c91dda1c635a18",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23596",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10451",
+      "title": "Boundary criterion in measured coarse geometry",
+      "domain": "Metric Geometry, Coarse Amenability & Isoperimetric Boundaries (math.MG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_coarse_measured_boundary/NOTE.md",
+      "summary": "Verifies simplicial boundary cancellation partial^2 = 0, coarse Harnack density ratio bounds, and geometric-mean product measure. Py ALL PASS (4102b0dbe414) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "4102b0dbe4141f2f52fb687961863ece53934ec411f7a21a6b31c861c05e434f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23597",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10444",
+      "title": "Self-injectivity of Steinberg Algebras",
+      "domain": "Rings and Algebras, Etale Groupoids & Steinberg Convolution Algebras (math.RA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_steinberg_groupoid_convolution/NOTE.md",
+      "summary": "Verifies exact Q[S_3] groupoid convolution associativity (f*g)*h = f*(g*h), domain/range idempotent laws, and isotropy closure. Py ALL PASS (ab77d4578771) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ab77d457877166020b6b4dcf7ab3bbbd2a0a328738be118f6703c9a59c46b892",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23598",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10443",
+      "title": "PIS: Pose-Interpolation Smoothness for Skinning Weight Refinement",
+      "domain": "Computer Graphics, Skinning Weight Refinement & Midpoint Smoothness (cs.GR, cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_pose_interp_midpoint_fd/NOTE.md",
+      "summary": "Verifies exact second-order midpoint finite-difference identity f((x1+x2)/2) - (f(x1)+f(x2))/2 = -(1/8)f''*(x2-x1)^2 on cubics and affine vanishing. Py ALL PASS (52f93ed29f02) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "52f93ed29f02ffd977eb5af71971dc0ecd67c5d8729bb5a1eabbb7004ee36940",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23599",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10441",
+      "title": "Weighted Entropy and Pressure of Induced Amenable Group Actions",
+      "domain": "Dynamical Systems, Amenable Group Actions & Weighted Entropy Towers (math.DS)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_amenable_weighted_entropy/NOTE.md",
+      "summary": "Verifies factor-tower weighted measure entropy inequalities, empirical m-tuple barycenter simplex mass, and zero-factor collapse. Py ALL PASS (221361235f6d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "221361235f6d0d445e9dc675de663fc3ca64e524f28556c6c751ec836bddff43",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23600",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10439",
+      "title": "A Unified Framework for Efficient Movable Antenna Position Optimization",
+      "domain": "Signal Processing, Movable Antenna Arrays & Ordered Simplex Bijection (eess.SP, cs.IT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_movable_antenna_simplex_map/NOTE.md",
+      "summary": "Verifies cumulative spacing simplex bijection y_i = x_i - s_i mapping min-gap constraints to 0<=y_1<=...<=y_N<=W_b and span telescoping. Py ALL PASS (9c2469d411af) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "9c2469d411af1ea752813845a8f47bfbef1e5602ca1f20ac1084332a86259418",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T19:08:42Z",
-  "total_opportunities": 23727
+  "updated_at": "2026-12-09T19:14:12Z",
+  "total_opportunities": 23732
 }
