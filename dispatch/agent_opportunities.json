@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T15:40:38Z",
+  "updated_utc": "2026-12-09T15:45:59Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -219998,8 +219998,73 @@
       "certificate_sha256": "dafb2f4a8944dce9b111de13a524ec09b8775c79c41ea08ee3ac0a469dfec943",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22672",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10701",
+      "title": "Shadow and massive particle deflection by Bocharova-Bronnikov-Melnikov-Bekenstein black holes",
+      "domain": "BBMB Conformal Scalar Black Holes & Jacobi Optical Metric (gr-qc)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_bbmb_jacobi_metric_bounds/NOTE.md",
+      "summary": "Verifies BBMB lapse factor A(r) = (1 - M/r)^2 in [0,1], Jacobi prefactor E^2 - m^2 A(r) >= 0 outside horizon, and monotone scalar tail. Py ALL PASS (7dfcb55989db) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "7dfcb55989db25fa56ad4b8b27c210b55ca242753387cdeff6b26a1bfa8c2d5e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22673",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10700",
+      "title": "Exploring Exotic UV Completions via TTbar Perturbations",
+      "domain": "TTbar Deformations, Hyperbolic Mass-Shell & Hagedorn Regimes (hep-th, math-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_ttbar_hagedorn_dispersion/NOTE.md",
+      "summary": "Verifies rational hyperbolic boost mass-shell e^2 - p^2 = M^2, Casimir free-energy scaling, and difference-of-squares rapidity identity. Py ALL PASS (809cbaee74a2) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "809cbaee74a272bb705e232e55175abfddb3c8b3e302a6d05a9d0d96a50aafb6",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22674",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10699",
+      "title": "TanField: Local Geometric Reference Fields for Training-Free 3D Anomaly Detection",
+      "domain": "Geometric 3D Anomaly Fields & Quantile Floor Envelopes (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_tanfield_envelope_energy/NOTE.md",
+      "summary": "Verifies tangent geometric anomaly energy E^2 = d~^2 + w~^2 + (w_int theta~)^2 >= 0, envelope minimum monotonicity, and quantile floor bounds. Py ALL PASS (daaec186133a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "daaec186133aceed34df7682f748f2bea7f5432b84081779fb8189fd657b9a6d",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22675",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10697",
+      "title": "Beyond Surface Fairness: A Bidirectional, Attribute-Level Diagnostic Framework for Measuring Implicit Bias in Generative LLMs",
+      "domain": "LLM Fairness Auditing & Bidirectional Attribute Parity (cs.CL)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_bidirectional_attribute_parity/NOTE.md",
+      "summary": "Verifies disjoint gendered token count conservation cf + cm + cu = N, bidirectional bias gap antisymmetry, and majority-vs-firsthit audit logic. Py ALL PASS (53b9db56d59b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "53b9db56d59be2cf16fe880649883679e68eb7b9db1331f72c04b6590d495371",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22676",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10694",
+      "title": "ProstCam: Interpretable Prostate Cancer Detection in Micro-Ultrasound under Weak Concept Supervision",
+      "domain": "Interpretable Medical Vision Concept Supervision & Grad-CAM (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_prostcam_concept_simplex/NOTE.md",
+      "summary": "Verifies 2-bin ordinal kernel normalization q(k)+q(k+1)=1, additive tri-loss monotonicity, and bilinear Grad-CAM weight envelope bounds. Py ALL PASS (111d40ad372d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "111d40ad372d9b5c435f12afaf91f9d2d6e024700d01aa1d210b112a40ca4a38",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T15:40:38Z",
-  "total_opportunities": 23182
+  "updated_at": "2026-12-09T15:45:59Z",
+  "total_opportunities": 23187
 }

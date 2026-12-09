@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T15:40:38Z",
+  "updated_utc": "2026-12-09T15:45:59Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -493179,8 +493179,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "dafb2f4a8944dce9b111de13a524ec09b8775c79c41ea08ee3ac0a469dfec943"
+    },
+    {
+      "id": "LEM-2026-12-09-161370151",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10701",
+      "name": "jacobi_nonneg",
+      "statement": "Constructive BBMB Jacobi positivity: m^2 <= e^2 and 0 <= mBh <= r imply jacobiFactorNum e m r mBh >= 0.",
+      "verifier": "contributions/2026-12-09_bbmb_jacobi_metric_bounds/verify_bbmb_jacobi_metric_bounds.py",
+      "lean_file": "contributions/2026-12-09_bbmb_jacobi_metric_bounds/lean/BbmbJacobiMetricBounds.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "7dfcb55989db25fa56ad4b8b27c210b55ca242753387cdeff6b26a1bfa8c2d5e"
+    },
+    {
+      "id": "LEM-2026-12-09-558562233",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10700",
+      "name": "boost_param_identity",
+      "statement": "Constructive hyperbolic boost identity: (a + b)^2 - (a - b)^2 = 4*(a*b) for exact rational mass-shell parametrization.",
+      "verifier": "contributions/2026-12-09_ttbar_hagedorn_dispersion/verify_ttbar_hagedorn_dispersion.py",
+      "lean_file": "contributions/2026-12-09_ttbar_hagedorn_dispersion/lean/TtbarHagedornDispersion.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "809cbaee74a272bb705e232e55175abfddb3c8b3e302a6d05a9d0d96a50aafb6"
+    },
+    {
+      "id": "LEM-2026-12-09-519251483",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10699",
+      "name": "env_min_monotone",
+      "statement": "Constructive envelope monotonicity: a1 <= a2 and b1 <= b2 imply min a1 b1 <= min a2 b2.",
+      "verifier": "contributions/2026-12-09_tanfield_envelope_energy/verify_tanfield_envelope_energy.py",
+      "lean_file": "contributions/2026-12-09_tanfield_envelope_energy/lean/TanfieldEnvelopeEnergy.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "daaec186133aceed34df7682f748f2bea7f5432b84081779fb8189fd657b9a6d"
+    },
+    {
+      "id": "LEM-2026-12-09-143725116",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10697",
+      "name": "bias_gap_antisymm",
+      "statement": "Constructive bidirectional parity antisymmetry: (cf - cm) + (cm - cf) = 0 with |cf - cm| <= cf + cm.",
+      "verifier": "contributions/2026-12-09_bidirectional_attribute_parity/verify_bidirectional_attribute_parity.py",
+      "lean_file": "contributions/2026-12-09_bidirectional_attribute_parity/lean/BidirectionalAttributeParity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "53b9db56d59be2cf16fe880649883679e68eb7b9db1331f72c04b6590d495371"
+    },
+    {
+      "id": "LEM-2026-12-09-483795609",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10694",
+      "name": "gradcam_upper_envelope",
+      "statement": "Constructive Grad-CAM attribution bound: nonnegative activations x1, x2 and a_i <= amax imply gradCam2 <= amax * (x1 + x2).",
+      "verifier": "contributions/2026-12-09_prostcam_concept_simplex/verify_prostcam_concept_simplex.py",
+      "lean_file": "contributions/2026-12-09_prostcam_concept_simplex/lean/ProstcamConceptSimplex.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "111d40ad372d9b5c435f12afaf91f9d2d6e024700d01aa1d210b112a40ca4a38"
     }
   ],
-  "updated_at": "2026-12-09T15:40:38Z",
-  "total_lemmas": 44173
+  "updated_at": "2026-12-09T15:45:59Z",
+  "total_lemmas": 44178
 }
