@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T05:21:44Z",
+  "updated_utc": "2026-12-09T05:37:07Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -205782,8 +205782,73 @@
       "certificate_sha256": "f4c84ecf7c9ba6618457fe7f4fab3ba4d7761dc89aef8416e9ecd541604c7cd5",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-21672",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11053",
+      "title": "Cross-model Refusal Transfer",
+      "domain": "Cross-Model Refusal Steering & Orthogonal Subspaces (cs.AI, cs.CL)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_refusal_ortho_proj_transfer/NOTE.md",
+      "summary": "Verifies Gram-Schmidt refusal orthogonal projection u_perp = normR*v - <v,r>*r, exact cross-product representation (r2*omega, -r1*omega), and orthogonality <u_perp, r> = 0. Py ALL PASS (dbe8ccfbe498) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "dbe8ccfbe498602bf3b359dcc8a538811c668884ff2821e8cbe1acc0c30ba837",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-21673",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11056",
+      "title": "GloSAR-CDC: A Global-Scale Benchmark for Bi-Temporal SAR Change Detection and Change Captioning",
+      "domain": "Bi-Temporal SAR Change Detection & Spectral Ratios (eess.IV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_glosar_spectral_change_ratio/NOTE.md",
+      "summary": "Verifies normalized relative spectral change ratio S_rel = |S1 - S2|/(|S1| + |S2| + eps) in [0, 1) with exact margin (a + b + eps) - (b - a) = 2*a + eps >= eps. Py ALL PASS (32743f3e0ae3) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "32743f3e0ae3e0104a4f1e39499e428da917069be44f2e82bb06cbe267841294",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-21674",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11057",
+      "title": "DaYu-3DCloudRet: Retrieval of 3D Cloud Properties From Dual-Geostationary Satellite Observations Using a Conditional Diffusion Model",
+      "domain": "3D Cloud Retrieval & Diffusion Bias-Variance Theory (physics.ao-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_dayu_cloud_bias_variance/NOTE.md",
+      "summary": "Verifies exact 3-sample MBE^2 vs RMSE^2 bias-variance identity (sum e_i)^2 + sum_{i<j}(e_i - e_j)^2 = 3*sum e_i^2 and shift invariance. Py ALL PASS (2b9686d38e02) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "2b9686d38e020647921d605a4d6e8a73e54d1eab2327538284a2e537754e9d0f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-21675",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11060",
+      "title": "Learning to Match Latent Features for Object-Level Scanpath Prediction",
+      "domain": "Object-Level Scanpath Prediction & Latent Matching (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_scanpath_latent_res_match/NOTE.md",
+      "summary": "Verifies latent residual matching step f_hat = f_tilde + gamma*(f_tilde - f) with exact contraction factor (1 + gamma) and gamma = -1 zero-error cancellation. Py ALL PASS (b647c0719121) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b647c071912157916876f39bc335db07b340423b1ad8fbf7abb2629c7a8c5548",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-21676",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11051",
+      "title": "On Counterfactual Explanations and Adversarial Examples for Set-Valued Classifiers",
+      "domain": "Set-Valued Classifiers & Counterfactual Explanations (cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_set_valued_counterfactual_metric/NOTE.md",
+      "summary": "Verifies set-valued symmetric-difference cardinality identity |A ^ B| + |A & B| = |A U B|, adversarial gold-miss offset, and singleton precision gap. Py ALL PASS (22c0b1d96418) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "22c0b1d9641837f010e58a0d981063497e20abbf5f5c4690dda0e55a879669e6",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T05:21:44Z",
-  "total_opportunities": 21678
+  "updated_at": "2026-12-09T05:37:07Z",
+  "total_opportunities": 21683
 }

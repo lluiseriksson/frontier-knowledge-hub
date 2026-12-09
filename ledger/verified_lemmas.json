@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T05:21:44Z",
+  "updated_utc": "2026-12-09T05:37:07Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -461791,8 +461791,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "f4c84ecf7c9ba6618457fe7f4fab3ba4d7761dc89aef8416e9ecd541604c7cd5"
+    },
+    {
+      "id": "LEM-2026-12-09-132946471",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11053",
+      "name": "projRes_ortho_r",
+      "statement": "Exact orthogonality dot2(projResX, projResY, r1, r2) = 0 and Euclidean norm identity norm2Sq(projRes) = norm2Sq(r)*perpCross^2.",
+      "verifier": "contributions/2026-12-09_refusal_ortho_proj_transfer/verify_refusal_ortho_proj_transfer.py",
+      "lean_file": "contributions/2026-12-09_refusal_ortho_proj_transfer/lean/RefusalOrthoProjTransfer.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "dbe8ccfbe498602bf3b359dcc8a538811c668884ff2821e8cbe1acc0c30ba837"
+    },
+    {
+      "id": "LEM-2026-12-09-109796344",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11056",
+      "name": "sarSlack_eq",
+      "statement": "Exact normalized SAR relative change gap (a + b + eps) - (b - a) = 2*a + eps >= eps > 0.",
+      "verifier": "contributions/2026-12-09_glosar_spectral_change_ratio/verify_glosar_spectral_change_ratio.py",
+      "lean_file": "contributions/2026-12-09_glosar_spectral_change_ratio/lean/GlosarSpectralChangeRatio.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "32743f3e0ae3e0104a4f1e39499e428da917069be44f2e82bb06cbe267841294"
+    },
+    {
+      "id": "LEM-2026-12-09-668191504",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11057",
+      "name": "mbe_mse_split3",
+      "statement": "Exact bias-variance retrieval identity (e1 + e2 + e3)^2 + pairVar3(e1, e2, e3) = 3*(e1^2 + e2^2 + e3^2).",
+      "verifier": "contributions/2026-12-09_dayu_cloud_bias_variance/verify_dayu_cloud_bias_variance.py",
+      "lean_file": "contributions/2026-12-09_dayu_cloud_bias_variance/lean/DayuCloudBiasVariance.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2b9686d38e020647921d605a4d6e8a73e54d1eab2327538284a2e537754e9d0f"
+    },
+    {
+      "id": "LEM-2026-12-09-811171859",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11060",
+      "name": "latentPostErr_factored",
+      "statement": "Exact latent residual contraction identity (ft + gam*(ft - f)) - f = (1 + gam)*(ft - f) and squared scaling.",
+      "verifier": "contributions/2026-12-09_scanpath_latent_res_match/verify_scanpath_latent_res_match.py",
+      "lean_file": "contributions/2026-12-09_scanpath_latent_res_match/lean/ScanpathLatentResMatch.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b647c071912157916876f39bc335db07b340423b1ad8fbf7abb2629c7a8c5548"
+    },
+    {
+      "id": "LEM-2026-12-09-553624517",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11051",
+      "name": "symDiff_plus_inter_eq_union",
+      "statement": "Exact set-valued cardinality identity symDiffCard(a,b,i) + i = unionCard(a,b,i) and inclusion nonnegativity.",
+      "verifier": "contributions/2026-12-09_set_valued_counterfactual_metric/verify_set_valued_counterfactual_metric.py",
+      "lean_file": "contributions/2026-12-09_set_valued_counterfactual_metric/lean/SetValuedCounterfactualMetric.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "22c0b1d9641837f010e58a0d981063497e20abbf5f5c4690dda0e55a879669e6"
     }
   ],
-  "updated_at": "2026-12-09T05:21:44Z",
-  "total_lemmas": 41335
+  "updated_at": "2026-12-09T05:37:07Z",
+  "total_lemmas": 41340
 }
