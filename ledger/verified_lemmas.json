@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T19:03:29Z",
+  "updated_utc": "2026-12-09T19:08:42Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -504109,8 +504109,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "30b949cd53a7a2d6dd388a178823af2a13d524121cdd35d6b1ddeff0dae17fd0"
+    },
+    {
+      "id": "LEM-2026-12-09-602706171",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10460",
+      "name": "horizon_outside_pos",
+      "statement": "Constructive Schwarzschild exterior positivity: 0 < r - 2*M whenever 2*M < r.",
+      "verifier": "contributions/2026-12-09_neutron_star_monopole_flux/verify_neutron_star_monopole_flux.py",
+      "lean_file": "contributions/2026-12-09_neutron_star_monopole_flux/lean/NeutronStarMonopoleFlux.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "398d236d5080771c2db5fcd38b9844dca921d622a5a98d8a7a500234665b04b8"
+    },
+    {
+      "id": "LEM-2026-12-09-588088356",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10459",
+      "name": "emt_sym_anti_reconstruct",
+      "statement": "Constructive symmetric/antisymmetric energy-momentum tensor inversion: (a4 + a5) + (a4 - a5) = 2*a4.",
+      "verifier": "contributions/2026-12-09_meson_gravitational_tmd/verify_meson_gravitational_tmd.py",
+      "lean_file": "contributions/2026-12-09_meson_gravitational_tmd/lean/MesonGravitationalTmd.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "4c8ea8ff2f531ea6427c90ffae52370099b92e3c2ce3adbf512b9b10875253eb"
+    },
+    {
+      "id": "LEM-2026-12-09-726918509",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10456",
+      "name": "cauchy_map_additive",
+      "statement": "Constructive Q-linearity additivity: cauchyMap(u + v) = cauchyMap(u) + cauchyMap(v).",
+      "verifier": "contributions/2026-12-09_ridge_sum_cauchy_deriv/verify_ridge_sum_cauchy_deriv.py",
+      "lean_file": "contributions/2026-12-09_ridge_sum_cauchy_deriv/lean/RidgeSumCauchyDeriv.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "52575565ecdeeaed49f5f376422b9396227cab22a4757ae2dbd4da0725cc8e21"
+    },
+    {
+      "id": "LEM-2026-12-09-149438626",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10454",
+      "name": "dft4_f0_f2_sum",
+      "statement": "Constructive even-index T=4 DFT decomposition identity: F[0] + F[2] = 2*(x[0] + x[2]).",
+      "verifier": "contributions/2026-12-09_prism_frequency_mask/verify_prism_frequency_mask.py",
+      "lean_file": "contributions/2026-12-09_prism_frequency_mask/lean/PrismFrequencyMask.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "120602a821651712bcc327740a659e687a4abd48f673bf5f95c96b435d52ad08"
+    },
+    {
+      "id": "LEM-2026-12-09-545823691",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10452",
+      "name": "gauge_sum_two_zero",
+      "statement": "Constructive zero-sum gauge cancellation: (2*m1 - (m1+m2)) + (2*m2 - (m1+m2)) = 0.",
+      "verifier": "contributions/2026-12-09_gauge_anchored_cross_entropy/verify_gauge_anchored_cross_entropy.py",
+      "lean_file": "contributions/2026-12-09_gauge_anchored_cross_entropy/lean/GaugeAnchoredCrossEntropy.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f4f7e37d5d9b14512e17c4c642272cd41303b2e6fb16d7ba16c91dda1c635a18"
     }
   ],
-  "updated_at": "2026-12-09T19:03:29Z",
-  "total_lemmas": 45158
+  "updated_at": "2026-12-09T19:08:42Z",
+  "total_lemmas": 45163
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T19:03:29Z",
+  "updated_utc": "2026-12-09T19:08:42Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -225238,8 +225238,73 @@
       "certificate_sha256": "30b949cd53a7a2d6dd388a178823af2a13d524121cdd35d6b1ddeff0dae17fd0",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23591",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10460",
+      "title": "The coldest neutron star bounds the flux of grand-unified magnetic monopoles",
+      "domain": "Nuclear Astrophysics, Neutron Star Thermodynamics & Magnetic Monopole Bounds (nucl-th, gr-qc)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_neutron_star_monopole_flux/NOTE.md",
+      "summary": "Verifies Schwarzschild capture impact parameter b_max^2(w), Tolman-Ehrenfest redshift factor 1-2M/R, and discrete first-law trapezoidal integration. Py ALL PASS (398d236d5080) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "398d236d5080771c2db5fcd38b9844dca921d622a5a98d8a7a500234665b04b8",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23592",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10459",
+      "title": "Gravitational transverse-momentum distributions and mechanical properties of pseudoscalar mesons",
+      "domain": "Hadron Structure, Gravitational TMDs & Light-Front Sudakov Algebra (hep-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_meson_gravitational_tmd/NOTE.md",
+      "summary": "Verifies light-front Sudakov metric relations P^2=M^2, N^2=0, P.N=1, twist-2/3 TMD projections, and symmetric/antisymmetric EMT form splitting. Py ALL PASS (4c8ea8ff2f53) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "4c8ea8ff2f531ea6427c90ffae52370099b92e3c2ce3adbf512b9b10875253eb",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23593",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10456",
+      "title": "A Counterexample to a Smoothness Problem for Sums of Ridge Functions",
+      "domain": "Classical Analysis, Ridge Function Sums & Additive Derivations (math.CA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_ridge_sum_cauchy_deriv/NOTE.md",
+      "summary": "Verifies directional ridge annihilation (b_k d_x - a_k d_y) f_k(a_k x + b_k y) = 0, Cauchy Q-linear additivity, and Q-derivation Leibniz rule. Py ALL PASS (52575565ecde) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "52575565ecdeeaed49f5f376422b9396227cab22a4757ae2dbd4da0725cc8e21",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23594",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10454",
+      "title": "PRISM: Towards Efficient and Powerful Multivariate Time Series Modeling via Frequency-Aware Partial Mixing",
+      "domain": "Frequency-Aware Time Series, Discrete Fourier Transform & Spectral Masking (cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_prism_frequency_mask/NOTE.md",
+      "summary": "Verifies exact Z[i] T=4 DFT/IFFT Parseval energy identity sum |x[n]|^2 = (1/4) sum |F[m]|^2 = 141/16, masked energy drop, and mask normalization. Py ALL PASS (120602a82165) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "120602a821651712bcc327740a659e687a4abd48f673bf5f95c96b435d52ad08",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23595",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10452",
+      "title": "The Structural Bias of l2-Regularized Cross-Entropy Heads in Class-Incremental Learning: Characterization, Limits, and a Gauge-Anchoring Fix",
+      "domain": "Class-Incremental Learning, L2-Regularized Cross-Entropy & Gauge Invariance (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_gauge_anchored_cross_entropy/NOTE.md",
+      "summary": "Verifies exact zero-sum head gauge condition sum w_r^dagger = 0 and sum b_r^dagger = 0, symmetric Mahalanobis separation, and L2 head penalty. Py ALL PASS (f4f7e37d5d9b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f4f7e37d5d9b14512e17c4c642272cd41303b2e6fb16d7ba16c91dda1c635a18",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T19:03:29Z",
-  "total_opportunities": 23722
+  "updated_at": "2026-12-09T19:08:42Z",
+  "total_opportunities": 23727
 }
