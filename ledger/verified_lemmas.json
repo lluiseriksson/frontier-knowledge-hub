@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T18:23:13Z",
+  "updated_utc": "2026-12-09T18:27:08Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -503629,8 +503629,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "be8cf97664a71f23fcb392112d92bc4383a935dba92075a30f4ff192e2aa3e1e"
+    },
+    {
+      "id": "LEM-2026-12-09-754817903",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10589",
+      "name": "neck_eps_le_b_sq",
+      "statement": "Constructive gluing neck positivity bound: eps <= b^2 and 0 < eps imply 0 < b^2.",
+      "verifier": "contributions/2026-12-09_naber_mixed_tangent_cones/verify_naber_mixed_tangent_cones.py",
+      "lean_file": "contributions/2026-12-09_naber_mixed_tangent_cones/lean/NaberMixedTangentCones.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "177f98c4716d57372af928988a0c6c1364dad27aa04b9b50bd0d823fa80f4833"
+    },
+    {
+      "id": "LEM-2026-12-09-999473419",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10586",
+      "name": "compat_barrier_exact_sq",
+      "statement": "Constructive third-order compatibility product identity: (h*p2)^2 = h^2 * p2^2.",
+      "verifier": "contributions/2026-12-09_cubic_min_self_concordance/verify_cubic_min_self_concordance.py",
+      "lean_file": "contributions/2026-12-09_cubic_min_self_concordance/lean/CubicMinSelfConcordance.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3cb93df9eeda4e55bb4a77cd854b5b8ebb18b25292afa07a13730ab5b9cab2d8"
+    },
+    {
+      "id": "LEM-2026-12-09-425633360",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10584",
+      "name": "mon_val_prod",
+      "statement": "Constructive monomial valuation product law: monVal w1 w2 (a1+a2) (b1+b2) = monVal w1 w2 a1 b1 + monVal w1 w2 a2 b2.",
+      "verifier": "contributions/2026-12-09_valuative_tree_skewness/verify_valuative_tree_skewness.py",
+      "lean_file": "contributions/2026-12-09_valuative_tree_skewness/lean/ValuativeTreeSkewness.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "73c13b2210f778f5ed402755aeded4c0f1f6d768d530661bf04ee5e76e5e296c"
+    },
+    {
+      "id": "LEM-2026-12-09-985350677",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10583",
+      "name": "uniform_am_gm_sq",
+      "statement": "Constructive quasihyperbolic AM-GM bound: 4*dx*dy <= (dx + dy)^2.",
+      "verifier": "contributions/2026-12-09_kobayashi_gromov_hyperbolic/verify_kobayashi_gromov_hyperbolic.py",
+      "lean_file": "contributions/2026-12-09_kobayashi_gromov_hyperbolic/lean/KobayashiGromovHyperbolic.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b8b17346aff989214f2c6c64ef53e6b1e80bdb47d8ca7ece42c73c2423b58570"
+    },
+    {
+      "id": "LEM-2026-12-09-957321445",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10581",
+      "name": "survival_antitone_delta",
+      "statement": "Constructive survival lower envelope monotonicity: d1 <= d2 implies 1 - d2 <= 1 - d1.",
+      "verifier": "contributions/2026-12-09_brownian_sir_herd_immunity/verify_brownian_sir_herd_immunity.py",
+      "lean_file": "contributions/2026-12-09_brownian_sir_herd_immunity/lean/BrownianSirHerdImmunity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "fd01663d5fff5776e0136d50ad3d4561a45c91f39ef532fbc0358f2c15e1d5c3"
     }
   ],
-  "updated_at": "2026-12-09T18:23:13Z",
-  "total_lemmas": 45118
+  "updated_at": "2026-12-09T18:27:08Z",
+  "total_lemmas": 45123
 }

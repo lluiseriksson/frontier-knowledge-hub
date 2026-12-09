@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T18:23:13Z",
+  "updated_utc": "2026-12-09T18:27:08Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -224718,8 +224718,73 @@
       "certificate_sha256": "be8cf97664a71f23fcb392112d92bc4383a935dba92075a30f4ff192e2aa3e1e",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23551",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10589",
+      "title": "Counterexamples to Naber's conjecture on dimension estimates for sets of mixed tangent cones",
+      "domain": "Differential Geometry, Ricci Limit Spaces & Mixed Tangent Cones (math.DG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_naber_mixed_tangent_cones/NOTE.md",
+      "summary": "Verifies singular strata nesting S_k <= S_hat_k, mixed tangent set M_1 decomposition, and Bishop-Gromov noncollapsing volume floor. Py ALL PASS (177f98c4716d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "177f98c4716d57372af928988a0c6c1364dad27aa04b9b50bd0d823fa80f4833",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23552",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10586",
+      "title": "Interior Point Methods for Local Cubic Minimization",
+      "domain": "Optimization, Local Cubic Minimization & Self-Concordance (math.OC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_cubic_min_self_concordance/NOTE.md",
+      "summary": "Verifies cubic Hessian PSD half-line condition h*x + q >= 0, third-order compatibility equality (D^3p)^2 = (D^2p)^2 D^2F, and barrier growth. Py ALL PASS (3cb93df9eeda) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "3cb93df9eeda4e55bb4a77cd854b5b8ebb18b25292afa07a13730ab5b9cab2d8",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23553",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10584",
+      "title": "Skewness parametrization of the valuative tree of a two-dimensional regular local ring",
+      "domain": "Commutative Algebra, Valuative Tree & Skewness Invariants (math.AC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_valuative_tree_skewness/NOTE.md",
+      "summary": "Verifies monomial discrete valuation multiplicativity v(fg) = v(f) + v(g), ultrametric additivity, and skewness multiplicity ratio. Py ALL PASS (73c13b2210f7) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "73c13b2210f778f5ed402755aeded4c0f1f6d768d530661bf04ee5e76e5e296c",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23554",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10583",
+      "title": "Gromov hyperbolicity of the Kobayashi distance via uniform spaces",
+      "domain": "Complex Geometry, Kobayashi Distance & Gromov Hyperbolicity (math.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_kobayashi_gromov_hyperbolic/NOTE.md",
+      "summary": "Verifies Gromov product 4-point delta inequality, additive quasihyperbolic boundary bound, and squared AM-GM denominator dominance. Py ALL PASS (b8b17346aff9) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b8b17346aff989214f2c6c64ef53e6b1e80bdb47d8ca7ece42c73c2423b58570",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23555",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10581",
+      "title": "Survival, propagation, and herd immunity in Brownian SIR epidemics",
+      "domain": "Brownian SIR Wavefronts, Survival Probability & Herd Immunity (math.PR, math-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_brownian_sir_herd_immunity/NOTE.md",
+      "summary": "Verifies small-removal survival lower envelope 1 - delta <= Theta(alpha) <= 1, expanding annulus width (C - c)*t, and herd equilibrium. Py ALL PASS (fd01663d5fff) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "fd01663d5fff5776e0136d50ad3d4561a45c91f39ef532fbc0358f2c15e1d5c3",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T18:23:13Z",
-  "total_opportunities": 23682
+  "updated_at": "2026-12-09T18:27:08Z",
+  "total_opportunities": 23687
 }
