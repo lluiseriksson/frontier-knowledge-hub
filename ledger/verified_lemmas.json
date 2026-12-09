@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T19:14:12Z",
+  "updated_utc": "2026-12-09T19:27:25Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -504229,8 +504229,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "9c2469d411af1ea752813845a8f47bfbef1e5602ca1f20ac1084332a86259418"
+    },
+    {
+      "id": "LEM-2026-12-09-310412531",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10438",
+      "name": "lag_skew_eq_stamp_diff",
+      "statement": "Constructive modality synchronization identity: (t - t1) - (t - t2) = t2 - t1.",
+      "verifier": "contributions/2026-12-09_time_consistent_sync/verify_time_consistent_sync.py",
+      "lean_file": "contributions/2026-12-09_time_consistent_sync/lean/TimeConsistentSync.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "20cc5defdf119fe4c978e7027d34809bdbe873ba6a6313ecc8e06e2f3542a189"
+    },
+    {
+      "id": "LEM-2026-12-09-556962155",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10435",
+      "name": "cantor_gap_pos",
+      "statement": "Constructive homogeneous Cantor subdivision gap positivity: 0 < denom - m*cNum when m*cNum < denom.",
+      "verifier": "contributions/2026-12-09_doubling_cantor_measures/verify_doubling_cantor_measures.py",
+      "lean_file": "contributions/2026-12-09_doubling_cantor_measures/lean/DoublingCantorMeasures.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c39ca5bbce83ffc1ede719a2ba2317a92afbfe4bbec9b90e351211b371cc2242"
+    },
+    {
+      "id": "LEM-2026-12-09-800187820",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10430",
+      "name": "tc_prefactor_nonneg",
+      "statement": "Constructive nonnegativity of task confusion factor m*c^2*t*(t-1) across T >= 1 tasks.",
+      "verifier": "contributions/2026-12-09_mahalanobis_task_confusion/verify_mahalanobis_task_confusion.py",
+      "lean_file": "contributions/2026-12-09_mahalanobis_task_confusion/lean/MahalanobisTaskConfusion.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a5b6d32643523eb5914296d5e2726534e33d6a46e5e6de2a808a4e09854d6638"
+    },
+    {
+      "id": "LEM-2026-12-09-197814886",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10429",
+      "name": "corridor_branch1_sep",
+      "statement": "Constructive MAPF corridor symmetry guard separation: ei <= t and t+l+1 <= ej imply l+1 <= ej - ei.",
+      "verifier": "contributions/2026-12-09_lazy_cbs_corridor_guard/verify_lazy_cbs_corridor_guard.py",
+      "lean_file": "contributions/2026-12-09_lazy_cbs_corridor_guard/lean/LazyCbsCorridorGuard.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "32219209edfebb94ddc87a3a78d884c6b6949c8325209fa0befd1d7def77dd6e"
+    },
+    {
+      "id": "LEM-2026-12-09-955603953",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10428",
+      "name": "rescaled_time_before_sing",
+      "statement": "Constructive Huisken self-similar blowup time bound: t0 - s^2 < t0 for every positive scale s > 0.",
+      "verifier": "contributions/2026-12-09_mcf_parabolic_distance/verify_mcf_parabolic_distance.py",
+      "lean_file": "contributions/2026-12-09_mcf_parabolic_distance/lean/McfParabolicDistance.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "4f04c3d6bcb4b2e51a571d87bbd907bf60df9b90690bee1d19e427206ed48ce7"
     }
   ],
-  "updated_at": "2026-12-09T19:14:12Z",
-  "total_lemmas": 45168
+  "updated_at": "2026-12-09T19:27:25Z",
+  "total_lemmas": 45173
 }

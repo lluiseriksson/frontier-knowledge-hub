@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T19:14:12Z",
+  "updated_utc": "2026-12-09T19:27:25Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -225368,8 +225368,73 @@
       "certificate_sha256": "9c2469d411af1ea752813845a8f47bfbef1e5602ca1f20ac1084332a86259418",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23601",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10438",
+      "title": "TCSC: Time-Consistent Synchronization and Completion for Bridging the Temporal Sim-to-Real Gap in Embodied Intelligence",
+      "domain": "Embodied Synchronization, Causal Arrival Lags & Interpolation Bounds (cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_time_consistent_sync/NOTE.md",
+      "summary": "Verifies causal sensor arrival lags delta_t >= 0, synchronization skew identity |dt_i - dt_j| = |t_j - t_i|, and causal interpolation convexity. Py ALL PASS (20cc5defdf11) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "20cc5defdf119fe4c978e7027d34809bdbe873ba6a6313ecc8e06e2f3542a189",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23602",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10435",
+      "title": "Doubling extensions of measures on homogeneous Cantor sets",
+      "domain": "Metric Geometry, Doubling Borel Measures & Homogeneous Cantor Sets (math.MG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_doubling_cantor_measures/NOTE.md",
+      "summary": "Verifies Cantor gap ratio alpha_n = 1 - m_n c_n > 0, positive child branching weights sum q_j = 1 >= eps, and gap boundary doubling slack. Py ALL PASS (c39ca5bbce83) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c39ca5bbce83ffc1ede719a2ba2317a92afbfe4bbec9b90e351211b371cc2242",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23603",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10430",
+      "title": "A Mahalanobis Margin Bound on Task Confusion in Pretrained Class-Incremental Learning: From Infeasibility to Exponential Attenuation",
+      "domain": "Continual Representation Learning & Mahalanobis Task-Confusion Bounds (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_mahalanobis_task_confusion/NOTE.md",
+      "summary": "Verifies pooled-covariance Mahalanobis distance symmetry gamma_ij = gamma_ji >= 0, task prefactor M*C^2*T*(T-1)/(N-1), and kappa relaxation. Py ALL PASS (a5b6d3264352) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a5b6d32643523eb5914296d5e2726534e33d6a46e5e6de2a808a4e09854d6638",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23604",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10429",
+      "title": "Symmetry Reasoning for Lazy Conflict-Based Search in Multi-Agent Path Finding",
+      "domain": "Multi-Agent Path Finding, Symmetry Reasoning & Lazy CBS Soundness (cs.AI, cs.MA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_lazy_cbs_corridor_guard/NOTE.md",
+      "summary": "Verifies corridor exit gap separation >= L + 1 in both disjunctive branches, monotone target barrier suffix blocking, and rectangle barrier geometry. Py ALL PASS (32219209edfe) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "32219209edfebb94ddc87a3a78d884c6b6949c8325209fa0befd1d7def77dd6e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23605",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10428",
+      "title": "Finiteness of Connected Components of the Singular Set for Mean Curvature Flow with Cylindrical Singularities",
+      "domain": "Geometric Flows, Mean Curvature Singularities & Parabolic Scaling (math.DG, math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_mcf_parabolic_distance/NOTE.md",
+      "summary": "Verifies parabolic metric scaling invariance under (lam x, lam^2 t), Huisken rescaled time monotonicity t(tau) = t0 - s(tau)^2 < t0, and d_P symmetry. Py ALL PASS (4f04c3d6bcb4) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "4f04c3d6bcb4b2e51a571d87bbd907bf60df9b90690bee1d19e427206ed48ce7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T19:14:12Z",
-  "total_opportunities": 23732
+  "updated_at": "2026-12-09T19:27:25Z",
+  "total_opportunities": 23737
 }
