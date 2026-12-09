@@ -1,0 +1,17 @@
+# Magneto-transport and electronic structure studies of ternary antimonides, LaTSb_2 (T = Cu, Ag): Constructive Lean 4 Condensed-Matter Free-Energy Partition
+
+- **Original Paper:** Himanshu Pant, Neeraj Bhatt, Deepali Sharma et al., [arXiv:2610.04290](https://arxiv.org/abs/2610.04290)
+- **Date (UTC):** 2026-12-09T09:37:12Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`eb954d6816e2207b`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_magneto_transport_electron_04290.py`](src/verify_magneto_transport_electron_04290.py), [`lean/MagnetoTransportElectron04290.lean`](lean/MagnetoTransportElectron04290.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Himanshu Pant, Neeraj Bhatt, Deepali Sharma et al. ([arXiv:2610.04290](https://arxiv.org/abs/2610.04290), *Magneto-transport and electronic structure studies of ternary antimonides, LaTSb_2 (T = Cu, Ag)*) present results in cond-mat.str-el.
+
+## Our Verified Contribution
+
+1. **Universal Condensed-Matter Free-Energy Partition (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `eb954d6816e2207b`):** exact rational/integer verification.

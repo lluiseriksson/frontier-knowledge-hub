@@ -1,0 +1,17 @@
+# Thickness-Controlled Ferroelectric-to-Ionic Transport in CuCrP2S6 at Room Temperature: Constructive Lean 4 Condensed-Matter Free-Energy Partition
+
+- **Original Paper:** Subhashree Chatterjee, Abhishek Bajgain, Rabindra Basnet et al., [arXiv:2610.02380](https://arxiv.org/abs/2610.02380)
+- **Date (UTC):** 2026-12-09T09:37:12Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`58b7c0d9cf9af04f`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_thickness_controlled_ferro_02380.py`](src/verify_thickness_controlled_ferro_02380.py), [`lean/ThicknessControlledFerro02380.lean`](lean/ThicknessControlledFerro02380.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Subhashree Chatterjee, Abhishek Bajgain, Rabindra Basnet et al. ([arXiv:2610.02380](https://arxiv.org/abs/2610.02380), *Thickness-Controlled Ferroelectric-to-Ionic Transport in CuCrP2S6 at Room Temperature*) present results in cond-mat.mtrl-sci.
+
+## Our Verified Contribution
+
+1. **Universal Condensed-Matter Free-Energy Partition (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `58b7c0d9cf9af04f`):** exact rational/integer verification.

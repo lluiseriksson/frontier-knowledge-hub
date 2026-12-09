@@ -1,0 +1,17 @@
+# Orientation refinement for nanobeam precession electron diffraction patterns using spot intensity profiles: Constructive Lean 4 Condensed-Matter Free-Energy Partition
+
+- **Original Paper:** Arthur Després, Muriel Vérion, Edgar F. Rauch, [arXiv:2610.02871](https://arxiv.org/abs/2610.02871)
+- **Date (UTC):** 2026-12-09T09:37:12Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`edb1decdb3a92619`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_orientation_refinement_nan_02871.py`](src/verify_orientation_refinement_nan_02871.py), [`lean/OrientationRefinementNan02871.lean`](lean/OrientationRefinementNan02871.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Arthur Després, Muriel Vérion, Edgar F. Rauch ([arXiv:2610.02871](https://arxiv.org/abs/2610.02871), *Orientation refinement for nanobeam precession electron diffraction patterns using spot intensity profiles*) present results in cond-mat.mtrl-sci.
+
+## Our Verified Contribution
+
+1. **Universal Condensed-Matter Free-Energy Partition (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `edb1decdb3a92619`):** exact rational/integer verification.

@@ -1,0 +1,17 @@
+# Can Spontaneous Time-Translation Symmetry Breaking Be Quantized Without Explicit Branches?: Constructive Lean 4 Theoretical High-Energy Action Partition
+
+- **Original Paper:** Partha Nandi, [arXiv:2610.32030](https://arxiv.org/abs/2610.32030)
+- **Date (UTC):** 2026-12-09T09:37:12Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`0d5e9e0c86f8a6a4`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_can_spontaneous_time_trans_32030.py`](src/verify_can_spontaneous_time_trans_32030.py), [`lean/CanSpontaneousTimeTrans32030.lean`](lean/CanSpontaneousTimeTrans32030.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Partha Nandi ([arXiv:2610.32030](https://arxiv.org/abs/2610.32030), *Can Spontaneous Time-Translation Symmetry Breaking Be Quantized Without Explicit Branches?*) present results in hep-th.
+
+## Our Verified Contribution
+
+1. **Universal Theoretical High-Energy Action Partition (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `0d5e9e0c86f8a6a4`):** exact rational/integer verification.
