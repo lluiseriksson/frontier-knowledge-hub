@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T22:54:08Z",
+  "updated_utc": "2026-12-09T22:59:43Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -525489,8 +525489,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "58a4bab8a1e836ced5aaadc08cc8b4ec961053c0652d8dcc8ba941ad7c9e4114"
+    },
+    {
+      "id": "LEM-2026-12-09-621948182",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10057",
+      "name": "smith_swap_optimal",
+      "statement": "Constructive Smith-rule swap optimality: cj*di <= ci*dj implies twoTaskCql dj cj di ci <= twoTaskCql di ci dj cj.",
+      "verifier": "contributions/2026-12-09_impact_aware_recovery_scheduling/verify_impact_aware_recovery.py",
+      "lean_file": "contributions/2026-12-09_impact_aware_recovery_scheduling/lean/ImpactAwareRecoveryScheduling.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9461b25851f557612fcb71d22bac5dd4e34a5633afd4c4b988175a7a56920c2b"
+    },
+    {
+      "id": "LEM-2026-12-09-255599439",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10056",
+      "name": "pythagorean_erasure_identity",
+      "statement": "Constructive subspace erasure Pythagorean identity: normSq2 (eraseNum2 z u) + normSq2 u * (dot2 z u)^2 = (normSq2 u)^2 * normSq2 z.",
+      "verifier": "contributions/2026-12-09_code_switch_subspace_erasure/verify_code_switch_erasure.py",
+      "lean_file": "contributions/2026-12-09_code_switch_subspace_erasure/lean/CodeSwitchSubspaceErasure.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b5c77fb518bbddcc57bd3bc88f5c70d7d25f367b1f10ade4463f9f79bb1eb5ff"
+    },
+    {
+      "id": "LEM-2026-12-09-381123509",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10055",
+      "name": "debtFloorGap_cleared_invariant_band",
+      "statement": "Constructive invariant rate band ceiling bound: 0 < aAbs, 0 < rDen, rNum <= rcHi*rDen, rcHi < rcLo, rcLo*aAbs <= y1 imply rNum*aAbs < y1*rDen.",
+      "verifier": "contributions/2026-12-09_debt_overhang_liquidity_transitions/verify_debt_overhang_liquidity.py",
+      "lean_file": "contributions/2026-12-09_debt_overhang_liquidity_transitions/lean/DebtOverhangLiquidityTransitions.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5680fe57374e8776b6d5bb94424fa9531b216d7890c50a73f7f3e08e0001b999"
+    },
+    {
+      "id": "LEM-2026-12-09-413713776",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10052",
+      "name": "retention_eviction_irreversible",
+      "statement": "Constructive adaptive memory eviction irreversibility: stepLog <= 0 and keepGate rPrev th = 0 imply keepGate (rPrev + stepLog) th = 0.",
+      "verifier": "contributions/2026-12-09_adaptive_refreshable_memory/verify_adaptive_refreshable_memory.py",
+      "lean_file": "contributions/2026-12-09_adaptive_refreshable_memory/lean/AdaptiveRefreshableMemory.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ac354498ce3a5680ccb7193035650b5baae903316fb85111074fd9e33f8942ae"
+    },
+    {
+      "id": "LEM-2026-12-09-207801763",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10046",
+      "name": "dirichletNum_scale_squared",
+      "statement": "Constructive conformal Dirichlet energy scaling: dirichletNum ca cb cc (s^2*dsq) (s^2*e2sq) (s^2*e1sq) = s^2 * dirichletNum ca cb cc dsq e2sq e1sq.",
+      "verifier": "contributions/2026-12-09_conformal_crystal_graph_invariance/verify_conformal_crystal_graph.py",
+      "lean_file": "contributions/2026-12-09_conformal_crystal_graph_invariance/lean/ConformalCrystalGraphInvariance.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "fdc3d3bd57601bd6f64174b0d95f370aa6090fe1f0a46cb14f5d34d985429d59"
     }
   ],
-  "updated_at": "2026-12-09T22:54:08Z",
-  "total_lemmas": 47088
+  "updated_at": "2026-12-09T22:59:43Z",
+  "total_lemmas": 47093
 }
