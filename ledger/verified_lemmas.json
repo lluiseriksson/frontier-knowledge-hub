@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T22:06:57Z",
+  "updated_utc": "2026-12-09T22:12:00Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -515279,8 +515279,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "90d3d6f119e0c4ccfccea3bd4812b8865ce0597ddf90b1dbb1a7947970e20d1e"
+    },
+    {
+      "id": "LEM-2026-12-09-932344653",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10138",
+      "name": "orbit_double_even_for_odd_q",
+      "statement": "Constructive PSL(2,q) odd-q unipotent orbit divisibility: (2*k + 1)^2 - 1 = 4*k^2 + 4*k.",
+      "verifier": "contributions/2026-12-09_psl2_arc_transitive_digraph/verify_psl2_arc_transitive_digraph.py",
+      "lean_file": "contributions/2026-12-09_psl2_arc_transitive_digraph/lean/Psl2ArcTransitiveDigraph.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1cded5f9546184b0bb01094dd598bed242bf3348e9c4e87166c6220fff031fb8"
+    },
+    {
+      "id": "LEM-2026-12-09-534453951",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10134",
+      "name": "threshold_clip_in_range",
+      "statement": "Constructive LTN saturation invariant: 0 <= m implies 0 <= thresholdClip x m <= m.",
+      "verifier": "contributions/2026-12-09_ltn_stability_counterexample/verify_ltn_stability_counterexample.py",
+      "lean_file": "contributions/2026-12-09_ltn_stability_counterexample/lean/LtnStabilityCounterexample.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a79742f89105c5a904982bb541f5273190dea775d231bed20750b2f8c5d7f6ff"
+    },
+    {
+      "id": "LEM-2026-12-09-852062943",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10132",
+      "name": "conservative_mass_three_cells",
+      "statement": "Constructive finite-volume discrete mass conservation over zero-flux boundaries: sum of cell flux updates equals sum of initial masses.",
+      "verifier": "contributions/2026-12-09_nonlocal_pme_finite_volume/verify_nonlocal_pme_finite_volume.py",
+      "lean_file": "contributions/2026-12-09_nonlocal_pme_finite_volume/lean/NonlocalPmeFiniteVolume.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5091d786466a94196c7de33a613c4904d782fc31a8462606176c9e6d0f725b41"
+    },
+    {
+      "id": "LEM-2026-12-09-225746861",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10128",
+      "name": "symp_transvection_preserves",
+      "statement": "Constructive polarized symplectic transvection invariance: sympForm2 d (x1 + m*x2) x2 (y1 + m*y2) y2 = sympForm2 d x1 x2 y1 y2.",
+      "verifier": "contributions/2026-12-09_cyclic_triple_cover_prym/verify_cyclic_triple_cover_prym.py",
+      "lean_file": "contributions/2026-12-09_cyclic_triple_cover_prym/lean/CyclicTripleCoverPrym.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "366a7c2df733e7c29a045ffaf70e088a21decd431634f4302345d8f3ed027386"
+    },
+    {
+      "id": "LEM-2026-12-09-189616597",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10126",
+      "name": "lead_q_exp_superadditive",
+      "statement": "Constructive motivic Q-degree superadditivity: leadQExp n1 delta + leadQExp n2 delta <= leadQExp (n1 + n2) delta.",
+      "verifier": "contributions/2026-12-09_motivic_plane_branch_quot/verify_motivic_plane_branch_quot.py",
+      "lean_file": "contributions/2026-12-09_motivic_plane_branch_quot/lean/MotivicPlaneBranchQuot.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "be1989350dc32805142589492753f32f14e4525bf5031ad7b7315ccf41edcd31"
     }
   ],
-  "updated_at": "2026-12-09T22:06:57Z",
-  "total_lemmas": 46163
+  "updated_at": "2026-12-09T22:12:00Z",
+  "total_lemmas": 46168
 }

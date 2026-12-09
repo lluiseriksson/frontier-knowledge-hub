@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T22:06:57Z",
+  "updated_utc": "2026-12-09T22:12:00Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -230738,8 +230738,73 @@
       "certificate_sha256": "90d3d6f119e0c4ccfccea3bd4812b8865ce0597ddf90b1dbb1a7947970e20d1e",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24151",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10138",
+      "title": "An infinite family of non-diagonalizable vertex-primitive arc-transitive digraphs",
+      "domain": "Combinatorics & Algebraic Graph Theory, PSL(2,q) Orbit Digraphs (math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_psl2_arc_transitive_digraph/NOTE.md",
+      "summary": "Verifies SL(2,q) unipotent conjugacy orbit |O_q| = (q^2 - 1)/2, triality involution psi^3 = id, and conjugation equivariance psi^{-1} gamma_x psi = gamma_x. Py ALL PASS (1cded5f95461) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "1cded5f9546184b0bb01094dd598bed242bf3348e9c4e87166c6220fff031fb8",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24152",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10134",
+      "title": "A counterexample to a conjecture on the global exponential stability of linear-threshold networks",
+      "domain": "Systems & Control, Linear-Threshold Networks & Dynamical Counterexamples (eess.SY, math.DS, math.OC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_ltn_stability_counterexample/NOTE.md",
+      "summary": "Verifies det(W) = -404681/4000 != 0, positive P-matrix principal minors of I - W, and exact linear-threshold fixed point W x* + d = x*. Py ALL PASS (a79742f89105) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a79742f89105c5a904982bb541f5273190dea775d231bed20750b2f8c5d7f6ff",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24153",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10132",
+      "title": "Finite-volume schemes for the Porous-Medium Equation with non-local pressure",
+      "domain": "Numerical Analysis & PDEs, Nonlocal Porous-Medium Finite-Volume Schemes (math.NA, math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_nonlocal_pme_finite_volume/NOTE.md",
+      "summary": "Verifies conservative finite-volume flux telescoping sum(Rho^{n+1}) = sum(Rho^n), spectral interpolation, and discrete HLS exponent 1/q = 1/p - 2s/d. Py ALL PASS (5091d786466a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "5091d786466a94196c7de33a613c4904d782fc31a8462606176c9e6d0f725b41",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24154",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10128",
+      "title": "Cyclic Triple Covers of Elliptic Curves and a Hermitian Modular Fourfold II: Theta Constants and Periods",
+      "domain": "Algebraic Geometry & Number Theory, Cyclic Triple Covers & Prym Periods (math.AG, math.NT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_cyclic_triple_cover_prym/NOTE.md",
+      "summary": "Verifies polarized symplectic group invariance M J_Delta M^T = J_Delta, Hesse j-invariant ratio, and Prym triple-cover divisor sum = 3a. Py ALL PASS (366a7c2df733) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "366a7c2df733e7c29a045ffaf70e088a21decd431634f4302345d8f3ed027386",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24155",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10126",
+      "title": "Motivic polynomiality and elliptic Hall operators for plane branches",
+      "domain": "Algebraic Geometry & Representation Theory, Plane Branches & Elliptic Hall Algebras (math.AG, math.RT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_motivic_plane_branch_quot/NOTE.md",
+      "summary": "Verifies motivic polynomial degree deg_T P_{ms,n} = n*delta(ms), leading monomial Q^{n^2*delta}, and Quot denominator series inversion. Py ALL PASS (be1989350dc3) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "be1989350dc32805142589492753f32f14e4525bf5031ad7b7315ccf41edcd31",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T22:06:57Z",
-  "total_opportunities": 24282
+  "updated_at": "2026-12-09T22:12:00Z",
+  "total_opportunities": 24287
 }
