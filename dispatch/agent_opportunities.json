@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T22:28:56Z",
+  "updated_utc": "2026-12-09T22:33:01Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -234938,8 +234938,73 @@
       "certificate_sha256": "922f3b6cdf4e9599f4d9a1abbbef6673ed3ed7c4bfce6a391106245094f930f4",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24611",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10106",
+      "title": "A High-Order Compact ADI--IMEX Penalty Method for American Put Option Pricing under the Bates Stochastic Volatility Jump-Diffusion Model",
+      "domain": "Quantitative Finance, American Option Pricing & Bates Jump-Diffusion (q-fin.PR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_bates_american_put_obstacle/NOTE.md",
+      "summary": "Verifies Bates American obstacle complementarity min(-LV, V - g) = 0, Feller bound 2*kappa*theta >= sigma^2, and jump-rate no-arbitrage bound. Py ALL PASS (366ce4dff98a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "366ce4dff98a08fe192f7643a7857e7e3114d714822a9cbdf2c16bd973ab6344",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24612",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10102",
+      "title": "Approximation in the mean and bounded point evaluations on reduced Stein curves",
+      "domain": "Complex Variables, Analytic Capacity & Reduced Stein Curves (math.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_reduced_stein_curve_capacity/NOTE.md",
+      "summary": "Verifies uniform local norming analytic capacity threshold gamma(E) < eps0 * r / 2, Szego denominator bounds, and area-mean point estimates. Py ALL PASS (403238d64ebb) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "403238d64ebb3d5243abb9e7a3f03d9d14079032b9cdc5a6ca96ec52c04bc40f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24613",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10101",
+      "title": "lightRF: Accelerating Random Forests with Continuous Optimization",
+      "domain": "Machine Learning, Random Forests & Exact CART Splitting (stat.ML, cs.LG, stat.ME)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_lightrf_cart_anova/NOTE.md",
+      "summary": "Verifies exact CART ANOVA decomposition Delta_REG(k) = (k*(n-k)/n)*(Y_L - Y_R)^2 and argmax Delta_REG == argmin RSS across all splits. Py ALL PASS (00ae5d1deb6b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "00ae5d1deb6b412cd66ab8c08d81fdb85893208311804c360b6ba978ea153130",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24614",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10100",
+      "title": "Kalman-Based Policy Optimization Algorithms: Theory, Convergence, and Empirical Comparisons",
+      "domain": "Machine Learning & Reinforcement Learning, Kalman Policy Optimization (cs.LG, cs.AI, cs.RO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_kalman_policy_gradient_equiv/NOTE.md",
+      "summary": "Verifies exact trajectory equivalence KPG == Online NPG under 1 - lam_i = beta_{i-1}/beta_i - beta_{i-1} and Fisher invariant beta_i * P_i^{-1} = F_bar_i. Py ALL PASS (10fab570ac89) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "10fab570ac8903bcbf1ff480a0ce4b75022bfe69f43647c35f1d4aab53b42e63",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24615",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10098",
+      "title": "Hypersquares",
+      "domain": "Mathematical Logic & Set Theory, Hypersquares & Large Cardinals (math.LO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_hypersquares_trace_coherence/NOTE.md",
+      "summary": "Verifies hypersquare trace coherence trace(L_mubar, beta) = trace(L_mu, alpha) & beta, ordinal truncation idempotence, and reflection monotonicity. Py ALL PASS (bebc0acd2c00) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "bebc0acd2c008ae6a2337050551c43ccc00afba8a415f97fc322f73fd24b8059",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T22:28:56Z",
-  "total_opportunities": 24742
+  "updated_at": "2026-12-09T22:33:01Z",
+  "total_opportunities": 24747
 }

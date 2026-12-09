@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T22:28:56Z",
+  "updated_utc": "2026-12-09T22:33:01Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -525249,8 +525249,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "922f3b6cdf4e9599f4d9a1abbbef6673ed3ed7c4bfce6a391106245094f930f4"
+    },
+    {
+      "id": "LEM-2026-12-09-571405866",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10106",
+      "name": "feller_positivity_nonneg",
+      "statement": "Constructive Bates volatility Feller boundary: sig^2 <= 2*kappa*theta implies 0 <= fellerMargin kappa theta sig.",
+      "verifier": "contributions/2026-12-09_bates_american_put_obstacle/verify_bates_american_put_obstacle.py",
+      "lean_file": "contributions/2026-12-09_bates_american_put_obstacle/lean/BatesAmericanPutObstacle.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "366ce4dff98a08fe192f7643a7857e7e3114d714822a9cbdf2c16bd973ab6344"
+    },
+    {
+      "id": "LEM-2026-12-09-498026072",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10102",
+      "name": "capacity_norming_gap_pos",
+      "statement": "Constructive uniform local norming slack: gammaE2 < eps0 * r implies 0 < capacityThreshNum eps0 r - gammaE2.",
+      "verifier": "contributions/2026-12-09_reduced_stein_curve_capacity/verify_reduced_stein_curve_capacity.py",
+      "lean_file": "contributions/2026-12-09_reduced_stein_curve_capacity/lean/ReducedSteinCurveCapacity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "403238d64ebb3d5243abb9e7a3f03d9d14079032b9cdc5a6ca96ec52c04bc40f"
+    },
+    {
+      "id": "LEM-2026-12-09-696216707",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10101",
+      "name": "split_weight_quarter_bound",
+      "statement": "Constructive CART split-weight quadratic bound: 4 * (k * (n - k)) <= n * n.",
+      "verifier": "contributions/2026-12-09_lightrf_cart_anova/verify_lightrf_cart_anova.py",
+      "lean_file": "contributions/2026-12-09_lightrf_cart_anova/lean/LightRfCartAnova.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "00ae5d1deb6b412cd66ab8c08d81fdb85893208311804c360b6ba978ea153130"
+    },
+    {
+      "id": "LEM-2026-12-09-426037445",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10100",
+      "name": "fisher_convex_bounds",
+      "statement": "Constructive Online NPG Fisher envelope: 0 <= b <= den and fPrev <= fHat imply den*fPrev <= onlineFisherNum (den - b) fPrev b fHat <= den*fHat.",
+      "verifier": "contributions/2026-12-09_kalman_policy_gradient_equiv/verify_kalman_policy_gradient_equiv.py",
+      "lean_file": "contributions/2026-12-09_kalman_policy_gradient_equiv/lean/KalmanPolicyGradientEquiv.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "10fab570ac8903bcbf1ff480a0ce4b75022bfe69f43647c35f1d4aab53b42e63"
+    },
+    {
+      "id": "LEM-2026-12-09-237034690",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10098",
+      "name": "trace_cap_idempotent",
+      "statement": "Constructive hypersquare ordinal cap idempotence: capTruncation (capTruncation g alpha) alpha = capTruncation g alpha.",
+      "verifier": "contributions/2026-12-09_hypersquares_trace_coherence/verify_hypersquares_trace_coherence.py",
+      "lean_file": "contributions/2026-12-09_hypersquares_trace_coherence/lean/HypersquaresTraceCoherence.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "bebc0acd2c008ae6a2337050551c43ccc00afba8a415f97fc322f73fd24b8059"
     }
   ],
-  "updated_at": "2026-12-09T22:28:56Z",
-  "total_lemmas": 47068
+  "updated_at": "2026-12-09T22:33:01Z",
+  "total_lemmas": 47073
 }
