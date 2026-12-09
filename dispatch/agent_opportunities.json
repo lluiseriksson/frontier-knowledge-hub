@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T13:02:56Z",
+  "updated_utc": "2026-12-09T13:24:39Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -215157,8 +215157,73 @@
       "certificate_sha256": "15800f8fffe3cc02eb4f3fc8bf9554e6446d01c0d0c67c73974ce57ebc497a83",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22227",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10820",
+      "title": "SafeSG: Detect Late, Repair Early with Scene Graphs for Safer Next-Scale Autoregressive Image Generation",
+      "domain": "Safe Scene-Graph Autoregressive Image Generation (cs.CV, cs.AI, cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_safesg_contrast_margin/NOTE.md",
+      "summary": "Verifies dual-view cosine contrast gap safety margins, antisymmetric harmful/benign reflection, and temperature scaling monotonicity. Py ALL PASS (92520ad04ba3) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "92520ad04ba34c970342e90daba7eb3ba3e2269958e26d01331a8f6e588563b9",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22228",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10818",
+      "title": "Weak ferromagnetism in altermagnets with hexagonal structure",
+      "domain": "Hexagonal Altermagnets & Spin-Orbit Splitting (cond-mat.str-el)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_hex_altermagnet_splitting/NOTE.md",
+      "summary": "Verifies hexagonal d-wave altermagnet modulus identity (2*kx*ky)^2 + (kx^2-ky^2)^2 = (kx^2+ky^2)^2 and inversion-even parity. Py ALL PASS (01ea1462674e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "01ea1462674e10e27380991ee3aa290ed22b17c66ab16d981de56daf39ca07a7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22229",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10817",
+      "title": "Verifying and Repairing LLM Reasoning When Step Dependencies Are Uncertain",
+      "domain": "Uncertain LLM Dependency Verification & Rollback Bounds (cs.CL)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_uncertain_dag_reach_bound/NOTE.md",
+      "summary": "Verifies noisy-OR DAG reachability upper envelope r_hat in [0,1], union-bound miss risk <= sum r_hat, and submodular coverage gain. Py ALL PASS (266c0129bfa6) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "266c0129bfa6711f0c8eb4baf317336efee016910c0342598fa7013f53faa704",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22230",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10816",
+      "title": "Distance scaling and scalar interference in pulsar timing correlations from a massive stochastic gravitational-wave background",
+      "domain": "Massive Stochastic GW-Background PTA Correlations (gr-qc)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_pta_massive_gw_gram_bound/NOTE.md",
+      "summary": "Verifies breathing-longitudinal Gram Cauchy-Schwarz |Gamma^{BL}|^2 <= Gamma^{BB}*Gamma^{LL}, AM-GM auto bound, and subluminal dispersion. Py ALL PASS (8493dd2d86cc) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "8493dd2d86cc1e075c91c4bf6dda53badc5250dee0df6e8e3a82db28f2cac9c9",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22231",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10815",
+      "title": "Multiple root cause discovery via iterative residual screening",
+      "domain": "Multiple Root-Cause Discovery & Cholesky Equi-Residuals (stat.ME, cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_root_cause_cholesky_residual/NOTE.md",
+      "summary": "Verifies triangular Cholesky residual peeling (mu_k - sum_{j<k} B_{kj} mu_j) = delta_k and non-root residual annihilation. Py ALL PASS (043d50a752db) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "043d50a752dbbf6a4e4dc0855c0a1125021a15f5cd81b4bf6b25ac53cc8d781f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T13:02:56Z",
-  "total_opportunities": 22673
+  "updated_at": "2026-12-09T13:24:39Z",
+  "total_opportunities": 22678
 }

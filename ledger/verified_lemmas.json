@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T13:02:56Z",
+  "updated_utc": "2026-12-09T13:24:39Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -482631,8 +482631,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "15800f8fffe3cc02eb4f3fc8bf9554e6446d01c0d0c67c73974ce57ebc497a83"
+    },
+    {
+      "id": "LEM-2026-12-09-366374615",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10820",
+      "name": "avgBound2_symm_complement",
+      "statement": "Constructive dual-view complementary reflection symmetry avgBound2(p1,p2) + avgBound2(s-p1,s-p2) = 2*s.",
+      "verifier": "contributions/2026-12-09_safesg_contrast_margin/verify_safesg_contrast_margin.py",
+      "lean_file": "contributions/2026-12-09_safesg_contrast_margin/lean/SafeSgContrastMargin.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "92520ad04ba34c970342e90daba7eb3ba3e2269958e26d01331a8f6e588563b9"
+    },
+    {
+      "id": "LEM-2026-12-09-736886833",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10818",
+      "name": "inPlaneSq_eq_rad4",
+      "statement": "Exact hexagonal altermagnet spin-splitting modulus identity (2*kx*ky)^2 + (kx^2-ky^2)^2 = (kx^2+ky^2)^2.",
+      "verifier": "contributions/2026-12-09_hex_altermagnet_splitting/verify_hex_altermagnet_splitting.py",
+      "lean_file": "contributions/2026-12-09_hex_altermagnet_splitting/lean/HexAltermagnetSplitting.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "01ea1462674e10e27380991ee3aa290ed22b17c66ab16d981de56daf39ca07a7"
+    },
+    {
+      "id": "LEM-2026-12-09-653906471",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10817",
+      "name": "reachCombine_le_sum_bound",
+      "statement": "Constructive noisy-OR union upper bound 1 - (1-p1)*(1-p2) <= p1 + p2 for non-negative edge probabilities.",
+      "verifier": "contributions/2026-12-09_uncertain_dag_reach_bound/verify_uncertain_dag_reach_bound.py",
+      "lean_file": "contributions/2026-12-09_uncertain_dag_reach_bound/lean/UncertainDagReachBound.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "266c0129bfa6711f0c8eb4baf317336efee016910c0342598fa7013f53faa704"
+    },
+    {
+      "id": "LEM-2026-12-09-501058877",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10816",
+      "name": "gramDet_rank1",
+      "statement": "Constructive rank-1 saturation of breathing-longitudinal PTA Gram determinant gramDet(a^2, b^2, a*b) = 0.",
+      "verifier": "contributions/2026-12-09_pta_massive_gw_gram_bound/verify_pta_massive_gw_gram_bound.py",
+      "lean_file": "contributions/2026-12-09_pta_massive_gw_gram_bound/lean/PtaMassiveGwGramBound.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "8493dd2d86cc1e075c91c4bf6dda53badc5250dee0df6e8e3a82db28f2cac9c9"
+    },
+    {
+      "id": "LEM-2026-12-09-800321730",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10815",
+      "name": "screenRes_exact_peel",
+      "statement": "Exact Cholesky triangular residual recovery screenRes(b10*mu0 + delta1, b10, mu0) = delta1 with zero non-root leakage.",
+      "verifier": "contributions/2026-12-09_root_cause_cholesky_residual/verify_root_cause_cholesky_residual.py",
+      "lean_file": "contributions/2026-12-09_root_cause_cholesky_residual/lean/RootCauseCholeskyResidual.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "043d50a752dbbf6a4e4dc0855c0a1125021a15f5cd81b4bf6b25ac53cc8d781f"
     }
   ],
-  "updated_at": "2026-12-09T13:02:56Z",
-  "total_lemmas": 43220
+  "updated_at": "2026-12-09T13:24:39Z",
+  "total_lemmas": 43225
 }
