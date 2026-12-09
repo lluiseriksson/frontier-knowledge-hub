@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T14:37:10Z",
+  "updated_utc": "2026-12-09T14:53:53Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -483051,8 +483051,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "774ad7d91c0b58c2cc7b32d6f0a7a31a8042aebf5e3fb22c19ace6de4a620e9d"
+    },
+    {
+      "id": "LEM-2026-12-09-921999324",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10758",
+      "name": "asym_le_avg",
+      "statement": "Constructive spinoptics helicity asymmetry bound sigAsym2(sP, sM) <= sigAvg2(sP, sM) for nonnegative sM.",
+      "verifier": "contributions/2026-12-09_kerr_spinoptics_shadow_area/verify_kerr_spinoptics_shadow_area.py",
+      "lean_file": "contributions/2026-12-09_kerr_spinoptics_shadow_area/lean/KerrSpinopticsShadowArea.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2ae98d14d797a882149a8c30f607c09faeb22e2d9f9bf9484741c57308835453"
+    },
+    {
+      "id": "LEM-2026-12-09-828891681",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10757",
+      "name": "abel3_identity",
+      "statement": "Constructive discrete judge order-statistic Abel summation identity expQ3 = abel3 with geometric ceiling bound.",
+      "verifier": "contributions/2026-12-09_best_of_n_discrete_judges/verify_best_of_n_discrete_judges.py",
+      "lean_file": "contributions/2026-12-09_best_of_n_discrete_judges/lean/BestOfNDiscreteJudges.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "4098c2706de7674de50e87d8ace21a8c119be243fb5ae5c52e3f0c5ed3123500"
+    },
+    {
+      "id": "LEM-2026-12-09-534691673",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10752",
+      "name": "xor_centered_inconsistent",
+      "statement": "Constructive Minsky-Papert refutation: diagonal sum invariance forces False under simultaneous XOR corner separation.",
+      "verifier": "contributions/2026-12-09_affine_xor_impossibility_quadro/verify_affine_xor_impossibility_quadro.py",
+      "lean_file": "contributions/2026-12-09_affine_xor_impossibility_quadro/lean/AffineXorImpossibilityQuadro.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2213e9ddd8b38f4bf82bb46be6069f269fb3d3931a9b9b101261de80d5f1d780"
+    },
+    {
+      "id": "LEM-2026-12-09-753433890",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10751",
+      "name": "laguerre_rearrangement",
+      "statement": "Constructive Laguerre facet optimality rearrangement (a - b)*(y - yp) <= 0 from costFn minimality inequalities.",
+      "verifier": "contributions/2026-12-09_tropical_balanced_laguerre_cell/verify_tropical_balanced_laguerre_cell.py",
+      "lean_file": "contributions/2026-12-09_tropical_balanced_laguerre_cell/lean/TropicalBalancedLaguerreCell.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1598e69fcb0e735cef69e1e8c5c1cbc679e30931660663134121137c42f53200"
+    },
+    {
+      "id": "LEM-2026-12-09-879405703",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10750",
+      "name": "gate_weight_monotone_gamma",
+      "statement": "Constructive convex gating monotonicity gateWeight(s, g2, g) <= gateWeight(s, g1, g) for g1 <= g2 and g <= s.",
+      "verifier": "contributions/2026-12-09_p2lane_polar_gating_bounds/verify_p2lane_polar_gating_bounds.py",
+      "lean_file": "contributions/2026-12-09_p2lane_polar_gating_bounds/lean/P2LanePolarGatingBounds.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "536bba92ed476c1e62c8f8bbb2aefea62c97d3bbb80d983a4d049b206ce268ba"
     }
   ],
-  "updated_at": "2026-12-09T14:37:10Z",
-  "total_lemmas": 43255
+  "updated_at": "2026-12-09T14:53:53Z",
+  "total_lemmas": 43260
 }

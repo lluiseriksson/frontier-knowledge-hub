@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T14:37:10Z",
+  "updated_utc": "2026-12-09T14:53:53Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -215612,8 +215612,73 @@
       "certificate_sha256": "774ad7d91c0b58c2cc7b32d6f0a7a31a8042aebf5e3fb22c19ace6de4a620e9d",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22262",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10758",
+      "title": "Spinoptics and the effective shadow area of a Kerr black hole",
+      "domain": "Kerr Black Hole Spinoptics & Shadow Asymmetry (gr-qc)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_kerr_spinoptics_shadow_area/NOTE.md",
+      "summary": "Verifies helicity shadow asymmetry |Sigma_o| <= Sigma_avg, partial-wave spin weighting, and cos(i) inclination scaling. Py ALL PASS (2ae98d14d797) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "2ae98d14d797a882149a8c30f607c09faeb22e2d9f9bf9484741c57308835453",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22263",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10757",
+      "title": "Best-of-N Selection with Discrete Judges: Exact Analysis and Rubric Design",
+      "domain": "Best-of-N Discrete Judge Selection & Rubric Ceilings (stat.ML, cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_best_of_n_discrete_judges/NOTE.md",
+      "summary": "Verifies exact discrete order-statistic Abel summation identity, [mu_0, mu_M] enclosure, and (1 - q)^N convergence ceiling. Py ALL PASS (4098c2706de7) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "4098c2706de7674de50e87d8ace21a8c119be243fb5ae5c52e3f0c5ed3123500",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22264",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10752",
+      "title": "Machine-Checked Single-Seed Procedural XOR and Complete Two-Input Boolean Expressivity in Lean 4",
+      "domain": "Affine XOR/XNOR Impossibility & Complex Quadratic Maps (cs.LG, cs.LO, cs.NE)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_affine_xor_impossibility_quadro/NOTE.md",
+      "summary": "Verifies Minsky-Papert affine XOR/XNOR impossibility on both {-1,+1}^2 and {0,1}^2 with sharp 3/4 ceiling and z^2 + c norm identity. Py ALL PASS (2213e9ddd8b3) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "2213e9ddd8b38f4bf82bb46be6069f269fb3d3931a9b9b101261de80d5f1d780",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22265",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10751",
+      "title": "Balanced metric potentials at the large complex structure limit",
+      "domain": "Balanced Metric Potentials & Tropical Laguerre Cells (math.DG, hep-th, math.AG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_tropical_balanced_laguerre_cell/NOTE.md",
+      "summary": "Verifies Laguerre cell subgradient rearrangement (a - b).(y - y') <= 0, nonneg tropical excess h_a >= 0, and n=3 projective monomial count 3*k. Py ALL PASS (1598e69fcb0e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "1598e69fcb0e735cef69e1e8c5c1cbc679e30931660663134121137c42f53200",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22266",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10750",
+      "title": "P2Lane: Perspective-Guided Adaptive Polar Modeling for Monocular 3D Lane Detection",
+      "domain": "Perspective-Guided Polar Feature Gating (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_p2lane_polar_gating_bounds/NOTE.md",
+      "summary": "Verifies convex feature gating weight (1 - gamma) + gamma * g in [1 - gamma, 1] subset [0, 1] and polar squared-norm symmetries. Py ALL PASS (536bba92ed47) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "536bba92ed476c1e62c8f8bbb2aefea62c97d3bbb80d983a4d049b206ce268ba",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T14:37:10Z",
-  "total_opportunities": 22708
+  "updated_at": "2026-12-09T14:53:53Z",
+  "total_opportunities": 22713
 }
