@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T21:48:20Z",
+  "updated_utc": "2026-12-09T21:57:20Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -230543,8 +230543,73 @@
       "certificate_sha256": "e6955395761039bd15913aed3c72c98127e9757dcec255e7cf21f233a2809916",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24136",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10178",
+      "title": "Prefill Does Not Need the Full FFN",
+      "domain": "Computation and Language & Machine Learning, FFN Sparsity (cs.CL, cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_prefill_ffn_flops_savings/NOTE.md",
+      "summary": "Verifies prefill FFN FLOPs savings S_FFN = (1 - omega/P)*(1 - rho_bar), layerwise uniform/adaptive sparsity regularizers, and Jensen bound. Py ALL PASS (c6359c763636) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c6359c763636a403b56e7e56d595522428e9c06af4e461fac3daf4e51133f4ee",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24137",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10172",
+      "title": "On the Konig-Egervary Theorem for Even-Order Paths in Graphs without Short Cycles",
+      "domain": "Combinatorics, Graph Packing & Transversal Theory (math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_even_path_konig_egervary/NOTE.md",
+      "summary": "Verifies even-order path k = 2s >= 4 Konig-Egervary duality nu_k = tau_k, modular label recurrence mod k, height monotonicity, and Hall check. Py ALL PASS (573d69cd9840) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "573d69cd9840fab59053d90017a653ec229460782a46832098fc4695c22daf08",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24138",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10170",
+      "title": "Bayesian constraints on baryon stopping and quark deconfinement from net-proton fluctuations",
+      "domain": "Nuclear Theory, Net-Proton Fluctuations & Baryon Stopping (nucl-th)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_baryon_stopping_cumulants/NOTE.md",
+      "summary": "Verifies binomial baryon-stopping cumulants kappa_1..kappa_4, kurtosis identity kappa_4 = kappa_2*(1 - 6*kappa_2/B_s), and deconfinement mixing. Py ALL PASS (7fc04fccce60) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "7fc04fccce60a4f6bcaf2346701adb49ade6370a9259706efaa29876a28cf2e2",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24139",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10166",
+      "title": "Spherical sources from derived quotients",
+      "domain": "Algebraic Geometry & Representation Theory, Derived Quotients (math.AG, math.RT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_derived_quotient_spherical_shift/NOTE.md",
+      "summary": "Verifies L_r = tau_{>=1-r} Q truncation bounds, spherical twist-cotwist shift Tw_H H ~ H Cotw_H[2], and composite cotwist triangles. Py ALL PASS (1a3cbfdd44d8) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "1a3cbfdd44d8440e2d4a39694f95fc3e66557595f50a7b73d22402de85d1aaa9",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24140",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10164",
+      "title": "Birational descent of perfectoid purity",
+      "domain": "Algebraic Geometry, Perfectoid Purity & Formal Descent (math.AG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_perfectoid_purity_birational_descent/NOTE.md",
+      "summary": "Verifies graded local-global comparison sigma_perfd^gr(R)_n = S^0_pfd(X, O_X(nL)) and ind-split left-factor cancellation. Py ALL PASS (0342b5ef7335) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "0342b5ef73354e14fe649d2d587e1729888c70017d32ad9d4fce3ac4e58b5d17",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T21:48:20Z",
-  "total_opportunities": 24267
+  "updated_at": "2026-12-09T21:57:20Z",
+  "total_opportunities": 24272
 }

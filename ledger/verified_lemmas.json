@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T21:48:20Z",
+  "updated_utc": "2026-12-09T21:57:20Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -515099,8 +515099,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "e6955395761039bd15913aed3c72c98127e9757dcec255e7cf21f233a2809916"
+    },
+    {
+      "id": "LEM-2026-12-09-190576513",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10178",
+      "name": "cost_identity",
+      "statement": "Constructive prefill FFN FLOPs savings identity: prefillFullCost p dff s - prefillSlimCost p omega dff s r = dff * ((p - omega) * (s - r)).",
+      "verifier": "contributions/2026-12-09_prefill_ffn_flops_savings/verify_prefill_ffn_flops_savings.py",
+      "lean_file": "contributions/2026-12-09_prefill_ffn_flops_savings/lean/PrefillFfnFlopsSavings.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c6359c763636a403b56e7e56d595522428e9c06af4e461fac3daf4e51133f4ee"
+    },
+    {
+      "id": "LEM-2026-12-09-314765566",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10172",
+      "name": "disjoint_union_ke_gap",
+      "statement": "Constructive Konig-Egervary duality gap additivity: keGap (tau1 + tau2) (nu1 + nu2) = keGap tau1 nu1 + keGap tau2 nu2.",
+      "verifier": "contributions/2026-12-09_even_path_konig_egervary/verify_even_path_konig_egervary.py",
+      "lean_file": "contributions/2026-12-09_even_path_konig_egervary/lean/EvenPathKonigEgervary.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "573d69cd9840fab59053d90017a653ec229460782a46832098fc4695c22daf08"
+    },
+    {
+      "id": "LEM-2026-12-09-593866167",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10170",
+      "name": "kappa2_quarter_bound",
+      "statement": "Constructive variance bound for binomial baryon stopping: 4 * (a * (d - a)) <= d * d for all Int a d.",
+      "verifier": "contributions/2026-12-09_baryon_stopping_cumulants/verify_baryon_stopping_cumulants.py",
+      "lean_file": "contributions/2026-12-09_baryon_stopping_cumulants/lean/BaryonStoppingCumulants.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "7fc04fccce60a4f6bcaf2346701adb49ade6370a9259706efaa29876a28cf2e2"
+    },
+    {
+      "id": "LEM-2026-12-09-259181686",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10166",
+      "name": "twist_cotwist_image_identity",
+      "statement": "Constructive spherical functor degree shift identity: cotwShiftFromTwist (cotwShift + 2) = cotwShift.",
+      "verifier": "contributions/2026-12-09_derived_quotient_spherical_shift/verify_derived_quotient_spherical_shift.py",
+      "lean_file": "contributions/2026-12-09_derived_quotient_spherical_shift/lean/DerivedQuotientSphericalShift.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1a3cbfdd44d8440e2d4a39694f95fc3e66557595f50a7b73d22402de85d1aaa9"
+    },
+    {
+      "id": "LEM-2026-12-09-558081651",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10164",
+      "name": "ind_split_defect_additive",
+      "statement": "Constructive ind-split left-factor rank telescoping identity: indSplitDefect n m + indSplitDefect p n = indSplitDefect p m.",
+      "verifier": "contributions/2026-12-09_perfectoid_purity_birational_descent/verify_perfectoid_purity_birational_descent.py",
+      "lean_file": "contributions/2026-12-09_perfectoid_purity_birational_descent/lean/PerfectoidPurityBirationalDescent.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0342b5ef73354e14fe649d2d587e1729888c70017d32ad9d4fce3ac4e58b5d17"
     }
   ],
-  "updated_at": "2026-12-09T21:48:20Z",
-  "total_lemmas": 46148
+  "updated_at": "2026-12-09T21:57:20Z",
+  "total_lemmas": 46153
 }
