@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T06:09:17Z",
+  "updated_utc": "2026-12-09T06:19:27Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -206042,8 +206042,73 @@
       "certificate_sha256": "3d5b6eff8c358e3b3adbb0d5e5a22b67b9b289e8ad68d954f45b18f875ecc9ce",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-21692",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11016",
+      "title": "Combining Shapes and Rules",
+      "domain": "Shapes & Rules Knowledge Bases / Stratified LFP (cs.AI, cs.LO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_shapes_rules_stratified_lfp/NOTE.md",
+      "summary": "Verifies Kleene ascending LFP iteration minimality below every prefix point and dual-operator stratified rule-shape convergence. Py ALL PASS (f20097d8d95c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f20097d8d95ce91d76277fff19ad3b9afa0e210654c86c13d9a403ddf4f0dca0",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-21693",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11013",
+      "title": "NXDirection: Bringing the NX-bit to the Residual Stream",
+      "domain": "LLM Residual Stream Directional Ablation (cs.CR, cs.AI, cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_nx_stream_relu_ablation/NOTE.md",
+      "summary": "Verifies ReLU directional ablation identity (h - alpha*[h.d]_+*d).d = h.d - alpha*[h.d]_+*||d||^2 and half-space preservation. Py ALL PASS (aecb3fc35566) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "aecb3fc35566efe701bd427aea7d5bec2eef3398ae9dbb56aaabf84697a57eca",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-21694",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11011",
+      "title": "Reflection phase of a Kondo quantum dot probed by Fabry-P\u00e9rot interferometry",
+      "domain": "Kondo Quantum Dot Fabry-Perot Scattering (cond-mat.str-el)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_kondo_dot_conductance_peak/NOTE.md",
+      "summary": "Verifies Landauer coupling asymmetry (gl+gr)^2 - 4*gl*gr = (gl-gr)^2 >= 0 and S_dot unitary reflection-transmission conservation |r|^2 + |t|^2 = 1. Py ALL PASS (c436bc23ed17) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c436bc23ed17d69829c9c08b10e0f5e1e78f9229c275b11241fca07ae280b2f7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-21695",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11008",
+      "title": "Optimizing LLM Personas for the Two-Agent Divergent Association Task",
+      "domain": "Anytime Martingale Confidence Bounds & Multi-Agent LLMs (cs.CL, cs.AI, cs.MA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_divergent_task_conf_width/NOTE.md",
+      "summary": "Verifies strict monotonic decay of anytime martingale variance envelope (n + rho)/n^2 via (n+1)^2*(n+rho) - n^2*(n+1+rho) = n*(n+1) + rho*(2*n+1) > 0. Py ALL PASS (faaf8beb9258) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "faaf8beb92587de329e462e4e7ea5b6339fe67f281f9bd2e3c7f45f0a8971be9",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-21696",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11006",
+      "title": "N\u00e9el-vector control of Majorana edge modes and transport in altermagnet-superconductor hybrids",
+      "domain": "Altermagnet-Superconductor Hybrids & Majorana Modes (cond-mat.mes-hall, cond-mat.supr-con)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_altermagnet_majorana_gap/NOTE.md",
+      "summary": "Verifies BdG Dirac quasiparticle gap floor E^2 = eps^2 + alt^2 + delta^2 >= delta^2 and Neel-angle Pauli anisotropy norm invariance. Py ALL PASS (7c5f13992eed) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "7c5f13992eed580ea3e9fffb28f4c2e8f32eae5638102030e16323d2a9468f0a",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T06:09:17Z",
-  "total_opportunities": 21698
+  "updated_at": "2026-12-09T06:19:27Z",
+  "total_opportunities": 21703
 }

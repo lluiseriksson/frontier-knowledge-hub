@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T06:09:17Z",
+  "updated_utc": "2026-12-09T06:19:27Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -462031,8 +462031,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "3d5b6eff8c358e3b3adbb0d5e5a22b67b9b289e8ad68d954f45b18f875ecc9ce"
+    },
+    {
+      "id": "LEM-2026-12-09-236208617",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11016",
+      "name": "kleene_le_prefix",
+      "statement": "Constructive Kleene least-fixed-point minimality iterF f k x <= p below all monotone pre-fixpoints f p <= p.",
+      "verifier": "contributions/2026-12-09_shapes_rules_stratified_lfp/verify_shapes_rules_stratified_lfp.py",
+      "lean_file": "contributions/2026-12-09_shapes_rules_stratified_lfp/lean/ShapesRulesStratifiedLfp.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f20097d8d95ce91d76277fff19ad3b9afa0e210654c86c13d9a403ddf4f0dca0"
+    },
+    {
+      "id": "LEM-2026-12-09-698825852",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11013",
+      "name": "dot2_ablate_id",
+      "statement": "Exact residual stream ReLU directional ablation dot product identity and orthogonal remainder annihilation.",
+      "verifier": "contributions/2026-12-09_nx_stream_relu_ablation/verify_nx_stream_relu_ablation.py",
+      "lean_file": "contributions/2026-12-09_nx_stream_relu_ablation/lean/NxStreamReluAblation.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "aecb3fc35566efe701bd427aea7d5bec2eef3398ae9dbb56aaabf84697a57eca"
+    },
+    {
+      "id": "LEM-2026-12-09-430682848",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11011",
+      "name": "unitDetNum_unitary",
+      "statement": "Exact Kondo quantum dot S-matrix reflection-transmission unitarity |r_RR|^2 + |t_LR|^2 = 1 on unit circle phases.",
+      "verifier": "contributions/2026-12-09_kondo_dot_conductance_peak/verify_kondo_dot_conductance_peak.py",
+      "lean_file": "contributions/2026-12-09_kondo_dot_conductance_peak/lean/KondoDotConductancePeak.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c436bc23ed17d69829c9c08b10e0f5e1e78f9229c275b11241fca07ae280b2f7"
+    },
+    {
+      "id": "LEM-2026-12-09-724645659",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11008",
+      "name": "env_step_strict_decay",
+      "statement": "Constructive strict monotonic decay of anytime martingale envelope factor (n + rho)/n^2 for n >= 1, rho >= 0.",
+      "verifier": "contributions/2026-12-09_divergent_task_conf_width/verify_divergent_task_conf_width.py",
+      "lean_file": "contributions/2026-12-09_divergent_task_conf_width/lean/DivergentTaskConfWidth.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "faaf8beb92587de329e462e4e7ea5b6339fe67f281f9bd2e3c7f45f0a8971be9"
+    },
+    {
+      "id": "LEM-2026-12-09-216302856",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11006",
+      "name": "bdgEnergySq_zero_implies_gapless",
+      "statement": "Constructive BdG Dirac spectral gap protection showing zero-energy mode requires vanishing pairing delta = 0.",
+      "verifier": "contributions/2026-12-09_altermagnet_majorana_gap/verify_altermagnet_majorana_gap.py",
+      "lean_file": "contributions/2026-12-09_altermagnet_majorana_gap/lean/AltermagnetMajoranaGap.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "7c5f13992eed580ea3e9fffb28f4c2e8f32eae5638102030e16323d2a9468f0a"
     }
   ],
-  "updated_at": "2026-12-09T06:09:17Z",
-  "total_lemmas": 41355
+  "updated_at": "2026-12-09T06:19:27Z",
+  "total_lemmas": 41360
 }
