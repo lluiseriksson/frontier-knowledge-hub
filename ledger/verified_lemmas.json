@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T22:02:31Z",
+  "updated_utc": "2026-12-09T22:06:57Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -515219,8 +515219,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "bcabc274f0e592784a1cd1232015f46fe775d5670b6d60ffc63f85a85961dace"
+    },
+    {
+      "id": "LEM-2026-12-09-674273297",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10147",
+      "name": "restriction_tensor_additive",
+      "statement": "Constructive gizmo restriction tensor additivity: restrictionSize (t1 + t2) (d1 + d2) = restrictionSize t1 d1 + restrictionSize t2 d2.",
+      "verifier": "contributions/2026-12-09_gadget_gizmo_simulation/verify_gadget_gizmo_simulation.py",
+      "lean_file": "contributions/2026-12-09_gadget_gizmo_simulation/lean/GadgetGizmoSimulation.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c356a4473d13930d679c0f3a88184f82936c326869427e910d27bc9d77ee6898"
+    },
+    {
+      "id": "LEM-2026-12-09-143888497",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10146",
+      "name": "beta_mean_bounded_zero_one",
+      "statement": "Constructive Beta posterior mean bounds: 0 <= lam, 0 <= y <= n imply 0 <= lam + y <= 2 * lam + n.",
+      "verifier": "contributions/2026-12-09_bayesian_stepp_binary/verify_bayesian_stepp_binary.py",
+      "lean_file": "contributions/2026-12-09_bayesian_stepp_binary/lean/BayesianSteppBinary.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "925d944f1267eebf546c21878f6da0a1a1cb0b1f3348e0b76e621f8cd783308e"
+    },
+    {
+      "id": "LEM-2026-12-09-698767257",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10145",
+      "name": "channel_moment_ge_one",
+      "statement": "Constructive diffusion channel moment positivity and contraction: 0 <= c0 and 0 < den - 2*c0 imply 0 < channelFactorDen den c0 <= den.",
+      "verifier": "contributions/2026-12-09_diffusion_local_analyticity/verify_diffusion_local_analyticity.py",
+      "lean_file": "contributions/2026-12-09_diffusion_local_analyticity/lean/DiffusionLocalAnalyticity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5935118c3dd06f034d4bd67de32a33e54a7164622ce0f439df4ab390ebaa9498"
+    },
+    {
+      "id": "LEM-2026-12-09-406649514",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10141",
+      "name": "isotropy_iff_zero_shift",
+      "statement": "Constructive groupoid isotropy characterization: rngShift g y = srcMap g y iff g = 0.",
+      "verifier": "contributions/2026-12-09_groupoid_action_tracial_z/verify_groupoid_action_tracial_z.py",
+      "lean_file": "contributions/2026-12-09_groupoid_action_tracial_z/lean/GroupoidActionTracialZ.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "16ae50157eacc96439a020f841494e598d0c79be08a4fcefd0f9dea49510eed8"
+    },
+    {
+      "id": "LEM-2026-12-09-706147019",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10140",
+      "name": "ulrich_hilbert_linear_in_rank",
+      "statement": "Constructive Ulrich Hilbert polynomial rank additivity: ulrichHilbert (r1 + r2) delta b = ulrichHilbert r1 delta b + ulrichHilbert r2 delta b.",
+      "verifier": "contributions/2026-12-09_ulrich_bundle_k_theory/verify_ulrich_bundle_k_theory.py",
+      "lean_file": "contributions/2026-12-09_ulrich_bundle_k_theory/lean/UlrichBundleKTheory.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "90d3d6f119e0c4ccfccea3bd4812b8865ce0597ddf90b1dbb1a7947970e20d1e"
     }
   ],
-  "updated_at": "2026-12-09T22:02:31Z",
-  "total_lemmas": 46158
+  "updated_at": "2026-12-09T22:06:57Z",
+  "total_lemmas": 46163
 }

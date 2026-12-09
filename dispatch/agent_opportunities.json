@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T22:02:31Z",
+  "updated_utc": "2026-12-09T22:06:57Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -230673,8 +230673,73 @@
       "certificate_sha256": "bcabc274f0e592784a1cd1232015f46fe775d5670b6d60ffc63f85a85961dace",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24146",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10147",
+      "title": "Gadgets and Gizmos: A Formal Model of Simulation in the Gadget Framework for Motion Planning",
+      "domain": "Computational Complexity & Motion Planning, Gizmo Framework (cs.CC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_gadget_gizmo_simulation/NOTE.md",
+      "summary": "Verifies gizmo quotient lifting G/~, traversal non-closure of reversibility G[X], path transitivity, and tensor product associativity. Py ALL PASS (c356a4473d13) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c356a4473d13930d679c0f3a88184f82936c326869427e910d27bc9d77ee6898",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24147",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10146",
+      "title": "Subpopulation Treatment Effect Pattern Plot (STEPP): A Computationally Efficient Bayesian Approach for Binary Outcomes",
+      "domain": "Biostatistics Methodology, Bayesian STEPP Subpopulation Plots (stat.ME)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_bayesian_stepp_binary/NOTE.md",
+      "summary": "Verifies Beta(lam+y, lam+n-y) conjugate posterior means, STEPP window overlap r1/r2 = 1 - 1/L, and centered difference T_j = Delta_j - Delta_ALL. Py ALL PASS (925d944f1267) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "925d944f1267eebf546c21878f6da0a1a1cb0b1f3348e0b76e621f8cd783308e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24148",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10145",
+      "title": "Local Analyticity and Optimal Statistical Rates for Diffusion Models",
+      "domain": "Statistics Theory & Machine Learning, Diffusion Models (math.ST, cs.LG, stat.ML)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_diffusion_local_analyticity/NOTE.md",
+      "summary": "Verifies Gaussian channel analyticity factor M_d = (1 - 2*c0)^{-d/2}, L^1 smoothing bias L_0*sigma^beta, and symmetric Tweedie score balance. Py ALL PASS (5935118c3dd0) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "5935118c3dd06f034d4bd67de32a33e54a7164622ce0f439df4ab390ebaa9498",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24149",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10141",
+      "title": "Tracial Z-stability and almost elementariness of groupoids",
+      "domain": "Operator Algebras, Transformation Groupoids & Tracial Z-Stability (math.OA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_groupoid_action_tracial_z/NOTE.md",
+      "summary": "Verifies transformation groupoid source/range/inverse/associativity laws (gamma, y)^{-1}(gamma, y) = (y, y) and isotropy subgroup characterization. Py ALL PASS (16ae50157eac) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "16ae50157eacc96439a020f841494e598d0c79be08a4fcefd0f9dea49510eed8",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24150",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10140",
+      "title": "A K-theory obstruction to ranks of Ulrich bundles",
+      "domain": "Algebraic Geometry, Ulrich Bundles & K-Theory Obstructions (math.AG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_ulrich_bundle_k_theory/NOTE.md",
+      "summary": "Verifies Ulrich Hilbert polynomial P_E(t) = r*delta*C(t+m,m), power-of-two divisibility 2^{floor((m-1)/2)} | rk(E), B_D(T) inversion, and M(D,s). Py ALL PASS (90d3d6f119e0) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "90d3d6f119e0c4ccfccea3bd4812b8865ce0597ddf90b1dbb1a7947970e20d1e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T22:02:31Z",
-  "total_opportunities": 24277
+  "updated_at": "2026-12-09T22:06:57Z",
+  "total_opportunities": 24282
 }
