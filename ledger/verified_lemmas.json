@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T22:48:50Z",
+  "updated_utc": "2026-12-09T22:54:08Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -525429,8 +525429,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "0b02a875f67acde93fae877638cf81bb20c05ef7fa1f039244a9fc6db80437da"
+    },
+    {
+      "id": "LEM-2026-12-09-322428436",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10067",
+      "name": "arakelovNum_additive_pts",
+      "statement": "Constructive Arakelov boundary additivity: arakelovNum g gC (d1 + d2) - arakelovNum g gC d1 = g * d2.",
+      "verifier": "contributions/2026-12-09_hodge_bundle_arakelov_rigidity/verify_hodge_arakelov.py",
+      "lean_file": "contributions/2026-12-09_hodge_bundle_arakelov_rigidity/lean/HodgeBundleArakelovRigidity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "94f035417a65d8bb0254a98bd7628fceedf56947aa04b0af2ca506140e66947c"
+    },
+    {
+      "id": "LEM-2026-12-09-428059909",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10064",
+      "name": "ema_stationary_q_identity",
+      "statement": "Constructive stationary Kish effective sample identity: (q - a)^2 * (a*b) + a^2 * (2*q - a)*b = q^2 * (a*b).",
+      "verifier": "contributions/2026-12-09_moving_average_kmeans_kish/verify_moving_average_kmeans.py",
+      "lean_file": "contributions/2026-12-09_moving_average_kmeans_kish/lean/MovingAverageKMeansKish.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a752f5ccfa03afbde246a380d3f04a14bcf79a04dbb19e28cec13bc808d91b7f"
+    },
+    {
+      "id": "LEM-2026-12-09-644914796",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10061",
+      "name": "steady_state_pressure_balance",
+      "statement": "Constructive steady-state oxygen voltage divider: lc*(pc - pt) = lt*pt implies (lc + lt)*pt = lc*pc.",
+      "verifier": "contributions/2026-12-09_brain_oxygen_transport_mri/verify_brain_oxygen_mri.py",
+      "lean_file": "contributions/2026-12-09_brain_oxygen_transport_mri/lean/BrainOxygenTransportMRI.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "4bd1cbaa5ccb0a98b7b7dc14417c070d0f5555d8482a4a5fe84b6acacc9836bc"
+    },
+    {
+      "id": "LEM-2026-12-09-634669208",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10059",
+      "name": "mcp_implies_vi",
+      "statement": "Constructive mixed complementarity to variational inequality implication: isMcpAt lo hi x f implies viHolds lo hi x f.",
+      "verifier": "contributions/2026-12-09_scalarized_gams_mcp_complementarity/verify_scalarized_gams_mcp.py",
+      "lean_file": "contributions/2026-12-09_scalarized_gams_mcp_complementarity/lean/ScalarizedGamsMcpComplementarity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b8294fd2cdeeb870c2803387434713d06a269f6197b636a95ef951dd476fe687"
+    },
+    {
+      "id": "LEM-2026-12-09-123721585",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10058",
+      "name": "threeStepFirst_expanded",
+      "statement": "Constructive three-step counterfactual influence path sum expansion: threeStepFirst d1 d2 d3 s12 s13 s23 = d1 + s12*d2 + (s12*s23 + s13)*d3.",
+      "verifier": "contributions/2026-12-09_on_policy_counterfactual_influence/verify_on_policy_influence.py",
+      "lean_file": "contributions/2026-12-09_on_policy_counterfactual_influence/lean/OnPolicyCounterfactualInfluence.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "58a4bab8a1e836ced5aaadc08cc8b4ec961053c0652d8dcc8ba941ad7c9e4114"
     }
   ],
-  "updated_at": "2026-12-09T22:48:50Z",
-  "total_lemmas": 47083
+  "updated_at": "2026-12-09T22:54:08Z",
+  "total_lemmas": 47088
 }
