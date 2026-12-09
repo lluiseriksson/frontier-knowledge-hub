@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T19:56:12Z",
+  "updated_utc": "2026-12-09T20:03:58Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -504529,8 +504529,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "20f4f1bf9b872d25df8c2a1debcb9b11cee6112158f97b98f11349926232830a"
+    },
+    {
+      "id": "LEM-2026-12-09-757201438",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10374",
+      "name": "sigma_mu_div8_witness",
+      "statement": "Constructive mod-8 Wu-modified signature divisibility: sigmaMu (8*qs + r) (8*qm + r) = 8 * (qs - qm).",
+      "verifier": "contributions/2026-12-09_wu_class_spinc_signature/verify_wu_class_spinc_signature.py",
+      "lean_file": "contributions/2026-12-09_wu_class_spinc_signature/lean/WuClassSpincSignature.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b0573dcb9178af681a73fe44e69f325bed565ddd48ce59a7ab951b673487a3a6"
+    },
+    {
+      "id": "LEM-2026-12-09-276797012",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10370",
+      "name": "mix_lower_bound",
+      "statement": "Constructive lower bound for two-population particle mixing latent weights: mixDen w1 w2 * z1 <= mixNum w1 w2 z1 z2.",
+      "verifier": "contributions/2026-12-09_aerosol_population_latent/verify_aerosol_population_latent.py",
+      "lean_file": "contributions/2026-12-09_aerosol_population_latent/lean/AerosolPopulationLatent.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d9fe75e7e601acfbdfc3564355acd3172895b5dd4d626b9550e44893cbc8a0f4"
+    },
+    {
+      "id": "LEM-2026-12-09-253778442",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10367",
+      "name": "coupler_energy_conservation",
+      "statement": "Constructive 2x2 complex directional coupler energy identity: couplerOutSqSum t k ar ai br bi = (t*t + k*k) * couplerInSqSum ar ai br bi.",
+      "verifier": "contributions/2026-12-09_photonic_ring_spectral_synth/verify_photonic_ring_spectral_synth.py",
+      "lean_file": "contributions/2026-12-09_photonic_ring_spectral_synth/lean/PhotonicRingSpectralSynth.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b92d25001521e6456be0a0a65d4f47530e2c1abcc23811d163e99db15cfe168d"
+    },
+    {
+      "id": "LEM-2026-12-09-491256553",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10364",
+      "name": "odd_median_gap_identity",
+      "statement": "Constructive odd-cohort weighted-median denominator improvement: n*(n+2) - n*(n-1) = 3*n.",
+      "verifier": "contributions/2026-12-09_truthful_human_align_median/verify_truthful_human_align_median.py",
+      "lean_file": "contributions/2026-12-09_truthful_human_align_median/lean/TruthfulHumanAlignMedian.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "94b851480a9ed8d401d21045b585700a6e6b2538d224805677ce60ebf085beb6"
+    },
+    {
+      "id": "LEM-2026-12-09-759861316",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10363",
+      "name": "ilp_and3_one_when_all_one",
+      "statement": "Constructive Tseitin 3-input AND ILP forcing: p7 <= 1 and ilpAnd3 1 1 1 p7 imply p7 = 1.",
+      "verifier": "contributions/2026-12-09_tseitin_gene_knapsack/verify_tseitin_gene_knapsack.py",
+      "lean_file": "contributions/2026-12-09_tseitin_gene_knapsack/lean/TseitinGeneKnapsack.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d7230266991d330e2c24a47217a113d61b11436449e705f1f3ec61a86210b042"
     }
   ],
-  "updated_at": "2026-12-09T19:56:12Z",
-  "total_lemmas": 45193
+  "updated_at": "2026-12-09T20:03:58Z",
+  "total_lemmas": 45198
 }

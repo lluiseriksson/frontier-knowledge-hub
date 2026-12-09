@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T19:56:12Z",
+  "updated_utc": "2026-12-09T20:03:58Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -225693,8 +225693,73 @@
       "certificate_sha256": "20f4f1bf9b872d25df8c2a1debcb9b11cee6112158f97b98f11349926232830a",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23626",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10374",
+      "title": "Wu classes, signatures and Dirac indices on spin^c manifolds",
+      "domain": "Algebraic Topology & Differential Geometry (math.AT, math.DG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_wu_class_spinc_signature/NOTE.md",
+      "summary": "Verifies Wu-modified signature invariant sigma_mu(M) = sigma(M) - <mu^2, [M]> == 0 (mod 8), bordism additivity, and Dirac index integrality. Py ALL PASS (b0573dcb9178) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b0573dcb9178af681a73fe44e69f325bed565ddd48ce59a7ab951b673487a3a6",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23627",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10370",
+      "title": "Generating Particle-Resolved Aerosol Populations from Linear Latent Embeddings and Partial Observations",
+      "domain": "Atmospheric Physics & Machine Learning (physics.ao-ph, cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_aerosol_population_latent/NOTE.md",
+      "summary": "Verifies number/mass distribution bridge P_M(x_i) = (m_i / M_bar) P_N(x_i), moment reciprocals E[m]=M_bar, and two-population linear mixing bounds. Py ALL PASS (d9fe75e7e601) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d9fe75e7e601acfbdfc3564355acd3172895b5dd4d626b9550e44893cbc8a0f4",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23628",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10367",
+      "title": "Arbitrary Spectral Synthesis with Neural-Network-Controlled Photonic Integrated Circuits: A Numerical Study",
+      "domain": "Optics & Neural-Controlled Photonic Integrated Circuits (physics.optics)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_photonic_ring_spectral_synth/NOTE.md",
+      "summary": "Verifies Pythagorean 2x2 directional coupler power unitarity, all-pass ring passivity gap 1 - r^2 = (1 - t_r^2)(1 - a^2)/(1 - t_r a s)^2, and spectral MSE. Py ALL PASS (b92d25001521) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b92d25001521e6456be0a0a65d4f47530e2c1abcc23811d163e99db15cfe168d",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23629",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10364",
+      "title": "Aligning LLMs with Strategic Human Feedback: Truthful Aggregation without Monetary Incentives",
+      "domain": "Artificial Intelligence & Algorithmic Game Theory (cs.AI, cs.GT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_truthful_human_align_median/NOTE.md",
+      "summary": "Verifies weighted-median alignment loss dominance L2 <= L1 with odd-N gap 3*sigma^2/(N*(N+2)), weight Cauchy-Schwarz variance identity, and square-loss bounds. Py ALL PASS (94b851480a9e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "94b851480a9ed8d401d21045b585700a6e6b2538d224805677ce60ebf085beb6",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23630",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10363",
+      "title": "GRGreP: Pruning Gene Modification Strategies for Growth-Coupled Production via Tseitin Transformation and Rank-Guided Greedy Search",
+      "domain": "Molecular Networks & Metabolic Gene Pruning (q-bio.MN)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_tseitin_gene_knapsack/NOTE.md",
+      "summary": "Verifies exact Tseitin AND CNF-to-ILP Boolean equivalence across all 16 truth vectors, stoichiometric flux knockout x_i=0, and gene pruning bounds. Py ALL PASS (d7230266991d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d7230266991d330e2c24a47217a113d61b11436449e705f1f3ec61a86210b042",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T19:56:12Z",
-  "total_opportunities": 23757
+  "updated_at": "2026-12-09T20:03:58Z",
+  "total_opportunities": 23762
 }
