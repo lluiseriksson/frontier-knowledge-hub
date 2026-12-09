@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T10:06:01Z",
+  "updated_utc": "2026-12-09T10:18:18Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -210372,8 +210372,73 @@
       "certificate_sha256": "945dee5a9a4afe17e8e39b3c83be9f687513bac3d31e6cf5685f8b2c7d4b1255",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22162",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10947",
+      "title": "Geometric Discriminating and Identifying Codes Revisited: Unit Intervals Are in RP",
+      "domain": "Geometric Identifying & Discriminating Codes on Unit Intervals (cs.CG, cs.CC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_unit_interval_diag_trace/NOTE.md",
+      "summary": "Verifies unit-interval 2-diagonal intersection trace [max(a,b-1), min(a+1,b)], shift invariance, and separating-code pigeonhole cover bound. Py ALL PASS (c7ad420d0173) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c7ad420d0173afbdd2d2df3b9158b212ac160b1b8d3e225e5430b837994747f4",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22163",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10954",
+      "title": "Distinguishability of Neutron Star Equations of State with Next-Generation Gravitational-Wave Detectors",
+      "domain": "Neutron Star Equations of State & TOV Tidal Deformability (nucl-th, astro-ph.HE, gr-qc)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_neutron_star_tov_monotonicity/NOTE.md",
+      "summary": "Verifies Tolman-Oppenheimer-Volkoff pressure-gradient sign monotonicity and RMF Dirac effective mass complete-the-square floor m*_floor <= a * rmfMass2. Py ALL PASS (9e6613059e29) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "9e6613059e29b0f36dca9488cb61ca64afab2d5350f24dbee203db3dfe255120",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22164",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10944",
+      "title": "JAM: A Joint-Embedding Predictive Action Model for Visual Robot Control",
+      "domain": "Joint-Embedding Predictive Action Models for Visual Control (cs.RO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_jam_latent_reg_bound/NOTE.md",
+      "summary": "Verifies JAM isotropic-Gaussian latent regularization nonnegativity isoReg = mu^2 + (sig - 1)^2 = 0 iff (mu=0, sig=1) and shape-weight objective monotonicity. Py ALL PASS (fd9c31b9d50f) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "fd9c31b9d50f72d2b788951c25379363d79079582397cc1e2f32878027c59ab8",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22165",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10951",
+      "title": "VoLoDSplat: Voxel-based Hierarchical Feed-forward Gaussian Splatting",
+      "domain": "Voxel-based Feed-forward 3D Gaussian Splatting (cs.CV, cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_volosplat_cosine_loss/NOTE.md",
+      "summary": "Verifies VoLoDSplat RGB L2+LPIPS loss monotonicity and exact Lagrange/Cauchy-Schwarz feature cosine alignment enclosure in [-1, 1]. Py ALL PASS (91dd1e56dbbd) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "91dd1e56dbbd87b356edb1459e78d4b46d44d45e1bfda31e3dd1ef7301abbfe2",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22166",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10959",
+      "title": "3DE-Agent: Toward Universal Instruction-Driven Agentic 3D Editing",
+      "domain": "Instruction-Driven Agentic 3D Editing & OPSD Distillation (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_threede_opsd_distill/NOTE.md",
+      "summary": "Verifies 3DE-Agent Gaussian-surrogate On-Policy Self-Distillation quadratic loss triangle inequality and midpoint off/on-policy schedule switch. Py ALL PASS (888a8c2bf8f1) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "888a8c2bf8f1168e8018faad7a8201b2e4b02fccd4439435c0559bf0de323b95",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T10:06:01Z",
-  "total_opportunities": 22168
+  "updated_at": "2026-12-09T10:18:18Z",
+  "total_opportunities": 22173
 }

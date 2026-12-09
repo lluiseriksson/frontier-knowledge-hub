@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T10:06:01Z",
+  "updated_utc": "2026-12-09T10:18:18Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -472121,8 +472121,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "945dee5a9a4afe17e8e39b3c83be9f687513bac3d31e6cf5685f8b2c7d4b1255"
+    },
+    {
+      "id": "LEM-2026-12-09-253747734",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10947",
+      "name": "diagTrace_exact",
+      "statement": "Exact unit-interval 2-diagonal intersection trace [max(a,b-1), min(a+1,b)] = [a,b] for b-1 <= a and b <= a+1.",
+      "verifier": "contributions/2026-12-09_unit_interval_diag_trace/verify_unit_interval_diag_trace.py",
+      "lean_file": "contributions/2026-12-09_unit_interval_diag_trace/lean/UnitIntervalDiagTrace.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c7ad420d0173afbdd2d2df3b9158b212ac160b1b8d3e225e5430b837994747f4"
+    },
+    {
+      "id": "LEM-2026-12-09-702939962",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10954",
+      "name": "rmf_complete_sq",
+      "statement": "Exact RMF Dirac effective-mass complete-the-square identity a * rmfMass2(a,mN,s) - rmfFloor2(a,mN) = (a*s - 1)^2 >= 0.",
+      "verifier": "contributions/2026-12-09_neutron_star_tov_monotonicity/verify_neutron_star_tov_monotonicity.py",
+      "lean_file": "contributions/2026-12-09_neutron_star_tov_monotonicity/lean/NeutronStarTovMonotonicity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9e6613059e29b0f36dca9488cb61ca64afab2d5350f24dbee203db3dfe255120"
+    },
+    {
+      "id": "LEM-2026-12-09-764681347",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10944",
+      "name": "isoReg_zero_iff",
+      "statement": "Constructive JAM isotropic Gaussian surrogate regularizer isoReg(mu,sig) = mu^2 + (sig-1)^2 = 0 iff mu = 0 and sig = 1.",
+      "verifier": "contributions/2026-12-09_jam_latent_reg_bound/verify_jam_latent_reg_bound.py",
+      "lean_file": "contributions/2026-12-09_jam_latent_reg_bound/lean/JamLatentRegBound.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "fd9c31b9d50f72d2b788951c25379363d79079582397cc1e2f32878027c59ab8"
+    },
+    {
+      "id": "LEM-2026-12-09-902841199",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10951",
+      "name": "feat_lagrange_id",
+      "statement": "Exact 2D Lagrange identity dot(a,b)^2 + cross(a,b)^2 = ||a||^2 ||b||^2 bounding feed-forward Splat cosine loss.",
+      "verifier": "contributions/2026-12-09_volosplat_cosine_loss/verify_volosplat_cosine_loss.py",
+      "lean_file": "contributions/2026-12-09_volosplat_cosine_loss/lean/VoloSplatCosineLoss.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "91dd1e56dbbd87b356edb1459e78d4b46d44d45e1bfda31e3dd1ef7301abbfe2"
+    },
+    {
+      "id": "LEM-2026-12-09-150805632",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10959",
+      "name": "opsdLoss_triangle",
+      "statement": "Constructive OPSD inverse-variance weighted quadratic distillation triangle bound L(fs,fg) <= 2*(L(fs,ft) + L(ft,fg)).",
+      "verifier": "contributions/2026-12-09_threede_opsd_distill/verify_threede_opsd_distill.py",
+      "lean_file": "contributions/2026-12-09_threede_opsd_distill/lean/ThreeDeOpsdDistill.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "888a8c2bf8f1168e8018faad7a8201b2e4b02fccd4439435c0559bf0de323b95"
     }
   ],
-  "updated_at": "2026-12-09T10:06:01Z",
-  "total_lemmas": 42270
+  "updated_at": "2026-12-09T10:18:18Z",
+  "total_lemmas": 42275
 }
