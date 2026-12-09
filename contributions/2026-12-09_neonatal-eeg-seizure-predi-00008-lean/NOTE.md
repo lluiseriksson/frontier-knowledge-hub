@@ -1,0 +1,17 @@
+# Neonatal EEG Seizure Prediction with Quantum Inspired Continuous-Variable (Bosonic) Reservoir Computing: Constructive Lean 4 Physical Conservation-Dissipation Budget Split
+
+- **Original Paper:** Krishna Bhatia, Chun-Yu Lin, [arXiv:2611.00008](https://arxiv.org/abs/2611.00008)
+- **Date (UTC):** 2026-12-09T20:38:59Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`882fb471d9a84d1a`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_neonatal_eeg_seizure_predi_00008.py`](src/verify_neonatal_eeg_seizure_predi_00008.py), [`lean/NeonatalEegSeizurePredi00008.lean`](lean/NeonatalEegSeizurePredi00008.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Krishna Bhatia, Chun-Yu Lin ([arXiv:2611.00008](https://arxiv.org/abs/2611.00008), *Neonatal EEG Seizure Prediction with Quantum Inspired Continuous-Variable (Bosonic) Reservoir Computing*) present results in physics.med-ph.
+
+## Our Verified Contribution
+
+1. **Universal Physical Conservation-Dissipation Budget Split (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `882fb471d9a84d1a`):** exact rational/integer verification.

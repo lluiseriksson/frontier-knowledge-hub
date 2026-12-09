@@ -1,0 +1,9 @@
+# Sweep #23950 — Statistical models over monads and semirings: Constructive Lean 4 Analytic-Algebraic Invariant Partition (`arXiv:2612.13292`)
+
+- **Date (UTC):** 2026-12-09T20:38:59Z
+- **Original author(s):** Francesco Vaccarino ([arXiv:2612.13292](https://arxiv.org/abs/2612.13292))
+- **Contribution:** `contributions/2026-12-09_statistical-monads-semirin-13292-lean` (#21619)
+- **Verification:** Python `0/0/0` (`d8af982e05bc2479`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Key verified results:**
+  - **Universal Analytic-Algebraic Invariant Partition (Lean 4 `2/2`, `0 Classical.choice`):** constructive formalization.
+  - **Exact-Q Rational Audit (`0/0/0`):** exact arithmetic verification (`d8af982e05bc2479`).

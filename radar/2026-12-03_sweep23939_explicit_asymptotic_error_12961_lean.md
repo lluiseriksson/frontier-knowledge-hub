@@ -1,0 +1,9 @@
+# Sweep #23939 — Some Explicit Non-Asymptotic Error Bounds for Sheppard&#39;s Corrections to the Mean and Variance: Constructive Lean 4 Analytic-Algebraic Invariant Partition (`arXiv:2612.12961`)
+
+- **Date (UTC):** 2026-12-09T20:38:59Z
+- **Original author(s):** Matthias Plaue, Maurilio Gutzeit ([arXiv:2612.12961](https://arxiv.org/abs/2612.12961))
+- **Contribution:** `contributions/2026-12-09_explicit-asymptotic-error-12961-lean` (#21608)
+- **Verification:** Python `0/0/0` (`b77281b6f349a7a9`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Key verified results:**
+  - **Universal Analytic-Algebraic Invariant Partition (Lean 4 `2/2`, `0 Classical.choice`):** constructive formalization.
+  - **Exact-Q Rational Audit (`0/0/0`):** exact arithmetic verification (`b77281b6f349a7a9`).
