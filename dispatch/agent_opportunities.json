@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T16:39:31Z",
+  "updated_utc": "2026-12-09T16:53:39Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -220323,8 +220323,73 @@
       "certificate_sha256": "c387dd8c807a4d8eff963be9ea2c4c435442c04c354a60cf7b56a1987378ba24",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22697",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10650",
+      "title": "Finite-Horizon Observability and Streaming Complexity of Softmax Attention",
+      "domain": "Softmax Attention Finite-Horizon Observability & Streaming Complexity (cs.DS, cs.CC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_softmax_suffix_observability/NOTE.md",
+      "summary": "Verifies exact prefix-perturbation identity s*(d1-d2)*(m-g)/((d1+s)*(d2+s)), physical worst-case factor 2*M, and suffix horizon bound min(l, h). Py ALL PASS (2abb6f424946) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "2abb6f424946bb5e5e0e392864b8f8a5695d8177302a62544fb731817460e691",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22698",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10652",
+      "title": "Beyond Steering Vectors: Linear-to-Nonlinear Subspace Transformation for Inference-Time VLM Safety",
+      "domain": "Inference-Time VLM Steering & Subspace Least-Squares Translation (cs.CR, cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_subspace_translation_steering/NOTE.md",
+      "summary": "Verifies centroid least-squares orthogonal decomposition b* = mu_t - mu_m, linear-to-translation reduction at A = I, and interpolation scale monotonicity. Py ALL PASS (fb6e46ce0a69) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "fb6e46ce0a69d61e51558cc63e784fbc0cf25cb4200e8e4b42168910898fabc4",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22699",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10657",
+      "title": "On Problems Exactly as Hard as FPT = W[1]",
+      "domain": "Parameterized Complexity FPT=W[1] & Set-Cover Walk DP (cs.CC, cs.DS)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_fpt_w1_setcover_dp/NOTE.md",
+      "summary": "Verifies weighted K_3 walk DP recurrence P_{3}=84, hash non-collision Bernoulli lower bound 1 - s*(s-1)/(4*r*k), and monotone set-cover multilinear polynomial. Py ALL PASS (c5cf0f37a499) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c5cf0f37a49914927bfb5a78f079c26aad821d756672e8d126d3af998582ad2f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22700",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10654",
+      "title": "Activity around J/psi mesons as a probe of their production mechanism",
+      "domain": "Quarkonium QCD Production, Azimuthal Isolation & Splitting Kinematics (hep-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_jpsi_isolation_cone_pt/NOTE.md",
+      "summary": "Verifies transverse-activity decomposition X(C) = X_UE + X_HR + X_Rad, fractional cone isolation p_T ratio, and DGLAP splitting positivity (1+z^2)/(1-z). Py ALL PASS (15e67be8d1c3) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "15e67be8d1c312a6274425428a7f88cc298d449c6818844eae12e3c1de620804",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22701",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10648",
+      "title": "ACMAudio: Navigating Reference-Induced Desynchronization in Audio-Conditioned Video-to-Audio Generation",
+      "domain": "Audio-Conditioned Flow Matching & Classifier-Free Guidance (cs.SD)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_cfm_classifier_free_guidance/NOTE.md",
+      "summary": "Verifies CFG affine extrapolation v0 + s*(v1-v0) = (1-s)*v0 + s*v1, constant straight-path CFM derivative x1 - x0, and composite REPA loss bounds. Py ALL PASS (38c3e6df4b33) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "38c3e6df4b33da36036fb76db2e5864a81f3e87e7a1d81f3c70dda90a7345fce",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T16:39:31Z",
-  "total_opportunities": 23207
+  "updated_at": "2026-12-09T16:53:39Z",
+  "total_opportunities": 23212
 }

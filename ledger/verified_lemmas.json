@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T16:39:31Z",
+  "updated_utc": "2026-12-09T16:53:39Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -493479,8 +493479,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "c387dd8c807a4d8eff963be9ea2c4c435442c04c354a60cf7b56a1987378ba24"
+    },
+    {
+      "id": "LEM-2026-12-09-803357394",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10650",
+      "name": "softmax_prefix_perturbation_id",
+      "statement": "Constructive bilinear attention suffix difference identity: (m*d1+s*g)*(d2+s) - (m*d2+s*g)*(d1+s) = s*(d1-d2)*(m-g).",
+      "verifier": "contributions/2026-12-09_softmax_suffix_observability/verify_softmax_suffix_observability.py",
+      "lean_file": "contributions/2026-12-09_softmax_suffix_observability/lean/SoftmaxSuffixObservability.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2abb6f424946bb5e5e0e392864b8f8a5695d8177302a62544fb731817460e691"
+    },
+    {
+      "id": "LEM-2026-12-09-626443653",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10652",
+      "name": "centroid_least_squares_identity",
+      "statement": "Constructive least-squares optimality identity: 2*((b-d1)^2 + (b-d2)^2) = (d1-d2)^2 + (2*b - (d1+d2))^2.",
+      "verifier": "contributions/2026-12-09_subspace_translation_steering/verify_subspace_translation_steering.py",
+      "lean_file": "contributions/2026-12-09_subspace_translation_steering/lean/SubspaceTranslationSteering.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "fb6e46ce0a69d61e51558cc63e784fbc0cf25cb4200e8e4b42168910898fabc4"
+    },
+    {
+      "id": "LEM-2026-12-09-853464519",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10657",
+      "name": "hash_bernoulli_step",
+      "statement": "Constructive collision-hash Bernoulli step: 0 <= a and 0 <= b imply 1 - a - b <= (1 - a)*(1 - b).",
+      "verifier": "contributions/2026-12-09_fpt_w1_setcover_dp/verify_fpt_w1_setcover_dp.py",
+      "lean_file": "contributions/2026-12-09_fpt_w1_setcover_dp/lean/FptW1SetcoverDp.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c5cf0f37a49914927bfb5a78f079c26aad821d756672e8d126d3af998582ad2f"
+    },
+    {
+      "id": "LEM-2026-12-09-718257261",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10654",
+      "name": "iso_frac_identity",
+      "statement": "Constructive QCD cone activity decomposition identity relating isolated momentum sum and transverse event residue.",
+      "verifier": "contributions/2026-12-09_jpsi_isolation_cone_pt/verify_jpsi_isolation_cone_pt.py",
+      "lean_file": "contributions/2026-12-09_jpsi_isolation_cone_pt/lean/JpsiIsolationConePt.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "15e67be8d1c312a6274425428a7f88cc298d449c6818844eae12e3c1de620804"
+    },
+    {
+      "id": "LEM-2026-12-09-961345990",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10648",
+      "name": "cfg_affine_equiv",
+      "statement": "Constructive CFG affine equivalence: cfgVel v0 v1 s = (1 - s)*v0 + s*v1.",
+      "verifier": "contributions/2026-12-09_cfm_classifier_free_guidance/verify_cfm_classifier_free_guidance.py",
+      "lean_file": "contributions/2026-12-09_cfm_classifier_free_guidance/lean/CfmClassifierFreeGuidance.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "38c3e6df4b33da36036fb76db2e5864a81f3e87e7a1d81f3c70dda90a7345fce"
     }
   ],
-  "updated_at": "2026-12-09T16:39:31Z",
-  "total_lemmas": 44198
+  "updated_at": "2026-12-09T16:53:39Z",
+  "total_lemmas": 44203
 }
