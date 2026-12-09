@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T12:50:58Z",
+  "updated_utc": "2026-12-09T13:02:56Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -482571,8 +482571,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "751d1769e4b85f13e20faee1952973934232938a9edf301cabd37cfd398c8219"
+    },
+    {
+      "id": "LEM-2026-12-09-707340020",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10830",
+      "name": "degGapBA_eq_twelve",
+      "statement": "Exact rank-4 Steenrod degree gap degB(pow2r) - degA(pow2r) = 12 * pow2r > 0 for pow2r > 0.",
+      "verifier": "contributions/2026-12-09_singer_rank4_families/verify_singer_rank4_families.py",
+      "lean_file": "contributions/2026-12-09_singer_rank4_families/lean/SingerRank4Families.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6852501cf2434b10a6355356119f1e57460569e698122f826a59622d0e4cc1d2"
+    },
+    {
+      "id": "LEM-2026-12-09-938891022",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10829",
+      "name": "surplusStep_ge_no_drift",
+      "statement": "Constructive reserve drift lower bound x - claimLoss <= surplusStep x c p dt claimLoss for admissible prevention p <= c.",
+      "verifier": "contributions/2026-12-09_dynamic_prevention_risk/verify_dynamic_prevention_risk.py",
+      "lean_file": "contributions/2026-12-09_dynamic_prevention_risk/lean/DynamicPreventionRisk.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "608b19d6dfd8e164830a09135e8e03fb6bcadce9d73867f7cddd371f643cecc9"
+    },
+    {
+      "id": "LEM-2026-12-09-448971958",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10827",
+      "name": "pairScore2_le_weightCap",
+      "statement": "Constructive weighted bipartite alignment upper bound pairScore2 <= weightCap2 * top under unit similarity bounds.",
+      "verifier": "contributions/2026-12-09_bipartite_rubric_alignment/verify_bipartite_rubric_alignment.py",
+      "lean_file": "contributions/2026-12-09_bipartite_rubric_alignment/lean/BipartiteRubricAlignment.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b38ae7f4811419f533f07b4ea4ab1cfe1509a27c0b002f1fb0f32f8d3008eded"
+    },
+    {
+      "id": "LEM-2026-12-09-967887807",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10826",
+      "name": "dropGap_eq_tokDrop",
+      "statement": "Exact additive logit pruning identity logitSplit(resSum, tokKeep, tokDrop) - prunedLogit(resSum, tokKeep) = tokDrop.",
+      "verifier": "contributions/2026-12-09_pld_logit_decomposition/verify_pld_logit_decomposition.py",
+      "lean_file": "contributions/2026-12-09_pld_logit_decomposition/lean/PldLogitDecomposition.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "4f9e9875bcb5ffa395f3900ced3581e62001c1d2fa336ac2368be9f5971269e0"
+    },
+    {
+      "id": "LEM-2026-12-09-722826908",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10824",
+      "name": "remMass_conserves",
+      "statement": "Exact volumetric alpha-compositing transmittance conservation a*t + t*(1 - a) = t across multi-primitive splatting.",
+      "verifier": "contributions/2026-12-09_pmvsplat_alpha_compositing/verify_pmvsplat_alpha_compositing.py",
+      "lean_file": "contributions/2026-12-09_pmvsplat_alpha_compositing/lean/PmvSplatAlphaCompositing.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "15800f8fffe3cc02eb4f3fc8bf9554e6446d01c0d0c67c73974ce57ebc497a83"
     }
   ],
-  "updated_at": "2026-12-09T12:50:58Z",
-  "total_lemmas": 43215
+  "updated_at": "2026-12-09T13:02:56Z",
+  "total_lemmas": 43220
 }
