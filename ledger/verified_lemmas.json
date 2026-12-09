@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T15:01:01Z",
+  "updated_utc": "2026-12-09T15:11:03Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -483171,8 +483171,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "92277f74de805eb59f3949f886474126d650075f2cfa857419f4cf4651cd8fd7"
+    },
+    {
+      "id": "LEM-2026-12-09-464402998",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10738",
+      "name": "cardinal_potential_max_eq",
+      "statement": "Constructive co-design equilibrium theorem: pNew <= pOld and uNew - uOld = pNew - pOld imply uNew <= uOld.",
+      "verifier": "contributions/2026-12-09_codesign_potential_equilibrium/verify_codesign_potential_equilibrium.py",
+      "lean_file": "contributions/2026-12-09_codesign_potential_equilibrium/lean/CodesignPotentialEquilibrium.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c48ac66cbf891a82d9559e0eb8c5dd591cbce278c9713826a406067ee7d8f004"
+    },
+    {
+      "id": "LEM-2026-12-09-548899118",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10737",
+      "name": "pr3_upper_identity",
+      "statement": "Constructive 3-mode participation ratio Cauchy-Schwarz defect 3*prDen3 - prNum3 = (l1-l2)^2 + (l2-l3)^2 + (l3-l1)^2 >= 0.",
+      "verifier": "contributions/2026-12-09_spectral_participation_ratio/verify_spectral_participation_ratio.py",
+      "lean_file": "contributions/2026-12-09_spectral_participation_ratio/lean/SpectralParticipationRatio.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a97a4ae177dd3c78b79a98466c9648bb6b896ce359a5278b84e00ded9fd38c19"
+    },
+    {
+      "id": "LEM-2026-12-09-595575361",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10735",
+      "name": "lyap_three_step_bound",
+      "statement": "Constructive 3-step Markov jump Lyapunov envelope V3 <= eta * eta * eta * V0 under v_{t+1} <= eta * v_t.",
+      "verifier": "contributions/2026-12-09_markov_jump_mpc_lyapunov/verify_markov_jump_mpc_lyapunov.py",
+      "lean_file": "contributions/2026-12-09_markov_jump_mpc_lyapunov/lean/MarkovJumpMpcLyapunov.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b8d898f1ef12d661a6769bd4231633d4ed8cac1c3363df92402d05b68b7c0386"
+    },
+    {
+      "id": "LEM-2026-12-09-104939416",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10733",
+      "name": "disp_sq_gt_acoustic",
+      "statement": "Constructive 3-moment Vlasov-Poisson strict hyperbolicity 3*(k*k) < dispSq(k) with exact unit Langmuir gap.",
+      "verifier": "contributions/2026-12-09_vlasov_three_moment_dispersion/verify_vlasov_three_moment_dispersion.py",
+      "lean_file": "contributions/2026-12-09_vlasov_three_moment_dispersion/lean/VlasovThreeMomentDispersion.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "7518956515c7cd6401a259fac303387ea9560b1af9b9437a5a04a0fa08de7258"
+    },
+    {
+      "id": "LEM-2026-12-09-366221870",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10730",
+      "name": "virt_work_tangent_zero",
+      "statement": "Constructive virtual work invariance: constraint reaction forces do zero work along tangent vectors.",
+      "verifier": "contributions/2026-12-09_constrained_grasp_manifold_dim/verify_constrained_grasp_manifold_dim.py",
+      "lean_file": "contributions/2026-12-09_constrained_grasp_manifold_dim/lean/ConstrainedGraspManifoldDim.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9247da669a9f6cb6e8cad257b3f75ecd6369cacc6f05689a3888090ec19e00b7"
     }
   ],
-  "updated_at": "2026-12-09T15:01:01Z",
-  "total_lemmas": 43265
+  "updated_at": "2026-12-09T15:11:03Z",
+  "total_lemmas": 43270
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T15:01:01Z",
+  "updated_utc": "2026-12-09T15:11:03Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -215742,8 +215742,73 @@
       "certificate_sha256": "92277f74de805eb59f3949f886474126d650075f2cfa857419f4cf4651cd8fd7",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22272",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10738",
+      "title": "Towards a theory of strategic interactions in monotone co-design problems",
+      "domain": "Monotone Co-Design Games & Strategic Potential Equilibria (cs.GT, math.CT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_codesign_potential_equilibrium/NOTE.md",
+      "summary": "Verifies potential maximizer Nash equilibrium equivalence, series co-design margin conservation, and monotone lattice join/meet bounds. Py ALL PASS (c48ac66cbf89) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c48ac66cbf891a82d9559e0eb8c5dd591cbce278c9713826a406067ee7d8f004",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22273",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10737",
+      "title": "What Does a Model Learn from a Changing World?",
+      "domain": "Spectral Dimensionality & Participation Ratio Bounds (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_spectral_participation_ratio/NOTE.md",
+      "summary": "Verifies spectral Participation Ratio enclosure 1 <= PR <= d, isotropic/rank-1 boundary attainment, and quadratic scale invariance. Py ALL PASS (a97a4ae177dd) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a97a4ae177dd3c78b79a98466c9648bb6b896ce359a5278b84e00ded9fd38c19",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22274",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10735",
+      "title": "Data-Driven Model Predictive Control for Distributed Markov Jump Systems with Unknown Time-Varying Transition Probabilities",
+      "domain": "Distributed Markov Jump MPC & Empirical Simplex Transitions (eess.SY)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_markov_jump_mpc_lyapunov/NOTE.md",
+      "summary": "Verifies empirical transition simplex normalization N_pq/N_p, geometric Lyapunov growth bound V_{t+k} <= eta^k V_t, and convex row bounds. Py ALL PASS (b8d898f1ef12) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b8d898f1ef12d661a6769bd4231633d4ed8cac1c3363df92402d05b68b7c0386",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22275",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10733",
+      "title": "Linear Response of Machine Learning Closures for Vlasov-Poisson System",
+      "domain": "Vlasov-Poisson 3-Moment Closure Dispersion & Eigenmodes (physics.plasm-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_vlasov_three_moment_dispersion/NOTE.md",
+      "summary": "Verifies adiabatic Vlasov-Poisson 3-moment dispersion relation lam^2 = 3 + 1/k^2 > 3, zero-eigenvalue entropy mode, and trace invariance. Py ALL PASS (7518956515c7) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "7518956515c7cd6401a259fac303387ea9560b1af9b9437a5a04a0fa08de7258",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22276",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10730",
+      "title": "Nonlinear contact force regulation in coupled Euler--Lagrange systems: Application to robotic grasping",
+      "domain": "Coupled Euler-Lagrange Grasping Manifolds & Virtual Work (eess.SY)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_constrained_grasp_manifold_dim/NOTE.md",
+      "summary": "Verifies constrained configuration manifold dimension dim(M) = n_phi + n_psi + n_z - n_c, virtual work annihilation on tangent space, and kinetic PSD. Py ALL PASS (9247da669a9f) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "9247da669a9f6cb6e8cad257b3f75ecd6369cacc6f05689a3888090ec19e00b7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T15:01:01Z",
-  "total_opportunities": 22718
+  "updated_at": "2026-12-09T15:11:03Z",
+  "total_opportunities": 22723
 }
