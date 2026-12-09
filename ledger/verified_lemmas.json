@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T15:23:30Z",
+  "updated_utc": "2026-12-09T15:34:25Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -493059,8 +493059,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "cd5e63f9a6a8e93f1f0b5d684f581a2658ee673e97a2779d72c176ca92cb13f6"
+    },
+    {
+      "id": "LEM-2026-12-09-857437370",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10720",
+      "name": "oracle_cs_two_identity",
+      "statement": "Constructive 2D Lagrange Cauchy-Schwarz identity oracleGap2 a1 b1 a2 b2 = (a1*b2 - a2*b1)^2 >= 0.",
+      "verifier": "contributions/2026-12-09_boosting_spectral_filter/verify_boosting_spectral_filter.py",
+      "lean_file": "contributions/2026-12-09_boosting_spectral_filter/lean/BoostingSpectralFilter.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "83843682af50d67958f2032645a78113dd6af35932d5aca0f97b1e5f32e692aa"
+    },
+    {
+      "id": "LEM-2026-12-09-183864298",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10716",
+      "name": "triple_intersect_branch1",
+      "statement": "Constructive triple-intersection bridge identity: radSq1 h c (h * c^2) = (h * s * c)^2 when c^2 + s^2 = 1.",
+      "verifier": "contributions/2026-12-09_capillary_bridge_triple_line/verify_capillary_bridge_triple_line.py",
+      "lean_file": "contributions/2026-12-09_capillary_bridge_triple_line/lean/CapillaryBridgeTripleLine.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f38f276bd7fa7bb8f27af2a2c04bad14354f2fd482a6991e8c87576c09e142d3"
+    },
+    {
+      "id": "LEM-2026-12-09-480153180",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10715",
+      "name": "stationary_convex_upper",
+      "statement": "Constructive stationary Markov expectation bound: nonnegative weights summing to 1 satisfy p1*g1 + p2*g2 <= gmax.",
+      "verifier": "contributions/2026-12-09_random_walk_staleness_comm/verify_random_walk_staleness_comm.py",
+      "lean_file": "contributions/2026-12-09_random_walk_staleness_comm/lean/RandomWalkStalenessComm.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "350ac89436cdf2524f3261205b5d24a1f7377edcab3719b5cdbf7177099a4809"
+    },
+    {
+      "id": "LEM-2026-12-09-902789878",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10714",
+      "name": "bin_sym_diff_split",
+      "statement": "Constructive binary symmetric difference identity: for idempotent b, bh, (b - bh)^2 = (b - b*bh) + (bh - b*bh) = FN + FP.",
+      "verifier": "contributions/2026-12-09_csi_binary_overlap_score/verify_csi_binary_overlap_score.py",
+      "lean_file": "contributions/2026-12-09_csi_binary_overlap_score/lean/CsiBinaryOverlapScore.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a64d86c6846745bf96ae502c5d868328016a97d957b05bbd5468f0cc3f1a54f6"
+    },
+    {
+      "id": "LEM-2026-12-09-758794467",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10713",
+      "name": "ie_evaluation_split",
+      "statement": "Constructive scenario-reduction optimality gap bound: F_R(x_R) <= F_R(x*) implies IE(R) <= (F_Omega(x_R)-F_R(x_R)) + (F_R(x*)-F_Omega(x*)).",
+      "verifier": "contributions/2026-12-09_scenario_reduction_optim_gap/verify_scenario_reduction_optim_gap.py",
+      "lean_file": "contributions/2026-12-09_scenario_reduction_optim_gap/lean/ScenarioReductionOptimGap.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c7d8e9e9f4e4970c228d097ddf4b0ae7b9dc0a818ac7a06327cd4744bee1170f"
     }
   ],
-  "updated_at": "2026-12-09T15:23:30Z",
-  "total_lemmas": 44163
+  "updated_at": "2026-12-09T15:34:25Z",
+  "total_lemmas": 44168
 }

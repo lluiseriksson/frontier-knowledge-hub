@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T15:23:30Z",
+  "updated_utc": "2026-12-09T15:34:25Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -219868,8 +219868,73 @@
       "certificate_sha256": "cd5e63f9a6a8e93f1f0b5d684f581a2658ee673e97a2779d72c176ca92cb13f6",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22662",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10720",
+      "title": "Small Steps or Many Trees? An Exact Theory of Boosting in High Dimensions",
+      "domain": "High-Dimensional Boosting Spectral Filters & Oracle SNR (stat.ML, cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_boosting_spectral_filter/NOTE.md",
+      "summary": "Verifies exact boosting spectral filter telescoping (1-q^t)/s, monotone contraction envelope, and oracle Cauchy-Schwarz SNR Lagrange defect. Py ALL PASS (83843682af50) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "83843682af50d67958f2032645a78113dd6af35932d5aca0f97b1e5f32e692aa",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22663",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10716",
+      "title": "Finite-size capillarity and bridge stability in patterned slits with laterally shifted walls",
+      "domain": "Capillarity Wetting & Shifted-Slit Triple-Line Geometry (cond-mat.soft)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_capillary_bridge_triple_line/NOTE.md",
+      "summary": "Verifies exact triple-intersection bridge continuity L_1^2(delta_*) = (H sin cos)^2 = L_2(delta_*)^2, branch-2 antitone decay, and cos^2+sin^2 <= 1 bounds. Py ALL PASS (f38f276bd7fa) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f38f276bd7fa7bb8f27af2a2c04bad14354f2fd482a6991e8c87576c09e142d3",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22664",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10715",
+      "title": "Create, Duplicate, or Be Eaten: Random-Walk Learning vs. the Pac-Man Attack",
+      "domain": "Decentralized Random-Walk SGD Staleness & Communication (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_random_walk_staleness_comm/NOTE.md",
+      "summary": "Verifies stationary gradient convex hull enclosure, gradient staleness S_u(t) = t - a_u(t) bounds, and linear communication cost duplication scaling. Py ALL PASS (350ac89436cd) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "350ac89436cdf2524f3261205b5d24a1f7377edcab3719b5cdbf7177099a4809",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22665",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10714",
+      "title": "IMALCast: Intensity-Aware Multimodal Alignment Learning for Heavy-Rainfall Nowcasting",
+      "domain": "Multimodal Meteorological Nowcasting Losses & Binary Skill Scores (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_csi_binary_overlap_score/NOTE.md",
+      "summary": "Verifies exact Critical Success Index algebraic decomposition (1 + sum(B-Bh)^2/sum B*Bh)^-1 = TP/(TP+FP+FN), WMAE >= MAE dominance, and cosine loss PSD. Py ALL PASS (a64d86c68467) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a64d86c6846745bf96ae502c5d868328016a97d957b05bbd5468f0cc3f1a54f6",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22666",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10713",
+      "title": "Iterative Decision-Based Scenario Reduction for Large-Scale Two-Stage Stochastic Programs",
+      "domain": "Two-Stage Stochastic Programming & Decision-Based Scenario Reduction (math.OC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_scenario_reduction_optim_gap/NOTE.md",
+      "summary": "Verifies two-stage inconvenience error bound 0 <= IE(R) = F_Omega(x_R) - F_Omega(x*) <= eps_R(x_R) + eps_R(x*), distortion bound <= 2*G_t(R), and probability conservation. Py ALL PASS (c7d8e9e9f4e4) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c7d8e9e9f4e4970c228d097ddf4b0ae7b9dc0a818ac7a06327cd4744bee1170f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T15:23:30Z",
-  "total_opportunities": 23172
+  "updated_at": "2026-12-09T15:34:25Z",
+  "total_opportunities": 23177
 }
