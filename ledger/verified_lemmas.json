@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T09:54:30Z",
+  "updated_utc": "2026-12-09T10:06:01Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -472061,8 +472061,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "9c8f86369b872dd4c515beb9c460036997e5135f318d33db4693851e8814f483"
+    },
+    {
+      "id": "LEM-2026-12-09-747766362",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10970",
+      "name": "threshNum_plus_gap",
+      "statement": "Exact ambiguity threshold partition (uc - vm) + (vp - uc) = vp - vm and affine scale-shift invariance.",
+      "verifier": "contributions/2026-12-09_ambiguity_threshold_ratio/verify_ambiguity_threshold_ratio.py",
+      "lean_file": "contributions/2026-12-09_ambiguity_threshold_ratio/lean/AmbiguityThresholdRatio.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d421fc01ef164ed2368463da6a56457dfcf45c5a062a1216ea2cf63dfbd00e6f"
+    },
+    {
+      "id": "LEM-2026-12-09-908223759",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10966",
+      "name": "penLogLik2_le_unpen",
+      "statement": "Constructive penalized GAM-GEV log-likelihood bound penLogLik2 <= 2*l0 under PSD smoothing penalty.",
+      "verifier": "contributions/2026-12-09_blocked_gev_penalized_lik/verify_blocked_gev_penalized_lik.py",
+      "lean_file": "contributions/2026-12-09_blocked_gev_penalized_lik/lean/BlockedGevPenalizedLik.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "aa7cb1f04ffd942858eccb2744753dbc5f331427eff9e7c831d6285b80986170"
+    },
+    {
+      "id": "LEM-2026-12-09-151562736",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10965",
+      "name": "attnKept_renorm_ge",
+      "statement": "Constructive boundary logit-suppression attention mass conservation attnKept + wBound = wTotal.",
+      "verifier": "contributions/2026-12-09_reasoning_boundary_head_norm/verify_reasoning_boundary_head_norm.py",
+      "lean_file": "contributions/2026-12-09_reasoning_boundary_head_norm/lean/ReasoningBoundaryHeadNorm.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c2eba5e5f3d94129cfc03334582f51560d9a3320b94c31be6776fda9abe62561"
+    },
+    {
+      "id": "LEM-2026-12-09-642513740",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10963",
+      "name": "elim_right_pair",
+      "statement": "Exact software-combining deque right-endpoint cancellation deqR(enqR x q) = q and reversal duality.",
+      "verifier": "contributions/2026-12-09_comb_deque_elim_inv/verify_comb_deque_elim_inv.py",
+      "lean_file": "contributions/2026-12-09_comb_deque_elim_inv/lean/CombDequeElimInv.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "781293021e0f02e1a977bf809ac3cf65ab8cb3b24a9a7ee94e08118ee8e3789b"
+    },
+    {
+      "id": "LEM-2026-12-09-772290852",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10961",
+      "name": "alsNormal_ortho2",
+      "statement": "Exact 1D alternating least squares normal-equation residual orthogonality sum x_i * (den*y_i - num*x_i) = 0.",
+      "verifier": "contributions/2026-12-09_guava_als_scaling_fit/verify_guava_als_scaling_fit.py",
+      "lean_file": "contributions/2026-12-09_guava_als_scaling_fit/lean/GuavaAlsScalingFit.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "945dee5a9a4afe17e8e39b3c83be9f687513bac3d31e6cf5685f8b2c7d4b1255"
     }
   ],
-  "updated_at": "2026-12-09T09:54:30Z",
-  "total_lemmas": 42265
+  "updated_at": "2026-12-09T10:06:01Z",
+  "total_lemmas": 42270
 }

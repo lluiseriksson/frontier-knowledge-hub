@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T09:54:30Z",
+  "updated_utc": "2026-12-09T10:06:01Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -210307,8 +210307,73 @@
       "certificate_sha256": "9c8f86369b872dd4c515beb9c460036997e5135f318d33db4693851e8814f483",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22157",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10970",
+      "title": "Whose Threshold? Ambiguity Aversion, Medical Testing, and Preventive Care under Health Insurance",
+      "domain": "Health Economics & Ambiguity Aversion Thresholds (econ.GN)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_ambiguity_threshold_ratio/NOTE.md",
+      "summary": "Verifies smooth ambiguity treatment threshold ratio mu_bar = (phi(u(c)) - V^-)/(V^+ - V^-) in (0, 1] and affine invariance. Py ALL PASS (d421fc01ef16) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d421fc01ef164ed2368463da6a56457dfcf45c5a062a1216ea2cf63dfbd00e6f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22158",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10966",
+      "title": "Blocked Cross-Validation for Generalized Additive Extreme Value Models of Dependent Data",
+      "domain": "Dependent-Data Extreme Value GAMs & Blocked CV (stat.ME)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_blocked_gev_penalized_lik/NOTE.md",
+      "summary": "Verifies spline roughness penalty monotonicity penLogLik <= unpenLogLik and leave-one-block-out CV identity l_(m) + l_(-m) = l(beta). Py ALL PASS (aa7cb1f04ffd) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "aa7cb1f04ffd942858eccb2744753dbc5f331427eff9e7c831d6285b80986170",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22159",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10965",
+      "title": "Unlocking Native Fine-Grained Controllability for Token-Efficient Reasoning in LLMs and MLLMs",
+      "domain": "Controllable Reasoning-Boundary Attention Heads (cs.CL)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_reasoning_boundary_head_norm/NOTE.md",
+      "summary": "Verifies normalized reasoning-boundary head importance p_{l,h} = s_{l,h}/sum s in [0, 1] and logit-suppressed attention mass conservation. Py ALL PASS (c2eba5e5f3d9) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c2eba5e5f3d94129cfc03334582f51560d9a3320b94c31be6776fda9abe62561",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22160",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10963",
+      "title": "Double-Ended Queues Based on Software Combining",
+      "domain": "Concurrent Software-Combining Deques & Elimination (cs.DC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_comb_deque_elim_inv/NOTE.md",
+      "summary": "Verifies software-combining double-ended queue push/pop elimination cancellation, size transitions, and left/right reversal duality. Py ALL PASS (781293021e0f) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "781293021e0f02e1a977bf809ac3cf65ab8cb3b24a9a7ee94e08118ee8e3789b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22161",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10961",
+      "title": "GUAVA: GUiding Adaptation to Virtually Any Modality",
+      "domain": "Cross-Modal Adaptation Scaling Laws & ALS (cs.LG, cs.AI, cs.CV, cs.RO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_guava_als_scaling_fit/NOTE.md",
+      "summary": "Verifies log-linear modality scaling law P_hat = a + g*b*log2(n), ALS normal-equation residual orthogonality, and exact Cauchy-Schwarz loss bound. Py ALL PASS (945dee5a9a4a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "945dee5a9a4afe17e8e39b3c83be9f687513bac3d31e6cf5685f8b2c7d4b1255",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T09:54:30Z",
-  "total_opportunities": 22163
+  "updated_at": "2026-12-09T10:06:01Z",
+  "total_opportunities": 22168
 }
