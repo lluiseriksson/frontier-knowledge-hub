@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T21:57:20Z",
+  "updated_utc": "2026-12-09T22:02:31Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -230608,8 +230608,73 @@
       "certificate_sha256": "0342b5ef73354e14fe649d2d587e1729888c70017d32ad9d4fce3ac4e58b5d17",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24141",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10162",
+      "title": "Task- and Domain-Knowledge-Guided Regression Geometry and Scale-Guided Assignment for Industrial Defect Detection",
+      "domain": "Computer Vision & Defect Detection, Compander Regression Geometry (cs.CV, cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_compander_dfl_support/NOTE.md",
+      "summary": "Verifies monotonic compander DFL anchor bins tilde_c_k = b_k + eps*k, support floor a_l >= 3, and convex decode bounds in [0, a_l]. Py ALL PASS (25b26368b91e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "25b26368b91ed1109b1b4c4f4a45d7d9c8e003c54f2c85f6ccd1fc4aec1d3c14",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24142",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10156",
+      "title": "DS-MLAA: Resolving Crosstalk and Scale Ambiguity in Joint Activity-Attenuation PET Reconstruction",
+      "domain": "Medical Physics, PET Joint Activity-Attenuation Reconstruction (physics.med-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_ds_mlaa_scale_resolution/NOTE.md",
+      "summary": "Verifies dual-scatter PET attenuation ratio kappa != 1 breaking MLAA scale invariance, system determinant -kappa != 0, and exact log recovery. Py ALL PASS (30e7dd82c8f4) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "30e7dd82c8f46b5c02b139cea112cb5c0eafafabd4228f7d0fe41e48a5c06b3f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24143",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10151",
+      "title": "Sharp Ap Bounds for One-Sided Calderon--Zygmund Operators",
+      "domain": "Harmonic Analysis & Operator Theory, One-Sided Ap Weights (math.CA, math.FA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_one_sided_ap_calderon_zygmund/NOTE.md",
+      "summary": "Verifies Holder conjugate exponents 1/p + 1/p' = 1, discrete A_p characteristic >= 1 (A_2 = 1 iff constant), and Carleson packing bounds. Py ALL PASS (0871d4bd2dd2) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "0871d4bd2dd2c7466ec82d82b23aac410545c48f20cfe4b4b1344c44a40b669e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24144",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10150",
+      "title": "Hydrodynamic Universality Classes in Non-Normal Kinetic Theory",
+      "domain": "High Energy Theory & Statistical Mechanics, Non-Normal Kinetic Theory (hep-th, cond-mat.stat-mech, nucl-th)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_non_normal_kinetic_hydrodynamics/NOTE.md",
+      "summary": "Verifies Hermitian/anti-Hermitian split sigma = sigma_s + sigma_a, free-energy dissipation decoupling (Psi, sigma Psi) = (Psi, sigma_s Psi), and resolvent. Py ALL PASS (2cf00918b4d3) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "2cf00918b4d39d03264280c98781b62989362bf140997ed4de1271e048e279a8",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24145",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10148",
+      "title": "A sequence over an integer alphabet of size 8 with all nonzero shifted Hankel determinants",
+      "domain": "Combinatorics & Number Theory, Automatic Sequences & Hankel Determinants (math.CO, cs.DM, math.NT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_alphabet8_shifted_hankel/NOTE.md",
+      "summary": "Verifies Shallit 2-automatic sequence coding a_j = 441 + 7*c_j + 3*c_{j+1} over {431..451} and Bareiss exact shifted Hankel determinants h_i(n) != 0. Py ALL PASS (bcabc274f0e5) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "bcabc274f0e592784a1cd1232015f46fe775d5670b6d60ffc63f85a85961dace",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T21:57:20Z",
-  "total_opportunities": 24272
+  "updated_at": "2026-12-09T22:02:31Z",
+  "total_opportunities": 24277
 }

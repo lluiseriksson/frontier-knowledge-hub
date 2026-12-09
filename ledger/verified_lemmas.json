@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T21:57:20Z",
+  "updated_utc": "2026-12-09T22:02:31Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -515159,8 +515159,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "0342b5ef73354e14fe649d2d587e1729888c70017d32ad9d4fce3ac4e58b5d17"
+    },
+    {
+      "id": "LEM-2026-12-09-397791609",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10162",
+      "name": "compander_strict_step",
+      "statement": "Constructive strict compander bin separation: b1 <= b2 and 0 < eps imply tildeBin b1 eps k < tildeBin b2 eps (k + 1).",
+      "verifier": "contributions/2026-12-09_compander_dfl_support/verify_compander_dfl_support.py",
+      "lean_file": "contributions/2026-12-09_compander_dfl_support/lean/CompanderDflSupport.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "25b26368b91ed1109b1b4c4f4a45d7d9c8e003c54f2c85f6ccd1fc4aec1d3c14"
+    },
+    {
+      "id": "LEM-2026-12-09-487638567",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10156",
+      "name": "ds_shift_breaks_scale_ambiguity",
+      "statement": "Constructive scale-ambiguity resolution: logDsMean (b + shift) kappa (l + shift) - logDsMean b kappa l = (1 - kappa) * shift.",
+      "verifier": "contributions/2026-12-09_ds_mlaa_scale_resolution/verify_ds_mlaa_scale_resolution.py",
+      "lean_file": "contributions/2026-12-09_ds_mlaa_scale_resolution/lean/DsMlaaScaleResolution.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "30e7dd82c8f46b5c02b139cea112cb5c0eafafabd4228f7d0fe41e48a5c06b3f"
+    },
+    {
+      "id": "LEM-2026-12-09-237217721",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10151",
+      "name": "a2_cs_gap_identity",
+      "statement": "Constructive Cauchy-Schwarz A_2 characteristic gap: (w1 + w2)^2 - 4 * w1 * w2 = (w1 - w2)^2.",
+      "verifier": "contributions/2026-12-09_one_sided_ap_calderon_zygmund/verify_one_sided_ap_calderon_zygmund.py",
+      "lean_file": "contributions/2026-12-09_one_sided_ap_calderon_zygmund/lean/OneSidedApCalderonZygmund.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0871d4bd2dd2c7466ec82d82b23aac410545c48f20cfe4b4b1344c44a40b669e"
+    },
+    {
+      "id": "LEM-2026-12-09-896050329",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10150",
+      "name": "skew_quadratic_form_vanishes",
+      "statement": "Constructive skew-Hermitian annihilation in non-normal kinetic free-energy balance: x * (k * y) + y * ((-k) * x) = 0.",
+      "verifier": "contributions/2026-12-09_non_normal_kinetic_hydrodynamics/verify_non_normal_kinetic_hydrodynamics.py",
+      "lean_file": "contributions/2026-12-09_non_normal_kinetic_hydrodynamics/lean/NonNormalKineticHydrodynamics.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2cf00918b4d39d03264280c98781b62989362bf140997ed4de1271e048e279a8"
+    },
+    {
+      "id": "LEM-2026-12-09-996317612",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10148",
+      "name": "alphabet_lower_bound",
+      "statement": "Constructive zero-avoidance alphabet bound for Shallit sequence: -1 <= c0 and -1 <= c1 imply 431 <= 441 + 7 * c0 + 3 * c1.",
+      "verifier": "contributions/2026-12-09_alphabet8_shifted_hankel/verify_alphabet8_shifted_hankel.py",
+      "lean_file": "contributions/2026-12-09_alphabet8_shifted_hankel/lean/Alphabet8ShiftedHankel.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "bcabc274f0e592784a1cd1232015f46fe775d5670b6d60ffc63f85a85961dace"
     }
   ],
-  "updated_at": "2026-12-09T21:57:20Z",
-  "total_lemmas": 46153
+  "updated_at": "2026-12-09T22:02:31Z",
+  "total_lemmas": 46158
 }
