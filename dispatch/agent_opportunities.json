@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T20:51:20Z",
+  "updated_utc": "2026-12-09T20:57:12Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -230023,8 +230023,73 @@
       "certificate_sha256": "d47303e5d689ad67e6b816b326c1a881d602ef5b837100df0c1cebe78c28a8e2",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24096",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10287",
+      "title": "FISTA converges only weakly",
+      "domain": "Optimization and Control, FISTA Convergence (math.OC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_fista_extrap_convex_secant/NOTE.md",
+      "summary": "Verifies convex extrapolation inequality phi(x + alpha(x-x_-)) >= phi(x) + alpha(phi(x)-phi(x_-)), quadratic excess a*alpha*(1+alpha)*(x-x_-)^2, and step contraction. Py ALL PASS (5c027ca0e535) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "5c027ca0e535f42754f7f8c88a48966e17d5b6f2dc6727537f9ed335357c9fc5",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24097",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10286",
+      "title": "Beyond the Verdict: Measuring the Effect of Semantic Factorization of Safety Judgment",
+      "domain": "Computation and Language & LLM Safety Evaluation (cs.CL, cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_safety_semantic_factorization/NOTE.md",
+      "summary": "Verifies counterfactual safety verdict partitions C_viol + A_robust <= 1 (opposite labels), R_flip + A_robust <= 1 (same labels), and recovery bounds. Py ALL PASS (9074b9d1fa72) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "9074b9d1fa7232f29fbcce095e476478b94dc1b2c1ad3ac64cabe71b6d363a6f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24098",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10285",
+      "title": "Strategy of Inquiry: Operationalizing Discourse Theory for Learning to Ask",
+      "domain": "Computation and Language, Discourse Inquiry RL (cs.CL)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_discourse_inquiry_reward_bounds/NOTE.md",
+      "summary": "Verifies inquiry sufficiency reward envelope -mu <= R(tau) <= 1, validity & turn monotonicity, and GRPO masked advantage normalization. Py ALL PASS (09de610439f4) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "09de610439f476a43bcdd2fc359011e75b941c370c6f5a27982c76637aa7f87a",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24099",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10284",
+      "title": "Nonexistence of periodic orbits of (alpha,beta)-resolvent families",
+      "domain": "Analysis of PDEs, Operator Resolvent Families (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_resolvent_orbit_laplace_algebra/NOTE.md",
+      "summary": "Verifies operator resolvent split A*(lam I - A)^(-1) = lam*(lam I - A)^(-1) - I, first resolvent identity, and periodic Laplace geometric series. Py ALL PASS (ded938035b72) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ded938035b720404f68984fbd2f8f2f1829446477ff5f895fc634c3381c7bd77",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24100",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10282",
+      "title": "Semi-continuous invariants and rigidity in varieties of algebras",
+      "domain": "Rings and Algebras, Degeneration & Orbit Rigidity (math.RA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_algebra_variety_orbit_rigidity/NOTE.md",
+      "summary": "Verifies rank-nullity semicontinuity duality, GL_n orbit dimension drop dim O(mu) > dim O(nu) under degeneration, and rigidity H^2=0 criterion. Py ALL PASS (569aeb3cec77) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "569aeb3cec77bc1e2cd08702551fc4ebc3e000c7c3428e277e4a33502ee58a10",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T20:51:20Z",
-  "total_opportunities": 24227
+  "updated_at": "2026-12-09T20:57:12Z",
+  "total_opportunities": 24232
 }

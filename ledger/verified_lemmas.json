@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T20:51:20Z",
+  "updated_utc": "2026-12-09T20:57:12Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -514619,8 +514619,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "d47303e5d689ad67e6b816b326c1a881d602ef5b837100df0c1cebe78c28a8e2"
+    },
+    {
+      "id": "LEM-2026-12-09-501182057",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10287",
+      "name": "extrap_from_jensen",
+      "statement": "Constructive convex extrapolation bound (FISTA l:extrap): 0 < q and (q+p)*phX <= q*phExt + p*phXm imply q*phX + p*(phX - phXm) <= q*phExt.",
+      "verifier": "contributions/2026-12-09_fista_extrap_convex_secant/verify_fista_extrap_convex_secant.py",
+      "lean_file": "contributions/2026-12-09_fista_extrap_convex_secant/lean/FistaExtrapConvexSecant.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5c027ca0e535f42754f7f8c88a48966e17d5b6f2dc6727537f9ed335357c9fc5"
+    },
+    {
+      "id": "LEM-2026-12-09-690739287",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10286",
+      "name": "opp_labels_disjoint",
+      "statement": "Constructive disjointness of counterfactual robustness and label-flip violation on distinct golds: y1 != y2, yh1 = y1, yh2 = y2 imply yh1 != yh2.",
+      "verifier": "contributions/2026-12-09_safety_semantic_factorization/verify_safety_semantic_factorization.py",
+      "lean_file": "contributions/2026-12-09_safety_semantic_factorization/lean/SafetySemanticFactorization.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9074b9d1fa7232f29fbcce095e476478b94dc1b2c1ad3ac64cabe71b6d363a6f"
+    },
+    {
+      "id": "LEM-2026-12-09-354796410",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10285",
+      "name": "reward_upper_bound_suf1",
+      "statement": "Constructive upper bound for inquiry-sufficiency RL reward: nonneg lam, aTurns, tMax, mu, vDen and vValid <= vDen imply rewardScaled 1 <= tMax * vDen.",
+      "verifier": "contributions/2026-12-09_discourse_inquiry_reward_bounds/verify_discourse_inquiry_reward_bounds.py",
+      "lean_file": "contributions/2026-12-09_discourse_inquiry_reward_bounds/lean/DiscourseInquiryRewardBounds.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "09de610439f476a43bcdd2fc359011e75b941c370c6f5a27982c76637aa7f87a"
+    },
+    {
+      "id": "LEM-2026-12-09-248117905",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10284",
+      "name": "first_resolvent_scalar",
+      "statement": "Constructive first resolvent equation: (lam - a)*rL = 1 and (mu - a)*rM = 1 imply rL - rM = (mu - lam)*(rL*rM).",
+      "verifier": "contributions/2026-12-09_resolvent_orbit_laplace_algebra/verify_resolvent_orbit_laplace_algebra.py",
+      "lean_file": "contributions/2026-12-09_resolvent_orbit_laplace_algebra/lean/ResolventOrbitLaplaceAlgebra.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ded938035b720404f68984fbd2f8f2f1829446477ff5f895fc634c3381c7bd77"
+    },
+    {
+      "id": "LEM-2026-12-09-259320884",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10282",
+      "name": "rank_drop_iff_nullity_rise",
+      "statement": "Constructive rank-nullity semicontinuity duality: rMu + nMu = dimE and rNu + nNu = dimE imply (rNu <= rMu iff nMu <= nNu).",
+      "verifier": "contributions/2026-12-09_algebra_variety_orbit_rigidity/verify_algebra_variety_orbit_rigidity.py",
+      "lean_file": "contributions/2026-12-09_algebra_variety_orbit_rigidity/lean/AlgebraVarietyOrbitRigidity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "569aeb3cec77bc1e2cd08702551fc4ebc3e000c7c3428e277e4a33502ee58a10"
     }
   ],
-  "updated_at": "2026-12-09T20:51:20Z",
-  "total_lemmas": 46108
+  "updated_at": "2026-12-09T20:57:12Z",
+  "total_lemmas": 46113
 }
