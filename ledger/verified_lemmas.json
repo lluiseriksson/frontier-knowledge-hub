@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T15:45:59Z",
+  "updated_utc": "2026-12-09T15:54:39Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -493239,8 +493239,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "111d40ad372d9b5c435f12afaf91f9d2d6e024700d01aa1d210b112a40ca4a38"
+    },
+    {
+      "id": "LEM-2026-12-09-400520020",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10688",
+      "name": "sob_two_star_sub_den",
+      "statement": "Constructive Sobolev critical exponent identity: 2*N - (N - 2) = N + 2 (i.e. 2^* - 1 = p_S).",
+      "verifier": "contributions/2026-12-09_sobolev_critical_liouville/verify_sobolev_critical_liouville.py",
+      "lean_file": "contributions/2026-12-09_sobolev_critical_liouville/lean/SobolevCriticalLiouville.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "de6ac0c161a2bd4c64ea74b96b3b322525ac54f7dd164636cfbc0e96fbcde906"
+    },
+    {
+      "id": "LEM-2026-12-09-522346351",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10685",
+      "name": "codim_antitone_rank",
+      "statement": "Constructive rank-codimension monotonicity: r1 <= r2 <= min(d, k_OV) implies codimCap d k_OV r2 <= codimCap d k_OV r1.",
+      "verifier": "contributions/2026-12-09_transformer_gauge_invariance/verify_transformer_gauge_invariance.py",
+      "lean_file": "contributions/2026-12-09_transformer_gauge_invariance/lean/TransformerGaugeInvariance.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a9087796ddb9665258c726d04277d37c15d1ca73b40ad40b8842da2c70dfdb8e"
+    },
+    {
+      "id": "LEM-2026-12-09-458079524",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10691",
+      "name": "schur_margin_pos",
+      "statement": "Constructive robust MPC Schur margin: mu * mSq < lam guarantees positive augmented quadratic curvature.",
+      "verifier": "contributions/2026-12-09_robust_mpc_minmax_game/verify_robust_mpc_minmax_game.py",
+      "lean_file": "contributions/2026-12-09_robust_mpc_minmax_game/lean/RobustMpcMinmaxGame.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3cc439f8fa7cd09906860deffb7387d24ec9b4c05fdfb9cbb22ce23ca5e47a79"
+    },
+    {
+      "id": "LEM-2026-12-09-655715135",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10690",
+      "name": "rem_measure_strict_drop",
+      "statement": "Constructive repair termination rank drop: d1 < d2 implies cap - d2 < cap - d1 across finite reasoning slots.",
+      "verifier": "contributions/2026-12-09_dependency_cone_repair/verify_dependency_cone_repair.py",
+      "lean_file": "contributions/2026-12-09_dependency_cone_repair/lean/DependencyConeRepair.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c8379c6ff866c64e20f8db1003696543a5931316f1fb77ed74abb3efedecb239"
+    },
+    {
+      "id": "LEM-2026-12-09-589223937",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10686",
+      "name": "adj_le_union_mb",
+      "statement": "Constructive causal adjacency bound: pa + ch <= u with 0 <= ch implies pa <= u across multi-dataset Markov blanket union.",
+      "verifier": "contributions/2026-12-09_interventional_markov_blanket/verify_interventional_markov_blanket.py",
+      "lean_file": "contributions/2026-12-09_interventional_markov_blanket/lean/InterventionalMarkovBlanket.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "61c6ab4ec143a30e0b2a5066671af3814d9274b51587eb8023c586bccf909342"
     }
   ],
-  "updated_at": "2026-12-09T15:45:59Z",
-  "total_lemmas": 44178
+  "updated_at": "2026-12-09T15:54:39Z",
+  "total_lemmas": 44183
 }

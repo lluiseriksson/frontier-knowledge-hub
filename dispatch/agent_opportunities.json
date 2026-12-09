@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T15:45:59Z",
+  "updated_utc": "2026-12-09T15:54:39Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -220063,8 +220063,73 @@
       "certificate_sha256": "111d40ad372d9b5c435f12afaf91f9d2d6e024700d01aa1d210b112a40ca4a38",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22677",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10688",
+      "title": "Sharp Liouville Dichotomy and Rigidity at the Sobolev Critical Threshold",
+      "domain": "Semilinear Elliptic PDEs & Sobolev Critical Threshold Rigidity (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_sobolev_critical_liouville/NOTE.md",
+      "summary": "Verifies Sobolev critical exponent identities p_S = (N+2)/(N-2) = 2^* - 1, scaling invariant kappa = N/(N-2), and Serrin curvature positivity. Py ALL PASS (de6ac0c161a2) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "de6ac0c161a2bd4c64ea74b96b3b322525ac54f7dd164636cfbc0e96fbcde906",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22678",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10685",
+      "title": "Extracting Parameters from Deep Transformers",
+      "domain": "Transformer Cryptanalytic Extraction & Continuous Gauge Invariances (cs.LG, cs.CR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_transformer_gauge_invariance/NOTE.md",
+      "summary": "Verifies OV inverse-pair gauge invariance (C V)(O C^-1), RoPE block-rotation commutators S R = R S, and rank-codimension head bounds. Py ALL PASS (a9087796ddb9) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a9087796ddb9665258c726d04277d37c15d1ca73b40ad40b8842da2c70dfdb8e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22679",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10691",
+      "title": "Robust MPC Design for Uncertain Systems: A Game Theory Approach",
+      "domain": "Game-Theoretic Min-Max Robust MPC & Augmented Schur Margins (eess.SY)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_robust_mpc_minmax_game/NOTE.md",
+      "summary": "Verifies min-max quadratic MPC cost positivity, augmented Schur condition lambda > mu * M^2, and weak-duality saddle enclosure. Py ALL PASS (3cc439f8fa7c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "3cc439f8fa7cd09906860deffb7387d24ec9b4c05fdfb9cbb22ce23ca5e47a79",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22680",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10690",
+      "title": "Errors Have Dependents, Not Successors: Dependency-Preserving Repair for Verifier-Guided LLM Reasoning",
+      "domain": "Dependency-Preserving LLM Reasoning Splice & Termination Measures (cs.CL, cs.SE)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_dependency_cone_repair/NOTE.md",
+      "summary": "Verifies DAG culprit-cone token conservation W(s') + W(cone_s(c)) = W(s), strict termination rank decay, and footprint soundness. Py ALL PASS (c8379c6ff866) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c8379c6ff866c64e20f8db1003696543a5931316f1fb77ed74abb3efedecb239",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22681",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10686",
+      "title": "Local Causal Discovery from Multiple Interventional Datasets with Latent Variables",
+      "domain": "Latent Causal Discovery & Multi-Dataset Interventional Markov Blankets (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_interventional_markov_blanket/NOTE.md",
+      "summary": "Verifies parent-child union enclosure Pa cup Ch <= Union MB_i, interventional target conservation, and local-to-global m-separation bounds. Py ALL PASS (61c6ab4ec143) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "61c6ab4ec143a30e0b2a5066671af3814d9274b51587eb8023c586bccf909342",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T15:45:59Z",
-  "total_opportunities": 23187
+  "updated_at": "2026-12-09T15:54:39Z",
+  "total_opportunities": 23192
 }
