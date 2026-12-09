@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T06:27:46Z",
+  "updated_utc": "2026-12-09T09:34:47Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -462151,8 +462151,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "9142226340a26b70d7b687a175f13ea9a24b1a674c1569c593cce751170f8426"
+    },
+    {
+      "id": "LEM-2026-12-09-484322171",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10989",
+      "name": "zRes_reconstruct",
+      "statement": "Exact residual flow reconstruction zRes(z, zPrior) + zPrior = z and composite KL/alignment loss monotonicity.",
+      "verifier": "contributions/2026-12-09_prior_flow_residual_loss/verify_prior_flow_residual_loss.py",
+      "lean_file": "contributions/2026-12-09_prior_flow_residual_loss/lean/PriorFlowResidualLoss.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0b63a84c23bfeeb5d44c68289b69de55f83f3b97a7d17c26bde87140b87fd20c"
+    },
+    {
+      "id": "LEM-2026-12-09-825641642",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10988",
+      "name": "quantErr2Sq_bound",
+      "statement": "Constructive centered rounding error envelope (2*x - u)^2 <= u^2 for 0 <= x <= u and midpoint symmetry.",
+      "verifier": "contributions/2026-12-09_micro_quant_variance_bound/verify_micro_quant_variance_bound.py",
+      "lean_file": "contributions/2026-12-09_micro_quant_variance_bound/lean/MicroQuantVarianceBound.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b2e272eb625565de81fe96ae36214b91d3f256a378dcc461d61b76afa59701ba"
+    },
+    {
+      "id": "LEM-2026-12-09-999559353",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10987",
+      "name": "trace_anomNum_unit_le_two",
+      "statement": "Constructive TRACE anomaly bound 0 <= 1 - dot(p, q) <= 2 from unit-norm Cauchy-Schwarz proof.",
+      "verifier": "contributions/2026-12-09_trace_anomaly_cosine_score/verify_trace_anomaly_cosine_score.py",
+      "lean_file": "contributions/2026-12-09_trace_anomaly_cosine_score/lean/TraceAnomalyCosineScore.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "762dbadf82da2abbc513b9fd1ca229e614ee91c111f2aa086663451ccb8fe449"
+    },
+    {
+      "id": "LEM-2026-12-09-367550787",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10985",
+      "name": "neff_between_squares",
+      "statement": "Exact harmonic mean enclosure n1^2 <= 2*n1^2*n2^2/(n1^2 + n2^2) <= n2^2 and harmonic-geometric inequality.",
+      "verifier": "contributions/2026-12-09_ring_josephson_neff_mean/verify_ring_josephson_neff_mean.py",
+      "lean_file": "contributions/2026-12-09_ring_josephson_neff_mean/lean/RingJosephsonNeffMean.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a875fbc5fd9fef7e25ab6f55c32e61a651eddd045fbb8da365bdb346340e221f"
+    },
+    {
+      "id": "LEM-2026-12-09-593242976",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10984",
+      "name": "stageTrace_le_len",
+      "statement": "Inductive NavRelay stage progression envelope k0 <= stageTrace k0 xs <= k0 + xs.length across multi-skill traces.",
+      "verifier": "contributions/2026-12-09_navrelay_stage_transition/verify_navrelay_stage_transition.py",
+      "lean_file": "contributions/2026-12-09_navrelay_stage_transition/lean/NavRelayStageTransition.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d80be560e1c0e1c79f5b0736554fed5fa0c1b243325b914dda22e83c249f2180"
     }
   ],
-  "updated_at": "2026-12-09T06:27:46Z",
-  "total_lemmas": 41365
+  "updated_at": "2026-12-09T09:34:47Z",
+  "total_lemmas": 41370
 }

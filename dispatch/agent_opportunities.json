@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T06:27:46Z",
+  "updated_utc": "2026-12-09T09:34:47Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -206172,8 +206172,73 @@
       "certificate_sha256": "9142226340a26b70d7b687a175f13ea9a24b1a674c1569c593cce751170f8426",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-21702",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10989",
+      "title": "Prior-informed Design: Text-to-Design Generation with Multimodal Priors",
+      "domain": "Multimodal Prior-Informed Flow Matching (cs.GR, cs.CV, cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_prior_flow_residual_loss/NOTE.md",
+      "summary": "Verifies residual flow decomposition z_res + z_prior = z, zero-residual flow optimality, and VAE-alignment composite loss monotonicity. Py ALL PASS (0b63a84c23bf) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "0b63a84c23bfeeb5d44c68289b69de55f83f3b97a7d17c26bde87140b87fd20c",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-21703",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10988",
+      "title": "Repurposing Microcontroller Graphics Engines for Deep Learning Inference",
+      "domain": "MCU Graphics Inference & Quantization Variance (cs.AR, cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_micro_quant_variance_bound/NOTE.md",
+      "summary": "Verifies uniform rounding noise variance integral_0^1 (e - 1/2)^2 de = 1/12, centered quadratic envelope (2*x - u)^2 <= u^2, and alpha-blending weights. Py ALL PASS (b2e272eb6255) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b2e272eb625565de81fe96ae36214b91d3f256a378dcc461d61b76afa59701ba",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-21704",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10987",
+      "title": "TRACE: Training-Free Visual Anomaly Detection and Root-Cause Explanation for Multivariate Time Series",
+      "domain": "Time-Series Visual Anomaly Detection (cs.CV, cs.AI, cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_trace_anomaly_cosine_score/NOTE.md",
+      "summary": "Verifies unit-sphere Cauchy-Schwarz cosine bounds -1 <= p.q <= 1 and anomaly score normalization a_i = (1 - max_q p.q)/2 in [0, 1]. Py ALL PASS (762dbadf82da) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "762dbadf82da2abbc513b9fd1ca229e614ee91c111f2aa086663451ccb8fe449",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-21705",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10985",
+      "title": "Disentangling geometric contributions to critical current oscillations in ring-shaped Josephson junction arrays",
+      "domain": "Josephson Ring Arrays & Harmonic Periodicity (cond-mat.supr-con)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_ring_josephson_neff_mean/NOTE.md",
+      "summary": "Verifies Josephson ring effective count harmonic mean N_eff^2 in [min(N1^2, N2^2), max(N1^2, N2^2)] and SQUID Kirchhoff bound |I| <= 2*I_c. Py ALL PASS (a875fbc5fd9f) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a875fbc5fd9fef7e25ab6f55c32e61a651eddd045fbb8da365bdb346340e221f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-21706",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10984",
+      "title": "NavRelay: Knowing When to Switch Skills in Compositional Navigation",
+      "domain": "Compositional Robot Navigation Skill Relay (cs.RO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_navrelay_stage_transition/NOTE.md",
+      "summary": "Verifies compositional stage progression envelope k_0 <= k_T <= k_0 + T over execution traces and skill-return budget/verifier disjunction. Py ALL PASS (d80be560e1c0) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d80be560e1c0e1c79f5b0736554fed5fa0c1b243325b914dda22e83c249f2180",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T06:27:46Z",
-  "total_opportunities": 21708
+  "updated_at": "2026-12-09T09:34:47Z",
+  "total_opportunities": 21713
 }
