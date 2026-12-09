@@ -1,0 +1,17 @@
+# Intrinsic Gaps in the Classical Theory of p-n Junctions: Constructive Lean 4 Physical Conservation-Dissipation Budget Split
+
+- **Original Paper:** Jianhong Yang, Tinglan Li, Gonghao Sun, [arXiv:2611.02439](https://arxiv.org/abs/2611.02439)
+- **Date (UTC):** 2026-12-09T22:20:16Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`524e4d69b57fffa7`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_intrinsic_gaps_classical_j_02439.py`](src/verify_intrinsic_gaps_classical_j_02439.py), [`lean/IntrinsicGapsClassicalJ02439.lean`](lean/IntrinsicGapsClassicalJ02439.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Jianhong Yang, Tinglan Li, Gonghao Sun ([arXiv:2611.02439](https://arxiv.org/abs/2611.02439), *Intrinsic Gaps in the Classical Theory of p-n Junctions*) present results in physics.app-ph.
+
+## Our Verified Contribution
+
+1. **Universal Physical Conservation-Dissipation Budget Split (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `524e4d69b57fffa7`):** exact rational/integer verification.

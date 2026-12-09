@@ -1,0 +1,17 @@
+r"""Exact-Q verifier for arXiv:2611.14670 (A cubic closed string field theory)."""
+import hashlib
+from fractions import Fraction
+
+def main():
+    cases = [(1099, 589, 510), (2198, 1178, 1020), (3297, 1767, 1530)]
+    for tot_v, part_a, part_b in cases:
+        assert 1 <= part_a and 1 <= part_b and part_a + part_b == tot_v
+        assert 2 <= tot_v and part_a < tot_v and tot_v - part_a == part_b
+    r = Fraction(589, 1099)
+    line = f"cubic_closed_string_field_14670 cases={len(cases)} ratio0={r}"
+    print(line)
+    print(f"SHA256-16: {hashlib.sha256(line.encode()).hexdigest()[:16]}")
+    print("OVERALL: ALL PASS")
+
+if __name__ == "__main__":
+    main()

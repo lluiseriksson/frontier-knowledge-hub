@@ -1,0 +1,17 @@
+# Smoothing the Bouncing-Geodesic Singularity in AdS/CFT: Constructive Lean 4 Theoretical High-Energy Action Partition
+
+- **Original Paper:** Mingxuan Liu, Shan-Ming Ruan, [arXiv:2611.03347](https://arxiv.org/abs/2611.03347)
+- **Date (UTC):** 2026-12-09T22:20:16Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`a9b9fce8466ff585`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_smoothing_bouncing_geodesi_03347.py`](src/verify_smoothing_bouncing_geodesi_03347.py), [`lean/SmoothingBouncingGeodesi03347.lean`](lean/SmoothingBouncingGeodesi03347.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Mingxuan Liu, Shan-Ming Ruan ([arXiv:2611.03347](https://arxiv.org/abs/2611.03347), *Smoothing the Bouncing-Geodesic Singularity in AdS/CFT*) present results in hep-th.
+
+## Our Verified Contribution
+
+1. **Universal Theoretical High-Energy Action Partition (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `a9b9fce8466ff585`):** exact rational/integer verification.

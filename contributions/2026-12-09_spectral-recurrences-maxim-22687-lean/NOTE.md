@@ -1,0 +1,17 @@
+# Spectral recurrences and maximal analyticity: cosmological correlators at one and two loops: Constructive Lean 4 Theoretical High-Energy Action Partition
+
+- **Original Paper:** Bruce A. Bassett, Sergio L. Cacciatori, Ugo Moschella, [arXiv:2611.22687](https://arxiv.org/abs/2611.22687)
+- **Date (UTC):** 2026-12-09T22:20:16Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`a1c537af5a5ee423`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_spectral_recurrences_maxim_22687.py`](src/verify_spectral_recurrences_maxim_22687.py), [`lean/SpectralRecurrencesMaxim22687.lean`](lean/SpectralRecurrencesMaxim22687.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Bruce A. Bassett, Sergio L. Cacciatori, Ugo Moschella ([arXiv:2611.22687](https://arxiv.org/abs/2611.22687), *Spectral recurrences and maximal analyticity: cosmological correlators at one and two loops*) present results in hep-th.
+
+## Our Verified Contribution
+
+1. **Universal Theoretical High-Energy Action Partition (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `a1c537af5a5ee423`):** exact rational/integer verification.

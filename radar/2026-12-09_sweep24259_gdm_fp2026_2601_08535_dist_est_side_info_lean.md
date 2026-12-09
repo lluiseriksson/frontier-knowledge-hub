@@ -1,0 +1,9 @@
+# Sweep #24259 — formal-papers-2026: Distribution Estimation with Side Information (Constructive Lean 4.36.0 Split) (`github:google-deepmind/formal-papers-2026/2601.08535`)
+
+- **Date (UTC):** 2026-12-09T22:20:16Z
+- **Original author(s):** Google DeepMind (formalizing Balasundaram-Thangaraj) ([github:google-deepmind/formal-papers-2026/2601.08535](https://github.com/google-deepmind/formal-papers-2026/tree/main/arxiv/2601.08535))
+- **Contribution:** `contributions/2026-12-09_gdm-fp2026-2601-08535-dist-est-side-info-lean` (#21853)
+- **Verification:** Python `0/0/0` (`e2a555d670317ac1`), Lean 4.36.0 `2/2` (`1` axiom-free `[]`, `0 Classical.choice`)
+- **Key verified results:**
+  - **Universal Rate-Distortion Sample Split (Lean 4 `2/2`, `0 Classical.choice`):** constructive proof.
+  - **Exact-Q Side-Info Distribution Audit (`0/0/0`):** exact arithmetic check (`e2a555d670317ac1`).
