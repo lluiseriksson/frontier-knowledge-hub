@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T10:27:35Z",
+  "updated_utc": "2026-12-09T11:04:17Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -472241,8 +472241,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "5ae16c73334ac28381c918bcce255cf6b20f7ce562049d30db7fc08ce2fa6d7a"
+    },
+    {
+      "id": "LEM-2026-12-09-467712402",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10927",
+      "name": "i50_excess_cancels_base",
+      "statement": "Exact I50 data-switch forgetting cancellation I50_Muon - I50_AdamW = L_M - L_AW and odd Newton-Schulz symmetry.",
+      "verifier": "contributions/2026-12-09_muon_stale_momentum_switch/verify_muon_stale_momentum_switch.py",
+      "lean_file": "contributions/2026-12-09_muon_stale_momentum_switch/lean/MuonStaleMomentumSwitch.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "db667eca9d2aa67c6b689f80c87cf8e2debd05c83f00359900fbfc1bbe189896"
+    },
+    {
+      "id": "LEM-2026-12-09-385733781",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10923",
+      "name": "radQuartic_factor",
+      "statement": "Exact magma-ocean radiative quartic difference T_s^4 - T_b^4 = (T_s - T_b)*(T_s + T_b)*(T_s^2 + T_b^2) >= 0.",
+      "verifier": "contributions/2026-12-09_magma_ocean_flux_kinetic/verify_magma_ocean_flux_kinetic.py",
+      "lean_file": "contributions/2026-12-09_magma_ocean_flux_kinetic/lean/MagmaOceanFluxKinetic.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c8e29a18f1ef80f81c216ab7601241cf34a09b085f5bec7c9df1ca39662a2fa3"
+    },
+    {
+      "id": "LEM-2026-12-09-598018567",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10922",
+      "name": "protoNum2_ge_min",
+      "statement": "Constructive masked foreground prototype convex lower enclosure (m1 + m2)*lo <= m1*f1 + m2*f2.",
+      "verifier": "contributions/2026-12-09_pr_agent_masked_prototype/verify_pr_agent_masked_prototype.py",
+      "lean_file": "contributions/2026-12-09_pr_agent_masked_prototype/lean/PrAgentMaskedPrototype.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "04b9c6349b02379f7c92ed3176965030c798d444feefa354da3bce866703fc8c"
+    },
+    {
+      "id": "LEM-2026-12-09-911701747",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10920",
+      "name": "mescReward_ge_min",
+      "statement": "Constructive MemMESC schema-novelty reward convex enclosure (lamE + lamN)*lo <= lamE*rE + lamN*rN.",
+      "verifier": "contributions/2026-12-09_memmesc_schema_reward/verify_memmesc_schema_reward.py",
+      "lean_file": "contributions/2026-12-09_memmesc_schema_reward/lean/MemMescSchemaReward.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b60e215891ff745d91949aa07fec33840633ee45361215717e484a68d52260e2"
+    },
+    {
+      "id": "LEM-2026-12-09-727627270",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10916",
+      "name": "teo_metric_det_id",
+      "statement": "Exact Rotating Teo Wormhole Papapetrou determinant identity det G(g_tt, g_pp, -w*g_pp) = -N^2 * g_pp <= 0.",
+      "verifier": "contributions/2026-12-09_teo_wormhole_flareout_metric/verify_teo_wormhole_flareout_metric.py",
+      "lean_file": "contributions/2026-12-09_teo_wormhole_flareout_metric/lean/TeoWormholeFlareoutMetric.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "bd0b6c4985afd0c049b999d1bfee5cfd89530dfeaab42edc8ab533a05077e658"
     }
   ],
-  "updated_at": "2026-12-09T10:27:35Z",
-  "total_lemmas": 42280
+  "updated_at": "2026-12-09T11:04:17Z",
+  "total_lemmas": 42285
 }
