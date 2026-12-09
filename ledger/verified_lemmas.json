@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T19:50:22Z",
+  "updated_utc": "2026-12-09T19:56:12Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -504469,8 +504469,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "bfd6014bbebe222c6437b0a5cf74c6957ca8a99007c41009ca1000e0c3a5d7d5"
+    },
+    {
+      "id": "LEM-2026-12-09-174121166",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10387",
+      "name": "dev_trace_zero",
+      "statement": "Constructive 2D elastic stress deviator tracelessness: deviatorTrace2 t00 t11 = (2*t00 - (t00+t11)) + (2*t11 - (t00+t11)) = 0.",
+      "verifier": "contributions/2026-12-09_signorini_tresca_sdg_elastic/verify_signorini_tresca_sdg_elastic.py",
+      "lean_file": "contributions/2026-12-09_signorini_tresca_sdg_elastic/lean/SignoriniTrescaSdgElastic.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6ca6eb21e418a83c74fa8a3fe7963a75c11340b143eabb16ae75f3eb2eba5b87"
+    },
+    {
+      "id": "LEM-2026-12-09-201933359",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10386",
+      "name": "sep_hinge_zero_margin",
+      "statement": "Constructive margin zeroing for contrastive detection hinge loss: delta <= cAi - cHu implies sepHingeLoss delta cAi cHu = 0.",
+      "verifier": "contributions/2026-12-09_contrastive_log_lik_traj/verify_contrastive_log_lik_traj.py",
+      "lean_file": "contributions/2026-12-09_contrastive_log_lik_traj/lean/ContrastiveLogLikTraj.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "66d64fbc30362ac101dc29c712b306ec6fff932e5a687283c68646a28f79afd1"
+    },
+    {
+      "id": "LEM-2026-12-09-127251484",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10380",
+      "name": "unwind_pair_negative",
+      "statement": "Constructive round-trip pairs-trading fee loss: 0 < qp and 0 <= qm imply (x - qp) + (-x - qm) < 0.",
+      "verifier": "contributions/2026-12-09_pairs_trading_asymmetric_fees/verify_pairs_trading_asymmetric_fees.py",
+      "lean_file": "contributions/2026-12-09_pairs_trading_asymmetric_fees/lean/PairsTradingAsymmetricFees.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c10c4928068fb363383a5f6e63a9fa1e79f054cd21872c0b6755a75c287f3183"
+    },
+    {
+      "id": "LEM-2026-12-09-638696327",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10379",
+      "name": "r_prox_lower_bound",
+      "statement": "Constructive convex lower envelope for dual-level temporal proximity reward rProxNum between recall and proximity terms.",
+      "verifier": "contributions/2026-12-09_dual_memory_video_proximity/verify_dual_memory_video_proximity.py",
+      "lean_file": "contributions/2026-12-09_dual_memory_video_proximity/lean/DualMemoryVideoProximity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "eaa92d8b6ec98d9160b46e6ac229ae0e766735a4d6533f73c8688ff138fef286"
+    },
+    {
+      "id": "LEM-2026-12-09-751844973",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10376",
+      "name": "wind_cubic_double",
+      "statement": "Constructive wind turbine cubic scaling identity: c * ((2*v)*(2*v)*(2*v)) = 8 * (c * (v*v*v)).",
+      "verifier": "contributions/2026-12-09_renewable_data_center_inertia/verify_renewable_data_center_inertia.py",
+      "lean_file": "contributions/2026-12-09_renewable_data_center_inertia/lean/RenewableDataCenterInertia.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "20f4f1bf9b872d25df8c2a1debcb9b11cee6112158f97b98f11349926232830a"
     }
   ],
-  "updated_at": "2026-12-09T19:50:22Z",
-  "total_lemmas": 45188
+  "updated_at": "2026-12-09T19:56:12Z",
+  "total_lemmas": 45193
 }
