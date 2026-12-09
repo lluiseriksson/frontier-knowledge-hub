@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T20:43:56Z",
+  "updated_utc": "2026-12-09T20:51:20Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -229958,8 +229958,73 @@
       "certificate_sha256": "5d0808a5a5e12007364ccd5a953b38ecfcdbe2bdf9c7efd4f6a4813c39efe76a",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24091",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10302",
+      "title": "Stability and exact bounds in sum-intersection Erdos-Ko-Rado problems",
+      "domain": "Combinatorics & Extremal Set Theory (math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_sum_intersection_ekr_bounds/NOTE.md",
+      "summary": "Verifies EKR/FKN sum-intersection bounds C(n-1,k-1), shifted thresholds C(ell,2)*(t'-1)+C(ell-1,2)+1, and binomial absorption k*C(n,k)=n*C(n-1,k-1). Py ALL PASS (f62e17ccb5b1) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f62e17ccb5b1e5fd1cff42843bf5d325f76bf3c9963b8c5398a346e24222e186",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24092",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10295",
+      "title": "Graphical Descent--Maj--Inv Distributions: Classification and q-Hit Polynomials",
+      "domain": "Combinatorics, Permutation Statistics & q-Hit Polynomials (math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_graphical_descent_maj_inv/NOTE.md",
+      "summary": "Verifies universal graphical inversion complementarity inv_U + inv_{bar U} = C(n,2), Mahonian maj/inv equidistribution, and Carlitz insertion bijection. Py ALL PASS (1e5d061c923f) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "1e5d061c923f74475ccc463660a2f72b9d2b0b570e6d53068fec79ff6d3ef123",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24093",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10294",
+      "title": "Jacobi fields and Denjoy dynamics on Aubry--Mather sets",
+      "domain": "Dynamical Systems, Aubry-Mather Theory (math.DS)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_denjoy_jacobi_orbit_fields/NOTE.md",
+      "summary": "Verifies discrete symplectic Jacobi Wronskian conservation W_j = W_0, twist map unit Jacobian det DF_phi = 1, and secant-slope Jacobi recurrence. Py ALL PASS (ecaa4f183097) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ecaa4f18309791aea91b2f4d1b0ab480894ae9f03fae1ceaa3a5f779c393932c",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24094",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10291",
+      "title": "AI Token Economics: A Cross-Layer Cost Model for LLM Inference on GPU, Optical, and CXL Memory Infrastructure",
+      "domain": "Hardware Architecture & LLM Token Inference Economics (cs.AR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_ai_token_economics_compose/NOTE.md",
+      "summary": "Verifies minimax compose latency T(f) = max((1-f)W/G, fW/O) optimality at f* = O/(G+O), step roofline overlap (39/200), and bandwidth scaling. Py ALL PASS (1aff9654a592) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "1aff9654a592b127e11bdfd25cb90bc068b393d10efe077bf2a6605318404bad",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24095",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10290",
+      "title": "Exclusive charged-pion production in neutrino scattering as a probe of gluon GTMDs",
+      "domain": "High Energy Physics Phenomenology, Neutrino Scattering & GTMDs (hep-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_neutrino_pion_bjorken_kinematics/NOTE.md",
+      "summary": "Verifies neutrino DIS invariant mass identity W^2 = M^2 + Q^2*(1/x_B - 1), light-cone relation 2*v^+*v^- - |v_perp|^2 = v0^2 - v3^2 - |v_perp|^2, and Q^2 = 2*(p.l)*x_B*y. Py ALL PASS (d47303e5d689) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d47303e5d689ad67e6b816b326c1a881d602ef5b837100df0c1cebe78c28a8e2",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T20:43:56Z",
-  "total_opportunities": 24222
+  "updated_at": "2026-12-09T20:51:20Z",
+  "total_opportunities": 24227
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T20:43:56Z",
+  "updated_utc": "2026-12-09T20:51:20Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -514559,8 +514559,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "5d0808a5a5e12007364ccd5a953b38ecfcdbe2bdf9c7efd4f6a4813c39efe76a"
+    },
+    {
+      "id": "LEM-2026-12-09-566030347",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10302",
+      "name": "ekr_le_full_via_absorption",
+      "statement": "Constructive Erdos-Ko-Rado size bound via binomial absorption: 0 < k <= n and k*cFull = n*cEkr imply cEkr <= cFull.",
+      "verifier": "contributions/2026-12-09_sum_intersection_ekr_bounds/verify_sum_intersection_ekr_bounds.py",
+      "lean_file": "contributions/2026-12-09_sum_intersection_ekr_bounds/lean/SumIntersectionEkrBounds.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f62e17ccb5b1e5fd1cff42843bf5d325f76bf3c9963b8c5398a346e24222e186"
+    },
+    {
+      "id": "LEM-2026-12-09-227259693",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10295",
+      "name": "pair_count_step",
+      "statement": "Constructive permutation-pair count step: pairCount2 (n + 1) - pairCount2 n = 2*n.",
+      "verifier": "contributions/2026-12-09_graphical_descent_maj_inv/verify_graphical_descent_maj_inv.py",
+      "lean_file": "contributions/2026-12-09_graphical_descent_maj_inv/lean/GraphicalDescentMajInv.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1e5d061c923f74475ccc463660a2f72b9d2b0b570e6d53068fec79ff6d3ef123"
+    },
+    {
+      "id": "LEM-2026-12-09-171366487",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10294",
+      "name": "wronskian_conserved",
+      "statement": "Constructive discrete Aubry-Mather symplectic invariance: wronskian vCurr (stepJacobi vPrev vCurr m) wCurr (stepJacobi wPrev wCurr m) = wronskian vPrev vCurr wPrev wCurr.",
+      "verifier": "contributions/2026-12-09_denjoy_jacobi_orbit_fields/verify_denjoy_jacobi_orbit_fields.py",
+      "lean_file": "contributions/2026-12-09_denjoy_jacobi_orbit_fields/lean/DenjoyJacobiOrbitFields.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ecaa4f18309791aea91b2f4d1b0ab480894ae9f03fae1ceaa3a5f779c393932c"
+    },
+    {
+      "id": "LEM-2026-12-09-226265990",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10291",
+      "name": "compose_minimax_lower",
+      "statement": "Constructive minimax pipeline lower bound: 0 < g, 0 < o, 0 <= w imply w*o*g <= max (((g+o)-f)*w*o) (f*w*g).",
+      "verifier": "contributions/2026-12-09_ai_token_economics_compose/verify_ai_token_economics_compose.py",
+      "lean_file": "contributions/2026-12-09_ai_token_economics_compose/lean/AiTokenEconomicsCompose.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1aff9654a592b127e11bdfd25cb90bc068b393d10efe077bf2a6605318404bad"
+    },
+    {
+      "id": "LEM-2026-12-09-797074010",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10290",
+      "name": "light_cone_prod_diff_sq",
+      "statement": "Constructive light-cone longitudinal norm identity: (v0 + v3)*(v0 - v3) = v0*v0 - v3*v3.",
+      "verifier": "contributions/2026-12-09_neutrino_pion_bjorken_kinematics/verify_neutrino_pion_bjorken_kinematics.py",
+      "lean_file": "contributions/2026-12-09_neutrino_pion_bjorken_kinematics/lean/NeutrinoPionBjorkenKinematics.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d47303e5d689ad67e6b816b326c1a881d602ef5b837100df0c1cebe78c28a8e2"
     }
   ],
-  "updated_at": "2026-12-09T20:43:56Z",
-  "total_lemmas": 46103
+  "updated_at": "2026-12-09T20:51:20Z",
+  "total_lemmas": 46108
 }
