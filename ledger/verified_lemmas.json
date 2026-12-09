@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T13:24:39Z",
+  "updated_utc": "2026-12-09T13:39:21Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -482691,8 +482691,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "043d50a752dbbf6a4e4dc0855c0a1125021a15f5cd81b4bf6b25ac53cc8d781f"
+    },
+    {
+      "id": "LEM-2026-12-09-421389741",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10811",
+      "name": "rankAudit_zero_unlearned",
+      "statement": "Constructive LLM unlearning audit soundness: pi_U <= pi_R forces clipped relative-rank score rankAudit(piU, piR) = 0.",
+      "verifier": "contributions/2026-12-09_unlearning_relative_rank_audit/verify_unlearning_relative_rank_audit.py",
+      "lean_file": "contributions/2026-12-09_unlearning_relative_rank_audit/lean/UnlearningRelativeRankAudit.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ccb3ac4f2cf216f5d4afa5461d0ded0e6cfe2caae95335ca08d1c6e6fa1053f7"
+    },
+    {
+      "id": "LEM-2026-12-09-654664950",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10810",
+      "name": "dickeGap14_beats_conn",
+      "statement": "Constructive Dicke state synthesis lower bound: 14*c >= 15*n - 3 strictly exceeds 14*(n - 1) for n >= 0.",
+      "verifier": "contributions/2026-12-09_dicke_cnot_preparation_bounds/verify_dicke_cnot_preparation_bounds.py",
+      "lean_file": "contributions/2026-12-09_dicke_cnot_preparation_bounds/lean/DickeCnotPreparationBounds.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "04b7b3839ce63a71c2b21eef75888599d89a2604b7c2f5b5d9b2bb308e3b0bca"
+    },
+    {
+      "id": "LEM-2026-12-09-934421525",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10808",
+      "name": "totalEnergy2_le_4kappa",
+      "statement": "Constructive XY nematic pair-coupling enclosure 0 <= totalEnergy2(kappa, c1, c2) <= 4*kappa for -1 <= c1, c2 <= 1.",
+      "verifier": "contributions/2026-12-09_model_a_yurke_defect_energy/verify_model_a_yurke_defect_energy.py",
+      "lean_file": "contributions/2026-12-09_model_a_yurke_defect_energy/lean/ModelAYurkeDefectEnergy.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "7bcbc8228a8b3ec42ec96f35090299d904ec5cfdc6c65b4e621ee747a6def460"
+    },
+    {
+      "id": "LEM-2026-12-09-541501052",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10807",
+      "name": "metricDet_exact",
+      "statement": "Exact helical surface metric determinant identity g11*g22 - g12^2 = 1 + rSq*(thR^2 + thZ^2) >= 1.",
+      "verifier": "contributions/2026-12-09_helical_translator_metric/verify_helical_translator_metric.py",
+      "lean_file": "contributions/2026-12-09_helical_translator_metric/lean/HelicalTranslatorMetric.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "53e5acb1c985d44c0b049767f8ed9805c052f8b454546e5cff1c9725bd91c903"
+    },
+    {
+      "id": "LEM-2026-12-09-858181083",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10805",
+      "name": "effField_le_fluor",
+      "statement": "Constructive attenuation-bleaching envelope effField(a, b, f) = a*b*f <= f for 0 <= a, b <= 1 and 0 <= f.",
+      "verifier": "contributions/2026-12-09_phost_attenuation_envelope/verify_phost_attenuation_envelope.py",
+      "lean_file": "contributions/2026-12-09_phost_attenuation_envelope/lean/PhostAttenuationEnvelope.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a1b6555576060bffb8c4e83d5d7b8962c590b307d7a45624af5fe67ed3610c7a"
     }
   ],
-  "updated_at": "2026-12-09T13:24:39Z",
-  "total_lemmas": 43225
+  "updated_at": "2026-12-09T13:39:21Z",
+  "total_lemmas": 43230
 }

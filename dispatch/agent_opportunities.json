@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T13:24:39Z",
+  "updated_utc": "2026-12-09T13:39:21Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -215222,8 +215222,73 @@
       "certificate_sha256": "043d50a752dbbf6a4e4dc0855c0a1125021a15f5cd81b4bf6b25ac53cc8d781f",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22232",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10811",
+      "title": "Does LLM Unlearning Really Forget? Auditing Membership via Relative Rank Comparison",
+      "domain": "LLM Unlearning Membership Auditing & Relative Rank Comparison (cs.CR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_unlearning_relative_rank_audit/NOTE.md",
+      "summary": "Verifies clipped pairwise relative-rank audit score [pi_U - pi_R]_+ in [0, 1], zero score under true unlearning, and window bounds. Py ALL PASS (ccb3ac4f2cf2) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ccb3ac4f2cf216f5d4afa5461d0ded0e6cfe2caae95335ca08d1c6e6fa1053f7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22233",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10810",
+      "title": "Entanglement-aware Quantum States Preparation via Local-Unitary Normalization and Graph Search",
+      "domain": "Quantum State Preparation CNOT Lower Bounds & Tensor Rank (quant-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_dicke_cnot_preparation_bounds/NOTE.md",
+      "summary": "Verifies Dicke state CNOT lower bound 14*C_n >= 15*n - 3 beating connectivity n-1, rank-1 slice minor zeroing, and Gram trace. Py ALL PASS (04b7b3839ce6) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "04b7b3839ce63a71c2b21eef75888599d89a2604b7c2f5b5d9b2bb308e3b0bca",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22234",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10808",
+      "title": "Learning Emergent Many-Body Defect Interactions through Equivariant Graph Neural Networks",
+      "domain": "XY Nematic Topological Defects & Coarsening Dynamics (cond-mat.soft)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_model_a_yurke_defect_energy/NOTE.md",
+      "summary": "Verifies Model-A nematic coupling energy 0 <= kappa*(1 - cos) <= 2*kappa, Yurke annihilation sign, and Landau alignment attractor. Py ALL PASS (7bcbc8228a8b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "7bcbc8228a8b3ec42ec96f35090299d904ec5cfdc6c65b4e621ee747a6def460",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22235",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10807",
+      "title": "Asymptotic Geometry and Rigidity of Periodic Translating Solitons",
+      "domain": "Translating Solitons & Cylindrical Helical Surface Geometry (math.DG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_helical_translator_metric/NOTE.md",
+      "summary": "Verifies exact cylindrical helical metric determinant g11*g22 - g12^2 = 1 + r^2*(Theta_r^2 + Theta_z^2) >= 1 and Cauchy-Schwarz Gram bound. Py ALL PASS (53e5acb1c985) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "53e5acb1c985d44c0b049767f8ed9805c052f8b454546e5cff1c9725bd91c903",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22236",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10805",
+      "title": "PhoST-Field: Self-Supervised Continuous 4D Fluorescence Denoising under Nonstationary Photon Statistics",
+      "domain": "4D Fluorescence Photon Denoising & Attenuation Envelopes (eess.IV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_phost_attenuation_envelope/NOTE.md",
+      "summary": "Verifies separable depth-attenuation & bleaching rate envelope 0 <= A*B*F <= F and nonstationary Poisson slice ordering. Py ALL PASS (a1b655557606) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a1b6555576060bffb8c4e83d5d7b8962c590b307d7a45624af5fe67ed3610c7a",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T13:24:39Z",
-  "total_opportunities": 22678
+  "updated_at": "2026-12-09T13:39:21Z",
+  "total_opportunities": 22683
 }
