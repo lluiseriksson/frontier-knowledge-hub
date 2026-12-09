@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T04:50:18Z",
+  "updated_utc": "2026-12-09T05:00:47Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -461611,8 +461611,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "a773dce44cf8f7b357a178405f53097cd74362e3c6b11535c90ee2e7290f7703"
+    },
+    {
+      "id": "LEM-2026-12-09-162567783",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11102",
+      "name": "lagrange_kahler",
+      "statement": "Exact symplectic-Kahler compatibility identity (u1*v2 - u2*v1)^2 + (u1*v1 + u2*v2)^2 = (u1^2 + u2^2)*(v1^2 + v2^2).",
+      "verifier": "contributions/2026-12-09_ordering_polarization_priors/verify_ordering_polarization_priors.py",
+      "lean_file": "contributions/2026-12-09_ordering_polarization_priors/lean/OrderingPolarizationPriors.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "808ecbf4e398222c8de7f36f36d4cc36f716789d7158b6e1e99a1391908eeaaa"
+    },
+    {
+      "id": "LEM-2026-12-09-127338445",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11094",
+      "name": "q_col1_norm_conserved",
+      "statement": "Exact Euler-Rodrigues quaternion rotation column Euclidean norm conservation (a^2 + b^2 - c^2 - d^2)^2 + 4*(b*c + a*d)^2 + 4*(b*d - a*c)^2 = (a^2 + b^2 + c^2 + d^2)^2.",
+      "verifier": "contributions/2026-12-09_gvf_quat_ortho_covariance/verify_gvf_quat_ortho_covariance.py",
+      "lean_file": "contributions/2026-12-09_gvf_quat_ortho_covariance/lean/GvfQuatOrthoCovariance.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "cac48cf14513f5d4a6396f4a1aad39e3df5d463bc056744ad07cdc95c1f186f7"
+    },
+    {
+      "id": "LEM-2026-12-09-135572945",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11093",
+      "name": "ray_shear_decomp",
+      "statement": "Exact Raychaudhuri expansion-shear identity (lr + 2*lt)^2 + 2*(lr - lt)^2 = 3*(lr^2 + 2*lt^2) with equality in isotropic limit lr = lt.",
+      "verifier": "contributions/2026-12-09_raychaudhuri_cavity_expansion/verify_raychaudhuri_cavity_expansion.py",
+      "lean_file": "contributions/2026-12-09_raychaudhuri_cavity_expansion/lean/RaychaudhuriCavityExpansion.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6693cce72f9027f023029836d50c6b6ec76d7cac7062210e5e3f2405bb57f2a0"
+    },
+    {
+      "id": "LEM-2026-12-09-824963300",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11092",
+      "name": "hesDisc_factored",
+      "statement": "Symmetric 2x2 Hamiltonian Hessian discriminant factorization (a + d)^2 - 4*(a*d - b^2) = (a - d)^2 + 4*b^2 >= 0.",
+      "verifier": "contributions/2026-12-09_liouville_hessian_gap/verify_liouville_hessian_gap.py",
+      "lean_file": "contributions/2026-12-09_liouville_hessian_gap/lean/LiouvilleHessianGap.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "408e4542344e376c8ff4ac51cec12ea632c9c6b65de7bb6e0e1a26a8ae305f27"
+    },
+    {
+      "id": "LEM-2026-12-09-351721086",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11091",
+      "name": "stepPot_two_step",
+      "statement": "Exact two-step defect-perturbed Lyapunov contraction step (v - gamma + delta) - gamma + delta = v - 2*(gamma - delta).",
+      "verifier": "contributions/2026-12-09_categorical_eigenform_contraction/verify_categorical_eigenform_contraction.py",
+      "lean_file": "contributions/2026-12-09_categorical_eigenform_contraction/lean/CategoricalEigenformContraction.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9306b2f9e797d6893c2a66ce85c799cc8f9202222a1bfac314c722ca5c67c48c"
     }
   ],
-  "updated_at": "2026-12-09T04:50:18Z",
-  "total_lemmas": 41320
+  "updated_at": "2026-12-09T05:00:47Z",
+  "total_lemmas": 41325
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T04:50:18Z",
+  "updated_utc": "2026-12-09T05:00:47Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -205587,8 +205587,73 @@
       "certificate_sha256": "a773dce44cf8f7b357a178405f53097cd74362e3c6b11535c90ee2e7290f7703",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-21657",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11102",
+      "title": "Ordering, Polarization and Priors",
+      "domain": "Symplectic Kahler Geometry & Probability Priors (math-ph, math.PR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_ordering_polarization_priors/NOTE.md",
+      "summary": "Verifies Kahler-compatible symplectic form J-isometry, orthogonality metricJ(u, J u) = 0, and exact Lagrange-Cauchy-Schwarz identity symp^2 + metricJ^2 = |u|^2 |v|^2. Py ALL PASS (808ecbf4e398) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "808ecbf4e398222c8de7f36f36d4cc36f716789d7158b6e1e99a1391908eeaaa",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-21658",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11094",
+      "title": "GVF: XYT 3D Gaussian Video Field for Generic Video Representation and Real-Time Rendering",
+      "domain": "3D Gaussian Video Fields & Quaternion Orthogonality (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_gvf_quat_ortho_covariance/NOTE.md",
+      "summary": "Verifies quaternion rotation orthogonality R^T R = I, covariance trace congruence tr(R S^2 R^T) = tr(S^2), and exact Euler-Rodrigues column-norm conservation. Py ALL PASS (cac48cf14513) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "cac48cf14513f5d4a6396f4a1aad39e3df5d463bc056744ad07cdc95c1f186f7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-21659",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11093",
+      "title": "Raychaudhuri dynamics and finite-cavity effects in horizon-brightened acceleration radiation",
+      "domain": "Raychaudhuri Kinematics & Horizon-Brightened Acceleration Radiation (gr-qc, hep-th)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_raychaudhuri_cavity_expansion/NOTE.md",
+      "summary": "Verifies timelike geodesic 4-velocity normalization U^a U_a = 1 and exact Raychaudhuri eigenvalue shear identity (lr + 2*lt)^2 + 2*(lr - lt)^2 = 3*(lr^2 + 2*lt^2). Py ALL PASS (6693cce72f90) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "6693cce72f9027f023029836d50c6b6ec76d7cac7062210e5e3f2405bb57f2a0",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-21660",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11092",
+      "title": "Liouville Spectral Gap, Close-Encounter Bifurcation Rates, and a Non-Perturbative Derivation of the H-Theorem and the Second Law of Thermodynamics",
+      "domain": "Liouville Dynamics & Close-Encounter Bifurcation Theory (cond-mat.stat-mech, math-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_liouville_hessian_gap/NOTE.md",
+      "summary": "Verifies traceless symplectic block Jacobian determinant det(J_mol) = det(-H/m) and real spectral discriminant identity (a + d)^2 - 4*(a*d - b^2) = (a - d)^2 + 4*b^2 >= 0. Py ALL PASS (408e4542344e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "408e4542344e376c8ff4ac51cec12ea632c9c6b65de7bb6e0e1a26a8ae305f27",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-21661",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.11091",
+      "title": "Categorical Semantics of Ingressing Patterns",
+      "domain": "Categorical Dynamics & Eigenform Contraction Horizons (cs.LO, cs.AI, q-bio.NC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_categorical_eigenform_contraction/NOTE.md",
+      "summary": "Verifies eigenform pullback defect contraction v_{t+1} <= (v_t - gamma)_+ + delta and exact defect horizon step bound k*(gamma - delta) >= R - delta. Py ALL PASS (9306b2f9e797) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "9306b2f9e797d6893c2a66ce85c799cc8f9202222a1bfac314c722ca5c67c48c",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T04:50:18Z",
-  "total_opportunities": 21663
+  "updated_at": "2026-12-09T05:00:47Z",
+  "total_opportunities": 21668
 }
