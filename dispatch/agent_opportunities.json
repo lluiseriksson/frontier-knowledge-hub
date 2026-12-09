@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T18:57:34Z",
+  "updated_utc": "2026-12-09T19:03:29Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -225173,8 +225173,73 @@
       "certificate_sha256": "9d068e42f41071860d9dc3d3dbf406f715ee0d14dc6dfb8dbec28749ba6a17f5",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23586",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10483",
+      "title": "Sequential tangent-plane finite element method for coupled stochastic heat flows with competitive interactions and L^2 constraints",
+      "domain": "Geometric PDEs, Product-Sphere Heat Flows & FEM Energy Dissipation (math.NA, math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_product_sphere_heat_flow/NOTE.md",
+      "summary": "Verifies sphere tangent projection orthogonality <P_u(v), u>=0, competitive quartic interaction energy E(u)>=0, and negative dissipation. Py ALL PASS (aeee76494d9d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "aeee76494d9da9473e8914e085303227273573ec08ff5a7a8233ffbf291fd882",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23587",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10474",
+      "title": "Beyond The Natural Range Of Unambiguous-SAT",
+      "domain": "Computational Complexity, Precise CNF & Unambiguous-SAT Bounds (cs.CC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_unambiguous_sat_threshold/NOTE.md",
+      "summary": "Verifies exact binomial clause thresholds m(n)=3^n-1, f(n)=3^n-2^n, g(n)=3^n-2^n-2^{n-1} = 3q(n), and occurrence lower bound > q(n). Py ALL PASS (a814d70aad18) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a814d70aad18b7494ee21ded0c120e6384508b490f896f046aa9f7e49750d37b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23588",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10472",
+      "title": "Geodesic Synthetic Control: Augmentation and Difference-in-Differences",
+      "domain": "Causal Inference, Riemannian Geodesic Synthetic Control & Wasserstein Transport (stat.ME)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_geodesic_synthetic_control/NOTE.md",
+      "summary": "Verifies geodesic arc-length additivity d(gamma(r),gamma(s)) = |r-s|d(a,b), barycentric simplex weights, and log-transport group composition. Py ALL PASS (664f84a59751) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "664f84a59751ca9e1abbe8b158de0e52c4af43e234a6de6a8158e128cebd07ab",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23589",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10478",
+      "title": "PERA: Polarity-Aware Example Retrieval-Augmented Framework for Peer Review Rebuttal Generation",
+      "domain": "Retrieval-Augmented Generation & Polarity Similarity Bounds (cs.AI, cs.CL)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_polarity_pattern_retrieval/NOTE.md",
+      "summary": "Verifies binary polarity partition a_p + r_p = n_p, symmetric similarity bounds 0 <= sim_pattern <= 1, and semantic Cauchy-Schwarz ratio <= 1. Py ALL PASS (4e9b07794d46) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "4e9b07794d46f7d260ba6edb7a22bf6b8ad4bf9b8b673621f15ca2115e50bb48",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23590",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10467",
+      "title": "The SNU-Penn Collaboration I: How Sensitive Are Reverberation-Mapping Lags to Continuum and Transfer-Function Assumptions?",
+      "domain": "Astrophysical Time-Series, Reverberation Mapping & Bayesian Evidence Ratios (stat.ME, astro-ph.GA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_reverberation_lag_sensitivity/NOTE.md",
+      "summary": "Verifies two-way ANOVA continuum lag variance S_C^2 = 2/5, Bayes evidence cocycle/antisymmetry, and symmetric Gaussian mixture zero skewness. Py ALL PASS (30b949cd53a7) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "30b949cd53a7a2d6dd388a178823af2a13d524121cdd35d6b1ddeff0dae17fd0",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T18:57:34Z",
-  "total_opportunities": 23717
+  "updated_at": "2026-12-09T19:03:29Z",
+  "total_opportunities": 23722
 }

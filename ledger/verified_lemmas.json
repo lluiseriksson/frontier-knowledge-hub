@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T18:57:34Z",
+  "updated_utc": "2026-12-09T19:03:29Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -504049,8 +504049,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "9d068e42f41071860d9dc3d3dbf406f715ee0d14dc6dfb8dbec28749ba6a17f5"
+    },
+    {
+      "id": "LEM-2026-12-09-735457248",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10483",
+      "name": "tangent_proj_ortho_unit",
+      "statement": "Constructive unit sphere tangent projection orthogonality: <v - <v,u>u, u> = 0 when ||u||^2 = 1.",
+      "verifier": "contributions/2026-12-09_product_sphere_heat_flow/verify_product_sphere_heat_flow.py",
+      "lean_file": "contributions/2026-12-09_product_sphere_heat_flow/lean/ProductSphereHeatFlow.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "aeee76494d9da9473e8914e085303227273573ec08ff5a7a8233ffbf291fd882"
+    },
+    {
+      "id": "LEM-2026-12-09-369931896",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10474",
+      "name": "occ_lower_bound_gt_q",
+      "statement": "Constructive literal occurrence lower bound: whenever clause count M > g(n), occ(x) >= 3^{n-1}-(f(n)-M) > q(n).",
+      "verifier": "contributions/2026-12-09_unambiguous_sat_threshold/verify_unambiguous_sat_threshold.py",
+      "lean_file": "contributions/2026-12-09_unambiguous_sat_threshold/lean/UnambiguousSatThreshold.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a814d70aad18b7494ee21ded0c120e6384508b490f896f046aa9f7e49750d37b"
+    },
+    {
+      "id": "LEM-2026-12-09-319471430",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10472",
+      "name": "geodesic_segment_additive",
+      "statement": "Constructive metric additivity along Riemannian geodesic segments: d(r, s) + d(s, t) = d(r, t).",
+      "verifier": "contributions/2026-12-09_geodesic_synthetic_control/verify_geodesic_synthetic_control.py",
+      "lean_file": "contributions/2026-12-09_geodesic_synthetic_control/lean/GeodesicSyntheticControl.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "664f84a59751ca9e1abbe8b158de0e52c4af43e234a6de6a8158e128cebd07ab"
+    },
+    {
+      "id": "LEM-2026-12-09-550323057",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10478",
+      "name": "polarity_partition_sum",
+      "statement": "Constructive polarity count conservation: accepted_count + (total_count - accepted_count) = total_count.",
+      "verifier": "contributions/2026-12-09_polarity_pattern_retrieval/verify_polarity_pattern_retrieval.py",
+      "lean_file": "contributions/2026-12-09_polarity_pattern_retrieval/lean/PolarityPatternRetrieval.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "4e9b07794d46f7d260ba6edb7a22bf6b8ad4bf9b8b673621f15ca2115e50bb48"
+    },
+    {
+      "id": "LEM-2026-12-09-999762334",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10467",
+      "name": "bayes_evidence_cocycle",
+      "statement": "Constructive Bayes factor logarithmic cocycle: (log Z1 - log Z2) + (log Z2 - log Z3) = log Z1 - log Z3.",
+      "verifier": "contributions/2026-12-09_reverberation_lag_sensitivity/verify_reverberation_lag_sensitivity.py",
+      "lean_file": "contributions/2026-12-09_reverberation_lag_sensitivity/lean/ReverberationLagSensitivity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "30b949cd53a7a2d6dd388a178823af2a13d524121cdd35d6b1ddeff0dae17fd0"
     }
   ],
-  "updated_at": "2026-12-09T18:57:34Z",
-  "total_lemmas": 45153
+  "updated_at": "2026-12-09T19:03:29Z",
+  "total_lemmas": 45158
 }
