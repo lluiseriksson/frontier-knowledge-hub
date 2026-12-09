@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T16:32:15Z",
+  "updated_utc": "2026-12-09T16:39:31Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -493419,8 +493419,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "e1e167472a25381eb946cd39eb6fc477d6f215e67a758e0c6295d2deb6ae9732"
+    },
+    {
+      "id": "LEM-2026-12-09-511327074",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10667",
+      "name": "big_sub_two_small",
+      "statement": "Constructive bushy-measure additivity: subtracting a q1-small and q2-small set preserves (p - (q1 + q2))-bigness.",
+      "verifier": "contributions/2026-12-09_dnr_bushy_measure_coding/verify_dnr_bushy_measure_coding.py",
+      "lean_file": "contributions/2026-12-09_dnr_bushy_measure_coding/lean/DnrBushyMeasureCoding.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "63d3169153feb0ac7cf43be7a843bbd6c1c65dc70d9227f1e55439ecbec2de30"
+    },
+    {
+      "id": "LEM-2026-12-09-329856813",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10664",
+      "name": "mesh_telescoping_two",
+      "statement": "Constructive graded Shishkin mesh telescoping: meshStep x1 x0 + meshStep x2 x1 = meshStep x2 x0.",
+      "verifier": "contributions/2026-12-09_shishkin_difference_stability/verify_shishkin_difference_stability.py",
+      "lean_file": "contributions/2026-12-09_shishkin_difference_stability/lean/ShishkinDifferenceStability.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ecec0f6fd2f0d680ff7b1dfa37fc6364e20e36c30af2548ad68de0ef9f463a9d"
+    },
+    {
+      "id": "LEM-2026-12-09-392602135",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10661",
+      "name": "viol_zero_inside",
+      "statement": "Constructive voltage safety characterization: yMin <= y <= yBar vanishes exact violation metric voltViol y yMin yBar = 0.",
+      "verifier": "contributions/2026-12-09_der_outage_tolerance_time/verify_der_outage_tolerance_time.py",
+      "lean_file": "contributions/2026-12-09_der_outage_tolerance_time/lean/DerOutageToleranceTime.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "57a5d1754ee098b21ab36d4d2d55adb41856c381910ff846ca77d25d15ecd6dd"
+    },
+    {
+      "id": "LEM-2026-12-09-487248325",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10660",
+      "name": "union_cap_monotone_r",
+      "statement": "Constructive sparsification cardinality bound: 0 <= d and r1 <= r2 imply min n (d*r1) <= min n (d*r2).",
+      "verifier": "contributions/2026-12-09_sunflower_canonical_sparsification/verify_sunflower_canonical_sparsification.py",
+      "lean_file": "contributions/2026-12-09_sunflower_canonical_sparsification/lean/SunflowerCanonicalSparsification.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f328157583a400f9a9fbc8841f6564adda02144413acdd7b9f5c2abe965c1bdc"
+    },
+    {
+      "id": "LEM-2026-12-09-936177275",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10663",
+      "name": "pos_sub_neg_hinge_id",
+      "statement": "Constructive asymmetric ReLU/hinge decomposition: posHinge x - posHinge (-x) = x with orthogonal complement.",
+      "verifier": "contributions/2026-12-09_asymmetric_temporal_hinge/verify_asymmetric_temporal_hinge.py",
+      "lean_file": "contributions/2026-12-09_asymmetric_temporal_hinge/lean/AsymmetricTemporalHinge.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c387dd8c807a4d8eff963be9ea2c4c435442c04c354a60cf7b56a1987378ba24"
     }
   ],
-  "updated_at": "2026-12-09T16:32:15Z",
-  "total_lemmas": 44193
+  "updated_at": "2026-12-09T16:39:31Z",
+  "total_lemmas": 44198
 }
