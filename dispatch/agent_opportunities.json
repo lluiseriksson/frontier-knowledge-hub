@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T18:27:08Z",
+  "updated_utc": "2026-12-09T18:32:09Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -224783,8 +224783,73 @@
       "certificate_sha256": "fd01663d5fff5776e0136d50ad3d4561a45c91f39ef532fbc0358f2c15e1d5c3",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23556",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10574",
+      "title": "Bessel-Function Expansions and Terras decomposition of the Inhomogeneous Epstein Zeta Function with Applications to Lattice Theory",
+      "domain": "Inhomogeneous Epstein Zeta Function, Lattice Forms & Orthogonal Gram Matrices (math-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_epstein_zeta_lattice_quad/NOTE.md",
+      "summary": "Verifies quadratic shift Q_m(x) = m^T G m + 2m^T G x + x^T G x, SO(2) Gram invariance G' = (RA)^T(RA), and functional boundary symmetry. Py ALL PASS (f321f7342b5d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f321f7342b5dec9e1b581a9a8017159472f586ed590b477d6f18a3db7e675033",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23557",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10570",
+      "title": "Period and index of the generic polarized K3 surfaces",
+      "domain": "Algebraic Geometry, Polarized K3 Surfaces & Chow Zero-Cycle Index (math.AG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_k3_surface_period_index/NOTE.md",
+      "summary": "Verifies CH_0 image index 2*gcd(g^2-1, 12) dividing Beauville-Voisin Euler number 24 across all genera g >= 2. Py ALL PASS (c0823b58c886) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c0823b58c886545744f158ec3bcd4876f3f73bed99863b8ed90fcb516d8f64d9",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23558",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10580",
+      "title": "A Symmetric and Asymptotic-Preserving Exponential Wave Integrator for the Nonlinear Schrodinger Equation with Wave Operator",
+      "domain": "Nonlinear Schrodinger Wave Operator, Symmetric AP-EWI & Invariants (math.NA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_nlsw_asymptotic_wave_integrator/NOTE.md",
+      "summary": "Verifies exact plane-wave mass invariant M(t), NLSW Hamiltonian energy E(t), and symmetric Cayley unitary modulus |(1-ih)/(1+ih)|^2 = 1. Py ALL PASS (eaba46c4e85e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "eaba46c4e85e9bc9158365ff672df05d4da8294f83c2bc9d836649c68b019f13",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23559",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10568",
+      "title": "Finite and compactly supported mixtures of multivariate logistic laws",
+      "domain": "Multivariate Logistic Mixtures, Analytic Zero Sets & Identifiability (math.PR, cs.IT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_multivariate_logistic_mixtures/NOTE.md",
+      "summary": "Verifies logistic denominator slice D(z,x') >= C(x') >= 1, mixture convex hull envelope, and complex pole spacing gap 2*pi/b1. Py ALL PASS (ada3f3adbf2e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ada3f3adbf2ed6bb47a35bf80be13d36d639854d65f41b29f473bad399594233",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23560",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10576",
+      "title": "Ensemble-dependent interfacial capacitance of Pt(111) from fixed-charge atomistic simulations",
+      "domain": "Electrochemical Interfacial Capacitance & Fixed-Charge Thermodynamics (cond-mat.mtrl-sci)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_pt111_fixed_charge_capacitance/NOTE.md",
+      "summary": "Verifies exact midpoint integration E(q2)-E(q1) = (q2-q1)*(phi(q1)+phi(q2))/2, positive differential capacitance, and charging work q^2/(2C). Py ALL PASS (19cc4cb0d5d8) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "19cc4cb0d5d8ffe4adb2768ad21edc9e21f41f3bf9e8abd3098703df25c9a8df",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T18:27:08Z",
-  "total_opportunities": 23687
+  "updated_at": "2026-12-09T18:32:09Z",
+  "total_opportunities": 23692
 }

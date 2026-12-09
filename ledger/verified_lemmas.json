@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T18:27:08Z",
+  "updated_utc": "2026-12-09T18:32:09Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -503689,8 +503689,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "fd01663d5fff5776e0136d50ad3d4561a45c91f39ef532fbc0358f2c15e1d5c3"
+    },
+    {
+      "id": "LEM-2026-12-09-187370740",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10574",
+      "name": "quad_shift_1d_expand",
+      "statement": "Constructive lattice shift expansion: g*(m+x)^2 = g*m^2 + g*x^2 + 2*g*m*x.",
+      "verifier": "contributions/2026-12-09_epstein_zeta_lattice_quad/verify_epstein_zeta_lattice_quad.py",
+      "lean_file": "contributions/2026-12-09_epstein_zeta_lattice_quad/lean/EpsteinZetaLatticeQuad.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f321f7342b5dec9e1b581a9a8017159472f586ed590b477d6f18a3db7e675033"
+    },
+    {
+      "id": "LEM-2026-12-09-253733860",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10570",
+      "name": "deg_gcd_poly_factor",
+      "statement": "Constructive K3 genus-index polynomial factorization: g^2 - 1 = (g - 1)*(g + 1).",
+      "verifier": "contributions/2026-12-09_k3_surface_period_index/verify_k3_surface_period_index.py",
+      "lean_file": "contributions/2026-12-09_k3_surface_period_index/lean/K3SurfacePeriodIndex.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c0823b58c886545744f158ec3bcd4876f3f73bed99863b8ed90fcb516d8f64d9"
+    },
+    {
+      "id": "LEM-2026-12-09-524746579",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10580",
+      "name": "nlsw_defocusing_energy_nonneg",
+      "statement": "Constructive defocusing NLSW Hamiltonian energy lower bound preserving nonnegativity in the eps -> 0 limit.",
+      "verifier": "contributions/2026-12-09_nlsw_asymptotic_wave_integrator/verify_nlsw_asymptotic_wave_integrator.py",
+      "lean_file": "contributions/2026-12-09_nlsw_asymptotic_wave_integrator/lean/NlswAsymptoticWaveIntegrator.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "eaba46c4e85e9bc9158365ff672df05d4da8294f83c2bc9d836649c68b019f13"
+    },
+    {
+      "id": "LEM-2026-12-09-454651936",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10568",
+      "name": "logi_denom_ge_one",
+      "statement": "Constructive multivariate logistic slice floor: 1 <= logiDenom cTail aTerm.",
+      "verifier": "contributions/2026-12-09_multivariate_logistic_mixtures/verify_multivariate_logistic_mixtures.py",
+      "lean_file": "contributions/2026-12-09_multivariate_logistic_mixtures/lean/MultivariateLogisticMixtures.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ada3f3adbf2ed6bb47a35bf80be13d36d639854d65f41b29f473bad399594233"
+    },
+    {
+      "id": "LEM-2026-12-09-952547818",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10576",
+      "name": "quadratic_midpoint_energy_identity",
+      "statement": "Constructive thermodynamic integration midpoint rule for parabolic fixed-charge energy.",
+      "verifier": "contributions/2026-12-09_pt111_fixed_charge_capacitance/verify_pt111_fixed_charge_capacitance.py",
+      "lean_file": "contributions/2026-12-09_pt111_fixed_charge_capacitance/lean/Pt111FixedChargeCapacitance.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "19cc4cb0d5d8ffe4adb2768ad21edc9e21f41f3bf9e8abd3098703df25c9a8df"
     }
   ],
-  "updated_at": "2026-12-09T18:27:08Z",
-  "total_lemmas": 45123
+  "updated_at": "2026-12-09T18:32:09Z",
+  "total_lemmas": 45128
 }
