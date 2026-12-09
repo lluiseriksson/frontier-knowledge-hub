@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T18:53:18Z",
+  "updated_utc": "2026-12-09T18:57:34Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -503989,8 +503989,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "46bb3b107d5063fe5646abd7c7910e3a85b13a21635b6da28d4e138032dbbf58"
+    },
+    {
+      "id": "LEM-2026-12-09-268594793",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10492",
+      "name": "kibble_poly_pos",
+      "statement": "Constructive Kibble physical phase-space positivity: 0 < s*(tu - m^4) for s > 0 and tu > m^4.",
+      "verifier": "contributions/2026-12-09_three_loop_mandelstam_kibble/verify_three_loop_mandelstam_kibble.py",
+      "lean_file": "contributions/2026-12-09_three_loop_mandelstam_kibble/lean/ThreeLoopMandelstamKibble.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1c7cb773859b9a3e1e957ec33f95189118cf97a7b1eca9f4c9aa6bac8a7b9ad1"
+    },
+    {
+      "id": "LEM-2026-12-09-922469017",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10490",
+      "name": "planck_emission_factor",
+      "statement": "Constructive factorization of radiative thermal exchange: chi*radB - chi*cE = chi*(radB - cE).",
+      "verifier": "contributions/2026-12-09_multigroup_rhd_lo_hi_split/verify_multigroup_rhd_lo_hi_split.py",
+      "lean_file": "contributions/2026-12-09_multigroup_rhd_lo_hi_split/lean/MultigroupRhdLoHiSplit.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e449114c822c549659075e837b1c1947b0e71b48bba08cbcf51871c767969e13"
+    },
+    {
+      "id": "LEM-2026-12-09-735306365",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10487",
+      "name": "budget_step_monotone",
+      "statement": "Constructive budget monotonicity: allocating positive cost cNext never increases remaining sample budget slack.",
+      "verifier": "contributions/2026-12-09_self_consistency_marginal_gain/verify_self_consistency_marginal_gain.py",
+      "lean_file": "contributions/2026-12-09_self_consistency_marginal_gain/lean/SelfConsistencyMarginalGain.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "41d30d1b267f0d0acf4377d7ae2e95fd832e57f05877028c71c405cd8cc2b4f7"
+    },
+    {
+      "id": "LEM-2026-12-09-876119139",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10486",
+      "name": "bergman_ratio_gap_pos",
+      "statement": "Constructive Bergman weight decay gap: (n + lam) - (n + 1) > 0 for every lam > 1.",
+      "verifier": "contributions/2026-12-09_blaschke_hardy_pochhammer/verify_blaschke_hardy_pochhammer.py",
+      "lean_file": "contributions/2026-12-09_blaschke_hardy_pochhammer/lean/BlaschkeHardyPochhammer.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6b0c9f89a50360cc4de09672328170f31764fb1fb40e245e190d553a911917d6"
+    },
+    {
+      "id": "LEM-2026-12-09-296310944",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10485",
+      "name": "reaction_delta_telescoping",
+      "statement": "Constructive two-step reaction path telescoping: (ym - yr) + (yp - ym) = yp - yr.",
+      "verifier": "contributions/2026-12-09_molrea_masked_reaction_attn/verify_molrea_masked_reaction_attn.py",
+      "lean_file": "contributions/2026-12-09_molrea_masked_reaction_attn/lean/MolreaMaskedReactionAttn.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9d068e42f41071860d9dc3d3dbf406f715ee0d14dc6dfb8dbec28749ba6a17f5"
     }
   ],
-  "updated_at": "2026-12-09T18:53:18Z",
-  "total_lemmas": 45148
+  "updated_at": "2026-12-09T18:57:34Z",
+  "total_lemmas": 45153
 }

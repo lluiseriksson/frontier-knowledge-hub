@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T18:53:18Z",
+  "updated_utc": "2026-12-09T18:57:34Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -225108,8 +225108,73 @@
       "certificate_sha256": "46bb3b107d5063fe5646abd7c7910e3a85b13a21635b6da28d4e138032dbbf58",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23581",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10492",
+      "title": "Three-loop planar Feynman integrals for ee -> mumu and e mu -> e mu with one massive internal line",
+      "domain": "Multi-Loop Feynman Integrals, Mandelstam Kinematics & Kibble Boundaries (hep-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_three_loop_mandelstam_kibble/NOTE.md",
+      "summary": "Verifies Mandelstam conservation s+t+u = 2m^2, Kibble physical boundary s*(t*u - m^4) > 0, t-channel domain bounds, and charge degree-8 partitions. Py ALL PASS (1c7cb773859b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "1c7cb773859b9a3e1e957ec33f95189118cf97a7b1eca9f4c9aa6bac8a7b9ad1",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23582",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10490",
+      "title": "A new method for multigroup radiation transport and photochemistry implemented in Quokka",
+      "domain": "Radiation Hydrodynamics, Multigroup Transport & Photochemistry (astro-ph.IM)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_multigroup_rhd_lo_hi_split/NOTE.md",
+      "summary": "Verifies lo-hi multigroup four-force energy conservation, exact LTE Planck balance 4*pi*B_nu - c*E_nu = 0, and flux factor bounds |F_nu| <= c*E_nu. Py ALL PASS (e449114c822c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e449114c822c549659075e837b1c1947b0e71b48bba08cbcf51871c767969e13",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23583",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10487",
+      "title": "Where Should the Next Sample Go? A Marginal-Gain Policy for Budgeted Self-Consistency",
+      "domain": "Budgeted Self-Consistency, Marginal-Gain Bandits & LLM Inference (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_self_consistency_marginal_gain/NOTE.md",
+      "summary": "Verifies marginal gain envelope |Delta_q| <= rho_q, monotone budget exhaustion slack B - (C_init + spent), and majority-vote tie-switch frontier. Py ALL PASS (41d30d1b267f) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "41d30d1b267f0d0acf4377d7ae2e95fd832e57f05877028c71c405cd8cc2b4f7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23584",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10486",
+      "title": "Rigidity of Blaschke multipliers",
+      "domain": "Complex Function Spaces, Blaschke Multipliers & Weighted Hardy Norms (math.CV, math.FA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_blaschke_hardy_pochhammer/NOTE.md",
+      "summary": "Verifies weighted Hardy monomial norm ratio (n+1)/(n+lambda) trichotomy across H^2, Bergman, and Dirichlet regimes plus Pochhammer kernel weights. Py ALL PASS (6b0c9f89a503) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "6b0c9f89a50360cc4de09672328170f31764fb1fb40e245e190d553a911917d6",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-23585",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10485",
+      "title": "MolREA: Reaction-Effect Augmented Molecular Representation Learning for Property Prediction",
+      "domain": "Molecular Reaction Representation Learning & Masked Attention (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_molrea_masked_reaction_attn/NOTE.md",
+      "summary": "Verifies binary reactant mask simplex normalization, exact reaction property delta antisymmetry and path telescoping, and conformer pooling bounds. Py ALL PASS (9d068e42f410) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "9d068e42f41071860d9dc3d3dbf406f715ee0d14dc6dfb8dbec28749ba6a17f5",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T18:53:18Z",
-  "total_opportunities": 23712
+  "updated_at": "2026-12-09T18:57:34Z",
+  "total_opportunities": 23717
 }
