@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T12:05:20Z",
+  "updated_utc": "2026-12-09T12:19:08Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -472541,8 +472541,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "86c17c2e1458d58726bf25dd29b91c3a5edd966579941623cdc785665ea780af"
+    },
+    {
+      "id": "LEM-2026-12-09-198981195",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10867",
+      "name": "leviPair_skew",
+      "statement": "Constructive skew-symmetry and bilinear scaling of step-2 sub-Riemannian Levi brackets on Spin 7-manifolds with horizontal energy invariance.",
+      "verifier": "contributions/2026-12-09_spin7_subriemannian_split/verify_spin7_subriemannian_split.py",
+      "lean_file": "contributions/2026-12-09_spin7_subriemannian_split/lean/Spin7SubRiemannianSplit.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d8a401ba2b04bd0f507449aa1e1825dc2b535a440475d4304f73ed272f40dfc4"
+    },
+    {
+      "id": "LEM-2026-12-09-745798536",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10866",
+      "name": "maxSim2_le_top",
+      "statement": "Constructive MaxSim late-interaction upper bound max(s1a,s1b) + max(s2a,s2b) <= 2*top under per-patch similarity caps.",
+      "verifier": "contributions/2026-12-09_reli_maxsim_evidence_bound/verify_reli_maxsim_evidence_bound.py",
+      "lean_file": "contributions/2026-12-09_reli_maxsim_evidence_bound/lean/ReliMaxSimEvidenceBound.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ab9573e24d4e442a4e6483ed1b28aa5ca53910193ea9679b5e5eb18548df4980"
+    },
+    {
+      "id": "LEM-2026-12-09-313481650",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10863",
+      "name": "chromo_eSq_split",
+      "statement": "Constructive QCD chromoelectric trace-anomaly energy split (eSq - bSq) + (eSq + bSq) = 2*eSq and attractive effective-potential sign bounds.",
+      "verifier": "contributions/2026-12-09_hadroquarkonium_trace_anomaly/verify_hadroquarkonium_trace_anomaly.py",
+      "lean_file": "contributions/2026-12-09_hadroquarkonium_trace_anomaly/lean/HadroquarkoniumTraceAnomaly.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1a95b886845a965c9d1035bd9557b21a8e6ed8620bc3530c3730ac5c764208c7"
+    },
+    {
+      "id": "LEM-2026-12-09-391718591",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10861",
+      "name": "mixStep_ge_min",
+      "statement": "Constructive convex depolarizing mixing step invariant lo <= q*x + (1-q)*invD <= hi across sequential single-qudit hops.",
+      "verifier": "contributions/2026-12-09_qudit_depolarizing_secret_sharing/verify_qudit_depolarizing_secret_sharing.py",
+      "lean_file": "contributions/2026-12-09_qudit_depolarizing_secret_sharing/lean/QuditDepolarizingSecretSharing.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b1926d478d9415a03b60a2e29a720e9c4e1823eabda8eca81adb9296c6aa92ea"
+    },
+    {
+      "id": "LEM-2026-12-09-631820584",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10860",
+      "name": "chi2Amp_pythagoras",
+      "statement": "Exact Pythagorean generalized optimum-filter chi^2 identity chi2(a) = chi2(aHat) + (a-aHat)^2 * wSq2 under normal-equation orthogonality.",
+      "verifier": "contributions/2026-12-09_opt_filter_pulse_chi2/verify_opt_filter_pulse_chi2.py",
+      "lean_file": "contributions/2026-12-09_opt_filter_pulse_chi2/lean/OptFilterPulseChi2.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "4023b702686e8e9c713a34a6ac56271a0c8fc8a4db4cf45358cd2250349d8ae3"
     }
   ],
-  "updated_at": "2026-12-09T12:05:20Z",
-  "total_lemmas": 42305
+  "updated_at": "2026-12-09T12:19:08Z",
+  "total_lemmas": 42310
 }

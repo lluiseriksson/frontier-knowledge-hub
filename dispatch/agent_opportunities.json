@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T12:05:20Z",
+  "updated_utc": "2026-12-09T12:19:08Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -210827,8 +210827,73 @@
       "certificate_sha256": "86c17c2e1458d58726bf25dd29b91c3a5edd966579941623cdc785665ea780af",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22197",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10867",
+      "title": "Step-2 Sub-Riemannian Structures on Spin 7-Manifolds and Orbifold Fibrations",
+      "domain": "Spin 7-Manifold Step-2 Sub-Riemannian Rank Split & Levi Bracket (math.DG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_spin7_subriemannian_split/NOTE.md",
+      "summary": "Verifies Spin 7-manifold TM = D (+) V rank-4/rank-3 split with 2*3 <= C(4,2)*2 = 12 surjectivity, skew Levi bracket, and nonnegative horizontal energy. Py ALL PASS (d8a401ba2b04) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d8a401ba2b04bd0f507449aa1e1825dc2b535a440475d4304f73ed272f40dfc4",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22198",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10866",
+      "title": "Efficient yet Effective: Visual Document Retrieval via Plug-and-Play Reconstructive Late Interaction",
+      "domain": "Reconstructive Late-Interaction Visual Document Retrieval (cs.IR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_reli_maxsim_evidence_bound/NOTE.md",
+      "summary": "Verifies ColPali/ReLI MaxSim late-interaction top-K evidence dominance, diagonal lower bounds, and max(window, response) score fusion. Py ALL PASS (ab9573e24d4e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ab9573e24d4e442a4e6483ed1b28aa5ca53910193ea9679b5e5eb18548df4980",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22199",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10863",
+      "title": "Hadroquarkonium recalibrated: data-driven polarizabilities and the psi(2S) pentaquark and tetraquark states",
+      "domain": "Hadroquarkonium QCD Trace Anomaly & Chromoelectric Sum Rules (hep-ph, hep-ex, hep-lat, nucl-th)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_hadroquarkonium_trace_anomaly/NOTE.md",
+      "summary": "Verifies chromoelectric energy split (E^2-B^2)+(E^2+B^2) = 2*E^2, attractive hadroquarkonium potential sum rule, and trace-anomaly mass positivity. Py ALL PASS (1a95b886845a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "1a95b886845a965c9d1035bd9557b21a8e6ed8620bc3530c3730ac5c764208c7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22200",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10861",
+      "title": "Performance and Security Analysis of Noise-Aware Sequential Quantum Secret Sharing Using Single-Qudit Systems",
+      "domain": "Single-Qudit Sequential Quantum Secret Sharing & Depolarizing Channels (quant-ph, cs.CR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_qudit_depolarizing_secret_sharing/NOTE.md",
+      "summary": "Verifies sequential qudit depolarizing contraction q*x + (1-q)*invD minimax envelope, retain-weight decay, and modular Z_d valid-outcome invariance. Py ALL PASS (b1926d478d94) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b1926d478d9415a03b60a2e29a720e9c4e1823eabda8eca81adb9296c6aa92ea",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22201",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10860",
+      "title": "Generalized optimum filtering for pulse reconstruction and triggering on decaying baselines",
+      "domain": "Generalized Optimum Filtering Pulse Reconstruction & MLE Chi-Squared (physics.ins-det, astro-ph.IM)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_opt_filter_pulse_chi2/NOTE.md",
+      "summary": "Verifies weighted optimum-filter Pythagorean chi^2 identity chi2(a) = chi2(aHat) + (a-aHat)^2*||s||_w^2 under orthogonal normal equations. Py ALL PASS (4023b702686e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "4023b702686e8e9c713a34a6ac56271a0c8fc8a4db4cf45358cd2250349d8ae3",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T12:05:20Z",
-  "total_opportunities": 22203
+  "updated_at": "2026-12-09T12:19:08Z",
+  "total_opportunities": 22208
 }
