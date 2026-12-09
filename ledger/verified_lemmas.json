@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T20:57:12Z",
+  "updated_utc": "2026-12-09T21:13:54Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -514679,8 +514679,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "569aeb3cec77bc1e2cd08702551fc4ebc3e000c7c3428e277e4a33502ee58a10"
+    },
+    {
+      "id": "LEM-2026-12-09-723584766",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10280",
+      "name": "cone_weight_cancel",
+      "statement": "Constructive cone degenerate weight invariance: for all Int n, p, (n - p + 1) + (p - 2) = n - 1.",
+      "verifier": "contributions/2026-12-09_cone_degenerate_abp_estimate/verify_cone_degenerate_abp_estimate.py",
+      "lean_file": "contributions/2026-12-09_cone_degenerate_abp_estimate/lean/ConeDegenerateAbpEstimate.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "43952523d1aa9eea58508d1f5f79397c3880665b4b7f41ff771ffe3e132d32a9"
+    },
+    {
+      "id": "LEM-2026-12-09-751720817",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10278",
+      "name": "stefan_global_conservation",
+      "statement": "Constructive periodic ice scallop face conservation: lee and rise Stefan flux deficits sum exactly to unity, mLeeScaled + mRiseScaled = mu.",
+      "verifier": "contributions/2026-12-09_ice_scallop_stefan_balance/verify_ice_scallop_stefan_balance.py",
+      "lean_file": "contributions/2026-12-09_ice_scallop_stefan_balance/lean/IceScallopStefanBalance.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "49186e5534c94a3bedc71076c3434f6d615fdc771f8779cbe258c2a76db9243f"
+    },
+    {
+      "id": "LEM-2026-12-09-544814459",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10276",
+      "name": "raychaudhuri_strict_focusing",
+      "statement": "Constructive strict Raychaudhuri null focusing: for D - 2 > 0 and positive shear/NEC integral rhs > 0, dMinus2 * (t1 - t2) = rhs implies t2 < t1.",
+      "verifier": "contributions/2026-12-09_scalar_tensor_geodesic_focusing/verify_scalar_tensor_geodesic_focusing.py",
+      "lean_file": "contributions/2026-12-09_scalar_tensor_geodesic_focusing/lean/ScalarTensorGeodesicFocusing.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "40482c758d4e756a9db4fdaed9955cd4040e9051dcd7fa8f643fc6dcb0fa9798"
+    },
+    {
+      "id": "LEM-2026-12-09-173574878",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10274",
+      "name": "prior_diag_dominance_margin",
+      "statement": "Constructive CalibHAI Dirichlet diagonal share margin: 14 * diagPriorScaled k - 3 * colPriorSumScaled k = 110 for all class counts k.",
+      "verifier": "contributions/2026-12-09_calib_hai_human_ai_prior/verify_calib_hai_human_ai_prior.py",
+      "lean_file": "contributions/2026-12-09_calib_hai_human_ai_prior/lean/CalibHaiHumanAiPrior.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "7fcbbcf576b885ba281ced6d5ea168318df17acc1032abe94b744ff4f0e10224"
+    },
+    {
+      "id": "LEM-2026-12-09-671321024",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10268",
+      "name": "fw_spin_orbit_sum_diff_equivalence",
+      "statement": "Constructive reconstituted Foldy-Wouthuysen spin-orbit potential duality: Sigma . (grad(V+S) x grad(V-S)) = -2 * Sigma . (grad V x grad S).",
+      "verifier": "contributions/2026-12-09_dirac_foldy_wouthuysen_axial/verify_dirac_foldy_wouthuysen_axial.py",
+      "lean_file": "contributions/2026-12-09_dirac_foldy_wouthuysen_axial/lean/DiracFoldyWouthuysenAxial.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3d344470cc9b3b103339195749fd7f4a844bbfb87280c0881a642e19205f98a5"
     }
   ],
-  "updated_at": "2026-12-09T20:57:12Z",
-  "total_lemmas": 46113
+  "updated_at": "2026-12-09T21:13:54Z",
+  "total_lemmas": 46118
 }
