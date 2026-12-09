@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T11:04:17Z",
+  "updated_utc": "2026-12-09T11:14:50Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -210567,8 +210567,73 @@
       "certificate_sha256": "bd0b6c4985afd0c049b999d1bfee5cfd89530dfeaab42edc8ab533a05077e658",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22177",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10906",
+      "title": "Study of nuclear quantum effects in Watson-Crick base pairs",
+      "domain": "Born-Oppenheimer Vibrational Hessian & Nuclear Quantum Effects (physics.chem-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_watson_crick_harmonic_hessian/NOTE.md",
+      "summary": "Verifies Watson-Crick Born-Oppenheimer harmonic Hessian lower bound V(R) >= V(R0), complete-the-square 2x2 PSD energy nonnegativity, and parity symmetry. Py ALL PASS (05ebbb33674b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "05ebbb33674bec5fbd044e398e030175e887873bbb5b09688b4ff882d681f91b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22178",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10905",
+      "title": "Beyond Class Balance: Concept-Aware Coreset Selection for Object Detection",
+      "domain": "Concept-Aware Object Detection Coresets & Spectral Participation Ratio (cs.CV, cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_coreset_npr_participation/NOTE.md",
+      "summary": "Verifies normalized participation ratio NPR_c = (sum lambda)^2 / (d_c * sum lambda^2) <= 1 via exact Cauchy-Schwarz and coreset budget slack. Py ALL PASS (2b11dbd072ac) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "2b11dbd072ac025e9ef188075bd0202f211aa161cd51bbc27045987f6f08125a",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22179",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10903",
+      "title": "Generative Trajectory Forecasting and Relational Graph Reinforcement Learning for Scalable mmWave RIS Allocation",
+      "domain": "mmWave Reconfigurable Intelligent Surface SNR & Trajectory Kinematics (cs.NI, cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_ris_allocation_gain_snr/NOTE.md",
+      "summary": "Verifies dual-hop RIS cascaded gain positivity, additive direct+RIS power monotonicity, and kinematic displacement norm identity. Py ALL PASS (728c90ed9859) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "728c90ed98596f2f712c60c37347f1e607c658b95091f500861283987495d9fb",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22180",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10901",
+      "title": "Balanced photothermal infrared spectroscopy with thermoresistive silicon nitride membranes",
+      "domain": "Thermoresistive Photothermal IR Membranes & Wheatstone Bridge Response (physics.ins-det)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_thermoresistive_divider_bound/NOTE.md",
+      "summary": "Verifies thermal divider attenuation dT_el <= P_a * min(R_loss, R_frame), Wheatstone bridge odd linearity, and fourth-power radiation monotonicity. Py ALL PASS (f62ab12a0c61) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f62ab12a0c6155dce49cd0fe96f44a4de8a5ad1f9e9ea53854452923b0a0f0fd",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-22181",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10900",
+      "title": "From quantum to classical evolution of the early universe",
+      "domain": "Quantum-to-Classical Early-Universe Friedmann Dynamics (gr-qc, quant-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_friedmann_conformal_bounce/NOTE.md",
+      "summary": "Verifies conformal Friedmann constraint factorization a^2*(C*rho*a^2 - kappa) >= 0, open-universe nonnegativity, and ADM Hamiltonian vanishing. Py ALL PASS (0bd10c16561b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "0bd10c16561bd43ee4d5ebd014747a3567c91d8d5b00b55a6dfa3b525994f41c",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T11:04:17Z",
-  "total_opportunities": 22183
+  "updated_at": "2026-12-09T11:14:50Z",
+  "total_opportunities": 22188
 }

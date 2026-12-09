@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T11:04:17Z",
+  "updated_utc": "2026-12-09T11:14:50Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -472301,8 +472301,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "bd0b6c4985afd0c049b999d1bfee5cfd89530dfeaab42edc8ab533a05077e658"
+    },
+    {
+      "id": "LEM-2026-12-09-563606304",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10906",
+      "name": "hess2Quad_complete_sq",
+      "statement": "Exact 2x2 vibrational Hessian completion of squares a*Q(x,y) = (a*x + b*y)^2 + (a*c - b^2)*y^2 >= 0.",
+      "verifier": "contributions/2026-12-09_watson_crick_harmonic_hessian/verify_watson_crick_harmonic_hessian.py",
+      "lean_file": "contributions/2026-12-09_watson_crick_harmonic_hessian/lean/WatsonCrickHarmonicHessian.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "05ebbb33674bec5fbd044e398e030175e887873bbb5b09688b4ff882d681f91b"
+    },
+    {
+      "id": "LEM-2026-12-09-788118647",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10905",
+      "name": "nprNum3_le_den",
+      "statement": "Constructive 3-mode spectral participation Cauchy-Schwarz bound (a+b+c)^2 <= 3*(a^2 + b^2 + c^2).",
+      "verifier": "contributions/2026-12-09_coreset_npr_participation/verify_coreset_npr_participation.py",
+      "lean_file": "contributions/2026-12-09_coreset_npr_participation/lean/CoresetNprParticipation.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2b11dbd072ac025e9ef188075bd0202f211aa161cd51bbc27045987f6f08125a"
+    },
+    {
+      "id": "LEM-2026-12-09-143135541",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10903",
+      "name": "totalGain_ge_direct",
+      "statement": "Constructive RIS aggregate channel gain monotonicity g_direct <= g_direct + x * g_casc for nonnegative allocation x.",
+      "verifier": "contributions/2026-12-09_ris_allocation_gain_snr/verify_ris_allocation_gain_snr.py",
+      "lean_file": "contributions/2026-12-09_ris_allocation_gain_snr/lean/RisAllocationGainSnr.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "728c90ed98596f2f712c60c37347f1e607c658b95091f500861283987495d9fb"
+    },
+    {
+      "id": "LEM-2026-12-09-161588537",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10901",
+      "name": "thNum_le_loss_scaled",
+      "statement": "Exact Si3N4 thermal divider attenuation cap Pa*(R_loss*R_frame) <= (Pa*R_loss)*(R_loss + R_perf + R_frame).",
+      "verifier": "contributions/2026-12-09_thermoresistive_divider_bound/verify_thermoresistive_divider_bound.py",
+      "lean_file": "contributions/2026-12-09_thermoresistive_divider_bound/lean/ThermoresistiveDividerBound.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f62ab12a0c6155dce49cd0fe96f44a4de8a5ad1f9e9ea53854452923b0a0f0fd"
+    },
+    {
+      "id": "LEM-2026-12-09-226952677",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10900",
+      "name": "friedRHS_factor",
+      "statement": "Exact conformal Friedmann factorization C*rho*a^4 - kappa*a^2 = a^2*(C*rho*a^2 - kappa) and ADM Hamiltonian constraint vanishing.",
+      "verifier": "contributions/2026-12-09_friedmann_conformal_bounce/verify_friedmann_conformal_bounce.py",
+      "lean_file": "contributions/2026-12-09_friedmann_conformal_bounce/lean/FriedmannConformalBounce.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0bd10c16561bd43ee4d5ebd014747a3567c91d8d5b00b55a6dfa3b525994f41c"
     }
   ],
-  "updated_at": "2026-12-09T11:04:17Z",
-  "total_lemmas": 42285
+  "updated_at": "2026-12-09T11:14:50Z",
+  "total_lemmas": 42290
 }
