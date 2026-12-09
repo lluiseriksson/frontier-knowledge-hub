@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T17:36:28Z",
+  "updated_utc": "2026-12-09T17:52:20Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -493659,8 +493659,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "d1c5afb8d3c07b199932dae06deb297b7a06607aa3b333a9028c8c2b35597987"
+    },
+    {
+      "id": "LEM-2026-12-09-452368651",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10609",
+      "name": "streamfunction_discrete_div_zero",
+      "statement": "Constructive discrete axisymmetric streamfunction divergence cancellation across 2x2 meridional cells.",
+      "verifier": "contributions/2026-12-09_euler_vortex_optimal_growth/verify_euler_vortex_optimal_growth.py",
+      "lean_file": "contributions/2026-12-09_euler_vortex_optimal_growth/lean/EulerVortexOptimalGrowth.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5a77f870a921926b7e916b78dcd5821a02d1f0cac4b787e3abb3e4371f7d2c96"
+    },
+    {
+      "id": "LEM-2026-12-09-525136072",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10614",
+      "name": "weighted_inner_cs_identity",
+      "statement": "Constructive Lagrange Cauchy-Schwarz identity for weighted degenerate H^1 inner product.",
+      "verifier": "contributions/2026-12-09_degenerate_wave_hardy_stab/verify_degenerate_wave_hardy_stab.py",
+      "lean_file": "contributions/2026-12-09_degenerate_wave_hardy_stab/lean/DegenerateWaveHardyStab.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ed59431926af04aacb00a155b67292c8b340959e56f07b126d0ec36b2fad71b4"
+    },
+    {
+      "id": "LEM-2026-12-09-326420767",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10630",
+      "name": "pade_geom_residual_id",
+      "statement": "Constructive Pade truncation identity: 1 - (1 + tau + tau^2)*(1 - tau) = tau^3.",
+      "verifier": "contributions/2026-12-09_riemann_time_pade_dynamical/verify_riemann_time_pade_dynamical.py",
+      "lean_file": "contributions/2026-12-09_riemann_time_pade_dynamical/lean/RiemannTimePadeDynamical.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0d224d6847ba893b16646f109e92e80de6f24a8b849de17fbcee9dd72c0f12d8"
+    },
+    {
+      "id": "LEM-2026-12-09-546982413",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10617",
+      "name": "dare_schur_identity",
+      "statement": "Constructive DARE Schur elimination identity relating Riccati cost P, input weight R, and stage weight Q.",
+      "verifier": "contributions/2026-12-09_lqr_dare_intent_identifiability/verify_lqr_dare_intent_identifiability.py",
+      "lean_file": "contributions/2026-12-09_lqr_dare_intent_identifiability/lean/LqrDareIntentIdentifiability.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "244db165928396440459612052e7d8bdcd1d3487fa3d602187004b0ca5d34fa3"
+    },
+    {
+      "id": "LEM-2026-12-09-438319301",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10620",
+      "name": "antichain_merge_shrinks",
+      "statement": "Constructive antichain cardinality decay under certified nogood subsumption merging.",
+      "verifier": "contributions/2026-12-09_certified_nogood_antichain/verify_certified_nogood_antichain.py",
+      "lean_file": "contributions/2026-12-09_certified_nogood_antichain/lean/CertifiedNogoodAntichain.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d2b75907f287ce6a56e981018d2499ac61acfbe512cf8444d3119e607be4eee9"
     }
   ],
-  "updated_at": "2026-12-09T17:36:28Z",
-  "total_lemmas": 44213
+  "updated_at": "2026-12-09T17:52:20Z",
+  "total_lemmas": 44218
 }
