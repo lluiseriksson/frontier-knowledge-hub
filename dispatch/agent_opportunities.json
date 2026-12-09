@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T22:33:01Z",
+  "updated_utc": "2026-12-09T22:37:02Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -235003,8 +235003,73 @@
       "certificate_sha256": "bebc0acd2c008ae6a2337050551c43ccc00afba8a415f97fc322f73fd24b8059",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24616",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10093",
+      "title": "Regret-Me-Not: Certifying Training Order via Subset-Bellman Inequalities",
+      "domain": "Machine Learning & Optimization, Training-Order Certification (cs.LG, math.OC, stat.ML)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_subset_bellman_training_order/NOTE.md",
+      "summary": "Verifies exhaustive training-order permutation regret R(pi) = L(pi) - L* >= 0, perturbed affine contraction, and Subset-Bellman telescoping. Py ALL PASS (a1f2a3ec639d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a1f2a3ec639de31172c02de49f22f1ec6b6c921eb6d029607d74957939eb11e1",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24617",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10092",
+      "title": "Tessera: Composing Structured Sparse Attention with Calibrated Coverage for Long-Context Prefilling",
+      "domain": "Computation and Language & ML, Sparse Attention Coverage Calibration (cs.CL, cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_tessera_sparse_attention/NOTE.md",
+      "summary": "Verifies sparse attention output residual o_i - tilde_o_i = (1 - m_i) * (bar_o_out - tilde_o_i) and convex-range Lipschitz bounds. Py ALL PASS (db4b5fd0ee8c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "db4b5fd0ee8c4c4914952c7e74fe4170e03c2d8e42137b43b774c769e3522010",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24618",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10091",
+      "title": "Tokens in the Bank: Cumulative Deadlines and Slack Reserves for Chunked-Prefill LLM Serving",
+      "domain": "Computation and Language, LLM Chunked-Prefill Scheduling (cs.CL)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_cumulative_deadline_token_bank/NOTE.md",
+      "summary": "Verifies prefix-mean deadline equivalence, cumulative budget lower bound d_i >= l_i + D, and bounded banking slack <= J - D. Py ALL PASS (37ffdf1e26b3) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "37ffdf1e26b3c71a26a6a5cd59aea3ca1e335d5d35774b95077726f22be68f11",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24619",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10088",
+      "title": "Integrability of formal vector fields",
+      "domain": "Algebraic Geometry, Formal Vector Fields & Modular First Integrals (math.AG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_formal_vector_field_integrals/NOTE.md",
+      "summary": "Verifies characteristic-p resonance first integrals (a*s + b*t = 0 mod p), exact Darboux cofactor cancellation, and derivation Leibniz law. Py ALL PASS (5d8fab13c62f) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "5d8fab13c62ff565c66585af747e438885b72fd7be094a5a4b4086ebbbe49267",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-24620",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10083",
+      "title": "Rigidity of the Abrikosov lattice",
+      "domain": "Analysis of PDEs & Mathematical Physics, Vortex Lattice Rigidity (math.AP, cond-mat.mes-hall, math-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_abrikosov_lattice_rigidity/NOTE.md",
+      "summary": "Verifies Z[sqrt(3)] Abrikosov equilateral norm |v1|^2 = |v2|^2 = |v2 - v1|^2 = 4*d^2, 60-deg angle cos^2 = 1/4, and symmetric energy E_N. Py ALL PASS (243adf569901) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "243adf569901ff57851979e4bc6c017cfba0033df764dabf",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-09T22:33:01Z",
-  "total_opportunities": 24747
+  "updated_at": "2026-12-09T22:37:02Z",
+  "total_opportunities": 24752
 }

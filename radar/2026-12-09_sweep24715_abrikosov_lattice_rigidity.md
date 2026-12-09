@@ -1,0 +1,11 @@
+# Sweep #24715 — Rigidity of the Abrikosov lattice (`arXiv:2612.10083`, Cycle #2704)
+
+- **Date:** 2026-12-09
+- **Paper:** *Rigidity of the Abrikosov lattice*, `arXiv:2612.10083` (`Analysis of PDEs & Mathematical Physics, Vortex Lattice Rigidity (math.AP, cond-mat.mes-hall, math-ph)`)
+- **Contribution:** [#22309 — `contributions/2026-12-09_abrikosov_lattice_rigidity/NOTE.md`](../contributions/2026-12-09_abrikosov_lattice_rigidity/NOTE.md)
+- **Opportunity ID:** `OPP-2026-12-09-24620` | **Verifier SHA-256:** `243adf569901ff57851979e4bc6c017cfba0033df764dabf`
+- **Verification:** **CLEAN PASS** — `python -W error verify_abrikosov_lattice_rigidity.py` -> `CHECKS=3`, `OVERALL: ALL PASS`; `lean -DwarningAsError=true AbrikosovLatticeRigidity.lean` -> `20` theorems, `0` sorry, `ALL_ZERO_BAD`.
+
+## Key Findings & Results Verified
+- Verified 3 exact-Q Abrikosov Z[sqrt(3)] hexagonal lattice norm, 60-deg cosine, and symmetric renormalized pair-energy checks
+- Formalized 20 Init-only Lean 4.36.0 theorems including triangular_equilateral_all_equal, covolume_squared_identity, and particle_separation_nonneg (ALL_ZERO_BAD)

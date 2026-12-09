@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-09T22:33:01Z",
+  "updated_utc": "2026-12-09T22:37:02Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -525309,8 +525309,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "bebc0acd2c008ae6a2337050551c43ccc00afba8a415f97fc322f73fd24b8059"
+    },
+    {
+      "id": "LEM-2026-12-09-990258660",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10093",
+      "name": "subset_bellman_telescoping",
+      "statement": "Constructive Subset-Bellman edge telescoping: bellmanMargin l1 l0 + bellmanMargin l2 l1 = bellmanMargin l2 l0.",
+      "verifier": "contributions/2026-12-09_subset_bellman_training_order/verify_subset_bellman_training_order.py",
+      "lean_file": "contributions/2026-12-09_subset_bellman_training_order/lean/SubsetBellmanTrainingOrder.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a1f2a3ec639de31172c02de49f22f1ec6b6c921eb6d029607d74957939eb11e1"
+    },
+    {
+      "id": "LEM-2026-12-09-982139415",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10092",
+      "name": "prop_bound_cleared_denom",
+      "statement": "Constructive sparse attention output error identity: tot*oDense = m*tildeO + (tot-m)*barOut implies tot*(oDense - tildeO) = (tot-m)*(barOut - tildeO).",
+      "verifier": "contributions/2026-12-09_tessera_sparse_attention/verify_tessera_sparse_attention.py",
+      "lean_file": "contributions/2026-12-09_tessera_sparse_attention/lean/TesseraSparseAttention.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "db4b5fd0ee8c4c4914952c7e74fe4170e03c2d8e42137b43b774c769e3522010"
+    },
+    {
+      "id": "LEM-2026-12-09-694175953",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10091",
+      "name": "prop_bank_lower_bound",
+      "statement": "Constructive active-schedule token bank lower bound: l <= f + m*d and d <= j imply l + d <= cumDeadline f m d j l.",
+      "verifier": "contributions/2026-12-09_cumulative_deadline_token_bank/verify_cumulative_deadline_token_bank.py",
+      "lean_file": "contributions/2026-12-09_cumulative_deadline_token_bank/lean/CumulativeDeadlineTokenBank.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "37ffdf1e26b3c71a26a6a5cd59aea3ca1e335d5d35774b95077726f22be68f11"
+    },
+    {
+      "id": "LEM-2026-12-09-747488255",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10088",
+      "name": "resonance_mod_p_zero",
+      "statement": "Constructive characteristic-p first-integral resonance: vfWeight a b (b % p) ((-a) % p) % p = 0.",
+      "verifier": "contributions/2026-12-09_formal_vector_field_integrals/verify_formal_vector_field_integrals.py",
+      "lean_file": "contributions/2026-12-09_formal_vector_field_integrals/lean/FormalVectorFieldIntegrals.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5d8fab13c62ff565c66585af747e438885b72fd7be094a5a4b4086ebbbe49267"
+    },
+    {
+      "id": "LEM-2026-12-09-334649932",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10083",
+      "name": "triangular_equilateral_all_equal",
+      "statement": "Constructive Abrikosov triangular vortex lattice norm equality: triNormSq (2*d) 0 = triNormSq d d = triNormSq (-d) d.",
+      "verifier": "contributions/2026-12-09_abrikosov_lattice_rigidity/verify_abrikosov_lattice_rigidity.py",
+      "lean_file": "contributions/2026-12-09_abrikosov_lattice_rigidity/lean/AbrikosovLatticeRigidity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "243adf569901ff57851979e4bc6c017cfba0033df764dabf"
     }
   ],
-  "updated_at": "2026-12-09T22:33:01Z",
-  "total_lemmas": 47073
+  "updated_at": "2026-12-09T22:37:02Z",
+  "total_lemmas": 47078
 }
