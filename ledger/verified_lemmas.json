@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T11:14:20Z",
+  "updated_utc": "2026-12-10T11:18:19Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -589029,8 +589029,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "c6fa3aa5148da4aeaa0a8107a676a5aa1c0586a1776833e49369158b4cafdf67"
+    },
+    {
+      "id": "LEM-2026-12-10-200308466",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09007",
+      "name": "p_adic_progression_lower",
+      "statement": "Progression lower bound n - nuL <= d*n - nuL for d >= 1, n >= 0 in Cantor sparse sets over Int.",
+      "verifier": "contributions/2026-12-10_cantor_base_normality/verify_cantor_base_normality.py",
+      "lean_file": "contributions/2026-12-10_cantor_base_normality/CantorBaseNormality.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f61781df202742e3b11d5aae5fc0066bb22522372cc010b8a8dbd9b8da87ff2e"
+    },
+    {
+      "id": "LEM-2026-12-10-544649904",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09006",
+      "name": "dueling_mean_q_exact_cleared",
+      "statement": "Exact 3-action dueling Q-centering conservation sum(3*v + (3*a_i - sum a)) = 9*v over Int.",
+      "verifier": "contributions/2026-12-10_morphflow_topology/verify_morphflow_topology.py",
+      "lean_file": "contributions/2026-12-10_morphflow_topology/MorphFlowTopology.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "8564050884034c3ab2778677646749aeb953ef5bdfe9729d5b545fce2c67ad3d"
+    },
+    {
+      "id": "LEM-2026-12-10-349099331",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09005",
+      "name": "geometric_series_finite_telescoping",
+      "statement": "Exact finite geometric series telescoping identity (1 - r)*(1 + r + r^2) = 1 - r^3 over Int.",
+      "verifier": "contributions/2026-12-10_infinite_torus_hardy/verify_infinite_torus_hardy.py",
+      "lean_file": "contributions/2026-12-10_infinite_torus_hardy/InfiniteTorusHardy.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1b481f81a0178e207d99ba9b4c5a74b1c31c98c1f4e3012cd7bb238d18579928"
+    },
+    {
+      "id": "LEM-2026-12-10-951788615",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09004",
+      "name": "rans_state_roundtrip",
+      "statement": "Exact Euclidean division-remainder recovery (f*q + r)/f = q and (f*q + r)%f = r for rANS decoding over Nat.",
+      "verifier": "contributions/2026-12-10_gaussian_splat_ans/verify_gaussian_splat_ans.py",
+      "lean_file": "contributions/2026-12-10_gaussian_splat_ans/GaussianSplatANS.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "58d761ada9abcb9a41c1fa762e03717b4912e6ded64fff84a73229b7a66b9a74"
+    },
+    {
+      "id": "LEM-2026-12-10-710964558",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09003",
+      "name": "marginal_cov_trace_decompose",
+      "statement": "Exact hierarchical Bayesian trace linearity trPhi + (trX + n*s0 + n*s1) = trPhi + trX + n*(s0 + s1) over Int.",
+      "verifier": "contributions/2026-12-10_meta_learn_init_map/verify_meta_learn_init_map.py",
+      "lean_file": "contributions/2026-12-10_meta_learn_init_map/MetaLearnInitMap.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ae44c47fce9ecfe7cb2750a6ce6876e20a731d250bc3e31cd0a2a76a5a3e6c1f"
     }
   ],
-  "updated_at": "2026-12-10T11:14:20Z",
-  "total_lemmas": 52828
+  "updated_at": "2026-12-10T11:18:19Z",
+  "total_lemmas": 52833
 }
