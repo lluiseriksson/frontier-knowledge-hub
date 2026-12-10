@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T07:15:30Z",
+  "updated_utc": "2026-12-10T07:25:31Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -254208,8 +254208,73 @@
       "certificate_sha256": "ee0232029c93d4143a5e58b398029ea14cb57fd2877c12891a7e73ac723e6458",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26641",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09461",
+      "title": "FedIDEALS: Federated Inferred-Domain Expert Routing with Branch-Specific Adaptive Layer-Wise Scaling",
+      "domain": "Federated Learning & Distributed Optimization (cs.LG; cs.DC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_fedideals_expert_routing/NOTE.md",
+      "summary": "Verifies bilinear cluster objective decomposition eq:overall-training-objective, strongly-convex expert/gating local descent lem:expert / lem:gating, and round-budget contraction margins 1 - R*mu*eta under R <= 1/(6*eta*L) thm:fedideals-convergence. Py ALL PASS (09c2819b0a48) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "09c2819b0a4879b00acdf9fa040c0c20e76372b4ab82a9b3a1204d7e60a21e33",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26642",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09460",
+      "title": "Minimax Round Complexity of Delayed First-Order Methods for Monotone Variational Inequalities",
+      "domain": "Optimization, Variational Inequalities & Numerical Analysis (math.OC; math.FA; math.NA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_delayed_monotone_vi_rounds/NOTE.md",
+      "summary": "Verifies delayed Minty-gap/residual minimax complexity n_N = floor((N-1)/(2*tau)) eq:headlineupper / eq:headlinelower, residual-gap dominance lem:resgap via Cauchy-Schwarz and normal-cone monotonicity, and spaced query emulation prop:emulation. Py ALL PASS (98ba6027af67) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "98ba6027af67a71bccfcfb4256e427cadbd6464f740491fc365e74b470d04a54",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26643",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09455",
+      "title": "Hidden Multicritical Scaling and Fast-to-Slow Quench Crossover in Antisymmetric Quantum Phase Transitions",
+      "domain": "Condensed Matter & Statistical Mechanics (cond-mat.stat-mech)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_antisymmetric_quantum_multicritical/NOTE.md",
+      "summary": "Verifies BdG Bloch Hamiltonian H_k = zeta_k I + (h - cos k) sigma_z + sin k sigma_y spectrum eq:single.spectrum, rational Pythagorean circle winding sign separation (h < 1 vs h > 1), and DM cubic dispersion asymmetry eps^DM_k. Py ALL PASS (301dd80a3015) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "301dd80a3015acaee6f3802d6fba31403c1b2b0c2fa32f69c18735f1c7468c02",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26644",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09454",
+      "title": "Sharp Vanishing-Resolvent Thresholds for Viscosity Equilibrium and Split Fixed-Point Iterations",
+      "domain": "Functional Analysis & Fixed-Point Iterations (math.FA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_vanishing_resolvent_fixed_point/NOTE.md",
+      "summary": "Verifies equilibrium resolvent Q_r descent eq:resolvent / eq:resolvent-descent, beta-demicontractive averaged relaxed step eq:relaxed-descent, and outer viscosity Fejer descent recursion eq:outer-descent (lem:outer-descent, thm:main). Py ALL PASS (9323ff158648) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "9323ff158648de149a112584f5d3b2288287d72adc9f01eb976a6d675be113b4",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26645",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09452",
+      "title": "Lepton Loading and Radio Loudness of Active Galactic Nucleus Jets",
+      "domain": "High Energy Astrophysics (astro-ph.HE)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_lepton_loading_agn_jets/NOTE.md",
+      "summary": "Verifies jet magnetization parameter scaling sigma propto B^2 / n_pm eq:sigma_parameter, broken power-law particle distribution continuity eq:particle_distribution, synchrotron SED slope steepening, and reconnection flux positivity eq:released energy. Py ALL PASS (9a4e393094c5) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "9a4e393094c567bde0b024642db630b47fd2839413f6c1242192e04b79044c5e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T07:15:30Z",
-  "total_opportunities": 26772
+  "updated_at": "2026-12-10T07:25:31Z",
+  "total_opportunities": 26777
 }

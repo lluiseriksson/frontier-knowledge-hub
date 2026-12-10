@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T07:15:30Z",
+  "updated_utc": "2026-12-10T07:25:31Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -567409,8 +567409,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "ee0232029c93d4143a5e58b398029ea14cb57fd2877c12891a7e73ac723e6458"
+    },
+    {
+      "id": "LEM-2026-12-10-812445738",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09461",
+      "name": "contraction_factor_pos",
+      "statement": "Constructive FedIDEALS branch contraction nonnegativity: 0 < mu <= B, 0 < eta, 0 < R, and 6*eta*R*B <= 1 imply 0 <= 1 - R*mu*eta.",
+      "verifier": "contributions/2026-12-10_fedideals_expert_routing/verify_fedideals_routing.py",
+      "lean_file": "contributions/2026-12-10_fedideals_expert_routing/FedIDEALSExpertRouting.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "09c2819b0a4879b00acdf9fa040c0c20e76372b4ab82a9b3a1204d7e60a21e33"
+    },
+    {
+      "id": "LEM-2026-12-10-223498010",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09460",
+      "name": "cauchy_schwarz_2d",
+      "statement": "Constructive 2D Cauchy-Schwarz inequality via Lagrange identity: (a*c + b*d)^2 <= (a^2 + b^2)*(c^2 + d^2) over Int.",
+      "verifier": "contributions/2026-12-10_delayed_monotone_vi_rounds/verify_delayed_vi_rounds.py",
+      "lean_file": "contributions/2026-12-10_delayed_monotone_vi_rounds/DelayedMonotoneVIRounds.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "98ba6027af67a71bccfcfb4256e427cadbd6464f740491fc365e74b470d04a54"
+    },
+    {
+      "id": "LEM-2026-12-10-361676062",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09455",
+      "name": "bdg_radicand_identity",
+      "statement": "Constructive BdG Bloch radicand identity: a^2 + b^2 = r^2 implies (h*r - a)^2 + b^2 = h^2*r^2 - 2*h*r*a + r^2.",
+      "verifier": "contributions/2026-12-10_antisymmetric_quantum_multicritical/verify_antisym_multicritical.py",
+      "lean_file": "contributions/2026-12-10_antisymmetric_quantum_multicritical/AntisymQuantumMulticritical.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "301dd80a3015acaee6f3802d6fba31403c1b2b0c2fa32f69c18735f1c7468c02"
+    },
+    {
+      "id": "LEM-2026-12-10-377784586",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09454",
+      "name": "resolvent_descent_from_phi",
+      "statement": "Constructive Fejer resolvent descent: neg_phi <= (u - p)*(x - u) implies (u - p)^2 <= (x - p)^2 - (x - u)^2 - 2*neg_phi.",
+      "verifier": "contributions/2026-12-10_vanishing_resolvent_fixed_point/verify_vanishing_resolvent.py",
+      "lean_file": "contributions/2026-12-10_vanishing_resolvent_fixed_point/VanishingResolventFixedPoint.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9323ff158648de149a112584f5d3b2288287d72adc9f01eb976a6d675be113b4"
+    },
+    {
+      "id": "LEM-2026-12-10-492038757",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09452",
+      "name": "sed_steepening_bound",
+      "statement": "Constructive synchrotron high-energy SED steepening: 2 < p implies 1 - p < -1.",
+      "verifier": "contributions/2026-12-10_lepton_loading_agn_jets/verify_lepton_loading_agn.py",
+      "lean_file": "contributions/2026-12-10_lepton_loading_agn_jets/LeptonLoadingAGNJets.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9a4e393094c567bde0b024642db630b47fd2839413f6c1242192e04b79044c5e"
     }
   ],
-  "updated_at": "2026-12-10T07:15:30Z",
-  "total_lemmas": 50878
+  "updated_at": "2026-12-10T07:25:31Z",
+  "total_lemmas": 50883
 }
