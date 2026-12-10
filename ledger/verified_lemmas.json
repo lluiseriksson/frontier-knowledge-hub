@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T20:52:44Z",
+  "updated_utc": "2026-12-10T21:00:19Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -631609,8 +631609,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "66af1cc3cd80bfce03f5f4e3118355ef528854dafd8d91701487a03b6c451074"
+    },
+    {
+      "id": "LEM-2026-12-10-324878650",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15444",
+      "name": "frob_chordal_equivalence",
+      "statement": "Exact SO(3) chordal vs Frobenius metric relation 2*(3 - (1 + 2*c)) = 4*(1 - c) over Int.",
+      "verifier": "contributions/2026-12-10_so3_hybrid_nash_games/verify_so3_hybrid_nash_games.py",
+      "lean_file": "contributions/2026-12-10_so3_hybrid_nash_games/So3HybridNashGames.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c79216adfa61e9f683d311c582bc5e9ea330c8e2d85dbc29310cceefd731156f"
+    },
+    {
+      "id": "LEM-2026-12-10-652046417",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15443",
+      "name": "mass_subcritical_above_two",
+      "statement": "Strict cross-multiplied lower bound 2*(n + 2*b) < 2*(n + 2*b) + 4*(1 + a - b) for CKN mass-subcritical exponent q_flat > 2 over Int.",
+      "verifier": "contributions/2026-12-10_ckn_weighted_nls_ground/verify_ckn_weighted_nls_ground.py",
+      "lean_file": "contributions/2026-12-10_ckn_weighted_nls_ground/CknWeightedNlsGround.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "153f4437dba1458eef03f168f0e7dc6aff7aca480149d59db08cbf9268c83fa1"
+    },
+    {
+      "id": "LEM-2026-12-10-534386773",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15442",
+      "name": "cauchy_schwarz_two_comp_weights",
+      "statement": "Weighted two-component dispersion inequality (w1*s1 + w2*s2)^2 <= (w1 + w2)*(w1*s1^2 + w2*s2^2) for w1, w2 >= 0 over Int.",
+      "verifier": "contributions/2026-12-10_g351_hub_filament_kinematics/verify_g351_hub_filament_kinematics.py",
+      "lean_file": "contributions/2026-12-10_g351_hub_filament_kinematics/G351HubFilamentKinematics.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3898cf2746304e70d3067995cc9f62164f92a02fdf9adad4b1594a6e96937dd8"
+    },
+    {
+      "id": "LEM-2026-12-10-330679022",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15441",
+      "name": "ou_rational_unit_circle",
+      "statement": "Exact rational Ornstein-Uhlenbeck weight conservation (1 - s^2)^2 + (2*s)^2 = (1 + s^2)^2 over Int.",
+      "verifier": "contributions/2026-12-10_gaussian_lebesgue_diff_inf/verify_gaussian_lebesgue_diff_inf.py",
+      "lean_file": "contributions/2026-12-10_gaussian_lebesgue_diff_inf/GaussianLebesgueDiffInf.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f16cca1de04cdda4b678033e75d96e64035242e3c07b17ba3c508f0752e1a90a"
+    },
+    {
+      "id": "LEM-2026-12-10-223899520",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15439",
+      "name": "plummer_fraction_strict_inc",
+      "statement": "Strict monotonicity of Bayesian mixture weight a*(1 + b) < b*(1 + a) for 0 < a < b over Int.",
+      "verifier": "contributions/2026-12-10_virgo_iv_dwarf_sgr_stream/verify_virgo_iv_dwarf_sgr_stream.py",
+      "lean_file": "contributions/2026-12-10_virgo_iv_dwarf_sgr_stream/VirgoIvDwarfSgrStream.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "07c3ca50bea5520c951bdce343f419f4c3ea8c04b38c1d002cb2b65fefe39291"
     }
   ],
-  "updated_at": "2026-12-10T20:52:44Z",
-  "total_lemmas": 56673
+  "updated_at": "2026-12-10T21:00:19Z",
+  "total_lemmas": 56678
 }

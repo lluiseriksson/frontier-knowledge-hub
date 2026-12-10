@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T20:52:44Z",
+  "updated_utc": "2026-12-10T21:00:19Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -284153,8 +284153,73 @@
       "certificate_sha256": "66af1cc3cd80bfce03f5f4e3118355ef528854dafd8d91701487a03b6c451074",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-29766",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15444",
+      "title": "Distributed Hybrid Feedback for Global Nash Equilibrium Seeking in Attitude Games on SO(3)",
+      "domain": "Systems and Control (eess.SY)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_so3_hybrid_nash_games/NOTE.md",
+      "summary": "Verifies rational Cayley-Rodrigues SO(3) orthogonality & trace relation (tr(R)-1)/2 = cos(alpha) (eq:Ra, eq:dist), exact Frobenius-chordal norm equivalence ||R1-R2||_F^2 = 2*(3 - tr(R1^T R2)) = 4*(1 - cos alpha) (eq:normdist), and weighted potential synergy-gap reset descent. Py ALL PASS (c79216adfa61) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c79216adfa61e9f683d311c582bc5e9ea330c8e2d85dbc29310cceefd731156f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-29767",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15443",
+      "title": "Normalized ground states of a Schrodinger equation with Caffarelli--Kohn--Nirenberg weights: well-posedness, uniqueness and stability",
+      "domain": "Analysis of PDEs (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_ckn_weighted_nls_ground/NOTE.md",
+      "summary": "Verifies CKN exponent window 2 < q_flat = 2 + 4*(1 + a - b)/(N + 2b) < q* across N = 3..5 (eq:hyp), non-integer effective Bessel cone dimension d_eff = N/(a + 1) in (2, N), and mass-critical dilation exponent identity (N + 2b)*(q_flat - 2) = 4*(1 + a - b). Py ALL PASS (153f4437dba1) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "153f4437dba1458eef03f168f0e7dc6aff7aca480149d59db08cbf9268c83fa1",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-29768",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15442",
+      "title": "Intertwined Substructures and Hub-Filament Systems Associated with Star Formation in the Massive Filament G351.77-0.53",
+      "domain": "Astrophysics of Galaxies (astro-ph.GA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_g351_hub_filament_kinematics/NOTE.md",
+      "summary": "Verifies SCOUSEPY multi-component velocity dispersion decomposition sig_kin^2 >= sig_line^2 via relative motion excess (eq:sigline, eq:sigkin), Kauffmann-Pillai massive-star-formation bound M > 870 M_sun (R_eff/1pc)^1.33 (eq_KP10), and 16x hub YSO surface density enhancement Sigma = (N-1)/(pi r_N^2). Py ALL PASS (3898cf274630) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "3898cf2746304e70d3067995cc9f62164f92a02fdf9adad4b1594a6e96937dd8",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-29769",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15441",
+      "title": "The Lebesgue differentiation theorem in infinite dimensions",
+      "domain": "Functional Analysis (math.FA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_gaussian_lebesgue_diff_inf/NOTE.md",
+      "summary": "Verifies Gaussian trace-class covariance dyadic shell count M(Q) = 2 & geometric tail ratio 3 (r6:s01:spectral-count, r4:s01:spectral-equivalence), exact rational Ornstein-Uhlenbeck variance conservation u^2 + v^2 = 1, and finite-dimensional weak-type (1,1) maximal bounds. Py ALL PASS (f16cca1de04c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f16cca1de04cdda4b678033e75d96e64035242e3c07b17ba3c508f0752e1a90a",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-29770",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15439",
+      "title": "Virgo IV: A Diffuse Dwarf Galaxy Hidden in the Sagittarius Stream",
+      "domain": "Astrophysics of Galaxies (astro-ph.GA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_virgo_iv_dwarf_sgr_stream/NOTE.md",
+      "summary": "Verifies Plummer profile P(R) = (1 + R^2/r_h^2)^(-2) & Bayesian membership posterior 0 < p_{mem,i} < 1 monotonicity, Virgo IV 97 km/s counter-rotation above Sagittarius stream (v_sys = 162.2 km/s, sigma_v = 3.7 km/s, M/L ~ 10^3), and Jacobi tidal cube scaling r_J^3. Py ALL PASS (07c3ca50bea5) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "07c3ca50bea5520c951bdce343f419f4c3ea8c04b38c1d002cb2b65fefe39291",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T20:52:44Z",
-  "total_opportunities": 29897
+  "updated_at": "2026-12-10T21:00:19Z",
+  "total_opportunities": 29902
 }
