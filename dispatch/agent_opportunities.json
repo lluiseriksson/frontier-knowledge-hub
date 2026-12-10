@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T05:37:46Z",
+  "updated_utc": "2026-12-10T05:45:33Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -249423,8 +249423,73 @@
       "certificate_sha256": "940891cf84eb42de9bde227844ecf4e6617ff066aa1b049e0b138214da2d7dde",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26136",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09605",
+      "title": "On the Number of Prime Factors of a Polynomial",
+      "domain": "Analytic Number Theory Over Function Fields (math.NT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_polynomial_prime_factors_gf/NOTE.md",
+      "summary": "Verifies exact bivariate generating function F(z,u) = prod_{d>=1} (1 + z*u^d/(1 - u^d))^{pi_q(d)} for omega(f) over F_q[x], Witt irreducible degree sums, and Euler product majorant 12/5. Py ALL PASS (a915bd63e8ba) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a915bd63e8ba128119825da08ddab65dcd78272098b1289619d6847ea13b0c48",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26137",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09604",
+      "title": "Symmetry and Rigidity of First Eigenspaces",
+      "domain": "Differential Geometry & Spectral Theory (math.DG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_first_eigenspace_symmetry_rigidity/NOTE.md",
+      "summary": "Verifies Mukherjee weighted Rayleigh variance identity E*sum(e_i*f_i^2) - (sum e_i*f_i)^2 = sum_{i<j} e_i*e_j*(f_i - f_j)^2, conformal tensor equations (2S - tr(S)I)grad u = 0, and mean-centering bounds F(v) >= E(1 - |H|^2). Py ALL PASS (6f5cf49f6080) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "6f5cf49f6080da951925d1e1cb5da75e40e7f83fd4ba579a2178353b360d3bf0",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26138",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09602",
+      "title": "Mutation-Invariant Radical Pairings for Skew-Symmetrizable Matrices",
+      "domain": "Cluster Algebras & Combinatorial Representation Theory (math.RT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_mutation_invariant_radical_pairings/NOTE.md",
+      "summary": "Verifies Zhang Tang-type companion determinant delta(B) = det S(B) (mod 4) across 5-step Fomin-Zelevinsky cluster mutations, fixed-symmetrizer 2-adic ranges, and 3-cycle symmetrizer telescoping. Py ALL PASS (05e7e21149ec) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "05e7e21149ec42bcee613bff56c642fa6a54d7967a70ed7f0f6285db7ba65a22",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26139",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09597",
+      "title": "Quantitative Stability for Maximal Induced Matchings in Outerplanar Graphs",
+      "domain": "Extremal Graph Theory & Combinatorics (math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_outerplanar_induced_matchings/NOTE.md",
+      "summary": "Verifies Park extremal bound m(G)^5 <= 5^n (equality iff disjoint union of C_5), path maximal-induced-matching recurrence A_r = A_{r-3} + A_{r-4} + A_{r-5}, and quantitative stability at z_0 = 10001/10000. Py ALL PASS (b12cbc40fae0) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b12cbc40fae01ffbf36f8c9adf11ab8f4dc2d282a7d11cae4aa054e90677fb3e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26140",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09595",
+      "title": "The One-Phase Problem: Nondegeneracy and Uniqueness of Two-Ended Solutions",
+      "domain": "Partial Differential Equations & Free Boundary Problems (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_one_phase_jacobi_nondegeneracy/NOTE.md",
+      "summary": "Verifies Bernoulli scaling Jacobi generator Z = u - X.grad u preserving harmonicity Delta(Z) = 0 on degree-2 and degree-3 harmonic polynomials, exact 4D Pythagorean unit gradients, and n >= 3 catenoid decay exponents. Py ALL PASS (6ec03130e0a3) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "6ec03130e0a3c97933f2742831ec06efd4321869a7a36d0c712113f2fc937ac",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T05:37:46Z",
-  "total_opportunities": 26267
+  "updated_at": "2026-12-10T05:45:33Z",
+  "total_opportunities": 26272
 }
