@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T02:31:40Z",
+  "updated_utc": "2026-12-10T02:37:02Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -535639,8 +535639,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "3821bf877a8289bbc902c6f8e1b032c8096a5b9f65e3b2de6464ed318c392927"
+    },
+    {
+      "id": "LEM-2026-12-09-130193703",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09985",
+      "name": "tvd3Cleared_triangle",
+      "statement": "Constructive 3-bin cleared TVD triangle inequality: tvd3Cleared p b <= tvd3Cleared p q + tvd3Cleared q b.",
+      "verifier": "contributions/2026-12-09_benford_heavy_fermion_tvd/verify_benford_heavy_fermion.py",
+      "lean_file": "contributions/2026-12-09_benford_heavy_fermion_tvd/lean/BenfordHeavyFermionTVD.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "286b213d75d46c469a16df8d484c4c041abe2514d92e60b1cef238d00f23ff36"
+    },
+    {
+      "id": "LEM-2026-12-09-676653956",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09975",
+      "name": "spanner_eps_threshold",
+      "statement": "Constructive WSPD oriented dilation threshold: 10*t + 6*eps <= eps*s implies spannerCycleCleared s t eps <= (t + eps)*s.",
+      "verifier": "contributions/2026-12-09_sparse_oriented_spanners/verify_sparse_oriented_spanners.py",
+      "lean_file": "contributions/2026-12-09_sparse_oriented_spanners/lean/SparseOrientedSpanners.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9747577ffb494ec054e51d181b0079ea3292e282777c4b6e9f59375ec830b119"
+    },
+    {
+      "id": "LEM-2026-12-09-204535622",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09974",
+      "name": "orth_frame_norm_preserve",
+      "statement": "Constructive orthogonal frame norm-square conservation: dot3 a a = r2, dot3 b b = r2, dot3 a b = 0 implies ||c a + s b||^2 = (c^2 + s^2) r2.",
+      "verifier": "contributions/2026-12-09_regular_ngons_in_unit_cube/verify_regular_ngons_cube.py",
+      "lean_file": "contributions/2026-12-09_regular_ngons_in_unit_cube/lean/RegularNgonsInCube.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "adebdf197b4f51fe24a5d10bfe13c52fa1049c32099be07f1ff453c76ecbb734"
+    },
+    {
+      "id": "LEM-2026-12-09-399423425",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09973",
+      "name": "gaussian_li_yau_exact_cancellation",
+      "statement": "Constructive Gaussian heat-kernel Li-Yau identity: gaussianGradSqNum r2 - gaussianDtLogNum r2 n t = 2*n*t.",
+      "verifier": "contributions/2026-12-09_li_yau_heat_kernel_dirichlet_spaces/verify_li_yau_heat_kernel.py",
+      "lean_file": "contributions/2026-12-09_li_yau_heat_kernel_dirichlet_spaces/lean/LiYauHeatKernelDirichlet.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "985de87ff423497cca9bd9c5900d63014f4ad31de3d9a2de65d9bd48433a8f67"
+    },
+    {
+      "id": "LEM-2026-12-09-920891004",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09972",
+      "name": "chWindow_product_identity",
+      "statement": "Constructive Camassa-Holm characteristic window factorization: (u - ux)*(u + ux) = u*u - ux*ux.",
+      "verifier": "contributions/2026-12-09_camassa_holm_wave_breaking/verify_camassa_holm_breaking.py",
+      "lean_file": "contributions/2026-12-09_camassa_holm_wave_breaking/lean/CamassaHolmWaveBreaking.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9a1993bd951a442cbf74f270a4b354f5a35c8d6d1f0d32f8d805602804d0bf61"
     }
   ],
-  "updated_at": "2026-12-10T02:31:40Z",
-  "total_lemmas": 48008
+  "updated_at": "2026-12-10T02:37:02Z",
+  "total_lemmas": 48013
 }

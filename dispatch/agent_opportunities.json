@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T02:31:40Z",
+  "updated_utc": "2026-12-10T02:37:02Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -239593,8 +239593,73 @@
       "certificate_sha256": "3821bf877a8289bbc902c6f8e1b032c8096a5b9f65e3b2de6464ed318c392927",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-25106",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09985",
+      "title": "First-digit statistics reveal data-curation fingerprints in a heavy-fermion database",
+      "domain": "Condensed Matter & Statistical Curation, Benford TVD Diagnostics (cond-mat.str-el)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_benford_heavy_fermion_tvd/NOTE.md",
+      "summary": "Verifies exact Benford normalization prod_{d=1}^9 (1+1/d) = 10, TVD simplex triangle bound (1/50 <= 3/100), and quantization error <= delta/2 (1/20). Py ALL PASS (286b213d75d4) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "286b213d75d46c469a16df8d484c4c041abe2514d92e60b1cef238d00f23ff36",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-25107",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09975",
+      "title": "Sparse Oriented Spanners in Metric Spaces",
+      "domain": "Computational Geometry, Sparse Metric Oriented Spanners (cs.CG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_sparse_oriented_spanners/NOTE.md",
+      "summary": "Verifies WSPD oriented dilation threshold s >= (10t+6eps)/eps ([26, 86, 81]), triangle perimeter factor 1+4/s, and odil >= 1 lower bounds. Py ALL PASS (9747577ffb49) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "9747577ffb494ec054e51d181b0079ea3292e282777c4b6e9f59375ec830b119",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-25108",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09974",
+      "title": "How Many Different Regular n-gons Can Be Inscribed in a Cube?",
+      "domain": "Metric Geometry, Inscribed Polygons in Unit Cubes (math.MG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_regular_ngons_in_unit_cube/NOTE.md",
+      "summary": "Verifies unit cube equilateral triangle (s^2=2) and midpoint regular hexagon (s^2=1/2), rational orthogonal frame invariance (R^2=25), and trace bound (5). Py ALL PASS (adebdf197b4f) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "adebdf197b4f51fe24a5d10bfe13c52fa1049c32099be07f1ff453c76ecbb734",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-25109",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09973",
+      "title": "Li-Yau inequalities for heat kernels on Dirichlet spaces",
+      "domain": "Analysis of PDEs & Probability, Heat Kernel Li-Yau Inequalities (math.AP, math.PR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_li_yau_heat_kernel_dirichlet_spaces/NOTE.md",
+      "summary": "Verifies exact Euclidean Gaussian heat-kernel equality |nabla log p_t|^2 - d_t log p_t = n/(2t), curved delta/Lambda/A hierarchy, and intrinsic metric telescoping. Py ALL PASS (985de87ff423) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "985de87ff423497cca9bd9c5900d63014f4ad31de3d9a2de65d9bd48433a8f67",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-25110",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09972",
+      "title": "A Complete Characterization of Wave Breaking for the Camassa--Holm Equation",
+      "domain": "Analysis of PDEs, Camassa-Holm Wave Breaking (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_camassa_holm_wave_breaking/NOTE.md",
+      "summary": "Verifies sharp peakon H^1 Sobolev constant 1/sqrt(2), refined window A(0)*B(0) = u^2 - u_x^2 < 0, and nonnegative nonlocal pressure source. Py ALL PASS (9a1993bd951a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "9a1993bd951a442cbf74f270a4b354f5a35c8d6d1f0d32f8d805602804d0bf61",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T02:31:40Z",
-  "total_opportunities": 25237
+  "updated_at": "2026-12-10T02:37:02Z",
+  "total_opportunities": 25242
 }
