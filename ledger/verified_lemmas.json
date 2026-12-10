@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T04:53:14Z",
+  "updated_utc": "2026-12-10T04:58:22Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -546689,8 +546689,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "fbec8064f7d24b6f8fa4916c48997e2bf7262a9765a462e0ab740b3e5ad6c4ef"
+    },
+    {
+      "id": "LEM-2026-12-10-673580433",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09702",
+      "name": "frob_cauchy_schwarz_2d",
+      "statement": "Constructive strain-gradient Frobenius Cauchy-Schwarz: (a1*b1 + a2*b2)^2 <= (a1^2 + a2^2)*(b1^2 + b2^2).",
+      "verifier": "contributions/2026-12-10_elastic_nanoplate_rigid_inclusion/verify_elastic_nanoplate.py",
+      "lean_file": "contributions/2026-12-10_elastic_nanoplate_rigid_inclusion/ElasticNanoplateInclusion.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "4ba1a455233f85d95d32e9cbd74d14f46081e44b221f3d382009616a7f2a33d0"
+    },
+    {
+      "id": "LEM-2026-12-10-389275473",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09698",
+      "name": "phase_transition_identity",
+      "statement": "Constructive Besov critical exponent identity: 2*(p - 1)^2 - (p^2 + 1) = (p - 2)^2 - 3 >= 1 for all p >= 4.",
+      "verifier": "contributions/2026-12-10_sharp_besov_degenerate_elliptic/verify_besov_thresholds.py",
+      "lean_file": "contributions/2026-12-10_sharp_besov_degenerate_elliptic/SharpBesovDegenerateElliptic.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3751eb0da0268249fd45bf1ae0a8bf28cf1c7bb8fcc36f41a039e871a3f32159"
+    },
+    {
+      "id": "LEM-2026-12-10-638904845",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09696",
+      "name": "reach_zero_drag_monotone_tau",
+      "statement": "Constructive reachable disc radius monotonicity: 0 <= alpha and 0 <= t1 <= t2 imply alpha*t1^2 <= alpha*t2^2.",
+      "verifier": "contributions/2026-12-10_speed_limited_runner_reach/verify_runner_reach.py",
+      "lean_file": "contributions/2026-12-10_speed_limited_runner_reach/SpeedLimitedRunnerReach.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ccb59a9d1c0146e5fd2b1bb73628ec23e4b3161dada346dd78bf7edfabf29f24"
+    },
+    {
+      "id": "LEM-2026-12-10-132378912",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09693",
+      "name": "coh_le_two_nc",
+      "statement": "Constructive 2-path coherent power ceiling: (x1+x2)^2 + (y1+y2)^2 <= 2*((x1^2+y1^2) + (x2^2+y2^2)).",
+      "verifier": "contributions/2026-12-10_multipath_channel_geobayes_cr/verify_multipath_geobayes.py",
+      "lean_file": "contributions/2026-12-10_multipath_channel_geobayes_cr/MultipathGeoBayesCR.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c2c052fc12e9d1f2304dc01543305ec4c32cd8383cdcb3d63eeb1e4e9a823dfa"
+    },
+    {
+      "id": "LEM-2026-12-10-435718856",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09690",
+      "name": "trigger_iff_breakeven_cleared",
+      "statement": "Constructive morphing trigger vs break-even equivalence: (tEp - tOv)*rCand > rThresh*tEp <-> tEp*(rCand - rThresh) > rCand*tOv.",
+      "verifier": "contributions/2026-12-10_morphing_fim_hybrid_beamforming/verify_morphing_fim.py",
+      "lean_file": "contributions/2026-12-10_morphing_fim_hybrid_beamforming/MorphingFIMBeamforming.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c48f0fff10fc093f6048a1e2a168ca5ad2ba8895a4a57885c91dc7ea9338e61f"
     }
   ],
-  "updated_at": "2026-12-10T04:53:14Z",
-  "total_lemmas": 49003
+  "updated_at": "2026-12-10T04:58:22Z",
+  "total_lemmas": 49008
 }

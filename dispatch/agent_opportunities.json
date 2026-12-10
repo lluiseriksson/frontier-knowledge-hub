@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T04:53:14Z",
+  "updated_utc": "2026-12-10T04:58:22Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -244963,8 +244963,73 @@
       "certificate_sha256": "fbec8064f7d24b6f8fa4916c48997e2bf7262a9765a462e0ab740b3e5ad6c4ef",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25656",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09702",
+      "title": "Unique identification of a rigid inclusion in an elastic nanoplate from one measurement",
+      "domain": "Inverse Problems & Continuum Mechanics, Elastic Nanoplate Strain-Gradient PDE (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_elastic_nanoplate_rigid_inclusion/NOTE.md",
+      "summary": "Verifies 2D scale invariance of normalized H^3 norm (67/8), exact 2x2 Frobenius Cauchy-Schwarz Lagrange decomposition, and Betti boundary pairing zero-work. Py ALL PASS (4ba1a455233f) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "4ba1a455233f85d95d32e9cbd74d14f46081e44b221f3d382009616a7f2a33d0",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25657",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09698",
+      "title": "Sharp source thresholds and higher-order Sobolev regularity for degenerate elliptic equations",
+      "domain": "Analysis of PDEs & Harmonic Analysis, Degenerate Elliptic Besov Thresholds (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_sharp_besov_degenerate_elliptic/NOTE.md",
+      "summary": "Verifies planar Besov critical dichotomy d_crit(p)=min(2,(p^2+1)/(p-1)^2) phase transition at p^2-4p+1=0 (17/9 at p=4, 13/8 at p=5), conical gap identity, and beta+a=1. Py ALL PASS (3751eb0da026) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "3751eb0da0268249fd45bf1ae0a8bf28cf1c7bb8fcc36f41a039e871a3f32159",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25658",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09696",
+      "title": "The Reach of a Runner with a Speed Limit: Optimal Turning, Minimum Time, and Who Reaches the Ball First",
+      "domain": "Optimal Control & Sweeping Processes, Speed-Limited Runner Reachability (math.OC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_speed_limited_runner_reach/NOTE.md",
+      "summary": "Verifies two-disc reach inclusion s_tilde*rho <= V*rho & quadratic displacement 18 at tau=3, Lipschitz Hausdorff sensitivity bound 5/4, and turning lag positivity. Py ALL PASS (ccb59a9d1c01) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ccb59a9d1c0146e5fd2b1bb73628ec23e4b3161dada346dd78bf7edfabf29f24",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25659",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09693",
+      "title": "Phases Shift, Geometry Persists: Learning Multipath Priors for High-Mobility Channel Recovery",
+      "domain": "Wireless Signal Processing & Geometry, Multipath Channel Recovery (eess.SP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_multipath_channel_geobayes_cr/NOTE.md",
+      "summary": "Verifies coherent vs non-coherent multipath identity Q^coh = Q^nc + Q^cro, exact 2-path & 3-path Cauchy-Schwarz ceiling Q^coh <= |P|*Q^nc, and triangle delay tau^{1B} >= tau_LOS. Py ALL PASS (c2c052fc12e9) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c2c052fc12e9d1f2304dc01543305ec4c32cd8383cdcb3d63eeb1e4e9a823dfa",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25660",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09690",
+      "title": "Morphing-Triggered Two-Timescale Hybrid Beamforming for Flexible Intelligent Metasurfaces",
+      "domain": "MIMO Beamforming & Reconfigurable Metasurfaces, FIM Control (eess.SP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_morphing_fim_hybrid_beamforming/NOTE.md",
+      "summary": "Verifies three-way equivalence among morphing trigger, rate threshold, and break-even epoch T_ep^* = 7/4 s (delta_m = 11/40, utility 203/40 > 24/5) plus 291,856-op complexity. Py ALL PASS (c48f0fff10fc) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c48f0fff10fc093f6048a1e2a168ca5ad2ba8895a4a57885c91dc7ea9338e61f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T04:53:14Z",
-  "total_opportunities": 25787
+  "updated_at": "2026-12-10T04:58:22Z",
+  "total_opportunities": 25792
 }
