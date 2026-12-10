@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T14:03:09Z",
+  "updated_utc": "2026-12-10T14:08:16Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -270318,8 +270318,73 @@
       "certificate_sha256": "b2ad94ff520e5acbf370b36f5506b92a6a1ada2173dbbd8d7d133371c9256807",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28291",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08596",
+      "title": "Interpretable Candidate Ranking for Label-Efficient Carotid Ultrasound Annotation Assistance",
+      "domain": "Computer Vision and Pattern Recognition (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_carotid_candidate_ranking/NOTE.md",
+      "summary": "Verifies carotid ring-interior contrast Delta_ring in (5, 6), contour gradient mean B(C) = 15, area prior plateau [9000, 18000] indicator A_prior = 1, and additive ranking separation > 21 vs < 6. Py ALL PASS (9740e6e0b9dc) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "9740e6e0b9dc8bf4fdc0f704d9a86bacf644db35b3531719296b8a16848f3409",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28292",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08594",
+      "title": "Tropical Boundary Complexity of Deep ReLU Binary Classifiers",
+      "domain": "Machine Learning (cs.LG; stat.ML)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_tropical_relu_boundary/NOTE.md",
+      "summary": "Verifies tropical boundary generator identities beta_1 - beta_2 == B_1 - B_2 and beta_1 + beta_2 == |B_1| + |B_2| (eq:G_def, eq:G2_def), uniform scaling C_L = 8*(1+1/pi)*(sigma_w^2/2)^L (cor:uniform), and exact ReLU decision boundary x = 4/3 (eq:boundary). Py ALL PASS (6829d57d0f60) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "6829d57d0f60dfc015b7026a5c4a4883507ccce8dc156bfd3f5448be59785761",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28293",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08587",
+      "title": "Space-like strong unique continuation for fully nonlinear parabolic equations",
+      "domain": "Analysis of PDEs (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_parabolic_spacelike_ucp/NOTE.md",
+      "summary": "Verifies nonlinear parabolic uniform ellipticity sandwich [11/6, 79/6] framing f_diff = 20/3 (eq:assumptn), geometric space-like infinite-order vanishing decay [8, 4, 2, 1, 1/2] (eq:vanishing1), and symmetric divergence matrix coercivity (eq:lp). Py ALL PASS (4c019938377a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "4c019938377ae35a4a6cd195bb40dc06507b0aebfea0c65f41eefcbc536c69ad",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28294",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08583",
+      "title": "Who Moved the Robot? Humanoid Datasets Remember Their Operators",
+      "domain": "Robotics / AI / Cryptography & Security (cs.RO; cs.AI; cs.CR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_humanoid_operator_fingerprints/NOTE.md",
+      "summary": "Verifies EMA prototype centroid contraction d_after = (9/10)^2 * d_before = 81/20 (appendix), composite multi-stream spatial adjacency blending A_bar (methodology), and adversarial privacy-utility objective L_anon = -19/20 (eq:anon). Py ALL PASS (fe4c1ad9e694) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "fe4c1ad9e6944cbb326e141caa546056e93db2b6be2d546d3ccd59dcf6a84fd7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28295",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08582",
+      "title": "Period functions of quasilinear equations involving the p-Laplace operator",
+      "domain": "Dynamical Systems (math.DS)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_plaplace_period_monotone/NOTE.md",
+      "summary": "Verifies exact rationalized p-Laplace Hamiltonian for p=3/2, q=3 (-1/3 < -7/192 < 0) (eq:ode1), involution projection idempotence P_sigma^2 = P_sigma and self-adjoint pairing = 12 (prop:pairing), and paired derivative exponent ordering 1 < p < 2 < q (thm:main). Py ALL PASS (ac1a81a3a1a5) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ac1a81a3a1a5568d12901037995f8bea681f5fc0c3c0941066d355f1e10aa59c",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T14:03:09Z",
-  "total_opportunities": 28422
+  "updated_at": "2026-12-10T14:08:16Z",
+  "total_opportunities": 28427
 }

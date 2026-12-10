@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T14:03:09Z",
+  "updated_utc": "2026-12-10T14:08:16Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -600559,8 +600559,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "b2ad94ff520e5acbf370b36f5506b92a6a1ada2173dbbd8d7d133371c9256807"
+    },
+    {
+      "id": "LEM-2026-12-10-436407812",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08596",
+      "name": "pre_score_additivity",
+      "statement": "Additive monotonicity d2 + b2 + a2 < d1 + b1 + a1 of interpretable candidate pre-score over Int.",
+      "verifier": "contributions/2026-12-10_carotid_candidate_ranking/verify_carotid_candidate_ranking.py",
+      "lean_file": "contributions/2026-12-10_carotid_candidate_ranking/CarotidCandidateRanking.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9740e6e0b9dc8bf4fdc0f704d9a86bacf644db35b3531719296b8a16848f3409"
+    },
+    {
+      "id": "LEM-2026-12-10-788348283",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08594",
+      "name": "generator_beta_difference",
+      "statement": "Tropical generator signed difference identity (b1p + b2m) - (b2p + b1m) = (b1p - b1m) - (b2p - b2m) over Int.",
+      "verifier": "contributions/2026-12-10_tropical_relu_boundary/verify_tropical_relu_boundary.py",
+      "lean_file": "contributions/2026-12-10_tropical_relu_boundary/TropicalReluBoundary.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6829d57d0f60dfc015b7026a5c4a4883507ccce8dc156bfd3f5448be59785761"
+    },
+    {
+      "id": "LEM-2026-12-10-623213597",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08587",
+      "name": "ellipticity_sandwich_width",
+      "statement": "Lower-to-upper ellipticity-Lipschitz sandwich inequality lam*nnorm - g*p - e*z <= cl*nnorm + g*p + e*z over Int.",
+      "verifier": "contributions/2026-12-10_parabolic_spacelike_ucp/verify_parabolic_spacelike_ucp.py",
+      "lean_file": "contributions/2026-12-10_parabolic_spacelike_ucp/ParabolicSpacelikeUcp.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "4c019938377ae35a4a6cd195bb40dc06507b0aebfea0c65f41eefcbc536c69ad"
+    },
+    {
+      "id": "LEM-2026-12-10-183407316",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08583",
+      "name": "ema_error_contraction_identity",
+      "statement": "Exact EMA centroid residual contraction (mu*m + (1 - mu)*f) - f = mu*(m - f) over Int.",
+      "verifier": "contributions/2026-12-10_humanoid_operator_fingerprints/verify_humanoid_operator_fingerprints.py",
+      "lean_file": "contributions/2026-12-10_humanoid_operator_fingerprints/HumanoidOperatorFingerprints.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "fe4c1ad9e6944cbb326e141caa546056e93db2b6be2d546d3ccd59dcf6a84fd7"
+    },
+    {
+      "id": "LEM-2026-12-10-926469317",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08582",
+      "name": "pairing_self_adjoint_two_point",
+      "statement": "Self-adjoint two-point involution pairing identity (f0 - f2)*b0 + (f2 - f0)*b2 = f0*(b0 - b2) + f2*(b2 - b0) over Int.",
+      "verifier": "contributions/2026-12-10_plaplace_period_monotone/verify_plaplace_period_monotone.py",
+      "lean_file": "contributions/2026-12-10_plaplace_period_monotone/PlaplacePeriodMonotone.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ac1a81a3a1a5568d12901037995f8bea681f5fc0c3c0941066d355f1e10aa59c"
     }
   ],
-  "updated_at": "2026-12-10T14:03:09Z",
-  "total_lemmas": 53863
+  "updated_at": "2026-12-10T14:08:16Z",
+  "total_lemmas": 53868
 }
