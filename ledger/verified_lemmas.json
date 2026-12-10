@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T08:06:05Z",
+  "updated_utc": "2026-12-10T08:11:26Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -567889,8 +567889,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "7e0fdb4312899e5a6f22fed3d4c443075bb36ee6f947f025a7a85d9893dc3f46"
+    },
+    {
+      "id": "LEM-2026-12-10-886078677",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09353",
+      "name": "stellar_mix_sum_preserved",
+      "statement": "Constructive composite SFH normalization: a1+a2=S and b1+b2=S implies affBlend(S,b1,a1,F)+affBlend(S,b2,a2,F)=S*S.",
+      "verifier": "contributions/2026-12-10_diffsky_galaxy_halo/verify_diffsky_galaxy_halo.py",
+      "lean_file": "contributions/2026-12-10_diffsky_galaxy_halo/DiffskyGalaxyHalo.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d7abda6040fac265867d090d3381181a6eeab7fbb5e2af1ae0c19157adeefa26"
+    },
+    {
+      "id": "LEM-2026-12-10-709002650",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09351",
+      "name": "memB_del_diff",
+      "statement": "Constructive variable substitution law: memB x (delB y w) = (!(Nat.beq x y) && memB x w) over List Nat.",
+      "verifier": "contributions/2026-12-10_recursion_cat_logic/verify_recursion_cat_logic.py",
+      "lean_file": "contributions/2026-12-10_recursion_cat_logic/RecursionCatLogic.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3b4182a4a8e743d81ac61c4f347074009ab25cd05db94aa696028ebe6699a55f"
+    },
+    {
+      "id": "LEM-2026-12-10-731529442",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09350",
+      "name": "hilbert_strictly_better_than_banach",
+      "statement": "Constructive retraction constant separation: 0 < S and 2*S < e implies 8*S*e < (2*e)*(2*e) over Int.",
+      "verifier": "contributions/2026-12-10_lipschitz_convex_hyperspaces/verify_lipschitz_convex_hyper.py",
+      "lean_file": "contributions/2026-12-10_lipschitz_convex_hyperspaces/LipschitzConvexHyperspaces.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a7aa4be4439eb941bf0582a8323df0e73ffd7dfd6c903eb53bbfbcfd239612eb"
+    },
+    {
+      "id": "LEM-2026-12-10-769164018",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09349",
+      "name": "fw_simplex_sum_preserved",
+      "statement": "Constructive Frank-Wolfe simplex conservation: sum(a)=S and sum(d)=0 implies sum(a*S + eta*d) = S*S over Int.",
+      "verifier": "contributions/2026-12-10_transferable_eeg_channels/verify_transferable_eeg.py",
+      "lean_file": "contributions/2026-12-10_transferable_eeg_channels/TransferableEEGChannels.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "8ab214fd00e6ab1db15c24165f14eda3de8d7bf6699d88f1207c77537ed0e75a"
+    },
+    {
+      "id": "LEM-2026-12-10-744198351",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09348",
+      "name": "orthogonal_variance_expansion",
+      "statement": "Constructive diffusion variance law: z0*eps = 0 implies (a*z0 + b*eps)^2 = a^2*z0^2 + b^2*eps^2 over Int.",
+      "verifier": "contributions/2026-12-10_distillation_watermarking/verify_distillation_watermark.py",
+      "lean_file": "contributions/2026-12-10_distillation_watermarking/DistillationWatermarking.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f2a12e497b10009e5a406ad43e5611624837fd098f7cdbfc60f2a8673"
     }
   ],
-  "updated_at": "2026-12-10T08:06:05Z",
-  "total_lemmas": 50918
+  "updated_at": "2026-12-10T08:11:26Z",
+  "total_lemmas": 50923
 }

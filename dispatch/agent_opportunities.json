@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T08:06:05Z",
+  "updated_utc": "2026-12-10T08:11:26Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -254728,8 +254728,73 @@
       "certificate_sha256": "7e0fdb4312899e5a6f22fed3d4c443075bb36ee6f947f025a7a85d9893dc3f46",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26681",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09353",
+      "title": "Introducing Diffsky: A Differentiable Model of the Galaxy-Halo Connection",
+      "domain": "Astrophysics of Galaxies & Cosmology (astro-ph.GA; astro-ph.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_diffsky_galaxy_halo/NOTE.md",
+      "summary": "Verifies sigmoid affine response bounds [P_min, P_max], composite stellar-age mixture PDF normalization eq:stellaragepdf_composite, dust attenuation transmission bounds F_uno <= F_dust <= 1 eq:funo, and halo photometry sum linearity eq:pred. Py ALL PASS (d7abda6040fa) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d7abda6040fac265867d090d3381181a6eeab7fbb5e2af1ae0c19157adeefa26",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26682",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09351",
+      "title": "Logical consequence and essential incompleteness in recursion categories",
+      "domain": "Logic & Category Theory (math.LO; math.CT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_recursion_cat_logic/NOTE.md",
+      "summary": "Verifies syntactic free-variable list membership and deletion identities mem(x, del(y, w)) = (x != y) && mem(x, w), three-point fork cosheaf compatibility eq:fork-turing-check, split restriction idempotents e o e = e, and quantifier admissibility pullback eq:admissibility-subobjects. Py ALL PASS (3b4182a4a8e7) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "3b4182a4a8e743d81ac61c4f347074009ab25cd05db94aa696028ebe6699a55f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26683",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09350",
+      "title": "Sharp Lipschitz retraction constants for hyperspaces of convex sets",
+      "domain": "Functional Analysis & Convex Geometry (math.FA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_lipschitz_convex_hyperspaces/NOTE.md",
+      "summary": "Verifies rational Pade bounds for Hilbert sqrt(8e) < Banach 2e retraction constants thm-banach/thm-hilbert, support-function oscillation averaging eq-osc/eq-banachmean, and tree-metric + dual energy bounds eq-triangle/eq-tree. Py ALL PASS (a7aa4be4439e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a7aa4be4439eb941bf0582a8323df0e73ffd7dfd6c903eb53bbfbcfd239612eb",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26684",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09349",
+      "title": "Learning Transferable Channels for Exact-Budget Domain Generalization in Cross-Subject EEG Emotion Recognition",
+      "domain": "Human-Computer Interaction & Machine Learning (cs.HC; cs.AI; cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_transferable_eeg_channels/NOTE.md",
+      "summary": "Verifies Frank-Wolfe simplex update conservation alpha' = alpha + eta*(e_q - alpha), duality gap nonnegativity delta_r >= 0, Straight-Through Estimator forward identity m_tilde = h, and K-budget mask + Jaccard bounds eq:selection-jaccard. Py ALL PASS (8ab214fd00e6) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "8ab214fd00e6ab1db15c24165f14eda3de8d7bf6699d88f1207c77537ed0e75a",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26685",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09348",
+      "title": "Learning to Inherit: Distillation-Resilient Watermarking for Text-to-Image Diffusion Models",
+      "domain": "Cryptography and Security & Diffusion Watermarking (cs.CR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_distillation_watermarking/NOTE.md",
+      "summary": "Verifies exact Pythagorean diffusion recovery z0 = (z_t - b*eps)/a eq:regular_latent_estimation, alignment proportionality a*(z0_hat_theta - z0_hat_vartheta) = b*(eps_vartheta - eps_theta) eq:regular_latent_alignment, and orthogonal variance preservation. Py ALL PASS (f2a12e497b10) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f2a12e497b10009e5a406ad43e5611624837fd098f7cdbfc60f2a8673",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T08:06:05Z",
-  "total_opportunities": 26812
+  "updated_at": "2026-12-10T08:11:26Z",
+  "total_opportunities": 26817
 }
