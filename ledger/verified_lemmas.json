@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T03:47:44Z",
+  "updated_utc": "2026-12-10T03:56:25Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -546089,8 +546089,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "97e3dfe2b76a6730eb5ea6c60984663717379036aae78616b77d7741b9d04780"
+    },
+    {
+      "id": "LEM-2026-12-10-472484325",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09870",
+      "name": "hybrid_join_57_83",
+      "statement": "Constructive hybrid t-aspect continuity at alpha=57/83: (9/14)*(1 + 57/83) = 17/18 + (11/54)*(57/83) = 90/83.",
+      "verifier": "contributions/2026-12-10_gl3_gl2_spectral_subconvexity/verify_gl3_gl2_subconvexity.py",
+      "lean_file": "contributions/2026-12-10_gl3_gl2_spectral_subconvexity/lean/GL3GL2Subconvexity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e03af7c5e1a64cf07a93ebc9c3ed7493e90352f5e9519020d1957457d7e6a6f0"
+    },
+    {
+      "id": "LEM-2026-12-10-499262319",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09869",
+      "name": "cclp_W_identity",
+      "statement": "Constructive CCLP metric identity: mu1 + mu2 = 1 implies mu1*(1+lam*b2) + mu2*(1+lam*a2) = 1 + lam*(a2*mu2 + b2*mu1).",
+      "verifier": "contributions/2026-12-10_cclp_5d_ads_rotating_bh/verify_cclp_5d_bh.py",
+      "lean_file": "contributions/2026-12-10_cclp_5d_ads_rotating_bh/lean/CCLPFiveDBH.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2df2e278c5c0f8e287e5883160fd7d421f08ef921fe07cbce281e71b4c4e4758"
+    },
+    {
+      "id": "LEM-2026-12-10-547407179",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09863",
+      "name": "scaledLayerDet_eq",
+      "statement": "Constructive layer transfer determinant factorization: (w*c)*(w*c) - s*(-(w*w)*s) = (w*w)*(c*c + s*s).",
+      "verifier": "contributions/2026-12-10_parisian_spectral_pricing/verify_parisian_pricing.py",
+      "lean_file": "contributions/2026-12-10_parisian_spectral_pricing/lean/ParisianSpectralPricing.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "321c1a3231993fbd5c77f346d3360b22b40b11ca8d8ad2010d763a8949f461b1"
+    },
+    {
+      "id": "LEM-2026-12-10-450957251",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09862",
+      "name": "conformal_coverage_sandwich",
+      "statement": "Constructive split-conformal coverage interval: for 0<=n and 0<=pN, (n+1-k) - pN*(n+1) <= (n+1-k) + 1.",
+      "verifier": "contributions/2026-12-10_chase_conformal_kg_search/verify_chase_conformal.py",
+      "lean_file": "contributions/2026-12-10_chase_conformal_kg_search/lean/CHASEConformalSearch.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5776d90a0ce98c38e28a8602a0f3a15f0937185270afcfa440316af4c39cdf6c"
+    },
+    {
+      "id": "LEM-2026-12-10-696983638",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09860",
+      "name": "quadEnergy_euler",
+      "statement": "Constructive Euler homogeneity for quadratic Finsler energy: y1*(2*a*y1 + b*y2) + y2*(b*y1 + 2*c*y2) = 2*(a*y1*y1 + b*y1*y2 + c*y2*y2).",
+      "verifier": "contributions/2026-12-10_landsberg_berwald_finite_regularity/verify_landsberg_berwald.py",
+      "lean_file": "contributions/2026-12-10_landsberg_berwald_finite_regularity/lean/LandsbergBerwaldReg.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "404402ac3dde88ef7a898ce70123c88f694edee4237b6e119e9efc24ad6cdca7"
     }
   ],
-  "updated_at": "2026-12-10T03:47:44Z",
-  "total_lemmas": 48953
+  "updated_at": "2026-12-10T03:56:25Z",
+  "total_lemmas": 48958
 }

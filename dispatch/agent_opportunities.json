@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T03:47:44Z",
+  "updated_utc": "2026-12-10T03:56:25Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -244313,8 +244313,73 @@
       "certificate_sha256": "97e3dfe2b76a6730eb5ea6c60984663717379036aae78616b77d7741b9d04780",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25606",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09870",
+      "title": "Subconvexity for GL(3)xGL(2) L-functions in the GL(2) spectral aspect",
+      "domain": "Analytic Number Theory, GL(3) x GL(2) L-Functions (math.NT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_gl3_gl2_spectral_subconvexity/NOTE.md",
+      "summary": "Verifies spectral exponent 9/7 (gains 3/14 vs convexity 3/2, 9/140 vs 27/20), hybrid continuity at 57/83 (90/83), 15/37 (38/37), 1/3 (1), and 15x15 Ramanujan orthogonality. Py ALL PASS (e03af7c5e1a6) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e03af7c5e1a64cf07a93ebc9c3ed7493e90352f5e9519020d1957457d7e6a6f0",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25607",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09869",
+      "title": "Charged-particle motion in the five-dimensional charged rotating AdS black hole in closed form",
+      "domain": "General Relativity & 5D Gauged Supergravity, CCLP Rotating AdS Black Holes (gr-qc, hep-th)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_cclp_5d_ads_rotating_bh/NOTE.md",
+      "summary": "Verifies CCLP rational identity W = Delta_theta/(Xi_1*Xi_2) across Pythagorean triples, horizon polynomial r^2*Delta_r, and 5D Chern-Simons Ricci trace (-14/5, coeff 1/12). Py ALL PASS (2df2e278c5c0) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "2df2e278c5c0f8e287e5883160fd7d421f08ef921fe07cbce281e71b4c4e4758",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25608",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09863",
+      "title": "Spectral pricing of Parisian options under piecewise-constant local volatility",
+      "domain": "Quantitative Finance & Stochastic Analysis, Parisian Options Spectral Pricing (q-fin.PR, math.PR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_parisian_spectral_pricing/NOTE.md",
+      "summary": "Verifies Parisian dominance 0 <= V_cum (19/20) <= V_con (38/25) <= V_D (133/50), 2x2 Chebyshev Schur reduction (det=11), and 3-layer transfer det=1. Py ALL PASS (321c1a323199) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "321c1a3231993fbd5c77f346d3360b22b40b11ca8d8ad2010d763a8949f461b1",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25609",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09862",
+      "title": "CHASE: Conformal Heuristic Search for Multi-hop Evidence Retrieval on Knowledge Graphs",
+      "domain": "Conformal Prediction & Graph Search, Multi-Hop Evidence Retrieval (cs.AI, cs.IR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_chase_conformal_kg_search/NOTE.md",
+      "summary": "Verifies exact 3-hop Bellman-Ford DP nestedness (sigma*=6/5), binomial tail P(N)=761/9765625 (bounds [78116629/107421875, 4/5]), and ceiling r_C=3/4 <= rho_H=1. Py ALL PASS (5776d90a0ce9) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "5776d90a0ce98c38e28a8602a0f3a15f0937185270afcfa440316af4c39cdf6c",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25610",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09860",
+      "title": "The Landsberg--Berwald problem at finite regularity",
+      "domain": "Finsler & Differential Geometry, Landsberg-Berwald Problem at Finite Regularity (math.DG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_landsberg_berwald_finite_regularity/NOTE.md",
+      "summary": "Verifies C^{a,r} multi-index lattice counts (n=4: 210 < 360 < 1056 < 2114; gain B in C^{2,2}=45), quadratic spray zero 3rd-diff/Euler 2Q=50, and Killing Bianchi cycle=0. Py ALL PASS (404402ac3dde) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "404402ac3dde88ef7a898ce70123c88f694edee4237b6e119e9efc24ad6cdca7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T03:47:44Z",
-  "total_opportunities": 25737
+  "updated_at": "2026-12-10T03:56:25Z",
+  "total_opportunities": 25742
 }
