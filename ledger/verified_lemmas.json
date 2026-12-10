@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T08:47:25Z",
+  "updated_utc": "2026-12-10T08:54:35Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -577979,8 +577979,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "15ef80699959df7297fb6f3442c4ab606faee3cad2e7ad98e47d18d5183e51e9"
+    },
+    {
+      "id": "LEM-2026-12-10-190251970",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09310",
+      "name": "flux_baseline_invariant_three",
+      "statement": "Constructive baseline-invariance identity: d1+d2+d3=0 implies sum_i (g_i - c)*d_i = sum_i g_i*d_i over Int.",
+      "verifier": "contributions/2026-12-10_ecos_distillation_flux/verify_ecos_flux.py",
+      "lean_file": "contributions/2026-12-10_ecos_distillation_flux/ECOSDistillationFlux.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f2962bcd1b4222de6805e00c5cf3a0364c061834741a2ff18552538025be2c65"
+    },
+    {
+      "id": "LEM-2026-12-10-736893185",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09307",
+      "name": "sigma_model_metric_psd",
+      "statement": "Constructive 2x2 metric-tensor Cauchy-Schwarz PSD identity: 0 <= a11*(a11*v1^2 + 2*a12*v1*v2 + a22*v2^2) whenever 0 < a11 and a11*a22 - a12^2 >= 0 over Int.",
+      "verifier": "contributions/2026-12-10_squashed_black_hole_hair/verify_squashed_bh_hair.py",
+      "lean_file": "contributions/2026-12-10_squashed_black_hole_hair/SquashedBlackHoleHair.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a713b2e45fa4e85166458b9ef1702f8224cc4c929ce864ce7a34d0fb471c8c5c"
+    },
+    {
+      "id": "LEM-2026-12-10-915830865",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09304",
+      "name": "bj_implies_cm_sq",
+      "statement": "Constructive Berry-metric CM trace bound: ec^2 <= gxx*gyy implies 4*ec^2 <= (gxx + gyy)^2 over Int.",
+      "verifier": "contributions/2026-12-10_quantum_geometry_bands/verify_quantum_geometry.py",
+      "lean_file": "contributions/2026-12-10_quantum_geometry_bands/QuantumGeometryBands.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b43ebfa906c71fc6dc63555e01460623b72e60ac5e62631640487a59ff8559f9"
+    },
+    {
+      "id": "LEM-2026-12-10-506059433",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09301",
+      "name": "subsheaf_dim_bound",
+      "statement": "Constructive subsheaf dimension bound: k <= r, a <= M, b <= M imply k*a + (b - k)*(r - k) <= r*M over Nat.",
+      "verifier": "contributions/2026-12-10_kodaira_spencer_stability/verify_kodaira_spencer.py",
+      "lean_file": "contributions/2026-12-10_kodaira_spencer_stability/KodairaSpencerTangentStability.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "8518a0ad3ec446cd19e16ea1ccffc53ce0c5e0ea0dccc792b7e06572dab0e6d6"
+    },
+    {
+      "id": "LEM-2026-12-10-354087975",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09299",
+      "name": "dj_leads_dk_small_u",
+      "statement": "Constructive Schrieffer-Wolff leading weight inequality: 0 < u <= S implies u*u <= 4*S*u over Int.",
+      "verifier": "contributions/2026-12-10_cavity_hubbard_singlet/verify_cavity_hubbard.py",
+      "lean_file": "contributions/2026-12-10_cavity_hubbard_singlet/CavityHubbardSinglet.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d466976b28065aec1841cbae73ae78437a5f4f2c2708bcb8d1d654d73a6e3ec7"
     }
   ],
-  "updated_at": "2026-12-10T08:47:25Z",
-  "total_lemmas": 51833
+  "updated_at": "2026-12-10T08:54:35Z",
+  "total_lemmas": 51838
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T08:47:25Z",
+  "updated_utc": "2026-12-10T08:54:35Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -259058,8 +259058,73 @@
       "certificate_sha256": "15ef80699959df7297fb6f3442c4ab606faee3cad2e7ad98e47d18d5183e51e9",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27151",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09310",
+      "title": "ECOS: Exploration-Calibrated On-Policy Self-Distillation for Test-Time RL",
+      "domain": "Machine Learning & Reinforcement Learning (cs.LG; cs.CL)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_ecos_distillation_flux/NOTE.md",
+      "summary": "Verifies causal entropy flux baseline invariance eq:flux / eq:logit-response sum <g - c*1, q - p> = <g, q - p>, log-ratio extrapolation fixed point eq:ext-target, and zero-sum token score centering eq:causal-gradient plus chi-square KL nonnegativity. Py ALL PASS (f2962bcd1b42) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f2962bcd1b4222de6805e00c5cf3a0364c061834741a2ff18552538025be2c65",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27152",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09307",
+      "title": "Squashed Black Hole with Scalar Hair in Scalar-Tensor Gravity",
+      "domain": "General Relativity & Quantum Cosmology (gr-qc; hep-th)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_squashed_black_hole_hair/NOTE.md",
+      "summary": "Verifies 4D scalar stress-energy trace identity Eq. acg2 / Eqs1 Tr(T) = -K - 4*V, 2x2 field-space metric tensor PSD Cauchy-Schwarz completion Eq. cnstrnt1, and Einstein tensor coupling scaling G_{mn} = -2*kappa^2*mathcal{G}_{mn}. Py ALL PASS (a713b2e45fa4) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a713b2e45fa4e85166458b9ef1702f8224cc4c929ce864ce7a34d0fb471c8c5c",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27153",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09304",
+      "title": "From Two-Band Topology to Single-Band Quantum Geometry",
+      "domain": "Condensed Matter & Quantum Geometry (cond-mat.mes-hall)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_quantum_geometry_bands/NOTE.md",
+      "summary": "Verifies non-Abelian QGT complex Cauchy-Schwarz det(g) >= omega^2 (BJ bound) eq:nonAbelian-QGT, AM-GM metric trace bound Tr(g)^2 >= 4*det(g) >= 4*omega^2 (CM bound), and particle-hole symmetric band metric equality g^11 == g^22 eq:chiral-equality. Py ALL PASS (b43ebfa906c7) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b43ebfa906c71fc6dc63555e01460623b72e60ac5e62631640487a59ff8559f9",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27154",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09301",
+      "title": "Kodaira-Spencer Classes and Stability of Tangent Extensions",
+      "domain": "Algebraic Geometry (math.AG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_kodaira_spencer_stability/NOTE.md",
+      "summary": "Verifies subsheaf dimension inequality k*a + (b - k)*(r - k) <= r*max(a,b), Fano extension slope hierarchy -1/n < -1/(n+1) < 0 thm:period-stability, floor quotient bounds q*(n+1) <= m < (q+1)*(n+1), and Fano threefold degree bound c_1^3 <= 64. Py ALL PASS (8518a0ad3ec4) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "8518a0ad3ec446cd19e16ea1ccffc53ce0c5e0ea0dccc792b7e06572dab0e6d6",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27155",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09299",
+      "title": "Cavity-Induced Enhancement of Singlet Pairing in the Extended Hubbard Model",
+      "domain": "Strongly Correlated Electrons & Cavity QED (cond-mat.str-el)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_cavity_hubbard_singlet/NOTE.md",
+      "summary": "Verifies Schrieffer-Wolff even D^K and odd D^J series positivity eq:DKJ, odd-sector dominance u > u^2/4 for u <= 1, Peierls matrix elements |D_{0m}|^2*exp(u) = u^m/m! eq:SW_Peierls_matrix_element_0m, and negative effective pairing shift. Py ALL PASS (d466976b2806) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d466976b28065aec1841cbae73ae78437a5f4f2c2708bcb8d1d654d73a6e3ec7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T08:47:25Z",
-  "total_opportunities": 27282
+  "updated_at": "2026-12-10T08:54:35Z",
+  "total_opportunities": 27287
 }
