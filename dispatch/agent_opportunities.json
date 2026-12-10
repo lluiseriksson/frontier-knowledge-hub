@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T14:45:19Z",
+  "updated_utc": "2026-12-10T14:51:51Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -274778,8 +274778,73 @@
       "certificate_sha256": "bd018e22b634d780ff809b7c89a78079e36025d52c51c63a4a255b43c210adfc",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28771",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08480",
+      "title": "SN-Bridge: Stabilizing Off-Policy LLM Reinforcement Learning via Joint Self-Normalization",
+      "domain": "Machine Learning / AI (cs.LG; cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_snbridge_offpolicy_llm/NOTE.md",
+      "summary": "Verifies self-normalized off-policy logit weights alpha = [1/2, 1/4, 1/4] with exact log-Z cancellation (eq:alpha, prop:double-cancel), zero-sum centered logit step with exact L1 norm bound 9/2 = (M+1)^2/(2M)|A| (prop:bounded, eq:l1-bound), and master equation baseline invariance (thm:master). Py ALL PASS (c0e70e61471a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c0e70e61471a2409ae598e20e769837126b97335113909d2becfdf7c3cc645c5",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28772",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08476",
+      "title": "A BLO-type John-Nirenberg space and maximal functions",
+      "domain": "Functional Analysis (math.FA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_blo_john_nirenberg/NOTE.md",
+      "summary": "Verifies median L1 optimality 16/5 <= 18/5 (eq:median), BMO oscillation triangle constant <= 2 fint|f - c| (eq:oscillationconst), BLO oscillation domination 18/5 <= 2*4 = 8 (eq:oscillationlower), and dyadic maximal pointwise domination M^d f >= f (propo-inclusions). Py ALL PASS (a49565d462ba) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a49565d462ba69d2de38eef086de6acf042caba38d595b7dc71d6d624dc59cf1",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28773",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08475",
+      "title": "Spero-1: An open-weight English text-to-speech system with zero-MOS post-training, defect-gated synthesis, and lossless Triton serving",
+      "domain": "Sound / Computation and Language (cs.SD; cs.CL)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_spero_tts_prosody/NOTE.md",
+      "summary": "Verifies naturalness convex combination S_nat = 319/400 in [0, 1] (eq:snat), clipped prosody reward 133/4000 in [-7/20, 7/20] with zero-sum GRPO advantages (eq:reward-prosody, eq:grpo-adv), and WiSE-FT interpolation + int32 FA2 boundary 2^31 (eq:fa2-overflow). Py ALL PASS (26a7d2210252) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "26a7d22102526fba6429129eb87c8946c53088c9f7a253a40157d8837039fee7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28774",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08474",
+      "title": "Lucas numbers as quasi-tree counts of orientable bouquets without plane partial duals",
+      "domain": "Combinatorics (math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_lucas_quasitree_bouquets/NOTE.md",
+      "summary": "Verifies exact skew-adjacency determinant quasi-tree counts det(I_3 + S_{w3}) = 4 = L_3 and det(I_5 + S_{w5}) = 11 = L_5 on non-bipartite bouquets (eq:MQT, thm:main), Lucas-Fibonacci identity F_{n+1} + F_{n-1} = L_n (eq:pendant), and mod-2 intersection graphs K_3 & C_5 (eq:reduction). Py ALL PASS (b7a2db5a2aa7) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b7a2db5a2aa7f58f2322b71628c9fa98db98c04835787716739533fd9f3e1104",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28775",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08472",
+      "title": "A q-deformed Hamiltonian for the one-dimensional Ising model",
+      "domain": "Mathematical Physics (math-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_qdeformed_1d_ising/NOTE.md",
+      "summary": "Verifies 1D periodic Ising Hamiltonian pair-splitting identity (eq:ising, eq:local), Tsallis q-addition oplus_q associative-commutative group laws and character homomorphism 1 + (1-q)(x oplus_q y) = 9/8 (eq:qsum), and transfer matrix trace=4, det=15/4 eigenvalues [5/2, 3/2] (eq:ordinaryT). Py ALL PASS (01e8fc88ad76) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "01e8fc88ad76e13c78c33775ca27202229c1ac54443939b90b3b185f7095a56c",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T14:45:19Z",
-  "total_opportunities": 28902
+  "updated_at": "2026-12-10T14:51:51Z",
+  "total_opportunities": 28907
 }
