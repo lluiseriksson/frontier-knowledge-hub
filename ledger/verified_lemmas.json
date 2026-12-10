@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T10:03:45Z",
+  "updated_utc": "2026-12-10T10:09:08Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -578699,8 +578699,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "662d7fa5b015032431016f23084c7990c0342e28969ca067d17f4a95213826fc"
+    },
+    {
+      "id": "LEM-2026-12-10-563411812",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09108",
+      "name": "symmetrized_measurement_trace_two",
+      "statement": "Exact 2x2 bilinear-symmetric measurement trace identity doubling p^T Theta x into C_tau(P) dot Theta over Int.",
+      "verifier": "contributions/2026-12-10_graph_collab_prop/verify_graph_collab_prop.py",
+      "lean_file": "contributions/2026-12-10_graph_collab_prop/GraphCollabPropagator.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0a23945f5f4df7efa26333185253fc01a9369903b286f4ba224497d1a9de49af"
+    },
+    {
+      "id": "LEM-2026-12-10-481735474",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09107",
+      "name": "odd_reg_cleared_formula",
+      "statement": "Exact cleared-denominator odd symbolic regularity identity (2h+1)^2 + 20(2h+1) + 3 = 4*(h^2 + 11h + 6) over Int.",
+      "verifier": "contributions/2026-12-10_symbolic_regularity/verify_symbolic_regularity.py",
+      "lean_file": "contributions/2026-12-10_symbolic_regularity/SymbolicPowerRegularity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a4949fa5c30804af40bebd527bcb7c3858223ac246eaa6a3ec1f8e55388f0c90"
+    },
+    {
+      "id": "LEM-2026-12-10-381745869",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09106",
+      "name": "sop_rotation_preserves_norm",
+      "statement": "Dual-polarization Jones rotation norm-preservation identity (c*x + s*y)^2 + (-s*x + c*y)^2 = (c^2 + s^2)*(x^2 + y^2) over Int.",
+      "verifier": "contributions/2026-12-10_coherent_optical_sop/verify_coherent_optical_sop.py",
+      "lean_file": "contributions/2026-12-10_coherent_optical_sop/CoherentOpticalSOP.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "cbc10f5463a16c8e2b5078801e98e2889bcbdb5d91e6e9a9397d23b72056051b"
+    },
+    {
+      "id": "LEM-2026-12-10-121227267",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09099",
+      "name": "aqgc_quadratic_sos_identity",
+      "statement": "Exact sum-of-squares certificate 3*(48*z1^2 + 40*z1*z2 + 11*z2^2) = (12*z1 + 5*z2)^2 + 8*z2^2 over Int.",
+      "verifier": "contributions/2026-12-10_quartic_gauge_couplings/verify_quartic_gauge_couplings.py",
+      "lean_file": "contributions/2026-12-10_quartic_gauge_couplings/QuarticGaugeCouplings.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "30423d1f9130077da0e13baaf77935c4c09c41de963e4056d66b613aa6c52c9f"
+    },
+    {
+      "id": "LEM-2026-12-10-849453618",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09096",
+      "name": "peneva_exponent_cleared",
+      "statement": "Cleared-denominator Peneva Bombieri-Vinogradov exponent identity 12*xi = 15*gam - 13 implies 12*xi + 13 = 15*gam over Int.",
+      "verifier": "contributions/2026-12-10_piatetski_shapiro_bv/verify_piatetski_shapiro_bv.py",
+      "lean_file": "contributions/2026-12-10_piatetski_shapiro_bv/PiatetskiShapiroBV.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f403753c577bd115a26c2bd46c4af0ad3933e6c7850d7ecc2c645ede1e650cd7"
     }
   ],
-  "updated_at": "2026-12-10T10:03:45Z",
-  "total_lemmas": 51893
+  "updated_at": "2026-12-10T10:09:08Z",
+  "total_lemmas": 51898
 }

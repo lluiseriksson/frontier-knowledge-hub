@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T10:03:45Z",
+  "updated_utc": "2026-12-10T10:09:08Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -259838,8 +259838,73 @@
       "certificate_sha256": "662d7fa5b015032431016f23084c7990c0342e28969ca067d17f4a95213826fc",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27211",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09108",
+      "title": "Revisiting Graph Collaborative Filtering: A Propagator-Conditioned Optimization Perspective",
+      "domain": "Information Retrieval (cs.IR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_graph_collab_prop/NOTE.md",
+      "summary": "Verifies symmetrized bilinear triplet measurement trace eq:pco_measurement, pre-learning expectation margin eq:margin_prior, and early row-wise gradient pressure eq:row_pressure. Py ALL PASS (0a23945f5f4d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "0a23945f5f4df7efa26333185253fc01a9369903b286f4ba224497d1a9de49af",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27212",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09107",
+      "title": "The Regularity Function of Symbolic Powers of Homogeneous Ideals",
+      "domain": "Commutative Algebra & Algebraic Geometry (math.AC; math.AG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_symbolic_regularity/NOTE.md",
+      "summary": "Verifies exact integer symbolic-power regularity formula reg I^{(n)} thm:symbolic-intro and g(n) eq:g for n=1..14, palindromic binary power expansion eq:coefficients, and Z[omega] norm identity lem:binary. Py ALL PASS (a4949fa5c308) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a4949fa5c30804af40bebd527bcb7c3858223ac246eaa6a3ec1f8e55388f0c90",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27213",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09106",
+      "title": "Pilot-Aided SOP Transient Tracking Improvement in Coherent Optical Modems",
+      "domain": "Signal Processing (eess.SP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_coherent_optical_sop/NOTE.md",
+      "summary": "Verifies exact 2x2 Jones matrix recovery via noiseless QPSK pilot normal equations eq_ffeq:H_est, frame pilot+data linearity eq_ffeq:sys_model_dft, and normalized comb weight sum eq:W_s. Py ALL PASS (cbc10f5463a1) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "cbc10f5463a16c8e2b5078801e98e2889bcbdb5d91e6e9a9397d23b72056051b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27214",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09099",
+      "title": "Bounds on Anomalous Neutral Quartic Gauge Couplings via Light-by-Light Scattering",
+      "domain": "High Energy & Nuclear Physics (hep-ph; hep-ex; nucl-ex; nucl-th)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_quartic_gauge_couplings/NOTE.md",
+      "summary": "Verifies exact SOS positive-definiteness 3*(48 z1^2 + 40 z1 z2 + 11 z2^2) = (12 z1 + 5 z2)^2 + 8 z2^2 eq:diff_xsec_aQGC, Mandelstam positivity, and EFT Weinberg scaling eq:zeta_ft_relation. Py ALL PASS (30423d1f9130) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "30423d1f9130077da0e13baaf77935c4c09c41de963e4056d66b613aa6c52c9f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27215",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09096",
+      "title": "Bombieri-Vinogradov Type Mean Value Theorem over Piatetski-Shapiro Sequence with Well-Factorable Weights",
+      "domain": "Number Theory (math.NT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_piatetski_shapiro_bv/NOTE.md",
+      "summary": "Verifies well-factorable divisor convolution tau_kappa * tau_kappa = tau_{2*kappa} eq:ps-weight-definition, Peneva exponent xi = 5*gamma/4 - 13/12 threshold 608/675 > 13/15, and prime AP discrepancy sum up to x=100. Py ALL PASS (f403753c577b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f403753c577bd115a26c2bd46c4af0ad3933e6c7850d7ecc2c645ede1e650cd7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T10:03:45Z",
-  "total_opportunities": 27342
+  "updated_at": "2026-12-10T10:09:08Z",
+  "total_opportunities": 27347
 }
