@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T09:53:58Z",
+  "updated_utc": "2026-12-10T09:58:58Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -578579,8 +578579,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "6fcbce93c06049b0dd04aaca43d270d74d03d4543b4f08b27204e776b8d69059"
+    },
+    {
+      "id": "LEM-2026-12-10-281442944",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09140",
+      "name": "interaction_term_cancels_in_total_dark",
+      "statement": "Total dark-sector derivative balance (visQ + Q - dragDm) + (-Q - dragDe) = visQ - (dragDm + dragDe) over Int.",
+      "verifier": "contributions/2026-12-10_viscous_dm_cdm/verify_viscous_dm_cdm.py",
+      "lean_file": "contributions/2026-12-10_viscous_dm_cdm/ViscousDarkMatterCDM.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2a7f9191371f43d46236ed3f5e058e02db02a2004078ddf68ca801a4ba630d9b"
+    },
+    {
+      "id": "LEM-2026-12-10-491574639",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09137",
+      "name": "waterfilling_total_power_balance",
+      "statement": "Total KKT waterfilling power balance: if p_i + n_i = nu for i=1..3 then (p1+p2+p3) + (n1+n2+n3) = 3*nu over Int.",
+      "verifier": "contributions/2026-12-10_hybrid_empowerment/verify_hybrid_empowerment.py",
+      "lean_file": "contributions/2026-12-10_hybrid_empowerment/HybridEmpowerment.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3059ca6820928e8875c6b0621a6705843f12242d530b616f9133f01bbf7b40d5"
+    },
+    {
+      "id": "LEM-2026-12-10-904382383",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09136",
+      "name": "csi_variance_decomposition",
+      "statement": "Orthogonal MMSE CSI variance split: if tau2*varG = varHat + varTil then tau2*varG - varHat = varTil over Int.",
+      "verifier": "contributions/2026-12-10_clustered_rate_splitting/verify_clustered_rate_splitting.py",
+      "lean_file": "contributions/2026-12-10_clustered_rate_splitting/ClusteredRateSplitting.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "325a8292f329b88866bc0306af9ad09e40dee49059412dc245f8225e8af5d05b"
+    },
+    {
+      "id": "LEM-2026-12-10-164349317",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09135",
+      "name": "outward_screening_positive_pf",
+      "statement": "Sign-cleared turbulent screening inequality guaranteeing nonnegativity of pf*D = -(DT*(R*invLT)) - R*Vp when DT <= 0 and Vp <= 0 over Int.",
+      "verifier": "contributions/2026-12-10_gyroradius_screen/verify_gyroradius_screen.py",
+      "lean_file": "contributions/2026-12-10_gyroradius_screen/GyroradiusImpurityScreen.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "486d0dd44b69e8a5223eadfed57318889dc1277739080cd2243d8a465f5c3cdf"
+    },
+    {
+      "id": "LEM-2026-12-10-793687242",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09133",
+      "name": "obstruction_sequence_chi_add",
+      "statement": "Euler characteristic additivity across infinitesimal curve neighborhoods: chiMu1 - chiMu = chiKernel implies chiMu1 = chiMu + chiKernel over Int.",
+      "verifier": "contributions/2026-12-10_ueda_singular/verify_ueda_singular.py",
+      "lean_file": "contributions/2026-12-10_ueda_singular/UedaSingularLinearization.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "273d8e9e10aee2e44293d83c85a8e180390e0999465ba038914145ede23746b7"
     }
   ],
-  "updated_at": "2026-12-10T09:53:58Z",
-  "total_lemmas": 51883
+  "updated_at": "2026-12-10T09:58:58Z",
+  "total_lemmas": 51888
 }

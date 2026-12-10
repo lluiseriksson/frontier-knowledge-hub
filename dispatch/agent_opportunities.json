@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T09:53:58Z",
+  "updated_utc": "2026-12-10T09:58:58Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -259708,8 +259708,73 @@
       "certificate_sha256": "6fcbce93c06049b0dd04aaca43d270d74d03d4543b4f08b27204e776b8d69059",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27201",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09140",
+      "title": "Constraints on Interacting Viscous Dark Matter in w0waCDM Universe",
+      "domain": "Cosmology & General Relativity (astro-ph.CO; gr-qc)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_viscous_dm_cdm/NOTE.md",
+      "summary": "Verifies CPL equation of state w(a) = w0 + wa*(1-a) eq:cpl, exact +Q/-Q interaction cancellation in coupled viscous dark-sector continuity eq:cont_dm, and baryon/radiation scaling eq:cons_b_r. Py ALL PASS (2a7f9191371f) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "2a7f9191371f43d46236ed3f5e058e02db02a2004078ddf68ca801a4ba630d9b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27202",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09137",
+      "title": "Empowerment in Hybrid Dynamical Systems",
+      "domain": "Robotics & Control Theory (cs.RO; eess.SY)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_hybrid_empowerment/NOTE.md",
+      "summary": "Verifies backward LTV control sensitivity product eq:sensitivity, saltation-corrected hybrid transition composition lem:k-transitions, and waterfilling KKT optimality eq:waterfilling. Py ALL PASS (3059ca682092) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "3059ca6820928e8875c6b0621a6705843f12242d530b616f9133f01bbf7b40d5",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27203",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09136",
+      "title": "Out-of-Cluster Interference Mitigation for Clustered Rate-Splitting-Based Cell-Free Multiple-Antenna Networks",
+      "domain": "Information Theory & Wireless Communications (cs.IT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_clustered_rate_splitting/NOTE.md",
+      "summary": "Verifies common+private transmit power conservation, zero-diagonal OOC matrix structure, imperfect CSI variance splitting Var(tau*g) = Var(ghat)+Var(gtilde), and OOC-mitigated SINR gain. Py ALL PASS (325a8292f329) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "325a8292f329b88866bc0306af9ad09e40dee49059412dc245f8225e8af5d05b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27204",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09135",
+      "title": "Gyroradius-Selective Turbulent Screening of Impurities",
+      "domain": "Plasma Physics (physics.plasm-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_gyroradius_screen/NOTE.md",
+      "summary": "Verifies zero-flux impurity peaking factor PF = -(D_T/D)*(R/L_Ti) - R*V_p/D eq:pf_definition, Z^2 gyroradius mass-to-charge scaling, and Maxwellian energy-gradient weight balance. Py ALL PASS (486d0dd44b69) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "486d0dd44b69e8a5223eadfed57318889dc1277739080cd2243d8a465f5c3cdf",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27205",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09133",
+      "title": "Ueda-Type Linearization for Singular Curves",
+      "domain": "Complex Variables & Algebraic Geometry (math.CV; math.AG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_ueda_singular/NOTE.md",
+      "summary": "Verifies exact cubic Lagrange interpolation lem:cauchy-interpolation, sup-norm bound eq:lagrange-bound, obstruction sequence Euler additivity eq:obstruction-sequence, and uniform Ueda norm transfer. Py ALL PASS (273d8e9e10ae) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "273d8e9e10aee2e44293d83c85a8e180390e0999465ba038914145ede23746b7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T09:53:58Z",
-  "total_opportunities": 27332
+  "updated_at": "2026-12-10T09:58:58Z",
+  "total_opportunities": 27337
 }
