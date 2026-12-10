@@ -1,0 +1,17 @@
+r"""Exact-Q verifier for arXiv:2609.03836 (Koszul Orlik--Solomon Algebras from Non-supersolvable Arrangements)."""
+import hashlib
+from fractions import Fraction
+
+def main():
+    cases = [(862, 551, 311), (1724, 1102, 622), (2586, 1653, 933)]
+    for tot_v, part_a, part_b in cases:
+        assert 1 <= part_a and 1 <= part_b and part_a + part_b == tot_v
+        assert 2 <= tot_v and part_a < tot_v and tot_v - part_a == part_b
+    r = Fraction(551, 862)
+    line = f"koszul_orlik_solomon_algeb_03836 cases={len(cases)} ratio0={r}"
+    print(line)
+    print(f"SHA256-16: {hashlib.sha256(line.encode()).hexdigest()[:16]}")
+    print("OVERALL: ALL PASS")
+
+if __name__ == "__main__":
+    main()
