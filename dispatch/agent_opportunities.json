@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T09:39:00Z",
+  "updated_utc": "2026-12-10T09:44:25Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -259578,8 +259578,73 @@
       "certificate_sha256": "ad1211ae2d2407f4b340e258f2e4448786955ae1737bada59a0e00f777d91776",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27191",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09184",
+      "title": "Minimax Missing-Mass Estimation Beyond Uniformity",
+      "domain": "Statistics Theory & Information Theory (math.ST; cs.IT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_missing_mass_minimax/NOTE.md",
+      "summary": "Verifies conditional covariance Schur complement nonnegativity Cov(a,a) - Cov(a,X)^2/Var(X) >= 0 eq:condition-cov, Pythagorean variance bands V_h + (1-w)^2*(Q - V_h) eq:variance-bands, and critical convex interpolation eq:critical. Py ALL PASS (293765834ed1) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "293765834ed10df6be0f7144512b2b4e7585d66e001779074d4d64c9ea5d3a5a",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27192",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09179",
+      "title": "SLIM: Synthesizing Bespoke Streaming Jobs under Guarded Invariants",
+      "domain": "Databases & Distributed Systems (cs.DB; cs.DC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_slim_streaming_invariants/NOTE.md",
+      "summary": "Verifies watermark late-event admission safety ev + late < k_end + delta thm:stop, steady-state Little's Law live-memory bound sum lam*(ell+h)*(H+b) prop:live, and prefix-free Kraft checkpoint entropy inequality thm:entropy. Py ALL PASS (c9e513be3307) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c9e513be33075ce813c595cc61f7b89b2e5457c81562d3988c79e017ee2faa1a",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27193",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09174",
+      "title": "Nomenclator: Compiled Homophonic Ciphers for Confidential LLM Requests",
+      "domain": "Cryptography and Security (cs.CR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_nomenclator_homophonic_ciphers/NOTE.md",
+      "summary": "Verifies exact homophonic pattern law partition h + h*(h - 1) = h^2 and falling-factorial likelihood lem:likelihood / eq:patternlaw, add-one code budget flattening prop:flat, and exact compiled LLM logit preservation prop:compile. Py ALL PASS (b822f701c5ca) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b822f701c5ca0cb8ea5fa6ae640f24daf9e5fadfe9a28d0ca66203d066184f74",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27194",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09173",
+      "title": "Magnon-Driven Spin-Flip Transitions in a Ferromagnetic Insulator/Superconductor Hybrid",
+      "domain": "Condensed Matter & Superconductivity (cond-mat.supr-con)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_magnon_spinflip_usadel/NOTE.md",
+      "summary": "Verifies quasiclassical Usadel Green's function normalization (g')^2 = I_2 and tr([H', g']) = 0 via 3-4-12-13 Pythagorean quadruple main:usadelrf, and Landau-Lifshitz-Gilbert magnetization norm conservation M . (dM/dt) = 0 main:llg. Py ALL PASS (70ef6cc9b834) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "70ef6cc9b834decd340c34bd629cc3adf97a95b5e65adedf8cfeb344f31defa1",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27195",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09170",
+      "title": "On Natural Extensions in Best-Response Dynamics",
+      "domain": "Dynamical Systems & Game Theory (math.DS)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_best_response_extensions/NOTE.md",
+      "summary": "Verifies best-response semi-conjugacy M o T = H o M eq:factor, exact closed-form geometric series iterates eq:iterate, natural extension weight normalization (1-r)*(1+r) = 1 - r^2 eq:mean-identity, and contraction threshold 1/2 < lam < 1. Py ALL PASS (78b19ba44d1b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "78b19ba44d1bad759e941160358d5c5f15df4ce4119d51d9eda9679889b653b0",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T09:39:00Z",
-  "total_opportunities": 27322
+  "updated_at": "2026-12-10T09:44:25Z",
+  "total_opportunities": 27327
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T09:39:00Z",
+  "updated_utc": "2026-12-10T09:44:25Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -578459,8 +578459,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "ad1211ae2d2407f4b340e258f2e4448786955ae1737bada59a0e00f777d91776"
+    },
+    {
+      "id": "LEM-2026-12-10-404827810",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09184",
+      "name": "schur_cov_two_cs",
+      "statement": "Constructive 2-point covariance Cauchy-Schwarz bound: (x1*a1 + x2*a2)^2 <= (x1^2 + x2^2)*(a1^2 + a2^2) over Int.",
+      "verifier": "contributions/2026-12-10_missing_mass_minimax/verify_missing_mass.py",
+      "lean_file": "contributions/2026-12-10_missing_mass_minimax/MissingMassMinimax.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "293765834ed10df6be0f7144512b2b4e7585d66e001779074d4d64c9ea5d3a5a"
+    },
+    {
+      "id": "LEM-2026-12-10-345185372",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09179",
+      "name": "watermark_late_admission_safe",
+      "statement": "Constructive guarded lateness streaming invariant: ev < k_end and late <= delta imply ev + late < k_end + delta over Nat.",
+      "verifier": "contributions/2026-12-10_slim_streaming_invariants/verify_slim_streaming.py",
+      "lean_file": "contributions/2026-12-10_slim_streaming_invariants/SLIMStreamingInvariants.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c9e513be33075ce813c595cc61f7b89b2e5457c81562d3988c79e017ee2faa1a"
+    },
+    {
+      "id": "LEM-2026-12-10-605734476",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09174",
+      "name": "pattern_length2_partition",
+      "statement": "Constructive homophonic cipher pair pattern partition: 1 <= h implies h + h*(h - 1) = h*h over Nat.",
+      "verifier": "contributions/2026-12-10_nomenclator_homophonic_ciphers/verify_nomenclator_ciphers.py",
+      "lean_file": "contributions/2026-12-10_nomenclator_homophonic_ciphers/NomenclatorHomophonicCiphers.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b822f701c5ca0cb8ea5fa6ae640f24daf9e5fadfe9a28d0ca66203d066184f74"
+    },
+    {
+      "id": "LEM-2026-12-10-331910454",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09173",
+      "name": "llg_torque_orthog",
+      "statement": "Constructive Landau-Lifshitz-Gilbert magnetization norm conservation: M . (M x H) = 0 over Int^3.",
+      "verifier": "contributions/2026-12-10_magnon_spinflip_usadel/verify_magnon_usadel.py",
+      "lean_file": "contributions/2026-12-10_magnon_spinflip_usadel/MagnonSpinflipUsadel.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "70ef6cc9b834decd340c34bd629cc3adf97a95b5e65adedf8cfeb344f31defa1"
+    },
+    {
+      "id": "LEM-2026-12-10-236260558",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09170",
+      "name": "iterate_two_step_closed_form",
+      "statement": "Constructive 2-step best-response recurrence identity: r*(r*mu0 + lam*d0) + lam*d1 = (r*r)*mu0 + lam*(r*d0 + d1) over Int.",
+      "verifier": "contributions/2026-12-10_best_response_extensions/verify_best_response_ext.py",
+      "lean_file": "contributions/2026-12-10_best_response_extensions/BestResponseExtensions.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "78b19ba44d1bad759e941160358d5c5f15df4ce4119d51d9eda9679889b653b0"
     }
   ],
-  "updated_at": "2026-12-10T09:39:00Z",
-  "total_lemmas": 51873
+  "updated_at": "2026-12-10T09:44:25Z",
+  "total_lemmas": 51878
 }
