@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T16:46:38Z",
+  "updated_utc": "2026-12-10T19:56:34Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -621459,8 +621459,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "a5c00a2a9faeab0d15d96b5cb0bcd2eeb25ddd9bfbf1ea7af7f4548b48360cb9"
+    },
+    {
+      "id": "LEM-2026-12-10-988195648",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15476",
+      "name": "product_variety_dim_even",
+      "statement": "Dimension lower bound 4 <= 2*k for products of k >= 2 affine Danielewski surfaces over Nat.",
+      "verifier": "contributions/2026-12-10_affine_products_flexibility/verify_affine_products_flexibility.py",
+      "lean_file": "contributions/2026-12-10_affine_products_flexibility/AffineProductsFlexibility.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e187f583e7ca071e1680d1ca16fd56ef0156f9ae8a00f15fb37d6da3e7a11057"
+    },
+    {
+      "id": "LEM-2026-12-10-143944955",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15475",
+      "name": "idw_convex_lower_bound",
+      "statement": "Inverse-distance-weighted convex estimator envelope m <= w1*n1 + w2*n2 under w1 + w2 = 1 and nonnegative weights over Int.",
+      "verifier": "contributions/2026-12-10_cleer_text_inference_energy/verify_cleer_text_inference_energy.py",
+      "lean_file": "contributions/2026-12-10_cleer_text_inference_energy/CleerTextInferenceEnergy.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ca680d72dc64d8e1112c4fe2cd1366ae30af0ba7f62493be4c41a707abaa8780"
+    },
+    {
+      "id": "LEM-2026-12-10-400112783",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15474",
+      "name": "weierstrass_sphere_identity",
+      "statement": "Exact rational stereographic motion-staticity identity (2*t)^2 + (1 - t^2)^2 = (1 + t^2)^2 on the Klein-Dirac sphere over Int.",
+      "verifier": "contributions/2026-12-10_motion_staticity_klein_quadric/verify_motion_staticity_klein_quadric.py",
+      "lean_file": "contributions/2026-12-10_motion_staticity_klein_quadric/MotionStaticityKleinQuadric.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0a9b6b13002373af2d3a5375473f1404c7c51d2384df06417af35eff5e9bbdf2"
+    },
+    {
+      "id": "LEM-2026-12-10-143612003",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15473",
+      "name": "spline_partition_unity_weights",
+      "statement": "Exact quadrature spline-basis aggregation conservation w*p0 + w*p1 = w under partition of unity p0 + p1 = 1 over Int.",
+      "verifier": "contributions/2026-12-10_levin_bessel_cosmology/verify_levin_bessel_cosmology.py",
+      "lean_file": "contributions/2026-12-10_levin_bessel_cosmology/LevinBesselCosmology.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6d88a8349785ba4696c8b712e1176962587dc354d0ec71a8f32b4fd93e8dbde3"
+    },
+    {
+      "id": "LEM-2026-12-10-566887623",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15472",
+      "name": "dfvs_two_approximation_bound",
+      "statement": "Exact 2-approximation tournament DFVS duality 2*hy - wtot <= wi => wtot - wi <= 2*(wtot - hy) over Int.",
+      "verifier": "contributions/2026-12-10_tournament_dfvs_two_approx/verify_tournament_dfvs_two_approx.py",
+      "lean_file": "contributions/2026-12-10_tournament_dfvs_two_approx/TournamentDfvsTwoApprox.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "97de260a9396d4328dfe263ab82115ba5303db48eef730bc24b8ddd8f8da811d"
     }
   ],
-  "updated_at": "2026-12-10T16:46:38Z",
-  "total_lemmas": 55753
+  "updated_at": "2026-12-10T19:56:34Z",
+  "total_lemmas": 55758
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T16:46:38Z",
+  "updated_utc": "2026-12-10T19:56:34Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -279758,8 +279758,73 @@
       "certificate_sha256": "a5c00a2a9faeab0d15d96b5cb0bcd2eeb25ddd9bfbf1ea7af7f4548b48360cb9",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-29291",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15476",
+      "title": "Flexibility of products of affine varieties",
+      "domain": "Algebraic Geometry (math.AG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_affine_products_flexibility/NOTE.md",
+      "summary": "Verifies SAut(Y) orbit count 2^k + 1 on products of Danielewski surfaces (cor:powerorbits), codimension non-flexible locus bounds on X x Y (cor:bound), and explicit integer rational points on D_m. Py ALL PASS (e187f583e7ca) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e187f583e7ca071e1680d1ca16fd56ef0156f9ae8a00f15fb37d6da3e7a11057",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-29292",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15475",
+      "title": "CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies",
+      "domain": "Artificial Intelligence (cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_cleer_text_inference_energy/NOTE.md",
+      "summary": "Verifies Stage-1 weighted feature distance d^2 & quartic IDW energy estimator convex bounds (eq:stage1_dist, eq:stage1_est), 5-proxy harmonic IDW mean 240 & variance (eq:idw, eq:power_agg), and TPS power conversion P_c = P_sys(B*)/B* (eq:inversion). Py ALL PASS (ca680d72dc64) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ca680d72dc64d8e1112c4fe2cd1366ae30af0ba7f62493be4c41a707abaa8780",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-29293",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15474",
+      "title": "One Motion--Staticity Sphere: Proper Time as a Conditional Mass Response, large real forms and their Gauss--Bonnet closure, oriented planes for spin, response geometry without symmetry, and the limits of mass clocks",
+      "domain": "Mathematical Physics (math-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_motion_staticity_klein_quadric/NOTE.md",
+      "summary": "Verifies Pythagorean motion-staticity sphere |D|^2 + S^2 = 1 & Dirac quadruple (3,4,12,13) (eq:ms, eq:n), exact Gaussian-integer C^4 Klein quadric sum_{a=1..5} (u^dag Gamma_a w)^2 = (u^dag w)^2 (lem:klein), and Lorentz weak-value norm <v,v> = 1 (lem:lorentz). Py ALL PASS (0a9b6b130023) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "0a9b6b13002373af2d3a5375473f1404c7c51d2384df06417af35eff5e9bbdf2",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-29294",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15473",
+      "title": "Fast and differentiable integrals over products of Bessel functions for cosmological inference with pylevin",
+      "domain": "Cosmology and Nongalactic Astrophysics (astro-ph.CO); Astrophysics of Galaxies (astro-ph.GA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_levin_bessel_cosmology/NOTE.md",
+      "summary": "Verifies fundamental Levin ODE boundary identity [p^T u]_1^3 = 4 (eq [2]), exact Simpson moments [2, 0, 2/3, 0] up to p = 3 (eq:weights, eq:rule), and spline hat partition-of-unity weight aggregation W_0 + W_1 = 2 (eq:sample_weights). Py ALL PASS (6d88a8349785) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "6d88a8349785ba4696c8b712e1176962587dc354d0ec71a8f32b4fd93e8dbde3",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-29295",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15472",
+      "title": "A deterministic 2-approximation via linear programming for directed feedback vertex sets in tournaments",
+      "domain": "Data Structures and Algorithms (cs.DS); Discrete Mathematics (cs.DM)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_tournament_dfvs_two_approx/NOTE.md",
+      "summary": "Verifies triangle & pair transitive tournament inequalities across all {0,1}^3 subsets (eq:triple, eq:pair), exact 2-approximation rounding duality w(V - I) <= 2*(W - h(y)) on tight C_3 vertex (thm:main), and admissible anchor amplification (lem:admissible, eq:amplify). Py ALL PASS (97de260a9396) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "97de260a9396d4328dfe263ab82115ba5303db48eef730bc24b8ddd8f8da811d",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T16:46:38Z",
-  "total_opportunities": 29422
+  "updated_at": "2026-12-10T19:56:34Z",
+  "total_opportunities": 29427
 }
