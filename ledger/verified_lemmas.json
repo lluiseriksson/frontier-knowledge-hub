@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T07:31:21Z",
+  "updated_utc": "2026-12-10T07:36:00Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -567529,8 +567529,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "67d15d4bb93521246b7d39da3a77fdd8adf255d9d1ad1777ccb27c353ba349f5"
+    },
+    {
+      "id": "LEM-2026-12-10-315372180",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09439",
+      "name": "weight_lower_bound",
+      "statement": "Constructive behavior-policy weight lower bound: for probability numerator b <= D, D <= 2*D - b.",
+      "verifier": "contributions/2026-12-10_trace_frl_safe_exploration/verify_trace_frl.py",
+      "lean_file": "contributions/2026-12-10_trace_frl_safe_exploration/TraceFRLSafeExploration.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d51381669e52ae98ec79cf90768a04118bf5baa03b742c03a2ebf5ea4aeb74c5"
+    },
+    {
+      "id": "LEM-2026-12-10-974123792",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09438",
+      "name": "dacc_exact_complement",
+      "statement": "Constructive symmetric-difference forensic accuracy complement: (tp + fn + fp + tn) - (fn + fp) = tp + tn.",
+      "verifier": "contributions/2026-12-10_forensic_llm_multiagent/verify_forensic_llm.py",
+      "lean_file": "contributions/2026-12-10_forensic_llm_multiagent/ForensicLLMMultiAgent.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "80952dc24ba6e7e3b36fc81335f774f776733d378706c30d1e5a82133b6638c5"
+    },
+    {
+      "id": "LEM-2026-12-10-538698615",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09435",
+      "name": "self_norm_bound_3",
+      "statement": "Constructive 3-sample self-normalized Cauchy-Schwarz bound: (x1 + x2 + x3)^2 <= 3*(x1^2 + x2^2 + x3^2).",
+      "verifier": "contributions/2026-12-10_cramer_highdim_ustatistics/verify_cramer_ustatistics.py",
+      "lean_file": "contributions/2026-12-10_cramer_highdim_ustatistics/CramerHighDimUStatistics.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e0b13fc16d96393b98c3b0aafee1bb38d51d78db8cdda8b15640aa3f5eb22925"
+    },
+    {
+      "id": "LEM-2026-12-10-336423954",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09434",
+      "name": "three_step_telescoping",
+      "statement": "Constructive multi-step unmasking count telescoping: (m0 - m1) + (m1 - m2) + (m2 - m3) = m0 - m3 for monotone m3 <= m2 <= m1 <= m0.",
+      "verifier": "contributions/2026-12-10_ripple_diffusion_decoding/verify_ripple_decoding.py",
+      "lean_file": "contributions/2026-12-10_ripple_diffusion_decoding/RIPPLEDiffusionDecoding.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9a6eeeca8123487833bd5438bb1e65bede64028dc581327825bb5cc35a2db4e3"
+    },
+    {
+      "id": "LEM-2026-12-10-950764994",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09433",
+      "name": "mexican_hat_complete_square",
+      "statement": "Constructive Stuart-Landau quartic potential completion of squares: (r2^2 - 2*a2*r2) + a2^2 = (r2 - a2)^2.",
+      "verifier": "contributions/2026-12-10_stuart_landau_susy/verify_stuart_landau_susy.py",
+      "lean_file": "contributions/2026-12-10_stuart_landau_susy/StuartLandauSUSY.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5b422592acdc92969f464347347c0f7710a9cacf73292ea14afd8cabeff2dab3"
     }
   ],
-  "updated_at": "2026-12-10T07:31:21Z",
-  "total_lemmas": 50888
+  "updated_at": "2026-12-10T07:36:00Z",
+  "total_lemmas": 50893
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T07:31:21Z",
+  "updated_utc": "2026-12-10T07:36:00Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -254338,8 +254338,73 @@
       "certificate_sha256": "67d15d4bb93521246b7d39da3a77fdd8adf255d9d1ad1777ccb27c353ba349f5",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26651",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09439",
+      "title": "TRACE-FRL: Utility-Guided and Privacy-Aware Coordinated Exploration in Heterogeneous Personalised Federated Reinforcement Learning",
+      "domain": "Reinforcement Learning & Federated Learning (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_trace_frl_safe_exploration/NOTE.md",
+      "summary": "Verifies behavior-policy importance weights w(s,a) = 2 - b(a|s) in [1, 2], support policy filter A_sup and safety envelope containment A_safe subset A_sup intersect A_rho, and capped utility reward bounds min(10 f(g)^2, 100). Py ALL PASS (d51381669e52) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d51381669e52ae98ec79cf90768a04118bf5baa03b742c03a2ebf5ea4aeb74c5",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26652",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09438",
+      "title": "Forensic Localization in LLM Multi-Agent Systems",
+      "domain": "AI Safety & Multi-Agent Forensics (cs.CR; cs.AI; cs.DC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_forensic_llm_multiagent/NOTE.md",
+      "summary": "Verifies hierarchical localization accuracy nesting ACC_unit <= ACC_module <= ACC_agent, FNR/FPR confusion conservation, and symmetric-difference accuracy complement DACC = 1 - alpha*FNR - beta*FPR over arbitrary agent/unit sets. Py ALL PASS (80952dc24ba6) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "80952dc24ba6e7e3b36fc81335f774f776733d378706c30d1e5a82133b6638c5",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26653",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09435",
+      "title": "Cramer-type moderate deviations for high-dimensional U-statistics",
+      "domain": "Mathematical Statistics & Probability (stat.ME)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_cramer_highdim_ustatistics/NOTE.md",
+      "summary": "Verifies self-normalized t-statistic Cauchy-Schwarz bound L_{n,j}^2 <= n via 2- and 3-term Lagrange square identities, Lyapunov exponent ratio a_r = 1/2 - 1/r = (r - 2)/(2r) for 2 < r <= 3, and symmetric kernel pair U-statistic mean preservation. Py ALL PASS (e0b13fc16d96) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e0b13fc16d96393b98c3b0aafee1bb38d51d78db8cdda8b15640aa3f5eb22925",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26654",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09434",
+      "title": "RIPPLE: Exploiting Token Stability Propagation for Efficient Diffusion LLM Decoding",
+      "domain": "Artificial Intelligence & Diffusion Language Models (cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_ripple_diffusion_decoding/NOTE.md",
+      "summary": "Verifies discrete masked/unmasked token conservation |M_t| + |U_t| = L across denoising trajectories, step-wise monotonic acceptance telescoping sum = L, and simplex max-confidence pigeonhole lower bounds s_j^t >= 1/|V|. Py ALL PASS (9a6eeeca8123) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "9a6eeeca8123487833bd5438bb1e65bede64028dc581327825bb5cc35a2db4e3",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26655",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09433",
+      "title": "Supersymmetric Structure of the Stochastic Stuart-Landau Oscillator",
+      "domain": "High Energy Theory, Mathematical Physics & Quantum Physics (hep-th; math-ph; quant-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_stuart_landau_susy/NOTE.md",
+      "summary": "Verifies Stuart-Landau vector field radial-curl splitting eq:drift, exact orthogonality of rotational term omega(-y, x), Mexican-hat double-well completion of squares 4*(U(r) - U_min) = (r^2 - a^2)^2 eq:U, and limit-cycle expansion/contraction sign laws. Py ALL PASS (5b422592acdc) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "5b422592acdc92969f464347347c0f7710a9cacf73292ea14afd8cabeff2dab3",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T07:31:21Z",
-  "total_opportunities": 26782
+  "updated_at": "2026-12-10T07:36:00Z",
+  "total_opportunities": 26787
 }
