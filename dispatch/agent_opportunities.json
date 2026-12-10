@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T10:50:35Z",
+  "updated_utc": "2026-12-10T10:56:20Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -264168,8 +264168,73 @@
       "certificate_sha256": "9152afa618b140a068bc52028b6e74588b3c33dc3309376aeb399189b8094f5e",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27681",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09052",
+      "title": "Dhir: Sovereign Compact Foundation Models Pretrained from Scratch on TPUs",
+      "domain": "Computation and Language / AI (cs.CL; cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_dhir_kv_sovereign/NOTE.md",
+      "summary": "Verifies KV cache per-token scaling eq:kv-per-token, exact domain-weight mixture inversion eq:data:weights, and clipped RLVR reward bounds eq:reward. Py ALL PASS (d5b6b17a7988) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d5b6b17a79885c61aedebaec90db607cc1e3c7077d7d1f3c1eb7f7d01a22cef2",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27682",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09050",
+      "title": "Rate Region of Two-Terminal Source Coding at Low Distortions",
+      "domain": "Information Theory (cs.IT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_two_terminal_low_dist/NOTE.md",
+      "summary": "Verifies Berger-Tung inner and Wagner-Anantharam outer inclusion bounds th-BT/th-WA, supporting functional convexity/monotonicity lem-FBT, and diagonal distortion eq:distortion-diagonal. Py ALL PASS (9fb1e4a406d2) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "9fb1e4a406d268bf129334dc8f6244f1c2476216a6ce97496eb6e93cc5cb9425",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27683",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09049",
+      "title": "Unknown-Scale Sharp Mean Estimation under Finite Covariance",
+      "domain": "Statistics Theory / Algorithms / ML (math.ST; cs.DS; stat.ML)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_unknown_scale_mean_est/NOTE.md",
+      "summary": "Verifies quadratic completion defect lower envelope eq:comp-defect, scalar parameter balance eq:scalaridentity, and Gaussian leading-constant window scaling thm:gaussian-window. Py ALL PASS (af9a9816ebd0) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "af9a9816ebd0665b5328cc5542db9c651c234e27a81cdd1083a75adaccc5164e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27684",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09048",
+      "title": "Not All Tokens Deserve Equal Resolution: Score-Adaptive Indexing for Sparse Attention in Long-Context LLMs",
+      "domain": "Machine Learning (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_score_adaptive_indexing/NOTE.md",
+      "summary": "Verifies parallel key-SSE variance decomposition eq:key-sse, exact Ward merge cost identity eq:ward-key, and Lagrangian DP split criterion eq:dp/eq:budget-certificate. Py ALL PASS (20836497f14f) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "20836497f14f22e78758cf900644b2b5e65ba0c16ef51d56e6952126dfb10c08",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27685",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09046",
+      "title": "Compatibility Bounds for Strong Edge-Colouring of Bipartite Graphs",
+      "domain": "Combinatorics (math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_bipartite_strong_edge/NOTE.md",
+      "summary": "Verifies regular clique-packing factor monotonicity eq:multiple, bipartite density chromatic bound eq:mainrho, and slack polynomial nonnegativity eq:slack. Py ALL PASS (bfac9c1f178a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "bfac9c1f178a8d68649cb84933b7b758dcb0fed3fb40e7fb965a1effec1287e7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T10:50:35Z",
-  "total_opportunities": 27812
+  "updated_at": "2026-12-10T10:56:20Z",
+  "total_opportunities": 27817
 }

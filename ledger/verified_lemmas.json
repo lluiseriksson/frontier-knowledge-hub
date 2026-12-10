@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T10:50:35Z",
+  "updated_utc": "2026-12-10T10:56:20Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -588789,8 +588789,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "9152afa618b140a068bc52028b6e74588b3c33dc3309376aeb399189b8094f5e"
+    },
+    {
+      "id": "LEM-2026-12-10-796183941",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09052",
+      "name": "kv_cache_monotone_layers",
+      "statement": "Monotonicity of per-token KV cache footprint 2*l*h*d*b in layer depth l over Int.",
+      "verifier": "contributions/2026-12-10_dhir_kv_sovereign/verify_dhir_kv_sovereign.py",
+      "lean_file": "contributions/2026-12-10_dhir_kv_sovereign/DhirKvSovereign.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d5b6b17a79885c61aedebaec90db607cc1e3c7077d7d1f3c1eb7f7d01a22cef2"
+    },
+    {
+      "id": "LEM-2026-12-10-174411911",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09050",
+      "name": "low_distortion_coincidence",
+      "statement": "Exact coincidence rTrue = rBT from Berger-Tung inner and Wagner-Anantharam outer sandwich bounds over Int.",
+      "verifier": "contributions/2026-12-10_two_terminal_low_dist/verify_two_terminal_low_dist.py",
+      "lean_file": "contributions/2026-12-10_two_terminal_low_dist/TwoTerminalLowDist.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9fb1e4a406d268bf129334dc8f6244f1c2476216a6ce97496eb6e93cc5cb9425"
+    },
+    {
+      "id": "LEM-2026-12-10-316129840",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09049",
+      "name": "comp_defect_lower_bound",
+      "statement": "Cleared-denominator quadratic lower envelope 2*a0*e - c0^2 <= 2*a0*e - 2*c0*e*r + e^2*r^2 over Int.",
+      "verifier": "contributions/2026-12-10_unknown_scale_mean_est/verify_unknown_scale_mean_est.py",
+      "lean_file": "contributions/2026-12-10_unknown_scale_mean_est/UnknownScaleMeanEst.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "af9a9816ebd0665b5328cc5542db9c651c234e27a81cdd1083a75adaccc5164e"
+    },
+    {
+      "id": "LEM-2026-12-10-934342906",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09048",
+      "name": "sse_parallel_norm_identity",
+      "statement": "Two-point parallel SSE variance identity 2*(2*(k1^2 + k2^2) - (k1 + k2)^2) = 2*(k1 - k2)^2 over Int.",
+      "verifier": "contributions/2026-12-10_score_adaptive_indexing/verify_score_adaptive_indexing.py",
+      "lean_file": "contributions/2026-12-10_score_adaptive_indexing/ScoreAdaptiveIndexing.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "20836497f14f22e78758cf900644b2b5e65ba0c16ef51d56e6952126dfb10c08"
+    },
+    {
+      "id": "LEM-2026-12-10-192830644",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09046",
+      "name": "clique_packing_coeff_diff",
+      "statement": "Exact numerator difference (r+1)*(2*R+1) - (R+1)*(2*r+1) = R - r establishing regular clique-packing monotonicity over Int.",
+      "verifier": "contributions/2026-12-10_bipartite_strong_edge/verify_bipartite_strong_edge.py",
+      "lean_file": "contributions/2026-12-10_bipartite_strong_edge/BipartiteStrongEdge.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "bfac9c1f178a8d68649cb84933b7b758dcb0fed3fb40e7fb965a1effec1287e7"
     }
   ],
-  "updated_at": "2026-12-10T10:50:35Z",
-  "total_lemmas": 52808
+  "updated_at": "2026-12-10T10:56:20Z",
+  "total_lemmas": 52813
 }
