@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T04:30:08Z",
+  "updated_utc": "2026-12-10T04:34:56Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -546449,8 +546449,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "c89692e981fd465ab74692ca2b0dffe1fe4997f27b3457ed4379f1544d591a73"
+    },
+    {
+      "id": "LEM-2026-12-10-987887660",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09817",
+      "name": "ffn_partition_parameter_conservation",
+      "statement": "Constructive CMoE expert partition law: for k <= E, activeParams(k) + activeParams(E - k) = denseParams(E).",
+      "verifier": "contributions/2026-12-10_cmoe_structured_sparsity_llm/verify_cmoe_sparsity.py",
+      "lean_file": "contributions/2026-12-10_cmoe_structured_sparsity_llm/CMoEStructuredSparsity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "cfbc97815f04c48e364a4179be4fe7dc3a2f9151960988d494e0a59c5579ea3e"
+    },
+    {
+      "id": "LEM-2026-12-10-106562589",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09816",
+      "name": "warm_start_quadratic_form_exact",
+      "statement": "Constructive QAP child warm-start invariance: branched quadratic form equals parent contraction (warmZ00, warmZ0a) identically.",
+      "verifier": "contributions/2026-12-10_cognac_qap_branch_and_bound/verify_cognac_qap_bnb.py",
+      "lean_file": "contributions/2026-12-10_cognac_qap_branch_and_bound/CognacQAPBnB.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c8f723b25ae43dda1b1ebb14f872e627eebcd05aec2cb65e9c42a3045a02df9f"
+    },
+    {
+      "id": "LEM-2026-12-10-740232009",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09814",
+      "name": "lagrange_two_experts",
+      "statement": "Constructive load-balancing variance identity: 2*(x1^2 + x2^2) - (x1 + x2)^2 = (x1 - x2)^2 >= 0.",
+      "verifier": "contributions/2026-12-10_bo_vla_behavior_routing/verify_bovla_routing.py",
+      "lean_file": "contributions/2026-12-10_bo_vla_behavior_routing/BOVLARouting.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "832a8ae05c46f2bafcebe74d5f4b81a2458c6ed5b59567be11e302a62c21527e"
+    },
+    {
+      "id": "LEM-2026-12-10-886455057",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09813",
+      "name": "local_raychaudhuri_eliminates_lambda",
+      "statement": "Constructive bare-Lambda elimination: localAccel - localHam = halfR3 - 3*(4*pi*G*(rho + p)) - 3*sigma^2.",
+      "verifier": "contributions/2026-12-10_nonlinear_backreaction_lambda/verify_nonlinear_backreaction.py",
+      "lean_file": "contributions/2026-12-10_nonlinear_backreaction_lambda/NonlinearBackreactionLambda.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "420333a660a0466e2a552d08e84d2ab0c1c0073f5f377140cecf8a42aea534ce"
+    },
+    {
+      "id": "LEM-2026-12-10-530143893",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09811",
+      "name": "signed_area_translation_invariant",
+      "statement": "Constructive planar strip area translation invariance: shifting all three vertices by (sx, sy) preserves signedAreaTwice.",
+      "verifier": "contributions/2026-12-10_motzkin_schmidt_strip_width/verify_motzkin_schmidt_strip.py",
+      "lean_file": "contributions/2026-12-10_motzkin_schmidt_strip_width/MotzkinSchmidtStrip.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ece1c417e429d48a4397fe5e65ba0fb1f0265be41ea467b600aa000fb8513279"
     }
   ],
-  "updated_at": "2026-12-10T04:30:08Z",
-  "total_lemmas": 48983
+  "updated_at": "2026-12-10T04:34:56Z",
+  "total_lemmas": 48988
 }

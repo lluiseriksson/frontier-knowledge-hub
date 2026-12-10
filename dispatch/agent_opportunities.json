@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T04:30:08Z",
+  "updated_utc": "2026-12-10T04:34:56Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -244703,8 +244703,73 @@
       "certificate_sha256": "c89692e981fd465ab74692ca2b0dffe1fe4997f27b3457ed4379f1544d591a73",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25636",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09817",
+      "title": "CMoE: Coarse-Grained Structured Sparsity in LLMs for Efficient Compute and Data Movement",
+      "domain": "Machine Learning & LLM Systems, Coarse-Grained MoE Structured Sparsity (cs.LG, cs.AR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_cmoe_structured_sparsity_llm/NOTE.md",
+      "summary": "Verifies exact k/E active compute/movement partitioning (k=4, E=16, d=4096, d_ff=14336 -> 1/4 dense weights), normalized router simplex weights, and logit persistence hysteresis. Py ALL PASS (cfbc97815f04) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "cfbc97815f04c48e364a4179be4fe7dc3a2f9151960988d494e0a59c5579ea3e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25637",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09816",
+      "title": "Solving large quadratic assignment problems with extended doubly nonnegative bounds",
+      "domain": "Combinatorial Optimization & Parallel B&B, QAP cognac/candor Solver (math.OC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_cognac_qap_branch_and_bound/NOTE.md",
+      "summary": "Verifies child dual warm-start quadratic invariance Z^c_{00}=11, Z^c_{0a}=2, denominator-cleared give-up pruning 197/2 < 100, cut-zone floor >= zeta, and candor efficiency 475/512. Py ALL PASS (c8f723b25ae4) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c8f723b25ae43dda1b1ebb14f872e627eebcd05aec2cb65e9c42a3045a02df9f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25638",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09814",
+      "title": "BO-VLA: Behavior Routing and Object Grounding for Compositional Generalization in Vision-Language-Action Models",
+      "domain": "Robotics & Compositional VLA Routing, BO-VLA (cs.RO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_bo_vla_behavior_routing/NOTE.md",
+      "summary": "Verifies 36x LoRA behavior-expert compression (1,179,648 vs 42,467,328), Cauchy-Schwarz load-balance global minimum L_bal=1 vs skewed 11/8, and gradient norm-clipping <= (1/20)*||g_pat||. Py ALL PASS (832a8ae05c46) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "832a8ae05c46f2bafcebe74d5f4b81a2458c6ed5b59567be11e302a62c21527e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25639",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09813",
+      "title": "Nonlinear gravitational backreactions on the cosmological constant problem",
+      "domain": "Cosmology & General Relativity, Buchert Backreaction on Lambda (gr-qc, hep-th)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_nonlinear_backreaction_lambda/NOTE.md",
+      "summary": "Verifies domain-averaged Hamiltonian residual -7/4 under exact mean cancellation lambda_eff=0, bare-Lambda elimination in Raychaudhuri/Hamiltonian, and Buchert commutator acceleration 7/2. Py ALL PASS (420333a660a0) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "420333a660a0466e2a552d08e84d2ab0c1c0073f5f377140cecf8a42aea534ce",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25640",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09811",
+      "title": "On the Motzkin-Schmidt strip problem",
+      "domain": "Discrete & Metric Geometry, Motzkin-Schmidt Strip Problem (math.CO, math.CA, math.MG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_motzkin_schmidt_strip_width/NOTE.md",
+      "summary": "Verifies sharp-prefix threshold 194/103 < 2 explaining (8/5)*10^-12 / 16 = 10^-13, upper width slack 5/3 - 3/4 = 11/12, exact slope-factor twice-area, and Cantor IFS contraction 3/8 < 1/2. Py ALL PASS (ece1c417e429) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ece1c417e429d48a4397fe5e65ba0fb1f0265be41ea467b600aa000fb8513279",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T04:30:08Z",
-  "total_opportunities": 25767
+  "updated_at": "2026-12-10T04:34:56Z",
+  "total_opportunities": 25772
 }
