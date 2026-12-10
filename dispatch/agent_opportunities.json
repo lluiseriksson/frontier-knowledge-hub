@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T10:32:16Z",
+  "updated_utc": "2026-12-10T10:38:16Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -263973,8 +263973,73 @@
       "certificate_sha256": "49e98c0e494abc914281ba7e25491124ea2088ab0d3a1b3c966a95679c0345aa",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27666",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09086",
+      "title": "A Proof of Waldvogel's Conjecture on the Whittaker Constant",
+      "domain": "Classical & Functional Analysis (math.CA; math.FA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_whittaker_waldvogel/NOTE.md",
+      "summary": "Verifies antipodal Whittaker kernel F_{-1}(z) root bracketing near -pi/4 eq:F, two-step Lyapunov operator contractivity C^T P C < P eq:intro-lyap, and s=5/3 operator norm envelope eq:Abound. Py ALL PASS (e0223e3a436d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e0223e3a436dccddd8e4e15ddd171e16201f8965c8c107b5498d2bdebdf6613b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27667",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09084",
+      "title": "Nonlinear Stability of Self-Gravitating Massive Dirac Fields in the Near-Minkowski Regime",
+      "domain": "General Relativity & Analysis of PDEs (gr-qc; math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_einstein_dirac/NOTE.md",
+      "summary": "Verifies 4D Einstein tensor trace tr(G) = -R eq:field, hyperboloidal radial bracket identities r_E - r_H = 1 and r_E^2 - r_H^2 = s^2, and weight hierarchy 1/2 < kappa < 3/4 < mu < 9/10 th:stability. Py ALL PASS (c7dce55b3846) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c7dce55b384681dec222c95f491731c6976ba26b1ef26e2ff36f6661a05ec68b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27668",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09083",
+      "title": "The Permanent as a Sum of Read-Once Determinants",
+      "domain": "Computational Complexity (cs.CC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_permanent_rod/NOTE.md",
+      "summary": "Verifies Ryser permanent eq:ryser over Q for 3x3 and 4x4 matrices, mod-2 permanent-determinant equivalence thm:permanent, and partial-derivative rank lower bound B(s,d) lem:rank/eq:count. Py ALL PASS (2167c39e28a5) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "2167c39e28a54c4685e46ff7bb496aa392ac63444ff02fb9bbbaa637ddcbd8e1",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27669",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09081",
+      "title": "One Pays for All: Mutually Beneficial Risk Sharing for Infinite-Mean Losses",
+      "domain": "Probability Theory (math.PR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_infinite_mean_risk/NOTE.md",
+      "summary": "Verifies compound-sum pooling reduction P(Y_j > x) = P(S_n > x)/n lem:reduction, finite-mean convex-order variance identity Var(X) + n E[X]^2 prop:finite_mean, and subadditive survival dominance thm:dominance. Py ALL PASS (3fe0eee5c838) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "3fe0eee5c8380a0f75d2d6788408ad03a5fe0f162bb1f070233f827987cd7a9d",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27670",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09079",
+      "title": "LLMGD: Compressing LLMs with Layerwise Geodesic Distances",
+      "domain": "Machine Learning (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_llmgd_geodesic/NOTE.md",
+      "summary": "Verifies constant eigenvector Theta*1 = sigma^-2 * 1 lem:inert, graph Dirichlet smoothness Tr(X^T L X) = sum w_{pq}(x_p - x_q)^2 eq:gsp, and Thompson-vs-geodesic equivalence d_T <= G <= sqrt(N)*d_T prop:equiv. Py ALL PASS (ce15d1b3f1b9) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ce15d1b3f1b9a2c949d395daa4884140a231a000865a0f6c74702b2cb4bf61ce",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T10:32:16Z",
-  "total_opportunities": 27797
+  "updated_at": "2026-12-10T10:38:16Z",
+  "total_opportunities": 27802
 }

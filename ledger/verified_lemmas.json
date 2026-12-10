@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T10:32:16Z",
+  "updated_utc": "2026-12-10T10:38:16Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -588609,8 +588609,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "49e98c0e494abc914281ba7e25491124ea2088ab0d3a1b3c966a95679c0345aa"
+    },
+    {
+      "id": "LEM-2026-12-10-356934244",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09086",
+      "name": "waldvogel_extremal_equality",
+      "statement": "Waldvogel extremal coincidence: W <= W0 and W0 <= W imply W = W0 over Int.",
+      "verifier": "contributions/2026-12-10_whittaker_waldvogel/verify_whittaker_waldvogel.py",
+      "lean_file": "contributions/2026-12-10_whittaker_waldvogel/WhittakerWaldvogel.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e0223e3a436dccddd8e4e15ddd171e16201f8965c8c107b5498d2bdebdf6613b"
+    },
+    {
+      "id": "LEM-2026-12-10-783586879",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09084",
+      "name": "einstein_trace_identity_4d",
+      "statement": "Exact 4D Einstein trace-reversed tensor contraction identity -(2*r0 + R) + (2*r1 - R) + (2*r2 - R) + (2*r3 - R) = -2*R over Int.",
+      "verifier": "contributions/2026-12-10_einstein_dirac/verify_einstein_dirac.py",
+      "lean_file": "contributions/2026-12-10_einstein_dirac/EinsteinDiracStability.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c7dce55b384681dec222c95f491731c6976ba26b1ef26e2ff36f6661a05ec68b"
+    },
+    {
+      "id": "LEM-2026-12-10-746345401",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09083",
+      "name": "ryser_two_by_two_identity",
+      "statement": "Exact 2x2 Ryser inclusion-exclusion identity (z11+z12)*(z21+z22) - z11*z21 - z12*z22 = z11*z22 + z12*z21 over Int.",
+      "verifier": "contributions/2026-12-10_permanent_rod/verify_permanent_rod.py",
+      "lean_file": "contributions/2026-12-10_permanent_rod/PermanentReadOnceDet.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2167c39e28a54c4685e46ff7bb496aa392ac63444ff02fb9bbbaa637ddcbd8e1"
+    },
+    {
+      "id": "LEM-2026-12-10-685928035",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09081",
+      "name": "second_moment_pool_identity",
+      "statement": "Exact one-pays-for-all second moment excess identity (varX + n*mu^2) - (varX + mu^2) = (n - 1)*mu^2 over Int.",
+      "verifier": "contributions/2026-12-10_infinite_mean_risk/verify_infinite_mean_risk.py",
+      "lean_file": "contributions/2026-12-10_infinite_mean_risk/InfiniteMeanRiskSharing.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3fe0eee5c8380a0f75d2d6788408ad03a5fe0f162bb1f070233f827987cd7a9d"
+    },
+    {
+      "id": "LEM-2026-12-10-459845001",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09079",
+      "name": "theta_ones_eigenvector",
+      "statement": "Exact regularized graph precision eigenvalue identity on constant vector 1: (d + sigInv2)*1 - w12*1 - w13*1 = sigInv2 when d = w12 + w13 over Int.",
+      "verifier": "contributions/2026-12-10_llmgd_geodesic/verify_llmgd_geodesic.py",
+      "lean_file": "contributions/2026-12-10_llmgd_geodesic/LLMGDGeodesic.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ce15d1b3f1b9a2c949d395daa4884140a231a000865a0f6c74702b2cb4bf61ce"
     }
   ],
-  "updated_at": "2026-12-10T10:32:16Z",
-  "total_lemmas": 52793
+  "updated_at": "2026-12-10T10:38:16Z",
+  "total_lemmas": 52798
 }
