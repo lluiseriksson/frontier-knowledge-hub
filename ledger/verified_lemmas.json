@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T21:18:59Z",
+  "updated_utc": "2026-12-10T21:26:57Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -631789,8 +631789,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "a8d437ee35daca4f54fd63777d506220a6fb55ee3e68113f1c63bcbf0b9ac2d1"
+    },
+    {
+      "id": "LEM-2026-12-10-706173258",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15428",
+      "name": "cfg_blend_affine_identity",
+      "statement": "Exact CFG affine velocity interpolation identity vn + w*(vp - vn) = (1 - w)*vn + w*vp over Int.",
+      "verifier": "contributions/2026-12-10_pi2_flow_distillation/verify_pi2_flow_distillation.py",
+      "lean_file": "contributions/2026-12-10_pi2_flow_distillation/Pi2FlowDistillation.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a2047f499ff077c6a9ce2007a011bd778bc3fcfa450d5564280a0f251cc0677d"
+    },
+    {
+      "id": "LEM-2026-12-10-224986153",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15427",
+      "name": "euler_defect_plus_norm_identity",
+      "statement": "Exact exponential energy norm and admissibility defect sum w*et + w*(e0 - et) = w*e0 over Int.",
+      "verifier": "contributions/2026-12-10_euler_admissible_weak_solutions/verify_euler_admissible_weak_solutions.py",
+      "lean_file": "contributions/2026-12-10_euler_admissible_weak_solutions/EulerAdmissibleWeakSolutions.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ba996adba43118b6bba6d674002983b71efa9286bdb96e0e2815b2a6ad8cfe49"
+    },
+    {
+      "id": "LEM-2026-12-10-529007634",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15426",
+      "name": "two_splat_variance_nonneg",
+      "statement": "Exact two-Gaussian alpha-composited color variance nonnegativity (w1*c1 + w2*c2)^2 <= (w1 + w2)*(w1*c1^2 + w2*c2^2) over Int.",
+      "verifier": "contributions/2026-12-10_conformal_uncertainty_3dgs/verify_conformal_uncertainty_3dgs.py",
+      "lean_file": "contributions/2026-12-10_conformal_uncertainty_3dgs/ConformalUncertainty3dgs.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "cbdddac4e9cbd8940167be36675f79d218aa300e39be05fe8a14990c55cd084c"
+    },
+    {
+      "id": "LEM-2026-12-10-701184028",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15425",
+      "name": "wbf_gossip_conserves_weighted_sum",
+      "statement": "Zero-drift decentralized WBF gossip conservation (c1*m + c2*m) - (c1*x1 + c2*x2) = 0 over Int.",
+      "verifier": "contributions/2026-12-10_decentralized_bbox_fusion_mas/verify_decentralized_bbox_fusion_mas.py",
+      "lean_file": "contributions/2026-12-10_decentralized_bbox_fusion_mas/DecentralizedBboxFusionMas.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3b74bf643e93ceafe81aec65ed3e0bc7720c0909d89903e07e9fe7ca4e451a02"
+    },
+    {
+      "id": "LEM-2026-12-10-589739234",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15424",
+      "name": "audio_parity_above_96_percent",
+      "statement": "Exact relative parity bound 62*100 > 96*64 for audio-free OmniSyntax QA vs native audio model over Nat.",
+      "verifier": "contributions/2026-12-10_omnisyntax_code_multimodal/verify_omnisyntax_code_multimodal.py",
+      "lean_file": "contributions/2026-12-10_omnisyntax_code_multimodal/OmniSyntaxCodeMultimodal.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1f67089a557861c99c703a3670d9f0fa9e8d3f02a3f260762af78962c86683dc"
     }
   ],
-  "updated_at": "2026-12-10T21:18:59Z",
-  "total_lemmas": 56688
+  "updated_at": "2026-12-10T21:26:57Z",
+  "total_lemmas": 56693
 }

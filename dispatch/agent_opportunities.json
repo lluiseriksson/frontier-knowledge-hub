@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T21:18:59Z",
+  "updated_utc": "2026-12-10T21:26:57Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -284348,8 +284348,73 @@
       "certificate_sha256": "a8d437ee35daca4f54fd63777d506220a6fb55ee3e68113f1c63bcbf0b9ac2d1",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-29781",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15428",
+      "title": "pi^2-Flow: Analyzing and Improving pi-Flow",
+      "domain": "Computer Vision and Pattern Recognition (cs.CV); Machine Learning (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_pi2_flow_distillation/NOTE.md",
+      "summary": "Verifies shifted time schedule sigma_k = lam*r_k/(1 + (lam - 1)*r_k) monotonicity & telescoping delta summation, CFG affine blend identity v_neg + w*(v_pos - v_neg) = (1 - w)*v_neg + w*v_pos, and progressive 4-NFE -> 2-NFE fixed-trajectory loss (eq:stage2_loss). Py ALL PASS (a2047f499ff0) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a2047f499ff077c6a9ce2007a011bd778bc3fcfa450d5564280a0f251cc0677d",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-29782",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15427",
+      "title": "Global Existence of Admissible Weak Solutions for the Incompressible Euler Equations",
+      "domain": "Analysis of PDEs (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_euler_admissible_weak_solutions/NOTE.md",
+      "summary": "Verifies energy admissibility E[u(t)] <= E[u_0] & exponential decay deficit functional D(v) >= 0 (euler), exact 3D divergence-free Beltrami/shear wave orthogonality k . a = 0 filling Reynolds stress gap, and Galerkin Parseval truncation E[P_N u_0] <= E[u_0]. Py ALL PASS (ba996adba431) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ba996adba43118b6bba6d674002983b71efa9286bdb96e0e2815b2a6ad8cfe49",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-29783",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15426",
+      "title": "Conformal Uncertainty Calibration for 3D Gaussian Splatting",
+      "domain": "Computer Vision and Pattern Recognition (cs.CV); Machine Learning (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_conformal_uncertainty_3dgs/NOTE.md",
+      "summary": "Verifies alpha-composited 3DGS color & depth variance exact pairwise decomposition Var = (1/W^2) sum_{j<k} w_j w_k (c_j - c_k)^2 (eq:color-variance), finite-sample split conformal quantile rank guarantee >= 1 - eps, and interval width monotonicity. Py ALL PASS (cbdddac4e9cb) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "cbdddac4e9cbd8940167be36675f79d218aa300e39be05fe8a14990c55cd084c",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-29784",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15425",
+      "title": "An Adaptive Multi-Agent Framework for Decentralized Bounding-Box Fusion in Object Detection",
+      "domain": "Computer Vision and Pattern Recognition (cs.CV); Multiagent Systems (cs.MA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_decentralized_bbox_fusion_mas/NOTE.md",
+      "summary": "Verifies exact 2D bounding-box IoU symmetry & cluster threshold, decentralized WBF fixed-point equivalence with zero-drift confidence-weighted gossip, and COCO 21-detector Precision/Recall F1 harmonic-mean envelope. Py ALL PASS (3b74bf643e93) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "3b74bf643e93ceafe81aec65ed3e0bc7720c0909d89903e07e9fe7ca4e451a02",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-29785",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15424",
+      "title": "OmniSyntax: Code as a Unified Multimodal Representation for Agents",
+      "domain": "Machine Learning (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_omnisyntax_code_multimodal/NOTE.md",
+      "summary": "Verifies GPT-6-Astra cross-modal fusion gains (+3.0 image-table, +4.0 image-3D, +16.7 image-robot-state, mean +7.9 pts), audio-free video-audio QA parity (62% vs 64% Gemini 4 Argon = 31/32 > 96%), and zero-L1 deterministic source-free reconstruction across 5 OmniRead modalities. Py ALL PASS (1f67089a5578) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "1f67089a557861c99c703a3670d9f0fa9e8d3f02a3f260762af78962c86683dc",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T21:18:59Z",
-  "total_opportunities": 29912
+  "updated_at": "2026-12-10T21:26:57Z",
+  "total_opportunities": 29917
 }
