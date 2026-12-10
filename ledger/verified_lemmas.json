@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T04:23:41Z",
+  "updated_utc": "2026-12-10T04:30:08Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -546389,8 +546389,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "3004f09899efecfec40951fd08f96445dce6aa04ac67c5c0bf2fd24b50b6792b"
+    },
+    {
+      "id": "LEM-2026-12-10-664915704",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09829",
+      "name": "refl_exceeds_backlit",
+      "statement": "Constructive scattering-geometry width comparison: for 0 <= tau and 0 <= s, (190 + 330*tau)*s <= (590*tau + 680)*s.",
+      "verifier": "contributions/2026-12-10_lrd_thomson_scattering_geometries/verify_lrd_thomson_scattering.py",
+      "lean_file": "contributions/2026-12-10_lrd_thomson_scattering_geometries/LrdThomsonScattering.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "8a4f038842ed76ece947257495e4986d7e39e5fb3f4a6b0ec7704eef4af67b2a"
+    },
+    {
+      "id": "LEM-2026-12-10-794219256",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09824",
+      "name": "vacuum_cap_inequality",
+      "statement": "Constructive kappa(T) vacuum saturation cap: for all rho, rhoF, 8 * (rho * (rhoF - 2*rho)) <= rhoF * rhoF via square completion.",
+      "verifier": "contributions/2026-12-10_kappa_rt_gravity_degeneracy/verify_kappa_rt_gravity.py",
+      "lean_file": "contributions/2026-12-10_kappa_rt_gravity_degeneracy/KappaRTGravity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0c167e01a3d586bb2ded39ea94da7400bdb372bcbe714df744bc209f7c12253a"
+    },
+    {
+      "id": "LEM-2026-12-10-157718019",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09822",
+      "name": "reflection_count_even",
+      "statement": "Constructive R-reflection parity proof: for all m, n, 2 divides m * n * (n - 1).",
+      "verifier": "contributions/2026-12-10_cut_and_join_gmpn_hurwitz/verify_cut_and_join_gmpn.py",
+      "lean_file": "contributions/2026-12-10_cut_and_join_gmpn_hurwitz/CutAndJoinGmpn.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f7d4ce63b6fec7f4429ad00ab491e8aeeb59c9f2507495cbaba5abe1dbab25c6"
+    },
+    {
+      "id": "LEM-2026-12-10-657544819",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09820",
+      "name": "bit_t2_le_one",
+      "statement": "Constructive QAP regional triangle cut soundness: for bits zi, zj, zk in {0,1}, zi + zj + zk - zi*zj - zi*zk - zj*zk <= 1.",
+      "verifier": "contributions/2026-12-10_dnn_plus_qap_certificates/verify_dnn_plus_qap.py",
+      "lean_file": "contributions/2026-12-10_dnn_plus_qap_certificates/DnnPlusQAPCert.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e6d70bba47406b0c7fb217c2fda4512910546f63310d26738cdf8b412926549e"
+    },
+    {
+      "id": "LEM-2026-12-10-822249608",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09819",
+      "name": "cycle_axiom_double_ge",
+      "statement": "Constructive cycle-axiom variable bound: for all Nat n, n <= 2 * ((n + 1) / 2).",
+      "verifier": "contributions/2026-12-10_five_element_unital_semirings/verify_five_element_semirings.py",
+      "lean_file": "contributions/2026-12-10_five_element_unital_semirings/FiveElementSemirings.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c89692e981fd465ab74692ca2b0dffe1fe4997f27b3457ed4379f1544d591a73"
     }
   ],
-  "updated_at": "2026-12-10T04:23:41Z",
-  "total_lemmas": 48978
+  "updated_at": "2026-12-10T04:30:08Z",
+  "total_lemmas": 48983
 }

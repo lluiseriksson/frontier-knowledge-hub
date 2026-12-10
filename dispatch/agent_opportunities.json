@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T04:23:41Z",
+  "updated_utc": "2026-12-10T04:30:08Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -244638,8 +244638,73 @@
       "certificate_sha256": "3004f09899efecfec40951fd08f96445dce6aa04ac67c5c0bf2fd24b50b6792b",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25631",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09829",
+      "title": "Constraining the Geometry of Little Red Dots from their Scattering-Broadened Emission Lines",
+      "domain": "Astrophysics & Active Galactic Nuclei, Little Red Dots Thomson Scattering (astro-ph.GA, astro-ph.HE)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_lrd_thomson_scattering_geometries/NOTE.md",
+      "summary": "Verifies backlit exponential line widths w=(190+330*tau)*s (520..1180 km/s), column brackets 3/2 <= N_e/1e24 <= 9/2, reflection dominance, and symmetric-wing ratio 20/3. Py ALL PASS (8a4f038842ed) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "8a4f038842ed76ece947257495e4986d7e39e5fb3f4a6b0ec7704eef4af67b2a",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25632",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09824",
+      "title": "What Can Test kappa(R,T) Gravity: Degeneracy, Exchange and Saturation",
+      "domain": "Modified Gravity & Relativistic Astrophysics, kappa(R,T) Gravity (gr-qc)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_kappa_rt_gravity_degeneracy/NOTE.md",
+      "summary": "Verifies branchwise GR geometric degeneracy, normalized trace-anomaly invariance, vacuum saturation cap varepsilon_vac <= rho_f/8 via square completion, and fold-before-criticality Phi > T. Py ALL PASS (0c167e01a3d5) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "0c167e01a3d586bb2ded39ea94da7400bdb372bcbe714df744bc209f7c12253a",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25633",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09822",
+      "title": "Cut-and-join equations for G(m,p,n)",
+      "domain": "Algebraic Combinatorics & Reflection Groups, G(m,p,n) Hurwitz Numbers (math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_cut_and_join_gmpn_hurwitz/NOTE.md",
+      "summary": "Verifies R-reflection count 2*|R|=m*n*(n-1), wreath-product cocycle associativity, Read splitting eigenspace equivalence p | k*d <=> p_k | d, and rescaled cut-and-join weights. Py ALL PASS (f7d4ce63b6fe) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f7d4ce63b6fec7f4429ad00ab491e8aeeb59c9f2507495cbaba5abe1dbab25c6",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25634",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09820",
+      "title": "An extended doubly nonnegative bound for the quadratic assignment problem",
+      "domain": "Combinatorial Optimization & Semidefinite Programming, QAP DNN+ (math.OC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_dnn_plus_qap_certificates/NOTE.md",
+      "summary": "Verifies any-iterate dual spectral certificate <L+Z,Y> - (m+1)*lam <= <L,Y>, regional triangle cuts T1<=0 and T2<=1 via exact {0,1}^3 polynomial factorizations, and strict DNN=9 vs DNN+=10 separation. Py ALL PASS (e6d70bba4740) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e6d70bba47406b0c7fb217c2fda4512910546f63310d26738cdf8b412926549e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25635",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09819",
+      "title": "Identity bases for five-element unital semirings",
+      "domain": "Universal Algebra & Semiring Varieties, Identity Bases (math.RA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_five_element_unital_semirings/NOTE.md",
+      "summary": "Verifies the 295 five-element unital semiring lattice (118+31 idempotent, 141+5 non-idempotent), cycle-axiom variable bound ceil(n/2) >= 3 for n >= 5, and prefix-word monoid reductions. Py ALL PASS (c89692e981fd) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c89692e981fd465ab74692ca2b0dffe1fe4997f27b3457ed4379f1544d591a73",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T04:23:41Z",
-  "total_opportunities": 25762
+  "updated_at": "2026-12-10T04:30:08Z",
+  "total_opportunities": 25767
 }
