@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T05:52:19Z",
+  "updated_utc": "2026-12-10T05:59:18Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -557019,8 +557019,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "85690288f4b6f33cb2a9d4d4c36a7e5a10bbf719bf858909f3e39fb0cb2c1527"
+    },
+    {
+      "id": "LEM-2026-12-10-839246535",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09576",
+      "name": "two_point_second_moment_variance",
+      "statement": "Constructive AdamW second-moment domination identity: (p1 + p2)*(p1*x1^2 + p2*x2^2) - (p1*x1 + p2*x2)^2 = p1*p2*(x1 - x2)^2.",
+      "verifier": "contributions/2026-12-10_stochastic_adamw_residence/verify_adamw_residence.py",
+      "lean_file": "contributions/2026-12-10_stochastic_adamw_residence/StochasticAdamWResidence.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6f696c3e1a61e5f66d0d8d5e47559e1df2914d4d07485a3f73f0a5d2d1ce1d29"
+    },
+    {
+      "id": "LEM-2026-12-10-344248117",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09575",
+      "name": "sr_essential_dim_pos",
+      "statement": "Constructive intermediate Linial-Shi super-rank dimension lower bound: p + 2 <= ell + q guarantees 1 <= ell + q - p - 1.",
+      "verifier": "contributions/2026-12-10_linial_shi_free_cones/verify_linial_shi_cones.py",
+      "lean_file": "contributions/2026-12-10_linial_shi_free_cones/LinialShiFreeCones.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5965a3674a6ce3f05e1e7ffd058d2eb1fd871a1a914d1043ca831c7349e518a8"
+    },
+    {
+      "id": "LEM-2026-12-10-898758977",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09573",
+      "name": "majority_excludes_guarded_bool",
+      "statement": "Constructive exclusion proof: no majority operation over Bool can be guarded at coordinate 1 for any guard label rhoS.",
+      "verifier": "contributions/2026-12-10_guarded_clones_many_valued/verify_guarded_clones.py",
+      "lean_file": "contributions/2026-12-10_guarded_clones_many_valued/GuardedClonesManyValued.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e8ac35c572ba9cfce73e7cfcc371bb030d2891205ed9d70438f61f8f2f76ca22"
+    },
+    {
+      "id": "LEM-2026-12-10-194778569",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09571",
+      "name": "conditional_mean_l2_pythagoras",
+      "statement": "Constructive conditional-mean L^2 risk decomposition: gs + gs = y1 + y2 implies sum(y_i - g)^2 = sum(y_i - gs)^2 + 2*(gs - g)^2.",
+      "verifier": "contributions/2026-12-10_goal_oriented_spde_noise/verify_spde_obs_gram.py",
+      "lean_file": "contributions/2026-12-10_goal_oriented_spde_noise/GoalOrientedSPDENoise.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "149bc46b9b858e6db617f018f427c391bf287491196aa3dea1695a8f0db8e65d"
+    },
+    {
+      "id": "LEM-2026-12-10-591560630",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09570",
+      "name": "bernoulli_var_peak_identity",
+      "statement": "Constructive REINFORCE variance prefactor bound identity: S^2 - 4*p*(S - p) = (S - 2*p)^2.",
+      "verifier": "contributions/2026-12-10_self_play_generalization_rsi/verify_self_play_rsi.py",
+      "lean_file": "contributions/2026-12-10_self_play_generalization_rsi/SelfPlayGeneralizationRSI.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e2afe655b46f9d107790b096b2b0d38acbec4610dd20d773ed4009f4cfb6b301"
     }
   ],
-  "updated_at": "2026-12-10T05:52:19Z",
-  "total_lemmas": 49938
+  "updated_at": "2026-12-10T05:59:18Z",
+  "total_lemmas": 49943
 }

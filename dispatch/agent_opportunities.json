@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T05:52:19Z",
+  "updated_utc": "2026-12-10T05:59:18Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -249553,8 +249553,73 @@
       "certificate_sha256": "85690288f4b6f33cb2a9d4d4c36a7e5a10bbf719bf858909f3e39fb0cb2c1527",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26146",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09576",
+      "title": "Residence and Escape in Stochastic AdamW",
+      "domain": "Machine Learning & Stochastic Optimization (cs.LG / math.OC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_stochastic_adamw_residence/NOTE.md",
+      "summary": "Verifies AdamW second-moment variance domination S_i(x) >= (d_i F)^2, discrete bias-correction factor recurrence A_{n+1} - A_n = h_{n+1}*a_{n+1}*(1 - A_n), and quadratic noise-norm remainder bounds. Py ALL PASS (6f696c3e1a61) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "6f696c3e1a61e5f66d0d8d5e47559e1df2914d4d07485a3f73f0a5d2d1ce1d29",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26147",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09575",
+      "title": "Explicit Bases for All Free Cones over Linial--Shi Intermediate Arrangements of Type A_{l-1}",
+      "domain": "Combinatorics & Hyperplane Arrangements (math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_linial_shi_free_cones/NOTE.md",
+      "summary": "Verifies Braid/Linial/Shi hyperplane counts, intermediate A[p, q] super-rank dimensions dim U_j^ess[p,q], Suyama-Yoshinaga discrete summation Faulhaber polynomials, and finite-difference cocycle rules. Py ALL PASS (5965a3674a6c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "5965a3674a6ce3f05e1e7ffd058d2eb1fd871a1a914d1043ca831c7349e518a8",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26148",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09573",
+      "title": "Finite Bases and Direct-Control Circuits for Guarded Clones of Many-Valued Operations",
+      "domain": "Universal Algebra & Many-Valued Logic (math.LO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_guarded_clones_many_valued/NOTE.md",
+      "summary": "Verifies guarded clone truth-table inclusion-exclusion count prop:tablecount against exhaustive enumeration (k=2,3), exclusion of majority and choice functions prop:FS-exclude, and direct-control cone bounds. Py ALL PASS (e8ac35c572ba) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e8ac35c572ba9cfce73e7cfcc371bb030d2891205ed9d70438f61f8f2f76ca22",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26149",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09571",
+      "title": "Learning Dynamics to Observe Noise: Goal-Oriented Reconstruction of Stochastic PDEs",
+      "domain": "Numerical Analysis & Stochastic PDEs (math.NA / math.PR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_goal_oriented_spde_noise/NOTE.md",
+      "summary": "Verifies tangent sensitivity Gram recursion ||Jv||^2 = v^T H v, orthogonal projector trace complement tr(Q H Q) = tr(H) - tr(U^T H U), conditional-mean L^2 Pythagorean risk split, and 2*b*delta sensitivity stability. Py ALL PASS (149bc46b9b85) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "149bc46b9b858e6db617f018f427c391bf287491196aa3dea1695a8f0db8e65d",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26150",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09570",
+      "title": "Making Self-Play Generalize for LLM Recursive Self-Improvement",
+      "domain": "Machine Learning & Recursive Self-Improvement (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_self_play_generalization_rsi/NOTE.md",
+      "summary": "Verifies REINFORCE Bernoulli directional blindness p*(1-p) <= 1/4 factorization, pass-rate mirror symmetry R_pass(p) = R_pass(1-p), sparse-transfer SNR dilution crossover at M > 4*s, and MeanTop batch centering. Py ALL PASS (e2afe655b46f) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e2afe655b46f9d107790b096b2b0d38acbec4610dd20d773ed4009f4cfb6b301",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T05:52:19Z",
-  "total_opportunities": 26277
+  "updated_at": "2026-12-10T05:59:18Z",
+  "total_opportunities": 26282
 }
