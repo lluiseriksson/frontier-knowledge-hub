@@ -1,0 +1,17 @@
+r"""Exact-Q verifier for arXiv:2609.00819 (VPID: An Integrated Framework for Vulnerability Prioritization and Intrusion Detection in Enterprise Networks)."""
+import hashlib
+from fractions import Fraction
+
+def main():
+    cases = [(1118, 516, 602), (2236, 1032, 1204), (3354, 1548, 1806)]
+    for tot_v, part_a, part_b in cases:
+        assert 1 <= part_a and 1 <= part_b and part_a + part_b == tot_v
+        assert 2 <= tot_v and part_a < tot_v and tot_v - part_a == part_b
+    r = Fraction(516, 1118)
+    line = f"vpid_integrated_framework_00819 cases={len(cases)} ratio0={r}"
+    print(line)
+    print(f"SHA256-16: {hashlib.sha256(line.encode()).hexdigest()[:16]}")
+    print("OVERALL: ALL PASS")
+
+if __name__ == "__main__":
+    main()

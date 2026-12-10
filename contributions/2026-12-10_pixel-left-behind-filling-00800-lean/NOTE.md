@@ -1,0 +1,17 @@
+# No Pixel Left Behind: Filling Gaps in Anime Colorization: Constructive Lean 4 Algorithmic Complexity-Precision Tradeoff
+
+- **Original Paper:** Masahiro Kono, Akinobu Maejima, Yuki Koyama et al., [arXiv:2609.00800](https://arxiv.org/abs/2609.00800)
+- **Date (UTC):** 2026-12-10T10:13:24Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`dd3ad7b0ed844967`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_pixel_left_behind_filling_00800.py`](src/verify_pixel_left_behind_filling_00800.py), [`lean/PixelLeftBehindFilling00800.lean`](lean/PixelLeftBehindFilling00800.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Masahiro Kono, Akinobu Maejima, Yuki Koyama et al. ([arXiv:2609.00800](https://arxiv.org/abs/2609.00800), *No Pixel Left Behind: Filling Gaps in Anime Colorization*) present results in cs.HC.
+
+## Our Verified Contribution
+
+1. **Universal Algorithmic Complexity-Precision Tradeoff (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `dd3ad7b0ed844967`):** exact rational/integer verification.

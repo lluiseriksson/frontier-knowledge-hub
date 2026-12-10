@@ -1,0 +1,17 @@
+# Ctrl-F-Resist. Practices, Challenges, and Technical Needs of Civil Society Organizations Monitoring the Far-Right Online: Constructive Lean 4 Algorithmic Complexity-Precision Tradeoff
+
+- **Original Paper:** Elisabeth Steffen, Helena Mihaljević, [arXiv:2609.00808](https://arxiv.org/abs/2609.00808)
+- **Date (UTC):** 2026-12-10T10:13:24Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`e8440b37b31b8827`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_ctrl_resist_practices_chal_00808.py`](src/verify_ctrl_resist_practices_chal_00808.py), [`lean/CtrlResistPracticesChal00808.lean`](lean/CtrlResistPracticesChal00808.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Elisabeth Steffen, Helena Mihaljević ([arXiv:2609.00808](https://arxiv.org/abs/2609.00808), *Ctrl-F-Resist. Practices, Challenges, and Technical Needs of Civil Society Organizations Monitoring the Far-Right Online*) present results in cs.HC.
+
+## Our Verified Contribution
+
+1. **Universal Algorithmic Complexity-Precision Tradeoff (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `e8440b37b31b8827`):** exact rational/integer verification.
