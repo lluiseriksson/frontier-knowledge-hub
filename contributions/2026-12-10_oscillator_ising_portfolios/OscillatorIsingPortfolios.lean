@@ -26,7 +26,7 @@ theorem cluster_flip_boundary_edge_delta (j s1 s2 : Int) :
     (-j * ((-s1) * s2)) - (-j * (s1 * s2)) = 2 * (j * (s1 * s2)) := by
   have c2 : (2 : Int) = 1 + 1 := rfl
   rw [Int.neg_mul j, Int.neg_mul s1, Int.mul_neg j, Int.neg_neg,
-    Int.sub_eq_add_neg, Int.neg_neg, c2, Int.add_mul, Int.one_mul]
+    Int.sub_eq_add_neg, Int.neg_mul, Int.neg_neg, c2, Int.add_mul, Int.one_mul]
 
 theorem protected_bond_flip_shift (absJ j sProd : Int) :
     edgeDisagree2 absJ (-j) sProd - edgeDisagree2 absJ j sProd = 2 * (j * sProd) := by

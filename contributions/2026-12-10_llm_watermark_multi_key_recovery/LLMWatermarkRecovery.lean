@@ -44,7 +44,6 @@ theorem cauchy_schwarz_2_weights (g1 g2 : Int) :
         = (g1 * g1 + -(g1 * g2) + (-(g1 * g2) + g2 * g2)) + ((g1 * g1 + -(g1 * g1)) + (g2 * g2 + -(g2 * g2))) := by
       ac_rfl
     rw [hg, h11, h22, Int.add_zero, Int.add_zero]
-    ac_rfl
   exact Int.sub_nonneg.mp (by rw [hid]; exact hsq)
 
 theorem uniform_weights_achieve_cs_equality (g : Int) :
