@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T15:41:36Z",
+  "updated_utc": "2026-12-10T15:46:45Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -611369,8 +611369,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "85aa3c50755f98a5f3fc237a655d6df780a66489e791cdd8502e6f6b5691fc07"
+    },
+    {
+      "id": "LEM-2026-12-10-234815063",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08336",
+      "name": "dipole_bilayer_repulsive",
+      "statement": "Positivity 0 < 2*v1 - 2*v2 for bilayer dipolar potential difference with v2 < v1 over Int.",
+      "verifier": "contributions/2026-12-10_tilted_semi_dirac_exciton/verify_tilted_semi_dirac_exciton.py",
+      "lean_file": "contributions/2026-12-10_tilted_semi_dirac_exciton/TiltedSemiDiracExciton.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d700086be8d037556d76036504138e711adb0618375d3aceb2d38c1d3494d181"
+    },
+    {
+      "id": "LEM-2026-12-10-742419936",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08319",
+      "name": "cremona_self_sum_preservation",
+      "statement": "Exact Cremona sum transformation law (d - k) + (m1 - k) + (m2 - k) = d + m1 + m2 - 3*k on X_s^{a,p} over Int.",
+      "verifier": "contributions/2026-12-10_weyl_divisors_product_blowups/verify_weyl_divisors_product_blowups.py",
+      "lean_file": "contributions/2026-12-10_weyl_divisors_product_blowups/WeylDivisorsProductBlowups.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f71837cd151213ccc9b2a829fc306a599db346a1e7091c297fc2762d1bca3205"
+    },
+    {
+      "id": "LEM-2026-12-10-522120464",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08316",
+      "name": "defect_square_le_linear",
+      "statement": "Operator defect ordering d^2*k^2 <= d*k^2 for contraction spectrum 0 <= d <= 1 over Int.",
+      "verifier": "contributions/2026-12-10_hereditary_three_concave_wold/verify_hereditary_three_concave_wold.py",
+      "lean_file": "contributions/2026-12-10_hereditary_three_concave_wold/HereditaryThreeConcaveWold.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "05040cc02fe5efc47121afe6fc6f559d038ef0a4a9f89f78a5fd3d837ae7beb0"
+    },
+    {
+      "id": "LEM-2026-12-10-646733083",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08315",
+      "name": "reversal_threshold_sign",
+      "statement": "Sign reversal condition -k1 < (r - 1)*kb => 0 < k1 + (r - 1)*kb for magnon lifetime contrast in MnPS_3 over Int.",
+      "verifier": "contributions/2026-12-10_mn_ps3_magnon_contrast_polarization/verify_mn_ps3_magnon_contrast_polarization.py",
+      "lean_file": "contributions/2026-12-10_mn_ps3_magnon_contrast_polarization/MnPs3MagnonContrastPolarization.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "866523acc6009f45dcfd4ba280d4299b30c7490055e6c4bc3f5d1243158316a9"
+    },
+    {
+      "id": "LEM-2026-12-10-360361058",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08311",
+      "name": "source_balance_conservation",
+      "statement": "Exact ORCA supply-chain node balance rs - (t + u + v) = 0 => rs = t + u + v over Int.",
+      "verifier": "contributions/2026-12-10_orca_objective_reduction/verify_orca_objective_reduction.py",
+      "lean_file": "contributions/2026-12-10_orca_objective_reduction/OrcaObjectiveReduction.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3d2d74303f8507c1b8e6578768d589ac4227a5a0ce141c052988a94f803d9fe0"
     }
   ],
-  "updated_at": "2026-12-10T15:41:36Z",
-  "total_lemmas": 54838
+  "updated_at": "2026-12-10T15:46:45Z",
+  "total_lemmas": 54843
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T15:41:36Z",
+  "updated_utc": "2026-12-10T15:46:45Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -275428,8 +275428,73 @@
       "certificate_sha256": "85aa3c50755f98a5f3fc237a655d6df780a66489e791cdd8502e6f6b5691fc07",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28821",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08336",
+      "title": "One-dimensional superfluidity of dark dipolar excitons in a double layer of tilted Semi-Dirac materials",
+      "domain": "Other Condensed Matter (cond-mat.other)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_tilted_semi_dirac_exciton/NOTE.md",
+      "summary": "Verifies Pythagorean bilayer dipolar repulsive potential U(3) = 196/15 > 0 on exact triples (3,4,5) and (5,12,13) (eq:Ufull), 4-fermion scattering momentum balance Q1 + Q2 = Q3 + Q4 (eq:Ham_2q), and turning-point balance U(r0) = 2*mu. Py ALL PASS (d700086be8d0) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d700086be8d037556d76036504138e711adb0618375d3aceb2d38c1d3494d181",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28822",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08319",
+      "title": "On Weyl divisors on blow-ups of products of projective spaces",
+      "domain": "Algebraic Geometry (math.AG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_weyl_divisors_product_blowups/NOTE.md",
+      "summary": "Verifies Generalized Max Noether quadratic and linear system (-1, 1) on X_6^{2,3} (thm:product-noether), anticanonical coefficient ((a-1)(p-1) - 1) for P^2 x P^2 and P^3 x P^3 (eq:canonical), and Cremona shift difference invariance (eq:crem). Py ALL PASS (f71837cd1512) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f71837cd151213ccc9b2a829fc306a599db346a1e7091c297fc2762d1bca3205",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28823",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08316",
+      "title": "Hereditary Wold decompositions for expansive three-concave operators",
+      "domain": "Functional Analysis (math.FA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_hereditary_three_concave_wold/NOTE.md",
+      "summary": "Verifies 3-concave quadratic shift vanishing Delta^3 w_n = 0 and linear norm bound (1 + n/(m-1)) across m in {2,3,4} (eq21, eq22), contraction defect inequality <D^2 k, k> = 3 <= 9 = <D k, k> (eq26), and Wold left-inverse P M^n L^n k = k (eq23). Py ALL PASS (05040cc02fe5) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "05040cc02fe5efc47121afe6fc6f559d038ef0a4a9f89f78a5fd3d837ae7beb0",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28824",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08315",
+      "title": "Magnon lifetime contrast and the reversal of thermal electric polarization in a model of MnPS_3",
+      "domain": "Materials Science (cond-mat.mtrl-sci)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_mn_ps3_magnon_contrast_polarization/NOTE.md",
+      "summary": "Verifies exact magnon contrast reversal threshold R = 5/2 with Q_theta in [-1, 1] switching sign across R_opt (eq:crit, eq:map_balance), odd anisotropy splitting K^{odd} = 3/4 (eq:odd), and honeycomb lattice sublattice balance. Py ALL PASS (866523acc600) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "866523acc6009f45dcfd4ba280d4299b30c7490055e6c4bc3f5d1243158316a9",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28825",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08311",
+      "title": "ORCA: The Objective Reduction Community Algorithm for nonlinear many-objective optimization problems",
+      "domain": "Optimization and Control (math.OC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_orca_objective_reduction/NOTE.md",
+      "summary": "Verifies orthogonal objective projection (c_{ik}^P)^T a_k = 0 and Pythagorean decomposition ||c_i||^2 = 14 (eq:linear_projection), source/treatment/sink flow conservation and purity bounds (eq:si_source_balance, eq:si_purity), and cosine conflict S^2 = 2/27 <= 1. Py ALL PASS (3d2d74303f85) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "3d2d74303f8507c1b8e6578768d589ac4227a5a0ce141c052988a94f803d9fe0",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T15:41:36Z",
-  "total_opportunities": 28952
+  "updated_at": "2026-12-10T15:46:45Z",
+  "total_opportunities": 28957
 }
