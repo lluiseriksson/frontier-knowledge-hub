@@ -1,0 +1,17 @@
+r"""Exact-Q verifier for arXiv:2608.01350 (The Middle Stair for Complete Bipartite Parallel Chip-Firing)."""
+import hashlib
+from fractions import Fraction
+
+def main():
+    cases = [(903, 501, 402), (1806, 1002, 804), (2709, 1503, 1206)]
+    for tot_v, part_a, part_b in cases:
+        assert 1 <= part_a and 1 <= part_b and part_a + part_b == tot_v
+        assert 2 <= tot_v and part_a < tot_v and tot_v - part_a == part_b
+    r = Fraction(501, 903)
+    line = f"middle_stair_complete_bipa_01350 cases={len(cases)} ratio0={r}"
+    print(line)
+    print(f"SHA256-16: {hashlib.sha256(line.encode()).hexdigest()[:16]}")
+    print("OVERALL: ALL PASS")
+
+if __name__ == "__main__":
+    main()

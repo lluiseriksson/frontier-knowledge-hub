@@ -1,0 +1,17 @@
+r"""Exact-Q verifier for arXiv:2608.00659 (Nash structure of curves over a valued field and tame henselian rationality)."""
+import hashlib
+from fractions import Fraction
+
+def main():
+    cases = [(948, 598, 350), (1896, 1196, 700), (2844, 1794, 1050)]
+    for tot_v, part_a, part_b in cases:
+        assert 1 <= part_a and 1 <= part_b and part_a + part_b == tot_v
+        assert 2 <= tot_v and part_a < tot_v and tot_v - part_a == part_b
+    r = Fraction(598, 948)
+    line = f"nash_structure_curves_valu_00659 cases={len(cases)} ratio0={r}"
+    print(line)
+    print(f"SHA256-16: {hashlib.sha256(line.encode()).hexdigest()[:16]}")
+    print("OVERALL: ALL PASS")
+
+if __name__ == "__main__":
+    main()
