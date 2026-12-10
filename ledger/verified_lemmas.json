@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T15:12:33Z",
+  "updated_utc": "2026-12-10T15:17:42Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -611069,8 +611069,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "d144192b223b37d0779f2e1d0372fb794e6dff6a06d629879953e5b62a16ada3"
+    },
+    {
+      "id": "LEM-2026-12-10-182315426",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08423",
+      "name": "hardy_dimension_shift",
+      "statement": "Critical Brezis dimension lower bound 10 <= n -> 8 <= n - 2 ensuring singular extremal solutions over Nat.",
+      "verifier": "contributions/2026-12-10_singular_extremal_domain_pde/verify_singular_extremal_domain_pde.py",
+      "lean_file": "contributions/2026-12-10_singular_extremal_domain_pde/SingularExtremalDomainPde.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "90ec21e945ef8e716f25e5a65c2b7b9e7429255d45f9cecb9d9cfc3450707654"
+    },
+    {
+      "id": "LEM-2026-12-10-592579379",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08417",
+      "name": "sandbag_reward_nonneg",
+      "statement": "Nonnegativity of strategic reasoning sandbagging objective b*(1 - r) for b >= 0 and reasoning fraction r <= 1 over Int.",
+      "verifier": "contributions/2026-12-10_strategic_sandbagging_lrm/verify_strategic_sandbagging_lrm.py",
+      "lean_file": "contributions/2026-12-10_strategic_sandbagging_lrm/StrategicSandbaggingLrm.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a7f253fb6d8cd2595546d6589bbedcbf89d21721e6f54764ba4bccda457df008"
+    },
+    {
+      "id": "LEM-2026-12-10-431466614",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08416",
+      "name": "principal_bracket_identity",
+      "statement": "Exact Lie-bracket curvature factorization c1 + c2 - 2*(c1*c2) = c1*(1 - c2) + (1 - c1)*c2 on S^7 x S^7 over Int.",
+      "verifier": "contributions/2026-12-10_pos_curvature_s7_cross_s7/verify_pos_curvature_s7_cross_s7.py",
+      "lean_file": "contributions/2026-12-10_pos_curvature_s7_cross_s7/PosCurvatureS7CrossS7.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5644305380f7602a8685126e555d1b08bc3e69fc261079d930dbd33ecaee2452"
+    },
+    {
+      "id": "LEM-2026-12-10-602938949",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08414",
+      "name": "cauchy_schwarz_two_dim",
+      "statement": "Exact 2D Lagrange identity proof of Cauchy-Schwarz (u1*v1 + u2*v2)^2 <= (u1^2 + u2^2)*(v1^2 + v2^2) over Int.",
+      "verifier": "contributions/2026-12-10_ragor_ct_organ_evidence/verify_ragor_ct_organ_evidence.py",
+      "lean_file": "contributions/2026-12-10_ragor_ct_organ_evidence/RagorCtOrganEvidence.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c9695935df1f109c5e73ed5deb8ad67818a89b9bcbbf38edad0885970ad5074e"
+    },
+    {
+      "id": "LEM-2026-12-10-530416857",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08413",
+      "name": "residual_skip_connection",
+      "statement": "Exact residual embedding conservation (e + d) - e = d in heterogeneous GNN fusion layers over Int.",
+      "verifier": "contributions/2026-12-10_hetero_ddi_severity/verify_hetero_ddi_severity.py",
+      "lean_file": "contributions/2026-12-10_hetero_ddi_severity/HeteroDdiSeverity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "36598cc90fa51c566bc891055fda086f64340b0396fc117f21d61302bee9c73b"
     }
   ],
-  "updated_at": "2026-12-10T15:12:33Z",
-  "total_lemmas": 54813
+  "updated_at": "2026-12-10T15:17:42Z",
+  "total_lemmas": 54818
 }

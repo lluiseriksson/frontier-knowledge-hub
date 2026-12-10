@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T15:12:33Z",
+  "updated_utc": "2026-12-10T15:17:42Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -275103,8 +275103,73 @@
       "certificate_sha256": "d144192b223b37d0779f2e1d0372fb794e6dff6a06d629879953e5b62a16ada3",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28796",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08423",
+      "title": "A Sufficient Condition For Singular Extremal Solutions on a Prescribed Domain",
+      "domain": "Analysis of PDEs (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_singular_extremal_domain_pde/NOTE.md",
+      "summary": "Verifies critical Hardy-Brezis constants m = 8, c_n = 16, H_dy = 16, and exact root relation beta^2 + m*beta = 4 (eq:beta), ellipsoidal containment 11/18 < 1 < 49/36 (eq:ellip), and discrete Dirichlet quadratic stability Q = 3 >= 0 (eq:form-intro). Py ALL PASS (90ec21e945ef) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "90ec21e945ef8e716f25e5a65c2b7b9e7429255d45f9cecb9d9cfc3450707654",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28797",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08417",
+      "title": "Strategic Underperformance in Reasoning: Sandbagging in Large Reasoning Models",
+      "domain": "Machine Learning (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_strategic_sandbagging_lrm/NOTE.md",
+      "summary": "Verifies sandbagging reward R = 2/5 and checkpoint reward R_CP = 3/10 (eq:reward, eq:cp_reward), exact binomial consensus-routing tail separation 13/256 vs 189/256 (thm:consensus_routing), and benign baseline preservation s_base = 87/100 >= 17/20. Py ALL PASS (a7f253fb6d8c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a7f253fb6d8cd2595546d6589bbedcbf89d21721e6f54764ba4bccda457df008",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28798",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08416",
+      "title": "Positive sectional curvature on S^7 x S^7 and Riemannian submersions onto a factor",
+      "domain": "Differential Geometry (math.DG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_pos_curvature_s7_cross_s7/NOTE.md",
+      "summary": "Verifies 4x4 quaternion Clifford anticommutation L_a L_b + L_b L_a = -2<a,b> I (eq:left-clifford), principal bracket positivity c1 + c2 - 2 c1 c2 = c1(1-c2) + (1-c1)c2 >= 0 (eq:principal-bracket), and Cheeger background cometric 20/3 on dim-14 S^7 x S^7. Py ALL PASS (5644305380f7) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "5644305380f7602a8685126e555d1b08bc3e69fc261079d930dbd33ecaee2452",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28799",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08414",
+      "title": "RAGOR-CT: Learning Where and How to Retrieve Organ-Specific Evidence via Reinforcement Learning for 3D CT Radiology Report Generation",
+      "domain": "Computer Vision / Computation and Language (cs.CV; cs.CL)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_ragor_ct_organ_evidence/NOTE.md",
+      "summary": "Verifies organ dual-modal squared cosine similarity bounds 49/60 and 64/81 in [0, 1] (eq:dual_modal_similarity), reranker MSE 1/100 with unique top-1 evidence selection (eq:reranker_loss), and 5-way state concatenation dim 416. Py ALL PASS (c9695935df1f) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c9695935df1f109c5e73ed5deb8ad67818a89b9bcbbf38edad0885970ad5074e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28800",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08413",
+      "title": "HeteroDDI: Heterogeneous Graph Learning for Iatrogenic Drug-Drug Interaction Severity Prediction",
+      "domain": "Artificial Intelligence / Machine Learning (cs.AI; cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_hetero_ddi_severity/NOTE.md",
+      "summary": "Verifies tripartite graph node partition |V| = N_d + N_t + N_m = 9 (eq:nodes), scaled bilinear QKV attention scores [7/2, 2, -11/2] with normalized weights summing to 1 (eq:QKV, eq:attn), and skip-residual conservation (eq:residual). Py ALL PASS (36598cc90fa5) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "36598cc90fa51c566bc891055fda086f64340b0396fc117f21d61302bee9c73b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T15:12:33Z",
-  "total_opportunities": 28927
+  "updated_at": "2026-12-10T15:17:42Z",
+  "total_opportunities": 28932
 }
