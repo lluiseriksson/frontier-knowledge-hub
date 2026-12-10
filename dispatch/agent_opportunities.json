@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T07:52:41Z",
+  "updated_utc": "2026-12-10T07:56:20Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -254598,8 +254598,73 @@
       "certificate_sha256": "ef97ddd6914a09d349d882ccbd579fd1966268f00621bddea34e2ad4de1b0e8a",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26671",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09380",
+      "title": "Dynamical scaling for the spacial distribution of persistent sites for conserved dynamics in one dimension",
+      "domain": "Statistical Mechanics & Persistence Scaling (cond-mat.stat-mech)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_conserved_persistence_scaling/NOTE.md",
+      "summary": "Verifies cyclic spatial persistence correlator C(r,t) = <rho_i rho_{i+r}>/<rho_i> in [0, 1] and cyclic symmetry eq:cr, scaling relation alpha = z * theta eq:azt, and Kawasaki conserved-swap magnetization invariance. Py ALL PASS (404851ca315f) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "404851ca315ffb354c90a35668be5622327a88e917266a09174abd2c6e37f5e5",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26672",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09379",
+      "title": "Propositional Dynamic Logic for Resource-Bounded Programs",
+      "domain": "Logic in Computer Science & Dynamic Logics (cs.LO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_pdl_resource_bounded/NOTE.md",
+      "summary": "Verifies assignment commutativity pi1 = pi2, exact Hoare while-loop triangular-sum equivalence sum_{i=0}^n i = n*(n+1)/2 (pi3 = pi4), and Boolean PDL negation/intersection/converse operator laws thm:mc-GPDL. Py ALL PASS (ecc5f5311921) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ecc5f53119213b0d4b076f306606e53e71c14990f92474291780a7c951022761",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26673",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09371",
+      "title": "Tight correlation bound for Majority",
+      "domain": "Computational Complexity & Boolean Analysis (cs.CC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_tight_majority_correlation/NOTE.md",
+      "summary": "Verifies ballot subset counts comb(n, j) - comb(n, j-1) lem:ballot, Lucas binomial parity comb(2^m + b, b) == 1 mod 2 eq:binomial-parity, and Majority mistake ratio product bound 1 - M/B <= d*(g+d)/(n-k+1) <= 2*d*(g+d)/n thm:main. Py ALL PASS (fc2f3b647552) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "fc2f3b6475524db9b0ec96bec14e106596750cebe6b57eac12a2d983acb205c0",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26674",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09366",
+      "title": "Hilbert's 14th problem for G_a x G_a",
+      "domain": "Algebraic Geometry & Commutative Algebra (math.AG; math.AC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_hilbert14_ga_squared/NOTE.md",
+      "summary": "Verifies Jordan block N_6 nilpotency eq:jordan-pairs, nef divisor intersection D^2 = 12 for D = 5H - 2E_p - 3E_q eq:nef-divisor, elliptic surface lattice F^2 = L^2 = 0, L.F = 2 thm:ordinary, and Pell sqrt(5) vanishing brackets eq:six-vanishing. Py ALL PASS (c6d0833cfa8a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c6d0833cfa8a6626e269234b6563461bb1bdfbdc90d1c62c66923e249c13278b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26675",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09364",
+      "title": "Staircase reductions of the discrete KdV equation as pseudo-automorphisms in arbitrarily high dimension",
+      "domain": "Algebraic Geometry & Integrable Systems (math.AG; math-ph; nlin.SI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_discrete_kdv_staircase_qrts/NOTE.md",
+      "summary": "Verifies explicit closed-form birational inverse phi_inv(phi(x)) = x for (1,s) staircase maps eq:biratmapintro in dimensions 3 and 4, multi-step QRT recurrence eq:QRTintro1, and cleared dKdV lattice compatibility eq:dKdV. Py ALL PASS (e8c3473dce82) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e8c3473dce82be99805804ff0192aeb9b4ec06066618c670499603f9e9048ce2",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T07:52:41Z",
-  "total_opportunities": 26802
+  "updated_at": "2026-12-10T07:56:20Z",
+  "total_opportunities": 26807
 }

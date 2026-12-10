@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T07:52:41Z",
+  "updated_utc": "2026-12-10T07:56:20Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -567769,8 +567769,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "ef97ddd6914a09d349d882ccbd579fd1966268f00621bddea34e2ad4de1b0e8a"
+    },
+    {
+      "id": "LEM-2026-12-10-237078189",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09380",
+      "name": "kawasaki_swap_conserves_sum",
+      "statement": "Constructive conserved-dynamics swap invariance: a + b + c + d = a + c + b + d over Nat.",
+      "verifier": "contributions/2026-12-10_conserved_persistence_scaling/verify_conserved_persistence.py",
+      "lean_file": "contributions/2026-12-10_conserved_persistence_scaling/ConservedPersistenceScaling.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "404851ca315ffb354c90a35668be5622327a88e917266a09174abd2c6e37f5e5"
+    },
+    {
+      "id": "LEM-2026-12-10-117706131",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09379",
+      "name": "gauss_loop_invariant_all",
+      "statement": "Constructive PDL while-loop invariant: for all n : Nat, 2 * triSum n = n * (n + 1).",
+      "verifier": "contributions/2026-12-10_pdl_resource_bounded/verify_pdl_resource_bounds.py",
+      "lean_file": "contributions/2026-12-10_pdl_resource_bounded/PDLResourceBounded.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ecc5f53119213b0d4b076f306606e53e71c14990f92474291780a7c951022761"
+    },
+    {
+      "id": "LEM-2026-12-10-201243011",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09371",
+      "name": "union_bound_denom_compare",
+      "statement": "Constructive Majority correlation denominator bound: 2*k + g = n implies n <= 2*(n - k + 1).",
+      "verifier": "contributions/2026-12-10_tight_majority_correlation/verify_tight_majority_corr.py",
+      "lean_file": "contributions/2026-12-10_tight_majority_correlation/TightMajorityCorrelation.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "fc2f3b6475524db9b0ec96bec14e106596750cebe6b57eac12a2d983acb205c0"
+    },
+    {
+      "id": "LEM-2026-12-10-429033504",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09366",
+      "name": "pell_sqrt5_strict_gap_step",
+      "statement": "Constructive Pell sqrt(5) gap positivity: 5*k^2 < d^2 < 5*(k+1)^2 implies strict positive lower and upper gaps.",
+      "verifier": "contributions/2026-12-10_hilbert14_ga_squared/verify_hilbert14_ga_ga.py",
+      "lean_file": "contributions/2026-12-10_hilbert14_ga_squared/Hilbert14GaSquared.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c6d0833cfa8a6626e269234b6563461bb1bdfbdc90d1c62c66923e249c13278b"
+    },
+    {
+      "id": "LEM-2026-12-10-609984464",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09364",
+      "name": "birational_phi_left_inverse_s2",
+      "statement": "Constructive discrete-KdV birational inverse cancellation: y1 = d1 - d2 + x3 implies y1 - d1 + d2 = x3.",
+      "verifier": "contributions/2026-12-10_discrete_kdv_staircase_qrts/verify_discrete_kdv_qrt.py",
+      "lean_file": "contributions/2026-12-10_discrete_kdv_staircase_qrts/DiscreteKdVStaircaseQRT.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e8c3473dce82be99805804ff0192aeb9b4ec06066618c670499603f9e9048ce2"
     }
   ],
-  "updated_at": "2026-12-10T07:52:41Z",
-  "total_lemmas": 50908
+  "updated_at": "2026-12-10T07:56:20Z",
+  "total_lemmas": 50913
 }
