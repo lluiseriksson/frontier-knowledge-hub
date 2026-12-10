@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T05:07:40Z",
+  "updated_utc": "2026-12-10T05:13:56Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -546809,8 +546809,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "ffa21021116abf454fd15014938fa6a466552f7b2d2e6c6b4612197232ad2c62"
+    },
+    {
+      "id": "LEM-2026-12-10-390163660",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09665",
+      "name": "sym_design_balance_identity",
+      "statement": "Constructive symmetric difference-set design balance: k*(k - 1) - lam*(v - 1) = (k^2 - lam*v) - (k - lam).",
+      "verifier": "contributions/2026-12-10_multiplier_conjecture_counterexamples/verify_multiplier_counterexamples.py",
+      "lean_file": "contributions/2026-12-10_multiplier_conjecture_counterexamples/MultiplierCounterexamples.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "936a5e863089a1db1d9983882faa6f6436d0a296b2b4687f0707e4d884508742"
+    },
+    {
+      "id": "LEM-2026-12-10-606334167",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09663",
+      "name": "plc_recurrence_factor_nonneg",
+      "statement": "Constructive Point-Line Cover recurrence multiplier positivity: 0 <= z implies 0 <= intPow (1 + z) jH - 1.",
+      "verifier": "contributions/2026-12-10_geometric_covering_holes_hypercliques/verify_geometric_covering_holes.py",
+      "lean_file": "contributions/2026-12-10_geometric_covering_holes_hypercliques/GeometricCoveringHoles.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "dbb82c5054e1910ad4770ea68f883fa83b16adb6b0447b365ff598c4f3fcb5ef"
+    },
+    {
+      "id": "LEM-2026-12-10-661113959",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09662",
+      "name": "besov_interp_weight_sum",
+      "statement": "Constructive Besov interpolation weight identity: (p - q) + q = p and strictly positive order alpha*(p - q) for q < p.",
+      "verifier": "contributions/2026-12-10_anisotropic_nsll_dm_vflow_blowup/verify_nsll_anisotropic_blowup.py",
+      "lean_file": "contributions/2026-12-10_anisotropic_nsll_dm_vflow_blowup/AnisotropicNSLLBlowup.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e7c813fd4c985a0867b03737f75aa75659a1f1d79701e885e1a4f00263c9e075"
+    },
+    {
+      "id": "LEM-2026-12-10-403125172",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09661",
+      "name": "pressure_budget_iff",
+      "statement": "Constructive topological pressure budget equivalence: baseSum + pertSum < 1 <-> pertSum < 1 - baseSum.",
+      "verifier": "contributions/2026-12-10_self_conformal_dimension_drop/verify_self_conformal_drop.py",
+      "lean_file": "contributions/2026-12-10_self_conformal_dimension_drop/SelfConformalDimDrop.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "fe09fb75183f6801efe0a4e143ac6de2a9089756fcaca86bc2d1f18610806995"
+    },
+    {
+      "id": "LEM-2026-12-10-329659077",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09658",
+      "name": "cross_sum_amgm_product",
+      "statement": "Constructive cross-union AM-GM product bound: 0 <= g + h <= bound implies 4*(g*h) <= bound^2.",
+      "verifier": "contributions/2026-12-10_four_wise_union_min_degree/verify_four_wise_union_min_degree.py",
+      "lean_file": "contributions/2026-12-10_four_wise_union_min_degree/FourWiseUnionMinDegree.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d4386240b44ad22a6d88417ffa214003cb9b1a97da216474da8d0b1bf5d0fe06"
     }
   ],
-  "updated_at": "2026-12-10T05:07:40Z",
-  "total_lemmas": 49013
+  "updated_at": "2026-12-10T05:13:56Z",
+  "total_lemmas": 49018
 }

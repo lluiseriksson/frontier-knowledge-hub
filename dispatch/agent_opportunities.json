@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T05:07:40Z",
+  "updated_utc": "2026-12-10T05:13:56Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -245093,8 +245093,73 @@
       "certificate_sha256": "ffa21021116abf454fd15014938fa6a466552f7b2d2e6c6b4612197232ad2c62",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25666",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09665",
+      "title": "Five infinite families of counterexamples to the multiplier conjecture",
+      "domain": "Combinatorics & Algebraic Design Theory, Difference Sets (math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_multiplier_conjecture_counterexamples/NOTE.md",
+      "summary": "Verifies smallest counterexample (765, 192, 48) in Z_3^2 x Z_85 (k(k-1)=lambda(v-1)=36672, n=144, 2|n, 2 nmid v, gcd=9), Ionin parameter lifting, and arithmetic coprimality tau*mu | Q-1. Py ALL PASS (936a5e863089) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "936a5e863089a1db1d9983882faa6f6436d0a296b2b4687f0707e4d884508742",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25667",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09663",
+      "title": "Exact Geometric Covering via Holes and Hypercliques",
+      "domain": "Computational Geometry & Exact Algorithms, Cover Polynomials (cs.CG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_geometric_covering_holes_hypercliques/NOTE.md",
+      "summary": "Verifies exact equivalence of brute-force, inclusion-exclusion, and 3-partite hole trace tr(M_AB * M_BC * M_CA) cover polynomials, eq:plc-recurrence, and Fano 6/7 exponent gain. Py ALL PASS (dbb82c5054e1) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "dbb82c5054e1910ad4770ea68f883fa83b16adb6b0447b365ff598c4f3fcb5ef",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25668",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09662",
+      "title": "Blow-up criteria in anisotropic Lebesgue spaces for the three-dimensional incompressible Navier--Stokes--Landau--Lifshitz system with Dzyaloshinskii--Moriya interaction and V-flow",
+      "domain": "Analysis of PDEs, Anisotropic Navier-Stokes-Landau-Lifshitz Blow-up (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_anisotropic_nsll_dm_vflow_blowup/NOTE.md",
+      "summary": "Verifies anisotropic scaling hyperplanes for P (kappa=8/5 at (3,4,6)), grad P (kappa=24/23 at (2,3,4)), d3 P endpoint gamma=alpha=3/k, and GN/Besov interpolation weights. Py ALL PASS (e7c813fd4c98) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e7c813fd4c985a0867b03737f75aa75659a1f1d79701e885e1a4f00263c9e075",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25669",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09661",
+      "title": "Arbitrary dimension drop of self-conformal attractors on the line",
+      "domain": "Dynamical Systems & Fractal Geometry, Self-Conformal IFS (math.DS)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_self_conformal_dimension_drop/NOTE.md",
+      "summary": "Verifies exact binomial pressure perturbation tail (N+B)^k - N^k, rational witness M*(r_v/D)^2 = 5/4 > 1 vs upper pressure < 1, and uniform c_min < c_max < 1 brackets. Py ALL PASS (fe09fb75183f) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "fe09fb75183f6801efe0a4e143ac6de2a9089756fcaca86bc2d1f18610806995",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25670",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09658",
+      "title": "The Minimum Degree of Four-wise Union Families",
+      "domain": "Extremal Combinatorics & Boolean Fourier Analysis, Union Families (math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_four_wise_union_min_degree/NOTE.md",
+      "summary": "Verifies extremal B_Z realization of Daykin's 4-wise union min-degree bound 2^{n-5} and Brace-Daykin 6*2^{n-5} for n=5,6,7, Parseval 3/16, Frankl refinement r+6 < 2*(r+2), and AM-GM cross-product. Py ALL PASS (d4386240b44a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d4386240b44ad22a6d88417ffa214003cb9b1a97da216474da8d0b1bf5d0fe06",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T05:07:40Z",
-  "total_opportunities": 25797
+  "updated_at": "2026-12-10T05:13:56Z",
+  "total_opportunities": 25802
 }
