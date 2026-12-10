@@ -1,0 +1,11 @@
+# Sweep #26790 — On the legitimacy of causal mediation analysis for environmental mixtures using latent exposure models (`arXiv:2612.09334`, Cycle #2999)
+
+- **Date:** 2026-12-10
+- **Paper:** *On the legitimacy of causal mediation analysis for environmental mixtures using latent exposure models*, `arXiv:2612.09334` (`Statistical Methodology & Environmental Epidemiology (stat.ME; stat.AP)`)
+- **Contribution:** [#24144 — `contributions/2026-12-10_latent_mediation_env_mixtures/NOTE.md`](../contributions/2026-12-10_latent_mediation_env_mixtures/NOTE.md)
+- **Opportunity ID:** `OPP-2026-12-10-26695` | **Verifier SHA-256:** `f65077d004f54da635f99e84d6cdc996d16ae1641ef61335802c1f50c377ecf3`
+- **Verification:** **CLEAN PASS** — `python -W error verify_latent_mediation.py` -> `CHECKS=3`, `OVERALL: ALL PASS`; `lean -DwarningAsError=true LatentMediationEnvMixtures.lean` -> `20` theorems, `0` sorry, `ALL_ZERO_BAD`.
+
+## Key Findings & Results Verified
+- Verified 3 exact-Q suites covering 3x3 orthogonal projection onto col(Lambda)^perp, latent exposure annihilation, and counterfactual TE decomposition
+- Formalized 20 Init-only Lean 4.36.0 theorems including projector_annihilates_vec_x, factor_model_projected_invariant, and projector_idempotent_2d_00 (ALL_ZERO_BAD)

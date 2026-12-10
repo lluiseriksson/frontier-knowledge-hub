@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T08:18:47Z",
+  "updated_utc": "2026-12-10T08:23:54Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -568009,8 +568009,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "48ec29c8651a9b675589980b6d401e7cd69d1fab4534d3920cccbb207930902a"
+    },
+    {
+      "id": "LEM-2026-12-10-428363677",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09339",
+      "name": "bipartite_normalized_spread",
+      "statement": "Constructive weighted spectral spread identity: s*M - (S - s)*(-M) = S*M over Int.",
+      "verifier": "contributions/2026-12-10_weighted_spectral_spread/verify_weighted_spread.py",
+      "lean_file": "contributions/2026-12-10_weighted_spectral_spread/WeightedSpectralSpread.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "748f30713ff4376800db5505f1f1d3f2eb8d7ce2b1959509cbe03b9bdb6195af"
+    },
+    {
+      "id": "LEM-2026-12-10-944133776",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09337",
+      "name": "relu_sub_upper",
+      "statement": "Constructive ReLU 1-Lipschitz upper bound: relu x - relu y <= |x - y| over Int.",
+      "verifier": "contributions/2026-12-10_transformer_functional_minimax/verify_transformer_minimax.py",
+      "lean_file": "contributions/2026-12-10_transformer_functional_minimax/TransformerFunctionalMinimax.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "15bd9fcc72214348035cb1d4bf12d8a908e1c5732bd5103f5622ce26cd586b54"
+    },
+    {
+      "id": "LEM-2026-12-10-791905348",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09336",
+      "name": "cut_budget_unit_m_identity",
+      "statement": "Constructive shear-cut boundary identity: (1 - th^2) + (1 + th)^2 = 2*(1 + th) over Int.",
+      "verifier": "contributions/2026-12-10_two_layer_water_waves/verify_two_layer_waves.py",
+      "lean_file": "contributions/2026-12-10_two_layer_water_waves/TwoLayerWaterWaves.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "99012d946b4c11c4e614786f744e55949e6f5c664dba17a26284e2cbe54d7382"
+    },
+    {
+      "id": "LEM-2026-12-10-179507242",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09335",
+      "name": "betting_factor_nonneg",
+      "statement": "Constructive online e-process factor lower bound: 0 <= S*S + lam*(fy - eps) for 0 <= lam <= S and 0 <= fy, eps <= S.",
+      "verifier": "contributions/2026-12-10_tribet_e_values/verify_tribet_evalues.py",
+      "lean_file": "contributions/2026-12-10_tribet_e_values/TriBetEValues.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1ae72c130c28a4227a2127dd7490bb0e0f281e785d8ddb9a2dafe941b718788a"
+    },
+    {
+      "id": "LEM-2026-12-10-235968189",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09334",
+      "name": "factor_model_projected_invariant",
+      "statement": "Constructive latent-factor annihilation: p1*l1 + p2*l2 = 0 implies P_perp(Gamma C + Lambda L + delta) = P_perp(Gamma C + delta) over Int.",
+      "verifier": "contributions/2026-12-10_latent_mediation_env_mixtures/verify_latent_mediation.py",
+      "lean_file": "contributions/2026-12-10_latent_mediation_env_mixtures/LatentMediationEnvMixtures.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f65077d004f54da635f99e84d6cdc996d16ae1641ef61335802c1f50c377ecf3"
     }
   ],
-  "updated_at": "2026-12-10T08:18:47Z",
-  "total_lemmas": 50928
+  "updated_at": "2026-12-10T08:23:54Z",
+  "total_lemmas": 50933
 }

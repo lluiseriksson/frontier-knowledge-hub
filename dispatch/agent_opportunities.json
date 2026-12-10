@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T08:18:47Z",
+  "updated_utc": "2026-12-10T08:23:54Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -254858,8 +254858,73 @@
       "certificate_sha256": "48ec29c8651a9b675589980b6d401e7cd69d1fab4534d3920cccbb207930902a",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26691",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09339",
+      "title": "Phase Transitions in Maximum Weighted Spectral Spread",
+      "domain": "Combinatorics & Spectral Graph Theory (math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_weighted_spectral_spread/NOTE.md",
+      "summary": "Verifies weighted spectral spread normalization eq:weights-normalized, bipartite complete K_{n/2,n/2} threshold s*lam1 - (1-s)*lam_n <= n/2 thm:bipartite, algebraic roots for S(s) & G(s) eq:main-phase-value, and feasible domain eq:domain-N. Py ALL PASS (748f30713ff4) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "748f30713ff4376800db5505f1f1d3f2eb8d7ce2b1959509cbe03b9bdb6195af",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26692",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09337",
+      "title": "Minimax-Optimal Transformer Classification for Functional Data with a Dense-Sparse Phase Transition",
+      "domain": "Machine Learning & Functional Data Classification (stat.ML; cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_transformer_functional_minimax/NOTE.md",
+      "summary": "Verifies transformer attention convex aggregation bounds eq:transformer, ReLU non-expansiveness and norm contraction ||sigma(x)|| <= ||x|| eq:f, and minimax dense-vs-sparse rate ordering. Py ALL PASS (15bd9fcc7221) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "15bd9fcc72214348035cb1d4bf12d8a908e1c5732bd5103f5622ce26cd586b54",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26693",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09336",
+      "title": "Two Growing Modes and Intersecting Spectral Figure Eights in Two-Layer Water Waves",
+      "domain": "Analysis of PDEs & Fluid Dynamics (math.AP; physics.flu-dyn)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_two_layer_water_waves/NOTE.md",
+      "summary": "Verifies shear-cut quadratic budget eq:cut-budget and exact boundary identity (1 - th^2) + (1 + th)^2 = 2*(1 + th), gain scale positivity T_0 = (9+6z)/(32L^2) th:gain, and 2D Euler incompressibility/vorticity balance eq:euler. Py ALL PASS (99012d946b4c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "99012d946b4c11c4e614786f744e55949e6f5c664dba17a26284e2cbe54d7382",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26694",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09335",
+      "title": "TriBet: Relative E-values for Online Machine-generated Text Detection",
+      "domain": "Online Learning, AI & Sequential Testing (cs.LG; cs.AI; stat.ML)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_tribet_e_values/NOTE.md",
+      "summary": "Verifies online wealth process nonnegativity W_t = W_{t-1}*(1 + lam*(f - eps)) >= 0 eq:ons_wealth, Vovk-Wang calibrator 4*e^2*p = 1 on dyadic square p-values lem:vovk_valid, and symmetric shift permutation invariance lem:perm_invariance. Py ALL PASS (1ae72c130c28) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "1ae72c130c28a4227a2127dd7490bb0e0f281e785d8ddb9a2dafe941b718788a",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26695",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09334",
+      "title": "On the legitimacy of causal mediation analysis for environmental mixtures using latent exposure models",
+      "domain": "Statistical Methodology & Environmental Epidemiology (stat.ME; stat.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_latent_mediation_env_mixtures/NOTE.md",
+      "summary": "Verifies orthogonal complement projector P_perp = I - u u^T/||u||^2 idempotence and col(Lambda) annihilation eq:projected-cov-restriction, latent factor L cancellation in P_perp X eq:linear-model, and counterfactual TE = NDE + NIE eq:effects. Py ALL PASS (f65077d004f5) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f65077d004f54da635f99e84d6cdc996d16ae1641ef61335802c1f50c377ecf3",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T08:18:47Z",
-  "total_opportunities": 26822
+  "updated_at": "2026-12-10T08:23:54Z",
+  "total_opportunities": 26827
 }
