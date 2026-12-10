@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T12:56:21Z",
+  "updated_utc": "2026-12-10T13:02:29Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -599839,8 +599839,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "b2eac6742eedcaa3c4eca7741e30412e0d2db7bdeb990b33cdfcde9d7fc02372"
+    },
+    {
+      "id": "LEM-2026-12-10-301671811",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08796",
+      "name": "lagrange_two_cloud_cs_identity",
+      "statement": "Exact two-cloud Cauchy-Schwarz identity 2*(a^2 + b^2) - (a + b)^2 = (a - b)^2 over Int.",
+      "verifier": "contributions/2026-12-10_lrd_balmer_paschen/verify_lrd_balmer_paschen.py",
+      "lean_file": "contributions/2026-12-10_lrd_balmer_paschen/LrdBalmerPaschen.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d361814dafa0973e6c7df3220f1fd889f928e0ccf50e0e197f48689313526f3e"
+    },
+    {
+      "id": "LEM-2026-12-10-319335002",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08788",
+      "name": "sandwich_norm_inclusion",
+      "statement": "Standard normal structure dimension lower bound 6 <= n*(n - 1) for all n >= 3 over Nat.",
+      "verifier": "contributions/2026-12-10_leavitt_gln_normal/verify_leavitt_gln_normal.py",
+      "lean_file": "contributions/2026-12-10_leavitt_gln_normal/LeavittGlnNormal.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "fa7007ba58872174f203523dc42b9862c35b6f8e492084edba78f0a7ff3b0409"
+    },
+    {
+      "id": "LEM-2026-12-10-536861185",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08785",
+      "name": "d_graph_strict_chain",
+      "statement": "Verified strict integer-cleared chain 3 < 10/3 < 4 separating failed skew/total vs fractional zero forcing.",
+      "verifier": "contributions/2026-12-10_fractional_zero_forcing/verify_fractional_zero_forcing.py",
+      "lean_file": "contributions/2026-12-10_fractional_zero_forcing/FractionalZeroForcing.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "eea728863e41a11e4d1d4d8972cc134737e62f1de7353adf4639ca37fa55db23"
+    },
+    {
+      "id": "LEM-2026-12-10-638427900",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08784",
+      "name": "equilibrium_eigenfunction_annihilated",
+      "statement": "Constant eigenfunction annihilation lam*(p1*1 + p2*1 - 1) = 0 under stochastic downward kernel p1 + p2 = 1 over Int.",
+      "verifier": "contributions/2026-12-10_jack_diffusion_duality/verify_jack_diffusion_duality.py",
+      "lean_file": "contributions/2026-12-10_jack_diffusion_duality/JackDiffusionDuality.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f1e8de125b63c452ad10db6c508da0ecb97d3b6509616847f0ff73503f735ae4"
+    },
+    {
+      "id": "LEM-2026-12-10-740088188",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08781",
+      "name": "kripke_k_sound",
+      "statement": "Constructive Boolean propositional kernel (!(p && (!p || q)) || q) = true in ModalHolEmbeddings.",
+      "verifier": "contributions/2026-12-10_modal_hol_embeddings/verify_modal_hol_embeddings.py",
+      "lean_file": "contributions/2026-12-10_modal_hol_embeddings/ModalHolEmbeddings.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "17e3dda404757d4f84fa731088314dad76caa08a2124d70985688ab5b3c26399"
     }
   ],
-  "updated_at": "2026-12-10T12:56:21Z",
-  "total_lemmas": 53803
+  "updated_at": "2026-12-10T13:02:29Z",
+  "total_lemmas": 53808
 }

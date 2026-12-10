@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T12:56:21Z",
+  "updated_utc": "2026-12-10T13:02:29Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -269538,8 +269538,73 @@
       "certificate_sha256": "b2eac6742eedcaa3c4eca7741e30412e0d2db7bdeb990b33cdfcde9d7fc02372",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28231",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08796",
+      "title": "Balmer Degeneracies and Paschen Diagnostics in Little Red Dots",
+      "domain": "Astrophysics of Galaxies (astro-ph.GA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_lrd_balmer_paschen/NOTE.md",
+      "summary": "Verifies exact Poisson diagnostic R_2(T) = 2*p_0(0)*p_0(2)/p_0(1)^2 = 1 eq:R2_def, inhomogeneous two-cloud Cauchy-Schwarz separation R_2 > 1, and Girsanov escape-fraction monotonicity eq:girsanov_weights. Py ALL PASS (d361814dafa0) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d361814dafa0973e6c7df3220f1fd889f928e0ccf50e0e197f48689313526f3e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28232",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08788",
+      "title": "General linear groups over Leavitt path algebras: Normal structure and isomorphisms",
+      "domain": "Rings and Algebras (math.RA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_leavitt_gln_normal/NOTE.md",
+      "summary": "Verifies 3x3 elementary transvection Steinberg commutator [t_{01}(a), t_{12}(b)] = t_{02}(a*b) cor:finite, diagonal congruence conjugation invariance eq:sand, and relative Bezout unimodularity lem:relative-stable-rank. Py ALL PASS (fa7007ba5887) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "fa7007ba58872174f203523dc42b9862c35b6f8e492084edba78f0a7ff3b0409",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28233",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08785",
+      "title": "On two open problems concerning fractional zero forcing",
+      "domain": "Combinatorics (math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_fractional_zero_forcing/NOTE.md",
+      "summary": "Verifies strict separation ft(D) = M(D) = 3 < Z^*(D) = 10/3 < Z(D) = 4 thm:main, G_{r,s} family E:thm:intro-main, complete-graph primal-dual LP equality Z^*(K_n) = n/2 eq:primal/eq:dual, and fort lifting. Py ALL PASS (eea728863e41) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "eea728863e41a11e4d1d4d8972cc134737e62f1de7353adf4639ca37fa55db23",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28234",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08784",
+      "title": "Duality of an infinite-dimensional diffusion with the Jack parameter",
+      "domain": "Probability / Representation Theory (math.PR; math.RT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_jack_diffusion_duality/NOTE.md",
+      "summary": "Verifies Jack Plancherel hook-length dimension normalization thm:duality, admissible z-measure shifted-content positivity eq:admissible, and normalized Markov generator duality AF_eta = 0 on equilibrium eq:normalized-generator. Py ALL PASS (f1e8de125b63) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f1e8de125b63c452ad10db6c508da0ecb97d3b6509616847f0ff73503f735ae4",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28235",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08781",
+      "title": "Sound and Complete Calculi for Deep and Shallow Embeddings of Modal Logics in HOL",
+      "domain": "Logic in Computer Science / Logic (cs.LO; math.LO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_modal_hol_embeddings/NOTE.md",
+      "summary": "Verifies exhaustive K-axiom validity across all 16 two-world Kripke frames lem:schemasound, reflexive/transitive correspondence for T and 4 thm:faithful, and exact S5 (=2) / KD45 (=4) frame counts. Py ALL PASS (17e3dda40475) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "17e3dda404757d4f84fa731088314dad76caa08a2124d70985688ab5b3c26399",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T12:56:21Z",
-  "total_opportunities": 28362
+  "updated_at": "2026-12-10T13:02:29Z",
+  "total_opportunities": 28367
 }
