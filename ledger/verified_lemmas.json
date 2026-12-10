@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T07:56:20Z",
+  "updated_utc": "2026-12-10T08:06:05Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -567829,8 +567829,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "e8c3473dce82be99805804ff0192aeb9b4ec06066618c670499603f9e9048ce2"
+    },
+    {
+      "id": "LEM-2026-12-10-936980039",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09362",
+      "name": "minimal_turan_identity",
+      "statement": "Constructive Gegenbauer Turan identity: c1(lam,z)^2 - c0(lam,z)*c2(lam,z) = lam*(1 + 2*(lam-1)*z^2) over Int.",
+      "verifier": "contributions/2026-12-10_gegenbauer_turan_schur/verify_gegenbauer_turan.py",
+      "lean_file": "contributions/2026-12-10_gegenbauer_turan_schur/GegenbauerTuranSchur.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "889759947dcdf1c779669f355724ba2a16967c1529f388ca352f7b93674c4360"
+    },
+    {
+      "id": "LEM-2026-12-10-355345258",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09358",
+      "name": "lse_pointwise_loss_expansion",
+      "statement": "Constructive LSE loss identity: (fh - (fs + xi))^2 - xi^2 = (fh - fs)^2 - 2*xi*(fh - fs) over Int.",
+      "verifier": "contributions/2026-12-10_sup_norm_lse_nonparam/verify_sup_norm_lse.py",
+      "lean_file": "contributions/2026-12-10_sup_norm_lse_nonparam/SupNormLSENonparam.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d041571c6e6e21a63eaabca59956a92f51d55001e35753a9f0832eebc6ed4d29"
+    },
+    {
+      "id": "LEM-2026-12-10-889302475",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09357",
+      "name": "ema_error_contraction",
+      "statement": "Constructive EMA step contraction: 5*kStar - (4*k + kStar) = 4*(kStar - k) over Int.",
+      "verifier": "contributions/2026-12-10_sibling_action_search_trees/verify_sibling_action_trees.py",
+      "lean_file": "contributions/2026-12-10_sibling_action_search_trees/SiblingActionSearchTrees.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "29dcd7f24918c3d7b1f1fbaf81d1d47a1474937ad3601db31df481471761cfd6"
+    },
+    {
+      "id": "LEM-2026-12-10-895293419",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09355",
+      "name": "sumSqBefore_formula",
+      "statement": "Constructive sum of squares identity: for all n : Nat, 6 * sumSqBefore (n + 1) = n * (n + 1) * (2 * n + 1).",
+      "verifier": "contributions/2026-12-10_burr_erdos_perturbed_fs/verify_burr_erdos_perturbed.py",
+      "lean_file": "contributions/2026-12-10_burr_erdos_perturbed_fs/BurrErdosPerturbedFS.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ff8d5cbb06afd78722e048d4bc7ee4450512d3bbd6958362b4b6ef976f7f4b7b"
+    },
+    {
+      "id": "LEM-2026-12-10-866555721",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09354",
+      "name": "metric_two_bond_det_id",
+      "statement": "Constructive quantum-metric bond determinant identity: det(K) = t1*t2*(x1*y2 - x2*y1)^2 over Int.",
+      "verifier": "contributions/2026-12-10_dephasing_quantum_distance/verify_dephasing_quantum_dist.py",
+      "lean_file": "contributions/2026-12-10_dephasing_quantum_distance/DephasingQuantumDistance.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "7e0fdb4312899e5a6f22fed3d4c443075bb36ee6f947f025a7a85d9893dc3f46"
     }
   ],
-  "updated_at": "2026-12-10T07:56:20Z",
-  "total_lemmas": 50913
+  "updated_at": "2026-12-10T08:06:05Z",
+  "total_lemmas": 50918
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T07:56:20Z",
+  "updated_utc": "2026-12-10T08:06:05Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -254663,8 +254663,73 @@
       "certificate_sha256": "e8c3473dce82be99805804ff0192aeb9b4ec06066618c670499603f9e9048ce2",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26676",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09362",
+      "title": "Schur Stability of Gegenbauer Turan Expressions",
+      "domain": "Complex Variables & Combinatorics (math.CV; math.CA; math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_gegenbauer_turan_schur/NOTE.md",
+      "summary": "Verifies Gegenbauer polynomial recurrence Gegen+poly+rec for C_0..C_6, parity C_k(-z) = (-1)^k C_k(z), minimal Turan identity C_1^2 - C_0 C_2 = lam*(1 + 2*(lam-1)*z^2) eq:minimal, thm:main vs thm:reverse sign flip, and partition dominance cor:dominance. Py ALL PASS (889759947dcd) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "889759947dcdf1c779669f355724ba2a16967c1529f388ca352f7b93674c4360",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26677",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09358",
+      "title": "Sup-norm convergence rates of nonparametric least squares estimators via local perturbations",
+      "domain": "Statistics Theory & Nonparametric Regression (math.ST; cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_sup_norm_lse_nonparam/NOTE.md",
+      "summary": "Verifies empirical LSE squared-loss expansion ||f_hat - Y||_2^2 - ||f* - Y||_2^2 = ||f_hat - f*||_2^2 - 2<xi, f_hat - f*>, Cauchy-Schwarz empirical norm inequality, sup-norm bias-variance triangle bound eq:upper_sieve_class, and Holder(1,L) Lipschitz stability. Py ALL PASS (d041571c6e6e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d041571c6e6e21a63eaabca59956a92f51d55001e35753a9f0832eebc6ed4d29",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26678",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09357",
+      "title": "Learning Multi-Turn Search with Sibling Action Values in Partial Trees",
+      "domain": "Artificial Intelligence & Tree Search RL (cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_sibling_action_search_trees/NOTE.md",
+      "summary": "Verifies sibling order preservation I_i - I_j = C(s_i) - C(s_j) eq:sibling-order, tree-backup averaging eq:node-val, EMA contraction kappa_{t+1} = 0.8 kappa_t + 0.2 kappa_t^* eq:fit, and zero-sum baseline advantage + [0.8, 1.28] GRPO clipping eq:base-adv. Py ALL PASS (29dcd7f24918) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "29dcd7f24918c3d7b1f1fbaf81d1d47a1474937ad3601db31df481471761cfd6",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26679",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09355",
+      "title": "A solution to a problem of Burr and Erdos on perturbed sequences",
+      "domain": "Number Theory & Additive Combinatorics (math.NT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_burr_erdos_perturbed_fs/NOTE.md",
+      "summary": "Verifies exact telescopic square-sum identity sum_{i<k} i^2 = (k-1)k(2k-1)/6 for Burr-Erdos perturbed sequence r_k - sum_{i<k} r_i, Brown gap-completeness FS(R) interval cover lem:gaps, and AP extension under finite sums lem:extend. Py ALL PASS (ff8d5cbb06af) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ff8d5cbb06afd78722e048d4bc7ee4450512d3bbd6958362b4b6ef976f7f4b7b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26680",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09354",
+      "title": "Dephasing Records Quantum Distance",
+      "domain": "Mesoscale & Nanoscale Condensed Matter Physics (cond-mat.mes-hall)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_dephasing_quantum_distance/NOTE.md",
+      "summary": "Verifies Haldane-like band vector gap floor d_z = 3 + cos(...) + cos(...) >= 1 eq:band-model, symmetric Landauer-Buttiker Kirchhoff current conservation eq:kirchhoff, Joule power nonnegativity, and quantum metric moment PSD/CS eq:metric-moment. Py ALL PASS (7e0fdb431289) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "7e0fdb4312899e5a6f22fed3d4c443075bb36ee6f947f025a7a85d9893dc3f46",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T07:56:20Z",
-  "total_opportunities": 26807
+  "updated_at": "2026-12-10T08:06:05Z",
+  "total_opportunities": 26812
 }
