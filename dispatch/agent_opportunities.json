@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T20:36:32Z",
+  "updated_utc": "2026-12-10T20:44:58Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -284023,8 +284023,73 @@
       "certificate_sha256": "4fd4523fc2aa00318d871f1d1d8f1aeb8a978eb34ee0c6208bfda17cec291561",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-29756",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15455",
+      "title": "A Constant-Competitive Algorithm for Online Metric Matching on the Line with o(log n) Amortized Recourse",
+      "domain": "Data Structures and Algorithms (cs.DS)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_omm_line_recourse_matching/NOTE.md",
+      "summary": "Verifies disjoint optimal matching superadditivity OPT(R1)+OPT(R2) <= OPT(R1 union R2) (eq:opt-disjoint), (3+eps)-competitive line matching sequence bounds (eq:competitive-ratio), and augmenting-path symmetric-difference cardinality update (eq:rm-aux-update). Py ALL PASS (365302702bd3) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "365302702bd384e1ad19b0627c40730ade9da807b06dbf47c7c1daf84d470519",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-29757",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15454",
+      "title": "Chiral tuning of the Tavis-Cummings model to protect geometric phases against dissipation",
+      "domain": "Quantum Physics (quant-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_chiral_tavis_cummings_phase/NOTE.md",
+      "summary": "Verifies exact two-parameter flat-band tuning chi = 2*(k - J), Delta = chi*(2n - N) making all 7 sector on-site energies degenerate (eq:flat1, eq:flat2), chiral parity anticommutation P h P = -h (eq:parity_anticommutation), and physical hopping radicands (eq:hopping). Py ALL PASS (d47682116007) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d47682116007a9136df724a372f6bb6d83f1f1475f6b73e0fe5c72ddbf85d039",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-29758",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15452",
+      "title": "Unconditional quantum advantage at the Razborov-Smolensky frontier",
+      "domain": "Quantum Physics (quant-ph); Computational Complexity (cs.CC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_quantum_advantage_razborov_smolensky/NOTE.md",
+      "summary": "Verifies heralded MOD_6 relation witnesses under cyclic column shifts sigma_r(M) in Good_p (def:heraldedmod6, eq:Goodp), strict QNC^0 vs AC^0[p] probability gap 99/100 - 2/3 = 97/300 > 3/10, and exact Z/6Z = Z/2Z x Z/3Z CRT splitting. Py ALL PASS (fe59330906bf) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "fe59330906bf14fdb594e2045fdd294f7203ec24e3b8a41ee5d3cc014216d5ef",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-29759",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15451",
+      "title": "Directed Feedback Vertex Set has No Polynomial Kernel",
+      "domain": "Data Structures and Algorithms (cs.DS); Discrete Mathematics (cs.DM)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_dfvs_no_polynomial_kernel/NOTE.md",
+      "summary": "Verifies PPT parameter bound k <= 6n^2 + n + 2 & pathwidth <= 10k + 4 (thm:main, lem:widthD), explicit degree-3 bipartite oriented graph DAG peeling leaving 2 disjoint 4-cycles hit by FVS {A0, A2}, and binary selector tree vertex/pathwidth counts (lem:selector, lem:pw). Py ALL PASS (c00761c74ec5) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c00761c74ec5cff3552640acc7a2b22daa9f02cbbf227fde54e3bfc94be88b15",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-29760",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15450",
+      "title": "Akcoglu's maximal ergodic theorem on non-commutative L_p-spaces",
+      "domain": "Operator Algebras (math.OA); Dynamical Systems (math.DS); Functional Analysis (math.FA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_akcoglu_noncommutative_maximal/NOTE.md",
+      "summary": "Verifies exact power-difference convexity bound b^q - a^q = (b-a)*sum b^j a^{q-1-j} <= q*(b-a)*b^{q-1} for q in 2..5 (eq:scalar-inequality), telescoping majorant norm identity D_0^q (eq [3]), and non-commutative l_infty dual pairing 5/4 with Holder 1/(4/3) + 1/4 = 1 (eq:duality). Py ALL PASS (e4bd36c9cea4) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e4bd36c9cea4ac7d131aa4064dcf355c1fe0718a1a1a1b081609937b5a4cc43a",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T20:36:32Z",
-  "total_opportunities": 29887
+  "updated_at": "2026-12-10T20:44:58Z",
+  "total_opportunities": 29892
 }
