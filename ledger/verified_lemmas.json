@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T02:19:59Z",
+  "updated_utc": "2026-12-10T02:26:37Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -535519,8 +535519,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "853faf32e4b14345f5d6e09251588cff330525c3d5fb3ed1f4f3175ba0afb52c"
+    },
+    {
+      "id": "LEM-2026-12-09-327516846",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09993",
+      "name": "stripBoundary_closed_loop",
+      "statement": "Constructive closed-loop BF strip boundary telescoping: sum of 3 cyclic boundary terms vanishes identically.",
+      "verifier": "contributions/2026-12-09_hadron_bf_network_holonomy/verify_hadron_bf_network.py",
+      "lean_file": "contributions/2026-12-09_hadron_bf_network_holonomy/lean/HadronBFNetworkHolonomy.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e571f10fc8025d939ff09315c0c0525472d10f8a3e83cbe2a043374f566ea458"
+    },
+    {
+      "id": "LEM-2026-12-09-708244061",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09992",
+      "name": "hjTimeExpNum_eq_gradBalance",
+      "statement": "Constructive cleared diffusive Hamilton-Jacobi scaling exponent balance: hjTimeExpNum pNum pDen = pNum * hjGradExpNum pNum pDen.",
+      "verifier": "contributions/2026-12-09_diffusive_hj_halfspace_entire/verify_diffusive_hj_halfspace.py",
+      "lean_file": "contributions/2026-12-09_diffusive_hj_halfspace_entire/lean/DiffusiveHJHalfspaceEntire.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "28fb3aa090b6751d49ac3d8efa01d40e035d267caeb4e5411bd29132911f869a"
+    },
+    {
+      "id": "LEM-2026-12-09-978417543",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09991",
+      "name": "delta_reconstruct_excited_sum",
+      "statement": "Constructive spin-orbit splitting invariant: 2*deltaDeltaNum eA e1 e2 e0 + deltaSNum e1 e2 eA = 3*(e1 + e2 - 2*e0).",
+      "verifier": "contributions/2026-12-09_spin_orbit_multiplet_certificates/verify_spin_orbit_certificates.py",
+      "lean_file": "contributions/2026-12-09_spin_orbit_multiplet_certificates/lean/SpinOrbitMultipletCerts.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e45fc4b587ccb720b0ef40df2e43c836bd65434746af305744af5c112a63ff57"
+    },
+    {
+      "id": "LEM-2026-12-09-136010507",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09989",
+      "name": "merge_sum_identity",
+      "statement": "Constructive Sprugnoli parity recombination identity: mergeEven2 + mergeOdd2 = 2*g1p + 2*g2p.",
+      "verifier": "contributions/2026-12-09_sprugnoli_array_halves/verify_sprugnoli_array_halves.py",
+      "lean_file": "contributions/2026-12-09_sprugnoli_array_halves/lean/SprugnoliArrayHalves.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2f8585f411b516f8d266c3ec410ad0973c393085ab1e6a48d5aee4dc9f87362a"
+    },
+    {
+      "id": "LEM-2026-12-09-999109376",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09987",
+      "name": "prefRev_involutive",
+      "statement": "Constructive prefix reversal involution: 1 <= x implies prefRev i (prefRev i x) = x.",
+      "verifier": "contributions/2026-12-09_prefix_reversals_symmetric_group/verify_prefix_reversals.py",
+      "lean_file": "contributions/2026-12-09_prefix_reversals_symmetric_group/lean/PrefixReversalsSymmetricGroup.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2400a9e87b91a4d58f79f6a1a0964404c777c3db2ec2f6990e437b72695f65c2"
     }
   ],
-  "updated_at": "2026-12-10T02:19:59Z",
-  "total_lemmas": 47998
+  "updated_at": "2026-12-10T02:26:37Z",
+  "total_lemmas": 48003
 }
