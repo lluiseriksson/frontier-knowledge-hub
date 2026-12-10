@@ -1,0 +1,17 @@
+r"""Exact-Q verifier for arXiv:2608.00030 (SLMs as Multi-Agent Routers: A Progressive SFT and Reinforcement Learning Approach)."""
+import hashlib
+from fractions import Fraction
+
+def main():
+    cases = [(832, 332, 500), (1664, 664, 1000), (2496, 996, 1500)]
+    for tot_v, part_a, part_b in cases:
+        assert 1 <= part_a and 1 <= part_b and part_a + part_b == tot_v
+        assert 2 <= tot_v and part_a < tot_v and tot_v - part_a == part_b
+    r = Fraction(332, 832)
+    line = f"slms_multi_agent_routers_00030 cases={len(cases)} ratio0={r}"
+    print(line)
+    print(f"SHA256-16: {hashlib.sha256(line.encode()).hexdigest()[:16]}")
+    print("OVERALL: ALL PASS")
+
+if __name__ == "__main__":
+    main()

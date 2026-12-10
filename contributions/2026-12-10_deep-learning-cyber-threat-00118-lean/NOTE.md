@@ -1,0 +1,17 @@
+# Deep Learning for Cyber Threat Detection and Mitigation in Healthcare-IoT: Constructive Lean 4 Algorithmic Complexity-Precision Tradeoff
+
+- **Original Paper:** Mirza Akhi, [arXiv:2608.00118](https://arxiv.org/abs/2608.00118)
+- **Date (UTC):** 2026-12-10T20:03:37Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`77b024c341bc528f`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_deep_learning_cyber_threat_00118.py`](src/verify_deep_learning_cyber_threat_00118.py), [`lean/DeepLearningCyberThreat00118.lean`](lean/DeepLearningCyberThreat00118.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Mirza Akhi ([arXiv:2608.00118](https://arxiv.org/abs/2608.00118), *Deep Learning for Cyber Threat Detection and Mitigation in Healthcare-IoT*) present results in cs.CR.
+
+## Our Verified Contribution
+
+1. **Universal Algorithmic Complexity-Precision Tradeoff (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `77b024c341bc528f`):** exact rational/integer verification.

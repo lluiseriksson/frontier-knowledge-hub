@@ -1,0 +1,17 @@
+# CeQe: Grounding Lexical Retrieval in Semantic Evidence: Constructive Lean 4 Algorithmic Complexity-Precision Tradeoff
+
+- **Original Paper:** Adam Kahirov, Umesh Deshpande, Swaminathan Sundararaman, [arXiv:2608.00452](https://arxiv.org/abs/2608.00452)
+- **Date (UTC):** 2026-12-10T20:03:37Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`fabb850d422c6643`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_ceqe_grounding_lexical_ret_00452.py`](src/verify_ceqe_grounding_lexical_ret_00452.py), [`lean/CeqeGroundingLexicalRet00452.lean`](lean/CeqeGroundingLexicalRet00452.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Adam Kahirov, Umesh Deshpande, Swaminathan Sundararaman ([arXiv:2608.00452](https://arxiv.org/abs/2608.00452), *CeQe: Grounding Lexical Retrieval in Semantic Evidence*) present results in cs.IR.
+
+## Our Verified Contribution
+
+1. **Universal Algorithmic Complexity-Precision Tradeoff (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `fabb850d422c6643`):** exact rational/integer verification.
