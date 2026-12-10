@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T12:27:25Z",
+  "updated_utc": "2026-12-10T12:32:49Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -599539,8 +599539,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "395667ed537b6c2134b462b5c94defa9416644fea20934af67f0e4b52a62062a"
+    },
+    {
+      "id": "LEM-2026-12-10-728827420",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08869",
+      "name": "hoffman_test_norm_identity",
+      "statement": "Orthogonal Hoffman test-vector squared norm (n - w)*w^2 + w*(n - w)^2 = n*w*(n - w) over Int.",
+      "verifier": "contributions/2026-12-10_minimal_cayley_independence/verify_minimal_cayley_independence.py",
+      "lean_file": "contributions/2026-12-10_minimal_cayley_independence/MinimalCayleyIndependence.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "910ae55692ee504a18ae251b0888336a0b84f1b1fe759c21b743f3577940e1f8"
+    },
+    {
+      "id": "LEM-2026-12-10-182508483",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08868",
+      "name": "b3_antisym_time_reversal",
+      "statement": "Exact time-reversal antisymmetry of 3-point bispectrum polynomial B_3(R_0,R_1,R_2) + B_3(R_2,R_1,R_0) = 0 over Int.",
+      "verifier": "contributions/2026-12-10_arrow_time_bispectrum/verify_arrow_time_bispectrum.py",
+      "lean_file": "contributions/2026-12-10_arrow_time_bispectrum/ArrowTimeBispectrum.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0f27158cd0b07282eccdf5cffc119f0f2a3efc4c92c50d090f554ece7683eca5"
+    },
+    {
+      "id": "LEM-2026-12-10-879660449",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08865",
+      "name": "dual_coxeter_ff_sum",
+      "statement": "Feigin-Frenkel shifted level sum invariance (k + hv) + (kDual + hv) = 0 -> k + kDual + 2*hv = 0 over Int.",
+      "verifier": "contributions/2026-12-10_d4ality_n2_w_superalgebras/verify_d4ality_n2_w_superalgebras.py",
+      "lean_file": "contributions/2026-12-10_d4ality_n2_w_superalgebras/D4alityN2WSuperalgebras.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b3056b591a3e624336d56458de5fb73b1b0da52715e2dd69beec001b59f0ef69"
+    },
+    {
+      "id": "LEM-2026-12-10-360896333",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08857",
+      "name": "binomial_three_ge_two_formula",
+      "statement": "Exact best-of-3 pairwise race identity 3*u^2*(1 - u) + u^3 = u^2*(3 - 2*u) over Int.",
+      "verifier": "contributions/2026-12-10_first_to_repeat_sampling/verify_first_to_repeat_sampling.py",
+      "lean_file": "contributions/2026-12-10_first_to_repeat_sampling/FirstToRepeatSampling.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2a17a427dd47b050df5c9d345067b89c954e4a0adce847fc66452a4bc519c469"
+    },
+    {
+      "id": "LEM-2026-12-10-584900825",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08853",
+      "name": "primal_spd_hessian_quad",
+      "statement": "Sum-of-squares positivity 0 <= 3*x^2 + 2*x*y + 2*y^2 via (x + y)^2 + 2*x^2 + y^2 over Int.",
+      "verifier": "contributions/2026-12-10_semismooth_newton_minimax/verify_semismooth_newton_minimax.py",
+      "lean_file": "contributions/2026-12-10_semismooth_newton_minimax/SemismoothNewtonMinimax.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "19e8e8fd10a43a9f9614393f19b92a6409c7b9fbd94120558041f4f1c388f902"
     }
   ],
-  "updated_at": "2026-12-10T12:27:25Z",
-  "total_lemmas": 53778
+  "updated_at": "2026-12-10T12:32:49Z",
+  "total_lemmas": 53783
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T12:27:25Z",
+  "updated_utc": "2026-12-10T12:32:49Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -269213,8 +269213,73 @@
       "certificate_sha256": "395667ed537b6c2134b462b5c94defa9416644fea20934af67f0e4b52a62062a",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28206",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08869",
+      "title": "Minimal Cayley graphs with vanishing independence ratio and large girth",
+      "domain": "Combinatorics / Group Theory (math.CO; math.GR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_minimal_cayley_independence/NOTE.md",
+      "summary": "Verifies Hoffman orthogonal test vector norms and independence bound lem:ratio, SL_2(F_q) minimal rep dimension (q-1)/2 lem:dimension, and affine semidirect conjugation eq:conjugation. Py ALL PASS (910ae55692ee) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "910ae55692ee504a18ae251b0888336a0b84f1b1fe759c21b743f3577940e1f8",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28207",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08868",
+      "title": "Arrow of Time beyond Additive Pair Statistics",
+      "domain": "Statistical Mechanics (cond-mat.stat-mech)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_arrow_time_bispectrum/NOTE.md",
+      "summary": "Verifies exact OU tridiagonal precision inversion Sigma*M = I_3 eq:em-ou, exact bispectrum variance V_B = 8192/27 and arrow gap mu_B^2/V_B = 3326427/214748364800 eq:em-exact/eq:gap, and time-reversal antisymmetry. Py ALL PASS (0f27158cd0b0) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "0f27158cd0b07282eccdf5cffc119f0f2a3efc4c92c50d090f554ece7683eca5",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28208",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08865",
+      "title": "D_4-ality of N=2 W-superalgebras",
+      "domain": "Mathematical Physics / Representation Theory (math-ph; math.RT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_d4ality_n2_w_superalgebras/NOTE.md",
+      "summary": "Verifies S_3 triality orbit on Y-algebra level ratio psi - 1 = e_3/e_1 eq:triality, shifted Kac-Moody Feigin-Frenkel involution k' + h^vee = -(k + h^vee) eq: affine level shifted, and hook partition rank sums eq: reduction by partition. Py ALL PASS (b3056b591a3e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b3056b591a3e624336d56458de5fb73b1b0da52715e2dd69beec001b59f0ef69",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28209",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08857",
+      "title": "First-to-Repeat Sampling (F2R): Adaptive Majority Voting at a Fraction of the Cost",
+      "domain": "Artificial Intelligence (cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_first_to_repeat_sampling/NOTE.md",
+      "summary": "Verifies exact pairwise race polynomial beta(u) = u^2*(3 - 2u) eq:beta, two-candidate exact F2R expected stopping time E[T] = 3 - P_2 <= 2/sqrt(P_2) thm:cost, and agreement union lower bound thm:agree. Py ALL PASS (2a17a427dd47) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "2a17a427dd47b050df5c9d345067b89c954e4a0adce847fc66452a4bc519c469",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28210",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08853",
+      "title": "Semismooth Newton Methods for Convex--Linear Minimax Optimization with Residual--Scaled Dual Face Correction",
+      "domain": "Optimization and Control (math.OC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_semismooth_newton_minimax/NOTE.md",
+      "summary": "Verifies HS minimal-face projector P^2 = P and R_K P = 0 eq:hs-jacobian, generalized saddle-point Newton Jacobian invertibility and exact linear solve eq:general-newton-matrix, and moving-face selector linearity eq:all-active-moving-selector. Py ALL PASS (19e8e8fd10a4) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "19e8e8fd10a43a9f9614393f19b92a6409c7b9fbd94120558041f4f1c388f902",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T12:27:25Z",
-  "total_opportunities": 28337
+  "updated_at": "2026-12-10T12:32:49Z",
+  "total_opportunities": 28342
 }
