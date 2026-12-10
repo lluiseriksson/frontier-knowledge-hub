@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T04:58:22Z",
+  "updated_utc": "2026-12-10T05:07:40Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -245028,8 +245028,73 @@
       "certificate_sha256": "c48f0fff10fc093f6048a1e2a168ca5ad2ba8895a4a57885c91dc7ea9338e61f",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25661",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09688",
+      "title": "Closed operator ideals on Lebesgue spaces and C[0,1]",
+      "domain": "Functional Analysis & Operator Ideals, Lebesgue Spaces & C[0,1] (math.FA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_closed_operator_ideals_lebesgue/NOTE.md",
+      "summary": "Verifies dyadic scale separation (1 + d_k + sum_{r<k} N_r)*2^k <= N_k, exact trace gap identity 1 - eta - (1 - 3*eta) = 2*eta, and Walsh entropy witness bounds. Py ALL PASS (6b70c05736b9) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "6b70c05736b99016af6af55e6ac135ff2b030946e663109e370fa8a90caf9fac",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25662",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09683",
+      "title": "Shintani functions on (SL_2(C),SL_2(R)) and their application",
+      "domain": "Representation Theory & Automorphic Forms, Shintani Functions (math.RT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_shintani_functions_sl2c_sl2r/NOTE.md",
+      "summary": "Verifies holomorphic Casimir eigenvalue factorizations 16*(Omega_1+-Omega_2) = (nu+-m-2)*(nu+-m+2), su(2) K-type Casimir invariance m*(m+2) across all weights, and Jacobi normalization c_1=8/7, c_2=6/7. Py ALL PASS (b3b9c85408e5) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b3b9c85408e57a0b551865596d836a952674bba30b01fed4e372d5d6c67b13f6",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25663",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09682",
+      "title": "Fredholm composition and weighted composition operators on BMOA",
+      "domain": "Complex Analysis & Operator Theory, Fredholm Composition on BMOA (math.FA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_fredholm_composition_bmoa/NOTE.md",
+      "summary": "Verifies negative Fredholm index additivity over Blaschke zero multiplicities, exact multiplier oscillation algebraic identity, and Schwarz-Pick Bloch ceiling 125/32. Py ALL PASS (15d9bda0f01d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "15d9bda0f01d919d4059e5b5578e6e0b4ed7e59185fee2ba5799015959baba34",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25664",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09676",
+      "title": "Certifying Interval Graph Recognition: Three LBFS Sweeps Suffice",
+      "domain": "Graph Algorithms & Combinatorics, 3-Sweep LBFS Interval Certification (cs.DS)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_interval_graph_three_lbfs_sweeps/NOTE.md",
+      "summary": "Verifies constructive 3-sweep LBFS+ stabilization into an exact interval ordering on closed intervals, exhaustive failure across all 24 permutations of C_4, and reversal index duality. Py ALL PASS (177f69f2487b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "177f69f2487b59704ec3b2087b27dee2329d6e00b9e73f369bc7b2cc24b87faf",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25665",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09672",
+      "title": "A Mizohata--Takeuchi estimate for the cubic moment curve",
+      "domain": "Harmonic Analysis & Restriction Theory, Mizohata-Takeuchi Estimate (math.CA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_mizohata_takeuchi_cubic_moment/NOTE.md",
+      "summary": "Verifies exact R^{2/5} Mizohata-Takeuchi Holder assembly canceling M and |S| (19/90 gain over CLPY R^{11/18} and below surface R^{1/2}) plus constant cubic moment Wronskian det=12. Py ALL PASS (ffa21021116a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ffa21021116abf454fd15014938fa6a466552f7b2d2e6c6b4612197232ad2c62",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T04:58:22Z",
-  "total_opportunities": 25792
+  "updated_at": "2026-12-10T05:07:40Z",
+  "total_opportunities": 25797
 }

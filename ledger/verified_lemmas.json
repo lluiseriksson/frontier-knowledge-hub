@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T04:58:22Z",
+  "updated_utc": "2026-12-10T05:07:40Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -546749,8 +546749,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "c48f0fff10fc093f6048a1e2a168ca5ad2ba8895a4a57885c91dc7ea9338e61f"
+    },
+    {
+      "id": "LEM-2026-12-10-285478099",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09688",
+      "name": "scale_separation_implies_lt_nk",
+      "statement": "Constructive Banach operator ideal scale separation: 0 < powTwoK and (1 + dk + prevSum)*powTwoK <= nK imply prevSum < nK.",
+      "verifier": "contributions/2026-12-10_closed_operator_ideals_lebesgue/verify_closed_ideals_lp.py",
+      "lean_file": "contributions/2026-12-10_closed_operator_ideals_lebesgue/ClosedOperatorIdealsLp.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6b70c05736b99016af6af55e6ac135ff2b030946e663109e370fa8a90caf9fac"
+    },
+    {
+      "id": "LEM-2026-12-10-816713974",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09683",
+      "name": "su2_casimir_constant_across_weights",
+      "statement": "Constructive K-type su(2) Casimir invariance: 2*j*(m+1-j) + 2*(j+1)*(m-j) + (2*j-m)^2 = m*(m+2) identically for all m, j in Int.",
+      "verifier": "contributions/2026-12-10_shintani_functions_sl2c_sl2r/verify_shintani_sl2.py",
+      "lean_file": "contributions/2026-12-10_shintani_functions_sl2c_sl2r/ShintaniSL2CSL2R.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b3b9c85408e57a0b551865596d836a952674bba30b01fed4e372d5d6c67b13f6"
+    },
+    {
+      "id": "LEM-2026-12-10-676429109",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09682",
+      "name": "multiplier_oscillation_identity",
+      "statement": "Constructive BMOA multiplier oscillation algebraic identity: uS*fS - uA*fA = uS*(fS - fA) + fA*(uS - uA).",
+      "verifier": "contributions/2026-12-10_fredholm_composition_bmoa/verify_fredholm_bmoa.py",
+      "lean_file": "contributions/2026-12-10_fredholm_composition_bmoa/FredholmCompositionBMOA.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "15d9bda0f01d919d4059e5b5578e6e0b4ed7e59185fee2ba5799015959baba34"
+    },
+    {
+      "id": "LEM-2026-12-10-654718702",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09676",
+      "name": "left_endpoint_ordering_implies_interval_order",
+      "statement": "Constructive left-endpoint interval ordering inclusion: lPrev <= rPrev, lJ <= lPrev <= lI, and intervalsOverlap(lJ,rJ,lI,rI) imply intervalsOverlap(lJ,rJ,lPrev,rPrev).",
+      "verifier": "contributions/2026-12-10_interval_graph_three_lbfs_sweeps/verify_interval_three_lbfs.py",
+      "lean_file": "contributions/2026-12-10_interval_graph_three_lbfs_sweeps/IntervalGraphThreeLBFS.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "177f69f2487b59704ec3b2087b27dee2329d6e00b9e73f369bc7b2cc24b87faf"
+    },
+    {
+      "id": "LEM-2026-12-10-892396713",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09672",
+      "name": "cubic_wronskian_constant_12",
+      "statement": "Constructive cubic moment curve Wronskian non-degeneracy: wronskian3x3Cubic t = 12 identically for every t in Int.",
+      "verifier": "contributions/2026-12-10_mizohata_takeuchi_cubic_moment/verify_mizohata_takeuchi.py",
+      "lean_file": "contributions/2026-12-10_mizohata_takeuchi_cubic_moment/MizohataTakeuchiCubic.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ffa21021116abf454fd15014938fa6a466552f7b2d2e6c6b4612197232ad2c62"
     }
   ],
-  "updated_at": "2026-12-10T04:58:22Z",
-  "total_lemmas": 49008
+  "updated_at": "2026-12-10T05:07:40Z",
+  "total_lemmas": 49013
 }
