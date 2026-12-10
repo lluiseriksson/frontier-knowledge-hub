@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T04:10:21Z",
+  "updated_utc": "2026-12-10T04:16:17Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -244508,8 +244508,73 @@
       "certificate_sha256": "daaf28d2fc57e94b54e8d956cb4c73dc453509f00d9dc497c5fe28202fa7c05f",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25621",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09841",
+      "title": "Is the most symmetric genus-two surface a thermal minimum? A certified answer from the Selberg trace formula",
+      "domain": "Spectral Geometry & Thermal QFT, Selberg Trace on Genus-2 Surfaces (hep-th, math-ph, math.SP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_bolza_surface_thermal_minimum/NOTE.md",
+      "summary": "Verifies Bolza {8,8} octagon identities in exact Q(sqrt(2)) (C^2=3+2*sqrt2, S^2=2C), genus-2 Weyl volume unit 1 & conformal mass shifts (-1/3, 2/3, 23/12), and Hessian signs (H_F=-157/180 < 0 < H_S=2209/2700). Py ALL PASS (d22f782a71c7) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d22f782a71c7c312ef26e578a55fec983af06e9d45f4808ca4088c84c3085ac6",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25622",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09839",
+      "title": "Stochastic order, Scott products and retracts of dcpos",
+      "domain": "Domain Theory & Stochastic Order, Scott Products & DCPOs (math.GN, math.LO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_stochastic_order_scott_products_dcpos/NOTE.md",
+      "summary": "Verifies Scott-open B_F = K minus down(F) exhausts all 6 upper sets on 4-elem diamond, discounted rational sublaw monotonicity D_n(b) <=_st p, and coproduct rank 5 & disintegration 67/140. Py ALL PASS (3bb00bd8c20a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "3bb00bd8c20a991cacc8b05902ad7cb7ce56cee8e64e741a5a6d677cedcde9b1",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25623",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09837",
+      "title": "Near-Optimal Cosine Similarity Matrix Calibration",
+      "domain": "Statistical Machine Learning & Matrix Calibration, Elliptope Projection (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_cosine_similarity_matrix_calibration/NOTE.md",
+      "summary": "Verifies erasure energy variance Var(h) <= q(1-q)B (3/50 vs 2022/15625 < 96/625), ratio identity & minimax gaps (144, r=9/25), and elliptope Pythagorean surplus 1/3. Py ALL PASS (c68cdf33074a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c68cdf33074ad131488cc3f0e2ea7ec457be635a81e8b646175683bb7b3e7454",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25624",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09836",
+      "title": "Variance Reduction Note 8: The Convergence of SDCA",
+      "domain": "Convex Optimization & Dual Coordinate Methods, SDCA Convergence (math.OC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_sdca_variance_reduction_convergence/NOTE.md",
+      "summary": "Verifies exact ridge Fenchel gap G_0=285049/819200 & expected gain >= G_0/M (M=29/4), linear rate (1-1/M)^T (6561/4000, tail 27/4), and KKT coordinate match -a1 = -1063/1700. Py ALL PASS (07efb40ded6c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "07efb40ded6ced6703adaf103c7d51653bbe59051c89054cd593ff4df0bb6851",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25625",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09834",
+      "title": "Non-autonomous Optimal Formation Control of Multi-agent Systems via Voronoi Tessellation and Kullback-Leibler Divergence",
+      "domain": "Multi-Agent Control & Information Geometry, Voronoi-KL Formation (eess.SY)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_voronoi_kl_formation_control/NOTE.md",
+      "summary": "Verifies Bessel covariance (mu=[3,3], tr=28/3, det=16), weighted 2D Steiner inertia decomposition (I_Omega=775/144), and unit-det KL spectral gap (25/36 > 0) + Voronoi cost 4. Py ALL PASS (bb075ad9d8ef) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "bb075ad9d8ef844934acb9a361ff869b7869940948be14bd7921981eedeabe7e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T04:10:21Z",
-  "total_opportunities": 25752
+  "updated_at": "2026-12-10T04:16:17Z",
+  "total_opportunities": 25757
 }

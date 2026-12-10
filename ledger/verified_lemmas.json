@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T04:10:21Z",
+  "updated_utc": "2026-12-10T04:16:17Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -546269,8 +546269,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "daaf28d2fc57e94b54e8d956cb4c73dc453509f00d9dc497c5fe28202fa7c05f"
+    },
+    {
+      "id": "LEM-2026-12-10-207525877",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09841",
+      "name": "qsqrt2_mul_comm_a",
+      "statement": "Constructive Q(sqrt(2)) real-part commutativity: a1*a2 + 2*(b1*b2) = a2*a1 + 2*(b2*b1).",
+      "verifier": "contributions/2026-12-10_bolza_surface_thermal_minimum/verify_bolza_selberg.py",
+      "lean_file": "contributions/2026-12-10_bolza_surface_thermal_minimum/lean/BolzaThermalSelberg.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d22f782a71c7c312ef26e578a55fec983af06e9d45f4808ca4088c84c3085ac6"
+    },
+    {
+      "id": "LEM-2026-12-10-850004160",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09839",
+      "name": "discounted_sublaw_le_law",
+      "statement": "Constructive discounted sublaw stochastic bound: 0 <= c <= 1 and 0 <= bU <= pU imply c*bU <= pU.",
+      "verifier": "contributions/2026-12-10_stochastic_order_scott_products_dcpos/verify_scott_dcpo_order.py",
+      "lean_file": "contributions/2026-12-10_stochastic_order_scott_products_dcpos/lean/ScottOrderDCPO.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3bb00bd8c20a991cacc8b05902ad7cb7ce56cee8e64e741a5a6d677cedcde9b1"
+    },
+    {
+      "id": "LEM-2026-12-10-659172231",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09837",
+      "name": "pythagorean_projection_shrinks",
+      "statement": "Constructive convex elliptope projection contractivity: sHat <= a and sStar <= sHat imply (sHat - sStar)^2 <= (a - sStar)^2 - (a - sHat)^2.",
+      "verifier": "contributions/2026-12-10_cosine_similarity_matrix_calibration/verify_cosine_calibration.py",
+      "lean_file": "contributions/2026-12-10_cosine_similarity_matrix_calibration/lean/CosineMatrixCalibration.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c68cdf33074ad131488cc3f0e2ea7ec457be635a81e8b646175683bb7b3e7454"
+    },
+    {
+      "id": "LEM-2026-12-10-285859012",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09836",
+      "name": "dual_step_quad_optimality",
+      "statement": "Constructive SDCA coordinate step optimality: r^2 - (1+b)*(2*r*d - (1+b)*d^2) = (r - (1+b)*d)^2.",
+      "verifier": "contributions/2026-12-10_sdca_variance_reduction_convergence/verify_sdca_convergence.py",
+      "lean_file": "contributions/2026-12-10_sdca_variance_reduction_convergence/lean/SDCAConvergence.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "07efb40ded6ced6703adaf103c7d51653bbe59051c89054cd593ff4df0bb6851"
+    },
+    {
+      "id": "LEM-2026-12-10-602573410",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09834",
+      "name": "steiner_1d_parallel_axis",
+      "statement": "Constructive parallel-axis Steiner inertia theorem: m1*d1 + m2*d2 = 0 implies m1*(d1+c)^2 + m2*(d2+c)^2 = m1*d1^2 + m2*d2^2 + (m1+m2)*c^2.",
+      "verifier": "contributions/2026-12-10_voronoi_kl_formation_control/verify_voronoi_kld_formation.py",
+      "lean_file": "contributions/2026-12-10_voronoi_kl_formation_control/lean/VoronoiKLDFormation.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "bb075ad9d8ef844934acb9a361ff869b7869940948be14bd7921981eedeabe7e"
     }
   ],
-  "updated_at": "2026-12-10T04:10:21Z",
-  "total_lemmas": 48968
+  "updated_at": "2026-12-10T04:16:17Z",
+  "total_lemmas": 48973
 }
