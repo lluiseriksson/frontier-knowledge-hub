@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T04:41:32Z",
+  "updated_utc": "2026-12-10T04:47:22Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -546569,8 +546569,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "a3ca0bfe795806172393242d94c273798bc398962327d0b1800c721d9a3b8e5b"
+    },
+    {
+      "id": "LEM-2026-12-10-107520603",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09721",
+      "name": "second_ff_cosh_sinh_identity",
+      "statement": "Constructive cylindrical shrinker second-fundamental identity: cSq = 1 + sSq implies p^2*cSq - q^2*sSq = (p - q)*(p*cSq + q*sSq) + p*q.",
+      "verifier": "contributions/2026-12-10_lagrangian_shrinker_stability/verify_lagrangian_shrinkers.py",
+      "lean_file": "contributions/2026-12-10_lagrangian_shrinker_stability/LagrangianShrinkerStability.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f7d000b6ff5b67aa4318aea7290767455e7c0dede30b927a9c285bf8e83ba676"
+    },
+    {
+      "id": "LEM-2026-12-10-847922262",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09720",
+      "name": "young_half_ito_identity",
+      "statement": "Constructive Ito-Young (1/2) energy identity: (a^2 + 4*b^2) - 4*a*b = (a - 2*b)^2 >= 0.",
+      "verifier": "contributions/2026-12-10_distribution_flow_bsdes/verify_distribution_flow_bsdes.py",
+      "lean_file": "contributions/2026-12-10_distribution_flow_bsdes/DistributionFlowBSDEs.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6a69f80d7382e501ba35f5a79c4248fc71a32b4ee7254e067189ad803d000485"
+    },
+    {
+      "id": "LEM-2026-12-10-324967421",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09719",
+      "name": "cheeger_relaxation_product_bound",
+      "statement": "Constructive Cheeger spectral-relaxation product cap: 0 <= gFull, tRel <= 4*bM, and gFull*bM <= 1 imply gFull*tRel <= 4.",
+      "verifier": "contributions/2026-12-10_coarse_memory_random_walks/verify_coarse_memory_walks.py",
+      "lean_file": "contributions/2026-12-10_coarse_memory_random_walks/CoarseMemoryRandomWalks.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "32dde33b1ae2e93b9bafad306cd6edb46d7d5f57d9e3ef23e709d7ae1a1204c7"
+    },
+    {
+      "id": "LEM-2026-12-10-490521316",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09716",
+      "name": "catalan_hook_pascal_clear",
+      "statement": "Constructive Catalan-hook Pascal identity: (j + 1)*combJ = (r - j)*combJP1 implies (j + 1)*(combJP1 + combJ) = (j + 1 + (r - j))*combJP1.",
+      "verifier": "contributions/2026-12-10_farahat_higman_hilbert_scheme/verify_farahat_higman.py",
+      "lean_file": "contributions/2026-12-10_farahat_higman_hilbert_scheme/FarahatHigmanHilbert.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "57aecfc44cfa8b8bb6a80c91da7bf29ff0025a67ea648cc17929503a19ef7c33"
+    },
+    {
+      "id": "LEM-2026-12-10-606045588",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09714",
+      "name": "energy_diff_independent_of_pc",
+      "statement": "Constructive two-body relativistic energy conservation: (pcSq + mfSq) - (pcSq + mvSq) = mfSq - mvSq independent of CM 3-momentum.",
+      "verifier": "contributions/2026-12-10_xib0_charmonium_lfqm_decays/verify_xib0_charmonium_decays.py",
+      "lean_file": "contributions/2026-12-10_xib0_charmonium_lfqm_decays/XiB0CharmoniumLFQM.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f6b7018d70dbea57f168a6bd0b5aa078340cc38879af90d7f7951cb20e0ae9a9"
     }
   ],
-  "updated_at": "2026-12-10T04:41:32Z",
-  "total_lemmas": 48993
+  "updated_at": "2026-12-10T04:47:22Z",
+  "total_lemmas": 48998
 }

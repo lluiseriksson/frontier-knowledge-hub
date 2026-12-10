@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T04:41:32Z",
+  "updated_utc": "2026-12-10T04:47:22Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -244833,8 +244833,73 @@
       "certificate_sha256": "a3ca0bfe795806172393242d94c273798bc398962327d0b1800c721d9a3b8e5b",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25646",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09721",
+      "title": "Stability of Lagrangian shrinking surfaces",
+      "domain": "Differential Geometry & Mean Curvature Flow, Lagrangian Shrinkers (math.DG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_lagrangian_shrinker_stability/NOTE.md",
+      "summary": "Verifies cylindrical shrinker second-fundamental identity p^2*cosh^2 - q^2*sinh^2 = (p-q)*omega + p*q, exact trace mean curvature tr_g(A) = 1/(2*omega), and F-instability integrand -1 < 0. Py ALL PASS (f7d000b6ff5b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f7d000b6ff5b67aa4318aea7290767455e7c0dede30b927a9c285bf8e83ba676",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25647",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09720",
+      "title": "Distribution-flow dependent BSDEs",
+      "domain": "Stochastic Analysis & McKean-Vlasov BSDEs, Distribution-Flow BSDEs (math.PR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_distribution_flow_bsdes/NOTE.md",
+      "summary": "Verifies normalized Wasserstein C_{P_2} dominance d^2 <= W_2^2, exact Young-Ito (1/2) energy dissipation square completion, and Picard partial contraction sum 364/243. Py ALL PASS (6a69f80d7382) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "6a69f80d7382e501ba35f5a79c4248fc71a32b4ee7254e067189ad803d000485",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25648",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09719",
+      "title": "Coarse complexity hides long-lived memory in confined non-commutative random walks",
+      "domain": "Statistical Mechanics & Agent Memory Dynamics, Non-Commutative Random Walks (cs.LG, cond-mat.stat-mech)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_coarse_memory_random_walks/NOTE.md",
+      "summary": "Verifies exponential tree level multiplicities N_l, detailed-balance flux invariance, exact Cheeger bottleneck B_M=126 & spectral gap product g_full*t_rel <= 4, and Markov lumping Pythagoras. Py ALL PASS (32dde33b1ae2) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "32dde33b1ae2e93b9bafad306cd6edb46d7d5f57d9e3ef23e709d7ae1a1204c7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25649",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09716",
+      "title": "Differential operators for the graded Farahat--Higman algebra and the Hilbert scheme of the plane",
+      "domain": "Algebraic Combinatorics & Hilbert Schemes, Graded Farahat-Higman Algebra (math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_farahat_higman_hilbert_scheme/NOTE.md",
+      "summary": "Verifies Robinson-Schensted Plancherel sum_{lambda |- n} (f^lambda)^2 = n! (n=1..6), Schur star_n/times_n ratio n!, exact Catalan-hook integrality via Pascal absorption, and Heisenberg CCR. Py ALL PASS (57aecfc44cfa) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "57aecfc44cfa8b8bb6a80c91da7bf29ff0025a67ea648cc17929503a19ef7c33",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25650",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09714",
+      "title": "Xi_b^0 -> Xi^0 J/psi and Xi_b^0 -> Xi^0 psi(2S) decays in the light-front quark model",
+      "domain": "High Energy Particle Physics, Light-Front Quark Model Decays (hep-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_xib0_charmonium_lfqm_decays/NOTE.md",
+      "summary": "Verifies exact Kallen triangle factorization for J/psi (3097 MeV) and psi(2S) (3686 MeV), p_c^2-free energy difference E_f^2 - E_V^2 = M_f^2 - m_V^2, f_L + f_T = 1, and LHCb 1-sigma match. Py ALL PASS (f6b7018d70db) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f6b7018d70dbea57f168a6bd0b5aa078340cc38879af90d7f7951cb20e0ae9a9",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T04:41:32Z",
-  "total_opportunities": 25777
+  "updated_at": "2026-12-10T04:47:22Z",
+  "total_opportunities": 25782
 }
