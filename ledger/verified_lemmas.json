@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T03:28:48Z",
+  "updated_utc": "2026-12-10T03:34:29Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -536179,8 +536179,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "c785a009c63288f42fc9e239e352e3fece0c8c89c9b21818511f59612ae7508c"
+    },
+    {
+      "id": "LEM-2026-12-09-951833204",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09891",
+      "name": "polarDim_complement_sum",
+      "statement": "Constructive projective Klein polar complementarity: d + polarDim d = 4 in P^4.",
+      "verifier": "contributions/2026-12-09_secant_spreads_transversal_d4/verify_secant_spreads_d4.py",
+      "lean_file": "contributions/2026-12-09_secant_spreads_transversal_d4/lean/SecantSpreadsD4.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "4a6c7f7c14e65d936fdc7b6999a24b3a542d288d1edb6106803d5bc97959c3e8"
+    },
+    {
+      "id": "LEM-2026-12-09-628568749",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09890",
+      "name": "darboux_leibniz_cofactor_add",
+      "statement": "Constructive Darboux cofactor semigroup law: darbouxProductRule p1 (q2*p2) p2 (q1*p1) = (q1 + q2) * (p1 * p2).",
+      "verifier": "contributions/2026-12-09_darboux_polynomials_cofactor_planar/verify_darboux_cofactor.py",
+      "lean_file": "contributions/2026-12-09_darboux_polynomials_cofactor_planar/lean/DarbouxCofactorPlanar.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2c6b075842ba51574eb7dc3cbdb513af247ef750534ea233f3c823c60cf5e48f"
+    },
+    {
+      "id": "LEM-2026-12-09-822947073",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09886",
+      "name": "dg_trace_bilinear_identity",
+      "statement": "Constructive DG interface trace identity: 2*(uM*vM - uP*vP) = -(dgAvg2 uM uP * dgJump vM vP + dgAvg2 vM vP * dgJump uM uP).",
+      "verifier": "contributions/2026-12-09_invariant_preserving_dg_gkdv/verify_dg_kdv_invariants.py",
+      "lean_file": "contributions/2026-12-09_invariant_preserving_dg_gkdv/lean/DGKdVInvariantPreserving.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c01a5bb9072a050c46190107ce6de9511e7abe900961206b12f2b5602c4a1d09"
+    },
+    {
+      "id": "LEM-2026-12-09-402488944",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09885",
+      "name": "comonotoneGap_factor",
+      "statement": "Constructive 1D comonotone optimal transport gap: ((x1-y2)^2 + (x2-y1)^2) - ((x1-y1)^2 + (x2-y2)^2) = 2*(x2-x1)*(y2-y1).",
+      "verifier": "contributions/2026-12-09_variation_curves_wasserstein_rigidity/verify_wasserstein_variation.py",
+      "lean_file": "contributions/2026-12-09_variation_curves_wasserstein_rigidity/lean/WassersteinVariationRigidity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c381cc163a404a1fe0b5e3b87241c181f701e6b96792b782f2e9c5023d90f30d"
+    },
+    {
+      "id": "LEM-2026-12-09-974378381",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09884",
+      "name": "reverse_cauchy_schwarz_lorentz",
+      "statement": "Constructive Minkowski hyperboloid identity: (x0*y0 - x1*y1)^2 - (x0^2 - x1^2)*(y0^2 - y1^2) = (x0*y1 - x1*y0)^2.",
+      "verifier": "contributions/2026-12-09_lorentz_prefix_entailment_cones/verify_lorentz_prefix_cones.py",
+      "lean_file": "contributions/2026-12-09_lorentz_prefix_entailment_cones/lean/LorentzPrefixCones.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "eeae6aa6d30de84af8a58b41f7935004a5c0520e54f15e4f30c81c440dae44ad"
     }
   ],
-  "updated_at": "2026-12-10T03:28:48Z",
-  "total_lemmas": 48053
+  "updated_at": "2026-12-10T03:34:29Z",
+  "total_lemmas": 48058
 }

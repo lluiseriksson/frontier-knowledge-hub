@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T03:28:48Z",
+  "updated_utc": "2026-12-10T03:34:29Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -240178,8 +240178,73 @@
       "certificate_sha256": "c785a009c63288f42fc9e239e352e3fece0c8c89c9b21818511f59612ae7508c",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-25151",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09891",
+      "title": "Secant spreads and transversal closures: point-line operators beyond the plane",
+      "domain": "Combinatorial & Projective Geometry, Secant Spreads & D_4 Klein Points (math.CO, math.AG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_secant_spreads_transversal_d4/NOTE.md",
+      "summary": "Verifies D_4 bisecant 6-spread partition of 12 Klein points, F_3 affine 36-incidence double count, and P^4 polar complementarity [4,3,2,1,0]. Py ALL PASS (4a6c7f7c14e6) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "4a6c7f7c14e65d936fdc7b6999a24b3a542d288d1edb6106803d5bc97959c3e8",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-25152",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09890",
+      "title": "Prescribing the Cofactor: Computing Darboux Polynomials of Planar Polynomial Vector Fields from Local Data at the Singularities",
+      "domain": "Dynamical Systems & Differential Algebra, Darboux Polynomials & Cofactors (math.DS)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_darboux_polynomials_cofactor_planar/NOTE.md",
+      "summary": "Verifies Lotka-Volterra cofactor Leibniz additivity (D(xy)=1/6), Prelle-Singer divergence balance (47/36), and tropical weights rho_w=[2,4,6]. Py ALL PASS (2c6b075842ba) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "2c6b075842ba51574eb7dc3cbdb513af247ef750534ea233f3c823c60cf5e48f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-25153",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09886",
+      "title": "Optimization-based invariant preservation in high-order discontinuous Galerkin discretizations for the generalized Korteweg-de Vries equation",
+      "domain": "Numerical PDEs & Conservative Schemes, Discontinuous Galerkin KdV (math.NA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_invariant_preserving_dg_gkdv/NOTE.md",
+      "summary": "Verifies DG trace jump-average conservation (u^- v^- - u^+ v^+ = -({u}[v]+{v}[u])), skew midpoint energy preservation (diff=1/900), and KdV Hamiltonian (463/5184). Py ALL PASS (c01a5bb9072a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c01a5bb9072a050c46190107ce6de9511e7abe900961206b12f2b5602c4a1d09",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-25154",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09885",
+      "title": "Variation of curves and rigidity of Wasserstein spaces",
+      "domain": "Optimal Transport & Metric Geometry, Wasserstein Variation & Rigidity (math.MG, math.FA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_variation_curves_wasserstein_rigidity/NOTE.md",
+      "summary": "Verifies partition p-variation energy (d_W2^2=113/216), time-split action optimality (9/16), and comonotone S_3 optimal plan minimality (7/2). Py ALL PASS (c381cc163a40) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c381cc163a404a1fe0b5e3b87241c181f701e6b96792b782f2e9c5023d90f30d",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-25155",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09884",
+      "title": "Lorentz Prefix Entailment Cones for Hyperbolic Generative Product Retrieval",
+      "domain": "Hyperbolic Representation Learning & Information Retrieval, Lorentz Entailment Cones (cs.IR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_lorentz_prefix_entailment_cones/NOTE.md",
+      "summary": "Verifies 16 stereographic hyperboloid pairs (-<x,y>_L >= 1, max 10009/2737), SO^+(1,1) Lorentz boost invariance (-13/3), and monotone prefix cones. Py ALL PASS (eeae6aa6d30d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "eeae6aa6d30de84af8a58b41f7935004a5c0520e54f15e4f30c81c440dae44ad",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T03:28:48Z",
-  "total_opportunities": 25282
+  "updated_at": "2026-12-10T03:34:29Z",
+  "total_opportunities": 25287
 }
