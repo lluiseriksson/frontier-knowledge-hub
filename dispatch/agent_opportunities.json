@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T14:51:51Z",
+  "updated_utc": "2026-12-10T14:58:48Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -274843,8 +274843,73 @@
       "certificate_sha256": "01e8fc88ad76e13c78c33775ca27202229c1ac54443939b90b3b185f7095a56c",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28776",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08471",
+      "title": "The Price of Local Stopping in Distributed Mean Estimation",
+      "domain": "Statistics Theory / Machine Learning (cs.LG; math.ST; stat.ML)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_local_stopping_mean_estimation/NOTE.md",
+      "summary": "Verifies exact isolated vs barrier stopping sample counts (eq:exact_basic_counts), pointwise isolated lower bound 117/20 = (3m/160w)(lambda+H) and directed feedback lower bound 63/40 (thm:isolated_pointwise, thm:directed_feedback), and shared vs matched sample gap 32 > 0. Py ALL PASS (22849f2f2143) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "22849f2f2143aa79c9c888510da0439f2d5e9cd237d17c9bf6b70c9515e88fb6",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28777",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08461",
+      "title": "Causally De-duplicated On-Policy Distillation",
+      "domain": "Machine Learning (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_causal_dedup_distillation/NOTE.md",
+      "summary": "Verifies bounded counterfactual reward difference in [-1, 1] and Monte Carlo uniform triangle error <= rho_r = 2/25 (eq:mc_uniform_bound, eq:predictor_error), strict-margin conditional recovery (prop:conditional_recovery), and causal root atlas explained ratio in [0, 1) (eq:atlas_explained_ratio). Py ALL PASS (04fc9461feb7) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "04fc9461feb703d55b0e83501dc0a8e0350165f4c07a4eab45a5f99b1b72f267",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28778",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08460",
+      "title": "Large Deviations for Heavy Tailed Observations along chaotic orbits",
+      "domain": "Dynamical Systems / Probability (math.DS; math.PR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_heavy_tail_chaotic_ldp/NOTE.md",
+      "summary": "Verifies exact Pareto regular variation homogeneity u^{-alpha} y^{-alpha} = (uy)^{-alpha} (lem:Y0, rv-x0), block & limit deviation triangle bounds across 3 asymptotic regimes (prop:block, cor:useful-limits), and chaotic orbit exit-window intersection telescoping (eq:W-def). Py ALL PASS (5c6a1e6760f4) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "5c6a1e6760f452634b6e6c5b895a5a5eb08b5066e380f91e0f89ca6f38f56198",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28779",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08459",
+      "title": "A sharp curvature threshold for degree bounds in graphs of bounded Euler genus",
+      "domain": "Combinatorics (math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_euler_genus_curvature_threshold/NOTE.md",
+      "summary": "Verifies Euler genus simple & bipartite edge bounds and apex bipartite lemma e(H) <= |P| + 2|Q| + 2g (eq:eulerbounds, lem:apex), sharp curvature threshold -799/2400 with planar degree F(0, 1/800) = 12000 (thm:planar, eq:hypcurv), and variational 1-Lipschitz discrete Laplacian kappa = 2/3 (eq:variational). Py ALL PASS (be29f553b0c0) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "be29f553b0c031eb12ae509f33ee120d03f555c97089608c55f9a75272d80cb3",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28780",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08454",
+      "title": "EventFM: Zero-Shot Forecasting of What Happens When",
+      "domain": "Machine Learning (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_eventfm_structural_point/NOTE.md",
+      "summary": "Verifies subcritical 3-type linear Hawkes stationary intensity solve (I - Gamma) Lambda = mu_0 (prop:hawkes_containment), inter-event telescoping & quantile decoder [25/2, 53/4, 57/4] (eq:time_quantile_decoder), and exact joint factorization mass = 1 (eq:next_event_factorization). Py ALL PASS (3214988113d9) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "3214988113d9f7174e02ab18d0608c76c1341df40049c96d23afcee159e21f14",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T14:51:51Z",
-  "total_opportunities": 28907
+  "updated_at": "2026-12-10T14:58:48Z",
+  "total_opportunities": 28912
 }

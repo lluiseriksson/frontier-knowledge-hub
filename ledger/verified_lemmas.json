@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T14:51:51Z",
+  "updated_utc": "2026-12-10T14:58:48Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -610829,8 +610829,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "01e8fc88ad76e13c78c33775ca27202229c1ac54443939b90b3b185f7095a56c"
+    },
+    {
+      "id": "LEM-2026-12-10-433188786",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08471",
+      "name": "isolated_lb_scaled",
+      "statement": "Scaled integer pointwise lower bound 3*m*(lam + H) <= 160*w*S implying nonnegative residual slack over Int.",
+      "verifier": "contributions/2026-12-10_local_stopping_mean_estimation/verify_local_stopping_mean_estimation.py",
+      "lean_file": "contributions/2026-12-10_local_stopping_mean_estimation/LocalStoppingMeanEstimation.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "22849f2f2143aa79c9c888510da0439f2d5e9cd237d17c9bf6b70c9515e88fb6"
+    },
+    {
+      "id": "LEM-2026-12-10-728995907",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08461",
+      "name": "selector_regret_bound",
+      "statement": "Conditional argmax regret cs - ch <= 2*rho from uniform predictor and Monte Carlo error bounds <= rho over Int.",
+      "verifier": "contributions/2026-12-10_causal_dedup_distillation/verify_causal_dedup_distillation.py",
+      "lean_file": "contributions/2026-12-10_causal_dedup_distillation/CausalDedupDistillation.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "04fc9461feb703d55b0e83501dc0a8e0350165f4c07a4eab45a5f99b1b72f267"
+    },
+    {
+      "id": "LEM-2026-12-10-936780072",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08460",
+      "name": "pareto_cube_monotone",
+      "statement": "Monotonicity u1^3 <= u2^3 for 0 <= u1 <= u2 underlying heavy-tail regular variation scaling over Int.",
+      "verifier": "contributions/2026-12-10_heavy_tail_chaotic_ldp/verify_heavy_tail_chaotic_ldp.py",
+      "lean_file": "contributions/2026-12-10_heavy_tail_chaotic_ldp/HeavyTailChaoticLdp.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5c6a1e6760f452634b6e6c5b895a5a5eb08b5066e380f91e0f89ca6f38f56198"
+    },
+    {
+      "id": "LEM-2026-12-10-559601374",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08459",
+      "name": "bipartite_tighter_than_simple",
+      "statement": "Euler bipartite edge bound 2*(n-2) + 2*g <= 3*(n-2) + 3*g dominates simple bound for n >= 2 and genus g >= 0 over Int.",
+      "verifier": "contributions/2026-12-10_euler_genus_curvature_threshold/verify_euler_genus_curvature_threshold.py",
+      "lean_file": "contributions/2026-12-10_euler_genus_curvature_threshold/EulerGenusCurvatureThreshold.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "be29f553b0c031eb12ae509f33ee120d03f555c97089608c55f9a75272d80cb3"
+    },
+    {
+      "id": "LEM-2026-12-10-645598352",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08454",
+      "name": "quantile_decoder_monotone",
+      "statement": "Monotonicity tau + d*q1 <= tau + d*q2 for non-negative inter-event scale d >= 0 and ordered quantiles q1 <= q2 over Int.",
+      "verifier": "contributions/2026-12-10_eventfm_structural_point/verify_eventfm_structural_point.py",
+      "lean_file": "contributions/2026-12-10_eventfm_structural_point/EventfmStructuralPoint.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3214988113d9f7174e02ab18d0608c76c1341df40049c96d23afcee159e21f14"
     }
   ],
-  "updated_at": "2026-12-10T14:51:51Z",
-  "total_lemmas": 54793
+  "updated_at": "2026-12-10T14:58:48Z",
+  "total_lemmas": 54798
 }
