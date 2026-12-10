@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T05:32:26Z",
+  "updated_utc": "2026-12-10T05:37:46Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -249358,8 +249358,73 @@
       "certificate_sha256": "198c392c327cd14dbd73d300ad4899e29526efbf6b1f1af2517bfe5b6b23470d",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26131",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09625",
+      "title": "AscendLLM: Agentic Post-Training for Ascend Kernel Generation and Optimization",
+      "domain": "Systems AI & Kernel Compilation, Ascend C Kernel Optimization (cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_ascendllm_kernel_optimization/NOTE.md",
+      "summary": "Verifies normalized kernel latency score equivalence Score > 1/2 <-> T_cand < T_base, operator rubric normalization (20+30+50=100), supervision masking gates, and RSI stall triggers. Py ALL PASS (49d80c60a409) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "49d80c60a4099b1f48f26fd4cf8434d5a811d4100de10a741d1073869489da70",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26132",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09624",
+      "title": "Random Group Rerouting in Network-Design Games",
+      "domain": "Algorithmic Game Theory & Discrete Mathematics, Network-Design PoS (cs.GT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_network_design_group_rerouting/NOTE.md",
+      "summary": "Verifies harmonic subadditivity H_{x+y} <= H_x + H_y and tangent bound H_z - H_f <= (z-f)/(f+1), exact telescoping weight transform, and Shapley stability threshold 25/4. Py ALL PASS (2af14028bf44) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "2af14028bf447658246d41de2589558e80c7b087b56448096f19f8f0557b94a9",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26133",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09621",
+      "title": "TranSMT: Joint Semantic Reasoning for String Transformation Constraints",
+      "domain": "Automated Reasoning & String Solving, Semantic String Flow (cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_transmt_string_factor_flow/NOTE.md",
+      "summary": "Verifies canonical factor-occurrence flow c_v = p_v + sum_a c_{av} = s_v + sum_a c_{va} across lengths 1..3, replacement fixed-point equivalence, deletion length law, and PCP Parikh balance. Py ALL PASS (be2b33ec804d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "be2b33ec804df5e311f46ce50552d00b586482d5acfdf2244eb0844da08c127d",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26134",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09614",
+      "title": "Permutation-equivariant String and Dilaton equations in quantum K-theory",
+      "domain": "Algebraic Geometry & Equivariant K-Theory, Quantum K-Theory (math.AG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_equivariant_quantum_k_dilaton/NOTE.md",
+      "summary": "Verifies equivariant generating series P_n(q) = 1/prod_{j=2}^n (1-q^j) against partitions without 1 up to q^{12}, Bell set-partition factorial & Mobius identities for n=1..4, and P_4(1/2)=512/315. Py ALL PASS (02638b3c3602) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "02638b3c3602166e9c6a40f68e40ed06b3405309a2580453e884482af0d83f38",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26135",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09612",
+      "title": "Localization transitions from closed-loop sensing of active agents",
+      "domain": "Non-Equilibrium Statistical Mechanics, Active Sensing Transitions (cond-mat.stat-mech)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_active_sensing_localization_phases/NOTE.md",
+      "summary": "Verifies radial Stratonovich Fokker-Planck power-law stationary profile alpha = (d+1) + 1/(mu*kappa*B*(1-q)) = 17/3, relaxation rate lambda_2, and localization threshold q_*^{(2)} = 1 - 1/(mu*kappa*B). Py ALL PASS (940891cf84eb) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "940891cf84eb42de9bde227844ecf4e6617ff066aa1b049e0b138214da2d7dde",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T05:32:26Z",
-  "total_opportunities": 26262
+  "updated_at": "2026-12-10T05:37:46Z",
+  "total_opportunities": 26267
 }

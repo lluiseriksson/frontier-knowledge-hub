@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T05:32:26Z",
+  "updated_utc": "2026-12-10T05:37:46Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -556839,8 +556839,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "198c392c327cd14dbd73d300ad4899e29526efbf6b1f1af2517bfe5b6b23470d"
+    },
+    {
+      "id": "LEM-2026-12-10-841036443",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09625",
+      "name": "sol_score_gt_half_iff",
+      "statement": "Constructive kernel speedup equivalence: 2*(T_base - T_HW) > (T_cand - T_HW) + (T_base - T_HW) <-> T_cand < T_base.",
+      "verifier": "contributions/2026-12-10_ascendllm_kernel_optimization/verify_ascend_kernel_scoring.py",
+      "lean_file": "contributions/2026-12-10_ascendllm_kernel_optimization/AscendLLMKernels.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "49d80c60a4099b1f48f26fd4cf8434d5a811d4100de10a741d1073869489da70"
+    },
+    {
+      "id": "LEM-2026-12-10-964583268",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09624",
+      "name": "potential_opt_chain",
+      "statement": "Constructive Rosenthal potential optimality chain: phiN <= phiO <= hOpt implies phiN <= hOpt.",
+      "verifier": "contributions/2026-12-10_network_design_group_rerouting/verify_network_rerouting_harmonic.py",
+      "lean_file": "contributions/2026-12-10_network_design_group_rerouting/NetworkDesignRerouting.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2af14028bf447658246d41de2589558e80c7b087b56448096f19f8f0557b94a9"
+    },
+    {
+      "id": "LEM-2026-12-10-623979520",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09621",
+      "name": "parikh_balance_two_tiles",
+      "statement": "Constructive PCP Parikh balance: n0*dh0 + n1*dh1 = n0*dg0 + n1*dg1 implies n0*(dh0 - dg0) + n1*(dh1 - dg1) = 0.",
+      "verifier": "contributions/2026-12-10_transmt_string_factor_flow/verify_transmt_string_flow.py",
+      "lean_file": "contributions/2026-12-10_transmt_string_factor_flow/TranSMTStringFlow.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "be2b33ec804df5e311f46ce50552d00b586482d5acfdf2244eb0844da08c127d"
+    },
+    {
+      "id": "LEM-2026-12-10-446256402",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09614",
+      "name": "pn_denom_n4_half",
+      "statement": "Constructive quantum K-theory S_4 Euler denominator: (4-1)*(8-1)*(16-1) = 315 and 4*8*16 = 512.",
+      "verifier": "contributions/2026-12-10_equivariant_quantum_k_dilaton/verify_quantum_k_string_dilaton.py",
+      "lean_file": "contributions/2026-12-10_equivariant_quantum_k_dilaton/QuantumKTheoryStringDilaton.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "02638b3c3602166e9c6a40f68e40ed06b3405309a2580453e884482af0d83f38"
+    },
+    {
+      "id": "LEM-2026-12-10-383936803",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09612",
+      "name": "lambda2_pos_iff_q_above_threshold",
+      "statement": "Constructive sensing localization threshold equivalence: 0 < den^2 - mB*(1-q)*den <-> mB*(1-q) < den.",
+      "verifier": "contributions/2026-12-10_active_sensing_localization_phases/verify_active_sensing_localization.py",
+      "lean_file": "contributions/2026-12-10_active_sensing_localization_phases/ActiveSensingLocalization.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "940891cf84eb42de9bde227844ecf4e6617ff066aa1b049e0b138214da2d7dde"
     }
   ],
-  "updated_at": "2026-12-10T05:32:26Z",
-  "total_lemmas": 49923
+  "updated_at": "2026-12-10T05:37:46Z",
+  "total_lemmas": 49928
 }
