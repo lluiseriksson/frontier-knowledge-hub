@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T11:38:24Z",
+  "updated_utc": "2026-12-10T11:45:20Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -264753,8 +264753,73 @@
       "certificate_sha256": "968bc064cdb9e9e1662f18d9b7860641eecaef1cb0d5308415fce3c3a55ca5d7",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27726",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08943",
+      "title": "Minimal symplectic atlases of flag manifolds",
+      "domain": "Symplectic Geometry (math.SG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_flag_symplectic_atlas/NOTE.md",
+      "summary": "Verifies flag manifold degree-product factorization eq:degree-product, weighted-degree chamber monotonicity eq:weighted-degree-bound, and symplectic-ball volume scaling ratio eq:weighted-volume. Py ALL PASS (83b46e7aa42e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "83b46e7aa42eb17d86d8527d406ebda295395721c3310d6275f0e0febb60fb29",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27727",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08942",
+      "title": "Coset-Based Construction of Zappa-Szep Product and Mealy Automata",
+      "domain": "Group Theory (math.GR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_zappa_szep_cosets/NOTE.md",
+      "summary": "Verifies exhaustive Zappa-Szep matched-pair axioms zapax1..zapax6 on S_4 = S_3 >< C_4, mutual non-normality of both factors, and exact product associativity eq:mul. Py ALL PASS (9b1f9e511f1f) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "9b1f9e511f1f0857c664d7978d1428877eaf44449a5ffa4467477df494c0d8ac",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27728",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08941",
+      "title": "Minimizing Polarization and Disagreement in AI-Mediated Communication",
+      "domain": "Social and Information Networks / AI / Computers and Society (cs.SI; cs.AI; cs.CY)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_fj_mediation_polarization/NOTE.md",
+      "summary": "Verifies Friedkin-Johnsen polarization mean-variance decomposition eq:polarization-decomposition, exact rational non-supermodularity witness -74295/12142592, and clamped alpha-Lipschitz bounds. Py ALL PASS (0858ae8530da) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "0858ae8530daecafa8718e794195e5e3cf16b83f81cd33479bb3f12d1a4c1b7a",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27729",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08938",
+      "title": "Universality and classification of heat conduction equations",
+      "domain": "Statistical Mechanics (cond-mat.stat-mech; cond-mat.other)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_heat_conduction_entropy/NOTE.md",
+      "summary": "Verifies non-equilibrium entropy depression s(e,y,Y) <= s_eq(e) stat_eos, Onsager PSD entropy production Sigma >= 0 sprod/Onsgen, and additive heat flux balance q = q_F + q_y en_bal. Py ALL PASS (cf9be079611b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "cf9be079611b032d8e69da97486714b7c5d9427abbfd9d84cfc737c3da6ff59c",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27730",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08937",
+      "title": "Complete regular dessins and non-metacyclic bicyclic 2-groups",
+      "domain": "Group Theory (math.GR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_bicyclic_regular_dessins/NOTE.md",
+      "summary": "Verifies complete bipartite regular dessin edge/automorphism counts |Aut(D)| = 2^(e+f) thm:main-1, index-2 subgroup presentation in bicyclic 2-groups, and parity power identities. Py ALL PASS (bb844e3a5e29) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "bb844e3a5e29b3c4a2e8b50cf5d1b003606fee81001d1f5e2a601abcd6f2419d",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T11:38:24Z",
-  "total_opportunities": 27857
+  "updated_at": "2026-12-10T11:45:20Z",
+  "total_opportunities": 27862
 }

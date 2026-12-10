@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T11:38:24Z",
+  "updated_utc": "2026-12-10T11:45:20Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -589329,8 +589329,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "968bc064cdb9e9e1662f18d9b7860641eecaef1cb0d5308415fce3c3a55ca5d7"
+    },
+    {
+      "id": "LEM-2026-12-10-933843126",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08943",
+      "name": "su3_degree_monotone",
+      "statement": "Weighted SU(3) flag degree lower bound 6 <= 3*u1*u2*(u1 + u2) for 1 <= u1 and 1 <= u2 over Int.",
+      "verifier": "contributions/2026-12-10_flag_symplectic_atlas/verify_flag_symplectic_atlas.py",
+      "lean_file": "contributions/2026-12-10_flag_symplectic_atlas/FlagSymplecticAtlas.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "83b46e7aa42eb17d86d8527d406ebda295395721c3310d6275f0e0febb60fb29"
+    },
+    {
+      "id": "LEM-2026-12-10-899718675",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08942",
+      "name": "coset_action_orbit_size",
+      "statement": "Coset index lower bound idx <= g when g = h * idx and 1 <= h over Nat.",
+      "verifier": "contributions/2026-12-10_zappa_szep_cosets/verify_zappa_szep_cosets.py",
+      "lean_file": "contributions/2026-12-10_zappa_szep_cosets/ZappaSzepCosets.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9b1f9e511f1f0857c664d7978d1428877eaf44449a5ffa4467477df494c0d8ac"
+    },
+    {
+      "id": "LEM-2026-12-10-641221588",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08941",
+      "name": "polarization_decomp_two",
+      "statement": "Two-agent polarization variance-mean identity (2*z1-(z1+z2))^2 + (2*z2-(z1+z2))^2 + 2*(z1+z2)^2 = 4*(z1^2+z2^2) over Int.",
+      "verifier": "contributions/2026-12-10_fj_mediation_polarization/verify_fj_mediation_polarization.py",
+      "lean_file": "contributions/2026-12-10_fj_mediation_polarization/FjMediationPolarization.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0858ae8530daecafa8718e794195e5e3cf16b83f81cd33479bb3f12d1a4c1b7a"
+    },
+    {
+      "id": "LEM-2026-12-10-791218131",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08938",
+      "name": "cattaneo_vernotte_relaxation",
+      "statement": "Nonnegative Cattaneo-Vernotte relaxation dissipation tau*(q - qEq) >= 0 for tau >= 0 and qEq <= q over Int.",
+      "verifier": "contributions/2026-12-10_heat_conduction_entropy/verify_heat_conduction_entropy.py",
+      "lean_file": "contributions/2026-12-10_heat_conduction_entropy/HeatConductionEntropy.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "cf9be079611b032d8e69da97486714b7c5d9427abbfd9d84cfc737c3da6ff59c"
+    },
+    {
+      "id": "LEM-2026-12-10-396150462",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08937",
+      "name": "bipartite_vertices_le_edges",
+      "statement": "Complete bipartite dessin vertex-to-edge domination 2^e + 2^f <= 2^e * 2^f for 2 <= e and 2 <= f over Nat.",
+      "verifier": "contributions/2026-12-10_bicyclic_regular_dessins/verify_bicyclic_regular_dessins.py",
+      "lean_file": "contributions/2026-12-10_bicyclic_regular_dessins/BicyclicRegularDessins.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "bb844e3a5e29b3c4a2e8b50cf5d1b003606fee81001d1f5e2a601abcd6f2419d"
     }
   ],
-  "updated_at": "2026-12-10T11:38:24Z",
-  "total_lemmas": 52853
+  "updated_at": "2026-12-10T11:45:20Z",
+  "total_lemmas": 52858
 }
