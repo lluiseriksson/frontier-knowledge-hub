@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T15:35:11Z",
+  "updated_utc": "2026-12-10T15:41:36Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -611309,8 +611309,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "dacd7c52237695f1f4d9fc211bc350b9861526815200581a590739f6ecc48002"
+    },
+    {
+      "id": "LEM-2026-12-10-627904865",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08351",
+      "name": "morita_dimension_shift",
+      "statement": "Exact Morita equivalence stabilizer dimension shift du + (dl - df) = dq under dq - du = dl - df over Nat.",
+      "verifier": "contributions/2026-12-10_restricted_lie_simple_modules/verify_restricted_lie_simple_modules.py",
+      "lean_file": "contributions/2026-12-10_restricted_lie_simple_modules/RestrictedLieSimpleModules.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0a1e5270ef2b2a3c22b3817ed8e5f8ef036c3a15c61f8d9e1ae415d52bf11702"
+    },
+    {
+      "id": "LEM-2026-12-10-413827765",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08349",
+      "name": "rook_placement_complement",
+      "statement": "Exact bijection n - k = m between block count k and non-attacking rooks m on n x (n - 1) boards over Nat.",
+      "verifier": "contributions/2026-12-10_rook_lah_numbers/verify_rook_lah_numbers.py",
+      "lean_file": "contributions/2026-12-10_rook_lah_numbers/RookLahNumbers.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "41c84502c4261b219cf0abe64078cab6b4fe197b2a8ad00b45a939e946f03db8"
+    },
+    {
+      "id": "LEM-2026-12-10-761118748",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08346",
+      "name": "coercivity_energy_lower",
+      "statement": "Coercivity lower bound eps*g <= eps*g + rho*v for reaction-convection margin rho >= 0 over Int.",
+      "verifier": "contributions/2026-12-10_hybrid_two_scale_artificial_diffusion/verify_hybrid_two_scale_artificial_diffusion.py",
+      "lean_file": "contributions/2026-12-10_hybrid_two_scale_artificial_diffusion/HybridTwoScaleArtificialDiffusion.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "dc16136db0cf8f9b0a83d8a842d253344bce638c6119ef248d9d2027e094bdb0"
+    },
+    {
+      "id": "LEM-2026-12-10-808996389",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08343",
+      "name": "pareto_welfare_dominates_nash",
+      "statement": "Additive welfare dominance j1p + j2p <= j1n + j2n for Pareto vs Nash control equilibria over Int.",
+      "verifier": "contributions/2026-12-10_boussinesq_pareto_nash_controls/verify_boussinesq_pareto_nash_controls.py",
+      "lean_file": "contributions/2026-12-10_boussinesq_pareto_nash_controls/BoussinesqParetoNashControls.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "4ac9cc3a7fd4ad7fe2d7efedc12906cd2b4bcd2ae385f29544ff5f708b478be4"
+    },
+    {
+      "id": "LEM-2026-12-10-277959029",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08341",
+      "name": "am_gm_two_users_sq",
+      "statement": "Two-user AM-GM bound 4*(x1*x2) <= (x1+x2)^2 controlling Zero-Forcing max-min rate penalty over Int.",
+      "verifier": "contributions/2026-12-10_massive_mimo_max_min_penalty/verify_massive_mimo_max_min_penalty.py",
+      "lean_file": "contributions/2026-12-10_massive_mimo_max_min_penalty/MassiveMimoMaxMinPenalty.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "85aa3c50755f98a5f3fc237a655d6df780a66489e791cdd8502e6f6b5691fc07"
     }
   ],
-  "updated_at": "2026-12-10T15:35:11Z",
-  "total_lemmas": 54833
+  "updated_at": "2026-12-10T15:41:36Z",
+  "total_lemmas": 54838
 }

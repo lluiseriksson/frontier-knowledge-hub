@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T15:35:11Z",
+  "updated_utc": "2026-12-10T15:41:36Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -275363,8 +275363,73 @@
       "certificate_sha256": "dacd7c52237695f1f4d9fc211bc350b9861526815200581a590739f6ecc48002",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28816",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08351",
+      "title": "Simple modules of restricted Lie algebras",
+      "domain": "Representation Theory / Rings and Algebras (math.RT; math.RA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_restricted_lie_simple_modules/NOTE.md",
+      "summary": "Verifies characteristic-p Jacobson p-map addition & ad(P(x)) = (ad x)^p in gl_2(F_2) and gl_2(F_3) (eq:pmap-axioms), central nilpotence (z - chi(z))^p = z^p - chi(z)^p mod p for p in {2, 3, 5} (eq:central-nilp), and orthogonal codimension rule = 2 (eq:perp-rules). Py ALL PASS (0a1e5270ef2b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "0a1e5270ef2b2a3c22b3817ed8e5f8ef036c3a15c61f8d9e1ae415d52bf11702",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28817",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08349",
+      "title": "Rook interpretations of the Lah numbers",
+      "domain": "Combinatorics (math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_rook_lah_numbers/NOTE.md",
+      "summary": "Verifies exact rising-to-falling Lah connection formula across n=1..6 and x=-3..8 (eq:lah), brute-force non-attacking rook counts on n x (n-1) boards matching Lah(n, k) (thm:main), and Garsia-Remmel q-Lah identity for q in {2, 3} (eq:GRconn). Py ALL PASS (41c84502c426) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "41c84502c4261b219cf0abe64078cab6b4fe197b2a8ad00b45a939e946f03db8",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28818",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08346",
+      "title": "Analysis of a continuous-trace hybrid two-scale method with residual-based artificial diffusion for convection-diffusion-reaction problems",
+      "domain": "Numerical Analysis (math.NA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_hybrid_two_scale_artificial_diffusion/NOTE.md",
+      "summary": "Verifies discrete periodic skew convection cancellation and coercivity energy identity A(v, v) = eps ||grad v||^2 + rho ||v||^2 (eq:continuous_energy_identity), positive artificial diffusion penalty 7 > 0 (lem:artificial-nonnegativity), and two-scale Poincare norm domination 7/2 <= 9. Py ALL PASS (dc16136db0cf) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "dc16136db0cf8f9b0a83d8a842d253344bce638c6119ef248d9d2027e094bdb0",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28819",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08343",
+      "title": "On Pareto and Nash equilibria for Boussinesq fluids governed by multiplicative controls",
+      "domain": "Optimization and Control / Analysis of PDEs (math.OC; math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_boussinesq_pareto_nash_controls/NOTE.md",
+      "summary": "Verifies exact rational 2-player multiplicative control game showing equal-weight Pareto welfare 1 < Nash welfare 10/9 (D_i J_i = 0 vs sum lam_i D_j J_i = 0), zero-mean pressure normalization, and Gateaux convex perturbation 7/12 (thm:GateauxDerivative). Py ALL PASS (4ac9cc3a7fd4) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "4ac9cc3a7fd4ad7fe2d7efedc12906cd2b4bcd2ae385f29544ff5f708b478be4",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28820",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08341",
+      "title": "The Price of Max--Min Fairness in Massive MIMO: An Exact Penalty Identity and a Universal Large-Array Constant",
+      "domain": "Information Theory / Signal Processing (cs.IT; eess.SP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_massive_mimo_max_min_penalty/NOTE.md",
+      "summary": "Verifies all-active water-filling condition rho = 12 > 8 with feasible ZF budget 2/3 <= 1 (lem:active, eq:zfregion), exact AM/GM inverse-gain ratio 25/16 < 2 bounding fairness penalty < 1 bit (thm:identity), and Rayleigh ZF covariance 3/4, corr 1/8, E[d_i d_j] = 1/48 (lem:cov). Py ALL PASS (85aa3c50755f) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "85aa3c50755f98a5f3fc237a655d6df780a66489e791cdd8502e6f6b5691fc07",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T15:35:11Z",
-  "total_opportunities": 28947
+  "updated_at": "2026-12-10T15:41:36Z",
+  "total_opportunities": 28952
 }
