@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T14:27:21Z",
+  "updated_utc": "2026-12-10T14:32:31Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -610529,8 +610529,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "ea359a14d424c405e9afab6d24740a3894b4825036f83f2460d2cb5b00fc46cd"
+    },
+    {
+      "id": "LEM-2026-12-10-709145168",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08549",
+      "name": "gauge_covariant_real_invariance",
+      "statement": "Gauge transformation invariance identity (dur - al*ui) - (a - al)*ui = dur - a*ui over Int.",
+      "verifier": "contributions/2026-12-10_magnetic_schrodinger_stability/verify_magnetic_schrodinger_stability.py",
+      "lean_file": "contributions/2026-12-10_magnetic_schrodinger_stability/MagneticSchrodingerStability.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0450c12e9c7b894cd36bd2abb99d7616b3921b803dd9d2a73fb4c127c2ee6146"
+    },
+    {
+      "id": "LEM-2026-12-10-778928198",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08546",
+      "name": "functional_response_denom_pos",
+      "statement": "Strict denominator positivity 0 < 1 + a*(x+xi) + b*y + c*(x+xi)*y for nonnegative populations over Int.",
+      "verifier": "contributions/2026-12-10_pest_predator_functional_response/verify_pest_predator_functional_response.py",
+      "lean_file": "contributions/2026-12-10_pest_predator_functional_response/PestPredatorFunctionalResponse.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5542800e6d7461011a8cc661f787b05d88a22ce8ef7dd96460e51e0860428d1f"
+    },
+    {
+      "id": "LEM-2026-12-10-538602125",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08543",
+      "name": "kappa_alpha_positive",
+      "statement": "Positivity of two-clique diffusion separation factor (1 - a)*(3 - 2*a) > 0 for 0 <= a < 1 over Int.",
+      "verifier": "contributions/2026-12-10_graph_diffusion_obs_norms/verify_graph_diffusion_obs_norms.py",
+      "lean_file": "contributions/2026-12-10_graph_diffusion_obs_norms/GraphDiffusionObsNorms.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1e131721b03073bf77364587e61d1c1c24b3d0492f4743586acbc6682f804808"
+    },
+    {
+      "id": "LEM-2026-12-10-338572174",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08540",
+      "name": "complex_stretch_real_part_ge_one",
+      "statement": "Uniform lower bound 1 <= 1 + s*s for PML complex coordinate stretch modulus squared over Int.",
+      "verifier": "contributions/2026-12-10_spherical_pml_wave_stability/verify_spherical_pml_wave_stability.py",
+      "lean_file": "contributions/2026-12-10_spherical_pml_wave_stability/SphericalPmlWaveStability.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f6e9a6cee8ee7954b038feb3cc98c202c6f4adabd2695b7da350c6e6dca7c350"
+    },
+    {
+      "id": "LEM-2026-12-10-119701005",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08537",
+      "name": "denoising_logit_exact_recovery",
+      "statement": "Exact diffusion denoising inversion identity (ra*z0 + rb*e) - rb*e = ra*z0 over Int.",
+      "verifier": "contributions/2026-12-10_reciprocal_label_diffusion/verify_reciprocal_label_diffusion.py",
+      "lean_file": "contributions/2026-12-10_reciprocal_label_diffusion/ReciprocalLabelDiffusion.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "050495dc4d21116d3c06e0d6ae429d1af8c5f5867c58f989b998c3567f06d632"
     }
   ],
-  "updated_at": "2026-12-10T14:27:21Z",
-  "total_lemmas": 54768
+  "updated_at": "2026-12-10T14:32:31Z",
+  "total_lemmas": 54773
 }
