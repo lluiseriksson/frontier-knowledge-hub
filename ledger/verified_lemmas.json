@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T10:56:20Z",
+  "updated_utc": "2026-12-10T11:02:38Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -588849,8 +588849,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "bfac9c1f178a8d68649cb84933b7b758dcb0fed3fb40e7fb965a1effec1287e7"
+    },
+    {
+      "id": "LEM-2026-12-10-284007728",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09045",
+      "name": "mandelstam_s_sq_bound",
+      "statement": "Cleared Mandelstam inequality 4*(t*u) <= s^2 from t + u = -s over Int.",
+      "verifier": "contributions/2026-12-10_transverse_drell_yan/verify_transverse_drell_yan.py",
+      "lean_file": "contributions/2026-12-10_transverse_drell_yan/TransverseDrellYan.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5163b07ff29abd10721c3f7349d38d4c1a06fb66ba78899ddf9a0e52ba6751bc"
+    },
+    {
+      "id": "LEM-2026-12-10-584200810",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09043",
+      "name": "walsh_recover_rhocs",
+      "statement": "Exact 4-channel spin-energy LDOS inversion recovering 4*rho_{cs} via signed tunneling combinations over Int.",
+      "verifier": "contributions/2026-12-10_spin_resolved_gap_sign/verify_spin_resolved_gap_sign.py",
+      "lean_file": "contributions/2026-12-10_spin_resolved_gap_sign/SpinResolvedGapSign.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "11ff524e434f4ed5fb50ed6f66a2b00e44273137c7dff77839a6c138d8153ec9"
+    },
+    {
+      "id": "LEM-2026-12-10-258912460",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09042",
+      "name": "solvable_jacobi_2d",
+      "statement": "Exact algebraic Jacobi identity for 2D affine/solvable Lie brackets over Int.",
+      "verifier": "contributions/2026-12-10_frobeniusian_solvable_lie/verify_frobeniusian_solvable_lie.py",
+      "lean_file": "contributions/2026-12-10_frobeniusian_solvable_lie/FrobeniusianSolvableLie.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f4520a86c75a2c9788bb4fbd00a72846b9daea0f798fa9e7b1f8910f59d6787a"
+    },
+    {
+      "id": "LEM-2026-12-10-142153490",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09041",
+      "name": "hermite_three_recurrence",
+      "statement": "Physicist Hermite degree-3 three-term recurrence 2*u*(4*u^2 - 2) - 4*(2*u) = 8*u^3 - 12*u over Int.",
+      "verifier": "contributions/2026-12-10_few_cycle_stov/verify_few_cycle_stov.py",
+      "lean_file": "contributions/2026-12-10_few_cycle_stov/FewCycleSTOV.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9f9d054990ad01eb68060ecafd62b687c9881d202ba266f3e5ff6d9e6728f16d"
+    },
+    {
+      "id": "LEM-2026-12-10-482200073",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09037",
+      "name": "clique_load_universal_bound",
+      "statement": "Universal clique-load bound 2*q*d - q*(q-1) <= d*(d+1) via (d-q)*(d-q+1) >= 0 over Int.",
+      "verifier": "contributions/2026-12-10_forbidden_star_strong_edge/verify_forbidden_star_strong_edge.py",
+      "lean_file": "contributions/2026-12-10_forbidden_star_strong_edge/ForbiddenStarStrongEdge.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f4e6a68c6312640ea054837ef3842158d90a11b3fc07ea75b9577919e895774d"
     }
   ],
-  "updated_at": "2026-12-10T10:56:20Z",
-  "total_lemmas": 52813
+  "updated_at": "2026-12-10T11:02:38Z",
+  "total_lemmas": 52818
 }
