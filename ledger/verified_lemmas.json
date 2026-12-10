@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T03:56:25Z",
+  "updated_utc": "2026-12-10T04:02:51Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -546149,8 +546149,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "404402ac3dde88ef7a898ce70123c88f694edee4237b6e119e9efc24ad6cdca7"
+    },
+    {
+      "id": "LEM-2026-12-10-634022774",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09859",
+      "name": "centroid_step_difference",
+      "statement": "Constructive online centroid update numerator shift: ((k - 1)*mu + x) - k*mu = x - mu.",
+      "verifier": "contributions/2026-12-10_epoc_exact_parallel_clustering/verify_epoc_clustering.py",
+      "lean_file": "contributions/2026-12-10_epoc_exact_parallel_clustering/lean/EPOCExactClustering.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "527458b8b1371240b19a7e391a733f2bfdbef0c5b7eae98def218d83700cd2c8"
+    },
+    {
+      "id": "LEM-2026-12-10-521936140",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09858",
+      "name": "plucker_cross_ratio_identity",
+      "statement": "Constructive conformal cross-ratio Plucker identity: (t1 - t2)*(t3 - t4) + (t1 - t4)*(t2 - t3) = (t1 - t3)*(t2 - t4).",
+      "verifier": "contributions/2026-12-10_cusp_sum_rules_line_defects/verify_cusp_sum_rules.py",
+      "lean_file": "contributions/2026-12-10_cusp_sum_rules_line_defects/lean/CuspSumRulesDefects.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "dd8ae7972078ed0986a5a8bba376560811e70a4363454ddd3729d05fad279602"
+    },
+    {
+      "id": "LEM-2026-12-10-259757270",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09856",
+      "name": "profile_f_nonneg_scaled",
+      "statement": "Constructive Fejer-Chebyshev kernel positivity: 0 <= 2 - 4*x + 2*(x*x) = 2*(1 - x)^2 for all integers x.",
+      "verifier": "contributions/2026-12-10_polynomial_iterative_attainable_limits/verify_poly_iterative_limits.py",
+      "lean_file": "contributions/2026-12-10_polynomial_iterative_attainable_limits/lean/PolyIterativeLimits.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c3e61a9caca6d7efac49b1c74799c4036432936205ade0b2bafd8076d12a03cc"
+    },
+    {
+      "id": "LEM-2026-12-10-126582235",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09853",
+      "name": "cauchy_schwarz_lagrange_diff",
+      "statement": "Constructive 2D Lagrange Cauchy-Schwarz identity: normSq(a)*normSq(b) - dot(a,b)^2 = (a1*b2 - a2*b1)^2.",
+      "verifier": "contributions/2026-12-10_linkedit_hyperbolic_knowledge_editing/verify_linkedit_hyperbolic.py",
+      "lean_file": "contributions/2026-12-10_linkedit_hyperbolic_knowledge_editing/lean/LinkEditHyperbolic.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9e336a092f3ca28f486f9c373956f3a8749a2c037f7d3e0b8b191ebd4a5cf63d"
+    },
+    {
+      "id": "LEM-2026-12-10-801113037",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09852",
+      "name": "fromestablished_sigma_nonneg",
+      "statement": "Constructive proof of Campbell's sigma(H) >= 0: 12*tau <= 3*n + 2*m and 2*tau <= m + 1 imply 0 <= 3*(n + m) + 1 - 14*tau.",
+      "verifier": "contributions/2026-12-10_erdos_tuza_hypergraph_transversals/verify_erdos_tuza_sigma.py",
+      "lean_file": "contributions/2026-12-10_erdos_tuza_hypergraph_transversals/lean/ErdosTuzaTransversals.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3c63afaa99cee0be1a4a4516c81777079db48028efe01dc9e6719d70fcab70dd"
     }
   ],
-  "updated_at": "2026-12-10T03:56:25Z",
-  "total_lemmas": 48958
+  "updated_at": "2026-12-10T04:02:51Z",
+  "total_lemmas": 48963
 }
