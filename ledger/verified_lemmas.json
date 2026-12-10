@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T08:11:26Z",
+  "updated_utc": "2026-12-10T08:18:47Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -567949,8 +567949,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "f2a12e497b10009e5a406ad43e5611624837fd098f7cdbfc60f2a8673"
+    },
+    {
+      "id": "LEM-2026-12-10-840220043",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09346",
+      "name": "dft4_parseval_exact",
+      "statement": "Constructive 4-point DFT Parseval identity over Int: |X0|^2 + |X1|^2 + |X2|^2 + |X3|^2 = 4*(x0^2 + x1^2 + x2^2 + x3^2).",
+      "verifier": "contributions/2026-12-10_psyncnet_2d_flow/verify_psyncnet_2d.py",
+      "lean_file": "contributions/2026-12-10_psyncnet_2d_flow/PSyncNetTwoDFlow.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "448ea373597db0b4cf6aed02ff6a668634fcf3bb6140c5c60e95f20e5d29b1d8"
+    },
+    {
+      "id": "LEM-2026-12-10-748928196",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09344",
+      "name": "nie_transitive",
+      "statement": "Constructive mediation path independence: nie2x2(a,p) + nie2x2(p,s) = nie2x2(a,s) over Int.",
+      "verifier": "contributions/2026-12-10_bayesian_mediation_microbiome/verify_bayesian_mediation.py",
+      "lean_file": "contributions/2026-12-10_bayesian_mediation_microbiome/BayesianMediationMicrobiome.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2c9556edb0d5f36a06ec566a3fae034bb99b237199b5fadf5cc9e2a57c3c33d8"
+    },
+    {
+      "id": "LEM-2026-12-10-265308203",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09343",
+      "name": "spectral_norm_sq_slack_lower",
+      "statement": "Constructive spectral slack bound: sigR - sigRp <= slack implies sigR - slack <= sigRp over Int.",
+      "verifier": "contributions/2026-12-10_deterministic_weak_regularity/verify_weak_regularity.py",
+      "lean_file": "contributions/2026-12-10_deterministic_weak_regularity/DeterministicWeakRegularity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5546d576cd3a8e5adb38f4aaa942e8b90b2284ec97e1263977e882c9e75066d0"
+    },
+    {
+      "id": "LEM-2026-12-10-689122239",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09342",
+      "name": "landau_kernel_annihilates_u1",
+      "statement": "Constructive 3D Landau projection energy conservation: (u^2 I - u u^T) u = 0 first component identically over Int.",
+      "verifier": "contributions/2026-12-10_conservative_landau_particle/verify_conservative_landau.py",
+      "lean_file": "contributions/2026-12-10_conservative_landau_particle/ConservativeLandauParticle.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "34bca7e7cdda9d024358bd2597e873c97783fa35878b7417e3a82d7bb56b4f7e"
+    },
+    {
+      "id": "LEM-2026-12-10-117259950",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09341",
+      "name": "bootstrap_opt_decomp_scaled",
+      "statement": "Constructive bootstrap empirical optimization decomposition: B*(fsAS - fSw) = (B*fsAS - S1) + (S1 - S2) + (S2 - B*fSw) over Int.",
+      "verifier": "contributions/2026-12-10_bootstrap_algorithmic_stability/verify_bootstrap_stability.py",
+      "lean_file": "contributions/2026-12-10_bootstrap_algorithmic_stability/BootstrapAlgorithmicStability.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "48ec29c8651a9b675589980b6d401e7cd69d1fab4534d3920cccbb207930902a"
     }
   ],
-  "updated_at": "2026-12-10T08:11:26Z",
-  "total_lemmas": 50923
+  "updated_at": "2026-12-10T08:18:47Z",
+  "total_lemmas": 50928
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T08:11:26Z",
+  "updated_utc": "2026-12-10T08:18:47Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -254793,8 +254793,73 @@
       "certificate_sha256": "f2a12e497b10009e5a406ad43e5611624837fd098f7cdbfc60f2a8673",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26686",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09346",
+      "title": "PSyncNet-2D: Parameter-Conditioned FNO Experts with Self-Attention Fusion for Two-Dimensional Reservoir Flow Prediction",
+      "domain": "Machine Learning & Reservoir Flow Physics (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_psyncnet_2d_flow/NOTE.md",
+      "summary": "Verifies two-phase Corey relative permeability monotonicity eq:corey, saturation complementarity S_w + S_o = 1, rollout MSE nonnegativity eq:rollout_loss, and exact 4-point DFT Parseval energy conservation. Py ALL PASS (448ea373597d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "448ea373597db0b4cf6aed02ff6a668634fcf3bb6140c5c60e95f20e5d29b1d8",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26687",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09344",
+      "title": "Bayesian Mediation Analysis for Integrative Microbiome - Metabolome Networks with Latent Mediators and Uncertain Metabolite Annotation",
+      "domain": "Statistics Applications & Microbiome Networks (stat.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_bayesian_mediation_microbiome/NOTE.md",
+      "summary": "Verifies natural indirect effect pathwise decomposition eq:c4_agg_NIE_underlying / eq:c4_decomp_NIE_underlying, NIE antisymmetry and pathwise transitivity NIE(a,b)+NIE(b,c)=NIE(a,c), Total = NDE + NIE, and latent annotation projection eq:c4_annotation. Py ALL PASS (2c9556edb0d5) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "2c9556edb0d5f36a06ec566a3fae034bb99b237199b5fadf5cc9e2a57c3c33d8",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26688",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09343",
+      "title": "A Faster Deterministic Weak Regularity Lemma",
+      "domain": "Data Structures, Graph Algorithms & Optimization (cs.DS; math.OC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_deterministic_weak_regularity/NOTE.md",
+      "summary": "Verifies cut-norm domination by L1 and n*||R||_F lem:spectral_cut_norm_relation, singular-value spectral slack inequality eq:approx_spectral, and Mirror Descent regret bound eq:md. Py ALL PASS (5546d576cd3a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "5546d576cd3a8e5adb38f4aaa942e8b90b2284ec97e1263977e882c9e75066d0",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26689",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09342",
+      "title": "A Fast Conservative Stochastic Particle Method for the Free-Space Landau Equation",
+      "domain": "Numerical Analysis & Plasma Physics (math.NA; physics.comp-ph; physics.plasm-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_conservative_landau_particle/NOTE.md",
+      "summary": "Verifies Landau projection kernel nullspace M(u)*u = 0 and PSD eq:diff-adv, discrete collision matrix C(V) row-sum zero & Laplacian PSD prop:particle-consistency-conservation, and antisymmetric momentum conservation. Py ALL PASS (34bca7e7cdda) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "34bca7e7cdda9d024358bd2597e873c97783fa35878b7417e3a82d7bb56b4f7e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26690",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09341",
+      "title": "Bootstrap Methods: Algorithmic Stability and Risk Bounds",
+      "domain": "Machine Learning & Statistics Theory (cs.LG; math.ST)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_bootstrap_algorithmic_stability/NOTE.md",
+      "summary": "Verifies exact excess-risk telescoping decomposition eq:excess-risk-decomp-expect, 3-term bootstrap optimization decomposition eq:bootstrap-opt-decomp-expect, replace-one stability discrepancy average eq:discrepancy-replace-one, and G-Lipschitz stability bounds. Py ALL PASS (48ec29c8651a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "48ec29c8651a9b675589980b6d401e7cd69d1fab4534d3920cccbb207930902a",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T08:11:26Z",
-  "total_opportunities": 26817
+  "updated_at": "2026-12-10T08:18:47Z",
+  "total_opportunities": 26822
 }
