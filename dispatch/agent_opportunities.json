@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T12:21:13Z",
+  "updated_utc": "2026-12-10T12:27:25Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -269148,8 +269148,73 @@
       "certificate_sha256": "5d8719e4e99e356093378147a073a76589eb7f23b0e35ff9e67c5d47cf5fe056",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28201",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08876",
+      "title": "Statistical Limits and Adaptive Estimation of pass@N",
+      "domain": "Machine Learning (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_pass_at_n_estimation/NOTE.md",
+      "summary": "Verifies unbiased Bernstein-basis pass@N estimator for B=4 N=2 eq:count/eq:target, exact identification width 2*E_1((1-p)^2) = 1/4 thm:duality/eq:duality, and population vs fixed variance split eq:lower. Py ALL PASS (64e0c5706755) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "64e0c5706755ad5ed093c7b273647294dbce0b58550bc872707e3ad80d858d38",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28202",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08875",
+      "title": "Complex momentum representation for nuclear reactions with complex optical potentials",
+      "domain": "Nuclear Theory / Nuclear Experiment / Quantum Physics (nucl-th; nucl-ex; quant-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_nuclear_complex_momentum/NOTE.md",
+      "summary": "Verifies uniform sphere Coulomb C^1 boundary matching and zero external point-subtraction V_tilde == 0 eq:tildeV, Woods-Saxon surface identity 4*f_s*(1 - f_s) <= 1 eq:opt, and absorptive flux negativity. Py ALL PASS (3b88bdd2502c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "3b88bdd2502c9a67a08c07eb80b39be63c1d6daa3ef2a446f2064157256aaca9",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28203",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08873",
+      "title": "Deterministic State-Space Governance of LLMs via Multi-Objective Optimization Envelopes and Jacobian Steering",
+      "domain": "Artificial Intelligence (cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_llm_statespace_governance/NOTE.md",
+      "summary": "Verifies Pareto convex hull envelope and positive 2x2 SPD Mahalanobis distance beta(p_t), exact quadratic central-difference Jacobian steering J_tilde = beta'(z), and nonnegative entropy+divergence drift cost. Py ALL PASS (694c53a89846) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "694c53a89846cc01fb777f31ba2a4148ec205437579f49aa3321962e7b7316c0",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28204",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08871",
+      "title": "Maximum diversity of intersecting families",
+      "domain": "Combinatorics (math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_intersecting_diversity_ekr/NOTE.md",
+      "summary": "Verifies exhaustive intersecting 3-core family diversity gamma(F) == C(n-3, k-2) for n >= 4*k thm:main, normalized threshold L_t eq:1, and polynomial inequalities w_H >= w_L > 16 eq:M. Py ALL PASS (b8dc71921254) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b8dc719212548aa0679246b42053baadb3875a1359cac94fbed5f54766e90f28",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28205",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08870",
+      "title": "Special Double Coverings of Hyperelliptic Curves",
+      "domain": "Algebraic Geometry (math.AG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_hyperelliptic_double_covers/NOTE.md",
+      "summary": "Verifies Klein-4 Accola-Kani-Rosen genus relation g(C) = g(H) + g(C/<sigma>) + g(C/<tau*sigma>) eq:q, tower degree count d_{g,n,m} and 10 compatible covers at (2, 1) eq:compatible-cover-count, and |(S_3 x S_3)>|Z/2| = 72 eq:seven. Py ALL PASS (395667ed537b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "395667ed537b6c2134b462b5c94defa9416644fea20934af67f0e4b52a62062a",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T12:21:13Z",
-  "total_opportunities": 28332
+  "updated_at": "2026-12-10T12:27:25Z",
+  "total_opportunities": 28337
 }

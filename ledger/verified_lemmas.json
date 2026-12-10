@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T12:21:13Z",
+  "updated_utc": "2026-12-10T12:27:25Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -599479,8 +599479,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "5d8719e4e99e356093378147a073a76589eb7f23b0e35ff9e67c5d47cf5fe056"
+    },
+    {
+      "id": "LEM-2026-12-10-421331503",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08876",
+      "name": "chebyshev_error_scale_eight",
+      "statement": "Chebyshev equioscillation error enclosure -1 <= (2*p - 2)^2 - 1 <= 3 for 0 <= p <= 2 over Int.",
+      "verifier": "contributions/2026-12-10_pass_at_n_estimation/verify_pass_at_n_estimation.py",
+      "lean_file": "contributions/2026-12-10_pass_at_n_estimation/PassAtNEstimation.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "64e0c5706755ad5ed093c7b273647294dbce0b58550bc872707e3ad80d858d38"
+    },
+    {
+      "id": "LEM-2026-12-10-778276057",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08875",
+      "name": "woods_saxon_surface_identity",
+      "statement": "Woods-Saxon surface peaking identity 4*f*(1 - f) + (2*f - 1)^2 = 1 over Int.",
+      "verifier": "contributions/2026-12-10_nuclear_complex_momentum/verify_nuclear_complex_momentum.py",
+      "lean_file": "contributions/2026-12-10_nuclear_complex_momentum/NuclearComplexMomentum.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3b88bdd2502c9a67a08c07eb80b39be63c1d6daa3ef2a446f2064157256aaca9"
+    },
+    {
+      "id": "LEM-2026-12-10-177192996",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08873",
+      "name": "quadratic_central_diff_exact",
+      "statement": "Exact quadratic central-difference Jacobian identity a*(z + e)^2 - a*(z - e)^2 = 4*a*z*e over Int.",
+      "verifier": "contributions/2026-12-10_llm_statespace_governance/verify_llm_statespace_governance.py",
+      "lean_file": "contributions/2026-12-10_llm_statespace_governance/LlmStatespaceGovernance.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "694c53a89846cc01fb777f31ba2a4148ec205437579f49aa3321962e7b7316c0"
+    },
+    {
+      "id": "LEM-2026-12-10-858355902",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08871",
+      "name": "three_core_pigeonhole_intersect",
+      "statement": "Three-core pigeonhole intersection 2 <= a and 2 <= b and a + b <= 3 + c -> 1 <= c over Nat.",
+      "verifier": "contributions/2026-12-10_intersecting_diversity_ekr/verify_intersecting_diversity_ekr.py",
+      "lean_file": "contributions/2026-12-10_intersecting_diversity_ekr/IntersectingDiversityEkr.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b8dc719212548aa0679246b42053baadb3875a1359cac94fbed5f54766e90f28"
+    },
+    {
+      "id": "LEM-2026-12-10-438385594",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08870",
+      "name": "accola_kani_rosen_genus_cleared",
+      "statement": "Cleared Accola-Kani-Rosen Klein-4 genus decomposition 2*(2*g + n - 1) = 2*g + (n + t - 2) + (2*g + n - t) over Int.",
+      "verifier": "contributions/2026-12-10_hyperelliptic_double_covers/verify_hyperelliptic_double_covers.py",
+      "lean_file": "contributions/2026-12-10_hyperelliptic_double_covers/HyperellipticDoubleCovers.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "395667ed537b6c2134b462b5c94defa9416644fea20934af67f0e4b52a62062a"
     }
   ],
-  "updated_at": "2026-12-10T12:21:13Z",
-  "total_lemmas": 53773
+  "updated_at": "2026-12-10T12:27:25Z",
+  "total_lemmas": 53778
 }
