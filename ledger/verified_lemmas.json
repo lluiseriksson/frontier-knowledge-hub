@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T12:11:00Z",
+  "updated_utc": "2026-12-10T12:15:21Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -599359,8 +599359,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "2ff65c66aef6076f04782056a05d05e58549911cbd92a63e598ebf2a74cb1047"
+    },
+    {
+      "id": "LEM-2026-12-10-212148626",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08899",
+      "name": "electron_hole_kinetic_gap",
+      "statement": "Positive Fermi-sea electron-hole recoil square gap 0 < p*p - q*q for 0 <= q < p over Int.",
+      "verifier": "contributions/2026-12-10_suris_tetron_luminescence/verify_suris_tetron_luminescence.py",
+      "lean_file": "contributions/2026-12-10_suris_tetron_luminescence/SurisTetronLuminescence.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "063038b6f5297eab8947ed6935e74e9c41f231435cd1ea89ef7bc7a794b96d3f"
+    },
+    {
+      "id": "LEM-2026-12-10-110295090",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08898",
+      "name": "kn_hl_constant_monotone",
+      "statement": "Monotonicity of sharp complete-graph maximal constant (n - 1)*m <= (m - 1)*n for 2 <= n <= m over Int.",
+      "verifier": "contributions/2026-12-10_hl_maximal_graph_variation/verify_hl_maximal_graph_variation.py",
+      "lean_file": "contributions/2026-12-10_hl_maximal_graph_variation/HlMaximalGraphVariation.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6e6aeb2800951fd6511b14b68e83ffe3722a1f4fa3b5373e6a47b64041d51608"
+    },
+    {
+      "id": "LEM-2026-12-10-543316709",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08896",
+      "name": "implicit_step_relaxation_sq",
+      "statement": "Implicit Euler Lyapunov dissipation identity (1 + h)^2 - 1 = h*(2 + h) over Int.",
+      "verifier": "contributions/2026-12-10_lifshitz_slyozov_irreversible/verify_lifshitz_slyozov_irreversible.py",
+      "lean_file": "contributions/2026-12-10_lifshitz_slyozov_irreversible/LifshitzSlyozovIrreversible.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3e314fa2c4fb968912dd4f7f2aa34bb6dc84758dbf5aff4601d7d9beb5c43af5"
+    },
+    {
+      "id": "LEM-2026-12-10-544299553",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08891",
+      "name": "symmetric_bias_variance_split",
+      "statement": "Exact two-point bias-variance identity (b + x)^2 + (b - x)^2 = 2*b^2 + 2*x^2 over Int.",
+      "verifier": "contributions/2026-12-10_certified_video_bias_var/verify_certified_video_bias_var.py",
+      "lean_file": "contributions/2026-12-10_certified_video_bias_var/CertifiedVideoBiasVar.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3e8aaf9ab4b8e49803700ddae3952f3270b768506ee69fa6cd38a4bc550a79bf"
+    },
+    {
+      "id": "LEM-2026-12-10-779692967",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08890",
+      "name": "trailing_contraction_three_quarters",
+      "statement": "Trailing singular subspace 3/4 energy drop 3*h2 <= 4*(h2 - w2) from 4*w2 <= h2 over Int.",
+      "verifier": "contributions/2026-12-10_frob_op_dnn_complexity/verify_frob_op_dnn_complexity.py",
+      "lean_file": "contributions/2026-12-10_frob_op_dnn_complexity/FrobOpDnnComplexity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1d2fa5c29f63439d06c36c421034ae91dc3459c3bd0ee07766003106be282daa"
     }
   ],
-  "updated_at": "2026-12-10T12:11:00Z",
-  "total_lemmas": 53763
+  "updated_at": "2026-12-10T12:15:21Z",
+  "total_lemmas": 53768
 }

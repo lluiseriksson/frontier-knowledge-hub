@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T12:11:00Z",
+  "updated_utc": "2026-12-10T12:15:21Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -269018,8 +269018,73 @@
       "certificate_sha256": "2ff65c66aef6076f04782056a05d05e58549911cbd92a63e598ebf2a74cb1047",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28191",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08899",
+      "title": "Luminescence of Two-Dimensional Suris Tetrons: A Microscopic Approach",
+      "domain": "Mesoscale and Nanoscale Physics / Materials / Quantum Gases (cond-mat.mes-hall; cond-mat.mtrl-sci; cond-mat.quant-gas)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_suris_tetron_luminescence/NOTE.md",
+      "summary": "Verifies Chevy ansatz normalization and 2x2 Schur complement secular identity chevy:norm/eq:phi_raw, electron-hole recoil dispersion xi_k(p,q) > 0 eq:xi_def, and auxiliary field sum balance eq:theta_Phi_def. Py ALL PASS (063038b6f529) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "063038b6f5297eab8947ed6935e74e9c41f231435cd1ea89ef7bc7a794b96d3f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28192",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08898",
+      "title": "Variational Estimates for the Uncentered Hardy-Littlewood Maximal Operator on Finite Graphs",
+      "domain": "Classical Analysis and ODEs (math.CA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_hl_maximal_graph_variation/NOTE.md",
+      "summary": "Verifies sharp complete-graph uncentered HL maximal constant C_{K_n,p} = (n-1)/n equ 1-1, non-(K_n, J_n) diamond edge-split witness prop 2-1/lem 2-2, and p-variation inequality equ 5-1. Py ALL PASS (6e6aeb280095) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "6e6aeb2800951fd6511b14b68e83ffe3722a1f4fa3b5373e6a47b64041d51608",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28193",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08896",
+      "title": "Concentration and oscillations in an irreversible Lifshitz-Slyozov model",
+      "domain": "Analysis of PDEs (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_lifshitz_slyozov_irreversible/NOTE.md",
+      "summary": "Verifies monomer-cluster total mass conservation under zero incoming boundary flux eq: system boundary condition, implicit Lyapunov decay H(t) + (1/2) int D <= H(s) lem: concentration simple lyapun, and W_1 concentration. Py ALL PASS (3e314fa2c4fb) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "3e314fa2c4fb968912dd4f7f2aa34bb6dc84758dbf5aff4601d7d9beb5c43af5",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28194",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08891",
+      "title": "A Cost-Neutral Bias--Variance Score for Certified Video Restoration",
+      "domain": "Computer Vision and Pattern Recognition (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_certified_video_bias_var/NOTE.md",
+      "summary": "Verifies finite-sample conformal coverage sandwich 1-alpha <= k/(N_1+1) <= 1-alpha+1/(N_1+1) eq:coverage, nullspace projector idempotence eq:projector, bias-variance decomposition eq:biasvar, and bias lower bound prop:mechanism. Py ALL PASS (3e8aaf9ab4b8) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "3e8aaf9ab4b8e49803700ddae3952f3270b768506ee69fa6cd38a4bc550a79bf",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28195",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08890",
+      "title": "A Sample Complexity Bound for Deep Neural Networks with Frobenius and Operator Norm Constraints",
+      "domain": "Machine Learning (cs.LG; stat.ML)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_frob_op_dnn_complexity/NOTE.md",
+      "summary": "Verifies singular-value count upper bound r < 4*b^2 lem:sampler, trailing singular subspace 3/4 norm contraction, and depth cross-layer Frobenius product sum thm:main/eq:covnum. Py ALL PASS (1d2fa5c29f63) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "1d2fa5c29f63439d06c36c421034ae91dc3459c3bd0ee07766003106be282daa",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T12:11:00Z",
-  "total_opportunities": 28322
+  "updated_at": "2026-12-10T12:15:21Z",
+  "total_opportunities": 28327
 }
