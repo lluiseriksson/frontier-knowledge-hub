@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T02:26:37Z",
+  "updated_utc": "2026-12-10T02:31:40Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -239528,8 +239528,73 @@
       "certificate_sha256": "2400a9e87b91a4d58f79f6a1a0964404c777c3db2ec2f6990e437b72695f65c2",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-25101",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09984",
+      "title": "Chirality-tuned tricriticality in helical product states of quantum directors",
+      "domain": "Condensed Matter, Quantum Directors & Helical Chiral States (cond-mat.str-el)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_cholesteric_director_helical_states/NOTE.md",
+      "summary": "Verifies traceless nematic Q-tensor contraction (n_i.n_j)^2 = Q_i:Q_j + 1/3, helical bond parameterization, and pure nematic energy e=-3. Py ALL PASS (143c388af45a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "143c388af45a24824d9988250263c9d35eba3d3336b05b3ed577cb4e5ec5d7cd",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-25102",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09983",
+      "title": "Averages Hide Needles: Tilted Chunk Summaries with Exact Outliers for Long-Context Attention",
+      "domain": "Machine Learning & Attention Algorithms, Tilted Chunk Summaries (cs.CL)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_tilted_chunk_outlier_attention/NOTE.md",
+      "summary": "Verifies hybrid L1 normalization error <= 2*sum |Z_C - Zhat_C|/Z, convex shift invariance (13/16), and monotone chunk priority scores. Py ALL PASS (ac5f7357d7f0) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ac5f7357d7f097ac3cd8acb860d4d353029dd19d1c882b63f3f4c6b2aad2bf2b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-25103",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09982",
+      "title": "Dynamic Graph Orientation in O(log log n) Amortized Time",
+      "domain": "Data Structures & Graph Algorithms, Dynamic Orientation (cs.DS)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_dynamic_graph_arboricity_orientation/NOTE.md",
+      "summary": "Verifies Brodal-Fagerberg 4*alpha geometric repair-path growth (4/3)^8 > 9, 9*alpha outdegree credit release 5*alpha, and Nash-Williams bounds. Py ALL PASS (7507dc86250c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "7507dc86250c6331d05db107bf02ce5eafcf32a0a2c984a50b36194be64c03b4",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-25104",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09981",
+      "title": "Marton's Inner Bound for Covert Communications",
+      "domain": "Information Theory, Covert Broadcast Communications (cs.IT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_covert_marton_inner_bound/NOTE.md",
+      "summary": "Verifies Q_0^{x n} product normalization (n=1..5), Neyman chi^2 quadratic scaling & n=3 tensorization, and Marton binning sum-rate 13/10. Py ALL PASS (7de79cd996c5) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "7de79cd996c5da56ee9e08d3c4fc38d3cad4ad1e529624d4f2cc04527b96a1b4",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-25105",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09977",
+      "title": "Transfer Learning for Robust Functional Linear Regression",
+      "domain": "Statistics Methodology & Machine Learning, Robust Functional Transfer (cs.LG, stat.ME)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_transfer_robust_functional_huber/NOTE.md",
+      "summary": "Verifies C^1 Huber loss convexity & quadratic envelope <= t^2, symmetrized density zero first moment, and reweighted Bayes optimality (risk=2). Py ALL PASS (3821bf877a82) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "3821bf877a8289bbc902c6f8e1b032c8096a5b9f65e3b2de6464ed318c392927",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T02:26:37Z",
-  "total_opportunities": 25232
+  "updated_at": "2026-12-10T02:31:40Z",
+  "total_opportunities": 25237
 }
