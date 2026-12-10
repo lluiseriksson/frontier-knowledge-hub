@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T06:34:27Z",
+  "updated_utc": "2026-12-10T06:42:05Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -557319,8 +557319,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "05249b46c99bcca60fa319f2dc5dd03ff1315999e57081313edddc655a6f6f5f"
+    },
+    {
+      "id": "LEM-2026-12-10-615298544",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09528",
+      "name": "projective_span_contract_cleared",
+      "statement": "Constructive cleared-denominator concave span contraction: alpha*hxi + (d-alpha)*hnu <= d*hzeta implies d*(hxi - hzeta) <= (d - alpha)*(hi - lo).",
+      "verifier": "contributions/2026-12-10_coupled_projective_pomdp/verify_projective_pomdp.py",
+      "lean_file": "contributions/2026-12-10_coupled_projective_pomdp/CoupledProjectivePOMDP.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d9bf59686c40ea771aaaa5c4e367f0d744f810454fa05c2cfaa7cefbff726d3c"
+    },
+    {
+      "id": "LEM-2026-12-10-770796788",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09527",
+      "name": "tr2_comm_zero",
+      "statement": "Constructive 2x2 matrix trace identity: tr2 (comm2 A B) = 0 for all 2x2 integer matrices A, B.",
+      "verifier": "contributions/2026-12-10_cstar_local_rigidity/verify_cstar_rigidity.py",
+      "lean_file": "contributions/2026-12-10_cstar_local_rigidity/CStarLocalRigidity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "8de360c25bbe4deb1dc42fc498268f9df5ecc862420506d3833e7f5a68b8d9e6"
+    },
+    {
+      "id": "LEM-2026-12-10-421702340",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09526",
+      "name": "quadratic_discriminant_gt_B2",
+      "statement": "Constructive coexistence discriminant strictness: 0 < A and C < 0 guarantee B*B < B*B - 4*A*C.",
+      "verifier": "contributions/2026-12-10_periodic_toxicant_bifurcation/verify_periodic_toxicant.py",
+      "lean_file": "contributions/2026-12-10_periodic_toxicant_bifurcation/PeriodicToxicantBifurcation.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b3ccb4fe46e439ad985e72d6ae4719c8cb28e375ad826fde776cfaf53e4721e1"
+    },
+    {
+      "id": "LEM-2026-12-10-361121509",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09525",
+      "name": "k4_r3_exact_match",
+      "statement": "Constructive extremal triangle congruence for n = 4*l + 3: ((4*l + 3)*(4*l + 3) - 1) / 8 = 2*l*l + 3*l + 1.",
+      "verifier": "contributions/2026-12-10_phat_k_free_triangles/verify_phat_k_triangles.py",
+      "lean_file": "contributions/2026-12-10_phat_k_free_triangles/PhatKFreeTriangles.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "cc49f134b737037d30a7af32ec61dd83abf9aced39fa8522a915ffa12797b44f"
+    },
+    {
+      "id": "LEM-2026-12-10-218469098",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09523",
+      "name": "galilean_doppler_cancellation",
+      "statement": "Constructive Eulerian Doppler cancellation: -((ku + ks)*1 + (sigma + ku)*(-1)) = sigma - ks independently of ku.",
+      "verifier": "contributions/2026-12-10_eulerian_doppler_wave_current/verify_eulerian_doppler.py",
+      "lean_file": "contributions/2026-12-10_eulerian_doppler_wave_current/EulerianDopplerWaveCurrent.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b72955e212fac5fcabf9530b41c7807e1c7cca537cdb2a122de08fa5cc678d13"
     }
   ],
-  "updated_at": "2026-12-10T06:34:27Z",
-  "total_lemmas": 49963
+  "updated_at": "2026-12-10T06:42:05Z",
+  "total_lemmas": 49968
 }

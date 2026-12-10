@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T06:34:27Z",
+  "updated_utc": "2026-12-10T06:42:05Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -249878,8 +249878,73 @@
       "certificate_sha256": "05249b46c99bcca60fa319f2dc5dd03ff1315999e57081313edddc655a6f6f5f",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26171",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09528",
+      "title": "Coupled Projective Accessibility for Average-Cost POMDPs",
+      "domain": "Optimization and Control (math.OC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_coupled_projective_pomdp/NOTE.md",
+      "summary": "Verifies projective belief overlap alpha(xi,zeta) and concave value span contraction lem:concavity, exact Bayesian POMDP belief filter normalization eq:filter, finite-horizon discounted span bounds eq:finite-span, and uniform accessibility scaling gamma = eta^3 prop:old-implies-new. Py ALL PASS (d9bf59686c40) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d9bf59686c40ea771aaaa5c4e367f0d744f810454fa05c2cfaa7cefbff726d3c",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26172",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09527",
+      "title": "Local and 2-Local Rigidity on C*-Algebras",
+      "domain": "Functional Analysis & Operator Algebras (math.FA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_cstar_local_rigidity/NOTE.md",
+      "summary": "Verifies inner derivation trace-skew symmetry Tr(XF(Y)) = -Tr(YF(X)) eq:trace-skew, block compression lifts s_E lem:matrix-lift, compression kernel annihilation eq:compression-invariance, and weak-2-local derivation linearity consistency. Py ALL PASS (8de360c25bbe) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "8de360c25bbe4deb1dc42fc498268f9df5ecc862420506d3833e7f5a68b8d9e6",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26173",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09526",
+      "title": "Global bifurcation of periodic solutions and propagation dynamics in a time-periodic reaction-diffusion population-toxicant system",
+      "domain": "Analysis of PDEs & Dynamical Systems (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_periodic_toxicant_bifurcation/NOTE.md",
+      "summary": "Verifies exact semi-trivial steady-state threshold lambda_0 = (r*g)/(m_0*h) eq:la0, supercritical & bistable coexistence quadratics, exact 4-step rational periodic Poincare toxicant fixed points eq:thetat, and Jacobian stability sign transitions. Py ALL PASS (b3ccb4fe46e4) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b3ccb4fe46e439ad985e72d6ae4719c8cb28e375ad826fde776cfaf53e4721e1",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26174",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09525",
+      "title": "The maximum number of triangles in Phat_k-free graphs",
+      "domain": "Extremal Graph Theory & Combinatorics (math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_phat_k_free_triangles/NOTE.md",
+      "summary": "Verifies exact Chakraborti-Chen P_k-free clique triangle enumeration thm:triangles-path, exact integer integrity and j-optimality of the Phat_k extremal count eq:construction-count across k = 4..13, and floor(n^2/8) identities for k in {4,5}. Py ALL PASS (cc49f134b737) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "cc49f134b737037d30a7af32ec61dd83abf9aced39fa8522a915ffa12797b44f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26175",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09523",
+      "title": "Energy conservation and wave-decay transfers in an Eulerian-Doppler wave-current model",
+      "domain": "Fluid Dynamics & Geophysical Wave-Current Modeling (physics.flu-dyn)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_eulerian_doppler_wave_current/NOTE.md",
+      "summary": "Verifies exact 3D Hamiltonian kinetic-interaction identity eq:kinetic_H0, exact Legendre derivatives and Galilean Doppler cancellation yielding bath rate beta_0 = sigma - k.s independent of Eulerian current u, quadratic Stokes gap |dp|^2/(2D), and surf-zone breaking fraction gamma_br^2/8 eq:beachks. Py ALL PASS (b72955e212fa) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b72955e212fac5fcabf9530b41c7807e1c7cca537cdb2a122de08fa5cc678d13",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T06:34:27Z",
-  "total_opportunities": 26302
+  "updated_at": "2026-12-10T06:42:05Z",
+  "total_opportunities": 26307
 }
