@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T08:54:35Z",
+  "updated_utc": "2026-12-10T09:00:27Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -259123,8 +259123,73 @@
       "certificate_sha256": "d466976b28065aec1841cbae73ae78437a5f4f2c2708bcb8d1d654d73a6e3ec7",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27156",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09293",
+      "title": "Mean-Field Error Bounds for Random Batch Particle Systems with Mollified Coulomb-Type Forces",
+      "domain": "Probability, PDEs & Numerical Analysis (math.PR; math.AP; math.NA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_mollified_coulomb_rbm/NOTE.md",
+      "summary": "Verifies random batch weight row-sum = 1 and unbiasedness E[w_{ij}] = 1/(N-1) eq:Q / eq:rbm, antisymmetric Coulomb-type pairwise force momentum zero eq:force, and partner occupation tail positivity eq:occexact. Py ALL PASS (ed522f670e48) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ed522f670e48080ea02612ef4878c8fb15dba6abd7a49365a9a36dc8e6a3d811",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27157",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09292",
+      "title": "On Recognition by Spectrum for Almost Simple Groups with Abelian Sylow 2-Subgroups",
+      "domain": "Group Theory (math.GR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_abelian_sylow2_spectrum/NOTE.md",
+      "summary": "Verifies exact associativity and identity for the block-matrix semidirect extension M(v,u,A,w) eq:e:mult, Steinberg normalizer midpoint equations eq:e:norm, and L_2(q) spectrum order identities t:rec / t:solv. Py ALL PASS (43a5ec2bf4a1) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "43a5ec2bf4a1cea485a1057773b795b81c98be65c86796fca43bb59f11b26a31",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27158",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09290",
+      "title": "A Note on Retracts of Doubles of Free Groups",
+      "domain": "Geometric Group Theory (math.GR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_free_double_retracts/NOTE.md",
+      "summary": "Verifies free-group F_2 retract homomorphism and idempotence r(r(g)) = r(g), root uniqueness x^k = y^k => x = y lem:rootunique & transmission lem:transmission, and Bass-Serre double Euler characteristic 2*(1-n) - (1-rk(H)) = 1 - 2n + rk(H). Py ALL PASS (dc88b4a78b4a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "dc88b4a78b4a861fcf5eee595573ea531c11408bd8cd9ef0f57199220365f597",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27159",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09288",
+      "title": "The Arithmetic of Sandpile Avalanches on the Square Lattice",
+      "domain": "Combinatorics & Cellular Automata (math.CO; nlin.CG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_sandpile_avalanche_arith/NOTE.md",
+      "summary": "Verifies Abelian sandpile Least Action Principle lem:least H + Delta F <= 3 => u_H <= F, wave/phase decomposition convergence eq:phases, and source exponential upper bound max u <= a*4^d - 1 eq:source on 7x7 square lattice. Py ALL PASS (8a78cbda6046) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "8a78cbda60465bb6f979ff26f7669606d0aabd52a41592303f9f0807d234462e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27160",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09287",
+      "title": "The Free Burnside Groups of Odd Exponent I. Exponents at Least 449: An Outline of the Proof",
+      "domain": "Group Theory (math.GR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_free_burnside_odd449/NOTE.md",
+      "summary": "Verifies odd exponent threshold n = 2*k + 1 >= 449 (k >= 224) thm:main, Theorem C counting inequality J_1 - J_0 <= l_0 + l_1 + l_2 + 2 lem:count87, and 7-segment cover / middle-factor decomposition C = P M_3 Q' eq:cover / prop:719. Py ALL PASS (b96713f77186) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b96713f77186cd007a209560802a14d8e14f607d331f7e7543e7bb8b98749bbd",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T08:54:35Z",
-  "total_opportunities": 27287
+  "updated_at": "2026-12-10T09:00:27Z",
+  "total_opportunities": 27292
 }

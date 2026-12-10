@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T08:54:35Z",
+  "updated_utc": "2026-12-10T09:00:27Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -578039,8 +578039,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "d466976b28065aec1841cbae73ae78437a5f4f2c2708bcb8d1d654d73a6e3ec7"
+    },
+    {
+      "id": "LEM-2026-12-10-739496907",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09293",
+      "name": "three_particle_momentum_zero",
+      "statement": "Constructive pairwise antisymmetric force conservation: f21=-f12, f31=-f13, f32=-f23 imply zero net force sum over Int.",
+      "verifier": "contributions/2026-12-10_mollified_coulomb_rbm/verify_mollified_coulomb.py",
+      "lean_file": "contributions/2026-12-10_mollified_coulomb_rbm/MollifiedCoulombRBM.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ed522f670e48080ea02612ef4878c8fb15dba6abd7a49365a9a36dc8e6a3d811"
+    },
+    {
+      "id": "LEM-2026-12-10-439448372",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09292",
+      "name": "m_group_w_assoc",
+      "statement": "Constructive semidirect-central extension cocycle associativity in M(v,u,A,w) over Int.",
+      "verifier": "contributions/2026-12-10_abelian_sylow2_spectrum/verify_abelian_sylow2.py",
+      "lean_file": "contributions/2026-12-10_abelian_sylow2_spectrum/AbelianSylow2Spectrum.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "43a5ec2bf4a1cea485a1057773b795b81c98be65c86796fca43bb59f11b26a31"
+    },
+    {
+      "id": "LEM-2026-12-10-660731817",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09290",
+      "name": "euler_double_identity",
+      "statement": "Constructive Bass-Serre amalgamated free double Euler identity: 2*(1 - n) - (1 - m) = 1 - 2*n + m over Int.",
+      "verifier": "contributions/2026-12-10_free_double_retracts/verify_free_double_retracts.py",
+      "lean_file": "contributions/2026-12-10_free_double_retracts/FreeDoubleRetracts.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "dc88b4a78b4a861fcf5eee595573ea531c11408bd8cd9ef0f57199220365f597"
+    },
+    {
+      "id": "LEM-2026-12-10-296934744",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09288",
+      "name": "toppling_conserves_mass",
+      "statement": "Constructive 5-point square-lattice toppling mass conservation: (h-4)+(n1+1)+(n2+1)+(n3+1)+(n4+1) = h+n1+n2+n3+n4 over Int.",
+      "verifier": "contributions/2026-12-10_sandpile_avalanche_arith/verify_sandpile_avalanche.py",
+      "lean_file": "contributions/2026-12-10_sandpile_avalanche_arith/SandpileAvalancheArith.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "8a78cbda60465bb6f979ff26f7669606d0aabd52a41592303f9f0807d234462e"
+    },
+    {
+      "id": "LEM-2026-12-10-392287601",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09287",
+      "name": "odd_threshold_half_lb",
+      "statement": "Constructive odd Burnside exponent threshold bound: 449 <= 2*k + 1 implies 224 <= k over Nat.",
+      "verifier": "contributions/2026-12-10_free_burnside_odd449/verify_free_burnside_odd449.py",
+      "lean_file": "contributions/2026-12-10_free_burnside_odd449/FreeBurnsideOdd449.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b96713f77186cd007a209560802a14d8e14f607d331f7e7543e7bb8b98749bbd"
     }
   ],
-  "updated_at": "2026-12-10T08:54:35Z",
-  "total_lemmas": 51838
+  "updated_at": "2026-12-10T09:00:27Z",
+  "total_lemmas": 51843
 }
