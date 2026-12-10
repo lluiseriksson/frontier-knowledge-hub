@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T11:45:20Z",
+  "updated_utc": "2026-12-10T11:50:15Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -589389,8 +589389,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "bb844e3a5e29b3c4a2e8b50cf5d1b003606fee81001d1f5e2a601abcd6f2419d"
+    },
+    {
+      "id": "LEM-2026-12-10-382874549",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08928",
+      "name": "fujita_critical_cleared",
+      "statement": "Cleared metric-graph Fujita threshold p * d = d + 2 -> (p - 1) * d = 2 over Int.",
+      "verifier": "contributions/2026-12-10_metric_graph_fujita/verify_metric_graph_fujita.py",
+      "lean_file": "contributions/2026-12-10_metric_graph_fujita/MetricGraphFujita.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "8a6102d22c2290bdb1cb0a1140facbce20ac2b906ed13b24a501fb1af52d6dc4"
+    },
+    {
+      "id": "LEM-2026-12-10-504919837",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08925",
+      "name": "partial_trace_two_monotone",
+      "statement": "Monotonicity of weighted extreme eigenvalues a1*l1 + an*ln <= a1*l1' + an*ln' for nonnegative weights over Int.",
+      "verifier": "contributions/2026-12-10_degenerate_elliptic_lipschitz/verify_degenerate_elliptic_lipschitz.py",
+      "lean_file": "contributions/2026-12-10_degenerate_elliptic_lipschitz/DegenerateEllipticLipschitz.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6fd001a7e75e3439ea81e884050352dbce0959c56667f8f7e5b1aff617c088cd"
+    },
+    {
+      "id": "LEM-2026-12-10-186426892",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08924",
+      "name": "coercive_quartic_minus_cubic",
+      "statement": "Quartic coercivity lower bound 0 <= r^4 - 4*m*r^3 for 4*m <= r and 0 <= r over Int.",
+      "verifier": "contributions/2026-12-10_piezoelectric_c_eigenvalue/verify_piezoelectric_c_eigenvalue.py",
+      "lean_file": "contributions/2026-12-10_piezoelectric_c_eigenvalue/PiezoelectricCEigenvalue.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "23348e744a68fae8007c8702b86924d561c370c7e75b0257f304355d6b20678e"
+    },
+    {
+      "id": "LEM-2026-12-10-799313153",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08923",
+      "name": "disjoint_subinterval_gap",
+      "statement": "Separated maximal subinterval index bound bi + 1 < aNext -> bi + 2 <= aNext over Int.",
+      "verifier": "contributions/2026-12-10_subinterval_trace_codes/verify_subinterval_trace_codes.py",
+      "lean_file": "contributions/2026-12-10_subinterval_trace_codes/SubintervalTraceCodes.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "73fc72020bbc320f930d10e01a27c2d60cccb522424bdcc2baba4d582015c5da"
+    },
+    {
+      "id": "LEM-2026-12-10-208677051",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08922",
+      "name": "non_coalition_plus_coalition_cap",
+      "statement": "Cohesive coalition payment partition (1 - ws)*maxU + (ws*maxU - 1) = maxU - 1 over Int.",
+      "verifier": "contributions/2026-12-10_kemeny_rank_aggregation/verify_kemeny_rank_aggregation.py",
+      "lean_file": "contributions/2026-12-10_kemeny_rank_aggregation/KemenyRankAggregation.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1e911e3892e7da0b330160a31c58e0e08701bfac4347f7bc32e63850cffeb299"
     }
   ],
-  "updated_at": "2026-12-10T11:45:20Z",
-  "total_lemmas": 52858
+  "updated_at": "2026-12-10T11:50:15Z",
+  "total_lemmas": 52863
 }

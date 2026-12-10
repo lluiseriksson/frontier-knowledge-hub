@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T11:45:20Z",
+  "updated_utc": "2026-12-10T11:50:15Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -264818,8 +264818,73 @@
       "certificate_sha256": "bb844e3a5e29b3c4a2e8b50cf5d1b003606fee81001d1f5e2a601abcd6f2419d",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27731",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08928",
+      "title": "Sharp Fujita Criteria for Semilinear Heat Equations on Metric Graphs",
+      "domain": "Analysis of PDEs (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_metric_graph_fujita/NOTE.md",
+      "summary": "Verifies metric-graph Fujita critical exponent p_F = 1 + 2/D eq1.3, C_4 Laplacian semigroup L^1 conservation and spectral-gap decay eq1.4, and inhomogeneous forcing exponent p_c = 1 + 2*(1+alpha)/D eq1.7. Py ALL PASS (8a6102d22c22) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "8a6102d22c2290bdb1cb0a1140facbce20ac2b906ed13b24a501fb1af52d6dc4",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27732",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08925",
+      "title": "Interior Lipschitz estimates for a class of degenerate elliptic equations",
+      "domain": "Analysis of PDEs (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_degenerate_elliptic_lipschitz/NOTE.md",
+      "summary": "Verifies weighted partial-trace monotonicity maindefinition/eq:cf-order, sharp criterion a_1 + a_n > 0 cor:sharp-criterion, block gap lemma lem:gap, and exact rescaling invariance of eq:sharp. Py ALL PASS (6fd001a7e75e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "6fd001a7e75e3439ea81e884050352dbce0959c56667f8f7e5b1aff617c088cd",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27733",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08924",
+      "title": "A Coercive Reformulation and Trust-Region Newton Method for the Largest C-Eigenvalue of Piezoelectric-Type Tensors",
+      "domain": "Optimization and Control (math.OC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_piezoelectric_c_eigenvalue/NOTE.md",
+      "summary": "Verifies rationalized coercive reformulation energy Phi = -lambda^4/12 and stationarity prop1/eq 2.2-2.3, Euler degree-3 tensor gradient identity eq 2.1, and quartic coercivity growth. Py ALL PASS (23348e744a68) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "23348e744a68fae8007c8702b86924d561c370c7e75b0257f304355d6b20678e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27734",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08923",
+      "title": "Spectrally Optimized Subinterval Trace Codes",
+      "domain": "Information Theory (cs.IT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_subinterval_trace_codes/NOTE.md",
+      "summary": "Verifies exact subinterval enumeration N_t(M,k) = C(k-1,t-1)*C(M-k+1,t) prop:count/eq:count, Z_N cyclotomic coset partition eq:cyc, and balanced F_2-linear trace map over GF(2^4) eq:trace. Py ALL PASS (73fc72020bbc) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "73fc72020bbc320f930d10e01a27c2d60cccb522424bdcc2baba4d582015c5da",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27735",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08922",
+      "title": "Proportional Rank Aggregation with Generalized Kemeny Utilities",
+      "domain": "Computer Science and Game Theory (cs.GT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_kemeny_rank_aggregation/NOTE.md",
+      "summary": "Verifies generalized Kemeny utility-distance duality u_K^lambda + d_K^lambda = max(u_K^lambda) across S_4, pair-priceability budget conservation lem:PPimpliesSPJR, and PSE balance ratios. Py ALL PASS (1e911e3892e7) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "1e911e3892e7da0b330160a31c58e0e08701bfac4347f7bc32e63850cffeb299",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T11:45:20Z",
-  "total_opportunities": 27862
+  "updated_at": "2026-12-10T11:50:15Z",
+  "total_opportunities": 27867
 }
