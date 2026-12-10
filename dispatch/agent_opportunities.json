@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T13:11:35Z",
+  "updated_utc": "2026-12-10T13:18:04Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -269733,8 +269733,73 @@
       "certificate_sha256": "90044b810c20d6a9bc192dd700aef70ee5ee0e04152e339107e47a48abb221e1",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28246",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08751",
+      "title": "A Detailed Spectral Study of the Black Hole X-ray Binary Candidate EP J182730.0-095633 with EP and NICER: The Additional Soft Component and Accretion Geometry",
+      "domain": "High Energy Astrophysical Phenomena (astro-ph.HE)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_xray_diskbb_geometry/NOTE.md",
+      "summary": "Verifies disk blackbody normalization-radius relation N_diskbb = (R_in,app/D_10)^2 cos i eq:N_diskb_Rapp/eq:rin_rapp, flux scaling F = 75/16, and Benjamini-Hochberg FDR thresholds p_{(i)} <= i/400. Py ALL PASS (6ec04bef9ae3) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "6ec04bef9ae3324a129b2484b6d250d9f69f80c6cd5144c1f6a5c73119f75258",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28247",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08750",
+      "title": "B-colorings of planar graphs with 2Delta+4 colors",
+      "domain": "Combinatorics (math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_planar_b_coloring/NOTE.md",
+      "summary": "Verifies B-coloring palette balance |F_x| + |A_x| = 2*D + 4 lem3/thm:planar-bound, induced subgraph degree surplus q_x identity eq:delta-neighbor-form/eq:delta-degree, and discharging bounds eq:count-two/eq:count-three. Py ALL PASS (42876eba2aeb) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "42876eba2aeb384a04cbbb9d5f890f7aa5a77836cb1f4482a7bde1473d036bfb",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28248",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08746",
+      "title": "Functional-Renormalization-Group Density-Matrix Functional Theory: Benchmarking on the Lipkin--Meshkov--Glick Model in the Normal Phase",
+      "domain": "Nuclear Theory (nucl-th)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_lipkin_frg_quasispin/NOTE.md",
+      "summary": "Verifies exact rational spin-1 su(2) quasispin Lie commutators eq:Jpm_def/eq:Jz_def, Casimir invariant J^2 = 2*I_3, and Lipkin Hamiltonian traceless parity sector eigenvalues {-5, 0, +5}. Py ALL PASS (a887f89f8b08) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a887f89f8b08b2bbe3920b006851eaf11d055924251fd638fe04ee61ef52d48a",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28249",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08742",
+      "title": "PAT: Popularity-Aware Tokenization for Generative Recommendation",
+      "domain": "Information Retrieval (cs.IR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_pat_popularity_tokenizer/NOTE.md",
+      "summary": "Verifies codebook token popularity conservation eq:token-popularity-mass, EMA simplex stability eq:pat-ema, residual quantization telescoping eq:rq-step, and Fair-alpha@K tail exposure. Py ALL PASS (4bc288247442) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "4bc28824744298f6d560db67c486f77a6e230a1a08c0d0ab44cbc9494be9024b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28250",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08737",
+      "title": "A Laplacian Spectral Approach to the Clique Number",
+      "domain": "Combinatorics (math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_laplacian_clique_spectral/NOTE.md",
+      "summary": "Verifies master Laplacian spectral variance identity eq:master-identity on K_{a,b} and regular equivalence cor:regular-equivalences, exact K_{a,b} difference eq:Kab-difference, and multipartite clique equality thm:balanced-complete-multipartite. Py ALL PASS (2607e6fd8a36) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "2607e6fd8a3603cde76c9e3015f64bbe186fc940cb0086b11a71a8866b1634b4",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T13:11:35Z",
-  "total_opportunities": 28377
+  "updated_at": "2026-12-10T13:18:04Z",
+  "total_opportunities": 28382
 }

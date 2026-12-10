@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T13:11:35Z",
+  "updated_utc": "2026-12-10T13:18:04Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -600019,8 +600019,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "90044b810c20d6a9bc192dd700aef70ee5ee0e04152e339107e47a48abb221e1"
+    },
+    {
+      "id": "LEM-2026-12-10-391368352",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08751",
+      "name": "bh_threshold_monotone",
+      "statement": "Monotonicity of Benjamini-Hochberg rank threshold i*a <= (i + 1)*a over Int.",
+      "verifier": "contributions/2026-12-10_xray_diskbb_geometry/verify_xray_diskbb_geometry.py",
+      "lean_file": "contributions/2026-12-10_xray_diskbb_geometry/XrayDiskbbGeometry.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6ec04bef9ae3324a129b2484b6d250d9f69f80c6cd5144c1f6a5c73119f75258"
+    },
+    {
+      "id": "LEM-2026-12-10-546771497",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08750",
+      "name": "palette_forbidden_available_sum",
+      "statement": "Exact 2*D + 4 palette balance (2*d_x - 2 + s_x) + (2*(d_max - d_x) + 6 - s_x) = 2*d_max + 4 over Int.",
+      "verifier": "contributions/2026-12-10_planar_b_coloring/verify_planar_b_coloring.py",
+      "lean_file": "contributions/2026-12-10_planar_b_coloring/PlanarBColoring.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "42876eba2aeb384a04cbbb9d5f890f7aa5a77836cb1f4482a7bde1473d036bfb"
+    },
+    {
+      "id": "LEM-2026-12-10-555915161",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08746",
+      "name": "lipkin_jx_jy_equivalence",
+      "statement": "Exact quasispin operator identity (J_+ + J_-)^2 - (J_+ - J_-)^2 = 4*J_+*J_- over Int.",
+      "verifier": "contributions/2026-12-10_lipkin_frg_quasispin/verify_lipkin_frg_quasispin.py",
+      "lean_file": "contributions/2026-12-10_lipkin_frg_quasispin/LipkinFrgQuasispin.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a887f89f8b08b2bbe3920b006851eaf11d055924251fd638fe04ee61ef52d48a"
+    },
+    {
+      "id": "LEM-2026-12-10-240293442",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08742",
+      "name": "ema_convex_sum_invariant",
+      "statement": "Exact EMA simplex conservation (rho*e1 + (1-rho)*b1) + (rho*e2 + (1-rho)*b2) = 1 over Int.",
+      "verifier": "contributions/2026-12-10_pat_popularity_tokenizer/verify_pat_popularity_tokenizer.py",
+      "lean_file": "contributions/2026-12-10_pat_popularity_tokenizer/PatPopularityTokenizer.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "4bc28824744298f6d560db67c486f77a6e230a1a08c0d0ab44cbc9494be9024b"
+    },
+    {
+      "id": "LEM-2026-12-10-558029334",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08737",
+      "name": "master_identity_slack_nonneg",
+      "statement": "Laplacian spectral positive+negative sum dominance s^+ + s^- <= s_L^+ + s_L^- from nonnegative degree variance over Int.",
+      "verifier": "contributions/2026-12-10_laplacian_clique_spectral/verify_laplacian_clique_spectral.py",
+      "lean_file": "contributions/2026-12-10_laplacian_clique_spectral/LaplacianCliqueSpectral.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2607e6fd8a3603cde76c9e3015f64bbe186fc940cb0086b11a71a8866b1634b4"
     }
   ],
-  "updated_at": "2026-12-10T13:11:35Z",
-  "total_lemmas": 53818
+  "updated_at": "2026-12-10T13:18:04Z",
+  "total_lemmas": 53823
 }
