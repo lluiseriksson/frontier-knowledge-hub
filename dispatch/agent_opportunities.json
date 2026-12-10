@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T07:08:03Z",
+  "updated_utc": "2026-12-10T07:15:30Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -254143,8 +254143,73 @@
       "certificate_sha256": "0de953b636912016350678d4b007d8eb5295bd6ac906dccdf93e8bf6c6886794",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26636",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09469",
+      "title": "The Post Correspondence Problem with Four Pairs",
+      "domain": "Formal Languages & Computability (cs.FL)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_pcp_four_pairs_tag/NOTE.md",
+      "summary": "Verifies tag-guard word length |P| = 1 + q*k eq:tag-guard, modular track-guard invariance rho + j + 1 = 0 mod k eq:trackguard, traversal offset eq:traverse, and exact cyclic-tag/tag/PCP(4) step simulation thm:main. Py ALL PASS (ff95cdb99316) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ff95cdb99316f24c552ba226a86020a1183a41acb54e93280d88654c81a31ac9",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26637",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09468",
+      "title": "Minimax Optimality of the Moderated MMD and Empirical Moderated MMD Based Two-Sample Test",
+      "domain": "Statistical Theory & Machine Learning (math.ST; cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_moderated_mmd_two_sample/NOTE.md",
+      "summary": "Verifies Sherman-Morrison exact RKHS resolvent kernel identity lem:exact_exp_KA over exact Q Gram matrices, unbiased U-statistic MMD^2 eq:M3D, and permutation type-I error control lem:rej_rule_equi / thm:type_one_error. Py ALL PASS (7607aa849412) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "7607aa84941261ef1daf9d3d3829f4c9b8b756ded2c80cfe204b6de0261bdf8d",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26638",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09467",
+      "title": "Pre-period independence of periodic integer continued fraction expansions of sqrt(m)",
+      "domain": "Number Theory (math.NT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_periodic_continued_fractions_picf/NOTE.md",
+      "summary": "Verifies continuant 2x2 matrix conjugation E(y,x) = M(y) M(x) M(y)^{-1}, BEJ trace/off-diagonal criteria eq:PCF_conditions, and determinant/Pell norm preservation under GL(2,Z) conjugation thm:main:1. Py ALL PASS (5d29aae9f805) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "5d29aae9f80546fa33aeb83a29005e01ab3e7176d539367b01a601e920c01fc6",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26639",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09465",
+      "title": "Exponential stability of three-dimensional compressible nematic flows in bounded domains",
+      "domain": "Analysis of PDEs (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_compressible_nematic_stability/NOTE.md",
+      "summary": "Verifies Pythagorean unit-director tension split |Delta d|^2 = |Delta d + |grad d|^2 d|^2 + |grad d|^4 eq:tension-split, Ericksen-Leslie transport-tension cancellation eq:model, and compressible Stokes dissipation ellipticity. Py ALL PASS (c46505980383) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c46505980383895f999e4b5ded619d57771aaa358dd5b032d11c107dc1650a6a",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26640",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09462",
+      "title": "Density of zero-energy conical intersections in chiral random-matrix fields",
+      "domain": "Mathematical Physics & Random Matrix Theory (math-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_chiral_conical_intersections/NOTE.md",
+      "summary": "Verifies AIII chiral anticommutation {C, H(p)} = 0 eq:chiral_symmetry, Hermitian kernel phase gauge covariance eq:kernel_gauge_transformation, and zero-energy determinant degeneracy eq:zero_condition. Py ALL PASS (ee0232029c93) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ee0232029c93d4143a5e58b398029ea14cb57fd2877c12891a7e73ac723e6458",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T07:08:03Z",
-  "total_opportunities": 26767
+  "updated_at": "2026-12-10T07:15:30Z",
+  "total_opportunities": 26772
 }

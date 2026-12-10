@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T07:08:03Z",
+  "updated_utc": "2026-12-10T07:15:30Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -567349,8 +567349,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "0de953b636912016350678d4b007d8eb5295bd6ac906dccdf93e8bf6c6886794"
+    },
+    {
+      "id": "LEM-2026-12-10-563603644",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09469",
+      "name": "guard_spacing_step",
+      "statement": "Constructive tag-guard spacing invariant: 1 + (q + 1) * k = (1 + q * k) + k for all natural numbers q, k.",
+      "verifier": "contributions/2026-12-10_pcp_four_pairs_tag/verify_pcp_four_pairs.py",
+      "lean_file": "contributions/2026-12-10_pcp_four_pairs_tag/PCPFourPairsTag.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ff95cdb99316f24c552ba226a86020a1183a41acb54e93280d88654c81a31ac9"
+    },
+    {
+      "id": "LEM-2026-12-10-273888139",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09468",
+      "name": "u_stat_denom_pos",
+      "statement": "Constructive U-statistic denominator positivity: for all natural numbers k, (k + 2) * (k + 1) > 0.",
+      "verifier": "contributions/2026-12-10_moderated_mmd_two_sample/verify_moderated_mmd.py",
+      "lean_file": "contributions/2026-12-10_moderated_mmd_two_sample/ModeratedMMDTwoSample.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "7607aa84941261ef1daf9d3d3829f4c9b8b756ded2c80cfe204b6de0261bdf8d"
+    },
+    {
+      "id": "LEM-2026-12-10-675195177",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09467",
+      "name": "pcf_implies_pell_norm",
+      "statement": "Constructive BEJ determinant reduction: if E11 = E22, E12 = m*E21, and E11*E22 - E12*E21 = d, then E11^2 - m*E21^2 = d.",
+      "verifier": "contributions/2026-12-10_periodic_continued_fractions_picf/verify_picf_sqrt_m.py",
+      "lean_file": "contributions/2026-12-10_periodic_continued_fractions_picf/PeriodicContinuedFractionsPICF.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5d29aae9f80546fa33aeb83a29005e01ab3e7176d539367b01a601e920c01fc6"
+    },
+    {
+      "id": "LEM-2026-12-10-799562684",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09465",
+      "name": "tension_split_pythagorean_identity",
+      "statement": "Constructive 3D unit-director Pythagorean split: |d|^2=1 and <w,d>=0 imply |w - g*d|^2 = |w|^2 + g^2.",
+      "verifier": "contributions/2026-12-10_compressible_nematic_stability/verify_nematic_stability.py",
+      "lean_file": "contributions/2026-12-10_compressible_nematic_stability/CompressibleNematicStability.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c46505980383895f999e4b5ded619d57771aaa358dd5b032d11c107dc1650a6a"
+    },
+    {
+      "id": "LEM-2026-12-10-877792066",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09462",
+      "name": "chiral_anticomm_zero",
+      "statement": "Constructive 2x2 AIII chiral anticommutation: diag(1,-1) * [[0,k],[l,0]] + [[0,k],[l,0]] * diag(1,-1) = 0.",
+      "verifier": "contributions/2026-12-10_chiral_conical_intersections/verify_chiral_conical.py",
+      "lean_file": "contributions/2026-12-10_chiral_conical_intersections/ChiralConicalIntersections.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ee0232029c93d4143a5e58b398029ea14cb57fd2877c12891a7e73ac723e6458"
     }
   ],
-  "updated_at": "2026-12-10T07:08:03Z",
-  "total_lemmas": 50873
+  "updated_at": "2026-12-10T07:15:30Z",
+  "total_lemmas": 50878
 }
