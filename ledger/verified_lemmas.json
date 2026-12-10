@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T07:01:05Z",
+  "updated_utc": "2026-12-10T07:08:03Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -567289,8 +567289,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "88fdc4f8ed828d832a2dcfa6966dad6749f080759e2186cce00ef47071d57885"
+    },
+    {
+      "id": "LEM-2026-12-10-345851019",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09480",
+      "name": "strong_convexity_1d_cleared",
+      "statement": "Constructive penalized risk convexity bound: 0 <= lam, 0 <= h, (h+lam)*d = g imply (lam*d)^2 <= g^2.",
+      "verifier": "contributions/2026-12-10_shapley_density_valuation/verify_shapley_density.py",
+      "lean_file": "contributions/2026-12-10_shapley_density_valuation/ShapleyDensityValuation.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ad4916bcb072d43893f0a979f775c2d1d7a1bd02a77f88f0a34830fd4aaaf544"
+    },
+    {
+      "id": "LEM-2026-12-10-634082385",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09479",
+      "name": "net_inventory_pos_neg_split",
+      "statement": "Constructive holding/backorder inventory decomposition: posPart y - negPart y = y for every integer y.",
+      "verifier": "contributions/2026-12-10_online_inventory_simulation/verify_online_inventory.py",
+      "lean_file": "contributions/2026-12-10_online_inventory_simulation/OnlineInventorySimulation.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "4afaf5b94047072062ed57eed8857c16065405b7083c6bd6b35e4b8e27b2edde"
+    },
+    {
+      "id": "LEM-2026-12-10-452788103",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09478",
+      "name": "complex_J_skew_orthogonal",
+      "statement": "Constructive Lagrangian complex-structure orthogonality in C^2: (-v2)*v1 + v1*v2 + ((-v4)*v3 + v3*v4) = 0.",
+      "verifier": "contributions/2026-12-10_lawlor_neck_lagrangian_mcf/verify_lawlor_neck_mcf.py",
+      "lean_file": "contributions/2026-12-10_lawlor_neck_lagrangian_mcf/LawlorNeckLagrangianMCF.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "22ac31216aba5f5688865087962244ac95664885ec8f2bf591f097f3894f45db"
+    },
+    {
+      "id": "LEM-2026-12-10-252143334",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09476",
+      "name": "odd_pow2_mod6_step",
+      "statement": "Constructive orbit-count divisibility induction step for q = 2^(2k+1): 4*(6*k + 2) = 6*(4*k + 1) + 2.",
+      "verifier": "contributions/2026-12-10_boolean_sqs_double_resolvable/verify_boolean_sqs_codes.py",
+      "lean_file": "contributions/2026-12-10_boolean_sqs_double_resolvable/BooleanSQSDoubleResolvable.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "05cb27baaf67991fc4c41ca51cea4399e9f12b339c9d62adfba1c37d3067e850"
+    },
+    {
+      "id": "LEM-2026-12-10-368837534",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09471",
+      "name": "contingency_det_identity",
+      "statement": "Constructive 2x2 CQA covariance determinant identity: (a + b + c + d)*d - (c + d)*(b + d) = a*d - b*c.",
+      "verifier": "contributions/2026-12-10_circular_independence_tests/verify_circular_independence.py",
+      "lean_file": "contributions/2026-12-10_circular_independence_tests/CircularIndependenceTests.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0de953b636912016350678d4b007d8eb5295bd6ac906dccdf93e8bf6c6886794"
     }
   ],
-  "updated_at": "2026-12-10T07:01:05Z",
-  "total_lemmas": 50868
+  "updated_at": "2026-12-10T07:08:03Z",
+  "total_lemmas": 50873
 }

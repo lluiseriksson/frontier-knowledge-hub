@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T07:01:05Z",
+  "updated_utc": "2026-12-10T07:08:03Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -254078,8 +254078,73 @@
       "certificate_sha256": "88fdc4f8ed828d832a2dcfa6966dad6749f080759e2186cce00ef47071d57885",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26631",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09480",
+      "title": "Shapley Density: A Population Approach to Data Valuation",
+      "domain": "Statistical ML & Cooperative Game Theory (stat.ML; cs.GT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_shapley_density_valuation/NOTE.md",
+      "summary": "Verifies spectral resolvent derivative expansions and log-substitution ODE weights, cooperative Shapley efficiency over n=4 ridge/synergy games, and penalized strong-convexity bounds thm:shape-learning. Py ALL PASS (ad4916bcb072) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ad4916bcb072d43893f0a979f775c2d1d7a1bd02a77f88f0a34830fd4aaaf544",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26632",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09479",
+      "title": "Online Inventory Optimization via Data-driven Offline Simulation",
+      "domain": "Operations Research & Online Learning (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_online_inventory_simulation/NOTE.md",
+      "summary": "Verifies (s, S) replenishment renewal transitions eq:order and eq:position with lead time L=1, pipeline net-inventory conservation eq:net, piecewise holding/backorder algebra eq:cost, and Radon-Nikodym density bounds eq:demand-transition. Py ALL PASS (4afaf5b94047) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "4afaf5b94047072062ed57eed8857c16065405b7083c6bd6b35e4b8e27b2edde",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26633",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09478",
+      "title": "Lawlor neck blow-ups for rational Lagrangian mean curvature flow in C^n",
+      "domain": "Differential Geometry & Mean Curvature Flow (math.DG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_lawlor_neck_lagrangian_mcf/NOTE.md",
+      "summary": "Verifies calibrated unit-quaternion products q(phi_1,u_1)...q(phi_n,u_n) = (-1)^k eq:product (lem:axes), complex structure J skew-orthogonality <Jv, v> = 0 eq:gradf, and parabolic Huisken rescaling eq:scaling. Py ALL PASS (22ac31216aba) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "22ac31216aba5f5688865087962244ac95664885ec8f2bf591f097f3894f45db",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26634",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09476",
+      "title": "A coding-theoretic proof of the double resolvability of Boolean Steiner quadruple systems",
+      "domain": "Coding Theory & Combinatorial Designs (cs.IT; math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_boolean_sqs_double_resolvable/NOTE.md",
+      "summary": "Verifies S_3 anharmonic orbits [t] and elliptic J-invariant bijection |Lambda| = (q-2)/6 lem:J over GF(8) and GF(32), explicit double resolution of B(GF(8)) into 7 parallel classes thm:geometry, and coset code moments S_5^3 = J(v/u) S_3^5 lem:moments. Py ALL PASS (05cb27baaf67) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "05cb27baaf67991fc4c41ca51cea4399e9f12b339c9d62adfba1c37d3067e850",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26635",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09471",
+      "title": "Nonlinear tests of independence for circular time series",
+      "domain": "Mathematical Statistics & Circular Data (stat.ME; stat.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_circular_independence_tests/NOTE.md",
+      "summary": "Verifies exact 2x2 circular quantile association CQA correlation rho(tau,tau',l,r) eq:cqa_def, Cauchy-Schwarz bounds 0 <= rho^2 <= 1, arc-complement negation symmetry, and circular modulo-1 arc length invariance Psi_1, Psi_2. Py ALL PASS (0de953b63691) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "0de953b636912016350678d4b007d8eb5295bd6ac906dccdf93e8bf6c6886794",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T07:01:05Z",
-  "total_opportunities": 26762
+  "updated_at": "2026-12-10T07:08:03Z",
+  "total_opportunities": 26767
 }
