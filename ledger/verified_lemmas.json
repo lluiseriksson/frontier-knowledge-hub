@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T09:00:27Z",
+  "updated_utc": "2026-12-10T09:06:27Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -578099,8 +578099,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "b96713f77186cd007a209560802a14d8e14f607d331f7e7543e7bb8b98749bbd"
+    },
+    {
+      "id": "LEM-2026-12-10-116494947",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09278",
+      "name": "lub_join_universal",
+      "statement": "Constructive least-upper-bound join universal property on Boolean preference inversion order boolLe x a && boolLe x b -> boolLe x (a && b).",
+      "verifier": "contributions/2026-12-10_preference_consistency_lattice/verify_preference_lattice.py",
+      "lean_file": "contributions/2026-12-10_preference_consistency_lattice/PreferenceConsistencyLattice.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f466d4b23f6b1ec736d3f3dbf464f1d06f24e665130f105bf371b9272c530640"
+    },
+    {
+      "id": "LEM-2026-12-10-371432032",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09275",
+      "name": "t_psi_strict_cleared",
+      "statement": "Constructive cleared-denominator strict monotonicity of t*Psi(t): 0 < nu and a < b imply a*(nu + b) < b*(nu + a) over Int.",
+      "verifier": "contributions/2026-12-10_matrix_t_covariance_mle/verify_matrix_t_mle.py",
+      "lean_file": "contributions/2026-12-10_matrix_t_covariance_mle/MatrixTCovarianceMLE.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2b34a3c0946cea8d7a372306190907cf769e41bb0644ab1ba683cf1f28198ea1"
+    },
+    {
+      "id": "LEM-2026-12-10-713021813",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09274",
+      "name": "block_eq15_cancel",
+      "statement": "Constructive bilinear block equation eqna15 cancellation: x21 = -(x22*y12) implies x21 + x22*y12 = 0 over Int.",
+      "verifier": "contributions/2026-12-10_bilinear_forms_finite_ring/verify_bilinear_forms_ring.py",
+      "lean_file": "contributions/2026-12-10_bilinear_forms_finite_ring/BilinearFormsFiniteRing.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1706e80c42d82a3e3df990832fce91d7e3fd4261cd32c9311b8e953bc40b6fca"
+    },
+    {
+      "id": "LEM-2026-12-10-541715638",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09273",
+      "name": "bidegree_gysin_lower_shift",
+      "statement": "Constructive Gysin motivic bidegree shift invariance: 1 <= n implies n - (n - 1) = 1 over Nat.",
+      "verifier": "contributions/2026-12-10_tame_motivic_cohomology/verify_tame_motivic.py",
+      "lean_file": "contributions/2026-12-10_tame_motivic_cohomology/TameMotivicCohomology.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "eea1f24ab11952452b987c4ab757f55365c64782dc541d1f10194df3ad8c6b17"
+    },
+    {
+      "id": "LEM-2026-12-10-289050511",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09272",
+      "name": "coercivity_commutator_id",
+      "statement": "Constructive Calder\u00f3n coercivity commutator identity: Az*(phiz - phizp) = (Az*phiz - Azp*phizp) + (Azp - Az)*phizp over Int.",
+      "verifier": "contributions/2026-12-10_single_boundary_conductivity/verify_single_boundary_cond.py",
+      "lean_file": "contributions/2026-12-10_single_boundary_conductivity/SingleBoundaryConductivity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "31b284c6045607dee06ec13466b9e1d597f0d5f71ccf501967e55d6da2865976"
     }
   ],
-  "updated_at": "2026-12-10T09:00:27Z",
-  "total_lemmas": 51843
+  "updated_at": "2026-12-10T09:06:27Z",
+  "total_lemmas": 51848
 }

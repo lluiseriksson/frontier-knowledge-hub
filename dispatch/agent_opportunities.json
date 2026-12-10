@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T09:00:27Z",
+  "updated_utc": "2026-12-10T09:06:27Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -259188,8 +259188,73 @@
       "certificate_sha256": "b96713f77186cd007a209560802a14d8e14f607d331f7e7543e7bb8b98749bbd",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27161",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09278",
+      "title": "Lattice Structure of the Preference Space Under Consistency Orderings",
+      "domain": "Theoretical Economics & Order Theory (econ.TH)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_preference_consistency_lattice/NOTE.md",
+      "summary": "Verifies consistency ordering partial-order axioms across all 24 permutations of X={0,1,2,3} prop:consistency-relation-partial-order, join-lattice intersection structure thm:upper-lattice, and reversal triangle inequality lem:A01. Py ALL PASS (f466d4b23f6b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f466d4b23f6b1ec736d3f3dbf464f1d06f24e665130f105bf371b9272c530640",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27162",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09275",
+      "title": "Covariance Maximum Likelihood Estimation for Matrix-Variate t-Distributions: A Unified Treatment Across Sample Regimes",
+      "domain": "Statistics Theory & Machine Learning (stat.ML; cs.LG; math.ST)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_matrix_t_covariance_mle/NOTE.md",
+      "summary": "Verifies matrix-variate t fixed-point weight monotonicity Psi(t) and t*Psi(t) lem:base / eq:fixed_true, SPD cone preservation under fixed-point recursion W_{l+1} = F(W_l), and Fisher metric curvature bound (nu + np)/(nu + np + 2) < 1 prop:eW_fim. Py ALL PASS (2b34a3c0946c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "2b34a3c0946cea8d7a372306190907cf769e41bb0644ab1ba683cf1f28198ea1",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27163",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09274",
+      "title": "Representations of Bilinear Forms by Bilinear Forms in a Finite Commutative Ring",
+      "domain": "Combinatorics & Algebra (math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_bilinear_forms_finite_ring/NOTE.md",
+      "summary": "Verifies orbit-stabilizer enumeration |B_{F_2}^{2x2}(r)| = |GL_2 x GL_2|/|G_r| (1 + 9 + 6 = 16) eqna17, zero-divisor block matrix identities X_{21} + X_{22}Y_{12}^T = 0 over Z/6Z eqna14 / eqna15, and equivalence congruence stabilizer eqna16 over Z/4Z. Py ALL PASS (1706e80c42d8) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "1706e80c42d82a3e3df990832fce91d7e3fd4261cd32c9311b8e953bc40b6fca",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27164",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09273",
+      "title": "Tame Subgroups of Ramified Etale Motivic Cohomology with p-Torsion Coefficients in Characteristic p > 0",
+      "domain": "Algebraic Geometry (math.AG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_tame_motivic_cohomology/NOTE.md",
+      "summary": "Verifies Artin-Schreier-Witt F - 1 exactness |ker| * |im| = p^2 over F_{p^2} eq:log dRW, Gysin length additivity and bidegree twist invariance (n+1) - n = 1 (*), and A^1-invariant subpresheaf intersection closure prop:h^0 motivic cond. Py ALL PASS (eea1f24ab119) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "eea1f24ab11952452b987c4ab757f55365c64782dc541d1f10194df3ad8c6b17",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27165",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09272",
+      "title": "Identifying Piecewise Polynomial Conductivities with a Single Boundary Measurement",
+      "domain": "Analysis of PDEs & Inverse Problems (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_single_boundary_conductivity/NOTE.md",
+      "summary": "Verifies exact Dirichlet-to-Neumann Schur complement symmetry, kernel Lambda*1=0, and conductivity monotonicity, operator coercivity commutator identity A(z)(phi(z) - phi(z')) = (A(z)phi(z) - A(z')phi(z')) + (A(z') - A(z))phi(z'), and discrete Holder energy bounds eq:holder. Py ALL PASS (31b284c60456) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "31b284c6045607dee06ec13466b9e1d597f0d5f71ccf501967e55d6da2865976",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T09:00:27Z",
-  "total_opportunities": 27292
+  "updated_at": "2026-12-10T09:06:27Z",
+  "total_opportunities": 27297
 }
