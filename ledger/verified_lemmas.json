@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T13:07:25Z",
+  "updated_utc": "2026-12-10T13:11:35Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -599959,8 +599959,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "bb7e3103666d3c6d42986fa3c35f1764e87e9463bce185fcd56de4d208ee9666"
+    },
+    {
+      "id": "LEM-2026-12-10-466700051",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08766",
+      "name": "counterfactual_gain_telescoping",
+      "statement": "Telescoping counterfactual policy improvement (r1 - r0) + (r2 - r1) = r2 - r0 over Int.",
+      "verifier": "contributions/2026-12-10_social_harness_self_improv/verify_social_harness_self_improv.py",
+      "lean_file": "contributions/2026-12-10_social_harness_self_improv/SocialHarnessSelfImprov.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d2448e0c5eba0e611c3a1cdcaa4ae6602897b660533c3a227e4e223c5f09a7ef"
+    },
+    {
+      "id": "LEM-2026-12-10-132077976",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08763",
+      "name": "directional_phi_cleared_gap",
+      "statement": "Exact cleared denominator identity p*(s^2 + p^2) - p^3 = p*s^2 for directional MFG gradient regularization over Int.",
+      "verifier": "contributions/2026-12-10_density_gradient_mfg/verify_density_gradient_mfg.py",
+      "lean_file": "contributions/2026-12-10_density_gradient_mfg/DensityGradientMfg.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ca66cb666ca2ed6691c2322b792482c73d74d029949cbd5ab6407bf0807b46ca"
+    },
+    {
+      "id": "LEM-2026-12-10-288853795",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08760",
+      "name": "allowed_square_gap",
+      "statement": "Unit-width allowed square grid coordinate separation x1 + 1 <= x2 -> 4*x1 + 1 < 4*x2 over Int.",
+      "verifier": "contributions/2026-12-10_st_planar_dominance/verify_st_planar_dominance.py",
+      "lean_file": "contributions/2026-12-10_st_planar_dominance/StPlanarDominance.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "36e1a6b86966a604344ecf928b60daecbe46ffa339bb6cf1e5186ba79cb4b0c1"
+    },
+    {
+      "id": "LEM-2026-12-10-580833220",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08759",
+      "name": "laplace_precision_positive",
+      "statement": "Strict positivity of Laplace diagonal anchor precision ns*f + tau0 > 0 over Int.",
+      "verifier": "contributions/2026-12-10_multimodal_openset_tta/verify_multimodal_openset_tta.py",
+      "lean_file": "contributions/2026-12-10_multimodal_openset_tta/MultimodalOpensetTta.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6e27932195d234ea319da9b1b11eec137caccd8c9fd06f0148187e47132ccab3"
+    },
+    {
+      "id": "LEM-2026-12-10-454503873",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08755",
+      "name": "one_minus_nu_square_identity",
+      "statement": "Exact capacity-momentum algebraic complement a^2 - (2*a - 1) = (a - 1)^2 over Int.",
+      "verifier": "contributions/2026-12-10_preconditioned_momentum_reg/verify_preconditioned_momentum_reg.py",
+      "lean_file": "contributions/2026-12-10_preconditioned_momentum_reg/PreconditionedMomentumReg.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "90044b810c20d6a9bc192dd700aef70ee5ee0e04152e339107e47a48abb221e1"
     }
   ],
-  "updated_at": "2026-12-10T13:07:25Z",
-  "total_lemmas": 53813
+  "updated_at": "2026-12-10T13:11:35Z",
+  "total_lemmas": 53818
 }

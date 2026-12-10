@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T13:07:25Z",
+  "updated_utc": "2026-12-10T13:11:35Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -269668,8 +269668,73 @@
       "certificate_sha256": "bb7e3103666d3c6d42986fa3c35f1764e87e9463bce185fcd56de4d208ee9666",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28241",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08766",
+      "title": "Social Harness: Continual Self-Improvement for Robot Social Intelligence",
+      "domain": "Robotics / Artificial Intelligence (cs.RO; cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_social_harness_self_improv/NOTE.md",
+      "summary": "Verifies counterfactual policy reward gap telescoping hat_Delta_{CF} = 1/40 eq:avg, exact win/regression/tie rate simplex WR + RR + TR = 1 eq:rates, and Monte Carlo rollout empirical expectation linearity eq:actions. Py ALL PASS (d2448e0c5eba) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d2448e0c5eba0e611c3a1cdcaa4ae6602897b660533c3a227e4e223c5f09a7ef",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28242",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08763",
+      "title": "Density-Gradient Mean-Field Games",
+      "domain": "Analysis of PDEs (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_density_gradient_mfg/NOTE.md",
+      "summary": "Verifies directional gradient regularization saturation p_+ - p_+^3/(sigma^2 + p_+^2) = p_+ sigma^2/(sigma^2 + p_+^2) >= 0 eq:directional, Sobolev exponent eta = 1 - 3/r eq:embedding, and Ehrling interpolation bound eq:ehrling. Py ALL PASS (ca66cb666ca2) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ca66cb666ca2ed6691c2322b792482c73d74d029949cbd5ab6407bf0807b46ca",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28243",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08760",
+      "title": "Planar Straight-line Dominance Drawings of st-Planar Graphs Always Exist",
+      "domain": "Computational Complexity / Computational Geometry (cs.CC; cs.CG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_st_planar_dominance/NOTE.md",
+      "summary": "Verifies canonical x/y ordering dominance equivalence (u,v) in E^+ iff x(u)<=x(v) & y(u)<=y(v) le:same-orderings-dominance, allowed-square containment stability le:positive-to-square, and Euler planarity V - E + F = 2. Py ALL PASS (36e1a6b86966) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "36e1a6b86966a604344ecf928b60daecbe46ffa339bb6cf1e5186ba79cb4b0c1",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28244",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08759",
+      "title": "A Probabilistic Framework for Multimodal Open-Set Test-Time Adaptation",
+      "domain": "Computer Vision / Machine Learning (cs.CV; cs.AI; cs.LG; stat.ML)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_multimodal_openset_tta/NOTE.md",
+      "summary": "Verifies damped Laplace precision anchor Lambda = N_S diag(F) + tau_0 I + 0.01*mean(N_S F)I eq:laplace_diag/eq:precision_used, quadratic Mahalanobis anchor L_anc = 1053/32 eq:anchor_dist, and MAP objective composition eq:map_obj. Py ALL PASS (6e27932195d2) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "6e27932195d234ea319da9b1b11eec137caccd8c9fd06f0148187e47132ccab3",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28245",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08755",
+      "title": "Preconditioning and Momentum Are All You Need for High-dimensional Linear Regression",
+      "domain": "Machine Learning (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_preconditioned_momentum_reg/NOTE.md",
+      "summary": "Verifies source-capacity momentum threshold nu = (2a-1)/a^2 and 1 - nu = (a-1)^2/a^2 thm:main-upper, Hessian excess risk E(w) = 3/8 eq:excess-risk, and statistical minimax lower bound 105/4096 eq:prelim-lower. Py ALL PASS (90044b810c20) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "90044b810c20d6a9bc192dd700aef70ee5ee0e04152e339107e47a48abb221e1",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T13:07:25Z",
-  "total_opportunities": 28372
+  "updated_at": "2026-12-10T13:11:35Z",
+  "total_opportunities": 28377
 }
