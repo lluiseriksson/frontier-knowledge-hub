@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T04:02:51Z",
+  "updated_utc": "2026-12-10T04:10:21Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -244443,8 +244443,73 @@
       "certificate_sha256": "3c63afaa99cee0be1a4a4516c81777079db48028efe01dc9e6719d70fcab70dd",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25616",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09851",
+      "title": "One Order, One Vote: How GRPO's Reward Normalization Reweights an Execution Desk, Measured Exactly",
+      "domain": "Quantitative Finance & RL Policy Optimization, GRPO Reweighting (q-fin.TR, cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_grpo_inverse_volatility_reweighting/NOTE.md",
+      "summary": "Verifies GRPO affine scale-blindness (norm-sq [18/13..0]), exact 2-order relative excess desk cost (a1-a2)^2/(4*a1*a2) ([0, 16/9, 1/168, 9801/400]), and 4th Gaussian moments (454891/1500625). Py ALL PASS (2151e1e56559) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "2151e1e56559ae6b3f73991dbe7552953a2a4bd1e47a371c648370dd7de203ad",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25617",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09848",
+      "title": "Examples of cohomogeneity one Einstein metrics via a structural criterion",
+      "domain": "Differential Geometry & Einstein Manifolds, Cohomogeneity One Metrics (math.DG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_cohomogeneity_one_einstein_criterion/NOTE.md",
+      "summary": "Verifies structural threshold bounds chi_tilde(2,8)=49/8 < chi(2,8)=49/6, conservation Cauchy-Schwarz (n*G-H^2=27/20), Ricci trace cancellation (71/15), and A_crit=28/9. Py ALL PASS (982b2e4ff42a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "982b2e4ff42a5660b35b8e354b96dfaf60e66674e484d4794bae77f76ffad6a7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25618",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09846",
+      "title": "Extremal sigma-irregularity under cyclomatic constraints: threshold structure of the extremal graphs",
+      "domain": "Extremal Graph Theory & Sigma-Irregularity, Threshold Structures (math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_extremal_sigma_cyclomatic_threshold/NOTE.md",
+      "summary": "Verifies M_1(H)=r(r+1)-2p(H) and Ali extremal sigma(F_{n,c}) across 18 graphs (F_{7,3}: M1=66, sigma=114), Kelmans shift gain=4, and 2D cell PDE differences. Py ALL PASS (08a59e5822ec) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "08a59e5822ec78810cc3fb2feab5c96b06c91cf334a2198623e543965358b1ec",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25619",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09845",
+      "title": "Stability of viscous shocks in planar non-isentropic radiative magnetohydrodynamics on the half-line with large initial perturbations",
+      "domain": "Hyperbolic PDEs & Magnetohydrodynamics, Radiative Viscous Shocks (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_radiative_mhd_viscous_shocks/NOTE.md",
+      "summary": "Verifies exact radiative Maxwell compatibility (de/dv = th*dP/dth - P, Gruneisen [14321/9465..3788/2715]), Gibbs adiabatic derivative (-66/155), and inflection barrier (481/5760). Py ALL PASS (9810f8626c7f) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "9810f8626c7fbb05f8991b7aa90c784537ee308296b454906b7d6a439882f922",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25620",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09844",
+      "title": "Computing the geodesic diameter of portalgons",
+      "domain": "Computational Geometry & Metric Surfaces, Geodesic Diameter of Portalgons (cs.CG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_portalgon_geodesic_diameter/NOTE.md",
+      "summary": "Verifies graded gate bounds (slack=243/64, rho=389/1024), telescoping area-charge (12, min_area=8), planar exponent gap (13/4), and surface grid size (114,688). Py ALL PASS (daaf28d2fc57) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "daaf28d2fc57e94b54e8d956cb4c73dc453509f00d9dc497c5fe28202fa7c05f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T04:02:51Z",
-  "total_opportunities": 25747
+  "updated_at": "2026-12-10T04:10:21Z",
+  "total_opportunities": 25752
 }

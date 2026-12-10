@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T04:02:51Z",
+  "updated_utc": "2026-12-10T04:10:21Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -546209,8 +546209,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "3c63afaa99cee0be1a4a4516c81777079db48028efe01dc9e6719d70fcab70dd"
+    },
+    {
+      "id": "LEM-2026-12-10-251214329",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09851",
+      "name": "desk_gap_nonneg",
+      "statement": "Constructive AM-GM excess-cost lower bound: 0 <= (a1 + a2)^2 - 4*a1*a2 = (a1 - a2)^2.",
+      "verifier": "contributions/2026-12-10_grpo_inverse_volatility_reweighting/verify_grpo_reweighting.py",
+      "lean_file": "contributions/2026-12-10_grpo_inverse_volatility_reweighting/lean/GRPOOrderVote.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2151e1e56559ae6b3f73991dbe7552953a2a4bd1e47a371c648370dd7de203ad"
+    },
+    {
+      "id": "LEM-2026-12-10-265689958",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09848",
+      "name": "coho_cauchy_schwarz_identity",
+      "statement": "Constructive cohomogeneity-one conservation Cauchy-Schwarz: (d1+d2)*(d1*x1^2+d2*x2^2) - (d1*x1+d2*x2)^2 = d1*d2*(x1-x2)^2.",
+      "verifier": "contributions/2026-12-10_cohomogeneity_one_einstein_criterion/verify_coho1_einstein.py",
+      "lean_file": "contributions/2026-12-10_cohomogeneity_one_einstein_criterion/lean/CohoOneEinstein.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "982b2e4ff42a5660b35b8e354b96dfaf60e66674e484d4794bae77f76ffad6a7"
+    },
+    {
+      "id": "LEM-2026-12-10-286767552",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09846",
+      "name": "m1_disjoint_pairs",
+      "statement": "Constructive Zagreb disjoint-pair identity: d2sum - 2*r + 2*p = r*(r - 1) implies d2sum = r*(r + 1) - 2*p.",
+      "verifier": "contributions/2026-12-10_extremal_sigma_cyclomatic_threshold/verify_extremal_sigma_cycles.py",
+      "lean_file": "contributions/2026-12-10_extremal_sigma_cyclomatic_threshold/lean/ExtremalSigmaIrreg.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "08a59e5822ec78810cc3fb2feab5c96b06c91cf334a2198623e543965358b1ec"
+    },
+    {
+      "id": "LEM-2026-12-10-474027781",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09845",
+      "name": "maxwell_radiative_identity",
+      "statement": "Constructive radiative MHD Maxwell identity: th*(3*R + 4*a*v*th^3) - (3*R*th + a*v*th^4) = 3*a*v*th^4.",
+      "verifier": "contributions/2026-12-10_radiative_mhd_viscous_shocks/verify_radiative_mhd_eos.py",
+      "lean_file": "contributions/2026-12-10_radiative_mhd_viscous_shocks/lean/RadiativeMHDShocks.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9810f8626c7fbb05f8991b7aa90c784537ee308296b454906b7d6a439882f922"
+    },
+    {
+      "id": "LEM-2026-12-10-539334136",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09844",
+      "name": "area_charge_nonneg_sq_step",
+      "statement": "Constructive monotone area-charge square increment: for 0 <= x <= y, 0 <= y*y - x*x = (y - x)*(y + x).",
+      "verifier": "contributions/2026-12-10_portalgon_geodesic_diameter/verify_portalgon_diameter.py",
+      "lean_file": "contributions/2026-12-10_portalgon_geodesic_diameter/lean/PortalgonDiameter.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "daaf28d2fc57e94b54e8d956cb4c73dc453509f00d9dc497c5fe28202fa7c05f"
     }
   ],
-  "updated_at": "2026-12-10T04:02:51Z",
-  "total_lemmas": 48963
+  "updated_at": "2026-12-10T04:10:21Z",
+  "total_lemmas": 48968
 }
