@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T09:11:51Z",
+  "updated_utc": "2026-12-10T09:19:06Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -259318,8 +259318,73 @@
       "certificate_sha256": "8968c29f8ba40fa99adb3a739e39cbc5ecf3b9e6fe9ed1c6c2a0d05654e03e5a",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27171",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09262",
+      "title": "Early Dark Energy Realization from a Kination-Modified Axion Model",
+      "domain": "Cosmology & High Energy Physics Phenomenology (hep-ph; astro-ph.CO; gr-qc)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_kination_axion_ede/NOTE.md",
+      "summary": "Verifies kination-modified axion Legendre kinetic density 2*X*(1 + a*u) - X*(1 + u) = X*(1 + (2*a-1)*u) eq:kineticaxionaction, equation of state bounds 1/(2a-1) < w_kin <= 1, half-angle potential positivity 1 - cos(theta) = 2*sin^2(theta/2) >= 0 eq:axionoriginal, and scalar NEC positivity. Py ALL PASS (9694b142b8f2) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "9694b142b8f2f1fe32e0fe9dfb0998bc33984cda5460a29d7c8298dd3564cfc6",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27172",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09261",
+      "title": "A Minimax Theory for Strictly Feasible Reinforcement Learning in Factored CMDPs",
+      "domain": "Machine Learning & Reinforcement Learning Theory (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_factored_cmdp_minimax/NOTE.md",
+      "summary": "Verifies factored transition distribution normalization over {0,1}^3 eq:transition-factorization, tightened empirical LP constraint safety Vhat_c <= b - B_c => V_c <= b eq:tightened-empirical-lp, Slater reward gap 2*B_r + 2*B_c/(zeta*(1-gamma)) eq:slater-reward-comparison, and sample target monotonicity eq:explicit-row-targets. Py ALL PASS (608d8b52a36a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "608d8b52a36a816df3900506096415f03e6bafb7d20f253f242df4aeb1b0fa14",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27173",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09257",
+      "title": "Stochastic Matchings and Maximality",
+      "domain": "Data Structures and Algorithms (cs.DS)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_stochastic_matchings_max/NOTE.md",
+      "summary": "Verifies balanced d-regular bipartite cut inequality |delta_{H[C]}(A u B)| <= 2*|E_H(A, C_R minus B)| across all 64 pairs of C_6 clm:block-perfect-matching, adaptive residual matching geometric decay cor:log-n-adaptive-small-size, and Markov edge tail upper bounds. Py ALL PASS (8a570f2d18ed) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "8a570f2d18ed395137592b3271a92dbf7888584ecad8051c1dc0a85e04697378",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27174",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09255",
+      "title": "On the Exponential Decay to an Equilibrium for Non-Newtonian Compressible Fluids",
+      "domain": "Analysis of PDEs (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_nonnewtonian_fluid_decay/NOTE.md",
+      "summary": "Verifies periodic finite-volume continuity mass conservation toward equilibrium rho_s eq:i1 / eq:i6, convex Carreau stress subdifferential monotonicity (S(d1) - S(d2))*(d1 - d2) >= 0 eq:i3 / eq:i5, and discrete Lyapunov geometric contraction E_{k+1} <= (1 - c)*E_k eq:i7. Py ALL PASS (20e57e7907cd) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "20e57e7907cda943162609fa1ceba14cec9d17008c5a720d0fad6d59c7227014",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27175",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09254",
+      "title": "Subdivisions of MV Polytopes and Permutohedra",
+      "domain": "Combinatorics & Representation Theory (math.CO; math.RT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_mv_polytopes_subdivisions/NOTE.md",
+      "summary": "Verifies 3-term Plucker quadratic identity on 2x4 coordinates eq:3termplucks, tropical Plucker minimum relation M_b + M_{ac} = min(M_{ab}+M_c, M_{bc}+M_a) eq:MVtroppluck, M-inequality chamber edge nonnegativity eq:Minequality, and type-A fundamental weight sum w(rho) = sum w(omega_i) eq:decompVertex. Py ALL PASS (12386dea7d95) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "12386dea7d95d3198d31c0983e1ad1a3ed15e8759298f445ce20dd1385d4f3c0",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T09:11:51Z",
-  "total_opportunities": 27302
+  "updated_at": "2026-12-10T09:19:06Z",
+  "total_opportunities": 27307
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T09:11:51Z",
+  "updated_utc": "2026-12-10T09:19:06Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -578219,8 +578219,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "8968c29f8ba40fa99adb3a739e39cbc5ecf3b9e6fe9ed1c6c2a0d05654e03e5a"
+    },
+    {
+      "id": "LEM-2026-12-10-180924916",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09262",
+      "name": "kination_legendre_density",
+      "statement": "Constructive Legendre energy density identity for X*(1 + (X/X_s)^(a-1)): 2*X*(1 + a*u) - X*(1 + u) = X*(1 + (2*a - 1)*u) over Int.",
+      "verifier": "contributions/2026-12-10_kination_axion_ede/verify_kination_axion.py",
+      "lean_file": "contributions/2026-12-10_kination_axion_ede/KinationAxionEDE.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9694b142b8f2f1fe32e0fe9dfb0998bc33984cda5460a29d7c8298dd3564cfc6"
+    },
+    {
+      "id": "LEM-2026-12-10-488262181",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09261",
+      "name": "tightened_lp_safety",
+      "statement": "Constructive strictly feasible CMDP LP constraint guarantee: vtrue - vhat <= Bc and vhat <= b - Bc imply vtrue <= b over Int.",
+      "verifier": "contributions/2026-12-10_factored_cmdp_minimax/verify_factored_cmdp.py",
+      "lean_file": "contributions/2026-12-10_factored_cmdp_minimax/FactoredCMDPMinimax.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "608d8b52a36a816df3900506096415f03e6bafb7d20f253f242df4aeb1b0fa14"
+    },
+    {
+      "id": "LEM-2026-12-10-955731623",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09257",
+      "name": "regular_bipartite_cut_doubled",
+      "statement": "Constructive d-regular bipartite cut inequality: b <= a and 0 <= d imply (d*a - eAB) + (d*b - eAB) <= 2*(d*a - eAB) over Int.",
+      "verifier": "contributions/2026-12-10_stochastic_matchings_max/verify_stochastic_matchings.py",
+      "lean_file": "contributions/2026-12-10_stochastic_matchings_max/StochasticMatchingsMax.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "8a570f2d18ed395137592b3271a92dbf7888584ecad8051c1dc0a85e04697378"
+    },
+    {
+      "id": "LEM-2026-12-10-314265386",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09255",
+      "name": "cubic_monotone_doubled_nonneg",
+      "statement": "Constructive Carreau power-law monotonicity identity: 0 <= 2*((x^3 - y^3)*(x - y)) proved via algebraic factorization over Int.",
+      "verifier": "contributions/2026-12-10_nonnewtonian_fluid_decay/verify_nonnewtonian_decay.py",
+      "lean_file": "contributions/2026-12-10_nonnewtonian_fluid_decay/NonNewtonianFluidDecay.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "20e57e7907cda943162609fa1ceba14cec9d17008c5a720d0fad6d59c7227014"
+    },
+    {
+      "id": "LEM-2026-12-10-909771797",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09254",
+      "name": "plucker_three_term_points",
+      "statement": "Constructive 3-term Plucker coordinate identity: (x3-x1)*(x4-x2) = (x2-x1)*(x4-x3) + (x4-x1)*(x3-x2) over Int.",
+      "verifier": "contributions/2026-12-10_mv_polytopes_subdivisions/verify_mv_polytopes.py",
+      "lean_file": "contributions/2026-12-10_mv_polytopes_subdivisions/MVPolytopesSubdivisions.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "12386dea7d95d3198d31c0983e1ad1a3ed15e8759298f445ce20dd1385d4f3c0"
     }
   ],
-  "updated_at": "2026-12-10T09:11:51Z",
-  "total_lemmas": 51853
+  "updated_at": "2026-12-10T09:19:06Z",
+  "total_lemmas": 51858
 }
