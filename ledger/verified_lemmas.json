@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T20:12:35Z",
+  "updated_utc": "2026-12-10T20:27:14Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -631369,8 +631369,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "6ed29434a2a10ff2c4200fc9a2e86060eb7ce60a7c6642b30783caa49f0e8662"
+    },
+    {
+      "id": "LEM-2026-12-10-665385594",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15465",
+      "name": "ema_convex_lower",
+      "statement": "Mean-teacher EMA lower envelope m <= alpha*tt + om*ts under alpha + om = 1 and nonnegative weights over Int.",
+      "verifier": "contributions/2026-12-10_celluda_histopathology_uda/verify_celluda_histopathology_uda.py",
+      "lean_file": "contributions/2026-12-10_celluda_histopathology_uda/CelludaHistopathologyUda.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6456ff1be0279c075b6149654527d02bee475493a1ea51f0e27bbf9f38b16a37"
+    },
+    {
+      "id": "LEM-2026-12-10-280805164",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15464",
+      "name": "parallelogram_flow_contrast_identity",
+      "statement": "Exact algebraic parallelogram law 2*(x^2 + y^2) = (x + y)^2 + (x - y)^2 decomposing paired flow-matching into shared + contrast losses over Int.",
+      "verifier": "contributions/2026-12-10_edit_animate_instruction_contrast/verify_edit_animate_instruction_contrast.py",
+      "lean_file": "contributions/2026-12-10_edit_animate_instruction_contrast/EditAnimateInstructionContrast.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5b5fa8356258e21e8a97ecf850ab99b831083b222ef17a33f0e0870ce3db72db"
+    },
+    {
+      "id": "LEM-2026-12-10-278677491",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15463",
+      "name": "proximal_descent_strict_objective",
+      "statement": "Strict proximal objective descent cx_next + rho*d_breg <= cx_prev with 0 < rho, d_breg => cx_next < cx_prev over Int.",
+      "verifier": "contributions/2026-12-10_bippa_bregman_transport/verify_bippa_bregman_transport.py",
+      "lean_file": "contributions/2026-12-10_bippa_bregman_transport/BippaBregmanTransport.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "99df0534e14730cccbc7ac1fe71dbece16ac09bd99ddb73938c57d3b5b4ee36c"
+    },
+    {
+      "id": "LEM-2026-12-10-668783243",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15462",
+      "name": "stability_exponent_positive",
+      "statement": "Strict positivity 0 < p - 1 \u2227 0 < n*(p - 1) + s of nonlocal Polya-Szego volume stability exponent for 1 < p, 0 < s, 0 < n over Int.",
+      "verifier": "contributions/2026-12-10_nonlocal_polya_szego_stability/verify_nonlocal_polya_szego_stability.py",
+      "lean_file": "contributions/2026-12-10_nonlocal_polya_szego_stability/NonlocalPolyaSzegoStability.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5658ba873be1fa46790aa2c1ebfd8965006b38cebecf1f34b52aa09abcb9c1b7"
+    },
+    {
+      "id": "LEM-2026-12-10-425675969",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15461",
+      "name": "twin_cover_le_vertex_integrity",
+      "statement": "Strict parameter inequality tc < vi for twin-cover + max component bound tc + comp = vi with 1 <= comp over Nat.",
+      "verifier": "contributions/2026-12-10_cutwidth_imbalance_param/verify_cutwidth_imbalance_param.py",
+      "lean_file": "contributions/2026-12-10_cutwidth_imbalance_param/CutwidthImbalanceParam.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c2f8b01d80c6ac138bb2c86e5cf5ff309faa26af347b8144df0ded3bec0453b4"
     }
   ],
-  "updated_at": "2026-12-10T20:12:35Z",
-  "total_lemmas": 56653
+  "updated_at": "2026-12-10T20:27:14Z",
+  "total_lemmas": 56658
 }

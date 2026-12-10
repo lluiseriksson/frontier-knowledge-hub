@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T20:12:35Z",
+  "updated_utc": "2026-12-10T20:27:14Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -283893,8 +283893,73 @@
       "certificate_sha256": "6ed29434a2a10ff2c4200fc9a2e86060eb7ce60a7c6642b30783caa49f0e8662",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-29746",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15465",
+      "title": "CellUDA: Unsupervised Domain Adaptation for Cell Classification in Histopathology",
+      "domain": "Computer Vision and Pattern Recognition (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_celluda_histopathology_uda/NOTE.md",
+      "summary": "Verifies mean-teacher EMA convex hull bounds theta_T' in [min, max], confidence-gated selective consistency weighting & exact macro-F1 121/135, and +5.6% F1 / >=5x training speedup. Py ALL PASS (6456ff1be027) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "6456ff1be0279c075b6149654527d02bee475493a1ea51f0e27bbf9f38b16a37",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-29747",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15464",
+      "title": "Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast",
+      "domain": "Computer Vision and Pattern Recognition (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_edit_animate_instruction_contrast/NOTE.md",
+      "summary": "Verifies exact paired flow-matching parallelogram decomposition (eq [2], eq [5]), instruction-contrast coefficient boost lam/4 + w_delta = 4/5 > 1/5, and classifier-free guidance velocity decoupling (eq [4]). Py ALL PASS (5b5fa8356258) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "5b5fa8356258e21e8a97ecf850ab99b831083b222ef17a33f0e0870ce3db72db",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-29748",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15463",
+      "title": "A Bregman Proximal Point Method with Bound Identification for Linearly Constrained Optimal Transport",
+      "domain": "Optimization and Control (math.OC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_bippa_bregman_transport/NOTE.md",
+      "summary": "Verifies linearly constrained OT row/col marginal balance & Slater slack s = 1/4 > 0 (eq:lcot, eq:defLq), symmetric Bregman divergence monotonicity identity D(x,y) + D(y,x) = <grad phi(x) - grad phi(y), x - y> > 0, and proximal objective descent. Py ALL PASS (99df0534e147) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "99df0534e14730cccbc7ac1fe71dbece16ac09bd99ddb73938c57d3b5b4ee36c",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-29749",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15462",
+      "title": "Quantitative stability of nonlocal Polya-Szego inequality, Faber-Krahn inequality and Gidas-Ni-Nirenberg symmetry under domain perturbation",
+      "domain": "Analysis of PDEs (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_nonlocal_polya_szego_stability/NOTE.md",
+      "summary": "Verifies discrete nonlocal Polya-Szego rearrangement deficit D_PS = 8 - 5 = 3 > 0 (equn_nonlocal_polya_szego), stability exponent positivity 1 - 1/p + s/n > 0 for all p > 1, s in (0, 1), n >= 2 (theorem_polya_szego_stability), and Faber-Krahn Rayleigh drop 5/2 < 4. Py ALL PASS (5658ba873be1) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "5658ba873be1fa46790aa2c1ebfd8965006b38cebecf1f34b52aa09abcb9c1b7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-29750",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15461",
+      "title": "Parameterized Complexity of Cutwidth and Imbalance",
+      "domain": "Computational Complexity (cs.CC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_cutwidth_imbalance_param/NOTE.md",
+      "summary": "Verifies exact graph layout invariants cw(K_4) = 4, cw(P_4) = 1 vs permutation cw = 3, even imbalance totals im(K_4) = 8 and im(P_4) = 2, and structural parameter separation nd(K_{2,3}) = tc(K_{2,3}) = 2 < vi(K_{2,3}) = 3 (def:nd, def:tc, def:vi). Py ALL PASS (c2f8b01d80c6) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c2f8b01d80c6ac138bb2c86e5cf5ff309faa26af347b8144df0ded3bec0453b4",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T20:12:35Z",
-  "total_opportunities": 29877
+  "updated_at": "2026-12-10T20:27:14Z",
+  "total_opportunities": 29882
 }
