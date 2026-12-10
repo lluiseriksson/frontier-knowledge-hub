@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T13:27:31Z",
+  "updated_utc": "2026-12-10T13:34:01Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -269928,8 +269928,73 @@
       "certificate_sha256": "82ef99aa8a4baffbde9428ddfd1f8e3eeeb9cf5d8cd34a9d285989652ece1f0a",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28261",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08712",
+      "title": "Palette sizes and color multiplicities in set colorings of uniform hypergraphs",
+      "domain": "Combinatorics (math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_hypergraph_set_colorings/NOTE.md",
+      "summary": "Verifies exact binomial pair-coloring inequalities v(v-1-w) - (binom(v,2)-w) = (v-1)(v/2-w), palette multiplicity Q = binom(2k,k) = {20, 70} thm:palette/thm:reduction, and 3-uniform limits cor:finite-triples. Py ALL PASS (de8c478b0b82) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "de8c478b0b8260971ebf2014bb3d68366ec169b965476188418854291192eb2e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28262",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08710",
+      "title": "VeriLing: A Linguistic Measurement Framework with a Formally Verified Core",
+      "domain": "Computation and Language / Artificial Intelligence (cs.CL; cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_veriling_formal_core/NOTE.md",
+      "summary": "Verifies overt+reduced relative clause bound ORC_overt + ORC_reduced <= |relClauses|, noun-stack minimum length 3 and density 25 per 1000 tokens, and three-valued audit partition ok/viol/unk eq:status. Py ALL PASS (1a727e864551) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "1a727e864551d8a4770d44db1568ba39b460971c925a9d5247b4fac8d6b0e454",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28263",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08705",
+      "title": "Unilateral and Equitransitive Tilings by Squares of Five Sizes",
+      "domain": "Combinatorics (math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_five_size_square_tilings/NOTE.md",
+      "summary": "Verifies parametric 5-square unilateral tiling families E_1, D_6, C_1, N_1 strictly ordered 0 < a < b < c < d < e eq:e1/eq:nf-one, corona incidence nullspace M s = 0 eq:corona-parameter-domain, and q-2 interior neighbor counts. Py ALL PASS (77971b4b16ec) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "77971b4b16ecdc230d4b63692c8c25560ca93df08cbad1db6889fa3dc630d79e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28264",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08702",
+      "title": "A Structural Theory of Actor-Critic Decoupling in Federated Offline Reinforcement Learning",
+      "domain": "Machine Learning (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_federated_actor_critic_decoupling/NOTE.md",
+      "summary": "Verifies witness occupancy simplices rho_1, rho_2 summing to 1 eq:witness_rho, optimal inverse-risk weights w_k^* = a_k^{-1}/sum a_j^{-1} KKT match R = 1 < 11/9 lem:projective, and decoupled actor/critic weight separation eq:witness_h. Py ALL PASS (2c9317640a8b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "2c9317640a8bf4c792c9b52f8bfbb36d259d20ec25c4583b44c6d7db9fb5e5e1",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28265",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08697",
+      "title": "Bounded-degree graphs with nonnegative Ollivier-Ricci curvature have polynomial volume growth",
+      "domain": "Differential Geometry / Combinatorics / Metric Geometry (math.DG; math.CO; math.MG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_ollivier_ricci_poly_growth/NOTE.md",
+      "summary": "Verifies 1-Lipschitz outward-closure potential h_x(v) = f(v) - 1_{A_x}(v) lem:closure/lem:lip, Lin-Lu-Yau curvature Laplacian comparison on C_6 lem:comparison, and polynomial volume bound eq:main. Py ALL PASS (6fd7349c6af4) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "6fd7349c6af42f53c6fd8c8a386e7f7c17272a2e367bb76b66ecd85abf382d70",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T13:27:31Z",
-  "total_opportunities": 28392
+  "updated_at": "2026-12-10T13:34:01Z",
+  "total_opportunities": 28397
 }

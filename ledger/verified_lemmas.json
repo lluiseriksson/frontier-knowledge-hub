@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T13:27:31Z",
+  "updated_utc": "2026-12-10T13:34:01Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -600199,8 +600199,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "82ef99aa8a4baffbde9428ddfd1f8e3eeeb9cf5d8cd34a9d285989652ece1f0a"
+    },
+    {
+      "id": "LEM-2026-12-10-611526452",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08712",
+      "name": "binomial_half_bound_cleared",
+      "statement": "Exact cleared hypergraph pair-coloring identity 2*v*(v - 1 - w) - (v*(v - 1) - 2*w) = (v - 1)*(v - 2*w) over Int.",
+      "verifier": "contributions/2026-12-10_hypergraph_set_colorings/verify_hypergraph_set_colorings.py",
+      "lean_file": "contributions/2026-12-10_hypergraph_set_colorings/HypergraphSetColorings.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "de8c478b0b8260971ebf2014bb3d68366ec169b965476188418854291192eb2e"
+    },
+    {
+      "id": "LEM-2026-12-10-387597206",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08710",
+      "name": "orc_clause_count_bound",
+      "statement": "Bounded object relative-clause sum ov + rd <= rc -> ov <= rc over Nat.",
+      "verifier": "contributions/2026-12-10_veriling_formal_core/verify_veriling_formal_core.py",
+      "lean_file": "contributions/2026-12-10_veriling_formal_core/VerilingFormalCore.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1a727e864551d8a4770d44db1568ba39b460971c925a9d5247b4fac8d6b0e454"
+    },
+    {
+      "id": "LEM-2026-12-10-826504963",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08705",
+      "name": "n1_family_strict_order",
+      "statement": "Strict five-size ordering b < 2b - 3a < 2b - 2a < 3b - 4a for N_1 tilings when 0 < a and 3a < b over Int.",
+      "verifier": "contributions/2026-12-10_five_size_square_tilings/verify_five_size_square_tilings.py",
+      "lean_file": "contributions/2026-12-10_five_size_square_tilings/FiveSizeSquareTilings.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "77971b4b16ecdc230d4b63692c8c25560ca93df08cbad1db6889fa3dc630d79e"
+    },
+    {
+      "id": "LEM-2026-12-10-844010492",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08702",
+      "name": "two_client_cauchy_schwarz_risk",
+      "statement": "Exact two-client inverse-risk Cauchy-Schwarz inequality a1*a2 <= (a1+a2)*(w1^2 a1 + w2^2 a2) over Int.",
+      "verifier": "contributions/2026-12-10_federated_actor_critic_decoupling/verify_federated_actor_critic_decoupling.py",
+      "lean_file": "contributions/2026-12-10_federated_actor_critic_decoupling/FederatedActorCriticDecoupling.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2c9317640a8bf4c792c9b52f8bfbb36d259d20ec25c4583b44c6d7db9fb5e5e1"
+    },
+    {
+      "id": "LEM-2026-12-10-539077175",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08697",
+      "name": "one_lipschitz_outward_closure",
+      "statement": "Outward-closure 1-Lipschitz preservation (fv - 1) - (fu - 1) = 1 when fv = fu + 1 over Int.",
+      "verifier": "contributions/2026-12-10_ollivier_ricci_poly_growth/verify_ollivier_ricci_poly_growth.py",
+      "lean_file": "contributions/2026-12-10_ollivier_ricci_poly_growth/OllivierRicciPolyGrowth.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6fd7349c6af42f53c6fd8c8a386e7f7c17272a2e367bb76b66ecd85abf382d70"
     }
   ],
-  "updated_at": "2026-12-10T13:27:31Z",
-  "total_lemmas": 53833
+  "updated_at": "2026-12-10T13:34:01Z",
+  "total_lemmas": 53838
 }
