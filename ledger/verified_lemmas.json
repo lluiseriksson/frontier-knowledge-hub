@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T13:18:04Z",
+  "updated_utc": "2026-12-10T13:22:18Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -600079,8 +600079,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "2607e6fd8a3603cde76c9e3015f64bbe186fc940cb0086b11a71a8866b1634b4"
+    },
+    {
+      "id": "LEM-2026-12-10-253131174",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08736",
+      "name": "minkowski_gradient_sub_unit",
+      "statement": "Sub-unit Minkowski denominator positivity den^2 - v^2 > 0 over Int.",
+      "verifier": "contributions/2026-12-10_minkowski_neumann_radial/verify_minkowski_neumann_radial.py",
+      "lean_file": "contributions/2026-12-10_minkowski_neumann_radial/MinkowskiNeumannRadial.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ba51fa6bf8f1d2964eb5c1b5f4c912a63ee33201aa4a0a893cf12c2c85f46d6d"
+    },
+    {
+      "id": "LEM-2026-12-10-793300027",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08734",
+      "name": "tropical_quadratic_cocycle",
+      "statement": "Exact quadratic cocycle identity a*u1^2 + a*u2^2 + 2*a*u1*u2 = a*(u1 + u2)^2 over Int.",
+      "verifier": "contributions/2026-12-10_tropical_algebraic_dimensions/verify_tropical_algebraic_dimensions.py",
+      "lean_file": "contributions/2026-12-10_tropical_algebraic_dimensions/TropicalAlgebraicDimensions.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5cbe6eacdb653cf5c95aacc7366eff8312fa85f29b865ecf630931e3c098ac4f"
+    },
+    {
+      "id": "LEM-2026-12-10-450490222",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08733",
+      "name": "vector_jensen_two_term",
+      "statement": "Discrete two-term Jensen convexity (a1 + a2)^2 <= 2*(a1^2 + a2^2) over Int.",
+      "verifier": "contributions/2026-12-10_periodic_component_localization/verify_periodic_component_localization.py",
+      "lean_file": "contributions/2026-12-10_periodic_component_localization/PeriodicComponentLocalization.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "89c8b6dff6a6bd93ab5067c1f23d72c92d1e3ac9a2dc5451dc5ba7428598edba"
+    },
+    {
+      "id": "LEM-2026-12-10-618195004",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08731",
+      "name": "lagrange_two_weight_cauchy_schwarz",
+      "statement": "Lagrange two-weight Holder nonnegativity w1*w2*(g1*k2 - g2*k1)^2 >= 0 over Int.",
+      "verifier": "contributions/2026-12-10_leggett_williams_cones/verify_leggett_williams_cones.py",
+      "lean_file": "contributions/2026-12-10_leggett_williams_cones/LeggettWilliamsCones.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "daf487f95e6c600acc37e7ddaed172e773e36b65443c9c29ba9f176b2fb34acb"
+    },
+    {
+      "id": "LEM-2026-12-10-263107375",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08728",
+      "name": "gated_delta_rank_one_update",
+      "statement": "Rank-one delta-rule Householder update identity (1 - b*k^2)*s + b*k*v = s + b*k*(v - k*s) over Int.",
+      "verifier": "contributions/2026-12-10_solar_delta_attention/verify_solar_delta_attention.py",
+      "lean_file": "contributions/2026-12-10_solar_delta_attention/SolarDeltaAttention.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1c15c9f35e727505a630731858e083c18ed959c238951040b23f90cafd6a9597"
     }
   ],
-  "updated_at": "2026-12-10T13:18:04Z",
-  "total_lemmas": 53823
+  "updated_at": "2026-12-10T13:22:18Z",
+  "total_lemmas": 53828
 }

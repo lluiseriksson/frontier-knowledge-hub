@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T13:18:04Z",
+  "updated_utc": "2026-12-10T13:22:18Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -269798,8 +269798,73 @@
       "certificate_sha256": "2607e6fd8a3603cde76c9e3015f64bbe186fc940cb0086b11a71a8866b1634b4",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28251",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08736",
+      "title": "Existence and sharp asymptotics of positive radial solutions to an indefinite Minkowski-curvature Neumann problem",
+      "domain": "Analysis of PDEs (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_minkowski_neumann_radial/NOTE.md",
+      "summary": "Verifies radial Neumann slope bound |v'(r)| <= (r/n)||F||_inf eq:radial/eq:slope-bound, indefinite weight balance int b(r)g(v) = 0 eq:balance, and Minkowski sub-unit curvature threshold K = 4 eq:growth-threshold. Py ALL PASS (ba51fa6bf8f1) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ba51fa6bf8f1d2964eb5c1b5f4c912a63ee33201aa4a0a893cf12c2c85f46d6d",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28252",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08734",
+      "title": "Tropical algebraic dimensions",
+      "domain": "Algebraic Geometry (math.AG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_tropical_algebraic_dimensions/NOTE.md",
+      "summary": "Verifies quadratic tropical group action associativity u2.(u1.(x,t)) = (u1+u2).(x,t) eqn:action, finite projective chart boundary dimensions align:TC:TPS1/align:TC:TPS2, and affine relation vanishing align:prop:aX:leq:dimX. Py ALL PASS (5cbe6eacdb65) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "5cbe6eacdb653cf5c95aacc7366eff8312fa85f29b865ecf630931e3c098ac4f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28253",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08733",
+      "title": "Componentwise localization of periodic solutions for first order differential systems",
+      "domain": "Classical Analysis and ODEs (math.CA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_periodic_component_localization/NOTE.md",
+      "summary": "Verifies annular cone shell coercivity c_phi|w| <= phi(w) <= R teorema_index, Harnack Green-kernel lower bound u(t) >= (1/5)||u||_inf lema proprietati, and 2D vector Jensen inequality jensen2. Py ALL PASS (89c8b6dff6a6) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "89c8b6dff6a6bd93ab5067c1f23d72c92d1e3ac9a2dc5451dc5ba7428598edba",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28254",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08731",
+      "title": "On the choice of Leggett-Williams functionals for localization of solutions",
+      "domain": "Analysis of PDEs (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_leggett_williams_cones/NOTE.md",
+      "summary": "Verifies positive linear functional Lagrange Cauchy-Schwarz/Holder excess A(g^2)A(k^2) - A(gk)^2 >= 0 l holder, discrete Jensen inequality 81/16 <= 23/4 l jensen, and product-cone annulus bounds conditia 1. Py ALL PASS (daf487f95e6c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "daf487f95e6c600acc37e7ddaed172e773e36b65443c9c29ba9f176b2fb34acb",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28255",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08728",
+      "title": "Solar Delta Attention: Channel-Grouped Decay Gates for Chunkwise Delta-Rule Linear Attention",
+      "domain": "Computation and Language / Machine Learning (cs.CL; cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_solar_delta_attention/NOTE.md",
+      "summary": "Verifies exact equivalence between sequential gated delta-rule updates eq:gdn and chunkwise WY representation eq:ut/eq:wu, causal chunk output match O_chunk == S^T Q eq:out, and exact 3x3 lower-triangular inverse. Py ALL PASS (1c15c9f35e72) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "1c15c9f35e727505a630731858e083c18ed959c238951040b23f90cafd6a9597",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T13:18:04Z",
-  "total_opportunities": 28382
+  "updated_at": "2026-12-10T13:22:18Z",
+  "total_opportunities": 28387
 }
