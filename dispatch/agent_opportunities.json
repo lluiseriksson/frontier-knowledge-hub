@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T09:58:58Z",
+  "updated_utc": "2026-12-10T10:03:45Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -259773,8 +259773,73 @@
       "certificate_sha256": "273d8e9e10aee2e44293d83c85a8e180390e0999465ba038914145ede23746b7",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27206",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09132",
+      "title": "Sphericity Characterization for Oriented Planes in Laguerre Geometry",
+      "domain": "Differential Geometry (math.DG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_laguerre_sphericity/NOTE.md",
+      "summary": "Verifies dual-quaternion conjugation anti-automorphism conj:of:product, coplanar triple identity uvw = wvu eq:coplanar-triple, edge cocycle t_{xy}+t_{yz}=t_{xz}, and diagonal-ratio factorization. Py ALL PASS (421b65b77290) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "421b65b7729044f192970074f12ed02872e2c45702dc79224a428f8e8b1155e9",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27207",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09125",
+      "title": "Graph-Regularized Deep Tensor Decomposition for Multi-View Clustering",
+      "domain": "Machine Learning (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_graph_tensor_clustering/NOTE.md",
+      "summary": "Verifies graph Laplacian trace equality tr(H L H^T) = 1/2 sum W_{ij} ||h_i - h_j||^2 eq:regularizer, rank-2 CP Frobenius reconstruction eq:reconloss, and KKT simplex weight optimality prop:monotone. Py ALL PASS (d17f150cb756) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d17f150cb75613743aad8653773ba2220350dbd15db07f64d0d744a8505aa56c",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27208",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09124",
+      "title": "When Options May Disappear: Robust Planning and Learning with Stochastic Action Sets",
+      "domain": "Optimization and Control & Artificial Intelligence (math.OC; cs.AI; cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_robust_stochastic_actions/NOTE.md",
+      "summary": "Verifies decision-list expectation equality eq:decision-list against full 2^3 availability enumeration eq:pda, ambiguity monotonicity V*_0 <= V*_1 <= V*_2 <= V*_3 thm:monotone, and gamma-contraction thm:wellposed. Py ALL PASS (beecf87af613) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "beecf87af613aeb21be2ca5633f0c461f7c528a13f501edb9cc3d68e8b91cf24",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27209",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09121",
+      "title": "Geometric and Dynamical Foundations of Nesterov's Acceleration in Optimization",
+      "domain": "Systems and Control (eess.SY)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_nesterov_dynamical/NOTE.md",
+      "summary": "Verifies Lyapunov energy certificate quadratic positivity ||u||^2 - 2*a*<u,e> + mu*||e||^2 >= 0 thm:cert, NAG momentum descent eq:nag, and Newton ODE resonance discriminant 4*(a^2 - lam) prop:res. Py ALL PASS (ed4f6f4ccbd2) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ed4f6f4ccbd28698017bfe3cd3afd944dde7e35e6e3a6df495d493fcd1e96914",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27210",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09111",
+      "title": "ELECTRE TRI-Q: Data-Derived Boundary Profiles for Transparent Multicriteria Sorting",
+      "domain": "Statistics Methodology (stat.ME)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_electre_tri_q/NOTE.md",
+      "summary": "Verifies quantile boundary ordering monotonicity prop:monotonicity, strict-separability frequency match prop:separability, affine rescaling equivariance prop:scale, and category brackets eq:kappa. Py ALL PASS (662d7fa5b015) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "662d7fa5b015032431016f23084c7990c0342e28969ca067d17f4a95213826fc",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T09:58:58Z",
-  "total_opportunities": 27337
+  "updated_at": "2026-12-10T10:03:45Z",
+  "total_opportunities": 27342
 }

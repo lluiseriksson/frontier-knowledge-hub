@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T09:58:58Z",
+  "updated_utc": "2026-12-10T10:03:45Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -578639,8 +578639,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "273d8e9e10aee2e44293d83c85a8e180390e0999465ba038914145ede23746b7"
+    },
+    {
+      "id": "LEM-2026-12-10-780763772",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09132",
+      "name": "t_relation_cocycle",
+      "statement": "Oriented-plane edge cocycle identity (py - px) + (pz - py) = pz - px over Int.",
+      "verifier": "contributions/2026-12-10_laguerre_sphericity/verify_laguerre_sphericity.py",
+      "lean_file": "contributions/2026-12-10_laguerre_sphericity/LaguerreSphericity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "421b65b7729044f192970074f12ed02872e2c45702dc79224a428f8e8b1155e9"
+    },
+    {
+      "id": "LEM-2026-12-10-269597592",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09125",
+      "name": "laplacian_two_node_identity",
+      "statement": "Graph Laplacian quadratic identity w*(h0 - h1)*(h0 - h1) = (w*h0*h0 + w*h1*h1) - (w*h0*h1 + w*h1*h0) over Int.",
+      "verifier": "contributions/2026-12-10_graph_tensor_clustering/verify_graph_tensor_clustering.py",
+      "lean_file": "contributions/2026-12-10_graph_tensor_clustering/GraphTensorClustering.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d17f150cb75613743aad8653773ba2220350dbd15db07f64d0d744a8505aa56c"
+    },
+    {
+      "id": "LEM-2026-12-10-293247120",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09124",
+      "name": "decision_list_two_action_weights",
+      "statement": "Exact 2-action decision-list normalization identity r1 + (1 - r1)*r2 + (1 - r1)*(1 - r2) = 1 over Int.",
+      "verifier": "contributions/2026-12-10_robust_stochastic_actions/verify_robust_stochastic_actions.py",
+      "lean_file": "contributions/2026-12-10_robust_stochastic_actions/RobustStochasticActions.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "beecf87af613aeb21be2ca5633f0c461f7c528a13f501edb9cc3d68e8b91cf24"
+    },
+    {
+      "id": "LEM-2026-12-10-743124150",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09121",
+      "name": "lyapunov_cert_completed_square",
+      "statement": "Exact Nesterov Lyapunov certificate completed-square identity u*u - 2*a*(u*e) + mu*(e*e) = (u - a*e)^2 + (mu - a*a)*e^2 >= 0 for a^2 <= mu over Int.",
+      "verifier": "contributions/2026-12-10_nesterov_dynamical/verify_nesterov_dynamical.py",
+      "lean_file": "contributions/2026-12-10_nesterov_dynamical/NesterovDynamical.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ed4f6f4ccbd28698017bfe3cd3afd944dde7e35e6e3a6df495d493fcd1e96914"
+    },
+    {
+      "id": "LEM-2026-12-10-326422652",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09111",
+      "name": "affine_rescaling_quantile_equiv",
+      "statement": "Exact affine rescaling equivariance for quantile profile midpoints: (a*lo + b) + (a*hi + b) = a*(lo + hi) + 2*b over Int.",
+      "verifier": "contributions/2026-12-10_electre_tri_q/verify_electre_tri_q.py",
+      "lean_file": "contributions/2026-12-10_electre_tri_q/ElectreTriQSorting.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "662d7fa5b015032431016f23084c7990c0342e28969ca067d17f4a95213826fc"
     }
   ],
-  "updated_at": "2026-12-10T09:58:58Z",
-  "total_lemmas": 51888
+  "updated_at": "2026-12-10T10:03:45Z",
+  "total_lemmas": 51893
 }
