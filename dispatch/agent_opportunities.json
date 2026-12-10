@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T03:08:28Z",
+  "updated_utc": "2026-12-10T03:15:20Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -239983,8 +239983,73 @@
       "certificate_sha256": "f9a74086f3107f12d1936aa1e6a96af270f8d85a7d28879cadc8fe097c81bac8",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-25136",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09921",
+      "title": "Arctic edge fluctuations of the domain-wall six-vertex model",
+      "domain": "Statistical Mechanics & Integrable Systems, Domain-Wall Six-Vertex Model (math.PR, math-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_six_vertex_arctic_edge_fluctuations/NOTE.md",
+      "summary": "Verifies anisotropy Delta values ([-1, -1/4, 0, -1/8]) and crossing involution, DWBC Z_2 = 7801/6400, and Legendre envelope attainment ([-1/8, -1/32, -9/32]). Py ALL PASS (1cc825e1f2d6) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "1cc825e1f2d62cecea01700e54b9aadff9fc83470bad4e40f061af24569c47de",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-25137",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09916",
+      "title": "The McGee graph is the unique regular graph of girth seven and excess two",
+      "domain": "Algebraic Graph Theory & Combinatorics, McGee Graph & Moore Bounds (math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_mcgee_graph_girth_seven_excess_two/NOTE.md",
+      "summary": "Verifies exact 24-vertex McGee graph (girth=7, M_3=22, 36 edges), Q_3(A) = J - E matching involution (deg(E)=2), and odd-d excess-3 parity obstruction. Py ALL PASS (a47e2e552d58) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a47e2e552d58b0988ca05efe558fe88b0dcf3b3713c4dcfa3d954dc51bf2cd59",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-25138",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09915",
+      "title": "A mean-square lower bound for the Ford-circle density",
+      "domain": "Analytic Number Theory & Horocycle Equidistribution, Ford-Circle Density (math.NT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_ford_circle_density_mean_square/NOTE.md",
+      "summary": "Verifies signed dilation mollifier ([1, -7, 14, -8]) annihilating orders 0..2, all 32 Farey F_10 Ford circle tangencies, and constant drift invariance (-71/240). Py ALL PASS (3845a6c81d50) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "3845a6c81d50eac309cd5a96680020d3926650351a135075074c86f6145d44eb",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-25139",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09914",
+      "title": "Short-range multipolar resolution of London dispersion without empirical damping",
+      "domain": "Quantum Chemistry & Intermolecular Forces, Multipolar Dispersion (physics.chem-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_multipolar_london_dispersion_mp2/NOTE.md",
+      "summary": "Verifies traceless Cartesian dipole tensors (T_xx in [6, 37, 78]), positive MP2 spin-pair numerator (E=-22669/29400), and HOMO-LUMO gap floor (9/5). Py ALL PASS (fa09e74ec986) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "fa09e74ec9867a5f33b7b7ce4e1f9f3dd8d3191c4b978532a464a9faac32b932",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-25140",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09912",
+      "title": "Orthogonal Expansion of Hadamard Fractional Brownian Motion and Its Continuous-Time Simulation",
+      "domain": "Stochastic Processes & Numerical Analysis, Hadamard Fractional Brownian Motion (math.PR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_hadamard_fbm_orthogonal_expansion/NOTE.md",
+      "summary": "Verifies shifted Legendre Gram orthogonality ([1, 1/3, 1/5, 1/7, 1/9]), Gamma-invariant kernel norm-square (9/8), and monotone Volterra Parseval tail (3/143). Py ALL PASS (62a167c70b9d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "62a167c70b9d3b00d676cebabc393bb60e9137279c6a976f50672ee3dd8c152c",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T03:08:28Z",
-  "total_opportunities": 25267
+  "updated_at": "2026-12-10T03:15:20Z",
+  "total_opportunities": 25272
 }

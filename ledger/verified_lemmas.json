@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T03:08:28Z",
+  "updated_utc": "2026-12-10T03:15:20Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -535999,8 +535999,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "f9a74086f3107f12d1936aa1e6a96af270f8d85a7d28879cadc8fe097c81bac8"
+    },
+    {
+      "id": "LEM-2026-12-09-522643372",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09921",
+      "name": "delta_upper_square_identity",
+      "statement": "Constructive six-vertex anisotropy upper triangle identity: deltaNum a b c + deltaDen a b = (a + b)^2 - c^2.",
+      "verifier": "contributions/2026-12-09_six_vertex_arctic_edge_fluctuations/verify_six_vertex_arctic.py",
+      "lean_file": "contributions/2026-12-09_six_vertex_arctic_edge_fluctuations/lean/SixVertexArcticEdge.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1cc825e1f2d62cecea01700e54b9aadff9fc83470bad4e40f061af24569c47de"
+    },
+    {
+      "id": "LEM-2026-12-09-387351790",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09916",
+      "name": "odd_deg_excess3_odd",
+      "statement": "Constructive girth-7 handshake parity obstruction: (2*k + 1) * (mooreGirth7 (2*k + 1) + 3) is strictly odd for all k.",
+      "verifier": "contributions/2026-12-09_mcgee_graph_girth_seven_excess_two/verify_mcgee_girth_seven.py",
+      "lean_file": "contributions/2026-12-09_mcgee_graph_girth_seven_excess_two/lean/McGeeGirthSevenExcess.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a47e2e552d58b0988ca05efe558fe88b0dcf3b3713c4dcfa3d954dc51bf2cd59"
+    },
+    {
+      "id": "LEM-2026-12-09-275856936",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09915",
+      "name": "fordTangentGap_factor",
+      "statement": "Constructive Ford-circle metric factorization: center-distance minus radii-sum squared scales to 4*(q*s)^2 * ((a*s - c*q)^2 - 1).",
+      "verifier": "contributions/2026-12-09_ford_circle_density_mean_square/verify_ford_circle_density.py",
+      "lean_file": "contributions/2026-12-09_ford_circle_density_mean_square/lean/FordCircleDensity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3845a6c81d50eac309cd5a96680020d3926650351a135075074c86f6145d44eb"
+    },
+    {
+      "id": "LEM-2026-12-09-225767977",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09914",
+      "name": "mp2PairSum_decomp",
+      "statement": "Constructive MP2 spin-pair positivity identity: x*(2*x - y) + y*(2*y - x) = (x - y)^2 + x^2 + y^2.",
+      "verifier": "contributions/2026-12-09_multipolar_london_dispersion_mp2/verify_london_dispersion.py",
+      "lean_file": "contributions/2026-12-09_multipolar_london_dispersion_mp2/lean/LondonDispersionMultipolar.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "fa09e74ec9867a5f33b7b7ce4e1f9f3dd8d3191c4b978532a464a9faac32b932"
+    },
+    {
+      "id": "LEM-2026-12-09-605961628",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09912",
+      "name": "shiftedLeg2_alt_form",
+      "statement": "Constructive shifted Legendre recurrence identity: 2 * shiftedLeg2 u = 3 * (shiftedLeg1 u)^2 - 1.",
+      "verifier": "contributions/2026-12-09_hadamard_fbm_orthogonal_expansion/verify_hadamard_fbm_expansion.py",
+      "lean_file": "contributions/2026-12-09_hadamard_fbm_orthogonal_expansion/lean/HadamardFBMExpansion.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "62a167c70b9d3b00d676cebabc393bb60e9137279c6a976f50672ee3dd8c152c"
     }
   ],
-  "updated_at": "2026-12-10T03:08:28Z",
-  "total_lemmas": 48038
+  "updated_at": "2026-12-10T03:15:20Z",
+  "total_lemmas": 48043
 }
