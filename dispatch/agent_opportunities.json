@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T13:02:29Z",
+  "updated_utc": "2026-12-10T13:07:25Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -269603,8 +269603,73 @@
       "certificate_sha256": "17e3dda404757d4f84fa731088314dad76caa08a2124d70985688ab5b3c26399",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28236",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08777",
+      "title": "A Brualdi-Hoffman-Tur\u00e1n problem for cycles under chromatic constraints",
+      "domain": "Combinatorics (math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_chromatic_cycle_spectral/NOTE.md",
+      "summary": "Verifies tight clique spectral bound (2k-(k-1))^2 = 4m - k^2 + 1 eq:cycle-upper, eigenvector variance flatness decomposition eq:mass-flatness, and chromatic boundary partitions thm:high/thm:low with Delta = 22/5. Py ALL PASS (cd4c26bb3efa) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "cd4c26bb3efa12e5fd4702559a40ae5d3fcb6a2fea3099f1c74b22c98625ebd5",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28237",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08776",
+      "title": "A Resource Calculus for Degree Regulations",
+      "domain": "Logic in Computer Science / Software Engineering (cs.LO; cs.CY; cs.SE)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_degree_resource_calculus/NOTE.md",
+      "summary": "Verifies separating conjunction commutativity/associativity on course footprints lem:seplaws/lem:poolsound, allowance credit windows m <= Gamma(W|_P) <= M and term load L_max (L3), and injective equivalence lifting lem:lift. Py ALL PASS (cf0c2f7d14c1) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "cf0c2f7d14c1d92216f086cb893c13c9d8a4f11fdc8334192e0505c8ee9f3b2b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28238",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08773",
+      "title": "Changing parameters in Hall--Littlewood functions: single column",
+      "domain": "Combinatorics (math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_hall_littlewood_column/NOTE.md",
+      "summary": "Verifies SYT cocharge Kostka-Foulkes expansion summing to [3]!_q = (1+q)*(1+q+q^2) eq:chargeformula, involutive descent reversal D^r th:cD=cDr, and single-column parameter specialization th:fprincsums/th:blam1nmain. Py ALL PASS (9684db36d1b5) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "9684db36d1b581d827261a2587cf5e1fdfe9ac8fb9985ca3833f920b48b64a78",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28239",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08771",
+      "title": "Resonance-preserving frequency-splitting method for the nonlinear Schr\u00f6dinger equation below H^1",
+      "domain": "Numerical Analysis (math.NA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_resonance_splitting_nls/NOTE.md",
+      "summary": "Verifies 4-wave NLS resonance polynomial factorization phi = (k1+k2+k3)^2 + k1^2 - k2^2 - k3^2 = 2*(k1+k2)*(k1+k3) eq:eq001, exponential frequency-splitting identity, and discrete L^2 unitary mass preservation. Py ALL PASS (8d8745a3c219) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "8d8745a3c219cc0a803bfa4872954fbf135c38a15a1c012f3d0935d9f02834e8",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28240",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08768",
+      "title": "Computationally Efficient Reinforcement Learning under Linear Bellman Completeness",
+      "domain": "Machine Learning (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_bellman_complete_rl/NOTE.md",
+      "summary": "Verifies directional support-function width bound W_M(s) <= 2d/sqrt(lambda) eq:width/eq:widthprops, shared-direction optimistic bridge inequality h_K(w^*) - <w,a> <= <w^*-w, z^o> + g_K lem:bridge, and Bellman-linear regression conservation eq:lbc. Py ALL PASS (bb7e3103666d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "bb7e3103666d3c6d42986fa3c35f1764e87e9463bce185fcd56de4d208ee9666",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T13:02:29Z",
-  "total_opportunities": 28367
+  "updated_at": "2026-12-10T13:07:25Z",
+  "total_opportunities": 28372
 }
