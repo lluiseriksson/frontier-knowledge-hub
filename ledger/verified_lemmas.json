@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T06:25:56Z",
+  "updated_utc": "2026-12-10T06:34:27Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -557259,8 +557259,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "c5914b73c34d7254a5aa0abe2e01da75a54394f16732da70f0561a854255efb6"
+    },
+    {
+      "id": "LEM-2026-12-10-626155766",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09531",
+      "name": "wolstenholme_k1_exact_det_cleared",
+      "statement": "Constructive cleared-denominator Pad\u00e9 determinant nonvanishing: (-235 : Int) * (-224335) * (27 * 108) - (-1060) * (-3535) * (36 * 1296) != 0.",
+      "verifier": "contributions/2026-12-10_non_wolstenholme_wieferich_primes/verify_wolstenholme_wieferich.py",
+      "lean_file": "contributions/2026-12-10_non_wolstenholme_wieferich_primes/NonWolstenholmeWieferich.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "45258f3be0f072bcc0aadbac8addf3ccac92632d93bdb242ae608fd7b0fe27bf"
+    },
+    {
+      "id": "LEM-2026-12-10-478736649",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09530",
+      "name": "mrc_bracket_cleared_ineq",
+      "statement": "Constructive APD-MRC SNR denominator inequality: 0 <= a, 0 <= c, 1 <= N imply a*(H*H)*(b*H + c) <= a*(H*H)*(b*H + N*c).",
+      "verifier": "contributions/2026-12-10_apd_fso_signal_noise/verify_apd_fso_rates.py",
+      "lean_file": "contributions/2026-12-10_apd_fso_signal_noise/APDFSOSignalNoise.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e7afe9ae0e8b1f6388f883023276c541ef487bcd7d38083c8574e6d9fb14b5a0"
+    },
+    {
+      "id": "LEM-2026-12-10-525320248",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09533",
+      "name": "hls_window_nonempty_iff_mu_lt_4",
+      "statement": "Constructive HLS Choquard exponent window for 3 <= N and mu < 4: 2*(N - 2) < 2*N - mu and 0 < N - 2.",
+      "verifier": "contributions/2026-12-10_singular_choquard_dirichlet/verify_choquard_exponents.py",
+      "lean_file": "contributions/2026-12-10_singular_choquard_dirichlet/SingularChoquardDirichlet.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "74df3213c024851ec726b0b8c76f55cc1745f9348e1fcf66782eda13138c307b"
+    },
+    {
+      "id": "LEM-2026-12-10-838623906",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09534",
+      "name": "big_theta_len_odd_ge_three",
+      "statement": "Constructive Mui\u0107 big Theta lift length for odd Jordan multiplicity 2*l + 1 >= 3 (1 <= l): bigThetaLen (2 * l + 1) = 2.",
+      "verifier": "contributions/2026-12-10_muic_big_theta_lifts/verify_muic_big_theta.py",
+      "lean_file": "contributions/2026-12-10_muic_big_theta_lifts/MuicBigThetaLifts.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "845c7d2dec074ca61c5f42ef5b97ebd2486c4a515c8e9768b5c81a540e155129"
+    },
+    {
+      "id": "LEM-2026-12-10-575207872",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09535",
+      "name": "idempotent_retract_fix_iff",
+      "statement": "Constructive idempotent retraction fixed-point characterization: for r(r(y)) = r(y), r(x) = x iff exists y, r(y) = x.",
+      "verifier": "contributions/2026-12-10_hoare_power_lcs_complete/verify_hoare_lcs_complete.py",
+      "lean_file": "contributions/2026-12-10_hoare_power_lcs_complete/HoarePowerLCSComplete.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "05249b46c99bcca60fa319f2dc5dd03ff1315999e57081313edddc655a6f6f5f"
     }
   ],
-  "updated_at": "2026-12-10T06:25:56Z",
-  "total_lemmas": 49958
+  "updated_at": "2026-12-10T06:34:27Z",
+  "total_lemmas": 49963
 }
