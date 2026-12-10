@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T15:07:59Z",
+  "updated_utc": "2026-12-10T15:12:33Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -611009,8 +611009,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "a8f95ac1a0afe938e908e5d46a6bd3ddaff716566a0dc4ae1ab59740253f3df5"
+    },
+    {
+      "id": "LEM-2026-12-10-769683716",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08431",
+      "name": "preorder_reverse_involutive",
+      "statement": "Order reversal r <= s -> -s <= -r modeling specialization preorder dualization in de Groot dual iterations over Int.",
+      "verifier": "contributions/2026-12-10_de_groot_dual_counterexample/verify_de_groot_dual_counterexample.py",
+      "lean_file": "contributions/2026-12-10_de_groot_dual_counterexample/DeGrootDualCounterexample.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "06548633f69ab3cc5fe00ec44dee673d362148f778a197433da32ec9bdb9ab84"
+    },
+    {
+      "id": "LEM-2026-12-10-329804124",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08430",
+      "name": "rayleigh_fisher_bound",
+      "statement": "Generalized Fisher Rayleigh dominance fo <= kap*fn -> fo*d^2 <= kap*(fn*d^2) bounding catastrophic forgetting over Int.",
+      "verifier": "contributions/2026-12-10_trust_region_self_distillation/verify_trust_region_self_distillation.py",
+      "lean_file": "contributions/2026-12-10_trust_region_self_distillation/TrustRegionSelfDistillation.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "95eedfbb5653ddfa6136744a385763e5740aebb961f460a43b5ee4c43e37b75f"
+    },
+    {
+      "id": "LEM-2026-12-10-581382417",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08428",
+      "name": "pigeonhole_two_buckets",
+      "statement": "Constructive pigeonhole refutation s0 + s1 <= tot -> tot < 2*s0 -> tot < 2*s1 -> False for ratio-averaging scale selection over Int.",
+      "verifier": "contributions/2026-12-10_adaptive_trust_region_price/verify_adaptive_trust_region_price.py",
+      "lean_file": "contributions/2026-12-10_adaptive_trust_region_price/AdaptiveTrustRegionPrice.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ad87cb8da2aa1b67c2870bdfd6edaa434ffca25fa4e4792d50332b07db1344da"
+    },
+    {
+      "id": "LEM-2026-12-10-956693493",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08427",
+      "name": "bracket_monotone_shrink",
+      "statement": "Monotonicity mid <= hi -> mid - lo <= hi - lo proving strict bisection bracket contraction over Int.",
+      "verifier": "contributions/2026-12-10_structured_polyhedra_projection/verify_structured_polyhedra_projection.py",
+      "lean_file": "contributions/2026-12-10_structured_polyhedra_projection/StructuredPolyhedraProjection.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6a47b5462dabce027b2723e219886d35c8339b0fef25609750585a0d1de8fa30"
+    },
+    {
+      "id": "LEM-2026-12-10-508750030",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08424",
+      "name": "metric_leading_curvature_pos",
+      "statement": "Positivity 0 < (eps^3)*(s^3) for 0 < eps, 0 < s confirming positive leading sectional curvature term on S^2 x S^2 over Int.",
+      "verifier": "contributions/2026-12-10_pos_curvature_s2_cross_s2/verify_pos_curvature_s2_cross_s2.py",
+      "lean_file": "contributions/2026-12-10_pos_curvature_s2_cross_s2/PosCurvatureS2CrossS2.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d144192b223b37d0779f2e1d0372fb794e6dff6a06d629879953e5b62a16ada3"
     }
   ],
-  "updated_at": "2026-12-10T15:07:59Z",
-  "total_lemmas": 54808
+  "updated_at": "2026-12-10T15:12:33Z",
+  "total_lemmas": 54813
 }
