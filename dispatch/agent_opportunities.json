@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T07:25:31Z",
+  "updated_utc": "2026-12-10T07:31:21Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -254273,8 +254273,73 @@
       "certificate_sha256": "9a4e393094c567bde0b024642db630b47fd2839413f6c1242192e04b79044c5e",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26646",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09449",
+      "title": "Algebraic Properties of Integer Division for Compilers",
+      "domain": "Programming Languages & Symbolic Computation (cs.PL; cs.SC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_integer_division_compiler_algebra/NOTE.md",
+      "summary": "Verifies division reconstruction a = d*q + r across all 4 rounding profiles {E, T, F, C} (thm:zero-quotient, thm:exact-divisibility, eq:additive-reconstruction), no-carry quotient addition uniqueness thm:addition-no-carry, and compiler peephole simplification ((8i+j) %_T 128) /_T 8 = i %_T 16. Py ALL PASS (669bab7fdedd) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "669bab7fdeddb93ec63b0bb1207f2cd00d2a7904d177c99f847c795087478d09",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26647",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09448",
+      "title": "Tight Lower Bound for Randomized Majority Finding",
+      "domain": "Data Structures & Algorithms (cs.DS)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_randomized_majority_lower_bound/NOTE.md",
+      "summary": "Verifies majority threshold component overlap >= floor(n/2) + 1 lem:output-component, unbiased P_0 coin bias budget eq:bias-budget / eq:predictable-equalities, and (7/6)n asymptotic query complexity vs deterministic 2n - popcount(n) thm:main / cor:tight. Py ALL PASS (0e5d626179b9) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "0e5d626179b984bee83090360f10e2794cda8a1c22c352b64a70f4620a5ca7bb",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26648",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09445",
+      "title": "Algebraic states and width limits in abelian loop kinematics",
+      "domain": "General Relativity & Quantum Cosmology (gr-qc)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_abelian_loop_width_limits/NOTE.md",
+      "summary": "Verifies Weyl symplectic 2-cocycle associativity and antisymmetry eq4 / eq5, UV inverse-width flux variance scaling Q_r(J) = (Lambda/r) L2(J) eq:uv / thm:uv, and Gaussian algebraic-state Robertson uncertainty bounds. Py ALL PASS (e454e05a6dd8) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e454e05a6dd8777880239844d8787810275b3ea972b2e54ffe86cac0390c6d2c",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26649",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09443",
+      "title": "Representations of quantum cluster algebras via branes and mirror symmetry",
+      "domain": "Mathematical Physics, Quantum Algebra & Mirror Symmetry (math-ph; math.AG; math.QA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_quantum_cluster_branes_mirror/NOTE.md",
+      "summary": "Verifies Fomin-Zelevinsky cluster basis mutation involution mu_gamma^2 = id Equation: seed mutation, cyclic dilogarithm exponent telescoping sum = 0 eqn: cyclic dilogarithm function, and Faddeev coprime modular parameters thm:Faddeev DQ identity. Py ALL PASS (79829932f05b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "79829932f05b00bca86760e85283ee8d0e4e8447ff15866cbc676b2d10d8e8b4",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26650",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09441",
+      "title": "A uniform bound for sums of powers of complex forms",
+      "domain": "Commutative Algebra & Algebraic Geometry (math.AC; math.AG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_complex_forms_power_sums/NOTE.md",
+      "summary": "Verifies homogeneous form dimension thresholds (k^{n-1} - 1) N_d < N_{kd} eq:threshold, strictly convex quadratic weight step differences W^{rs}_{ij} eq:minweight, and explicit binary Waring power-sum witnesses thm:main. Py ALL PASS (67d15d4bb935) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "67d15d4bb93521246b7d39da3a77fdd8adf255d9d1ad1777ccb27c353ba349f5",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T07:25:31Z",
-  "total_opportunities": 26777
+  "updated_at": "2026-12-10T07:31:21Z",
+  "total_opportunities": 26782
 }

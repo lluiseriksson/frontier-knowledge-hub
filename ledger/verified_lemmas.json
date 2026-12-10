@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T07:25:31Z",
+  "updated_utc": "2026-12-10T07:31:21Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -567469,8 +567469,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "9a4e393094c567bde0b024642db630b47fd2839413f6c1242192e04b79044c5e"
+    },
+    {
+      "id": "LEM-2026-12-10-330251261",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09449",
+      "name": "no_carry_quotient_addition",
+      "statement": "Constructive no-carry addition uniqueness: for 0 < d, 0 <= rsum < d, and 0 <= ra + rb < d, d*qsum + rsum = d*(qa + qb) + (ra + rb) implies qsum = qa + qb.",
+      "verifier": "contributions/2026-12-10_integer_division_compiler_algebra/verify_compiler_int_div.py",
+      "lean_file": "contributions/2026-12-10_integer_division_compiler_algebra/IntegerDivisionCompilerAlgebra.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "669bab7fdeddb93ec63b0bb1207f2cd00d2a7904d177c99f847c795087478d09"
+    },
+    {
+      "id": "LEM-2026-12-10-225202126",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09448",
+      "name": "cleared_rand_below_det_worst",
+      "statement": "Constructive randomized-vs-deterministic query gap: 2 <= n implies 7*n < 6*(2*n - 1).",
+      "verifier": "contributions/2026-12-10_randomized_majority_lower_bound/verify_majority_lower_bound.py",
+      "lean_file": "contributions/2026-12-10_randomized_majority_lower_bound/RandomizedMajorityLowerBound.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0e5d626179b984bee83090360f10e2794cda8a1c22c352b64a70f4620a5ca7bb"
+    },
+    {
+      "id": "LEM-2026-12-10-280295106",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09445",
+      "name": "weyl_cocycle_identity",
+      "statement": "Constructive Weyl symplectic 2-cocycle identity: omega(x,y) + omega(x+y,z) = omega(x,y+z) + omega(y,z).",
+      "verifier": "contributions/2026-12-10_abelian_loop_width_limits/verify_abelian_loop_kinematics.py",
+      "lean_file": "contributions/2026-12-10_abelian_loop_width_limits/AbelianLoopWidthLimits.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e454e05a6dd8777880239844d8787810275b3ea972b2e54ffe86cac0390c6d2c"
+    },
+    {
+      "id": "LEM-2026-12-10-584414718",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09443",
+      "name": "cyclic_dilog_pair_cancel",
+      "statement": "Constructive cyclic dilogarithm symmetry pairing: (2*j - (N - 1)) + (2*((N - 1) - j) - (N - 1)) = 0.",
+      "verifier": "contributions/2026-12-10_quantum_cluster_branes_mirror/verify_quantum_cluster_branes.py",
+      "lean_file": "contributions/2026-12-10_quantum_cluster_branes_mirror/QuantumClusterBranesMirror.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "79829932f05b00bca86760e85283ee8d0e4e8447ff15866cbc676b2d10d8e8b4"
+    },
+    {
+      "id": "LEM-2026-12-10-958053923",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09441",
+      "name": "minweight_i_step_diff",
+      "statement": "Constructive quadratic monomial weight step difference: W^{rs}_{i+1,j} - W^{rs}_{i,j} = k*(2*i + 1) + 2*r.",
+      "verifier": "contributions/2026-12-10_complex_forms_power_sums/verify_complex_forms_powers.py",
+      "lean_file": "contributions/2026-12-10_complex_forms_power_sums/ComplexFormsPowerSums.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "67d15d4bb93521246b7d39da3a77fdd8adf255d9d1ad1777ccb27c353ba349f5"
     }
   ],
-  "updated_at": "2026-12-10T07:25:31Z",
-  "total_lemmas": 50883
+  "updated_at": "2026-12-10T07:31:21Z",
+  "total_lemmas": 50888
 }
