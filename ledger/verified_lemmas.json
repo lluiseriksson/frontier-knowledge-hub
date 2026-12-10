@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T15:31:06Z",
+  "updated_utc": "2026-12-10T15:35:11Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -611249,8 +611249,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "aea06d69d66e73e3d7f19490ecb94549fb7114ed347dc12c45fc7ee79f89e764"
+    },
+    {
+      "id": "LEM-2026-12-10-223235892",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08368",
+      "name": "tile_remainder_lt",
+      "statement": "Strict upper tile bound b < step*(q + 1) from step*q + r = b and remainder r < step over Nat.",
+      "verifier": "contributions/2026-12-10_verified_polyhedral_compilation/verify_verified_polyhedral_compilation.py",
+      "lean_file": "contributions/2026-12-10_verified_polyhedral_compilation/VerifiedPolyhedralCompilation.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "8153e4ac0609f9d62bd266b4035d2ceaac3a14c1efd684724bf4cba549fb0db2"
+    },
+    {
+      "id": "LEM-2026-12-10-747640537",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08364",
+      "name": "weakest_pre_reverse",
+      "statement": "Relational weakest-precondition inversion x0 + 2 <= x1 + 3 -> x0 <= x1 + 1 over Int.",
+      "verifier": "contributions/2026-12-10_hyper_hoare_relationally/verify_hyper_hoare_relationally.py",
+      "lean_file": "contributions/2026-12-10_hyper_hoare_relationally/HyperHoareRelationally.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "bf9d5874492bf0c3c3bd92869720d9433762b1292bba285cc26ec6d795795c88"
+    },
+    {
+      "id": "LEM-2026-12-10-112735214",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08356",
+      "name": "lipschitz_error_geometric_sum",
+      "statement": "Nonnegativity of 3-layer GNN Lipschitz error bound (k^2 + k + 1)*e >= 0 for k, e >= 0 over Int.",
+      "verifier": "contributions/2026-12-10_multilateral_resistance_trade/verify_multilateral_resistance_trade.py",
+      "lean_file": "contributions/2026-12-10_multilateral_resistance_trade/MultilateralResistanceTrade.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "80db0b6c0d8b6142c4274dd615115fb8548c715f6e8513fb8dcc6033b00f4156"
+    },
+    {
+      "id": "LEM-2026-12-10-152593145",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08355",
+      "name": "sparsify_vertex_balance",
+      "statement": "Exact vertex-degree identity 9*qp + 6*qm + n + 24*r = (3*qp + 2*r) + (6*(qp+qm) + n + 13*r) + 9*r for triple-line sparsification over Int.",
+      "verifier": "contributions/2026-12-10_sparse_point_line_incidence/verify_sparse_point_line_incidence.py",
+      "lean_file": "contributions/2026-12-10_sparse_point_line_incidence/SparsePointLineIncidence.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "7dc78bd3c9bcd9f4e2fab8d8394969c26b5b6e9c4242988f396c12271a892933"
+    },
+    {
+      "id": "LEM-2026-12-10-923681933",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08353",
+      "name": "dpo_margin_monotone",
+      "statement": "Monotonicity b*(dp1 - dm) <= b*(dp2 - dm) for temperature b >= 0 and improved preferred log-ratio dp1 <= dp2 over Int.",
+      "verifier": "contributions/2026-12-10_slm_reasons_llm_advises/verify_slm_reasons_llm_advises.py",
+      "lean_file": "contributions/2026-12-10_slm_reasons_llm_advises/SlmReasonsLlmAdvises.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "dacd7c52237695f1f4d9fc211bc350b9861526815200581a590739f6ecc48002"
     }
   ],
-  "updated_at": "2026-12-10T15:31:06Z",
-  "total_lemmas": 54828
+  "updated_at": "2026-12-10T15:35:11Z",
+  "total_lemmas": 54833
 }

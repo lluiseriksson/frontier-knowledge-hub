@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T15:31:06Z",
+  "updated_utc": "2026-12-10T15:35:11Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -275298,8 +275298,73 @@
       "certificate_sha256": "aea06d69d66e73e3d7f19490ecb94549fb7114ed347dc12c45fc7ee79f89e764",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28811",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08368",
+      "title": "End-to-End Verified Polyhedral Compilation",
+      "domain": "Programming Languages / Logic / Software Engineering (cs.PL; cs.LO; cs.SE)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_verified_polyhedral_compilation/NOTE.md",
+      "summary": "Verifies exact strip-mining tiling bijection B*q <= b < B*(q+1) across 15 points (thm:exact-realization), 2D band dependence preservation zero violations (eq:band-condition), and 4x4 untiled vs 2x2 tiled integer matmul equivalence (thm:end-to-end). Py ALL PASS (8153e4ac0609) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "8153e4ac0609f9d62bd266b4035d2ceaac3a14c1efd684724bf4cba549fb0db2",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28812",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08364",
+      "title": "Hyper Hoare Logic, Relationally (Extended version)",
+      "domain": "Programming Languages / Logic in CS (cs.PL; cs.LO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_hyper_hoare_relationally/NOTE.md",
+      "summary": "Verifies relational trace-length invariant |tr0| + |tr1| = min(n, N0 + N1) (eq:inv-lengths), exact loop-free weakest precondition across 49 states (thm:loop-free-wp), and witness refutation P' |= P => {P'} C {not Q} (thm:general-disproving). Py ALL PASS (bf9d5874492b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "bf9d5874492bf0c3c3bd92869720d9433762b1292bba285cc26ec6d795795c88",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28813",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08356",
+      "title": "Multilateral Resistance-Guided Graph Message Passing for Trade Flow Prediction",
+      "domain": "Machine Learning (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_multilateral_resistance_trade/NOTE.md",
+      "summary": "Verifies exact rational bilateral Multilateral Resistance fixed point P = Pi = 2 at sigma = 2 (eq:mrt), finite-depth Lipschitz composition error geometric sum 19/400 (thm:multi, eq:err-bound), and Normalized Spillover Ratio 1/4 (eq:nsr). Py ALL PASS (80db0b6c0d8b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "80db0b6c0d8b6142c4274dd615115fb8548c715f6e8513fb8dcc6033b00f4156",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28814",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08355",
+      "title": "Sparse Point-Line Incidence Systems: Realizability, Universality, and Nilpotence",
+      "domain": "Computational Geometry (cs.CG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_sparse_point_line_incidence/NOTE.md",
+      "summary": "Verifies Pappus P_8 and strictly 3-regular linear Desargues D_10 point-line incidences (eq:P8, eq:D10), sparsified vertex-degree partition N = N3 + N4 + N5 (thm:sparsify), and exact collinearity gadget determinant zero (eq:stress). Py ALL PASS (7dc78bd3c9bc) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "7dc78bd3c9bcd9f4e2fab8d8394969c26b5b6e9c4242988f396c12271a892933",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28815",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08353",
+      "title": "SLM Reasons, LLM Advises: A Cost-Efficient Collaborative Reasoning Framework",
+      "domain": "Artificial Intelligence (cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_slm_reasons_llm_advises/NOTE.md",
+      "summary": "Verifies token-averaged Confidence Gain Score CGS = 3/4 bracketed by token extrema (eq:cgs), strict DPO preference margin monotonicity 4/5 < 1 (eq:dpo), and collaborative routing cost 22 vs 140 yielding 59/70 token cost savings. Py ALL PASS (dacd7c522376) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "dacd7c52237695f1f4d9fc211bc350b9861526815200581a590739f6ecc48002",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T15:31:06Z",
-  "total_opportunities": 28942
+  "updated_at": "2026-12-10T15:35:11Z",
+  "total_opportunities": 28947
 }
