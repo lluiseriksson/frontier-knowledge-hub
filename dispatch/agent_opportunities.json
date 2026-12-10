@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T12:38:16Z",
+  "updated_utc": "2026-12-10T12:45:15Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -269343,8 +269343,73 @@
       "certificate_sha256": "fa9bf7c3c063d3ead18f02b71c96516302f4901c88ee17fc0c2e20e9a2c6110f",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28216",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08843",
+      "title": "Partition-Rank Bounds for Adversarial Half-Duplex Communication and the Complexity of Inner Product",
+      "domain": "Computational Complexity / Information Theory (cs.CC; cs.IT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_half_duplex_partition_rank/NOTE.md",
+      "summary": "Verifies IP_n partition-rank sum rk(I_0)+rk(I_1) = 2*2^n - 1 < 2^{n+1} thm:main-rank/thm:main-ip, adversarial vs classical half-duplex complexity chain eq:chain, and 2^h vs 3^h trajectory bounds. Py ALL PASS (7a260f073933) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "7a260f073933bd693d23d4e039b2982ac856989edb14493a5f2b52c7ee2b60f3",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28217",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08841",
+      "title": "Sharp stability for approximate phase isometries in real $L^p$ spaces",
+      "domain": "Functional Analysis (math.FA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_phase_isometry_lp_stability/NOTE.md",
+      "summary": "Verifies sorted-pair defect radial norm stability | ||f(x)|| - ||x|| | <= eps/2 cor:radial, Clarkson convexity exponent min(1/p, 1 - 1/p) eq:cpintro, and exact l_2 parallelogram modulus identity. Py ALL PASS (52ca4c9d54dc) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "52ca4c9d54dc70c420d65d7bc23b448e7f7f2521bea8364d20776947bc202af0",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28218",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08836",
+      "title": "On a special class of Pair-Selecting Sequences",
+      "domain": "Combinatorics / Discrete Mathematics (math.CO; cs.DM)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_pair_selecting_sequences/NOTE.md",
+      "summary": "Verifies fixed-point-free involution 2-orbit decomposition on Z_k^2 with k^2/2 disjoint orbits and PSSx bound m <= k^2/2 - 1 lemma:PSSx_n2_f0 across even/odd k/2 cases. Py ALL PASS (96048ff4c3f2) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "96048ff4c3f250bfdf3b0ef432ab749b9ee1639c801c78b1979821cc785d44d7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28219",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08835",
+      "title": "A Landsberg metric on the two-torus that is not Berwald",
+      "domain": "Differential Geometry (math.DG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_torus_nonberwald_landsberg/NOTE.md",
+      "summary": "Verifies odd Lienard oscillator dissipation symmetry d/ds(p^2+z^2) = -2*f(p)*z^2 eq:oscillator/eq:polar, primal-frame duality pairing, and non-vanishing Berwald tensor component B eq:torus-berwald. Py ALL PASS (1d00ebfed2b9) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "1d00ebfed2b953d5d12cce3f943c40ec7c96e908f77fdd7f1b77a0c9022d481a",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28220",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08825",
+      "title": "Real surfaces with amoebas of maximal volume",
+      "domain": "Algebraic Geometry (math.AG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_amoeba_maximal_volume_surfaces/NOTE.md",
+      "summary": "Verifies logarithmic tangent criticality det(R_z) = 0 L:logtangent, amoeba volume/mass Bezout saturation Vol(A(V))/pi^{2k} <= M(V)/pi^{2k} <= alpha(V) C:finite, and real involution fixed-locus bounds n2:L:mass. Py ALL PASS (dc1eadfeada9) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "dc1eadfeada905ab053717c5638d2c9c392e42f0f14333d425cebca47b05d100",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T12:38:16Z",
-  "total_opportunities": 28347
+  "updated_at": "2026-12-10T12:45:15Z",
+  "total_opportunities": 28352
 }

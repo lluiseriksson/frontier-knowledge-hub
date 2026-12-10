@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T12:38:16Z",
+  "updated_utc": "2026-12-10T12:45:15Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -599659,8 +599659,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "fa9bf7c3c063d3ead18f02b71c96516302f4901c88ee17fc0c2e20e9a2c6110f"
+    },
+    {
+      "id": "LEM-2026-12-10-526482353",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08843",
+      "name": "ip_rank_sum_below_ca_bound",
+      "statement": "Exact inner-product partition-rank bound 2^n + (2^n - 1) < 2^(n + 1) over Nat.",
+      "verifier": "contributions/2026-12-10_half_duplex_partition_rank/verify_half_duplex_partition_rank.py",
+      "lean_file": "contributions/2026-12-10_half_duplex_partition_rank/HalfDuplexPartitionRank.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "7a260f073933bd693d23d4e039b2982ac856989edb14493a5f2b52c7ee2b60f3"
+    },
+    {
+      "id": "LEM-2026-12-10-434693625",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08841",
+      "name": "radial_half_epsilon_bound",
+      "statement": "Radial sorted-pair defect flip invariant 2*nf - 2*nx <= eps and 2*nx - 2*nf <= eps over Int.",
+      "verifier": "contributions/2026-12-10_phase_isometry_lp_stability/verify_phase_isometry_lp_stability.py",
+      "lean_file": "contributions/2026-12-10_phase_isometry_lp_stability/PhaseIsometryLpStability.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "52ca4c9d54dc70c420d65d7bc23b448e7f7f2521bea8364d20776947bc202af0"
+    },
+    {
+      "id": "LEM-2026-12-10-207189125",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08836",
+      "name": "involution_half_pair_orbits",
+      "statement": "Exact 2-orbit count 2*(k^2 / 2) = k^2 for fixed-point-free involution orbits on Z_k^2.",
+      "verifier": "contributions/2026-12-10_pair_selecting_sequences/verify_pair_selecting_sequences.py",
+      "lean_file": "contributions/2026-12-10_pair_selecting_sequences/PairSelectingSequences.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "96048ff4c3f250bfdf3b0ef432ab749b9ee1639c801c78b1979821cc785d44d7"
+    },
+    {
+      "id": "LEM-2026-12-10-894712692",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08835",
+      "name": "lienard_energy_derivative",
+      "statement": "Exact Lienard oscillator radial energy balance 2*p*z + 2*z*(-p - f*z) = -(2*f*(z*z)) over Int.",
+      "verifier": "contributions/2026-12-10_torus_nonberwald_landsberg/verify_torus_nonberwald_landsberg.py",
+      "lean_file": "contributions/2026-12-10_torus_nonberwald_landsberg/TorusNonberwaldLandsberg.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1d00ebfed2b953d5d12cce3f943c40ec7c96e908f77fdd7f1b77a0c9022d481a"
+    },
+    {
+      "id": "LEM-2026-12-10-577475171",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08825",
+      "name": "amoeba_vol_le_mass_le_alpha",
+      "statement": "Amoeba volume-mass Bezout transitivity v <= m -> m <= a -> v <= a over Int.",
+      "verifier": "contributions/2026-12-10_amoeba_maximal_volume_surfaces/verify_amoeba_maximal_volume_surfaces.py",
+      "lean_file": "contributions/2026-12-10_amoeba_maximal_volume_surfaces/AmoebaMaximalVolumeSurfaces.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "dc1eadfeada905ab053717c5638d2c9c392e42f0f14333d425cebca47b05d100"
     }
   ],
-  "updated_at": "2026-12-10T12:38:16Z",
-  "total_lemmas": 53788
+  "updated_at": "2026-12-10T12:45:15Z",
+  "total_lemmas": 53793
 }
