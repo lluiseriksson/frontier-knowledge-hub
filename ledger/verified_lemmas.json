@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T04:34:56Z",
+  "updated_utc": "2026-12-10T04:41:32Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -546509,8 +546509,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "ece1c417e429d48a4397fe5e65ba0fb1f0265be41ea467b600aa000fb8513279"
+    },
+    {
+      "id": "LEM-2026-12-10-971751482",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09809",
+      "name": "reflection_involutive",
+      "statement": "Constructive boundary reflection involution: 2*delta - (2*delta - x2) = x2 mapping (0, delta) strictly onto (delta, 2*delta).",
+      "verifier": "contributions/2026-12-10_degenerate_parabolic_null_control/verify_degenerate_parabolic_control.py",
+      "lean_file": "contributions/2026-12-10_degenerate_parabolic_null_control/DegenerateParabolicControl.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e55083b551685f049a9ec4db2d8fcede4fc79e2ded831a4bee269e91d6f0cada"
+    },
+    {
+      "id": "LEM-2026-12-10-250775732",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09808",
+      "name": "moment_vanishing_divisible",
+      "statement": "Constructive topological-recursion moment selection rule: N | (W - N*chi) and N*chi <= W imply N | W.",
+      "verifier": "contributions/2026-12-10_conifold_gap_xy_swap_tr/verify_conifold_gap_xy_swap.py",
+      "lean_file": "contributions/2026-12-10_conifold_gap_xy_swap_tr/ConifoldGapXYSwap.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "889afafff32021e90e312f726119412b508ef23863d0f6428b5c03b0e931f416"
+    },
+    {
+      "id": "LEM-2026-12-10-429142692",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09807",
+      "name": "bilinear_symm_split_identity",
+      "statement": "Constructive nonautonomous graph elliptic split: B_t(y,v) equals symmetric form s_t(y,v) plus drift/potential remainder L_t(y,v).",
+      "verifier": "contributions/2026-12-10_metric_graph_tfwe_control_reg/verify_metric_graph_tfwe.py",
+      "lean_file": "contributions/2026-12-10_metric_graph_tfwe_control_reg/MetricGraphTFWEReg.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2c05a1754660060e35a748147315b5c5339c70a966ea981b33836bbee37e1a69"
+    },
+    {
+      "id": "LEM-2026-12-10-150914021",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09800",
+      "name": "bernoulli_scaled_cap",
+      "statement": "Constructive Bernoulli variance upper cap: for all mu, den, 4 * (mu * (den - mu)) <= den * den.",
+      "verifier": "contributions/2026-12-10_prompt_alignment_pareto_snr/verify_prompt_alignment_snr.py",
+      "lean_file": "contributions/2026-12-10_prompt_alignment_pareto_snr/PromptAlignmentSNR.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "023a40ec7731f520d03dcef914a6757b2a8516a9af4fe65d7ec6bd3d76eed190"
+    },
+    {
+      "id": "LEM-2026-12-10-279665104",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09799",
+      "name": "band_width_modular_invariant",
+      "statement": "Constructive modular prediction-band invariance: bandWidth (yDet + rLo) (yDet + rHi) = bandWidth rLo rHi.",
+      "verifier": "contributions/2026-12-10_reliability_uncertainty_placement/verify_reliability_uncertainty.py",
+      "lean_file": "contributions/2026-12-10_reliability_uncertainty_placement/ReliabilityUncertaintyPlacement.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a3ca0bfe795806172393242d94c273798bc398962327d0b1800c721d9a3b8e5b"
     }
   ],
-  "updated_at": "2026-12-10T04:34:56Z",
-  "total_lemmas": 48988
+  "updated_at": "2026-12-10T04:41:32Z",
+  "total_lemmas": 48993
 }

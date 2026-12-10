@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T04:34:56Z",
+  "updated_utc": "2026-12-10T04:41:32Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -244768,8 +244768,73 @@
       "certificate_sha256": "ece1c417e429d48a4397fe5e65ba0fb1f0265be41ea467b600aa000fb8513279",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25641",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09809",
+      "title": "Null Controllability and Lack of Controllability for a Two-Dimensional Completely Degenerate Parabolic Equation",
+      "domain": "Partial Differential Equations & Control Theory, Degenerate Parabolic Equations (math.AP, math.OC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_degenerate_parabolic_null_control/NOTE.md",
+      "summary": "Verifies exact Hardy constants 4/(alpha-1)^2 ([100,64,16,64/9,400/81]) strictly antitone on (1,2), boundary reflection involution on (0, delta) -> (delta, 2*delta), and weighted H^1 double triangle bound. Py ALL PASS (e55083b55168) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e55083b551685f049a9ec4db2d8fcede4fc79e2ded831a4bee269e91d6f0cada",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25642",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09808",
+      "title": "The conifold gap from the x-y swap: local recursion, the formal quintic, and toric mirrors",
+      "domain": "Algebraic Geometry & Topological Recursion, Conifold Gap & Mirror Curves (math.AG, math-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_conifold_gap_xy_swap_tr/NOTE.md",
+      "summary": "Verifies exact Bernoulli conifold gap constants C_g = B_{2g}/(2g*(2g-2)) (C_2=-1/240, C_3=1/1008, C_4=-1/1440, C_5=1/1056), moment-weight selection N | (W - N*chi), graph Euler balance, and double-factorial pairings. Py ALL PASS (889afafff320) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "889afafff32021e90e312f726119412b508ef23863d0f6428b5c03b0e931f416",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25643",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09807",
+      "title": "Sharp regularity for vertex and Neumann controls of time-fractional waves on metric graphs",
+      "domain": "Metric Graph PDEs & Fractional Calculus, Time-Fractional Wave Control (math.AP, math.OC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_metric_graph_tfwe_control_reg/NOTE.md",
+      "summary": "Verifies critical trace exponent s_alpha=(2-alpha)/4 in (0, 1/4) strictly antitone on (1,2), symmetric/drift bilinear splitting B_t=s_t+L_t, graph trace constant C_Gamma=4, and time-reversal involution. Py ALL PASS (2c05a1754660) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "2c05a1754660060e35a748147315b5c5339c70a966ea981b33836bbee37e1a69",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25644",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09800",
+      "title": "How Few Labels Suffice for Prompt Alignment? An SNR Analysis with Legal Domain Validation",
+      "domain": "Machine Learning & Legal NLP Alignment, Pareto Prompt Optimization SNR (cs.LG, cs.AI, cs.CL)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_prompt_alignment_pareto_snr/NOTE.md",
+      "summary": "Verifies exact equivalence between F1 delta-method variance 4r(1-r)/(1+r)^4 and mu(1-mu)(2-mu)^2/2, Bernoulli variance cap <= 1/4, and N=120 balanced SNR split (6/25 vs 3/55). Py ALL PASS (023a40ec7731) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "023a40ec7731f520d03dcef914a6757b2a8516a9af4fe65d7ec6bd3d76eed190",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25645",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09799",
+      "title": "Reliability-aware model-dependent uncertainty placement under data asymmetry for probabilistic load forecasting",
+      "domain": "Energy Systems & Probabilistic Forecasting, Uncertainty Placement (cs.LG, cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_reliability_uncertainty_placement/NOTE.md",
+      "summary": "Verifies pinball-loss reflection identity rho_q(u)+rho_q(-u)=|u| across q in [0,1], modular residual error conservation Y-Y^(q)=r-r^(q), and 80% interval width invariance. Py ALL PASS (a3ca0bfe7958) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a3ca0bfe795806172393242d94c273798bc398962327d0b1800c721d9a3b8e5b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T04:34:56Z",
-  "total_opportunities": 25772
+  "updated_at": "2026-12-10T04:41:32Z",
+  "total_opportunities": 25777
 }
