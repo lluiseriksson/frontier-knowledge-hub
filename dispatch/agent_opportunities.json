@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T09:44:25Z",
+  "updated_utc": "2026-12-10T09:53:58Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -259643,8 +259643,73 @@
       "certificate_sha256": "78b19ba44d1bad759e941160358d5c5f15df4ce4119d51d9eda9679889b653b0",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27196",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09168",
+      "title": "On Complete Hypersurfaces in Euclidean Space with Bounded Higher Order Mean Curvature",
+      "domain": "Differential Geometry (math.DG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_hypersurface_curvature/NOTE.md",
+      "summary": "Verifies exact scalar curvature R >= 0 iff |A|^2 <= n^2*H^2 eq:RMayor0, umbilic Newton-Maclaurin gap |A|^2 - n*H^2 >= 0, and scalar splitting gap (n-1)^2 R >= n(n-2) H^2. Py ALL PASS (e07ebc8e4b15) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e07ebc8e4b15317273609eb8dd30f64ec14db5bfd9701b6925de94469865b6c0",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27197",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09162",
+      "title": "Undecidability of the Square Term Matrix Problem",
+      "domain": "Logic & Computational Complexity (math.LO; cs.CC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_square_term_matrix/NOTE.md",
+      "summary": "Verifies Latin-square column bijectivity C(i,j,k) = (j,D(i,j),k), marker map M bijectivity over Z/5Z^3 (eq:mark), F_5 affine determinant bijectivity prop:linear, and group word laws eq:laws. Py ALL PASS (83b09c52b932) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "83b09c52b93280235a0b377bcb3d54cd4e6ffdc3870402366f9830f590abfa06",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27198",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09159",
+      "title": "Counterexamples to the Complex Illumination Conjectures",
+      "domain": "Metric Geometry (math.MG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_complex_illumination/NOTE.md",
+      "summary": "Verifies ill*(K) = 9/2 and product family ill*(K x D^m) = (9/2)*2^m thm:main, arc-measure bound |E_0|+|E_1|+|E_2| <= 4*pi/3 eq:mass, and Z[omega] norm identities. Py ALL PASS (9ec6c70ba571) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "9ec6c70ba571f79d56976e7a6fed98f12a32bf866feef2eda058a91a5a5a3cc2",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27199",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09146",
+      "title": "Crosscut Model for Discovery and Insight",
+      "domain": "Artificial Intelligence & Discrete Mathematics (cs.AI; cs.DM; cs.SI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_crosscut_discovery/NOTE.md",
+      "summary": "Verifies graph accessibility monotonicity sig(J|G) >= 0 lem:mono, exact span contribution sum lem:span, cross/within decomposition sig = sig_cross + sig_circ eq:within-part, and regression weight W in [0,1]. Py ALL PASS (a82e0102d91d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a82e0102d91d152fd48ea1a7f514b8cbd7b303a5f75067314c66656f35a84ff7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27200",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09143",
+      "title": "Center of Distances of Geometric Cantorvals",
+      "domain": "Metric Geometry (math.MG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_cantorval_center_dist/NOTE.md",
+      "summary": "Verifies self-similar Cantorval gap bounds eq:ss/eq:copies, forbidden center interval (L_t, U_t) at q=1/3 eq:LU, overlap chain eq:chain, and F_3/F_5 interval containment. Py ALL PASS (6fcbce93c060) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "6fcbce93c06049b0dd04aaca43d270d74d03d4543b4f08b27204e776b8d69059",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T09:44:25Z",
-  "total_opportunities": 27327
+  "updated_at": "2026-12-10T09:53:58Z",
+  "total_opportunities": 27332
 }

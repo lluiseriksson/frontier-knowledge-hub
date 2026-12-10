@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T09:44:25Z",
+  "updated_utc": "2026-12-10T09:53:58Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -578519,8 +578519,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "78b19ba44d1bad759e941160358d5c5f15df4ce4119d51d9eda9679889b653b0"
+    },
+    {
+      "id": "LEM-2026-12-10-817802142",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09168",
+      "name": "scalar_splitting_gap",
+      "statement": "For H*H <= R with 1 <= n and 2 <= n, n*(n-2)*(H*H) <= (n-1)*(n-1)*R over Int via dim_gap_identity (n-1)^2 - n(n-2) = 1.",
+      "verifier": "contributions/2026-12-10_hypersurface_curvature/verify_hypersurface_curvature.py",
+      "lean_file": "contributions/2026-12-10_hypersurface_curvature/HypersurfaceCurvature.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e07ebc8e4b15317273609eb8dd30f64ec14db5bfd9701b6925de94469865b6c0"
+    },
+    {
+      "id": "LEM-2026-12-10-639575147",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09162",
+      "name": "cramer_x_elimination",
+      "statement": "Exact 2x2 determinant elimination identity a22*(a11*dx + a12*dy) - a12*(a21*dx + a22*dy) = (a11*a22 - a12*a21)*dx over Int.",
+      "verifier": "contributions/2026-12-10_square_term_matrix/verify_square_term_matrix.py",
+      "lean_file": "contributions/2026-12-10_square_term_matrix/SquareTermMatrix.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "83b09c52b93280235a0b377bcb3d54cd4e6ffdc3870402366f9830f590abfa06"
+    },
+    {
+      "id": "LEM-2026-12-10-467963094",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09159",
+      "name": "eisenstein_norm_identity",
+      "statement": "Exact Eisenstein norm identity 2*(a*a - a*b + b*b) = (a - b)*(a - b) + a*a + b*b >= 0 over Int.",
+      "verifier": "contributions/2026-12-10_complex_illumination/verify_complex_illumination.py",
+      "lean_file": "contributions/2026-12-10_complex_illumination/ComplexIllumination.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9ec6c70ba571f79d56976e7a6fed98f12a32bf866feef2eda058a91a5a5a3cc2"
+    },
+    {
+      "id": "LEM-2026-12-10-153552180",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09146",
+      "name": "span_diff_factorization",
+      "statement": "Exact span contribution factorization w*(pdnew - pdnew*ddiff1) = w*pdnew*(1 - ddiff1) over Int.",
+      "verifier": "contributions/2026-12-10_crosscut_discovery/verify_crosscut_discovery.py",
+      "lean_file": "contributions/2026-12-10_crosscut_discovery/CrosscutDiscovery.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a82e0102d91d152fd48ea1a7f514b8cbd7b303a5f75067314c66656f35a84ff7"
+    },
+    {
+      "id": "LEM-2026-12-10-387189040",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09143",
+      "name": "f3_width_identity",
+      "statement": "Exact Cantorval F_3 endpoint width identity (q - q3) - (q - q*q + q3) = q*q - 2*q3 over Int.",
+      "verifier": "contributions/2026-12-10_cantorval_center_dist/verify_cantorval_center_dist.py",
+      "lean_file": "contributions/2026-12-10_cantorval_center_dist/CantorvalCenterDist.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6fcbce93c06049b0dd04aaca43d270d74d03d4543b4f08b27204e776b8d69059"
     }
   ],
-  "updated_at": "2026-12-10T09:44:25Z",
-  "total_lemmas": 51878
+  "updated_at": "2026-12-10T09:53:58Z",
+  "total_lemmas": 51883
 }
