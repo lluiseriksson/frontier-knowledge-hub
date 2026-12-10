@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T06:15:19Z",
+  "updated_utc": "2026-12-10T06:21:04Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -249683,8 +249683,73 @@
       "certificate_sha256": "40572e2311fcbe7da293ffaa930edaec3a5a817e9d05f9cc301387ebf48738c7",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26156",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09553",
+      "title": "The class of tripods is a boundary class for upper domination and upper irredundance",
+      "domain": "Combinatorics & Graph Theory (math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_tripod_boundary_upper_irred/NOTE.md",
+      "summary": "Verifies exact alpha(G) <= Gamma(G) <= IR(G), irredundance heredity prop:basic, exact 4j-subdivision equality Gamma(H^{(4j)}) = IR(H^{(4j)}) = IR(H) + 2*j*m, and parity bounds eq:kbounds. Py ALL PASS (f7d80335251a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f7d80335251a8eae873c046f4fecd89b74a312a587321972d72ad854a3345b83",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26157",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09557",
+      "title": "Clear Rings, Unit-Regular Stable Range One, and Peirce--Schur Decompositions",
+      "domain": "Noncommutative Rings & Algebras (math.RA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_clear_rings_peirce_schur/NOTE.md",
+      "summary": "Verifies clear (Ureg + U) equivalence with left unit-clean decompositions prop:equivalence on M_2(F_2), M_2(F_3), Peirce orthogonal idempotents thm:peirce-schur, and unit-regular stable range 1 over semilocal rings Z/6Z, Z/10Z, Z/12Z. Py ALL PASS (125a5570994b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "125a5570994b048c47a307d72748240e1bf71dd68df1e22dd9011a6b4fa1a496",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26158",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09559",
+      "title": "Orbit Closures and Invariant Measures for the Real {Rel} Flow in Genus Two",
+      "domain": "Dynamical Systems & Teichmuller Dynamics (math.DS)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_real_rel_genus_two/NOTE.md",
+      "summary": "Verifies continued-fraction lattice renormalizations eq:coor_norma with |det| = 1, upper-triangular SL_2(R) torus normalizations lem:change_coordinates, and balanced signed foliation cocycles lem:balT_decomposition. Py ALL PASS (5ce901e23627) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "5ce901e236272a22610e889a627a4af612caacb27175c237fe63baadfe91aa2b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26159",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09552",
+      "title": "On certain central elements in the monodromy of compatible systems in positive characteristic",
+      "domain": "Algebraic Geometry & Arithmetic Monodromy (math.AG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_central_elements_monodromy/NOTE.md",
+      "summary": "Verifies central homothety determinant characters chi_l(b*I_t) = b^t eq:chi, GL_3(Q) commutator triviality det([A,B]) = 1, conjugation invariance eq:hjprod, and Frobenius purity bounds eq:eqnabtst. Py ALL PASS (8237bab79b45) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "8237bab79b4567a5f3c6b4fd6ebb0c454a83ed6ad86a3ceab98681f637f151f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26160",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09556",
+      "title": "When Does Task Alignment Survive Distribution Shift? A Controlled Low-Rank Feature Synthesis Benchmark",
+      "domain": "Machine Learning & Distribution Shift (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_task_alignment_shift/NOTE.md",
+      "summary": "Verifies quadratic transfer risk R_rho(B, b) via block covariance S_rho, exact two-regime linear shift law R_rho - R_{rho_0} = ((rho - rho_0)/2)*(tr(B_c^T B_n) - tr(B_n^T D)), closed-form optimum, and ridge normal equations. Py ALL PASS (35df338260d5) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "35df338260d5c5ab65881c8d26eb7dec89c18f2efc8c902d4e3fe8f2c3821aa2",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T06:15:19Z",
-  "total_opportunities": 26287
+  "updated_at": "2026-12-10T06:21:04Z",
+  "total_opportunities": 26292
 }

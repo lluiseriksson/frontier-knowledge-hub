@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T06:15:19Z",
+  "updated_utc": "2026-12-10T06:21:04Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -557139,8 +557139,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "40572e2311fcbe7da293ffaa930edaec3a5a817e9d05f9cc301387ebf48738c7"
+    },
+    {
+      "id": "LEM-2026-12-10-614126779",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09553",
+      "name": "subdiv_4j_formula_step",
+      "statement": "Constructive 4j-subdivision irredundance step: ir + 2*(j + 1)*m = (ir + 2*j*m) + 2*m.",
+      "verifier": "contributions/2026-12-10_tripod_boundary_upper_irred/verify_tripod_irredundance.py",
+      "lean_file": "contributions/2026-12-10_tripod_boundary_upper_irred/TripodUpperIrredundance.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f7d80335251a8eae873c046f4fecd89b74a312a587321972d72ad854a3345b83"
+    },
+    {
+      "id": "LEM-2026-12-10-158617811",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09557",
+      "name": "peirce_complement_idempotent",
+      "statement": "Constructive Peirce complement idempotence: e*e = e implies (1 - e)*(1 - e) = 1 - e.",
+      "verifier": "contributions/2026-12-10_clear_rings_peirce_schur/verify_clear_rings_peirce.py",
+      "lean_file": "contributions/2026-12-10_clear_rings_peirce_schur/ClearRingsPeirceSchur.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "125a5570994b048c47a307d72748240e1bf71dd68df1e22dd9011a6b4fa1a496"
+    },
+    {
+      "id": "LEM-2026-12-10-215835140",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09559",
+      "name": "cf_step_det_neg_flip",
+      "statement": "Constructive SL_2 convergent step determinant sign flip: (a*p1 + p0)*q1 - (a*q1 + q0)*p1 = -(p1*q0 - q1*p0).",
+      "verifier": "contributions/2026-12-10_real_rel_genus_two/verify_real_rel_genus2.py",
+      "lean_file": "contributions/2026-12-10_real_rel_genus_two/RealRelGenusTwo.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5ce901e236272a22610e889a627a4af612caacb27175c237fe63baadfe91aa2b"
+    },
+    {
+      "id": "LEM-2026-12-10-675425073",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09552",
+      "name": "int_pow_add",
+      "statement": "Constructive homothety character multiplicativity: intPow b (t1 + t2) = intPow b t1 * intPow b t2.",
+      "verifier": "contributions/2026-12-10_central_elements_monodromy/verify_monodromy_central.py",
+      "lean_file": "contributions/2026-12-10_central_elements_monodromy/CentralElementsMonodromy.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "8237bab79b4567a5f3c6b4fd6ebb0c454a83ed6ad86a3ceab98681f637f151f"
+    },
+    {
+      "id": "LEM-2026-12-10-741199279",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09556",
+      "name": "risk_shift_linear_in_rho",
+      "statement": "Constructive two-regime risk shift identity: exact affine cancellation shows 4*(R_rho - R_{rho_0}) = 2*(rho - rho0)*(trBcn - trBnD).",
+      "verifier": "contributions/2026-12-10_task_alignment_shift/verify_task_alignment_shift.py",
+      "lean_file": "contributions/2026-12-10_task_alignment_shift/TaskAlignmentShift.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "35df338260d5c5ab65881c8d26eb7dec89c18f2efc8c902d4e3fe8f2c3821aa2"
     }
   ],
-  "updated_at": "2026-12-10T06:15:19Z",
-  "total_lemmas": 49948
+  "updated_at": "2026-12-10T06:21:04Z",
+  "total_lemmas": 49953
 }
