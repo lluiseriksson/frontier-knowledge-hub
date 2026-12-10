@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T13:46:56Z",
+  "updated_utc": "2026-12-10T13:53:11Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -600379,8 +600379,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "9c4107c9cc71bb9ba1ffbe18279ae8f90b7057dc5a1f574f6516701223b6129f"
+    },
+    {
+      "id": "LEM-2026-12-10-827492244",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08668",
+      "name": "pinball_neg_branch_nonneg",
+      "statement": "Nonnegativity of negative-residual pinball quantile loss 0 <= (t - 1) * u for t <= 1 and u <= 0 over Int.",
+      "verifier": "contributions/2026-12-10_causilo_tabular_pinball/verify_causilo_tabular_pinball.py",
+      "lean_file": "contributions/2026-12-10_causilo_tabular_pinball/CausiloTabularPinball.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a045c5c0b8d300b12c35fa1288addba3311629f2bc28dbdc4d09d7a8bc371c66"
+    },
+    {
+      "id": "LEM-2026-12-10-920149914",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08667",
+      "name": "delta_p_marginal_zero",
+      "statement": "Exact marginal zero-sum identity (p1 - q) + p2 + p3 = 0 under p1 + p2 + p3 = q over Int.",
+      "verifier": "contributions/2026-12-10_flow_momentum_correlations/verify_flow_momentum_correlations.py",
+      "lean_file": "contributions/2026-12-10_flow_momentum_correlations/FlowMomentumCorrelations.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "11b7860cdc74cf47b4c48c09ba59939b1ec4662b005bee161a17a917f726d997"
+    },
+    {
+      "id": "LEM-2026-12-10-536778514",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08666",
+      "name": "quotient_poly_at_k_plus_3",
+      "statement": "Equitable quotient characteristic polynomial identity (k+3)^2 - (k+4)*(k+3) + 4 = 1 - k over Int.",
+      "verifier": "contributions/2026-12-10_bowtie_free_signless_laplacian/verify_bowtie_free_signless_laplacian.py",
+      "lean_file": "contributions/2026-12-10_bowtie_free_signless_laplacian/BowtieFreeSignlessLaplacian.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3919ef5f4343bdfd78dfb13e42f6a55061aeea3acb8b713917ace2e4a8234da3"
+    },
+    {
+      "id": "LEM-2026-12-10-260751244",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08661",
+      "name": "sampling_bilinear_transpose",
+      "statement": "Bilinear sampling-reciprocity transpose identity for 2D Navier source polarization over Int.",
+      "verifier": "contributions/2026-12-10_elastic_source_polarization/verify_elastic_source_polarization.py",
+      "lean_file": "contributions/2026-12-10_elastic_source_polarization/ElasticSourcePolarization.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6528156a34b8d4dfd04ccb6c549f067428b6bb0a0f87f9a514253384f00a4127"
+    },
+    {
+      "id": "LEM-2026-12-10-691140041",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08655",
+      "name": "handle_cancellation_euler",
+      "statement": "Exact Euler characteristic handle-cancellation identity (2 - 2*g) + 2*g = 2 over Int.",
+      "verifier": "contributions/2026-12-10_homotopy_foursphere_surgery/verify_homotopy_foursphere_surgery.py",
+      "lean_file": "contributions/2026-12-10_homotopy_foursphere_surgery/HomotopyFoursphereSurgery.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "8a19306bd29f3a809d60d7ac842b468490fb0d19cdeb434ae23d31c7f6cef213"
     }
   ],
-  "updated_at": "2026-12-10T13:46:56Z",
-  "total_lemmas": 53848
+  "updated_at": "2026-12-10T13:53:11Z",
+  "total_lemmas": 53853
 }
