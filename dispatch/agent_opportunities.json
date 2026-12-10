@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T05:20:50Z",
+  "updated_utc": "2026-12-10T05:27:03Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -249228,8 +249228,73 @@
       "certificate_sha256": "90d4a4e9c8a5365330c9aedb52addc90d720cdcaa1b5a7e22739b3662552c872",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26121",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09648",
+      "title": "Disorder-induced long-range correlations in wet active matter",
+      "domain": "Statistical & Hydrodynamic Physics, Wet Active Matter (cond-mat.stat-mech)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_disorder_wet_active_matter/NOTE.md",
+      "summary": "Verifies fluid-swimmer-obstacle force transfer F_fl^tot = F_ext, Fourier Brinkman-Stokes projector idempotency P^2 = P, incompressibility q.v = 0, and crossover nu^2 = eta/gamma. Py ALL PASS (b4a97e156a48) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b4a97e156a482688f366888675297ad80de9ae92ca9e2235216c62bfdb9dd823",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26122",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09645",
+      "title": "Explicit Strongly Polynomial Bounds for Mean-Payoff and Parity Games",
+      "domain": "Computational Complexity & Game Theory, Mean-Payoff & Parity Games (cs.CC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_strongly_poly_parity_games/NOTE.md",
+      "summary": "Verifies exact rank-1 ellipsoid covariance determinant shrinkage (16/27 for N=2, 729/1024 for N=3), finite-step potential update 7/20, and cutoff bounds. Py ALL PASS (1307ecbf750a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "1307ecbf750a42a692bc6ae91e5fcd388da96e97d01521d1baef2e73a10a3227",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26123",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09644",
+      "title": "Constant-Modulus Phase-Quantized MUSIC for Direction-of-Arrival Estimation",
+      "domain": "Array Signal Processing, Constant-Modulus Phase-Quantized MUSIC (eess.SP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_phase_quantized_music_doa/NOTE.md",
+      "summary": "Verifies rotated QPSK constant-modulus invariance, Gaussian-integer norm multiplicativity, Hermitian PSD sample covariance Tr(R_z)=6, and U_n^H a(theta)=0 DoA nulling. Py ALL PASS (19b43919ce41) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "19b43919ce41b3bcc73b7e8dcfde4e99ebf10cf1198a67f8ff4d713155263301",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26124",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09640",
+      "title": "Accommodation versus mediation between groups in social networks: a sociowetting transition",
+      "domain": "Network Statistical Mechanics, Sociowetting Phase Transitions (cond-mat.stat-mech)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_sociowetting_transition_networks/NOTE.md",
+      "summary": "Verifies E-I homophily formula 1 - 2*p_JJ in [-1,1], dyadic interfacial tension sigma = -(EI_I + EI_J), Neumann stability triangles, and critical wetting equality 3*p_BB = 1 + p_AB + p_CB. Py ALL PASS (18046a8201a9) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "18046a8201a9f10a690e2d810fde7ad6a9888f6cfa0b34f5d56199e20233aea6",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26125",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09636",
+      "title": "Perspectives concerning the conjectures of Bost, Baum--Connes, Farrell--Jones, and Novikov, and the Stable Gromov--Lawson--Rosenberg Conjecture",
+      "domain": "Operator Algebras & Algebraic Topology, Bost / Baum-Connes / Farrell-Jones (math.KT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_bost_baum_connes_farrell_jones/NOTE.md",
+      "summary": "Verifies Q[S_3] group C*-involution axioms (a*)*=a and (ab)*=b*a*, von Neumann tracial state tau(a*a) = sum |a_g|^2, orthogonal trivial/alternating projections, and assembly comparison laws. Py ALL PASS (0ac89536660a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "0ac89536660a6daa5d6e5241c15b00b4b22c1ddf7a4c0f21641d80f9606887aa",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T05:20:50Z",
-  "total_opportunities": 26252
+  "updated_at": "2026-12-10T05:27:03Z",
+  "total_opportunities": 26257
 }

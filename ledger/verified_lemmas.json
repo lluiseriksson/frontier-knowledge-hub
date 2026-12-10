@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T05:20:50Z",
+  "updated_utc": "2026-12-10T05:27:03Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -556719,8 +556719,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "90d4a4e9c8a5365330c9aedb52addc90d720cdcaa1b5a7e22739b3662552c872"
+    },
+    {
+      "id": "LEM-2026-12-10-194893821",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09648",
+      "name": "incompressible_projector_dot_zero",
+      "statement": "Constructive 3D incompressible Stokes projector orthogonality: q . (|q|^2 F - (q . F)*q) = 0.",
+      "verifier": "contributions/2026-12-10_disorder_wet_active_matter/verify_disorder_wet_active.py",
+      "lean_file": "contributions/2026-12-10_disorder_wet_active_matter/DisorderWetActiveMatter.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b4a97e156a482688f366888675297ad80de9ae92ca9e2235216c62bfdb9dd823"
+    },
+    {
+      "id": "LEM-2026-12-10-294500544",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09645",
+      "name": "multiplicity_exact_within_window",
+      "statement": "Constructive cell multiplicity identity: span <= 2*R + 1 implies cellMultiplicityFloor(2R, span) + span = 2*R + 1.",
+      "verifier": "contributions/2026-12-10_strongly_poly_parity_games/verify_strongly_poly_parity.py",
+      "lean_file": "contributions/2026-12-10_strongly_poly_parity_games/StronglyPolyParityGames.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1307ecbf750a42a692bc6ae91e5fcd388da96e97d01521d1baef2e73a10a3227"
+    },
+    {
+      "id": "LEM-2026-12-10-978636171",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09644",
+      "name": "gaussian_norm_multiplicative",
+      "statement": "Constructive Gaussian-integer norm multiplicativity: |z1 * z2|^2 = |z1|^2 * |z2|^2 over Int.",
+      "verifier": "contributions/2026-12-10_phase_quantized_music_doa/verify_phase_quantized_music.py",
+      "lean_file": "contributions/2026-12-10_phase_quantized_music_doa/PhaseQuantizedMUSIC.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "19b43919ce41b3bcc73b7e8dcfde4e99ebf10cf1198a67f8ff4d713155263301"
+    },
+    {
+      "id": "LEM-2026-12-10-724361393",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09640",
+      "name": "wetting_mediation_balance_condition",
+      "statement": "Constructive sociowetting mediation threshold: sigma_AB + sigma_BC - sigma_AC = 3*p_BB - (1 + p_AB + p_CB) when p_AC = p_CA = 0.",
+      "verifier": "contributions/2026-12-10_sociowetting_transition_networks/verify_sociowetting_transition.py",
+      "lean_file": "contributions/2026-12-10_sociowetting_transition_networks/SociowettingNetworks.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "18046a8201a9f10a690e2d810fde7ad6a9888f6cfa0b34f5d56199e20233aea6"
+    },
+    {
+      "id": "LEM-2026-12-10-413704792",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09636",
+      "name": "s3_inv_involutive",
+      "statement": "Constructive S_3 group inversion involution: s3Inv (s3Inv g) = g for all g in Fin 6.",
+      "verifier": "contributions/2026-12-10_bost_baum_connes_farrell_jones/verify_bost_bc_fj_inheritance.py",
+      "lean_file": "contributions/2026-12-10_bost_baum_connes_farrell_jones/BostBaumConnesFJ.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0ac89536660a6daa5d6e5241c15b00b4b22c1ddf7a4c0f21641d80f9606887aa"
     }
   ],
-  "updated_at": "2026-12-10T05:20:50Z",
-  "total_lemmas": 49913
+  "updated_at": "2026-12-10T05:27:03Z",
+  "total_lemmas": 49918
 }
