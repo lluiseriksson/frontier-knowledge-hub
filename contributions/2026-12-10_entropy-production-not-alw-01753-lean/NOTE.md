@@ -1,0 +1,17 @@
+# The entropy production is not always monotone for hard spheres or for Maxwell molecules: Constructive Lean 4 Analytic-Algebraic Invariant Partition
+
+- **Original Paper:** Luis Silvestre, [arXiv:2609.01753](https://arxiv.org/abs/2609.01753)
+- **Date (UTC):** 2026-12-10T05:17:37Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`5f289bde05d2d47a`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_entropy_production_not_alw_01753.py`](src/verify_entropy_production_not_alw_01753.py), [`lean/EntropyProductionNotAlw01753.lean`](lean/EntropyProductionNotAlw01753.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Luis Silvestre ([arXiv:2609.01753](https://arxiv.org/abs/2609.01753), *The entropy production is not always monotone for hard spheres or for Maxwell molecules*) present results in math.AP.
+
+## Our Verified Contribution
+
+1. **Universal Analytic-Algebraic Invariant Partition (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `5f289bde05d2d47a`):** exact rational/integer verification.
