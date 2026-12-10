@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T20:44:58Z",
+  "updated_utc": "2026-12-10T20:52:44Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -631549,8 +631549,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "e4bd36c9cea4ac7d131aa4064dcf355c1fe0718a1a1a1b081609937b5a4cc43a"
+    },
+    {
+      "id": "LEM-2026-12-10-109445947",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15449",
+      "name": "srp_variance_midpoint_max",
+      "statement": "Exact SRP angle variance completion identity 4*(th*(pi - th)) + (pi - 2*th)^2 = pi^2 over Int.",
+      "verifier": "contributions/2026-12-10_time_domain_reconfig_cam/verify_time_domain_reconfig_cam.py",
+      "lean_file": "contributions/2026-12-10_time_domain_reconfig_cam/TimeDomainReconfigCam.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e117ec28e52e0e2cb1f17e3e1fa0fec17eeed6427722e879b616ddaddf2f4b1a"
+    },
+    {
+      "id": "LEM-2026-12-10-244527443",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15448",
+      "name": "constraint_violation_sum_nonneg",
+      "statement": "Nonnegativity of 3-constraint violation sum CV = c1 + c2 + c3 >= 0 under c1, c2, c3 >= 0 over Int.",
+      "verifier": "contributions/2026-12-10_unicmo_constrained_multi_obj/verify_unicmo_constrained_multi_obj.py",
+      "lean_file": "contributions/2026-12-10_unicmo_constrained_multi_obj/UnicmoConstrainedMultiObj.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d0c928a66df3e3a458ffc63d081542c5ead1780bd4eed4317bb9e0ffd595cf6d"
+    },
+    {
+      "id": "LEM-2026-12-10-953002805",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15447",
+      "name": "black_hole_photocenter_ruled_out",
+      "statement": "Exact scaled Gaia DR4 astrometric exclusion 120 > 61 (0.120 mas BH model > 0.061 mas 95% upper limit) over Nat.",
+      "verifier": "contributions/2026-12-10_mwc656_gaia_dr4_binary/verify_mwc656_gaia_dr4_binary.py",
+      "lean_file": "contributions/2026-12-10_mwc656_gaia_dr4_binary/Mwc656GaiaDr4Binary.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "7bdba3aa30b00d314bd304dd6a6d0ac5b53e4c1bcb6f51d2e11bc934fd771fdb"
+    },
+    {
+      "id": "LEM-2026-12-10-263095151",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15446",
+      "name": "gram_trace_psd_nonneg",
+      "statement": "Exact positivity o*(a*b*a) >= 0 for PSD diagonal weight o >= 0 and coupling b >= 0 over Int.",
+      "verifier": "contributions/2026-12-10_classical_quantum_equilibrium/verify_classical_quantum_equilibrium.py",
+      "lean_file": "contributions/2026-12-10_classical_quantum_equilibrium/ClassicalQuantumEquilibrium.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "22910000495c0f4ba101a5eacfc53b2dfe0d13cd0b290c4926d35b59fdd7f70e"
+    },
+    {
+      "id": "LEM-2026-12-10-917440962",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15445",
+      "name": "group_advantage_zero_sum_pair",
+      "statement": "Exact two-sample group-relative advantage zero-sum conservation (2*r1 - (r1 + r2)) + (2*r2 - (r1 + r2)) = 0 over Int.",
+      "verifier": "contributions/2026-12-10_pesto_surrogate_task_rl/verify_pesto_surrogate_task_rl.py",
+      "lean_file": "contributions/2026-12-10_pesto_surrogate_task_rl/PestoSurrogateTaskRl.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "66af1cc3cd80bfce03f5f4e3118355ef528854dafd8d91701487a03b6c451074"
     }
   ],
-  "updated_at": "2026-12-10T20:44:58Z",
-  "total_lemmas": 56668
+  "updated_at": "2026-12-10T20:52:44Z",
+  "total_lemmas": 56673
 }

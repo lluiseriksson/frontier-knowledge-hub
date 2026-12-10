@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T20:44:58Z",
+  "updated_utc": "2026-12-10T20:52:44Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -284088,8 +284088,73 @@
       "certificate_sha256": "e4bd36c9cea4ac7d131aa4064dcf355c1fe0718a1a1a1b081609937b5a4cc43a",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-29761",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15449",
+      "title": "Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-1 and Fixed-Radius Selection",
+      "domain": "Machine Learning (cs.LG); Hardware Architecture (cs.AR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_time_domain_reconfig_cam/NOTE.md",
+      "summary": "Verifies exact reconfigurable CAM chunk interconnect gate count TG(16,4) = 53 giving 203/256 (>79%) reduction vs all-to-all (eq:tg), signed random projection variance Var[theta_hat] = theta*(pi - theta)/k peaking strictly at pi/2 (eq:srp), and nested fixed-radius candidate monotonicity S_0 <= S_3 (eq:radius). Py ALL PASS (e117ec28e52e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e117ec28e52e0e2cb1f17e3e1fa0fec17eeed6427722e879b616ddaddf2f4b1a",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-29762",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15448",
+      "title": "Pretraining Generalizable Optimizers for Constrained Multi-Objective Optimization",
+      "domain": "Machine Learning (cs.LG); Artificial Intelligence (cs.AI); Neural and Evolutionary Computing (cs.NE)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_unicmo_constrained_multi_obj/NOTE.md",
+      "summary": "Verifies exact constraint-violation feasibility sum CV(x) = sum max(0, c_i(x)) == 0 iff feasible (eq:cv), constrained Pareto dominance & convex routing normalization (eq [7]), and differential mutation affine combination invariance x_mut = x_a + alpha*(x_b - x_c) (eq [8]). Py ALL PASS (d0c928a66df3) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d0c928a66df3e3a458ffc63d081542c5ead1780bd4eed4317bb9e0ffd595cf6d",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-29763",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15447",
+      "title": "The environment and nature of MWC 656 in Gaia DR4",
+      "domain": "High Energy Astrophysical Phenomena (astro-ph.HE); Solar and Stellar Astrophysics (astro-ph.SR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_mwc656_gaia_dr4_binary/NOTE.md",
+      "summary": "Verifies Gaia DR4 photocenter orbit upper limit 0.061 mas ruling out 0.120 mas BH model in favor of stripped companion (eq:axis), gravitational binding threshold |Delta v_r|^2 < v_esc^2 - v_trans^2 (eq:escape), and astrometric chance-alignment probabilities (2/1002 & 9e-5). Py ALL PASS (7bdba3aa30b0) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "7bdba3aa30b00d314bd304dd6a6d0ac5b53e4c1bcb6f51d2e11bc934fd771fdb",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-29764",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15446",
+      "title": "Classical algorithms for quantum many-body systems in equilibrium",
+      "domain": "Quantum Physics (quant-ph); Strongly Correlated Electrons (cond-mat.str-el)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_classical_quantum_equilibrium/NOTE.md",
+      "summary": "Verifies signed Kronecker-delta crossing identity delta_{ac} delta_{bd} = delta_{ad} delta_{bc} + (b-a)*(d-c) (eq:methods-signed-crossing), PSD Gram trace pairing G(A,B;O) >= 0 (eq:unified-framework-gram), and normalized local Hamiltonian convex operator-norm bound [-I <= H_bar <= I] (eq:norm-proxy). Py ALL PASS (22910000495c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "22910000495c0f4ba101a5eacfc53b2dfe0d13cd0b290c4926d35b59fdd7f70e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-29765",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15445",
+      "title": "Training LLMs to Guide Research by Studying AI Research Papers",
+      "domain": "Artificial Intelligence (cs.AI); Computation and Language (cs.CL); Machine Learning (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_pesto_surrogate_task_rl/NOTE.md",
+      "summary": "Verifies PESTO corpus rubric composite weights summing to 20 (eq:corpus-score), exact group-relative advantage zero-sum centering sum_i (R_i - mean) == 0 (eq:group-advantage), and Frobenius-ratio gating metric positivity S_l = ||P_f|| / max(||P_r||, eps) (eq [5]). Py ALL PASS (66af1cc3cd80) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "66af1cc3cd80bfce03f5f4e3118355ef528854dafd8d91701487a03b6c451074",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T20:44:58Z",
-  "total_opportunities": 29892
+  "updated_at": "2026-12-10T20:52:44Z",
+  "total_opportunities": 29897
 }
