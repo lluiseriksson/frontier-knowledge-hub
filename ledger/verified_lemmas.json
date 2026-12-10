@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T11:32:55Z",
+  "updated_utc": "2026-12-10T11:38:24Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -589269,8 +589269,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "409220c138ab8d8d1cf20287f3013d9f41975813b3cf7cc88a557bc4dc107228"
+    },
+    {
+      "id": "LEM-2026-12-10-634444188",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08962",
+      "name": "efficient_dom_degree_sum_eq",
+      "statement": "Degree-sum equality between equal-cardinality efficient dominating sets from k + s1 = v and k + s2 = v over Int.",
+      "verifier": "contributions/2026-12-10_well_ve_covered_girth/verify_well_ve_covered_girth.py",
+      "lean_file": "contributions/2026-12-10_well_ve_covered_girth/WellVeCoveredGirth.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "64a1954b7396981f44c30c4cb12e59e706f5ab8390b2b2beb3301db506fda346"
+    },
+    {
+      "id": "LEM-2026-12-10-559352280",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08959",
+      "name": "holder_conjugate_cleared",
+      "statement": "Cleared Holder conjugate identity p + q = p*q -> (p - 1)*(q - 1) = 1 over Int.",
+      "verifier": "contributions/2026-12-10_hardy_backward_shift/verify_hardy_backward_shift.py",
+      "lean_file": "contributions/2026-12-10_hardy_backward_shift/HardyBackwardShift.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "acdf125c9fc63ab71c0a19d60374ebeace276177608f7163dd2466fb1bbabe54"
+    },
+    {
+      "id": "LEM-2026-12-10-730466822",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08949",
+      "name": "alpha_composite_upper_unit",
+      "statement": "Convex combination upper bound (1-a)*y + a*t <= u for 0 <= a <= 1 and y, t <= u over Int.",
+      "verifier": "contributions/2026-12-10_splat_stamp_watermark/verify_splat_stamp_watermark.py",
+      "lean_file": "contributions/2026-12-10_splat_stamp_watermark/SplatStampWatermark.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c7cc80eb228bf1a2493bd46579fded4f56baffde0cd7de69ab36765dc7f57e93"
+    },
+    {
+      "id": "LEM-2026-12-10-487458808",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08947",
+      "name": "class_group_relation_kernel",
+      "statement": "Divisor class quotient invariant q*(d1 + k*p) - p*(d2 + k*q) = q*d1 - p*d2 modulo <(p, q)> over Int.",
+      "verifier": "contributions/2026-12-10_toric_cdv_nccr/verify_toric_cdv_nccr.py",
+      "lean_file": "contributions/2026-12-10_toric_cdv_nccr/ToricCdvNccr.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "22b2460c3a88d683e33948395d85172de76949e3beb6286822b96802d1e49583"
+    },
+    {
+      "id": "LEM-2026-12-10-268585691",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08946",
+      "name": "exact_one_step_tracking_cleared",
+      "statement": "Differential MPC KKT residual tracking identity h*aM - (r + mDZ) = -(mZ + mDZ + c) when r = h*aM + mZ + c over Int.",
+      "verifier": "contributions/2026-12-10_delta_plan_tracking/verify_delta_plan_tracking.py",
+      "lean_file": "contributions/2026-12-10_delta_plan_tracking/DeltaPlanTracking.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "968bc064cdb9e9e1662f18d9b7860641eecaef1cb0d5308415fce3c3a55ca5d7"
     }
   ],
-  "updated_at": "2026-12-10T11:32:55Z",
-  "total_lemmas": 52848
+  "updated_at": "2026-12-10T11:38:24Z",
+  "total_lemmas": 52853
 }

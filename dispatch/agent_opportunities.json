@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T11:32:55Z",
+  "updated_utc": "2026-12-10T11:38:24Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -264688,8 +264688,73 @@
       "certificate_sha256": "409220c138ab8d8d1cf20287f3013d9f41975813b3cf7cc88a557bc4dc107228",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27721",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08962",
+      "title": "Girth Bounds for Well-ve-Covered Graphs",
+      "domain": "Combinatorics / Discrete Math (math.CO; cs.DM)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_well_ve_covered_girth/NOTE.md",
+      "summary": "Verifies equal-size efficient dominating degree-sum balance eq:degree-sum, girth >= 8 tree-ball B_3 obstruction lem:layer-obstruction, and girth <= 9 upper bound thm:girth. Py ALL PASS (64a1954b7396) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "64a1954b7396981f44c30c4cb12e59e706f5ab8390b2b2beb3301db506fda346",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27722",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08959",
+      "title": "Extremal Properties of the Backward Shift Operator on Hardy Spaces",
+      "domain": "Complex Variables / Analysis / Functional Analysis (math.CV; math.CA; math.FA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_hardy_backward_shift/NOTE.md",
+      "summary": "Verifies Hardy backward shift norm contraction ||B^k f||_2^2 eqn:HpNorm, discrete least superharmonic majorant obstacle equality lem:SuperharmonicMajorant, and Riesz critical exponent 4/p* eqn:CriticalExponentRiesz. Py ALL PASS (acdf125c9fc6) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "acdf125c9fc63ab71c0a19d60374ebeace276177608f7163dd2466fb1bbabe54",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27723",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08949",
+      "title": "SplatStamp: Multi-View Visible Watermarking for Feed-Forward 3D Gaussian Splatting",
+      "domain": "Computer Vision and Pattern Recognition (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_splat_stamp_watermark/NOTE.md",
+      "summary": "Verifies alpha-composited watermark target bounds eq:stamp_target, orthogonal expanded-box local ring partition A_k * B_k = 0 eq:stamp_local_mask, and clipped l_inf perturbation box eq:stamp_budget. Py ALL PASS (c7cc80eb228b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c7cc80eb228bf1a2493bd46579fded4f56baffde0cd7de69ab36765dc7f57e93",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27724",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08947",
+      "title": "Non-Commutative Crepant Resolutions of Toric Compound Du Val Singularities",
+      "domain": "Algebraic Geometry / Commutative Algebra / Rep Theory (math.AG; math.AC; math.RT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_toric_cdv_nccr/NOTE.md",
+      "summary": "Verifies cyclic annulus sign-transition conservation |S+| = |S-| and |S-| + |H+| = n - q eq_polygon_label/degree_func_cDV, class group kernel Z^2/<(p,q)> eq_Cl_description, and GL tilting summands. Py ALL PASS (22b2460c3a88) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "22b2460c3a88d683e33948395d85172de76949e3beb6286822b96802d1e49583",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27725",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08946",
+      "title": "Delta-Plan: World-Model Planning Before the Next Frame via Differential Solution Tracking",
+      "domain": "Robotics (cs.RO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_delta_plan_tracking/NOTE.md",
+      "summary": "Verifies exact one-step Newton-KKT differential correction A^{corr} = A*(z + dz) eq:update-action, optimal unit Newton step tau* = 1 lem:approximate-tracking, and horizon shift preservation. Py ALL PASS (968bc064cdb9) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "968bc064cdb9e9e1662f18d9b7860641eecaef1cb0d5308415fce3c3a55ca5d7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T11:32:55Z",
-  "total_opportunities": 27852
+  "updated_at": "2026-12-10T11:38:24Z",
+  "total_opportunities": 27857
 }
