@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T11:50:15Z",
+  "updated_utc": "2026-12-10T11:57:18Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -589449,8 +589449,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "1e911e3892e7da0b330160a31c58e0e08701bfac4347f7bc32e63850cffeb299"
+    },
+    {
+      "id": "LEM-2026-12-10-239477838",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08918",
+      "name": "t_p2_minus_p_b1_stem",
+      "statement": "Motivic stem identity (p^2 - p)*(-2) + (p - 2)*(2*p) = -2*p for t^{p^2-p} b_1^{p-2} over Int.",
+      "verifier": "contributions/2026-12-10_syntomic_ku_cohomology/verify_syntomic_ku_cohomology.py",
+      "lean_file": "contributions/2026-12-10_syntomic_ku_cohomology/SyntomicKuCohomology.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b23abe2ccf924700017a318ed56ed9da9d011cca4c040cbdb83e13a13490304f"
+    },
+    {
+      "id": "LEM-2026-12-10-451877863",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08916",
+      "name": "min_sum_ratio_six_identity",
+      "statement": "Exact factorization (b + 1)*b - 6*(b - 1) = (b - 2)*(b - 3) proving conversion ratio < 6 on (2, 3) over Int.",
+      "verifier": "contributions/2026-12-10_facility_activation_sequencing/verify_facility_activation_sequencing.py",
+      "lean_file": "contributions/2026-12-10_facility_activation_sequencing/FacilityActivationSequencing.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e525dc707875fa0173735a5248922102d5c4c944dc88004f709ba7e0b48d4155"
+    },
+    {
+      "id": "LEM-2026-12-10-969066947",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08915",
+      "name": "energy_dissipation_noninc",
+      "statement": "Energy non-increase e1 <= e0 from discrete dissipation balance e1 - e0 = -diss with 0 <= diss over Int.",
+      "verifier": "contributions/2026-12-10_wave_transmission_damping/verify_wave_transmission_damping.py",
+      "lean_file": "contributions/2026-12-10_wave_transmission_damping/WaveTransmissionDamping.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "42ff14a0394d99852cb73e19e02bb74c63b0d4cfa47e94388a1308df8c7112d9"
+    },
+    {
+      "id": "LEM-2026-12-10-549356220",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08914",
+      "name": "mills_ratio_lower_gap",
+      "statement": "Cleared rational Mills ratio lower bracket (u^2 + 2)*(u^2 + 1) - u^2*(u^2 + 3) = 2 > 0 over Int.",
+      "verifier": "contributions/2026-12-10_superthreshold_cluster_grf/verify_superthreshold_cluster_grf.py",
+      "lean_file": "contributions/2026-12-10_superthreshold_cluster_grf/SuperthresholdClusterGrf.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e4a495d4b317e65e0ea16cf5d731efc105222984b76065ff20754537e107fa66"
+    },
+    {
+      "id": "LEM-2026-12-10-707478461",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08913",
+      "name": "km_quadratic_form_sum_sq",
+      "statement": "Sum-of-squares SPD decomposition c*(v0^2+v1^2) - 2*s*(v0*v1) = (c-s)*(v0^2+v1^2) + s*(v0-v1)^2 over Int.",
+      "verifier": "contributions/2026-12-10_dielectric_dephasing_ti/verify_dielectric_dephasing_ti.py",
+      "lean_file": "contributions/2026-12-10_dielectric_dephasing_ti/DielectricDephasingTi.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "15b4df3aa08f1967bb0925565c414f009850fae3204288fbf5a339417e746a1d"
     }
   ],
-  "updated_at": "2026-12-10T11:50:15Z",
-  "total_lemmas": 52863
+  "updated_at": "2026-12-10T11:57:18Z",
+  "total_lemmas": 52868
 }

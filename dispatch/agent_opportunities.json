@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T11:50:15Z",
+  "updated_utc": "2026-12-10T11:57:18Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -264883,8 +264883,73 @@
       "certificate_sha256": "1e911e3892e7da0b330160a31c58e0e08701bfac4347f7bc32e63850cffeb299",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27736",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08918",
+      "title": "The mod (p, v_1) syntomic cohomology of ku",
+      "domain": "Algebraic Topology / K-Theory (math.AT; math.KT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_syntomic_ku_cohomology/NOTE.md",
+      "summary": "Verifies THH_*(ku, F_p) Hilbert-Poincare series and alternating exterior Euler cancellation, motivic bidegree stem shifts for t^{p^2-p} b_1^{p-2}, and Witt difference relation mod p. Py ALL PASS (b23abe2ccf92) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b23abe2ccf924700017a318ed56ed9da9d011cca4c040cbdb83e13a13490304f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27737",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08916",
+      "title": "Approximation Algorithms for Facility Activation Sequencing",
+      "domain": "Data Structures and Algorithms (cs.DS)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_facility_activation_sequencing/NOTE.md",
+      "summary": "Verifies min-max bucket LP feasibility eq:mm-cap/assign/link and conversion lem:mm-bucket-to-real, kernel transform Weierstrass product bounds eq:kernel-transform, and min-sum ratio minimum (beta+1)*beta/(beta-1) < 6. Py ALL PASS (e525dc707875) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e525dc707875fa0173735a5248922102d5c4c944dc88004f709ba7e0b48d4155",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27738",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08915",
+      "title": "Logarithmic stabilization of a wave transmission system with localized damping",
+      "domain": "Analysis of PDEs / Optimization and Control (math.AP; math.OC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_wave_transmission_damping/NOTE.md",
+      "summary": "Verifies Crank-Nicolson transmission energy dissipation E_1 - E_0 = -h*d_0*vbar^2 eq 2.1/2.3, harmonic logarithmic decay envelope th:decay/lem:dec, and maximal dissipative transmission flux prop:gen. Py ALL PASS (42ff14a0394d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "42ff14a0394d99852cb73e19e02bb74c63b0d4cfa47e94388a1308df8c7112d9",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27739",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08914",
+      "title": "The asymptotic distribution of the size of a superthreshold cluster in a non-stationary Gaussian random field",
+      "domain": "Probability / Statistics Theory (math.PR; math.ST)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_superthreshold_cluster_grf/NOTE.md",
+      "summary": "Verifies horizontal-window conditional complement & subadditivity lem:compchar, negative-definite local-max excursion ellipsoid volume scaling eq:lm/prop:Chenggen, and rational Mills ratio bracketing. Py ALL PASS (e4a495d4b317) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e4a495d4b317e65e0ea16cf5d731efc105222984b76065ff20754537e107fa66",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27740",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08913",
+      "title": "Capacitance-controlled dielectric dephasing in topological-insulator films",
+      "domain": "Mesoscale and Nanoscale Physics (cond-mat.mes-hall)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_dielectric_dephasing_ti/NOTE.md",
+      "summary": "Verifies rationalized hyperbolic matrix K_m determinant 1 and SPD spectrum eq:Km, Mobius admittance and bare potential ratio V_tt/V_0 = (1+bz)/(1+az) eq:load/eq:bare-ratio, and FDT dissipation positivity eq:source. Py ALL PASS (15b4df3aa08f) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "15b4df3aa08f1967bb0925565c414f009850fae3204288fbf5a339417e746a1d",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T11:50:15Z",
-  "total_opportunities": 27867
+  "updated_at": "2026-12-10T11:57:18Z",
+  "total_opportunities": 27872
 }
