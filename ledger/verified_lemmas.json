@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T02:43:36Z",
+  "updated_utc": "2026-12-10T02:49:46Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -535759,8 +535759,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "ad8e3b936e0fd4b92b968712f078d2825d26d0f2b90873d2093c0748ae6790d1"
+    },
+    {
+      "id": "LEM-2026-12-09-281022549",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09964",
+      "name": "det3King_collinear_line",
+      "statement": "Constructive 3x3 determinant vanishing on affine King-plot lines: det3King x1 (a*x1+b) x2 (a*x2+b) x3 (a*x3+b) = 0.",
+      "verifier": "contributions/2026-12-09_lead_isotope_king_plot_linearity/verify_lead_isotope_king.py",
+      "lean_file": "contributions/2026-12-09_lead_isotope_king_plot_linearity/lean/LeadIsotopeKingPlot.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0513b8e575b7c37f9c46bd3cb803e521eb2cdb92e015a09c6b73568fd7428d1c"
+    },
+    {
+      "id": "LEM-2026-12-09-808423454",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09960",
+      "name": "kernelDecayPow_conv_balance",
+      "statement": "Constructive MSF convolution kernel exponent additivity: kernelDecayPow d i + kernelDecayPow d j - d = kernelDecayPow d (i + j).",
+      "verifier": "contributions/2026-12-09_minimal_spanning_forest_high_dim/verify_msf_high_dim.py",
+      "lean_file": "contributions/2026-12-09_minimal_spanning_forest_high_dim/lean/MinimalSpanningForestHighDim.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "8d2f4ad69b6ce9b99d14449b1cd21d347ca378e36a8266dbf803998d339f4bc"
+    },
+    {
+      "id": "LEM-2026-12-09-465175979",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09956",
+      "name": "swap_diff_formula",
+      "statement": "Constructive necklace bead exchange difference identity: swapA vA x y - swapB vB x y = (vA - vB) - 2*(x - y).",
+      "verifier": "contributions/2026-12-09_fair_necklace_ef1_splitting/verify_fair_necklace_ef1.py",
+      "lean_file": "contributions/2026-12-09_fair_necklace_ef1_splitting/lean/FairNecklaceEF1Splitting.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "748b430aa4bf5189270d78cee8ee93d787dd0897f367ec8ee6cfa29c0b561e64"
+    },
+    {
+      "id": "LEM-2026-12-09-172048974",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09955",
+      "name": "betaIntegrand_symm",
+      "statement": "Constructive Beta(7,7) hyperboloidal transition integrand symmetry: betaIntegrandNum (d - u) d = betaIntegrandNum u d.",
+      "verifier": "contributions/2026-12-09_hyperboloidal_bbh_compactification/verify_hyperboloidal_bbh.py",
+      "lean_file": "contributions/2026-12-09_hyperboloidal_bbh_compactification/lean/HyperboloidalBBHCompactification.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "99bd83542c0d5defbc4151223bf702d4ec9dd5fea8c692dfe8fa891fc58e51be"
+    },
+    {
+      "id": "LEM-2026-12-09-877690935",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09952",
+      "name": "koopStep_two_step_duhamel",
+      "statement": "Constructive 2-step Koopman Duhamel rollout identity: koopStep a (koopStep a z b u0) b u1 = (a*a)*z + a*(b*u0) + b*u1.",
+      "verifier": "contributions/2026-12-09_koopman_soft_robot_control/verify_koopman_soft_robot.py",
+      "lean_file": "contributions/2026-12-09_koopman_soft_robot_control/lean/KoopmanSoftRobotControl.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c043475d0df618a2c52fe97c9b152c06c970a351391fb52b6a5c38d55bac3baa"
     }
   ],
-  "updated_at": "2026-12-10T02:43:36Z",
-  "total_lemmas": 48018
+  "updated_at": "2026-12-10T02:49:46Z",
+  "total_lemmas": 48023
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T02:43:36Z",
+  "updated_utc": "2026-12-10T02:49:46Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -239723,8 +239723,73 @@
       "certificate_sha256": "ad8e3b936e0fd4b92b968712f078d2825d26d0f2b90873d2093c0748ae6790d1",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-25116",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09964",
+      "title": "Revised nuclear charge radii of lead isotopes from improved atomic isotope-shift factors",
+      "domain": "Atomic & Nuclear Physics, Lead Isotope-Shift King Plot Linearity (physics.atom-ph, nucl-th)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_lead_isotope_king_plot_linearity/NOTE.md",
+      "summary": "Verifies exact Pb King-plot collinearity (slope 1106/907, intercept 6279/907), inverse-mass telescoping (-1/10608), and NMS+SMS cancellation (-264). Py ALL PASS (0513b8e575b7) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "0513b8e575b7c37f9c46bd3cb803e521eb2cdb92e015a09c6b73568fd7428d1c",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-25117",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09960",
+      "title": "The minimal spanning forest is disconnected in high dimensions",
+      "domain": "Probability Theory, High-Dimensional Minimal Spanning Forests (math.PR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_minimal_spanning_forest_high_dim/NOTE.md",
+      "summary": "Verifies critical percolation/Green/MSF exponent ladder (2-d, 4-d, 6-d), discrete kernel convolution bounds, and subcritical arm decay for d >= 11. Py ALL PASS (8d2f4ad69b6c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "8d2f4ad69b6ce9b99d14449b1cd21d347ca378e36a8266dbf803998d339f4bc",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-25118",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09956",
+      "title": "Fair splitting of necklaces with valued beads",
+      "domain": "Combinatorics & Fair Division, Valued Necklace EF1 Splitting (math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_fair_necklace_ef1_splitting/NOTE.md",
+      "summary": "Verifies t=2,3 EF1 valued splittings (19 vs 17; [15,14,16]), exact 2-color 2-cut fair splitting ([0,5), 15 vs 15), and bounded exchange steps. Py ALL PASS (748b430aa4bf) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "748b430aa4bf5189270d78cee8ee93d787dd0897f367ec8ee6cfa29c0b561e64",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-25119",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09955",
+      "title": "Hyperboloidal evolution of binary black hole systems",
+      "domain": "General Relativity & Numerical Relativity, Hyperboloidal BBH Compactification (gr-qc)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_hyperboloidal_bbh_compactification/NOTE.md",
+      "summary": "Verifies exact C^6 transition polynomial B(7,7)=1/12012 reflection symmetry & vanishing boundary derivatives (k=1..6) plus scri+ null characteristic cancellation. Py ALL PASS (99bd83542c0d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "99bd83542c0d5defbc4151223bf702d4ec9dd5fea8c692dfe8fa891fc58e51be",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-25120",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09952",
+      "title": "Tracking in a Pneumatic Soft Robot with Learned Koopman Controllers: An Experimental Comparison",
+      "domain": "Control Theory & Robotics, Learned Koopman Soft-Robot Control (cs.RO, eess.SY)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_koopman_soft_robot_control/NOTE.md",
+      "summary": "Verifies lifted Koopman Duhamel rollout ([37/48, 23/18]), discrete Lyapunov Stein PD certificate det(Q)=23, and affine z-score moment invariance (mu=2). Py ALL PASS (c043475d0df6) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c043475d0df618a2c52fe97c9b152c06c970a351391fb52b6a5c38d55bac3baa",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T02:43:36Z",
-  "total_opportunities": 25247
+  "updated_at": "2026-12-10T02:49:46Z",
+  "total_opportunities": 25252
 }
