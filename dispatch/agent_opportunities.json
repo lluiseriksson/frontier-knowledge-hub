@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T02:37:02Z",
+  "updated_utc": "2026-12-10T02:43:36Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -239658,8 +239658,73 @@
       "certificate_sha256": "9a1993bd951a442cbf74f270a4b354f5a35c8d6d1f0d32f8d805602804d0bf61",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-25111",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09976",
+      "title": "Depth as a Unified Knob: Hidden-State Rotation Co-Governs Reasoning and Safety in Loop LMs",
+      "domain": "Computation and Language, Orthogonal Procrustes Loop-LM Rotations (cs.CL, cs.CY)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_loop_lm_procrustes_rotation/NOTE.md",
+      "summary": "Verifies Procrustes R in O(d) norm preservation across depth iterations (137/16), refusal DiD shift bounds (1/3), and linear margin invariance (4). Py ALL PASS (acc4bd93545e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "acc4bd93545e9e641075c891e59a2e60340add182830787ff5bc6b9fa938c0c6",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-25112",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09970",
+      "title": "The F-points of reductive groups with simply connected derived subgroups",
+      "domain": "Representation Theory & Algebraic Groups, F-Points Spinor Sequences (math.RT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_reductive_fpoints_spinor_exact_seq/NOTE.md",
+      "summary": "Verifies quaternion GSpin_3 spinor-norm multiplicativity (98), GL_2(F_7)/SL_2(F_7) exact sequence indices (2016/1008), and preimage functor laws. Py ALL PASS (84338349b5ba) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "84338349b5bae611d9c0bcc1526eee7283f47abeb9503fb59caa7c4703aeb282",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-25113",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09969",
+      "title": "Stabilization of adjoint functors and Auslander--Reiten theory in Grothendieck categories, with applications to comodules",
+      "domain": "Category Theory & Auslander-Reiten Theory, Adjoint Stabilization (math.CT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_adjoint_functor_stabilization/NOTE.md",
+      "summary": "Verifies 4-term stabilization Euler vanishing, rank-nullity exact defect (2, 6), and positive-definite A_3 Tits quadratic form sum-of-squares. Py ALL PASS (ba528ff8eb66) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ba528ff8eb666bfe9f11f77eb6accd2b4369dca1644badde6b2ec3661e232de",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-25114",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09966",
+      "title": "Carleson's theorem in every UMD space",
+      "domain": "Harmonic & Functional Analysis, UMD Carleson Tile Packing (math.CA, math.FA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_carleson_umd_tile_packing/NOTE.md",
+      "summary": "Verifies 2^{J+10} tile separation scales (128), single-tile packing SP_q monotonicity (23/64 < 9/8), and UMD sign-flip norm invariance (433/144). Py ALL PASS (1fd68ee4fb45) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "1fd68ee4fb45adfb192322f45a1b7d9cd6c78ee4f69b9a1f34b9fc8a35b45a09",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-25115",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09965",
+      "title": "Semigroup associated with a hypersurface",
+      "domain": "Algebraic Geometry, Quasi-Ordinary Hypersurface Semigroups (math.AG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_quasi_ordinary_hypersurface_discriminant/NOTE.md",
+      "summary": "Verifies Vandermonde discriminant m^{n(n-1)} scaling (18225/256) & shift invariance, <4,6,13> Frobenius conductor (15), and homogeneous degree. Py ALL PASS (ad8e3b936e0f) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ad8e3b936e0fd4b92b968712f078d2825d26d0f2b90873d2093c0748ae6790d1",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T02:37:02Z",
-  "total_opportunities": 25242
+  "updated_at": "2026-12-10T02:43:36Z",
+  "total_opportunities": 25247
 }

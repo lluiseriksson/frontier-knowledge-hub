@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T02:37:02Z",
+  "updated_utc": "2026-12-10T02:43:36Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -535699,8 +535699,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "9a1993bd951a442cbf74f270a4b354f5a35c8d6d1f0d32f8d805602804d0bf61"
+    },
+    {
+      "id": "LEM-2026-12-09-474413018",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09976",
+      "name": "rot2_norm_preserves",
+      "statement": "Constructive orthogonal rotation norm invariance: c*c + s*s = 1 implies normSq2 (rot2X c s x y) (rot2Y c s x y) = normSq2 x y.",
+      "verifier": "contributions/2026-12-09_loop_lm_procrustes_rotation/verify_loop_lm_rotation.py",
+      "lean_file": "contributions/2026-12-09_loop_lm_procrustes_rotation/lean/LoopLMProcrustesRotation.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "acc4bd93545e9e641075c891e59a2e60340add182830787ff5bc6b9fa938c0c6"
+    },
+    {
+      "id": "LEM-2026-12-09-206551959",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09970",
+      "name": "det2_mul_hom",
+      "statement": "Constructive GL_2 determinant multiplicativity hom: det2 (A * B) = det2 A * det2 B.",
+      "verifier": "contributions/2026-12-09_reductive_fpoints_spinor_exact_seq/verify_reductive_fpoints_spinor.py",
+      "lean_file": "contributions/2026-12-09_reductive_fpoints_spinor_exact_seq/lean/ReductiveFPointsSpinorSeq.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "84338349b5bae611d9c0bcc1526eee7283f47abeb9503fb59caa7c4703aeb282"
+    },
+    {
+      "id": "LEM-2026-12-09-883713207",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09969",
+      "name": "titsA3Cleared_eq_sumSq",
+      "statement": "Constructive A_3 Tits quadratic form sum-of-squares decomposition: titsA3Cleared x1 x2 x3 = titsA3SumSq x1 x2 x3.",
+      "verifier": "contributions/2026-12-09_adjoint_functor_stabilization/verify_adjoint_stabilization.py",
+      "lean_file": "contributions/2026-12-09_adjoint_functor_stabilization/lean/AdjointFunctorStabilization.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ba528ff8eb666bfe9f11f77eb6accd2b4369dca1644badde6b2ec3661e232de"
+    },
+    {
+      "id": "LEM-2026-12-09-813405139",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09966",
+      "name": "umd_sign_flip_sum3_invariant",
+      "statement": "Constructive UMD martingale unconditionality square identity across sign flips: sum haarSignedSq (+/-1) d_i = sum d_i*d_i.",
+      "verifier": "contributions/2026-12-09_carleson_umd_tile_packing/verify_carleson_umd_packing.py",
+      "lean_file": "contributions/2026-12-09_carleson_umd_tile_packing/lean/CarlesonUMDSpaces.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1fd68ee4fb45adfb192322f45a1b7d9cd6c78ee4f69b9a1f34b9fc8a35b45a09"
+    },
+    {
+      "id": "LEM-2026-12-09-464268828",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09965",
+      "name": "vander3Sq_scale",
+      "statement": "Constructive quasi-ordinary 3-branch Vandermonde discriminant scaling: vander3Sq (m*b1) (m*b2) (m*b3) = m^6 * vander3Sq b1 b2 b3.",
+      "verifier": "contributions/2026-12-09_quasi_ordinary_hypersurface_discriminant/verify_quasi_ordinary_disc.py",
+      "lean_file": "contributions/2026-12-09_quasi_ordinary_hypersurface_discriminant/lean/QuasiOrdinaryHypersurfaceDisc.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ad8e3b936e0fd4b92b968712f078d2825d26d0f2b90873d2093c0748ae6790d1"
     }
   ],
-  "updated_at": "2026-12-10T02:37:02Z",
-  "total_lemmas": 48013
+  "updated_at": "2026-12-10T02:43:36Z",
+  "total_lemmas": 48018
 }
