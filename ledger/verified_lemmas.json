@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T20:27:14Z",
+  "updated_utc": "2026-12-10T20:36:32Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -631429,8 +631429,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "c2f8b01d80c6ac138bb2c86e5cf5ff309faa26af347b8144df0ded3bec0453b4"
+    },
+    {
+      "id": "LEM-2026-12-10-671650696",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15460",
+      "name": "trainable_head_strict_subset",
+      "statement": "Strict parameter budget bound phead < pback + phead for frozen CNN backbone 0 < pback over Nat.",
+      "verifier": "contributions/2026-12-10_brain_tumor_transfer_analysis/verify_brain_tumor_transfer_analysis.py",
+      "lean_file": "contributions/2026-12-10_brain_tumor_transfer_analysis/BrainTumorTransferAnalysis.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "93699d685a2f4d61702384cdb3dcea94c704b78e286ae22508de096be07fe64e"
+    },
+    {
+      "id": "LEM-2026-12-10-290744323",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15459",
+      "name": "stepin_mixing_lower",
+      "statement": "Lower envelope m <= om*mu_ab + lam*prod for Stepin partial-mixing measures under lam + om = 1 and nonnegative weights over Int.",
+      "verifier": "contributions/2026-12-10_rigidity_sequences_dense_orbits/verify_rigidity_sequences_dense_orbits.py",
+      "lean_file": "contributions/2026-12-10_rigidity_sequences_dense_orbits/RigiditySequencesDenseOrbits.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f8773e2c0c168abb2e830781cac197c7f2d6a3976fe80e99cf2e0bf4b07d9be9"
+    },
+    {
+      "id": "LEM-2026-12-10-293554655",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15458",
+      "name": "mediation_telescoping_decomposition",
+      "statement": "Exact path-specific mediation telescoping identity (e4 - e3) + (e3 - e2) + (e2 - e1) + (e1 - e0) = e4 - e0 over Int.",
+      "verifier": "contributions/2026-12-10_recanting_witness_mediation/verify_recanting_witness_mediation.py",
+      "lean_file": "contributions/2026-12-10_recanting_witness_mediation/RecantingWitnessMediation.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d16357d877849b6147c6205e5ebcd51b83471a005cf4b6e9f734154fe0184046"
+    },
+    {
+      "id": "LEM-2026-12-10-570527746",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15457",
+      "name": "normal_mode_potential_diagonalization",
+      "statement": "Exact two-mode acoustic potential identity 2*(p1^2 + p2^2 + (p2-p1)^2) = (p1+p2)^2 + 3*(p1-p2)^2 over Int.",
+      "verifier": "contributions/2026-12-10_quantum_fluids_vacuum_entanglement/verify_quantum_fluids_vacuum_entanglement.py",
+      "lean_file": "contributions/2026-12-10_quantum_fluids_vacuum_entanglement/QuantumFluidsVacuumEntanglement.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "030ccde9a8d84184974f7313c40f5106000a2cc2241db041b01837937bcd2941"
+    },
+    {
+      "id": "LEM-2026-12-10-346305953",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15456",
+      "name": "projective_pushforward_neg_dim",
+      "statement": "Negative virtual relative pushforward dimension -j < 0 for positive Chow codimension 0 < j over Int.",
+      "verifier": "contributions/2026-12-10_lazard_ring_algebraic_cobordism/verify_lazard_ring_algebraic_cobordism.py",
+      "lean_file": "contributions/2026-12-10_lazard_ring_algebraic_cobordism/LazardRingAlgebraicCobordism.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "4fd4523fc2aa00318d871f1d1d8f1aeb8a978eb34ee0c6208bfda17cec291561"
     }
   ],
-  "updated_at": "2026-12-10T20:27:14Z",
-  "total_lemmas": 56658
+  "updated_at": "2026-12-10T20:36:32Z",
+  "total_lemmas": 56663
 }

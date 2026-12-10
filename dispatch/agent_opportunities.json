@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T20:27:14Z",
+  "updated_utc": "2026-12-10T20:36:32Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -283958,8 +283958,73 @@
       "certificate_sha256": "c2f8b01d80c6ac138bb2c86e5cf5ff309faa26af347b8144df0ded3bec0453b4",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-29751",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15460",
+      "title": "Performance Analysis of Deep Transfer Learning Model in Brain Tumor Classifications",
+      "domain": "Computer Vision and Pattern Recognition (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_brain_tumor_transfer_analysis/NOTE.md",
+      "summary": "Verifies 4-class MRI brain-tumor confusion matrix accuracy 93/100 & macro-F1 > 9/10 across precision/recall bounds, < 1/500 head fine-tuning ratios for GoogLeNet/ResNet50/EfficientNetB0, and balanced sensitivity-specificity 73/75. Py ALL PASS (93699d685a2f) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "93699d685a2f4d61702384cdb3dcea94c704b78e286ae22508de096be07fe64e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-29752",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15459",
+      "title": "Rigidity sequences with dense orbits",
+      "domain": "Dynamical Systems (math.DS)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_rigidity_sequences_dense_orbits/NOTE.md",
+      "summary": "Verifies Stepin partial-mixing convex envelope between mu(A)*mu(B) and mu(A cap B) (0.eq:Stepin), Z/12Z shift simultaneous mixing overlap & rigidity return witnesses, and Z/6Z x Z/6Z Cartesian decoupling (0.lem:Non-whirly). Py ALL PASS (f8773e2c0c16) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f8773e2c0c168abb2e830781cac197c7f2d6a3976fe80e99cf2e0bf4b07d9be9",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-29753",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15458",
+      "title": "Sharp mediation analysis with recanting witnesses",
+      "domain": "Methodology (stat.ME)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_recanting_witness_mediation/NOTE.md",
+      "summary": "Verifies telescoping natural path-specific effect sum chi_{P_1}+chi_{P_2}+chi_{P_3} = E[Y(1)] - E[Y(0)] on exact NPSEM-IE specification (eq [2],[5],[6]), and sharp Frechet-Hoeffding coupling bounds [0, 3/10] (prop:population_bounds). Py ALL PASS (d16357d87784) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d16357d877849b6147c6205e5ebcd51b83471a005cf4b6e9f734154fe0184046",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-29754",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15457",
+      "title": "Listen to the vacuum: quantum fluids as laboratories for quantum field entanglement",
+      "domain": "Quantum Gases (cond-mat.quant-gas); Quantum Physics (quant-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_quantum_fluids_vacuum_entanglement/NOTE.md",
+      "summary": "Verifies coupled oscillator normal-mode potential diagonalization phi_1^2 + phi_2^2 + (phi_2-phi_1)^2 = Phi_+^2 + 3*Phi_-^2 (eq:TwoOscillatorsH, eq:TMSV), two-mode squeezed Heisenberg marginal 25/64 > 1/4 vs PPT violation 1/16 < 1/4, and 1D/2D BEC thermal thresholds. Py ALL PASS (030ccde9a8d8) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "030ccde9a8d84184974f7313c40f5106000a2cc2241db041b01837937bcd2941",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-29755",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15456",
+      "title": "Comparison of Lazard ring and diagonal of algebraic cobordism",
+      "domain": "K-Theory and Homology (math.KT); Algebraic Geometry (math.AG); Algebraic Topology (math.AT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_lazard_ring_algebraic_cobordism/NOTE.md",
+      "summary": "Verifies Lazard polynomial ring partition ranks [1,1,2,3,5,7,11] matching MGL diagonal, exact Gysin excess-intersection expansion (x - v)^c (eq [10]), and MGL slice vanishing thresholds q > a - b + 2d & pushforward -j < 0 (eq:MGLconvergence, thm:CF). Py ALL PASS (4fd4523fc2aa) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "4fd4523fc2aa00318d871f1d1d8f1aeb8a978eb34ee0c6208bfda17cec291561",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T20:27:14Z",
-  "total_opportunities": 29882
+  "updated_at": "2026-12-10T20:36:32Z",
+  "total_opportunities": 29887
 }
