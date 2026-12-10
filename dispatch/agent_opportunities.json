@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T11:23:34Z",
+  "updated_utc": "2026-12-10T11:27:59Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -264558,8 +264558,73 @@
       "certificate_sha256": "852b162b4a45521f041efb7102a1b90914194141f4d21d314c3951da16a500e8",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27711",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08989",
+      "title": "A Short Proof of the Lower Bound for Disconnection by Simple Random Walk",
+      "domain": "Probability Theory (math.PR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_walk_disconnection_cap/NOTE.md",
+      "summary": "Verifies interlacement disconnection rate decay (sqrt(u_**) - sqrt(u))^2 eq:interlacement-lower, Harnack entrance kernel domination eq:kernel-bounds/eq:start, and l_inf box blowup scaling eq:blowup. Py ALL PASS (aa7ebd5dc471) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "aa7ebd5dc471325dff7bc8d4797b5f1e3e009cd840b97fc6ac736fcbf4b837fa",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27712",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08988",
+      "title": "Learning from Team Preferences without Seeing Teammates: Marginal DPO for LLM Teams",
+      "domain": "Machine Learning (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_marginal_dpo_teams/NOTE.md",
+      "summary": "Verifies prompt-baseline & zero-sum teammate gauge invariance lem:unident, additive-reward marginalization target alignment cor:additive, and Bradley-Terry log-ratio factorization lem:factorization. Py ALL PASS (0315292630a1) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "0315292630a11bd3f460e45f2db1e9ef8ffa1ebb16332de8a748f1fea301ed1d",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27713",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08987",
+      "title": "The Fundamental Group of a Complex Bielliptic Surface",
+      "domain": "Algebraic Geometry (math.AG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_bielliptic_fund_group/NOTE.md",
+      "summary": "Verifies explicit SL_2(Z) Eisenstein & Gaussian monodromy matrices eqs 40-42 of orders 3, 4, 6, cyclotomic annihilators, and Bagnera-de Franchis cyclic section orders. Py ALL PASS (f24ac6d92a99) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f24ac6d92a9904a8bf432ea34884c553e6919b6b0e15dd6535e003b850f443ee",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27714",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08986",
+      "title": "Continuous Dirichlet Solvability for Complex Monge-Ampere Measures on Bounded Domains in C^n",
+      "domain": "Complex Variables (math.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_complex_monge_ampere/NOTE.md",
+      "summary": "Verifies Perron-Bremermann subsolution barrier sandwich v + PB_f <= u_{f,mu} <= PB_f eq:mainbarriers, L^inf perturbation stability eq:directerrorbound, and bounded measure perturbation triangle cor:boundedperturbation. Py ALL PASS (6dcba9053bdb) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "6dcba9053bdb5c8c230385a5a56cca6202aea96678285c219f365e855e7bf546",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27715",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08983",
+      "title": "A Classification of Simple Congruences for Modular and Mock Modular Forms of Weights 1/2 and 3/2",
+      "domain": "Number Theory (math.NT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_mock_modular_congruences/NOTE.md",
+      "summary": "Verifies Ramanujan mock theta omega(q) parity congruence a_omega(2n+1) == 0 (mod 2) corollary_ramanujan up to q^35, p^2+p Hecke coset determinants, and mod 5/7/11 partition congruences. Py ALL PASS (4eb6bbf62d2b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "4eb6bbf62d2b90baa099f245a52404d94d7e8a350e77ac1dfa373bb4e44b5c2b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T11:23:34Z",
-  "total_opportunities": 27842
+  "updated_at": "2026-12-10T11:27:59Z",
+  "total_opportunities": 27847
 }

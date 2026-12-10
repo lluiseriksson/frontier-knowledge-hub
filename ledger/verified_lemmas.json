@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T11:23:34Z",
+  "updated_utc": "2026-12-10T11:27:59Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -589149,8 +589149,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "852b162b4a45521f041efb7102a1b90914194141f4d21d314c3951da16a500e8"
+    },
+    {
+      "id": "LEM-2026-12-10-681605274",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08989",
+      "name": "interlacement_exponent_monotone",
+      "statement": "Monotone decrease (sCrit - s2)^2 <= (sCrit - s1)^2 of random-walk interlacement rate exponent for s1 <= s2 <= sCrit over Int.",
+      "verifier": "contributions/2026-12-10_walk_disconnection_cap/verify_walk_disconnection_cap.py",
+      "lean_file": "contributions/2026-12-10_walk_disconnection_cap/WalkDisconnectionCap.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "aa7ebd5dc471325dff7bc8d4797b5f1e3e009cd840b97fc6ac736fcbf4b837fa"
+    },
+    {
+      "id": "LEM-2026-12-10-834355857",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08988",
+      "name": "zero_sum_gauge_shift_inv",
+      "statement": "Zero-sum teammate-independent gauge invariance (r1 + d1) + (r2 + d2) = r1 + r2 when d1 + d2 = 0 over Int.",
+      "verifier": "contributions/2026-12-10_marginal_dpo_teams/verify_marginal_dpo_teams.py",
+      "lean_file": "contributions/2026-12-10_marginal_dpo_teams/MarginalDpoTeams.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0315292630a11bd3f460e45f2db1e9ef8ffa1ebb16332de8a748f1fea301ed1d"
+    },
+    {
+      "id": "LEM-2026-12-10-832884760",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08987",
+      "name": "omega_cube_eigen_action",
+      "statement": "Order-3 Eisenstein monodromy lattice identity -(-a - b) - b = a on bielliptic surface fibers over Int.",
+      "verifier": "contributions/2026-12-10_bielliptic_fund_group/verify_bielliptic_fund_group.py",
+      "lean_file": "contributions/2026-12-10_bielliptic_fund_group/BiellipticFundGroup.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f24ac6d92a9904a8bf432ea34884c553e6919b6b0e15dd6535e003b850f443ee"
+    },
+    {
+      "id": "LEM-2026-12-10-780698884",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08986",
+      "name": "bounded_perturbation_sym_gap",
+      "statement": "Measure perturbation bound nonnegativity from symmetric domination mu <= nu + m and nu <= mu + m over Int.",
+      "verifier": "contributions/2026-12-10_complex_monge_ampere/verify_complex_monge_ampere.py",
+      "lean_file": "contributions/2026-12-10_complex_monge_ampere/ComplexMongeAmpere.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6dcba9053bdb5c8c230385a5a56cca6202aea96678285c219f365e855e7bf546"
+    },
+    {
+      "id": "LEM-2026-12-10-494201810",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08983",
+      "name": "odd_modulus_square_parity",
+      "statement": "Exact oddness ((2*p + 1)*(2*p + 1)) % 2 = 1 for half-integral weight Hecke squares over Nat.",
+      "verifier": "contributions/2026-12-10_mock_modular_congruences/verify_mock_modular_congruences.py",
+      "lean_file": "contributions/2026-12-10_mock_modular_congruences/MockModularCongruences.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "4eb6bbf62d2b90baa099f245a52404d94d7e8a350e77ac1dfa373bb4e44b5c2b"
     }
   ],
-  "updated_at": "2026-12-10T11:23:34Z",
-  "total_lemmas": 52838
+  "updated_at": "2026-12-10T11:27:59Z",
+  "total_lemmas": 52843
 }
