@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T16:14:52Z",
+  "updated_utc": "2026-12-10T16:21:21Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -611549,8 +611549,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "9c880eb991320eae7b81c5b496f8ae429d3076ee616fa4c431ddd8e32f3b15fb"
+    },
+    {
+      "id": "LEM-2026-12-10-903500532",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15487",
+      "name": "mask_iou_gap_accepted",
+      "statement": "Acceptance step monotonicity tau <= m - mp => mp + tau <= m for iterative 3D segmentation IoU over Int.",
+      "verifier": "contributions/2026-12-10_aha3d_agentic_real2sim/verify_aha3d_agentic_real2sim.py",
+      "lean_file": "contributions/2026-12-10_aha3d_agentic_real2sim/Aha3dAgenticReal2Sim.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "cbe81993ed7ba89f9a6382c8cd27d0e0faab290200422ba553dc2a2b4f7105ca"
+    },
+    {
+      "id": "LEM-2026-12-10-183417676",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15486",
+      "name": "zero_gate_preserves_frozen",
+      "statement": "Exact zero-initialization identity z + 0 * ca = z preserving frozen 4D reconstruction backbone features over Int.",
+      "verifier": "contributions/2026-12-10_crossbow_cross_gated_4d/verify_crossbow_cross_gated_4d.py",
+      "lean_file": "contributions/2026-12-10_crossbow_cross_gated_4d/CrossbowCrossGated4d.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "bf27964a03888319667187c3a975597681e2d2427263af93f7ced45ce9f7534b"
+    },
+    {
+      "id": "LEM-2026-12-10-794604414",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15485",
+      "name": "flow_euler_exact_recovery",
+      "statement": "Exact single-step rectified flow identity (om*ztilde + t*zclean) + om*(zclean - ztilde) = zclean under t + om = 1 over Int.",
+      "verifier": "contributions/2026-12-10_diff3r_cross_view_flow/verify_diff3r_cross_view_flow.py",
+      "lean_file": "contributions/2026-12-10_diff3r_cross_view_flow/Diff3rCrossViewFlow.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "bb3a059d5ec8670c526ac580fb5562bbc877a3978ec5ad7ab2fc4a6d46d78666"
+    },
+    {
+      "id": "LEM-2026-12-10-875386332",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15484",
+      "name": "ore_quadratic_amgm_identity",
+      "statement": "Exact Ore-degree quadratic load identity 4*(d*(th - d)) + (th - 2*d)*(th - 2*d) = th*th yielding 4*d*(th-d) <= th^2 over Int.",
+      "verifier": "contributions/2026-12-10_ore_degree_bipartite_coloring/verify_ore_degree_bipartite_coloring.py",
+      "lean_file": "contributions/2026-12-10_ore_degree_bipartite_coloring/OreDegreeBipartiteColoring.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "42194e7690ece249189e59d14632c54e44dd5c5e0a805cd5561e438079b8fd03"
+    },
+    {
+      "id": "LEM-2026-12-10-662628567",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15483",
+      "name": "additive_garbling_reconstruct",
+      "statement": "Exact PSM share reconstruction (d0 + c*u) + d1 + d2 = c*u under zero-sum randomness mask d0 + d1 + d2 = 0 over Int.",
+      "verifier": "contributions/2026-12-10_quasipoly_psm_pir_ldc/verify_quasipoly_psm_pir_ldc.py",
+      "lean_file": "contributions/2026-12-10_quasipoly_psm_pir_ldc/QuasipolyPsmPirLdc.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d2405f6a5ff7f68c42bdf7975d7282cff1ff79dc59adf9da7bad74e9b54707f4"
     }
   ],
-  "updated_at": "2026-12-10T16:14:52Z",
-  "total_lemmas": 54853
+  "updated_at": "2026-12-10T16:21:21Z",
+  "total_lemmas": 54858
 }
