@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T14:08:16Z",
+  "updated_utc": "2026-12-10T14:14:15Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -270383,8 +270383,73 @@
       "certificate_sha256": "ac1a81a3a1a5568d12901037995f8bea681f5fc0c3c0941066d355f1e10aa59c",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28296",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08581",
+      "title": "EdgeWAM: An Efficient One-Step World Action Model for Low-Cost Edge Device Manipulation",
+      "domain": "Robotics / Computer Vision (cs.RO; cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_edgewam_action_model/NOTE.md",
+      "summary": "Verifies normalized joint-limit affine bijection q_j = q_min + ((a_j+1)/2)*(q_max-q_min) with L1 position error e_pos = 1/6, SO(3) chordal sin^2(theta/2) = 1/2 <= 1, and masked spatial loss L_spatial = 1/6 (eq:spatial_loss). Py ALL PASS (0e7a9d7b9cb2) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "0e7a9d7b9cb23151edd521d2f757fec9938559f4a4dbe7bb93afac7bf8a00198",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28297",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08576",
+      "title": "fast_sddp: A Fast and Reliable Open-Source SDDP Library for Markovian Stochastic Programs",
+      "domain": "Optimization / Mathematical Software (math.OC; cs.MS)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_fast_sddp_stochastic_dp/NOTE.md",
+      "summary": "Verifies SDDP concave tangent cut upper envelope V_bar(x) >= V(x) with gap 1/4 at x=3/2 (eq:cuts, eq:new_cut), exact path surrogate telescoping sum z = 10 (lem:telescope), and Markovian expected continuation value V_post = 13 (eq:post_decision). Py ALL PASS (44518aae3206) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "44518aae320607f3987cca4437136832db925ba19d46bc03e9e720458b290588",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28298",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08570",
+      "title": "Learning to imagine the engagement: a world model for planning asset defense under partial observability",
+      "domain": "Artificial Intelligence (cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_pomdp_asset_defense/NOTE.md",
+      "summary": "Verifies exact POMDP Bayes filter propagation b1 = [13/69, 56/69] with evidence normalization Z = 69/200, expected defense utility J = -18, and Bayesian attack-belief concentration 56/69 > 7/20. Py ALL PASS (ce5d4b3cce5e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ce5d4b3cce5ec65ca8825497ff42adebc28e39e1e42a925a5b82c61c97357a0b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28299",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08569",
+      "title": "Geometrothermodynamics and thermodynamic topology of the Kerr-Bertotti-Robinson black hole",
+      "domain": "General Relativity and Quantum Cosmology (gr-qc)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_kerr_br_geometrothermo/NOTE.md",
+      "summary": "Verifies Kerr-Bertotti-Robinson algebraic invariant identity P_0 = 1 + B^2*(m^2*I_2/I_1^2 - a^2) == I_2*(I_1^2 + B^2*m^2)/I_1^2, sub-extremal horizon domain A_2 > 0 & m^2*I_2 > a^2*I_1^2 (eq:domain), and extremal area factor 425/116 (eq:ext, eq:S). Py ALL PASS (e25dcadfaa4e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e25dcadfaa4ebd2df5ff9c0b36819ad28f1968244f8bbc5db38eb72ee04d78f6",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28300",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08568",
+      "title": "Escaping Policy Contraction: Contraction-Aware PPO (CaPPO) for Stable Language Model Fine-Tuning",
+      "domain": "Machine Learning (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_cappo_policy_contraction/NOTE.md",
+      "summary": "Verifies exact MGDA min-norm common descent g_hat = [1/2, 3/2] with <g_hat, g_r> = <g_hat, g_e> = ||g_hat||^2 = 5/2 > 0 (eq:mgda, eq:pareto-stationarity), clipped PPO surrogate bounds (eq:ppo), and clamped EMA entropy multiplier beta_next = 7/20 (eq:H, eq:Beta). Py ALL PASS (7556f89e5197) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "7556f89e51973029b9cf3a85a8eca6131837ddfb474ee77b4ea5d2622ef34828",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T14:08:16Z",
-  "total_opportunities": 28427
+  "updated_at": "2026-12-10T14:14:15Z",
+  "total_opportunities": 28432
 }

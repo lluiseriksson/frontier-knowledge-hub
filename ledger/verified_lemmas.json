@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T14:08:16Z",
+  "updated_utc": "2026-12-10T14:14:15Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -600619,8 +600619,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "ac1a81a3a1a5568d12901037995f8bea681f5fc0c3c0941066d355f1e10aa59c"
+    },
+    {
+      "id": "LEM-2026-12-10-235605554",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08581",
+      "name": "action_affine_right_endpoint",
+      "statement": "Exact endpoint recovery 2*qmin + (1 + 1)*(qmax - qmin) = 2*qmax for normalized robot action mapping over Int.",
+      "verifier": "contributions/2026-12-10_edgewam_action_model/verify_edgewam_action_model.py",
+      "lean_file": "contributions/2026-12-10_edgewam_action_model/EdgewamActionModel.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0e7a9d7b9cb23151edd521d2f757fec9938559f4a4dbe7bb93afac7bf8a00198"
+    },
+    {
+      "id": "LEM-2026-12-10-472074006",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08576",
+      "name": "concave_tangent_upper_bound",
+      "statement": "Exact quadratic tangent majorization excess (-xk^2 + 4*xk + 1) + (-2*xk + 4)*(x - xk) - (-x^2 + 4*x + 1) = (x - xk)^2 over Int.",
+      "verifier": "contributions/2026-12-10_fast_sddp_stochastic_dp/verify_fast_sddp_stochastic_dp.py",
+      "lean_file": "contributions/2026-12-10_fast_sddp_stochastic_dp/FastSddpStochasticDp.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "44518aae320607f3987cca4437136832db925ba19d46bc03e9e720458b290588"
+    },
+    {
+      "id": "LEM-2026-12-10-588694566",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08570",
+      "name": "bayes_evidence_positive",
+      "statement": "Positivity of discrete Bayes normalization evidence o0*b0 + o1*b1 > 0 under positive prior-likelihood term over Int.",
+      "verifier": "contributions/2026-12-10_pomdp_asset_defense/verify_pomdp_asset_defense.py",
+      "lean_file": "contributions/2026-12-10_pomdp_asset_defense/PomdpAssetDefense.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ce5d4b3cce5ec65ca8825497ff42adebc28e39e1e42a925a5b82c61c97357a0b"
+    },
+    {
+      "id": "LEM-2026-12-10-972273875",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08569",
+      "name": "p0_invariant_polynomial_identity",
+      "statement": "Exact polynomial identity i1^2 - ba*i1^2 + bm*i2 = i2*(i1^2 + bm) for Kerr-BR magnetic invariants over Int.",
+      "verifier": "contributions/2026-12-10_kerr_br_geometrothermo/verify_kerr_br_geometrothermo.py",
+      "lean_file": "contributions/2026-12-10_kerr_br_geometrothermo/KerrBrGeometrothermo.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e25dcadfaa4ebd2df5ff9c0b36819ad28f1968244f8bbc5db38eb72ee04d78f6"
+    },
+    {
+      "id": "LEM-2026-12-10-693080252",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08568",
+      "name": "clip_advantage_neg_bound",
+      "statement": "Negative-advantage PPO ratio clipping inequality r*a <= c*a for c <= r and a <= 0 over Int.",
+      "verifier": "contributions/2026-12-10_cappo_policy_contraction/verify_cappo_policy_contraction.py",
+      "lean_file": "contributions/2026-12-10_cappo_policy_contraction/CappoPolicyContraction.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "7556f89e51973029b9cf3a85a8eca6131837ddfb474ee77b4ea5d2622ef34828"
     }
   ],
-  "updated_at": "2026-12-10T14:08:16Z",
-  "total_lemmas": 53868
+  "updated_at": "2026-12-10T14:14:15Z",
+  "total_lemmas": 53873
 }
