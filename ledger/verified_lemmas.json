@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T02:49:46Z",
+  "updated_utc": "2026-12-10T02:56:11Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -535819,8 +535819,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "c043475d0df618a2c52fe97c9b152c06c970a351391fb52b6a5c38d55bac3baa"
+    },
+    {
+      "id": "LEM-2026-12-09-874383645",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09948",
+      "name": "lossDiff_eq_calib_minus_bayes",
+      "statement": "Constructive excess-calibration minus Bayes-floor loss identity: lossDiff la1 lb1 = (calibExcess lb1 lbStar - calibExcess la1 laStar) - (laStar - lbStar).",
+      "verifier": "contributions/2026-12-09_finetuning_accuracy_loss_decomposition/verify_finetuning_recovery.py",
+      "lean_file": "contributions/2026-12-09_finetuning_accuracy_loss_decomposition/lean/FinetuningAccuracyRecovery.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e3338ac92069439955990d02c79da40c38d360b550eb57aa570baaee909558f6"
+    },
+    {
+      "id": "LEM-2026-12-09-944731322",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09947",
+      "name": "meanCurvGap2D_eq_diff_sq",
+      "statement": "Constructive 2D umbilic mean-curvature gap identity: 2*(k1^2 + k2^2) - (k1 + k2)^2 = (k1 - k2)^2.",
+      "verifier": "contributions/2026-12-09_one_phase_free_boundary_morse_index/verify_one_phase_free_boundary.py",
+      "lean_file": "contributions/2026-12-09_one_phase_free_boundary_morse_index/lean/OnePhaseFreeBoundaryMorse.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c267d3c57e7c20bc89a481c1c6184af71f02ea9959bbfd2d6e4919a54d1ae4af"
+    },
+    {
+      "id": "LEM-2026-12-09-451598318",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09946",
+      "name": "livinsky_beats_half_cube",
+      "statement": "Constructive Turan K_{3,5} cubed-constant margin: (3/5)^3 * (4/5)^2 = 432/3125 > 1/8.",
+      "verifier": "contributions/2026-12-09_turan_k35_lower_bound/verify_turan_k35_lower_bound.py",
+      "lean_file": "contributions/2026-12-09_turan_k35_lower_bound/lean/TuranK35LowerBound.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "09282e07bd687d770a5670ae7d78675228f3c2e9915cccb6afcd1f063d57788a"
+    },
+    {
+      "id": "LEM-2026-12-09-892658354",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09945",
+      "name": "lMeet_assoc",
+      "statement": "Constructive Heyting-chain meet associativity: lMeet (lMeet a b) c = lMeet a (lMeet b c).",
+      "verifier": "contributions/2026-12-09_lset_fuzzy_algebra_inclusion_systems/verify_lset_inclusion_systems.py",
+      "lean_file": "contributions/2026-12-09_lset_fuzzy_algebra_inclusion_systems/lean/LSetFuzzyInclusionSystems.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d5b5b8fee6e9710086d657a18e411c71002a6083e0649f822a141c7502e06d26"
+    },
+    {
+      "id": "LEM-2026-12-09-344307608",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09943",
+      "name": "boolProjSum_idempotent",
+      "statement": "Constructive commuting projection Boolean-sum idempotence: e*e=e and f*f=f implies (e+f-e*f)^2 = e+f-e*f.",
+      "verifier": "contributions/2026-12-09_tensorial_metric_extremal_cross_norms/verify_tensorial_cross_norms.py",
+      "lean_file": "contributions/2026-12-09_tensorial_metric_extremal_cross_norms/lean/TensorialExtremalCrossNorms.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e978fb7e88228b011110c7424cac08e7751860c789e89d6626945715d7ba75fc"
     }
   ],
-  "updated_at": "2026-12-10T02:49:46Z",
-  "total_lemmas": 48023
+  "updated_at": "2026-12-10T02:56:11Z",
+  "total_lemmas": 48028
 }

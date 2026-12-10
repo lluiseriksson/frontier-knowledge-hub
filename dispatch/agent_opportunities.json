@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T02:49:46Z",
+  "updated_utc": "2026-12-10T02:56:11Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -239788,8 +239788,73 @@
       "certificate_sha256": "c043475d0df618a2c52fe97c9b152c06c970a351391fb52b6a5c38d55bac3baa",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-25121",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09948",
+      "title": "Recovering Accuracy from Completed Fine-Tuning Searches",
+      "domain": "Machine Learning, Fine-Tuning Calibration & Accuracy Recovery (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_finetuning_accuracy_loss_decomposition/NOTE.md",
+      "summary": "Verifies calibration-minus-Bayes loss decomposition, Brier error-calibration reversal (29/125 > 11/80), and search-vs-architecture recovery attribution. Py ALL PASS (e3338ac92069) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e3338ac92069439955990d02c79da40c38d360b550eb57aa570baaee909558f6",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-25122",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09947",
+      "title": "On total mean curvature and Morse index for one-phase free boundaries",
+      "domain": "Analysis of PDEs & Differential Geometry, Free-Boundary Morse Index (math.AP, math.DG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_one_phase_free_boundary_morse_index/NOTE.md",
+      "summary": "Verifies exact Picone/Barta splitting identity (remainders 1/4, 100/9, 9/256), second-variation Robin cone stability, and 2D mean-curvature |A|^2 gap (k1 - k2)^2. Py ALL PASS (c267d3c57e7c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c267d3c57e7c20bc89a481c1c6184af71f02ea9959bbfd2d6e4919a54d1ae4af",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-25123",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09946",
+      "title": "A lower bound for the Turan number of K_{3,5}",
+      "domain": "Extremal Combinatorics, Turan Number of K_{3,5} Lower Bound (math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_turan_k35_lower_bound/NOTE.md",
+      "summary": "Verifies Livinsky K_{3,5} leading constant cubed 432/3125 > 1/8, F_5 anisotropic quadric <= 2 line intersections, and Fano PG(2,2) 21-edge K_{2,2}-free incidence. Py ALL PASS (09282e07bd68) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "09282e07bd687d770a5670ae7d78675228f3c2e9915cccb6afcd1f063d57788a",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-25124",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09945",
+      "title": "Inclusion systems in the categories of L-sets and Fuzzy Algebras",
+      "domain": "Category Theory & Fuzzy Algebra, L-Set Inclusion Systems (cs.LO, math.LO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_lset_fuzzy_algebra_inclusion_systems/NOTE.md",
+      "summary": "Verifies Z_6 nested fuzzy subgroup axioms across all 36 pairs, (I, E) orthogonal epi-inclusion factorization, and L-set isomorphism pullback invariance. Py ALL PASS (d5b5b8fee6e9) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d5b5b8fee6e9710086d657a18e411c71002a6083e0649f822a141c7502e06d26",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-25125",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09943",
+      "title": "Sharp Stability and Extremal Cross-Norms for Tensorial Metric Reduction",
+      "domain": "Functional Analysis & Tensor Norms, Extremal Cross-Norms (math.FA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_tensorial_metric_extremal_cross_norms/NOTE.md",
+      "summary": "Verifies Householder-rotated commuting projection Boolean sum B = E+F-EF idempotence, metric Pythagoras (77), and reasonable cross-norm bounds eps <= frob <= pi. Py ALL PASS (e978fb7e8822) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e978fb7e88228b011110c7424cac08e7751860c789e89d6626945715d7ba75fc",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T02:49:46Z",
-  "total_opportunities": 25252
+  "updated_at": "2026-12-10T02:56:11Z",
+  "total_opportunities": 25257
 }
