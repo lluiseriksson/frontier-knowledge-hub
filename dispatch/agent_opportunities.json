@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T03:15:20Z",
+  "updated_utc": "2026-12-10T03:20:31Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -240048,8 +240048,73 @@
       "certificate_sha256": "62a167c70b9d3b00d676cebabc393bb60e9137279c6a976f50672ee3dd8c152c",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-25141",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09910",
+      "title": "Uncertainty quantification for nonlocal traffic flow: Sensitivity analysis and polynomial chaos methods",
+      "domain": "Uncertainty Quantification & Conservation Laws, Nonlocal Traffic Flow (math.NA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_nonlocal_traffic_flow_uq_pce/NOTE.md",
+      "summary": "Verifies Young L^1/L^inf nonlocal convolution conservation (mass=14/5), Legendre PCE variance Parseval identity (577/5040), and Sobol ANOVA (D_tot=1039/3600). Py ALL PASS (9f0495551bff) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "9f0495551bffa7a1483a5d1357657ba6b487f63dc2e01466cc234c4ab07aa919",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-25142",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09908",
+      "title": "Geometric class field theory and abelianized Nori fundamental gerbes",
+      "domain": "Algebraic Geometry & Arithmetic, Geometric Class Field Theory & Nori Gerbes (math.AG, math.NT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_geometric_cft_abelian_nori_gerbes/NOTE.md",
+      "summary": "Verifies Weil-restriction sequences (0 -> G_m(F_p) -> Res -> Q -> 0) over p=3,5,7,11, all 625 F_5[sqrt(2)] norm products, and Picard degree-0 additivity. Py ALL PASS (6a79325e2ed3) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "6a79325e2ed39239427b10d6d0553d4c9224890c9637436b59bb9e61f618a104",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-25143",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09906",
+      "title": "Conservation laws for stationary harmonic maps into closed manifolds and applications",
+      "domain": "Geometric PDEs & Calculus of Variations, Stationary Harmonic Maps (math.AP, math.DG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_stationary_harmonic_maps_conservation/NOTE.md",
+      "summary": "Verifies exact Shatah S^2 current reconstruction sum_a u^a J^{ab} = p^b, discrete curl-grad zero residual on 4x4 grid, and normal multiplier (17/4). Py ALL PASS (150600664c4a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "150600664c4a14b09fe63b292933317f0e766d1aab5b7c0684233cd22d600244",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-25144",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09902",
+      "title": "Cyclic-Colors Tower of Hanoi",
+      "domain": "Combinatorics & Graph Algorithms, Cyclic-Colors Tower of Hanoi (math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_cyclic_colors_tower_of_hanoi/NOTE.md",
+      "summary": "Verifies coupled cyclic Hanoi recurrences (x_n=[0,2,4,12,32,88]), exact 3^n BFS shortest paths ([1,5,15] / [2,7,21]), and 2^{floor((n+1)/2)} divisibility. Py ALL PASS (88c4384c93c1) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "88c4384c93c11670c922d977fa12a314acae121b2a519f7ae04a1e8733ebf8bc",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-25145",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09900",
+      "title": "Matrices with prescribed boundaries of their numerical ranges and sinusoidal spirals",
+      "domain": "Operator Theory & Algebraic Curves, Numerical Ranges & Sinusoidal Spirals (math.FA, math.RA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_numerical_range_sinusoidal_spirals/NOTE.md",
+      "summary": "Verifies projective spiral duality D(q) = -q/(q+1) involution, Jordan-2 Kippenhahn circle boundary det=0 (interior 119/144), and Jordan-3 minpoly (tr(M^2)=1). Py ALL PASS (4127f547f633) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "4127f547f633f0651901855f2097cb03a8eb3e5c2a13ce6775116f0b4a2f25ca",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T03:15:20Z",
-  "total_opportunities": 25272
+  "updated_at": "2026-12-10T03:20:31Z",
+  "total_opportunities": 25277
 }

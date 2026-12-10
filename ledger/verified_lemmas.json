@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T03:15:20Z",
+  "updated_utc": "2026-12-10T03:20:31Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -536059,8 +536059,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "62a167c70b9d3b00d676cebabc393bb60e9137279c6a976f50672ee3dd8c152c"
+    },
+    {
+      "id": "LEM-2026-12-09-392676942",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09910",
+      "name": "fluxStep_periodic_3",
+      "statement": "Constructive 3-cell discrete conservation law: periodic flux differences telescope cleanly to preserve total mass.",
+      "verifier": "contributions/2026-12-09_nonlocal_traffic_flow_uq_pce/verify_nonlocal_traffic_uq.py",
+      "lean_file": "contributions/2026-12-09_nonlocal_traffic_flow_uq_pce/lean/NonlocalTrafficFlowUQ.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9f0495551bffa7a1483a5d1357657ba6b487f63dc2e01466cc234c4ab07aa919"
+    },
+    {
+      "id": "LEM-2026-12-09-412927876",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09908",
+      "name": "frobNorm_mul",
+      "statement": "Constructive quadratic Frobenius norm multiplicativity: frobNorm d (frobMulRe d a1 b1 a2 b2) (frobMulIm a1 b1 a2 b2) = frobNorm d a1 b1 * frobNorm d a2 b2.",
+      "verifier": "contributions/2026-12-09_geometric_cft_abelian_nori_gerbes/verify_geometric_cft_nori.py",
+      "lean_file": "contributions/2026-12-09_geometric_cft_abelian_nori_gerbes/lean/GeometricCFTNori.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6a79325e2ed39239427b10d6d0553d4c9224890c9637436b59bb9e61f618a104"
+    },
+    {
+      "id": "LEM-2026-12-09-555520668",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09906",
+      "name": "shatahRecon3_on_unit_tangent",
+      "statement": "Constructive Shatah sphere gradient reconstruction: |u|^2 = 1 and <u, p> = 0 implies shatahRecon3 u1 u2 u3 p1 p2 p3 = p1.",
+      "verifier": "contributions/2026-12-09_stationary_harmonic_maps_conservation/verify_harmonic_conservation.py",
+      "lean_file": "contributions/2026-12-09_stationary_harmonic_maps_conservation/lean/HarmonicMapConservation.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "150600664c4a14b09fe63b292933317f0e766d1aab5b7c0684233cd22d600244"
+    },
+    {
+      "id": "LEM-2026-12-09-241491652",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09902",
+      "name": "cyclicD_from_rec_0N2",
+      "statement": "Constructive cyclic Hanoi recurrence identity: 2 * cyclicD xn xnm1 + xn + 1 = cyclicD (cyclicStep xn xnm1) xn.",
+      "verifier": "contributions/2026-12-09_cyclic_colors_tower_of_hanoi/verify_cyclic_hanoi.py",
+      "lean_file": "contributions/2026-12-09_cyclic_colors_tower_of_hanoi/lean/CyclicColorsHanoi.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "88c4384c93c11670c922d977fa12a314acae121b2a519f7ae04a1e8733ebf8bc"
+    },
+    {
+      "id": "LEM-2026-12-09-876667153",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09900",
+      "name": "spiralDual_involutive_den",
+      "statement": "Constructive sinusoidal spiral duality denominator identity: spiralDualNum qNum + spiralDualDen qNum qDen = qDen.",
+      "verifier": "contributions/2026-12-09_numerical_range_sinusoidal_spirals/verify_numerical_range_spirals.py",
+      "lean_file": "contributions/2026-12-09_numerical_range_sinusoidal_spirals/lean/NumericalRangeSpirals.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "4127f547f633f0651901855f2097cb03a8eb3e5c2a13ce6775116f0b4a2f25ca"
     }
   ],
-  "updated_at": "2026-12-10T03:15:20Z",
-  "total_lemmas": 48043
+  "updated_at": "2026-12-10T03:20:31Z",
+  "total_lemmas": 48048
 }
