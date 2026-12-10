@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T07:40:43Z",
+  "updated_utc": "2026-12-10T07:45:51Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -254468,8 +254468,73 @@
       "certificate_sha256": "04811fa7ee9d2509ceb361f0b8141166d89dfcc53e513c9145f3ad6c67890610",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26661",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09415",
+      "title": "CoTaP: Co-Evolving Tools and Policy for Medical VLM Agents",
+      "domain": "Multimodal Agent Learning & Policy Co-Evolution (cs.LG; cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_cotap_coevolving_tools/NOTE.md",
+      "summary": "Verifies AM-GM pilot rollout weight bound w = lam*gamma*p/(p+gamma)^2 <= lam/4 eq:pilot_weight, zero-mean GRPO advantage conservation eq:grpo_advantage / eq:pooled_advantage, and positive tool admission gates eq:tool_gate. Py ALL PASS (c6d53e2aa349) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c6d53e2aa349ca1899a825299a5e73497e68ed0d180e9ad89080a95eea3a2b3b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26662",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09410",
+      "title": "Line-transitive linear spaces and Suzuki groups Sz(q)",
+      "domain": "Group Theory & Finite Geometry (math.GR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_suzuki_groups_linear_spaces/NOTE.md",
+      "summary": "Verifies linear-space incidence equations and Fisher bound r >= k from b >= v eq:2.2, Suzuki cyclic Hall factorization (q - 2s + 1)(q + 2s + 1) = q^2 + 1 for q = 2s^2, and subfield involution bounds q_0^2 - q_0 + 1 < q_0^2. Py ALL PASS (be8446de02ae) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "be8446de02ae2590d368b4397a0045f7d1dc1a4519566dc67aebebc5da67f55e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26663",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09409",
+      "title": "Reasoning under Vagueness and Uncertainty: A Fuzzy Epistemic Framework",
+      "domain": "Logic in Computer Science & Epistemic Reasoning (cs.LO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_fuzzy_epistemic_vagueness/NOTE.md",
+      "summary": "Verifies threshold-to-accessibility translation C(a) <= E(s,t) lem:trans / lem:back, confidence-monotone graded Box valuations V(s, Box_a psi), Godel residuation adjunction min(x,z) <= y <-> z <= (x ->_G y), and symmetric implication consistency prop:consist. Py ALL PASS (ea577baf3805) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ea577baf380565abac3d00dfa3266778dd1f5777cf4b30fbb8a0a17a4ccb4843",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26664",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09407",
+      "title": "Graph reconstruction from the colours observed along a random walk",
+      "domain": "Probability Theory & Random-Walk Graph Reconstruction (math.PR; cs.DM; math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_random_walk_colour_reconstruction/NOTE.md",
+      "summary": "Verifies stationary edge-colour pair conservation 2|E| p(a,b) = e_{ab} eq:colour-pair-counts, length-3 colour word probability summation eq:word-sum, and n^(4/3) reconstruction threshold scaling eq:two-singletons / thm:main. Py ALL PASS (3eb1906c82c6) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "3eb1906c82c69d44053dbe1f4cdf007ca2a6bec1f30c13ba0b3f0c09e5043933",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26665",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09406",
+      "title": "An elementary proof of Thomasse's directed path conjecture",
+      "domain": "Extremal Combinatorics & Directed Graphs (math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_thomasse_directed_path/NOTE.md",
+      "summary": "Verifies Thomass\u00e9 directed-path spare budget u + a + f > 2d eq:spares, return-endpoint bound |Y| >= d - a + 2 eq:sizes, shifted-set inclusion-exclusion 2|X| = |X U (X-1)| + |X cap (X-1)| eq:shift, and regular-tournament 2d sharpness thm:main. Py ALL PASS (7e97ab388264) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "7e97ab388264ff303805fa1b1e13f069eab1750b8cf144a15b5e751c247864ad",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T07:40:43Z",
-  "total_opportunities": 26792
+  "updated_at": "2026-12-10T07:45:51Z",
+  "total_opportunities": 26797
 }

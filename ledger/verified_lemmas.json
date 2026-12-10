@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T07:40:43Z",
+  "updated_utc": "2026-12-10T07:45:51Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -567649,8 +567649,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "04811fa7ee9d2509ceb361f0b8141166d89dfcc53e513c9145f3ad6c67890610"
+    },
+    {
+      "id": "LEM-2026-12-10-520629899",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09415",
+      "name": "pilot_weight_am_gm",
+      "statement": "Constructive CoTaP pilot-weight denominator bound: 4*p*g <= (p + g)^2 over Int.",
+      "verifier": "contributions/2026-12-10_cotap_coevolving_tools/verify_cotap_tools.py",
+      "lean_file": "contributions/2026-12-10_cotap_coevolving_tools/CoTaPCoEvolvingTools.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c6d53e2aa349ca1899a825299a5e73497e68ed0d180e9ad89080a95eea3a2b3b"
+    },
+    {
+      "id": "LEM-2026-12-10-793264971",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09410",
+      "name": "suzuki_torus_factorization",
+      "statement": "Constructive Suzuki Hall cyclic factorization: (2*s^2 - 2*s + 1)*(2*s^2 + 2*s + 1) = (2*s^2)^2 + 1.",
+      "verifier": "contributions/2026-12-10_suzuki_groups_linear_spaces/verify_suzuki_linear_spaces.py",
+      "lean_file": "contributions/2026-12-10_suzuki_groups_linear_spaces/SuzukiGroupsLinearSpaces.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "be8446de02ae2590d368b4397a0045f7d1dc1a4519566dc67aebebc5da67f55e"
+    },
+    {
+      "id": "LEM-2026-12-10-987273056",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09409",
+      "name": "godel_adjunction",
+      "statement": "Constructive Godel residuation adjunction: min(x, z) <= y <-> z <= (if x <= y then z else y).",
+      "verifier": "contributions/2026-12-10_fuzzy_epistemic_vagueness/verify_fuzzy_epistemic.py",
+      "lean_file": "contributions/2026-12-10_fuzzy_epistemic_vagueness/FuzzyEpistemicVagueness.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ea577baf380565abac3d00dfa3266778dd1f5777cf4b30fbb8a0a17a4ccb4843"
+    },
+    {
+      "id": "LEM-2026-12-10-316991615",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09407",
+      "name": "threshold_cube_beats_fourth",
+      "statement": "Constructive colour-reconstruction threshold bound: n*n <= m and 1 < m imply n^4 < m^3.",
+      "verifier": "contributions/2026-12-10_random_walk_colour_reconstruction/verify_rw_colour_recon.py",
+      "lean_file": "contributions/2026-12-10_random_walk_colour_reconstruction/RandomWalkColourReconstruction.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3eb1906c82c69d44053dbe1f4cdf007ca2a6bec1f30c13ba0b3f0c09e5043933"
+    },
+    {
+      "id": "LEM-2026-12-10-250698878",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09406",
+      "name": "spares_sum_exceeds_2d",
+      "statement": "Constructive Thomasse spare budget strict excess: b < f implies 2*d < (2*d - a - b) + a + f.",
+      "verifier": "contributions/2026-12-10_thomasse_directed_path/verify_thomasse_directed_path.py",
+      "lean_file": "contributions/2026-12-10_thomasse_directed_path/ThomasseDirectedPath.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "7e97ab388264ff303805fa1b1e13f069eab1750b8cf144a15b5e751c247864ad"
     }
   ],
-  "updated_at": "2026-12-10T07:40:43Z",
-  "total_lemmas": 50898
+  "updated_at": "2026-12-10T07:45:51Z",
+  "total_lemmas": 50903
 }
