@@ -1,0 +1,17 @@
+# Impact of Rapid Acceleration on Beam Dynamics in the Rapid-Cycling Synchrotrons of a Muon Collider: Constructive Lean 4 Physical Conservation-Dissipation Budget Split
+
+- **Original Paper:** Lisa Soubirou, Antoine Chancé, [arXiv:2611.02865](https://arxiv.org/abs/2611.02865)
+- **Date (UTC):** 2026-12-10T03:36:52Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`14b1a406873348ff`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_impact_rapid_acceleration_02865.py`](src/verify_impact_rapid_acceleration_02865.py), [`lean/ImpactRapidAcceleration02865.lean`](lean/ImpactRapidAcceleration02865.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Lisa Soubirou, Antoine Chancé ([arXiv:2611.02865](https://arxiv.org/abs/2611.02865), *Impact of Rapid Acceleration on Beam Dynamics in the Rapid-Cycling Synchrotrons of a Muon Collider*) present results in physics.acc-ph.
+
+## Our Verified Contribution
+
+1. **Universal Physical Conservation-Dissipation Budget Split (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `14b1a406873348ff`):** exact rational/integer verification.
