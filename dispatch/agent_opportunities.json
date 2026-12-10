@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T14:40:48Z",
+  "updated_utc": "2026-12-10T14:45:19Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -274713,8 +274713,73 @@
       "certificate_sha256": "953d9007175415a3db9442e2557a4d2b0e0b0692174546271e775bd10a08d99c",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28766",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08503",
+      "title": "Finite-time blow-up of radial negative-energy solutions for the mass-critical biharmonic nonlinear Schrodinger equation",
+      "domain": "Analysis of PDEs (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_biharmonic_nls_blowup/NOTE.md",
+      "summary": "Verifies mass-critical scaling p = 2 + 8/N and Gagliardo-Nirenberg interpolation weight identity 4/(N+4) + N/(N+4) = 1 (lem:H2-Lq), negative-energy virial blow-up bound M_R'(t) <= 8*E(u_0) = -20 < 0 with hit time t* = 3/4 (eq:BL-intro), and Pohozaev ground-state energy zero E(Q) = 0 (eq:ground-state). Py ALL PASS (68ba97d8b5f1) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "68ba97d8b5f167997ddf0c85e9d3331a4e2ef7400409e32fed5fb03a138a7be6",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28767",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08499",
+      "title": "Information density of multimodal evidence across transportation tasks",
+      "domain": "AI / Computational Science / Machine Learning (cs.AI; cs.CE; stat.ML)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_multimodal_info_density/NOTE.md",
+      "summary": "Verifies Cohen-adjusted accuracy lift kappa = (a - 1/K)/(1 - 1/K) across [0, 1/2, 1] (eq:kappa), exact dyadic KL region density rho_i = (1/4)/(5/2) = 1/10 bits/token (eq:region), and telescoping multimodal evidence gains sum = 3 (eq:gain, eq:rho). Py ALL PASS (f76b2930f61f) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f76b2930f61fb849b1dee687d0c80e5802e5521b9e5a1d31eb8c6f354382cc67",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28768",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08489",
+      "title": "Curating Synthetic Robot Data via Replay Consistency in Learned Dynamics",
+      "domain": "Robotics (cs.RO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_replay_consistency_robot/NOTE.md",
+      "summary": "Verifies 8-DOF normalized squared replay discrepancy d_real = 9/32 >= 0 (eq:d_real), cycle-consistency rollout score e(tau) = 1/4 with top-M rank filtering (eq:cycle), and SO(3) trace chordal cosine bound (tr(Q) - 1)/2 in [-1, 1] (eq:theta). Py ALL PASS (aced39516cbd) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "aced39516cbd0d312d32797e3aafe3988a9e1a9b2b04cd9b0268dd1ae8e45d58",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28769",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08487",
+      "title": "PLAID: Patch Gaussian Latent Discriminant Modeling for Few-Shot Biometric Image Verification",
+      "domain": "Computer Vision and Pattern Recognition (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_plaid_fewshot_discriminant/NOTE.md",
+      "summary": "Verifies Bessel-corrected sample covariance positive-definiteness det = 23/4 > 0 (equ:feature_modling), pooled shrinkage within-class covariance Sigma_hat = diag(17/5, 61/25) >= lam*I (equ:winthin_class_variance), and exact shrinkage trace 146/25. Py ALL PASS (73c193d3a14b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "73c193d3a14b2e6cf15be97239be25302eb77f605691131ce742b760e8b8d1be",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28770",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08486",
+      "title": "Macro-Micro Tucker Decomposition with Adaptive Historical Dependencies for Online Traffic Prediction",
+      "domain": "Optimization and Control (math.OC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_macro_micro_tucker/NOTE.md",
+      "summary": "Verifies rank-1 3D Tucker tensor matricization equality sum rank(X_{(k)}) = 3 (thm:tucker_l20_rank_relaxed), normalized online historical simplex weights [1/2, 1/4, 1/8, 1/8] (Online:W), and exact graph Laplacian smoothness quadratic identity Tr(B^T L(K) B) = 28 >= 0 (model:Off). Py ALL PASS (bd018e22b634) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "bd018e22b634d780ff809b7c89a78079e36025d52c51c63a4a255b43c210adfc",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T14:40:48Z",
-  "total_opportunities": 28897
+  "updated_at": "2026-12-10T14:45:19Z",
+  "total_opportunities": 28902
 }

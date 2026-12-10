@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T14:40:48Z",
+  "updated_utc": "2026-12-10T14:45:19Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -610709,8 +610709,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "953d9007175415a3db9442e2557a4d2b0e0b0692174546271e775bd10a08d99c"
+    },
+    {
+      "id": "LEM-2026-12-10-352558890",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08503",
+      "name": "negative_energy_virial_drop",
+      "statement": "Positivity of negative-energy virial blow-up decay rate c = -8*e > 0 whenever e < 0 over Int.",
+      "verifier": "contributions/2026-12-10_biharmonic_nls_blowup/verify_biharmonic_nls_blowup.py",
+      "lean_file": "contributions/2026-12-10_biharmonic_nls_blowup/BiharmonicNlsBlowup.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "68ba97d8b5f167997ddf0c85e9d3331a4e2ef7400409e32fed5fb03a138a7be6"
+    },
+    {
+      "id": "LEM-2026-12-10-976806083",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08499",
+      "name": "gain_telescoping_three",
+      "statement": "Three-step telescoping log-likelihood evidence gain (l1 - l0) + (l2 - l1) + (l3 - l2) = l3 - l0 over Int.",
+      "verifier": "contributions/2026-12-10_multimodal_info_density/verify_multimodal_info_density.py",
+      "lean_file": "contributions/2026-12-10_multimodal_info_density/MultimodalInfoDensity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f76b2930f61fb849b1dee687d0c80e5802e5521b9e5a1d31eb8c6f354382cc67"
+    },
+    {
+      "id": "LEM-2026-12-10-550385333",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08489",
+      "name": "trace_so3_interval",
+      "statement": "Upper bound tr - 1 <= 2 for SO(3) rotation trace tr <= 3 over Int.",
+      "verifier": "contributions/2026-12-10_replay_consistency_robot/verify_replay_consistency_robot.py",
+      "lean_file": "contributions/2026-12-10_replay_consistency_robot/ReplayConsistencyRobot.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "aced39516cbd0d312d32797e3aafe3988a9e1a9b2b04cd9b0268dd1ae8e45d58"
+    },
+    {
+      "id": "LEM-2026-12-10-214429561",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08487",
+      "name": "centered_mean_zero_two",
+      "statement": "Exact two-sample centered patch residual cancellation (x1 - m) + (x2 - m) = 0 under x1 + x2 = 2*m over Int.",
+      "verifier": "contributions/2026-12-10_plaid_fewshot_discriminant/verify_plaid_fewshot_discriminant.py",
+      "lean_file": "contributions/2026-12-10_plaid_fewshot_discriminant/PlaidFewshotDiscriminant.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "73c193d3a14b2e6cf15be97239be25302eb77f605691131ce742b760e8b8d1be"
+    },
+    {
+      "id": "LEM-2026-12-10-326749149",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08486",
+      "name": "laplacian_dirichlet_energy_nonneg",
+      "statement": "Nonnegativity of weighted traffic-graph Laplacian Dirichlet term 0 <= k12*(b1 - b2)^2 for k12 >= 0 over Int.",
+      "verifier": "contributions/2026-12-10_macro_micro_tucker/verify_macro_micro_tucker.py",
+      "lean_file": "contributions/2026-12-10_macro_micro_tucker/MacroMicroTucker.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "bd018e22b634d780ff809b7c89a78079e36025d52c51c63a4a255b43c210adfc"
     }
   ],
-  "updated_at": "2026-12-10T14:40:48Z",
-  "total_lemmas": 54783
+  "updated_at": "2026-12-10T14:45:19Z",
+  "total_lemmas": 54788
 }
