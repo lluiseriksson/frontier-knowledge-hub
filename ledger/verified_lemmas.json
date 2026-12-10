@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T08:23:54Z",
+  "updated_utc": "2026-12-10T08:32:39Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -568069,8 +568069,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "f65077d004f54da635f99e84d6cdc996d16ae1641ef61335802c1f50c377ecf3"
+    },
+    {
+      "id": "LEM-2026-12-10-517935988",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09332",
+      "name": "ellipticity_upper",
+      "statement": "Constructive p-Laplacian ellipticity upper bound: nz2 <= S2*z2 implies S2*z2 + (p-2)*nz2 <= (p-1)*(S2*z2) for p >= 2.",
+      "verifier": "contributions/2026-12-10_cp_regularity_axial/verify_cp_regularity_axial.py",
+      "lean_file": "contributions/2026-12-10_cp_regularity_axial/CpRegularityAxial.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b3a7fa0ed87af6311fb3b29a6974ef35032e72b57432e7efe8bdc702792ce476"
+    },
+    {
+      "id": "LEM-2026-12-10-641161057",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09331",
+      "name": "kantorovich_two_eigen",
+      "statement": "Constructive Kantorovich anti-eigenvalue inequality: 4*lmin*lmax*(x+y)*(a^2*x+b^2*y) <= (lmin+lmax)^2*(a*x+b*y)^2 over Int.",
+      "verifier": "contributions/2026-12-10_common_ground_convex_spaces/verify_common_ground_convex.py",
+      "lean_file": "contributions/2026-12-10_common_ground_convex_spaces/CommonGroundConvexSpaces.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "8e0505e1f2982e734a9e88d8787e07841801e904e93572fe0511bc5fa4d7942b"
+    },
+    {
+      "id": "LEM-2026-12-10-130022336",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09330",
+      "name": "kwStar_no_zero_divisors",
+      "statement": "Constructive characteristic-2 Kantor-Williams presemifield zero-divisor freeness over GF(4): x != 0 and y != 0 implies kwStar x y != 0.",
+      "verifier": "contributions/2026-12-10_erdos_evans_welsh_semifield/verify_erdos_evans_welsh.py",
+      "lean_file": "contributions/2026-12-10_erdos_evans_welsh_semifield/ErdosEvansWelshSemifield.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "346444f7ff9934893f321334510f048bd51ddd64521f71bd1bd82e7eb92c25e3"
+    },
+    {
+      "id": "LEM-2026-12-10-294161497",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09328",
+      "name": "risingInt_at_1_pos",
+      "statement": "Constructive signless Stirling positivity: for all n : Nat, risingInt 1 n > 0.",
+      "verifier": "contributions/2026-12-10_genus_poly_bouquets_dipoles/verify_genus_poly_bouquets.py",
+      "lean_file": "contributions/2026-12-10_genus_poly_bouquets_dipoles/GenusPolyBouquetsDipoles.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9c7f43c82ebebca03ebe0510cf1f68cd767d155da7091a7fce36494e3bf770dd"
+    },
+    {
+      "id": "LEM-2026-12-10-966913712",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09326",
+      "name": "alignment_wedge_from_b",
+      "statement": "Constructive dual-rotation alignment identity: |B_+|^2 - |B_-|^2 = 2*(|B_p|^2 + |B_q|^2 - |B_-|^2) over Int.",
+      "verifier": "contributions/2026-12-10_dual_rotation_axisymmetric/verify_dual_rotation_spacetime.py",
+      "lean_file": "contributions/2026-12-10_dual_rotation_axisymmetric/DualRotationAxisymmetric.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f1d516f4e311bee24f7034578e80a340174d77bf4571e20c0ed330123756db9b"
     }
   ],
-  "updated_at": "2026-12-10T08:23:54Z",
-  "total_lemmas": 50933
+  "updated_at": "2026-12-10T08:32:39Z",
+  "total_lemmas": 50938
 }

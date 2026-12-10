@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T08:23:54Z",
+  "updated_utc": "2026-12-10T08:32:39Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -254923,8 +254923,73 @@
       "certificate_sha256": "f65077d004f54da635f99e84d6cdc996d16ae1641ef61335802c1f50c377ecf3",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26696",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09332",
+      "title": "The C^{p'}-regularity conjecture under axial symmetry",
+      "domain": "Analysis of PDEs & Degenerate Elliptic Regularity (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_cp_regularity_axial/NOTE.md",
+      "summary": "Verifies p-Laplacian Jacobian matrix uniform ellipticity |zeta|^2 <= <A_nu zeta, zeta> <= (p-1)|zeta|^2 eq: ellipticity, axial barrier negativity Phi_beta(tau) < 0 def: Phi, and Holder conjugate exponent 1/p + 1/p' = 1. Py ALL PASS (b3a7fa0ed87a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b3a7fa0ed87af6311fb3b29a6974ef35032e72b57432e7efe8bdc702792ce476",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26697",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09331",
+      "title": "Common Ground Is Convex: Agreement Across Agents' Conceptual Spaces, with Evidence from Color Naming",
+      "domain": "Computational Geometry & Cognitive Science (cs.CG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_common_ground_convex_spaces/NOTE.md",
+      "summary": "Verifies anisotropic Mahalanobis pullback ||v||_M = ||Av||_2 lem:pullback, Kantorovich anti-eigenvalue inequality (lmin+lmax)^2 (v^T M v)^2 >= 4 lmin lmax ||v||^2 ||Mv||^2 lem:antieigen, and convex Voronoi cell segment membership. Py ALL PASS (8e0505e1f298) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "8e0505e1f2982e734a9e88d8787e07841801e904e93572fe0511bc5fa4d7942b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26698",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09330",
+      "title": "A solution to the Erdos-Evans-Welsh problem",
+      "domain": "Combinatorics, Logic & Finite Semifields (math.CO; math.LO; math.RA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_erdos_evans_welsh_semifield/NOTE.md",
+      "summary": "Verifies characteristic-2 Frobenius square additivity eq:Trwpq, Kantor-Williams presemifield distributivity and zero-divisor freeness over GF(4) eq:KW / lem:KW, and affine plane line/embedding order bounds cor:orderbound. Py ALL PASS (346444f7ff99) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "346444f7ff9934893f321334510f048bd51ddd64521f71bd1bd82e7eb92c25e3",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26699",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09328",
+      "title": "Density of Genus-Polynomial Zeros for Bouquets and Dipoles",
+      "domain": "Combinatorics & Graph Genus Polynomials (math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_genus_poly_bouquets_dipoles/NOTE.md",
+      "summary": "Verifies bouquet/dipole genus recurrences F_n and Q_n prop2:1 / prop2:2 and exact inversion duality Q_n(x) = x^n F_n(-1/x^2), signless Stirling rising factorial s(n,k) eq3, and even/odd polynomial decomposition eq5. Py ALL PASS (9c7f43c82ebe) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "9c7f43c82ebebca03ebe0510cf1f68cd767d155da7091a7fce36494e3bf770dd",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26700",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09326",
+      "title": "Irreducible rank-two dual-rotation in stationary axisymmetric spacetimes",
+      "domain": "General Relativity & Differential Geometry (gr-qc)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_dual_rotation_axisymmetric/NOTE.md",
+      "summary": "Verifies Ernst complex 1-form wedge A_K ^ bar(A_K) eq:Awedge, chiral decomposition polarization sum |B_+|^2 + |B_-|^2 = 2(|B_p|^2 + |B_q|^2) eq:alignment, and alignment wedge identity eq:alignmentwedge. Py ALL PASS (f1d516f4e311) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f1d516f4e311bee24f7034578e80a340174d77bf4571e20c0ed330123756db9b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T08:23:54Z",
-  "total_opportunities": 26827
+  "updated_at": "2026-12-10T08:32:39Z",
+  "total_opportunities": 26832
 }
