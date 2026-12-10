@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T11:27:59Z",
+  "updated_utc": "2026-12-10T11:32:55Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -264623,8 +264623,73 @@
       "certificate_sha256": "4eb6bbf62d2b90baa099f245a52404d94d7e8a350e77ac1dfa373bb4e44b5c2b",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27716",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08976",
+      "title": "Transport KL: Sampler-Side Regularization for Off-Policy Language Model Reinforcement Learning",
+      "domain": "Machine Learning (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_transport_kl_sampler/NOTE.md",
+      "summary": "Verifies linear transport barycenter h_hat = h_v + xi = (h_q+h_u+h_v)/3 eq:xi/eq:thirds, positive-definite covariance Schur complement eq 17, and score-covariance identity eq:sc. Py ALL PASS (514b46eb00a2) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "514b46eb00a24b978a9834c15e553a7ff82d0c78f88dae691931cce767eff02f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27717",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08971",
+      "title": "Hilbert's Tenth Problem Over Totally Real Number Fields",
+      "domain": "Number Theory (math.NT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_hilbert_ten_totally_real/NOTE.md",
+      "summary": "Verifies Shimura-curve j-invariant squareclass identity 27j+16 = 16(X-1)(X+8)^2/(X-4)^3 eq:axis-squareclass, torsor order 144 = 6*|PGL_2(F_3)| lem:marked-datum, and Pell norm multiplicativity. Py ALL PASS (791475d9f02f) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "791475d9f02f8f6e851ddfd92ab53984f2505f558b16ecc679889424d2ad26fc",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27718",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08970",
+      "title": "The Largest Common Induced Subhypergraph of Two Random Hypergraphs with Possibly Different Parameters",
+      "domain": "Probability / Combinatorics (math.PR; math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_random_hypergraph_match/NOTE.md",
+      "summary": "Verifies m-matching enumeration |M_m| = binom(n1,m)*binom(n2,m)*m! eq:Mmsize, Bernoulli hyperedge agreement probability pq+(1-p)(1-q) frei, and matching step recurrence. Py ALL PASS (f126d2e03b6c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f126d2e03b6c99b0cfaa349d0c87174b0ce310bdd7524967ce383dcf04d9cce7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27719",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08968",
+      "title": "A Nonfinitely Based Additively Idempotent Semiring Whose Zero Extension Is Finitely Based",
+      "domain": "Group Theory / Universal Algebra (math.GR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_nonfinitely_based_semiring/NOTE.md",
+      "summary": "Verifies finite Var(B^0) basis identities eq:comm..eq:quadratic, additive idempotency x + x = x, and natural partial order x <= y <=> x + y = y antisymmetry & transitivity. Py ALL PASS (01d710e5cbf2) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "01d710e5cbf29531706f485299509dcd1c04fd7c8274b26cc596f71a5020edec",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27720",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08966",
+      "title": "Beyond Ideal Paraparticles in Superconducting Circuits",
+      "domain": "Strongly Correlated Electrons / Quantum Physics (cond-mat.str-el; quant-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_paraparticle_circuits/NOTE.md",
+      "summary": "Verifies staggered gauge conjugation symmetry U*H1(t, chi)*U^dagger = -H1(t, -chi) eq:topbottom, spectral trace vanishing at chi=0, and flavor projector idempotency eq:flavor. Py ALL PASS (409220c138ab) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "409220c138ab8d8d1cf20287f3013d9f41975813b3cf7cc88a557bc4dc107228",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T11:27:59Z",
-  "total_opportunities": 27847
+  "updated_at": "2026-12-10T11:32:55Z",
+  "total_opportunities": 27852
 }

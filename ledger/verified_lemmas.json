@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T11:27:59Z",
+  "updated_utc": "2026-12-10T11:32:55Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -589209,8 +589209,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "4eb6bbf62d2b90baa099f245a52404d94d7e8a350e77ac1dfa373bb4e44b5c2b"
+    },
+    {
+      "id": "LEM-2026-12-10-146576196",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08976",
+      "name": "cov_det_formula",
+      "statement": "Schur determinant identity (2*s2)*(2*s2 + t2) - s2^2 = 3*s2^2 + 2*s2*t2 for sampler transport covariance over Int.",
+      "verifier": "contributions/2026-12-10_transport_kl_sampler/verify_transport_kl_sampler.py",
+      "lean_file": "contributions/2026-12-10_transport_kl_sampler/TransportKlSampler.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "514b46eb00a24b978a9834c15e553a7ff82d0c78f88dae691931cce767eff02f"
+    },
+    {
+      "id": "LEM-2026-12-10-763002746",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08971",
+      "name": "axis_squareclass_identity",
+      "statement": "Cleared Shimura j-invariant identity 27*x^2 + (x - 4)^3 = (x - 1)*(x + 8)^2 over Int.",
+      "verifier": "contributions/2026-12-10_hilbert_ten_totally_real/verify_hilbert_ten_totally_real.py",
+      "lean_file": "contributions/2026-12-10_hilbert_ten_totally_real/HilbertTenTotallyReal.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "791475d9f02f8f6e851ddfd92ab53984f2505f558b16ecc679889424d2ad26fc"
+    },
+    {
+      "id": "LEM-2026-12-10-957558993",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08970",
+      "name": "matching_agreement_centered",
+      "statement": "Exact random hyperedge agreement identity 2*(p*q + (1-p)*(1-q)) = 1 + (2*p-1)*(2*q-1) over Int.",
+      "verifier": "contributions/2026-12-10_random_hypergraph_match/verify_random_hypergraph_match.py",
+      "lean_file": "contributions/2026-12-10_random_hypergraph_match/RandomHypergraphMatch.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f126d2e03b6c99b0cfaa349d0c87174b0ce310bdd7524967ce383dcf04d9cce7"
+    },
+    {
+      "id": "LEM-2026-12-10-678753669",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08968",
+      "name": "bool_ai_quadratic_absorb",
+      "statement": "Constructive proof of quadratic ai-semiring absorption ((x && y) || (x && x) || (y && y)) = ((x && x) || (y && y)) over Bool.",
+      "verifier": "contributions/2026-12-10_nonfinitely_based_semiring/verify_nonfinitely_based_semiring.py",
+      "lean_file": "contributions/2026-12-10_nonfinitely_based_semiring/NonfinitelyBasedSemiring.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "01d710e5cbf29531706f485299509dcd1c04fd7c8274b26cc596f71a5020edec"
+    },
+    {
+      "id": "LEM-2026-12-10-919544919",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08966",
+      "name": "particle_hole_spectral_trace_zero",
+      "statement": "Spectral particle-hole trace mirror cancellation (c1 + c2) + (-c1 + -c2) = 0 over Int.",
+      "verifier": "contributions/2026-12-10_paraparticle_circuits/verify_paraparticle_circuits.py",
+      "lean_file": "contributions/2026-12-10_paraparticle_circuits/ParaparticleCircuits.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "409220c138ab8d8d1cf20287f3013d9f41975813b3cf7cc88a557bc4dc107228"
     }
   ],
-  "updated_at": "2026-12-10T11:27:59Z",
-  "total_lemmas": 52843
+  "updated_at": "2026-12-10T11:32:55Z",
+  "total_lemmas": 52848
 }
