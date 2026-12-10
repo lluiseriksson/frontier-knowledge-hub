@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T11:02:38Z",
+  "updated_utc": "2026-12-10T11:07:51Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -588909,8 +588909,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "f4e6a68c6312640ea054837ef3842158d90a11b3fc07ea75b9577919e895774d"
+    },
+    {
+      "id": "LEM-2026-12-10-290223293",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09036",
+      "name": "cauchy_schwarz_two",
+      "statement": "Two-query Cauchy-Schwarz upper bound (b1 + b2)^2 <= 2*(b1^2 + b2^2) for quantum O2H amplitude accumulation over Int.",
+      "verifier": "contributions/2026-12-10_quantum_concat_pseudorandom/verify_quantum_concat_pseudorandom.py",
+      "lean_file": "contributions/2026-12-10_quantum_concat_pseudorandom/QuantumConcatPseudorandom.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "8c2af8a9b969cf1f587deeeec92c316e0c0b8cc4d678d36d7d9fd87e99be679f"
+    },
+    {
+      "id": "LEM-2026-12-10-421562516",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09033",
+      "name": "vector_norm_sq_triangle_cleared",
+      "statement": "2D Euclidean squared-norm triangle inequality ||a + b||^2 <= 2*(||a||^2 + ||b||^2) for BKP dipole impact vectors over Int.",
+      "verifier": "contributions/2026-12-10_odderon_diffractive_dipole/verify_odderon_diffractive_dipole.py",
+      "lean_file": "contributions/2026-12-10_odderon_diffractive_dipole/OdderonDiffractiveDipole.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e5b227f82c10f74024c52311e3ddd1f0fdab4c2ca10c4b04f662b9a3880ec925"
+    },
+    {
+      "id": "LEM-2026-12-10-107645055",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09031",
+      "name": "adjacent_swap_work_diff",
+      "statement": "Exact guard-chain expected work swap difference (c2 + c1*(1-p2)) - (c1 + c2*(1-p1)) = c2*p1 - c1*p2 over Int.",
+      "verifier": "contributions/2026-12-10_trust_guarded_forwarding/verify_trust_guarded_forwarding.py",
+      "lean_file": "contributions/2026-12-10_trust_guarded_forwarding/TrustGuardedForwarding.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ed8a2db4eff927f6513c95fafe83da52c17540ad34db98bf62ca95a002b7c7f1"
+    },
+    {
+      "id": "LEM-2026-12-10-959466672",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09028",
+      "name": "madiman_barron_slack_nonneg",
+      "statement": "Subset-sum entropy bound implication hAvg <= hFull when hFull + gap = hAvg and gap <= 0 over Int.",
+      "verifier": "contributions/2026-12-10_tao_discrete_epi/verify_tao_discrete_epi.py",
+      "lean_file": "contributions/2026-12-10_tao_discrete_epi/TaoDiscreteEPI.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3014584c20a8c2a92b72cfeb64adec38215046d878df77243fcb1e9640e7bf2e"
+    },
+    {
+      "id": "LEM-2026-12-10-844302684",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09026",
+      "name": "kirchhoff_single_edge_quad",
+      "statement": "Kirchhoff graph-Laplacian edge quadratic form x1*(x1 - x2) + x2*(x2 - x1) = (x1 - x2)^2 over Int.",
+      "verifier": "contributions/2026-12-10_protein_frustration_mech/verify_protein_frustration_mech.py",
+      "lean_file": "contributions/2026-12-10_protein_frustration_mech/ProteinFrustrationMech.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ed39c7a200b3218d60da0ced1041f9cbede649cf5b125f8729ea5e0cd2c68f2c"
     }
   ],
-  "updated_at": "2026-12-10T11:02:38Z",
-  "total_lemmas": 52818
+  "updated_at": "2026-12-10T11:07:51Z",
+  "total_lemmas": 52823
 }

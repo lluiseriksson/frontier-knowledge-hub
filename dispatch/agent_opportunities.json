@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T11:02:38Z",
+  "updated_utc": "2026-12-10T11:07:51Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -264298,8 +264298,73 @@
       "certificate_sha256": "f4e6a68c6312640ea054837ef3842158d90a11b3fc07ea75b9577919e895774d",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27691",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09036",
+      "title": "Quantum Pseudorandomness of Concatenation-Keyed Permutation-based Functions",
+      "domain": "Cryptography and Security (cs.CR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_quantum_concat_pseudorandom/NOTE.md",
+      "summary": "Verifies compressed permutation oracle marked-set average (M/N) eq:owth-avg, Cauchy-Schwarz O2H bound eq:bad-cond, and XOR involution symmetry eq:sym-lambda. Py ALL PASS (8c2af8a9b969) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "8c2af8a9b969cf1f587deeeec92c316e0c0b8cc4d678d36d7d9fd87e99be679f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27692",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09033",
+      "title": "Searching for the Odderon in Diffractive pi+pi- Production",
+      "domain": "High Energy Physics - Phenomenology (hep-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_odderon_diffractive_dipole/NOTE.md",
+      "summary": "Verifies C-even Pomeron P_{12} and C-odd Odderon O_{12} dipole decomposition eq:dipole, zero Pomeron-Odderon cross interference, and BKP kernel positivity/scaling. Py ALL PASS (e5b227f82c10) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e5b227f82c10f74024c52311e3ddd1f0fdab4c2ca10c4b04f662b9a3880ec925",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27693",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09031",
+      "title": "Congestion-Aware and Trust-Guarded Forwarding for Smartphone Mesh Networks: Design and Field Evaluation",
+      "domain": "Networking and Internet Architecture (cs.NI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_trust_guarded_forwarding/NOTE.md",
+      "summary": "Verifies guard-chain work eq:work adjacent-swap Smith-ratio identity thm:optimality, equal-probability cost tie-breaking, and amplification bound eq:amplification. Py ALL PASS (ed8a2db4eff9) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ed8a2db4eff927f6513c95fafe83da52c17540ad34db98bf62ca95a002b7c7f1",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27694",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09028",
+      "title": "Quantitative Stability for Tao's Entropy Power Inequality in Z^d",
+      "domain": "Information Theory / Probability (cs.IT; math.PR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_tao_discrete_epi/NOTE.md",
+      "summary": "Verifies Madiman-Barron uniform r-cover counting sum |A| = r*n eq:discreteMB, exact discrete convolution variance additivity thm:discrete_estimate, and uniform-smoothing variance shift. Py ALL PASS (3014584c20a8) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "3014584c20a8c2a92b72cfeb64adec38215046d878df77243fcb1e9640e7bf2e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27695",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09026",
+      "title": "The Mechanical Signature of Energetic Frustration in Proteins",
+      "domain": "Biomolecules / Physics (q-bio.BM; physics.bio-ph; physics.comp-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_protein_frustration_mech/NOTE.md",
+      "summary": "Verifies GNM Kirchhoff quadratic form x^T Gamma x = sum (x_i - x_j)^2 eq:gnm_cov, cutoff extension Loewner monotonicity eq:extended/eq:energy_bound, and ESM 19-vs-20 identity eq:esm. Py ALL PASS (ed39c7a200b3) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ed39c7a200b3218d60da0ced1041f9cbede649cf5b125f8729ea5e0cd2c68f2c",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T11:02:38Z",
-  "total_opportunities": 27822
+  "updated_at": "2026-12-10T11:07:51Z",
+  "total_opportunities": 27827
 }
