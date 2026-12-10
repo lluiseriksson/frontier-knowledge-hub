@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T05:45:33Z",
+  "updated_utc": "2026-12-10T05:52:19Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -249488,8 +249488,73 @@
       "certificate_sha256": "6ec03130e0a3c97933f2742831ec06efd4321869a7a36d0c712113f2fc937ac",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26141",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09594",
+      "title": "MedSegHarness: A Harness for Direct and Interactive Cardiac Segmentation with Slice and Phase Context",
+      "domain": "Computer Vision & Medical Image Analysis (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_medsegharness_cardiac_context/NOTE.md",
+      "summary": "Verifies slice-phase neighborhood topology C_*, exact affine viewport-to-native pixel mapping invertibility & center conservation, Dice-Jaccard bijection J = D/(2 - D), and error decomposition. Py ALL PASS (6cc8251617b5) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "6cc8251617b54e6fdc2ec3c07964e92c93d8e6676251ee50ebb0914d58f52166",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26142",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09593",
+      "title": "Does world economic growth add wealth? A ledger of the market, nature, the future and knowledge",
+      "domain": "Macroeconomics & Sustainable Growth Accounting (econ.GN)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_world_growth_wealth_ledger/NOTE.md",
+      "summary": "Verifies productivity residual splitting g(A_t) = g(TFP_t) - gamma*(g(E_t) - g(X_t)), directional monotonicity S-cor:sign, Arrow wealth-ledger conservation, shadow price p* = M/G, and balanced R&D perpetual inventory. Py ALL PASS (403b609ecb96) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "403b609ecb9631d4008b67bcc35ddd4eddb50d4a4c12fbf837c332e2c17e6c20",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26143",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09583",
+      "title": "The Role of Weight Decay in Training Data Reconstruction from Feature-Learning Networks",
+      "domain": "Machine Learning & Feature-Learning Theory (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_weight_decay_data_reconstruction/NOTE.md",
+      "summary": "Verifies exact weight-decay stationary fixed-point equivalence u - ubar = grad G_mu(u), orthonormal subspace discrepancy Pythagorean split D_S(x) in [0, 1], and Wedin subspace acceptance margin eta + tau < gamma. Py ALL PASS (4bd90fbdf5eb) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "4bd90fbdf5eb4524e843c916dc52fd476072442cf2b22bd8fd5cbaa1b63e2e86",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26144",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09582",
+      "title": "Top-down construction of lattice Boltzmann schemes for partial differential equations of second order: derivation, analysis and comparison of wave-equation schemes",
+      "domain": "Numerical Analysis & Lattice Boltzmann PDEs (math.NA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_lbm_wave_topdown/NOTE.md",
+      "summary": "Verifies L^2_w orthogonal collision contraction ||f + omega(Pf - f)||_w^2 = ||Pf||_w^2 + (1 - omega)^2 ||(I - P)f||_w^2, D1Q3 moment aliasing & theta(1 - theta)/12 dispersion, and D2Q9/D3Q19/D3Q27 fourth-order isotropy weights Q = theta/3. Py ALL PASS (408cd776ff85) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "408cd776ff8512f3d323ca790496230d50ab4e162c2b1e9ff935bc390695e8e7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26145",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09577",
+      "title": "Stable solutions of the Ginzburg--Landau equation",
+      "domain": "Analysis of Partial Differential Equations (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_ginzburg_landau_stable/NOTE.md",
+      "summary": "Verifies Ginzburg-Landau vortex radial ODE elimination rules, stress-energy Jacobian squared-Frobenius identities (eq:Z, eq:qstress), and 2x2 Sylvester negative-definiteness bounds with -1/1000 rigidity margin. Py ALL PASS (85690288f4b6) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "85690288f4b6f33cb2a9d4d4c36a7e5a10bbf719bf858909f3e39fb0cb2c1527",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T05:45:33Z",
-  "total_opportunities": 26272
+  "updated_at": "2026-12-10T05:52:19Z",
+  "total_opportunities": 26277
 }

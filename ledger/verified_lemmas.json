@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T05:45:33Z",
+  "updated_utc": "2026-12-10T05:52:19Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -556959,8 +556959,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "6ec03130e0a3c97933f2742831ec06efd4321869a7a36d0c712113f2fc937ac"
+    },
+    {
+      "id": "LEM-2026-12-10-133592776",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09594",
+      "name": "dice_ge_jacc_cross",
+      "statement": "Constructive Dice-Jaccard dominance bound: inter*(p + r) <= 2*inter*(p + r - inter) + inter*inter whenever inter <= p + r.",
+      "verifier": "contributions/2026-12-10_medsegharness_cardiac_context/verify_medseg_harness.py",
+      "lean_file": "contributions/2026-12-10_medsegharness_cardiac_context/MedSegHarnessContext.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6cc8251617b54e6fdc2ec3c07964e92c93d8e6676251ee50ebb0914d58f52166"
+    },
+    {
+      "id": "LEM-2026-12-10-575580070",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09593",
+      "name": "prod_res_rises_when_e_slower",
+      "statement": "Constructive residual growth monotonicity: when energy grows slower than inputs (gE <= gX) and g1 <= g2, gTFP - g1*(gE - gX) <= gTFP - g2*(gE - gX).",
+      "verifier": "contributions/2026-12-10_world_growth_wealth_ledger/verify_wealth_ledger.py",
+      "lean_file": "contributions/2026-12-10_world_growth_wealth_ledger/WorldGrowthWealthLedger.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "403b609ecb9631d4008b67bcc35ddd4eddb50d4a4c12fbf837c332e2c17e6c20"
+    },
+    {
+      "id": "LEM-2026-12-10-322728132",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09583",
+      "name": "pythagorean_orthogonal_decomp",
+      "statement": "Constructive subspace discrepancy Pythagorean law: orthogonal projection condition (h1-p1)*p1 + (h2-p2)*p2 = 0 implies ||h||^2 = ||p||^2 + ||h - p||^2.",
+      "verifier": "contributions/2026-12-10_weight_decay_data_reconstruction/verify_weight_decay_recon.py",
+      "lean_file": "contributions/2026-12-10_weight_decay_data_reconstruction/WeightDecayDataRecon.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "4bd90fbdf5eb4524e843c916dc52fd476072442cf2b22bd8fd5cbaa1b63e2e86"
+    },
+    {
+      "id": "LEM-2026-12-10-748239042",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09582",
+      "name": "collision_step_contraction",
+      "statement": "Constructive L^2_w collision stability: 0 <= omega <= 2 guarantees pNorm + (1 - omega)^2 * rNorm <= pNorm + rNorm.",
+      "verifier": "contributions/2026-12-10_lbm_wave_topdown/verify_lbm_wave_topdown.py",
+      "lean_file": "contributions/2026-12-10_lbm_wave_topdown/LBMWaveTopDown.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "408cd776ff8512f3d323ca790496230d50ab4e162c2b1e9ff935bc390695e8e7"
+    },
+    {
+      "id": "LEM-2026-12-10-875450257",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09577",
+      "name": "sylvester_neg_def_nonpos",
+      "statement": "Constructive 2x2 Sylvester negative-definiteness: a < 0 and b*b <= 4*a*c guarantee a*u^2 + b*u*v + c*v^2 <= 0 for all u, v : Int.",
+      "verifier": "contributions/2026-12-10_ginzburg_landau_stable/verify_gl_stable_quad.py",
+      "lean_file": "contributions/2026-12-10_ginzburg_landau_stable/GinzburgLandauStable.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "85690288f4b6f33cb2a9d4d4c36a7e5a10bbf719bf858909f3e39fb0cb2c1527"
     }
   ],
-  "updated_at": "2026-12-10T05:45:33Z",
-  "total_lemmas": 49933
+  "updated_at": "2026-12-10T05:52:19Z",
+  "total_lemmas": 49938
 }
