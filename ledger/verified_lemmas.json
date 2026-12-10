@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T04:47:22Z",
+  "updated_utc": "2026-12-10T04:53:14Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -546629,8 +546629,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "f6b7018d70dbea57f168a6bd0b5aa078340cc38879af90d7f7951cb20e0ae9a9"
+    },
+    {
+      "id": "LEM-2026-12-10-569512633",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09712",
+      "name": "unit_algebra_assoc_c",
+      "statement": "Constructive class-3 unit-algebra associativity: c-coordinate of (1+X)*((1+Y)*(1+Z)) equals ((1+X)*(1+Y))*(1+Z).",
+      "verifier": "contributions/2026-12-10_generalized_generating_graphs_p_groups/verify_generating_graphs.py",
+      "lean_file": "contributions/2026-12-10_generalized_generating_graphs_p_groups/GeneralizedGeneratingGraphs.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ecb05f8347fa921f8a308bc4ed3e13b99873d74003688972eba9edbf5231caa2"
+    },
+    {
+      "id": "LEM-2026-12-10-739672559",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09710",
+      "name": "small_dividend_dominated",
+      "statement": "Constructive transaction-cost dominance: wPost <= wCur and xi <= alpha imply wPost + (xi - alpha) - wCur <= 0.",
+      "verifier": "contributions/2026-12-10_periodic_dividend_risk_control/verify_periodic_dividend_control.py",
+      "lean_file": "contributions/2026-12-10_periodic_dividend_risk_control/PeriodicDividendRiskControl.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e0798ca8654685b9f4bf2fa646ec852e1c1f8688fb80b306de3c3c900b7261a5"
+    },
+    {
+      "id": "LEM-2026-12-10-516621648",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09707",
+      "name": "moment_exceeds_sample_gap",
+      "statement": "Constructive moment-vs-sample Lyapunov gap: momentCoeffP2 a2 bSq p - sampleExponentScaled a2 bSq 0 = p * bSq.",
+      "verifier": "contributions/2026-12-10_regime_switching_renewal_stability/verify_regime_switching_stability.py",
+      "lean_file": "contributions/2026-12-10_regime_switching_renewal_stability/RegimeSwitchingRenewalStability.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "27bc484f3799aaa113f1d8b8d0eff91279d3860cc2453a537f6c1a8ca8b4e0af"
+    },
+    {
+      "id": "LEM-2026-12-10-550483405",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09705",
+      "name": "spop_spush_inverse",
+      "statement": "Complete constructive ForNo stack-counter bijection: for every n and (s, c), spop n (spush n (s, c)) = (s, c) and spush n (spop n (s, c)) = (s, c).",
+      "verifier": "contributions/2026-12-10_forno_reversible_two_way_bijections/verify_forno_bijections.py",
+      "lean_file": "contributions/2026-12-10_forno_reversible_two_way_bijections/ForNoReversibleBijections.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6359d21104be51417baff4bbe41462918323de9764546f37a159047dd80aae06"
+    },
+    {
+      "id": "LEM-2026-12-10-575542390",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09704",
+      "name": "pmc_nlo_scale_cancellation",
+      "statement": "Constructive PMC beta_0-absorption identity: nloBetaShift r20 beta0 rhat21 r10 kappa - beta0*(rhat21 + r10*kappa) = r20.",
+      "verifier": "contributions/2026-12-10_qcd_charm_sum_rules_pmc_alphas/verify_qcd_charm_pmc.py",
+      "lean_file": "contributions/2026-12-10_qcd_charm_sum_rules_pmc_alphas/QCDCharmSumRulesPMC.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "fbec8064f7d24b6f8fa4916c48997e2bf7262a9765a462e0ab740b3e5ad6c4ef"
     }
   ],
-  "updated_at": "2026-12-10T04:47:22Z",
-  "total_lemmas": 48998
+  "updated_at": "2026-12-10T04:53:14Z",
+  "total_lemmas": 49003
 }

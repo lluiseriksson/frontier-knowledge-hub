@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T04:47:22Z",
+  "updated_utc": "2026-12-10T04:53:14Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -244898,8 +244898,73 @@
       "certificate_sha256": "f6b7018d70dbea57f168a6bd0b5aa078340cc38879af90d7f7951cb20e0ae9a9",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25651",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09712",
+      "title": "Components and Diameters of Generalized Generating Graphs",
+      "domain": "Group Theory & Combinatorics, Finite p-Group Generating Graphs (math.GR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_generalized_generating_graphs_p_groups/NOTE.md",
+      "summary": "Verifies nilpotent unit-algebra (1+X)(1+Y) associativity & exponent p in p={5,7}, cubic Lie dimension D=37 (n=3, m=2), and complete (p+1)-partite edge parity. Py ALL PASS (ecb05f8347fa) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ecb05f8347fa921f8a308bc4ed3e13b99873d74003688972eba9edbf5231caa2",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25652",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09710",
+      "title": "An Optimal Periodic Dividend and Risk Control Problem for an Insurance Company with Fixed Transaction Costs",
+      "domain": "Stochastic Optimal Control & Risk Theory, Periodic Dividend Control (math.OC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_periodic_dividend_risk_control/NOTE.md",
+      "summary": "Verifies Cram\u00e9r-Lundberg reinsurance drift eta - mu*(1-u) affinity, transaction-cost threshold dominance xi <= alpha on nondecreasing values, and quadratic volatility scaling. Py ALL PASS (e0798ca86546) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e0798ca8654685b9f4bf2fa646ec852e1c1f8688fb80b306de3c3c900b7261a5",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25653",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09707",
+      "title": "Almost sure and moment exponential stability of regime-switching diffusions with renewal-driven impulses",
+      "domain": "Stochastic Processes & Hybrid Systems, Markov-Renewal Impulses (math.PR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_regime_switching_renewal_stability/NOTE.md",
+      "summary": "Verifies volatility-induced Lyapunov exponent Lambda=-11/20 < 0 with unstable mode +1/8, exact 2x2 sampled invariant balance (2/5, 3/5), and moment-vs-sample gap p*b^2 >= 0. Py ALL PASS (27bc484f3799) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "27bc484f3799aaa113f1d8b8d0eff91279d3860cc2453a537f6c1a8ca8b4e0af",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25654",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09705",
+      "title": "An Implicit Reversible Characterization of Two-Way Bijections",
+      "domain": "Reversible Computing & Complexity Theory, ForNo Stack Automata (cs.CC, cs.LO, cs.PL)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_forno_reversible_two_way_bijections/NOTE.md",
+      "summary": "Exhaustively verifies & completely mechanizes ForNo stack-counter two-sided bijection spop_n(spush_n(s,c)) = (s,c) = spush_n(spop_n(s,c)) and full zero-garbage program inversion P; -P = Id. Py ALL PASS (6359d21104be) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "6359d21104be51417baff4bbe41462918323de9764546f37a159047dd80aae06",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25655",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09704",
+      "title": "Determination of alpha_s(M_Z) from QCD sum rules for the moments of charm-quark pseudoscalar current correlators",
+      "domain": "High Energy Particle Physics, QCD Charm Sum Rules & PMC (hep-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_qcd_charm_sum_rules_pmc_alphas/NOTE.md",
+      "summary": "Verifies QCD beta_0=(33-2*n_f)/3 across n_f=3..6, exact PMC beta_0-absorption invariance, N4LO Pade identity, and published charm-moment sums M_0=1.7050 and R_1=1.1886. Py ALL PASS (fbec8064f7d2) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "fbec8064f7d24b6f8fa4916c48997e2bf7262a9765a462e0ab740b3e5ad6c4ef",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T04:47:22Z",
-  "total_opportunities": 25782
+  "updated_at": "2026-12-10T04:53:14Z",
+  "total_opportunities": 25787
 }
