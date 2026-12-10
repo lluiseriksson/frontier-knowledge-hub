@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T10:44:05Z",
+  "updated_utc": "2026-12-10T10:50:35Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -264103,8 +264103,73 @@
       "certificate_sha256": "772c544904eeabc0146329a0955d7d16ab988f19072ba9bb0a9fec1a6cea9d78",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27676",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09063",
+      "title": "Can Dark Baryons Explain Subthreshold 99mTc Production?",
+      "domain": "High Energy Physics Phenomenology (hep-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_dark_baryon_tc/NOTE.md",
+      "summary": "Verifies exact subthreshold threshold expansion T_th(Delta) eq:thr, Mandelstam invariant match s = (M_R + 2m_n - Delta)^2, and dim-6 coupling scale G_chi = c_chi / Lambda^2 eq:lag. Py ALL PASS (e4924da42e72) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e4924da42e72f99b22b633281749680bc7ad28a4c64be433bae0ff87983efa2c",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27677",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09061",
+      "title": "Escape Times of the Elephant Random Walk: Moments, Critical Constant, and Density at the Origin",
+      "domain": "Probability Theory (math.PR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_elephant_walk_escape/NOTE.md",
+      "summary": "Verifies reflection transition symmetry lem:symmetry, martingale normalization A_{m+1} = A_m*(1+a/m) and increment bound eq:incr, and moment-exponent crossing r'/a vs 2r'+1-2a. Py ALL PASS (d59aa52a4a15) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d59aa52a4a151a783c2b7038b44141b8041c93c39b86bc8aee27c970f0c70df8",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27678",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09059",
+      "title": "Illumination of Real and Complex 1-Symmetric Convex Bodies",
+      "domain": "Metric Geometry (math.MG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_symmetric_convex_illum/NOTE.md",
+      "summary": "Verifies real and fractional illumination upper bounds 3*2^(n-2) + 1 < 2^n for n >= 4 thm:real/thm:fractional, complex universal family 2^(n+1)-1 thm:universal, and dual LP weight check. Py ALL PASS (cf2d87349000) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "cf2d87349000029260a37456dca145c412636c56c3ca8194a21ad9078e9c7e97",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27679",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09056",
+      "title": "R-Functions, Darboux Transformations, and the Universality of Spectral Surgery",
+      "domain": "Spectral Theory & Analysis of PDEs (math.SP; math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_herglotz_r_functions/NOTE.md",
+      "summary": "Verifies discrete Herglotz representation Im R(z) > 0 thm:Herglotz-representation, Darboux/Krein inversion -1/R(z) upper half-plane invariance, and closed cone property R cap (-R) = R thm:R-cone. Py ALL PASS (8cffa71b8097) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "8cffa71b80971196dc99a852d17b478c3feda9abea65932275e62314e99c89e7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27680",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09053",
+      "title": "The Maximum Degree of H-Free Process",
+      "domain": "Combinatorics (math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_hfree_process_degree/NOTE.md",
+      "summary": "Verifies strictly 2-balanced 2-density monotonicity m2(K3) < m2(K4) < m2(K5) thm1.1, root-extension trajectory invariant kappa(P, R) eq:2.6, and surplus inequality nu_P(C) >= 1 + (a-1)*beta + 8*sigma eq:2.9. Py ALL PASS (9152afa618b1) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "9152afa618b140a068bc52028b6e74588b3c33dc3309376aeb399189b8094f5e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T10:44:05Z",
-  "total_opportunities": 27807
+  "updated_at": "2026-12-10T10:50:35Z",
+  "total_opportunities": 27812
 }

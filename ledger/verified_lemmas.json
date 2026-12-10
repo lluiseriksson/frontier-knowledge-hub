@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T10:44:05Z",
+  "updated_utc": "2026-12-10T10:50:35Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -588729,8 +588729,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "772c544904eeabc0146329a0955d7d16ab988f19072ba9bb0a9fec1a6cea9d78"
+    },
+    {
+      "id": "LEM-2026-12-10-422491339",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09063",
+      "name": "threshold_quadratic_expansion",
+      "statement": "Exact dark-baryon subthreshold kinetic energy quadratic expansion in mass deficit delta over Int.",
+      "verifier": "contributions/2026-12-10_dark_baryon_tc/verify_dark_baryon_tc.py",
+      "lean_file": "contributions/2026-12-10_dark_baryon_tc/DarkBaryonTcThreshold.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e4924da42e72f99b22b633281749680bc7ad28a4c64be433bae0ff87983efa2c"
+    },
+    {
+      "id": "LEM-2026-12-10-165668644",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09061",
+      "name": "moment_exponent_identity_cleared",
+      "statement": "Exact elephant random walk escape-moment exponent gap identity r - a*(2*r + 1 - 2*a) = (1 - 2*a)*(r - a) over Int.",
+      "verifier": "contributions/2026-12-10_elephant_walk_escape/verify_elephant_walk_escape.py",
+      "lean_file": "contributions/2026-12-10_elephant_walk_escape/ElephantWalkEscape.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d59aa52a4a151a783c2b7038b44141b8041c93c39b86bc8aee27c970f0c70df8"
+    },
+    {
+      "id": "LEM-2026-12-10-436793240",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09059",
+      "name": "real_illum_beats_cube",
+      "statement": "Constructive illumination gap bound 3*k + 1 < 4*k for all k >= 4 over Nat.",
+      "verifier": "contributions/2026-12-10_symmetric_convex_illum/verify_symmetric_convex_illum.py",
+      "lean_file": "contributions/2026-12-10_symmetric_convex_illum/SymmetricConvexIllum.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "cf2d87349000029260a37456dca145c412636c56c3ca8194a21ad9078e9c7e97"
+    },
+    {
+      "id": "LEM-2026-12-10-262997375",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09056",
+      "name": "cayley_transform_unit_disk",
+      "statement": "Strict upper half-plane Cayley contraction gap 0 < (u^2 + (v+1)^2) - (u^2 + (v-1)^2) = 4*v for v > 0 over Int.",
+      "verifier": "contributions/2026-12-10_herglotz_r_functions/verify_herglotz_r_functions.py",
+      "lean_file": "contributions/2026-12-10_herglotz_r_functions/HerglotzRFunctions.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "8cffa71b80971196dc99a852d17b478c3feda9abea65932275e62314e99c89e7"
+    },
+    {
+      "id": "LEM-2026-12-10-939141666",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09053",
+      "name": "trajectory_kappa_bound_subset",
+      "statement": "Rooted subgraph extension inequality vP - dSz - beta*remE <= vP - dSz for beta, remE >= 0 over Int.",
+      "verifier": "contributions/2026-12-10_hfree_process_degree/verify_hfree_process_degree.py",
+      "lean_file": "contributions/2026-12-10_hfree_process_degree/HFreeProcessDegree.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9152afa618b140a068bc52028b6e74588b3c33dc3309376aeb399189b8094f5e"
     }
   ],
-  "updated_at": "2026-12-10T10:44:05Z",
-  "total_lemmas": 52803
+  "updated_at": "2026-12-10T10:50:35Z",
+  "total_lemmas": 52808
 }
