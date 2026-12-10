@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T06:42:05Z",
+  "updated_utc": "2026-12-10T06:49:18Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -249943,8 +249943,73 @@
       "certificate_sha256": "b72955e212fac5fcabf9530b41c7807e1c7cca537cdb2a122de08fa5cc678d13",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26176",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09522",
+      "title": "Reducing the Sample Complexity of Sampling-based Control via Horizon Splitting",
+      "domain": "Robotics & Control Theory (cs.RO; eess.SY)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_horizon_splitting_control/NOTE.md",
+      "summary": "Verifies product box interval probabilities eq:interval-decomp and eq:product-equality, stage-wise failure bounds vs joint exponential collapse, LQR Bellman horizon splitting eq:approx-cost, and complement measure bounds lem:p-exists. Py ALL PASS (cf6ea1ec1c85) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "cf6ea1ec1c85dd89afc8031cf8d3b40bb37e0ffbfff2c2a63a11af61fdb46a6f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26177",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09517",
+      "title": "Edge Augmentation to Improve Algebraic Connectivity",
+      "domain": "Spectral Graph Theory & Combinatorial Optimization (cs.DS)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_edge_augmentation_connectivity/NOTE.md",
+      "summary": "Verifies 3x3 matrix parallel sum identities A:B = A(A+B)^(-1)B eq:parallel-sum, variational duality min_{x+y=z}(x^T A x + y^T B y) eq:parallel-variational, P_4 -> C_4 Rayleigh augmentation eq:discrete_obj, and rounding trace bounds eq:rounding-conclusion. Py ALL PASS (fcdc8d587499) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "fcdc8d5874991e16fd2478c8f225d96a48a7c074934e939a96badc93611b2edd",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26178",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09514",
+      "title": "On Uniform Plunge Profiles for Time-Frequency Localization Operators",
+      "domain": "Functional Analysis & Spectral Theory (math.FA; math.SP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_plunge_profiles_localization/NOTE.md",
+      "summary": "Verifies Ahlfors Cantor step series r_j = (j+1)^(-2) against telescoping majorants thm:intro-rate, Berezin-Lieb trace convexity sum psi(<A e_n, e_n>) <= tr(psi(A)) via Householder contractions, and HS overlap trace bounds prop:loc. Py ALL PASS (432eed98e42a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "432eed98e42a731e9c2c65d805e2464dc5d94b7073ea8087cbf7bc2402dd044a",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26179",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09513",
+      "title": "About Conjectures on Graph Eigenvalues after Edge Subdivisions",
+      "domain": "Algebraic Graph Theory & Combinatorics (math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_edge_subdivision_eigenvalues/NOTE.md",
+      "summary": "Verifies Schwenk characteristic polynomial expansion thm:schwenk on the paw graph, 4x4 Jacobi-Dodgson adjugate minor identity eq:jacobi-minor, Chebyshev path subdivision recurrences at x in {-2, 2, 3}, and exact LDL^T eigenvalue-count stabilization prop:positive-stabilization. Py ALL PASS (39972bc7853a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "39972bc7853ae83dcf416d0d43da004a3ea49951ba896aa6532e7d2229ca9da8",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26180",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09504",
+      "title": "Preserving Attention Normalization and Atomic Forces in Graph-Parallel Equiformer",
+      "domain": "Distributed Computing & Geometric Equivariance (cs.DC; cs.GR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_graph_parallel_equiformer/NOTE.md",
+      "summary": "Verifies distributed edge attention recombination eq:attn, softmax shift invariance sum p_e(v_e - m_i) = 0, uneven DDP gradient scaling eq:method-ddp, assembly adjoint duality eq:app-assembly-adjoint, and exact Pythagorean SO(3) force equivariance. Py ALL PASS (13fe486d0f55) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "13fe486d0f55fef4448fa81067421481ae787ef58d0d8fcdd5405a762b32cf32",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T06:42:05Z",
-  "total_opportunities": 26307
+  "updated_at": "2026-12-10T06:49:18Z",
+  "total_opportunities": 26312
 }

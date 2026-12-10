@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T06:42:05Z",
+  "updated_utc": "2026-12-10T06:49:18Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -557379,8 +557379,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "b72955e212fac5fcabf9530b41c7807e1c7cca537cdb2a122de08fa5cc678d13"
+    },
+    {
+      "id": "LEM-2026-12-10-466646764",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09522",
+      "name": "complement_measure_cap",
+      "statement": "Constructive measure complement cap: meas + compl = total and b <= compl imply meas <= total - b.",
+      "verifier": "contributions/2026-12-10_horizon_splitting_control/verify_horizon_splitting.py",
+      "lean_file": "contributions/2026-12-10_horizon_splitting_control/HorizonSplittingControl.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "cf6ea1ec1c85dd89afc8031cf8d3b40bb37e0ffbfff2c2a63a11af61fdb46a6f"
+    },
+    {
+      "id": "LEM-2026-12-10-422831183",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09517",
+      "name": "laplacian_augmentation_monotone",
+      "statement": "Constructive edge augmentation PSD monotonicity: 0 <= w implies qG <= qG + w * ((vu - vv) * (vu - vv)).",
+      "verifier": "contributions/2026-12-10_edge_augmentation_connectivity/verify_edge_augmentation_connectivity.py",
+      "lean_file": "contributions/2026-12-10_edge_augmentation_connectivity/EdgeAugmentationConnectivity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "fcdc8d5874991e16fd2478c8f225d96a48a7c074934e939a96badc93611b2edd"
+    },
+    {
+      "id": "LEM-2026-12-10-477942395",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09514",
+      "name": "berezin_lieb_2x2_diag_le_trace_sq",
+      "statement": "Constructive Berezin-Lieb diagonal trace bound for symmetric 2x2 matrices: a11^2 + a22^2 <= (a11^2 + a12^2) + (a12^2 + a22^2).",
+      "verifier": "contributions/2026-12-10_plunge_profiles_localization/verify_plunge_profiles.py",
+      "lean_file": "contributions/2026-12-10_plunge_profiles_localization/PlungeProfilesLocalization.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "432eed98e42a731e9c2c65d805e2464dc5d94b7073ea8087cbf7bc2402dd044a"
+    },
+    {
+      "id": "LEM-2026-12-10-133373271",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09513",
+      "name": "dodgson_2x2_adj_identity",
+      "statement": "Constructive 2x2 Jacobi-Dodgson adjugate identity: d*a - (-b)*(-c) = a*d - b*c.",
+      "verifier": "contributions/2026-12-10_edge_subdivision_eigenvalues/verify_edge_subdivision_eigenvalues.py",
+      "lean_file": "contributions/2026-12-10_edge_subdivision_eigenvalues/EdgeSubdivisionEigenvalues.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "39972bc7853ae83dcf416d0d43da004a3ea49951ba896aa6532e7d2229ca9da8"
+    },
+    {
+      "id": "LEM-2026-12-10-323222604",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09504",
+      "name": "rotation_345_force_work_invariance",
+      "statement": "Constructive Pythagorean rotation force-work invariance: (3*fx - 4*fy)*(3*dx - 4*dy) + (4*fx + 3*fy)*(4*dx + 3*dy) = 25*(fx*dx + fy*dy).",
+      "verifier": "contributions/2026-12-10_graph_parallel_equiformer/verify_graph_parallel_equiformer.py",
+      "lean_file": "contributions/2026-12-10_graph_parallel_equiformer/GraphParallelEquiformer.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "13fe486d0f55fef4448fa81067421481ae787ef58d0d8fcdd5405a762b32cf32"
     }
   ],
-  "updated_at": "2026-12-10T06:42:05Z",
-  "total_lemmas": 49968
+  "updated_at": "2026-12-10T06:49:18Z",
+  "total_lemmas": 49973
 }
