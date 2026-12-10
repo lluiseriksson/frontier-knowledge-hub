@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T21:00:19Z",
+  "updated_utc": "2026-12-10T21:09:11Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -631669,8 +631669,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "07c3ca50bea5520c951bdce343f419f4c3ea8c04b38c1d002cb2b65fefe39291"
+    },
+    {
+      "id": "LEM-2026-12-10-556574238",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15438",
+      "name": "portal_coupling_nonneg",
+      "statement": "Nonnegativity of four-leg inflaton-scalar portal coupling (g*g)*(phi*phi)*(chi*chi) >= 0 over Int.",
+      "verifier": "contributions/2026-12-10_oscillon_direct_coupling_stability/verify_oscillon_direct_coupling_stability.py",
+      "lean_file": "contributions/2026-12-10_oscillon_direct_coupling_stability/OscillonDirectCouplingStability.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "05dad1d7795a6c9b1ca6711d8082d0bc1a8d9eb9375680f75e9b2341c8cc0425"
+    },
+    {
+      "id": "LEM-2026-12-10-498526199",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15437",
+      "name": "structural_reliability_le_one",
+      "statement": "Upper bound 1 + s <= 2 for cosine similarity s <= 1 yielding M_i^R <= 1 over Int.",
+      "verifier": "contributions/2026-12-10_rsgeo_cross_view_reliability/verify_rsgeo_cross_view_reliability.py",
+      "lean_file": "contributions/2026-12-10_rsgeo_cross_view_reliability/RsgeoCrossViewReliability.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b9514b99d07831b86dac1c4a6361e03b8a9f0e4923efd96b662365ae1ba3d00d"
+    },
+    {
+      "id": "LEM-2026-12-10-994354066",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15436",
+      "name": "moderation_increases_indirect",
+      "statement": "Monotonicity c*(b + w*m1) <= c*(b + w*m2) of moderated indirect SEM path for w, c >= 0 and m1 <= m2 over Int.",
+      "verifier": "contributions/2026-12-10_sme_cyber_resilience_sem/verify_sme_cyber_resilience_sem.py",
+      "lean_file": "contributions/2026-12-10_sme_cyber_resilience_sem/SmeCyberResilienceSem.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "4f9e02ed556743e6fcb20a1a84f14719d573bef8223161272863cddf1522f9ff"
+    },
+    {
+      "id": "LEM-2026-12-10-704494423",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15435",
+      "name": "annular_ring_area_pos",
+      "statement": "Strict positivity (r + d)^2 - r^2 > 0 for annular cylindrical dielectric shell r, d > 0 over Int.",
+      "verifier": "contributions/2026-12-10_maicos_interfacial_analysis/verify_maicos_interfacial_analysis.py",
+      "lean_file": "contributions/2026-12-10_maicos_interfacial_analysis/MaicosInterfacialAnalysis.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "941d33cd9df87e0860877031f1be0b26cd087e8a0caa0ab60ca54a7cedfdb340"
+    },
+    {
+      "id": "LEM-2026-12-10-577252646",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15434",
+      "name": "cost_per_solved_exceeds_double",
+      "statement": "Exact Pitfall 5 inequality 154 * 60 > 2 * (100 * 46) proving +54% cost/task at 46 vs 60 solved tasks exceeds +100% cost/solved-task over Nat.",
+      "verifier": "contributions/2026-12-10_coding_agent_cost_pitfalls/verify_coding_agent_cost_pitfalls.py",
+      "lean_file": "contributions/2026-12-10_coding_agent_cost_pitfalls/CodingAgentCostPitfalls.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "008f6bf573ad1164d871a37e5a7143af69672da3c30005a4e9a939d9ec444cd7"
     }
   ],
-  "updated_at": "2026-12-10T21:00:19Z",
-  "total_lemmas": 56678
+  "updated_at": "2026-12-10T21:09:11Z",
+  "total_lemmas": 56683
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T21:00:19Z",
+  "updated_utc": "2026-12-10T21:09:11Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -284218,8 +284218,73 @@
       "certificate_sha256": "07c3ca50bea5520c951bdce343f419f4c3ea8c04b38c1d002cb2b65fefe39291",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-29771",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15438",
+      "title": "On the Stability of Oscillons in the Presence of Direct Couplings",
+      "domain": "Cosmology and Nongalactic Astrophysics (astro-ph.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_oscillon_direct_coupling_stability/NOTE.md",
+      "summary": "Verifies E-model oscillon energy fraction f_n(t) = (1/N^3) sum_{rho > n rho_bar} rho/rho_bar boundedness and monotonicity in threshold n (eq:fn), E-model potential V(phi) = V_0*(1 - r)^2 & portal interaction (g^2/2)*phi^2*chi^2 >= 0 (eq:model, eq:Potential-E), and 2x lattice-spacing halving resolution shift. Py ALL PASS (05dad1d7795a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "05dad1d7795a6c9b1ca6711d8082d0bc1a8d9eb9375680f75e9b2341c8cc0425",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-29772",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15437",
+      "title": "Sketch First, Details Later: Reliability-Guided Self-Supervised Cross-View Geo-Localization",
+      "domain": "Computer Vision and Pattern Recognition (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_rsgeo_cross_view_reliability/NOTE.md",
+      "summary": "Verifies RSGeo structural reliability weight M_i^R = (1/2)*(1 + min <F_a, F_b>) in [0, 1] and monotonicity under artifact filtering, L_1 distillation L_SRG & min-max discriminative score M_i^D in [0, 1], and coupled InfoNCE positive margin s_{ii} > s_{ij}. Py ALL PASS (b9514b99d078) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b9514b99d07831b86dac1c4a6361e03b8a9f0e4923efd96b662365ae1ba3d00d",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-29773",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15436",
+      "title": "Cybersecurity Resilience and Inclusive Growth in Women-Led SMEs: The Roles of AI Adoption and Digital Social Innovation",
+      "domain": "Computers and Society (cs.CY); Cryptography and Security (cs.CR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_sme_cyber_resilience_sem/NOTE.md",
+      "summary": "Verifies moderated-mediation SEM indirect path shift c1*w1*(IS_high - IS_low) = 3/80 across AI/DSI -> cybersecurity resilience -> inclusive growth (N=158 study), CB-SEM degrees of freedom df = p*(p+1)/2 - q > 0 with CMIN/DF < 3, and exact ANOVA partition R^2 = SSR/(SSR+SSE) = 63/100. Py ALL PASS (4f9e02ed5567) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "4f9e02ed556743e6fcb20a1a84f14719d573bef8223161272863cddf1522f9ff",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-29774",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15435",
+      "title": "MAICoS: A toolkit for the Molecular Analysis of Interfacial and Confined Systems",
+      "domain": "Soft Condensed Matter (cond-mat.soft); Computational Physics (physics.comp-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_maicos_interfacial_analysis/NOTE.md",
+      "summary": "Verifies cylindrical dielectric dividing surface outward shift R_z^eff > R_g via positive excess layer & Gibbs surface mass conservation L_w*A*rho_bulk = N_w (eq:gds, eq:dds-cyl), Young-Laplace droplet compression Delta P = 2*gamma/R at gamma = 49 mN/m, and spherical coordination integral n_coord (eq:ncoord). Py ALL PASS (941d33cd9df8) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "941d33cd9df87e0860877031f1be0b26cd087e8a0caa0ab60ca54a7cedfdb340",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-29775",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15434",
+      "title": "Six Pitfalls in Measuring the Cost of Coding Agents: Evidence from a Cross-provider Study of Code Mode",
+      "domain": "Software Engineering (cs.SE)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_coding_agent_cost_pitfalls/NOTE.md",
+      "summary": "Verifies exact solved-rate cost amplification (154/100)*(60/46) = 231/115 > 2 (+100.87% -> 101% dearer per solved task vs 54% per task, Pitfall 5), cache-accounting sign reversal vs uncached token volume (Pitfall 1 & 2, 3.4x breakpoint factor), and 8,520-cell Holm-Bonferroni threshold ordering. Py ALL PASS (008f6bf573ad) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "008f6bf573ad1164d871a37e5a7143af69672da3c30005a4e9a939d9ec444cd7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T21:00:19Z",
-  "total_opportunities": 29902
+  "updated_at": "2026-12-10T21:09:11Z",
+  "total_opportunities": 29907
 }
