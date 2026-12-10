@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T13:34:01Z",
+  "updated_utc": "2026-12-10T13:40:01Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -600259,8 +600259,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "6fd7349c6af42f53c6fd8c8a386e7f7c17272a2e367bb76b66ecd85abf382d70"
+    },
+    {
+      "id": "LEM-2026-12-10-263228921",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08695",
+      "name": "ki_n_size_factor_bound",
+      "statement": "Simulatability index size factor inequality (f*s)*k <= 1*k for f, s in [0, 1] over Int.",
+      "verifier": "contributions/2026-12-10_kan_simulatability_ki2/verify_kan_simulatability_ki2.py",
+      "lean_file": "contributions/2026-12-10_kan_simulatability_ki2/KanSimulatabilityKi2.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ac99b3d9aec28680bb6e013c1af3c2725bf6c15c72d5fc5b1365c329c25d0953"
+    },
+    {
+      "id": "LEM-2026-12-10-805906796",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08692",
+      "name": "g_decomposition_additive",
+      "statement": "Additive directional invariance (hu + a*v1 - hu) + (hu + a*v2 - hu) = (hu + a*(v1 + v2)) - hu over Int.",
+      "verifier": "contributions/2026-12-10_frank_wolfe_poly_extension/verify_frank_wolfe_poly_extension.py",
+      "lean_file": "contributions/2026-12-10_frank_wolfe_poly_extension/FrankWolfePolyExtension.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b7f40ee51616349346a69ea08f7c48aea6808f4a5760d1ea677dcc8e7b50a827"
+    },
+    {
+      "id": "LEM-2026-12-10-838467348",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08688",
+      "name": "loop_circulation_equals_curvature_area",
+      "statement": "Exact discrete Stokes circulation-area identity for bilinear mechanical connection over Int.",
+      "verifier": "contributions/2026-12-10_quantum_scallop_propulsion/verify_quantum_scallop_propulsion.py",
+      "lean_file": "contributions/2026-12-10_quantum_scallop_propulsion/QuantumScallopPropulsion.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b6c6b6364246c630c71f7565242ed6eab39db2c011c98f276c1ab3ee1543d233"
+    },
+    {
+      "id": "LEM-2026-12-10-375702771",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08682",
+      "name": "sobolev_barron_threshold_cleared",
+      "statement": "Cleared Sobolev-to-Barron regularity threshold 8 + d < 2*s over Int.",
+      "verifier": "contributions/2026-12-10_rann_surface_elliptic_pdes/verify_rann_surface_elliptic_pdes.py",
+      "lean_file": "contributions/2026-12-10_rann_surface_elliptic_pdes/RannSurfaceEllipticPdes.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "bd7f24380f1d99a90cbfcb30c20a24b8f7e81692c638c150028e3a349bf23421"
+    },
+    {
+      "id": "LEM-2026-12-10-403040932",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08681",
+      "name": "welfare_transfer_cancellation",
+      "statement": "Exact auction welfare conservation (val - (pay1 + pay2)) + (pay1 - cost1) + (pay2 - cost2) = val - (cost1 + cost2) over Int.",
+      "verifier": "contributions/2026-12-10_llm_routing_auctions/verify_llm_routing_auctions.py",
+      "lean_file": "contributions/2026-12-10_llm_routing_auctions/LlmRoutingAuctions.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d6c748871d1446bb81fad309307acdd0a5a631dbfd81abf5b00ae587e882d0fe"
     }
   ],
-  "updated_at": "2026-12-10T13:34:01Z",
-  "total_lemmas": 53838
+  "updated_at": "2026-12-10T13:40:01Z",
+  "total_lemmas": 53843
 }

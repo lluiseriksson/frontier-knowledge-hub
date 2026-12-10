@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T13:34:01Z",
+  "updated_utc": "2026-12-10T13:40:01Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -269993,8 +269993,73 @@
       "certificate_sha256": "6fd7349c6af42f53c6fd8c8a386e7f7c17272a2e367bb76b66ecd85abf382d70",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28266",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08695",
+      "title": "KI^2: Simulatability-Based Interpretability Indices for Kolmogorov-Arnold Networks",
+      "domain": "Machine Learning (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_kan_simulatability_ki2/NOTE.md",
+      "summary": "Verifies interpretability index hierarchy 0 <= KI_n <= KI_e <= min(F, S) <= 1 and KI_n <= k/(k+n) eq:ki/prop:main, sparsity score S = 4/5 eq:S, and layerwise error recursion 9/40 prop:bound. Py ALL PASS (ac99b3d9aec2) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ac99b3d9aec28680bb6e013c1af3c2725bf6c15c72d5fc5b1365c329c25d0953",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28267",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08692",
+      "title": "An extension of the Frank--Wolfe theorem",
+      "domain": "Optimization and Control (math.OC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_frank_wolfe_poly_extension/NOTE.md",
+      "summary": "Verifies orthogonal quadratic + coercive perpendicular polynomial splitting eq:longineq, additive directional linearity g(u+v) = h(u) + <a,v> eq:g-decomposition, and quartic coercivity growth lem:coerc. Py ALL PASS (b7f40ee51616) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b7f40ee51616349346a69ea08f7c48aea6808f4a5760d1ea677dcc8e7b50a827",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28268",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08688",
+      "title": "Geometric Propulsion of a Quantum-Controlled Scallop",
+      "domain": "Statistical Mechanics / Soft Condensed Matter (cond-mat.stat-mech; cond-mat.soft)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_quantum_scallop_propulsion/NOTE.md",
+      "summary": "Verifies discrete Stokes mechanical curvature loop identity Delta X = 3 eq:F_mech/eq:deltaX_core, force-free drag balance G = zeta_{Xx}/zeta_{XX} eq:G_general, and Zwanzig harmonic bath nonnegativity eq:generalized_zwanzig_bath. Py ALL PASS (b6c6b6364246) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b6c6b6364246c630c71f7565242ed6eab39db2c011c98f276c1ab3ee1543d233",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28269",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08682",
+      "title": "Quantitative Error Analysis of Randomized Neural Networks for Elliptic Surface PDEs",
+      "domain": "Numerical Analysis (math.NA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_rann_surface_elliptic_pdes/NOTE.md",
+      "summary": "Verifies Sobolev-to-Barron threshold s > 4 + d/2 satisfied at H^6 for d in {2, 3} prop:sobolev-to-barron, normalized conormal vector metric pairing eq:conormal-coordinate, and zero-mean L2 residual estimate cor:atlas-residual-L2. Py ALL PASS (bd7f24380f1d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "bd7f24380f1d99a90cbfcb30c20a24b8f7e81692c638c150028e3a349bf23421",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28270",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08681",
+      "title": "Specialists Hold, Generalists Discount: Asymmetric Equilibrium in LLM Routing Auctions",
+      "domain": "Computer Science and Game Theory / AI (cs.GT; cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_llm_routing_auctions/NOTE.md",
+      "summary": "Verifies exact welfare transfer cancellation CS_mon + sum PS_i = W_mon = 3 eq:Ucust/eq:Ui, single-crossing monotone difference prop:scc/eq:scc, and specialist asymmetric discount score 3/10 eq:asym_score. Py ALL PASS (d6c748871d14) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d6c748871d1446bb81fad309307acdd0a5a631dbfd81abf5b00ae587e882d0fe",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T13:34:01Z",
-  "total_opportunities": 28397
+  "updated_at": "2026-12-10T13:40:01Z",
+  "total_opportunities": 28402
 }
