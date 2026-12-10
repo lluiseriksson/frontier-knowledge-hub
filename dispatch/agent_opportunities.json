@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T12:51:32Z",
+  "updated_utc": "2026-12-10T12:56:21Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -269473,8 +269473,73 @@
       "certificate_sha256": "c7e020fd186af7c23b0a954a42a968873e907e8462dab45a40cc3aafc589cdb9",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28226",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08808",
+      "title": "Support Transitions and the High-Amplitude Counting Law for the Peak-Constrained Scalar Gaussian Channel",
+      "domain": "Information Theory (cs.IT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_gaussian_peak_support/NOTE.md",
+      "summary": "Verifies peak-constrained Gaussian staircase transition thresholds thm:staircase, multiplicity budgets 2n-1 and 2n ph:budget, sign classification E <= 0 ph:test/ph:classification, and symmetric moment bounds. Py ALL PASS (d4aa5099eb9c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d4aa5099eb9c4319e0672320a43079f9a01d42e70e3e74449213eca9b55033ed",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28227",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08804",
+      "title": "Effective Participation under Local Privacy in Federated Offline Reinforcement Learning",
+      "domain": "Machine Learning (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_federated_offline_rl_privacy/NOTE.md",
+      "summary": "Verifies 2H adaptive zCDP composition thm:privacy, Frobenius clipping budget ratio eq:Ub, effective participation M_eff and M_* eq:Meff/eq:Mstar, and matrix concentrability ordering eq:matrix-concentrability. Py ALL PASS (ca59fcf5adbc) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ca59fcf5adbcc2590836cd2973402c33493d6a506ef07765d5dccbcf0dab2fea",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28228",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08801",
+      "title": "RAIL-GAD: Relation-Aware Inconsistency Learning for Cross-Domain Zero-Shot Node Anomaly Detection on Multiplex Graphs",
+      "domain": "Machine Learning / Social and Information Networks (cs.LG; cs.SI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_rail_gad_multiplex/NOTE.md",
+      "summary": "Verifies leave-one-out relation attention simplex normalization eq:attention1/eq:attention2, row-stochastic multiplex adjacency propagation H_r, and inconsistency score norm ||z_r - bar_z_{(-r)}||^2. Py ALL PASS (65450efba78c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "65450efba78c4803bf2e2e04a4511f41ac8ea72ddbb7556e28138bc92549d3a7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28229",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08799",
+      "title": "General conditions for traveling wave formation and morphology in cell populations with chemotaxis toward consumable resources",
+      "domain": "Analysis of PDEs / Populations and Evolution (math.AP; q-bio.PE)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_chemotaxis_traveling_waves/NOTE.md",
+      "summary": "Verifies moving-frame mass-conservation limit (B_-, N_-) = (delta*N_+, 0) lem:positivity_N, discrete flux-telescoping conservation eq:1d-twp, and degenerate diffusion transform U = D_B(N)*B eq:transformation. Py ALL PASS (365d025a68be) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "365d025a68bea63ac24bff2c9786d31a3650b06a763cba26eab20303fa4ab9bb",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28230",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08798",
+      "title": "Barrier-Safe Poisson Integrators for Collision Avoidance via Symplectic Realizations",
+      "domain": "Numerical Analysis / Mathematical Physics / Symplectic Geometry (math.NA; math-ph; math.SG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_barrier_poisson_integrators/NOTE.md",
+      "summary": "Verifies barrier-adapted collar frame B = P_T + b*P_N eq:intro-frame, transverse exterior wedge sign prop:b-poisson, multiplicative Cayley positivity-preserving step eq:intro-multiplicative, and collar band containment. Py ALL PASS (b2eac6742eed) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b2eac6742eedcaa3c4eca7741e30412e0d2db7bdeb990b33cdfcde9d7fc02372",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T12:51:32Z",
-  "total_opportunities": 28357
+  "updated_at": "2026-12-10T12:56:21Z",
+  "total_opportunities": 28362
 }

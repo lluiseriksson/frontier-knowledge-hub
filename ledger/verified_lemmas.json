@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T12:51:32Z",
+  "updated_utc": "2026-12-10T12:56:21Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -599779,8 +599779,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "c7e020fd186af7c23b0a954a42a968873e907e8462dab45a40cc3aafc589cdb9"
+    },
+    {
+      "id": "LEM-2026-12-10-622250233",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08808",
+      "name": "multiplicity_budget_strict_gap",
+      "statement": "Strict separation between derivative-zero and level-crossing multiplicity budgets 2*n - 1 < 2*n + 1 over Nat.",
+      "verifier": "contributions/2026-12-10_gaussian_peak_support/verify_gaussian_peak_support.py",
+      "lean_file": "contributions/2026-12-10_gaussian_peak_support/GaussianPeakSupport.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d4aa5099eb9c4319e0672320a43079f9a01d42e70e3e74449213eca9b55033ed"
+    },
+    {
+      "id": "LEM-2026-12-10-713537395",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08804",
+      "name": "zcdp_horizon_composition",
+      "statement": "Adaptive H-step Gaussian channel zCDP balance h*(rb + rl) = (2*h)*rb over Int.",
+      "verifier": "contributions/2026-12-10_federated_offline_rl_privacy/verify_federated_offline_rl_privacy.py",
+      "lean_file": "contributions/2026-12-10_federated_offline_rl_privacy/FederatedOfflineRlPrivacy.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ca59fcf5adbcc2590836cd2973402c33493d6a506ef07765d5dccbcf0dab2fea"
+    },
+    {
+      "id": "LEM-2026-12-10-287963775",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08801",
+      "name": "leave_one_out_weights_sum_one",
+      "statement": "Leave-one-out complement relation attention identity denom - a1 = a2 over Int.",
+      "verifier": "contributions/2026-12-10_rail_gad_multiplex/verify_rail_gad_multiplex.py",
+      "lean_file": "contributions/2026-12-10_rail_gad_multiplex/RailGadMultiplex.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "65450efba78c4803bf2e2e04a4511f41ac8ea72ddbb7556e28138bc92549d3a7"
+    },
+    {
+      "id": "LEM-2026-12-10-278541353",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08799",
+      "name": "mass_balance_asymptotic_invariant",
+      "statement": "Exact asymptotic biomass-nutrient conservation bm - bp = delta*(np - nm) -> bm + delta*nm = bp + delta*np over Int.",
+      "verifier": "contributions/2026-12-10_chemotaxis_traveling_waves/verify_chemotaxis_traveling_waves.py",
+      "lean_file": "contributions/2026-12-10_chemotaxis_traveling_waves/ChemotaxisTravelingWaves.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "365d025a68bea63ac24bff2c9786d31a3650b06a763cba26eab20303fa4ab9bb"
+    },
+    {
+      "id": "LEM-2026-12-10-545311422",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08798",
+      "name": "cayley_step_positive",
+      "statement": "Positivity preservation of multiplicative Cayley barrier integrator bn*num*den > 0 over Int.",
+      "verifier": "contributions/2026-12-10_barrier_poisson_integrators/verify_barrier_poisson_integrators.py",
+      "lean_file": "contributions/2026-12-10_barrier_poisson_integrators/BarrierPoissonIntegrators.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b2eac6742eedcaa3c4eca7741e30412e0d2db7bdeb990b33cdfcde9d7fc02372"
     }
   ],
-  "updated_at": "2026-12-10T12:51:32Z",
-  "total_lemmas": 53798
+  "updated_at": "2026-12-10T12:56:21Z",
+  "total_lemmas": 53803
 }
