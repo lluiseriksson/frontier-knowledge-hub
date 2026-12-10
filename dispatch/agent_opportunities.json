@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T05:27:03Z",
+  "updated_utc": "2026-12-10T05:32:26Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -249293,8 +249293,73 @@
       "certificate_sha256": "0ac89536660a6daa5d6e5241c15b00b4b22c1ddf7a4c0f21641d80f9606887aa",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26126",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09635",
+      "title": "Threshold structure and angular distribution of psi(3686) -> J/psi pi^0 pi^0 in the chiral unitary approach",
+      "domain": "Hadron Physics & Chiral Unitary Theory, Charmonium Decays (hep-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_psi3686_jpsi_pipi_chiral/NOTE.md",
+      "summary": "Verifies SU(4)/SU(3) trace cancellations in Tr(P^2) and [Tr(P)]^2 = (1/3)*eta^2, coupled-channel squared weights (32 total, 1/9 source ratio), and Kallen lambda = s*(s - 4*m^2). Py ALL PASS (3239054bc5be) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "3239054bc5be1d17dc3a5564f5883635592533d06e59a0bf7c0ea8c28849213c",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26127",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09632",
+      "title": "Beyond Energy Minimization: Harnessing Oscillator Ising Machines for Reusable Solution Portfolios in Frustrated Systems",
+      "domain": "Disordered Systems & Frustrated Optimization, Oscillator Ising Machines (cond-mat.dis-nn)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_oscillator_ising_portfolios/NOTE.md",
+      "summary": "Verifies weighted Ising-disagreement duality E(s) = 2*D(s) - sum |J_ij| exhaustively across 2^4 spin states, exact cluster-flip boundary energy delta, and protected-bond penalty shifts. Py ALL PASS (7972c8e40296) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "7972c8e40296f9db097fe0947e23a40bd9348ae51e351ff5aaefa2aecdb9c281",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26128",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09631",
+      "title": "A Sharp Dalang Condition for Time-Space Fractional SPDEs Driven by Fractional Gaussian Noise",
+      "domain": "Stochastic PDEs & Harmonic Analysis, Time-Space Fractional SPDEs (math.PR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_sharp_dalang_fractional_spde/NOTE.md",
+      "summary": "Verifies exact equivalence (2*theta - N)*alpha > theta <-> N < theta*(2 - 1/alpha), maximal dimension N_max = ceil(theta*gamma_alpha) - 1, and variance scaling kappa = 2*alpha - 1 - alpha*N/theta. Py ALL PASS (e6735597ed17) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e6735597ed174547f121a132e74bb99c400dfd4fe0ba44be9c349c0eed070290",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26129",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09627",
+      "title": "Multi-Key Multi-Bit LLM Watermark Recovery From Mixed-Source Text",
+      "domain": "Cryptography & Statistical Signal Processing, Multi-Key LLM Watermarking (cs.CR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_llm_watermark_multi_key_recovery/NOTE.md",
+      "summary": "Verifies exact MAP majority optimality likelihood ratio 2^{2k-n} with bit error xi_5 = 17/81, effective sample size Cauchy-Schwarz N_k = 32/11 < 4, and 2^{-KL} multi-key factorization. Py ALL PASS (90b509135555) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "90b50913555509554e7d0e96eb94501f983aafc14e57a6e8a259562905bff05b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26130",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09626",
+      "title": "Monotone simplification of grid diagrams",
+      "domain": "Low-Dimensional & Contact Topology, Legendrian Grid Diagrams (math.GT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_monotone_grid_diagrams_tb/NOTE.md",
+      "summary": "Verifies exact +1 cancellation in Legendrian connected-sum defects, Dynnikov-Prasolov formula -alpha(R) = tb(L_+R) + tb(L_-R), MinSpec sumset additivity, and K10n27 size 10 > 9 obstruction. Py ALL PASS (198c392c327c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "198c392c327cd14dbd73d300ad4899e29526efbf6b1f1af2517bfe5b6b23470d",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T05:27:03Z",
-  "total_opportunities": 26257
+  "updated_at": "2026-12-10T05:32:26Z",
+  "total_opportunities": 26262
 }

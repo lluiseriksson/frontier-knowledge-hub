@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T05:27:03Z",
+  "updated_utc": "2026-12-10T05:32:26Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -556779,8 +556779,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "0ac89536660a6daa5d6e5241c15b00b4b22c1ddf7a4c0f21641d80f9606887aa"
+    },
+    {
+      "id": "LEM-2026-12-10-862264169",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09635",
+      "name": "kallen_equal_mass_identity",
+      "statement": "Constructive equal-mass Kallen kinematic factorization: kallen s mSq mSq = s * (s - 4*mSq).",
+      "verifier": "contributions/2026-12-10_psi3686_jpsi_pipi_chiral/verify_psi3686_chiral_weights.py",
+      "lean_file": "contributions/2026-12-10_psi3686_jpsi_pipi_chiral/Psi3686ChiralWeights.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3239054bc5be1d17dc3a5564f5883635592533d06e59a0bf7c0ea8c28849213c"
+    },
+    {
+      "id": "LEM-2026-12-10-359041546",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09632",
+      "name": "cluster_flip_boundary_edge_delta",
+      "statement": "Constructive Ising cluster-flip boundary energy change: (-j)*((-s1)*s2) - (-j)*(s1*s2) = 2*(j*(s1*s2)).",
+      "verifier": "contributions/2026-12-10_oscillator_ising_portfolios/verify_oscillator_ising_portfolios.py",
+      "lean_file": "contributions/2026-12-10_oscillator_ising_portfolios/OscillatorIsingPortfolios.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "7972c8e40296f9db097fe0947e23a40bd9348ae51e351ff5aaefa2aecdb9c281"
+    },
+    {
+      "id": "LEM-2026-12-10-597277624",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09631",
+      "name": "master_dalang_iff",
+      "statement": "Constructive sharp Dalang equivalence: (2*theta - N)*alphaN > theta*alphaD <-> N*alphaN < theta*(2*alphaN - alphaD).",
+      "verifier": "contributions/2026-12-10_sharp_dalang_fractional_spde/verify_sharp_dalang_spde.py",
+      "lean_file": "contributions/2026-12-10_sharp_dalang_fractional_spde/SharpDalangFractionalSPDE.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e6735597ed174547f121a132e74bb99c400dfd4fe0ba44be9c349c0eed070290"
+    },
+    {
+      "id": "LEM-2026-12-10-435205170",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09627",
+      "name": "cauchy_schwarz_2_weights",
+      "statement": "Constructive Lagrange-Cauchy-Schwarz bound for watermark effective sample size: (g1 + g2)^2 <= 2*(g1^2 + g2^2).",
+      "verifier": "contributions/2026-12-10_llm_watermark_multi_key_recovery/verify_llm_watermark_recovery.py",
+      "lean_file": "contributions/2026-12-10_llm_watermark_multi_key_recovery/LLMWatermarkRecovery.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "90b50913555509554e7d0e96eb94501f983aafc14e57a6e8a259562905bff05b"
+    },
+    {
+      "id": "LEM-2026-12-10-890730574",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09626",
+      "name": "connected_sum_defect_additive",
+      "statement": "Constructive Legendrian Thurston-Bennequin defect additivity: (T1 + T2 + 1) - (t1 + t2 + 1) = (T1 - t1) + (T2 - t2).",
+      "verifier": "contributions/2026-12-10_monotone_grid_diagrams_tb/verify_monotone_grid_diagrams.py",
+      "lean_file": "contributions/2026-12-10_monotone_grid_diagrams_tb/MonotoneGridDiagramsTB.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "198c392c327cd14dbd73d300ad4899e29526efbf6b1f1af2517bfe5b6b23470d"
     }
   ],
-  "updated_at": "2026-12-10T05:27:03Z",
-  "total_lemmas": 49918
+  "updated_at": "2026-12-10T05:32:26Z",
+  "total_lemmas": 49923
 }
