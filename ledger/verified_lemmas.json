@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T03:01:01Z",
+  "updated_utc": "2026-12-10T03:08:28Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -535939,8 +535939,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "5e5f15313bedd1f68406f69a4ab492d0c1a9b55c31f05fb5ddb6535ae685e7fd"
+    },
+    {
+      "id": "LEM-2026-12-09-623959781",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09936",
+      "name": "evi_distGap2_factor",
+      "statement": "Constructive squared-distance splitting identity: (x - z)^2 - (w - z)^2 - (w - x)^2 = 2 * (x - w) * (w - z).",
+      "verifier": "contributions/2026-12-09_evi_gradient_flows_squared_distance/verify_evi_gradient_flows.py",
+      "lean_file": "contributions/2026-12-09_evi_gradient_flows_squared_distance/lean/EVIGradientFlowsDistance.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ed06c1d07204df856aba785e2b77f4e1c4f17b62fcca20729c3075cf310e4b5c"
+    },
+    {
+      "id": "LEM-2026-12-09-635180110",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09935",
+      "name": "polyR_factors_on_embedding",
+      "statement": "Constructive 3-variable tetrablock factorization: polyR a1 a2 a3 (a1*a2) (a1*a3) (a2*a3) (a1*a2*a3) z1 z2 z3 = (1-a1*z1)*(1-a2*z2)*(1-a3*z3).",
+      "verifier": "contributions/2026-12-09_tetrablock_brown_halmos_toeplitz/verify_tetrablock_brown_halmos.py",
+      "lean_file": "contributions/2026-12-09_tetrablock_brown_halmos_toeplitz/lean/TetrablockBrownHalmos.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f6e102f98548e0c2619b257923f0c8fad583f2f8dcd490776e53af68951fcada"
+    },
+    {
+      "id": "LEM-2026-12-09-865462377",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09933",
+      "name": "cNorm2_mul",
+      "statement": "Constructive complex Gaussian-integer norm multiplicativity: cNorm2 (cMulRe a b c d) (cMulIm a b c d) = cNorm2 a b * cNorm2 c d.",
+      "verifier": "contributions/2026-12-09_tetrablock_hardy_bergman_boundary/verify_tetrablock_hardy_bergman.py",
+      "lean_file": "contributions/2026-12-09_tetrablock_hardy_bergman_boundary/lean/TetrablockHardyBergman.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "44cc972a72e2a2370af1168fbe8b0c7a3edbb62e7f8db65d8389146a648aff4b"
+    },
+    {
+      "id": "LEM-2026-12-09-526625279",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09932",
+      "name": "scalarKernelGap_eq_diff_sq",
+      "statement": "Constructive 1D Bergman kernel positivity identity: (1 - u*v)^2 - (1 - u^2)*(1 - v^2) = (u - v)^2.",
+      "verifier": "contributions/2026-12-09_bergman_ball_hyperbolic_diastasis/verify_bergman_ball_diastasis.py",
+      "lean_file": "contributions/2026-12-09_bergman_ball_hyperbolic_diastasis/lean/BergmanBallDiastasis.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0e764c2507cc6553dcb9d47432eb5d52aa6081843ffa2036ebc0d59f0787ff93"
+    },
+    {
+      "id": "LEM-2026-12-09-591197265",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09929",
+      "name": "prefixMax2_monotone",
+      "statement": "Constructive anytime prefix maximum monotonicity: a1 <= a2 and b1 <= b2 implies prefixMax2 a1 b1 <= prefixMax2 a2 b2.",
+      "verifier": "contributions/2026-12-09_multimodal_typicality_causal_forensics/verify_multimodal_typicality.py",
+      "lean_file": "contributions/2026-12-09_multimodal_typicality_causal_forensics/lean/MultimodalTypicalityFlows.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f9a74086f3107f12d1936aa1e6a96af270f8d85a7d28879cadc8fe097c81bac8"
     }
   ],
-  "updated_at": "2026-12-10T03:01:01Z",
-  "total_lemmas": 48033
+  "updated_at": "2026-12-10T03:08:28Z",
+  "total_lemmas": 48038
 }
