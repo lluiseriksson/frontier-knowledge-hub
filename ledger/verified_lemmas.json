@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T21:26:57Z",
+  "updated_utc": "2026-12-10T21:38:45Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -631849,8 +631849,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "1f67089a557861c99c703a3670d9f0fa9e8d3f02a3f260762af78962c86683dc"
+    },
+    {
+      "id": "LEM-2026-12-10-297873359",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15423",
+      "name": "hermite_deg2_variance_shift",
+      "statement": "Exact generalized Hermite degree-2 Wick shift (z^2 - t1^2) - (z^2 - t0^2) = t0^2 - t1^2 over Int.",
+      "verifier": "contributions/2026-12-10_one_step_hermite_wick_features/verify_one_step_hermite_wick_features.py",
+      "lean_file": "contributions/2026-12-10_one_step_hermite_wick_features/OneStepHermiteWickFeatures.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c7eec73784b4cedfa5e17b13f0ba6d5c137e0f869a7f3b34a3dc75f5d8d3e296"
+    },
+    {
+      "id": "LEM-2026-12-10-625497747",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15422",
+      "name": "class_balanced_mean_bounds",
+      "statement": "Exact balanced-accuracy sum bounds 3*lo <= a1 + a2 + a3 <= 3*hi over Int.",
+      "verifier": "contributions/2026-12-10_balanced_val_long_tailed_audit/verify_balanced_val_long_tailed_audit.py",
+      "lean_file": "contributions/2026-12-10_balanced_val_long_tailed_audit/BalancedValLongTailedAudit.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d49dac0859c83ae632ffc1fd0b44a4119246e9dcaffc11bd7e8214a78ca09680"
+    },
+    {
+      "id": "LEM-2026-12-10-740105166",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15420",
+      "name": "so2_gravity_dot_invariant",
+      "statement": "Exact 3D inner-product invariance under SO(2) gravity-axis rotation for c^2 + s^2 = 1 over Int.",
+      "verifier": "contributions/2026-12-10_geom_3d_scene_graph_occlusion/verify_geom_3d_scene_graph_occlusion.py",
+      "lean_file": "contributions/2026-12-10_geom_3d_scene_graph_occlusion/Geom3dSceneGraphOcclusion.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "7106d33e4bb9a0381ffe663babd5a7859b0b423d38e4a764c5ca343d84d77269"
+    },
+    {
+      "id": "LEM-2026-12-10-396699547",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15419",
+      "name": "sensitivity_loss_delta_neg",
+      "statement": "Exact sign proof a_rom - a_nat < 0 under romanized register-sensitivity loss a_rom < a_nat over Int.",
+      "verifier": "contributions/2026-12-10_script_social_register_llm/verify_script_social_register_llm.py",
+      "lean_file": "contributions/2026-12-10_script_social_register_llm/ScriptSocialRegisterLlm.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "61fc45d3179677219a3d874f6c40ff57a8b4a297281d8892dedb7773968f53b0"
+    },
+    {
+      "id": "LEM-2026-12-10-893537373",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15418",
+      "name": "strong_coupling_cooperativity_gt_four",
+      "statement": "Strict strong-coupling inequality 4*(k*gm) < 4*(g*g) whenever 0 < k, gm and k, gm < g over Int.",
+      "verifier": "contributions/2026-12-10_photon_magnon_participation_ratio/verify_photon_magnon_participation_ratio.py",
+      "lean_file": "contributions/2026-12-10_photon_magnon_participation_ratio/PhotonMagnonParticipationRatio.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "8cb439d4eafb4c70c9c04d3d4ba27803157fa114e1ab4de9ee0a83ef09efe433"
     }
   ],
-  "updated_at": "2026-12-10T21:26:57Z",
-  "total_lemmas": 56693
+  "updated_at": "2026-12-10T21:38:45Z",
+  "total_lemmas": 56698
 }

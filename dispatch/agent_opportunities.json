@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T21:26:57Z",
+  "updated_utc": "2026-12-10T21:38:45Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -284413,8 +284413,73 @@
       "certificate_sha256": "1f67089a557861c99c703a3670d9f0fa9e8d3f02a3f260762af78962c86683dc",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-29786",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15423",
+      "title": "One-Step Feature Learning in Two-Layer Networks: Polynomial Features",
+      "domain": "Machine Learning (stat.ML); Artificial Intelligence (cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_one_step_hermite_wick_features/NOTE.md",
+      "summary": "Verifies generalized Hermite Wick variance-shift contraction He_2^{tau1}(z) - He_2^{tau0}(z) = tau0^2 - tau1^2 (eq:he-k), rank-sensitive Hadamard Frobenius bound ||A o B||_F <= sqrt(r)*||A||_max*||B||_F (lem:hadamard-rank), and weight-decay geometric contraction (1 - eta*lam_wd)^{2j}. Py ALL PASS (c7eec73784b4) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c7eec73784b4cedfa5e17b13f0ba6d5c137e0f869a7f3b34a3dc75f5d8d3e296",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-29787",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15422",
+      "title": "What Are Twenty Balanced Labels per Class Worth in Long-Tailed Recognition?",
+      "domain": "Computer Vision and Pattern Recognition (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_balanced_val_long_tailed_audit/NOTE.md",
+      "summary": "Verifies balanced split label totals (Places-LT 7,300 & ImageNet-LT 20,000) and cRT split-fitting gains (+3.67/+1.40 vs selection-only +2.54/+0.26), L2-regularized refit strong convexity (eq:refit) with <=0.20/0.17 pt gap bounds, and balanced vs marginal accuracy skew. Py ALL PASS (d49dac0859c8) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d49dac0859c83ae632ffc1fd0b44a4119246e9dcaffc11bd7e8214a78ca09680",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-29788",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15420",
+      "title": "Geometry-Aware 3D Scene Graphs for Occlusion Reasoning in Agricultural Robotics",
+      "domain": "Robotics (cs.RO); Computer Vision and Pattern Recognition (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_geom_3d_scene_graph_occlusion/NOTE.md",
+      "summary": "Verifies Vector Neuron SO(2) gravity-axis inner-product & norm invariance, exact 0-drop NDCG@3 rotation invariance (0.942 vs SG-DOR 0.906 -> 0.817) with zero-shot tomato/maize transfer gains, and 3-step iterative viewpoint selection (< 20% occlusion in 96.9%). Py ALL PASS (7106d33e4bb9) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "7106d33e4bb9a0381ffe663babd5a7859b0b423d38e4a764c5ca343d84d77269",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-29789",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15419",
+      "title": "When English Says Only You: Script and Social Register in LLM Generation",
+      "domain": "Computation and Language (cs.CL); Artificial Intelligence (cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_script_social_register_llm/NOTE.md",
+      "summary": "Verifies context register sensitivity A_s = E[R | respectful, s] - E[R | familiar, s] & script shift delta = A_Roman - A_Native across 242*3 = 726 frame-contexts, exact Cohen's kappa <= 1 with pooled judge-human gap > 0.10, and uniform familiarity gain across 7 languages. Py ALL PASS (61fc45d31796) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "61fc45d3179677219a3d874f6c40ff57a8b4a297281d8892dedb7773968f53b0",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-29790",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15418",
+      "title": "Strong photon-magnon coupling with enhanced participation ratio of spiral resonators",
+      "domain": "Quantum Physics (quant-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_photon_magnon_participation_ratio/NOTE.md",
+      "summary": "Verifies strong-coupling Rabi splitting radicand positivity g^2 > ((kappa - gamma_m)/2)^2 & cooperativity C > 4 for g > kappa, gamma_m (eq:split), RF participation ratio simplex sum p_i = 1 peaking at N = 7 ESRR turns (eq:Hsum), and on-resonance S_{21} suppression (eq:S21). Py ALL PASS (8cb439d4eafb) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "8cb439d4eafb4c70c9c04d3d4ba27803157fa114e1ab4de9ee0a83ef09efe433",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T21:26:57Z",
-  "total_opportunities": 29917
+  "updated_at": "2026-12-10T21:38:45Z",
+  "total_opportunities": 29922
 }
