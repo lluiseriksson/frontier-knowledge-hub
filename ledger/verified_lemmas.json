@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T11:18:19Z",
+  "updated_utc": "2026-12-10T11:23:34Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -589089,8 +589089,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "ae44c47fce9ecfe7cb2750a6ce6876e20a731d250bc3e31cd0a2a76a5a3e6c1f"
+    },
+    {
+      "id": "LEM-2026-12-10-693613952",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09001",
+      "name": "dihedral_self_distributive",
+      "statement": "Right self-distributivity 2*z - (2*y - x) = 2*(2*z - y) - (2*z - x) of the affine dihedral quandle over Int.",
+      "verifier": "contributions/2026-12-10_surface_quandle_homotopy/verify_surface_quandle_homotopy.py",
+      "lean_file": "contributions/2026-12-10_surface_quandle_homotopy/SurfaceQuandleHomotopy.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e968944af321c2cb3fe7c89179e0a7dca03b98e029b61eb31089a9e987ff2ce4"
+    },
+    {
+      "id": "LEM-2026-12-10-565254510",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09000",
+      "name": "third_diff_sq_vanishes",
+      "statement": "Third finite directional difference delta_w delta_v delta_u (x^2) = 0 for degree-2 quadratic polynomials over Int.",
+      "verifier": "contributions/2026-12-10_quadratic_bogolyubov_quantum/verify_quadratic_bogolyubov_quantum.py",
+      "lean_file": "contributions/2026-12-10_quadratic_bogolyubov_quantum/QuadraticBogolyubovQuantum.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b34a5138a28ed2518c81b9e4cb5c899026308023a6141440dca92230d71a09cb"
+    },
+    {
+      "id": "LEM-2026-12-10-721787234",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08998",
+      "name": "cauchy_cross_bound_l2",
+      "statement": "AM-GM L2 shift cross-term inequality 2*(a*b) <= a^2 + b^2 via difference expansion over Int.",
+      "verifier": "contributions/2026-12-10_ms_bbm_fractional_besov/verify_ms_bbm_fractional_besov.py",
+      "lean_file": "contributions/2026-12-10_ms_bbm_fractional_besov/MsBbmFractionalBesov.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "8a6c42380754ff534692cbd0c2fb8164e0dc64bd2e6a53224a0d85a0aeeadbe2"
+    },
+    {
+      "id": "LEM-2026-12-10-549500795",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08996",
+      "name": "mod_three_coprime_two",
+      "statement": "Congruence shift integrality (2*(3*k+2)^2 + 1) % 3 = 0 for primes ell == 2 (mod 3) >= 5 over Nat.",
+      "verifier": "contributions/2026-12-10_odd_strongly_unimodal/verify_odd_strongly_unimodal.py",
+      "lean_file": "contributions/2026-12-10_odd_strongly_unimodal/OddStronglyUnimodal.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "72df20810691321669ab648f5a7101da38a5ed758206355585c6d357557e6bda"
+    },
+    {
+      "id": "LEM-2026-12-10-405378250",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08994",
+      "name": "cyclic_pq_bipartition_order",
+      "statement": "Bipartition identity (p - 1) + (q - 1) + (p - 1)*(q - 1) = p*q - 1 for Z_{pq} difference graphs over Int.",
+      "verifier": "contributions/2026-12-10_diff_graph_cograph/verify_diff_graph_cograph.py",
+      "lean_file": "contributions/2026-12-10_diff_graph_cograph/DiffGraphCograph.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "852b162b4a45521f041efb7102a1b90914194141f4d21d314c3951da16a500e8"
     }
   ],
-  "updated_at": "2026-12-10T11:18:19Z",
-  "total_lemmas": 52833
+  "updated_at": "2026-12-10T11:23:34Z",
+  "total_lemmas": 52838
 }

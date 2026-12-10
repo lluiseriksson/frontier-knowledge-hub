@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T11:18:19Z",
+  "updated_utc": "2026-12-10T11:23:34Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -264493,8 +264493,73 @@
       "certificate_sha256": "ae44c47fce9ecfe7cb2750a6ce6876e20a731d250bc3e31cd0a2a76a5a3e6c1f",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27706",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09001",
+      "title": "Quandle Link-Homotopy Invariants of Surfaces",
+      "domain": "Geometric Topology (math.GT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_surface_quandle_homotopy/NOTE.md",
+      "summary": "Verifies dihedral quandle R4 axioms, exhaustive 256-quadruple 3-cocycle identity eq 9/11, and surface link-homotopy 2-cocycle rho(x,y) weights eq 12/13. Py ALL PASS (e968944af321) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e968944af321c2cb3fe7c89179e0a7dca03b98e029b61eb31089a9e987ff2ce4",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27707",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09000",
+      "title": "A Quadratic Bogolyubov Theorem and Quantum Worst-Case to Average-Case Reductions",
+      "domain": "Combinatorics / Complexity / Quantum (math.CO; cs.CC; quant-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_quadratic_bogolyubov_quantum/NOTE.md",
+      "summary": "Verifies polarized bilinear form independence and F_2-linearity eq:bilinear_def, vanishing 3rd directional finite difference eq:quad, and Walsh bias lower bound eq 27. Py ALL PASS (b34a5138a28e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b34a5138a28ed2518c81b9e4cb5c899026308023a6141440dca92230d71a09cb",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27708",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08998",
+      "title": "Necessary and Sufficient Conditions for the MS and BBM Formulas in Fractional Sobolev and Besov Spaces",
+      "domain": "Functional Analysis / PDEs / Classical Analysis (math.FA; math.AP; math.CA; math.MG; math.PR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_ms_bbm_fractional_besov/NOTE.md",
+      "summary": "Verifies Maz'ya-Shaposhnikova disjoint-support factor 2 limit ||Delta_z u||_2^2 = 2||u||_2^2 eq:MSsmooth, dyadic shell escape vs Besov Condition (B) cond:B, and difference linearity. Py ALL PASS (8a6c42380754) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "8a6c42380754ff534692cbd0c2fb8164e0dc64bd2e6a53224a0d85a0aeeadbe2",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27709",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08996",
+      "title": "Rank Inequalities for Odd Strongly Unimodal Sequences",
+      "domain": "Combinatorics (math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_odd_strongly_unimodal/NOTE.md",
+      "summary": "Verifies exact parity vanishing ou*(m, n) = 0 for m == n (mod 2) thm-oddunitosmn, rank-2 strict inequality & diagonal monotonicity thm-zhou/eq-main-ineq, and 3 | (2*ell^2 + 1). Py ALL PASS (72df20810691) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "72df20810691321669ab648f5a7101da38a5ed758206355585c6d357557e6bda",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27710",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08994",
+      "title": "Cograph and Chordality Structure of Difference Graph of Finite Groups",
+      "domain": "Group Theory (math.GR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_diff_graph_cograph/NOTE.md",
+      "summary": "Verifies D(Z_{pq}) = K_{p-1, q-1} complete-bipartite cograph isomorphism thm:C, empty D(Z_{p^k}) on prime powers thm:A, and exact |E(P)| + |E(D)| = |E(P_E)| decomposition. Py ALL PASS (852b162b4a45) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "852b162b4a45521f041efb7102a1b90914194141f4d21d314c3951da16a500e8",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T11:18:19Z",
-  "total_opportunities": 27837
+  "updated_at": "2026-12-10T11:23:34Z",
+  "total_opportunities": 27842
 }
