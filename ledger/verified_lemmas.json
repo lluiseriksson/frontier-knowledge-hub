@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T13:22:18Z",
+  "updated_utc": "2026-12-10T13:27:31Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -600139,8 +600139,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "1c15c9f35e727505a630731858e083c18ed959c238951040b23f90cafd6a9597"
+    },
+    {
+      "id": "LEM-2026-12-10-671368491",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08723",
+      "name": "bidirectional_loss_nonneg",
+      "statement": "Nonnegativity of weighted bidirectional CT restoration energy t1 + lb*t2 + lc*t3 >= 0 over Int.",
+      "verifier": "contributions/2026-12-10_adapt_lowdose_ct/verify_adapt_lowdose_ct.py",
+      "lean_file": "contributions/2026-12-10_adapt_lowdose_ct/AdaptLowdoseCt.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "55a3ba31aa838b83354090fc88ad45f438a50646ad5b2ec2587d89ab6713fa61"
+    },
+    {
+      "id": "LEM-2026-12-10-214585985",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08716",
+      "name": "quadratic_damage_stationary_nonneg",
+      "statement": "Nonnegative second-order curvature + covariance damage h*mu^2 + h*c >= 0 over Int.",
+      "verifier": "contributions/2026-12-10_narrowing_llm_safety/verify_narrowing_llm_safety.py",
+      "lean_file": "contributions/2026-12-10_narrowing_llm_safety/NarrowingLlmSafety.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "43489f4a208562593c584fc945eed2c41ff715b6d3a7d5916f6647d415918d4f"
+    },
+    {
+      "id": "LEM-2026-12-10-717360129",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08715",
+      "name": "generalized_derivation_inverse_id",
+      "statement": "Exact operator derivation inverse law -(ainv*(a*b - c*a)*ainv) = ainv*c - b*ainv over Int.",
+      "verifier": "contributions/2026-12-10_weak_t_coercive_gmres/verify_weak_t_coercive_gmres.py",
+      "lean_file": "contributions/2026-12-10_weak_t_coercive_gmres/WeakTCoerciveGmres.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "82fc4aee390eaf411264d603d13f68a60233ebd3859d07fa16dcca76bb7a67cb"
+    },
+    {
+      "id": "LEM-2026-12-10-481899996",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08714",
+      "name": "reaction_semigroup_flow",
+      "statement": "Exact transformed reaction ODE semigroup composition (y0 - d*t1) - d*t2 = y0 - d*(t1 + t2) over Int.",
+      "verifier": "contributions/2026-12-10_combustion_blowup_spss/verify_combustion_blowup_spss.py",
+      "lean_file": "contributions/2026-12-10_combustion_blowup_spss/CombustionBlowupSpss.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "7263692657be1cd43c9407413ae7940441a32bf608c09451ca8b136a52b0f9c3"
+    },
+    {
+      "id": "LEM-2026-12-10-582076045",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08713",
+      "name": "readout_leverage_bound",
+      "statement": "Softmax readout leverage inequality 0 <= wi <= z -> wi^2 * vi2 <= z^2 * vi2 over Int.",
+      "verifier": "contributions/2026-12-10_quill_cache_leverage/verify_quill_cache_leverage.py",
+      "lean_file": "contributions/2026-12-10_quill_cache_leverage/QuillCacheLeverage.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "82ef99aa8a4baffbde9428ddfd1f8e3eeeb9cf5d8cd34a9d285989652ece1f0a"
     }
   ],
-  "updated_at": "2026-12-10T13:22:18Z",
-  "total_lemmas": 53828
+  "updated_at": "2026-12-10T13:27:31Z",
+  "total_lemmas": 53833
 }

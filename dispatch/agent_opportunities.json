@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T13:22:18Z",
+  "updated_utc": "2026-12-10T13:27:31Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -269863,8 +269863,73 @@
       "certificate_sha256": "1c15c9f35e727505a630731858e083c18ed959c238951040b23f90cafd6a9597",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28256",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08723",
+      "title": "ADAPT: Adaptive Discrepancy Alignment for Pretraining-Free Test-Time Low-Dose CT Restoration",
+      "domain": "Computer Vision / Machine Learning (cs.CV; cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_adapt_lowdose_ct/NOTE.md",
+      "summary": "Verifies bi-directional warped discrepancy mask loss eq:rest, motion-aligned CT observation residual E_k = 3/16 eq:obs/eq:full_energy, and inverse-consistent displacement cancellation eq:disc. Py ALL PASS (55a3ba31aa83) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "55a3ba31aa838b83354090fc88ad45f438a50646ad5b2ec2587d89ab6713fa61",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28257",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08716",
+      "title": "Narrowing LLM Capabilities: Principles, Trade-Offs and Safety",
+      "domain": "Artificial Intelligence (cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_narrowing_llm_safety/NOTE.md",
+      "summary": "Verifies second-order expected task damage Delta_T = 21/16 eq:general-damage, retained-task feasibility alpha-slack eq:feasible, and anchored weight diffusion budget 7/225 cor:chain. Py ALL PASS (43489f4a2085) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "43489f4a208562593c584fc945eed2c41ff715b6d3a7d5916f6647d415918d4f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28258",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08715",
+      "title": "Convergence of GMRES for preconditioned weakly T-coercive operator equations with an application to operator preconditioning",
+      "domain": "Numerical Analysis (math.NA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_weak_t_coercive_gmres/NOTE.md",
+      "summary": "Verifies 2x2 matrix generalized derivation inverse identities eq:generalized derivation 1/eq:generalized derivation 2, weak T-coercivity Garding pairing eq:weakly T coercive, and preconditioned system equivalence. Py ALL PASS (82fc4aee390e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "82fc4aee390eaf411264d603d13f68a60233ebd3859d07fa16dcca76bb7a67cb",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28259",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08714",
+      "title": "Structure-preserving approximations of a combustion model with finite-time blow-up",
+      "domain": "Numerical Analysis (math.NA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_combustion_blowup_spss/NOTE.md",
+      "summary": "Verifies discrete Dirichlet Laplacian Metzler off-diagonal nonnegativity prop:metzler, exact reaction semigroup flow in y = exp(-w) up to blow-up T* = 5/2 ns:odesol, and strict M-matrix diagonal dominance. Py ALL PASS (7263692657be) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "7263692657be1cd43c9407413ae7940441a32bf608c09451ca8b136a52b0f9c3",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28260",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08713",
+      "title": "QUILL: Query-Induced Readout Leverage for Long-Context Cache Eviction",
+      "domain": "Machine Learning (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_quill_cache_leverage/NOTE.md",
+      "summary": "Verifies ridge leverage complement [H(H+lam I)^{-1}]_{ii} = 1 - lam[(H+lam I)^{-1}]_{ii} = 1/2 lem:loo, Schur complement atypicality residual 9/5 eq:capkv_factor, and readout leverage bound eq:readout_bound. Py ALL PASS (82ef99aa8a4b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "82ef99aa8a4baffbde9428ddfd1f8e3eeeb9cf5d8cd34a9d285989652ece1f0a",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T13:22:18Z",
-  "total_opportunities": 28387
+  "updated_at": "2026-12-10T13:27:31Z",
+  "total_opportunities": 28392
 }
