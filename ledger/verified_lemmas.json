@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T02:09:18Z",
+  "updated_utc": "2026-12-10T02:13:49Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -535399,8 +535399,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "a4abe4df5b8afaa1d2b316ac22fddce3a9d06cff5a6501f83a3b3bd8992eb8c5"
+    },
+    {
+      "id": "LEM-2026-12-09-717203549",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10027",
+      "name": "disjoint_norm_le_plus",
+      "statement": "Constructive Banach lattice disjointness inequality: x1*y1 = 0 and x2*y2 = 0 imply normSq2 x1 x2 <= normSq2 (x1 + y1) (x2 + y2).",
+      "verifier": "contributions/2026-12-09_disjointness_nuclear_banach_modules/verify_disjointness_nuclear.py",
+      "lean_file": "contributions/2026-12-09_disjointness_nuclear_banach_modules/lean/DisjointnessNuclearBanachModules.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "40f7f5610523a11c36704c894dd7c2a8952ee4e83cc50062b07b87d2c108f597"
+    },
+    {
+      "id": "LEM-2026-12-09-587820191",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10022",
+      "name": "fox_transvection_sl2_det",
+      "statement": "Constructive SL_2 transvection determinant identity: u1*v1 + u2*v2 = 0 implies (1 + u1*v1)*(1 + u2*v2) - (u1*v2)*(u2*v1) = 1.",
+      "verifier": "contributions/2026-12-09_metabelian_associative_ia_automorphisms/verify_metabelian_ia_aut.py",
+      "lean_file": "contributions/2026-12-09_metabelian_associative_ia_automorphisms/lean/MetabelianAssociativeIA.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "577ea2f985f8a0a51379e4cf3bc54fdad80884efe945a939cbe713e7a5d9c924"
+    },
+    {
+      "id": "LEM-2026-12-09-941350820",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10021",
+      "name": "amGmGap_identity",
+      "statement": "Constructive geometric-arithmetic square gap: (a + b)^2 - 4*a*b = (a - b)^2.",
+      "verifier": "contributions/2026-12-09_operator_monotone_fong_tsui/verify_operator_monotone_fong_tsui.py",
+      "lean_file": "contributions/2026-12-09_operator_monotone_fong_tsui/lean/OperatorMonotoneFongTsui.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e2ce3668f3d27187cd7c0b025c7a53772dfb438f4668ad8aecd3c33974bc54a0"
+    },
+    {
+      "id": "LEM-2026-12-09-929512395",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10014",
+      "name": "sym2QuadTrace_nonneg",
+      "statement": "Constructive symmetric 2x2 Frobenius square trace nonnegativity: 0 <= a^2 + 2*b^2 + c^2.",
+      "verifier": "contributions/2026-12-09_wigner_polynomial_bulk_universality/verify_wigner_poly_universality.py",
+      "lean_file": "contributions/2026-12-09_wigner_polynomial_bulk_universality/lean/WignerPolynomialBulkUniversality.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "7bf31998a0b2d008a3374836df501f2cb967207af5aff2e51adc3264ce29a749"
+    },
+    {
+      "id": "LEM-2026-12-09-701010024",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.10011",
+      "name": "epicyclic_splitting_identity",
+      "statement": "Constructive J2/J4 apsidal precession splitting: n2Num mu j2 r2 j4 r4 - k2Num mu j2 r2 j4 r4 = mu * (24*j2*r2 - 60*j4*r4).",
+      "verifier": "contributions/2026-12-09_uranus_rings_planetary_modes/verify_uranus_rings_modes.py",
+      "lean_file": "contributions/2026-12-09_uranus_rings_planetary_modes/lean/UranusRingsPlanetaryModes.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9fbb5c3f2e6b389753673a37fe90966f07280aa8c02afad81abcedeba1b86515"
     }
   ],
-  "updated_at": "2026-12-10T02:09:18Z",
-  "total_lemmas": 47988
+  "updated_at": "2026-12-10T02:13:49Z",
+  "total_lemmas": 47993
 }
