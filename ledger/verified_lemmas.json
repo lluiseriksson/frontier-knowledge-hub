@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T14:58:48Z",
+  "updated_utc": "2026-12-10T15:03:30Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -610889,8 +610889,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "3214988113d9f7174e02ab18d0608c76c1341df40049c96d23afcee159e21f14"
+    },
+    {
+      "id": "LEM-2026-12-10-250287986",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08453",
+      "name": "variance_nonneg_scaled",
+      "statement": "Exact two-point scaled variance identity 0 <= w1*w2*(d*d) for non-negative probability weights w1, w2 over Int.",
+      "verifier": "contributions/2026-12-10_robust_optimum_mdo/verify_robust_optimum_mdo.py",
+      "lean_file": "contributions/2026-12-10_robust_optimum_mdo/RobustOptimumMdo.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "74439d63744b5f6c2f95f1170e9857c9bc931c63e70ca39d789ea5ee5884bec7"
+    },
+    {
+      "id": "LEM-2026-12-10-741818610",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08452",
+      "name": "am_gm_two_roots",
+      "statement": "Exact discriminant identity 4*(r1*r2) <= (r1+r2)*(r1+r2) proving realness of quadratic rectangular convolutions over Int.",
+      "verifier": "contributions/2026-12-10_finite_free_rect_conv/verify_finite_free_rect_conv.py",
+      "lean_file": "contributions/2026-12-10_finite_free_rect_conv/FiniteFreeRectConv.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "de9edbc77b61178bc192d288074bf2c31f8820bf366c666b781be4eb911a5eee"
+    },
+    {
+      "id": "LEM-2026-12-10-184396571",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08449",
+      "name": "gram_norm_nonneg",
+      "statement": "Positive-semidefiniteness (a*a + b*b) + (c*c + d*d) >= 0 of tangent NQS overlap Gram matrices over Int.",
+      "verifier": "contributions/2026-12-10_quasiparticle_nqs_spectroscopy/verify_quasiparticle_nqs_spectroscopy.py",
+      "lean_file": "contributions/2026-12-10_quasiparticle_nqs_spectroscopy/QuasiparticleNqsSpectroscopy.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0590b19d9d2380e492d8d0f935ac7299feb9dd87bd49e56f1d8428be30f6268d"
+    },
+    {
+      "id": "LEM-2026-12-10-604736114",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08447",
+      "name": "block_kernel_annihilation",
+      "statement": "Exact rational block syzygy cancellation b*x + a*y = 0 under a*y = -(b*x) over Int.",
+      "verifier": "contributions/2026-12-10_sarkisov_links_p4_blowups/verify_sarkisov_links_p4_blowups.py",
+      "lean_file": "contributions/2026-12-10_sarkisov_links_p4_blowups/SarkisovLinksP4Blowups.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "25bfc7503769c1bd5a9bfe8def7ae49162ea713c67c3c6fc3a5dca26f8005c79"
+    },
+    {
+      "id": "LEM-2026-12-10-266234542",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08443",
+      "name": "completeness_untraced_pos",
+      "statement": "Monotonicity 0 < u -> 0 < u + extra ensuring any single untraced literal forces blocks(D) = true.",
+      "verifier": "contributions/2026-12-10_mechanised_integrity_gates/verify_mechanised_integrity_gates.py",
+      "lean_file": "contributions/2026-12-10_mechanised_integrity_gates/MechanisedIntegrityGates.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "73829ecbafc13d0f1c4d683430c3959f95a3458e54adae7b17e85c0c8bf6a7d2"
     }
   ],
-  "updated_at": "2026-12-10T14:58:48Z",
-  "total_lemmas": 54798
+  "updated_at": "2026-12-10T15:03:30Z",
+  "total_lemmas": 54803
 }
