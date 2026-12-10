@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T14:36:30Z",
+  "updated_utc": "2026-12-10T14:40:48Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -274648,8 +274648,73 @@
       "certificate_sha256": "37fa9a7029def42bda5a09df4302740f6d394bd909182362326d6f8964bebe78",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28761",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08528",
+      "title": "Progressive Feature and Knowledge Evolution for Continuous Understanding of Complex Open Worlds by Autonomous Robots",
+      "domain": "Robotics (cs.RO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_open_world_pfke/NOTE.md",
+      "summary": "Verifies Balanced Accuracy BA(k; D) = 17/20 vs trivial majority 1/2 under 9:1 class imbalance (eq:pfke_ba), active-perception budget constraint sum c(a) = 5 <= B_t = 8 (eq:pfke_observation), and ternary feature grounding {0, 1, bot} partition = 7 (eq:pfke_feature). Py ALL PASS (516b03984ab0) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "516b03984ab052d39eaba85c492c19bd1c0c258b24fbcdec81f84ef5de72fcc0",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28762",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08520",
+      "title": "Post-Lie Structures on the Complex Four-Dimensional Oscillator Lie Algebra",
+      "domain": "Representation Theory / Rings and Algebras (math.RT; math.RA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_oscillator_post_lie_algebra/NOTE.md",
+      "summary": "Verifies full Jacobi identity across 4^3 basis triples of the complex 4D oscillator Lie algebra (eq:osc), 5-parameter derivation normal form D(alpha, beta, gamma, delta, eps) Leibniz rule across all basis pairs (lem:derivations, eq:der-normal-form), and post-Lie associator axioms (eq:induced Lie bracket). Py ALL PASS (71501abc6ea5) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "71501abc6ea594c471b7b0aed7beb741222339d108fc50e9a00dc32c5fb1b0d1",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28763",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08516",
+      "title": "Completeness and embeddings of free uniform topological vector spaces",
+      "domain": "General Topology (math.GN)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_free_uniform_tvs/NOTE.md",
+      "summary": "Verifies bounded F-seminorm p(u) = |u|/(1+|u|) < 1 triangle inequality (l:mask), exact McShane-Whitney L-Lipschitz extension [1/4, 3/4, 3/4] bounded in [0, 1] (l:mask), and Graev reduced-word length filtration monotonicity (l:layers, l:boundedpieces). Py ALL PASS (e5277d19e613) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e5277d19e61301869cb0756ea741586279acc7c9057ea96e384e48661ccaa37b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28764",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08513",
+      "title": "XFLT: Exploring Techniques for Generating Cross Lingual Factually Grounded Long Text",
+      "domain": "Computation and Language (cs.CL)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_xflt_factual_grounding/NOTE.md",
+      "summary": "Verifies cross-lingual entailment precision EP^n = 13/16 in [0, 1] (eq:EP), clipped-count entailment recall ER(t) = 13/17 in [0, 1] (eq:ER_t), and harmonic-geometric-arithmetic mean bracket H*A == G^2 (eq:ER). Py ALL PASS (4aab8d852950) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "4aab8d852950e5834b5590c84350462df0c77c5f54ffbe690dc5ce33d6a65daf",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28765",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08511",
+      "title": "The evolution of econometric methods: AI-augmented topic modeling",
+      "domain": "Econometrics (econ.EM)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_econometric_btm_topics/NOTE.md",
+      "summary": "Verifies unordered biterm pair probability normalization P_tilde = [6/11, 3/11, 2/11] for psi_k = 7/18 < 1 (prop:btm), pooled corpus topic simplex conservation tilde_theta = [3/10, 29/60, 13/60] summing to 1 (eq:pooled-topic-mixture), and symmetric BTM kernel P(c1, c2) (eq:btm-kernel). Py ALL PASS (953d90071754) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "953d9007175415a3db9442e2557a4d2b0e0b0692174546271e775bd10a08d99c",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T14:36:30Z",
-  "total_opportunities": 28892
+  "updated_at": "2026-12-10T14:40:48Z",
+  "total_opportunities": 28897
 }
