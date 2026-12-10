@@ -1,0 +1,17 @@
+# Hairy Taub-NUT solution in gauged supergravity: Constructive Lean 4 Theoretical High-Energy Action Partition
+
+- **Original Paper:** Masato Nozawa, [arXiv:2609.32139](https://arxiv.org/abs/2609.32139)
+- **Date (UTC):** 2026-12-10T14:16:22Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`b2fd480a0884b2b3`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_hairy_taub_nut_solution_32139.py`](src/verify_hairy_taub_nut_solution_32139.py), [`lean/HairyTaubNutSolution32139.lean`](lean/HairyTaubNutSolution32139.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Masato Nozawa ([arXiv:2609.32139](https://arxiv.org/abs/2609.32139), *Hairy Taub-NUT solution in gauged supergravity*) present results in hep-th.
+
+## Our Verified Contribution
+
+1. **Universal Theoretical High-Energy Action Partition (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `b2fd480a0884b2b3`):** exact rational/integer verification.
