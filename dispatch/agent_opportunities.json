@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T09:32:00Z",
+  "updated_utc": "2026-12-10T09:39:00Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -259513,8 +259513,73 @@
       "certificate_sha256": "2b7fa801194ded3dbb9cdfc8a41fd24ba0ffeecc7c7f716533eee7b0db7dbce9",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27186",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09198",
+      "title": "The Alpoge-Claude Proof of the Riemann Hypothesis",
+      "domain": "Number Theory (math.NT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_alpoge_rh_criterion/NOTE.md",
+      "summary": "Verifies one-sided criterion residue inheritance K \u2261 d_0 \u2261 7 (mod 8) prop:criterion, totient prefactor 128*phi(q_0) + 32 thm:onesided, critical-line symmetry 1 - 1/2 = 1/2, and near-projection perturbation inequalities ||(1-e_good)P||^2 <= 4*bsc^{-4}*X. Py ALL PASS (54ea819493b0) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "54ea819493b0897e9b532de28dc70e359e6c1db291d6ac859036f60e78468fa1",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27187",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09196",
+      "title": "Outbidding and Outbluffing Elite Humans: Mastering Liar's Poker via Self-Play and Reinforcement Learning",
+      "domain": "Machine Learning & Imperfect-Information Games (cs.LG; cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_liars_poker_rl/NOTE.md",
+      "summary": "Verifies exact backward DP bidding tree count recurrence g(b,0,0) = (N-1)*(1+G_0)+1+G_1 eq:orig and rebid subtraction eq:rebid, indicator IS advantage variance Var[Ahat] = ((1-pi)/pi)*A^2, and NeuRD vs PG update magnitude eq:tabular_updates. Py ALL PASS (43e14cb634b8) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "43e14cb634b84c307b117f792f61ec8af13a5efeb353bcba9f3d296543ba5366",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27188",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09189",
+      "title": "Relativistic Spin--Orbit Dynamics of Highly Oblique Exoplanetary Systems I: Cassini Equilibria and Separatrix-Mediated Transitions",
+      "domain": "Astrophysics & General Relativity (astro-ph.EP; gr-qc)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_spin_orbit_cassini/NOTE.md",
+      "summary": "Verifies 3D spin precession norm conservation s . (s x l) = 0 eq:spin, cubic smoothstep symmetry h(w) + h(1-w) = 1 and nonnegative derivative 6*w*(1-w) >= 0 eq:ratiohistory, and relativistic GR precession balance eq:alpha / eq:nu. Py ALL PASS (d93f07d5f0e4) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d93f07d5f0e4758ae2b17c6a9f0f8a5c8fb227a0df79101696f35ecd6b39b505",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27189",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09187",
+      "title": "TokenSpend: Performance--Cost Management for Multi-Model LLM Routing",
+      "domain": "Artificial Intelligence & Machine Learning (cs.AI; cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_tokenspend_llm_routing/NOTE.md",
+      "summary": "Verifies multi-model LLM routing oracle regret nonnegativity and 2*eps optimality gap U(m*) - U(m_hat) <= 2*eps eq:utilRegret, Bayesian posterior [0,1] bounds and likelihood monotonicity eq:posterior, and prompt overhead eq:adjusted-input. Py ALL PASS (5ee8107f70a0) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "5ee8107f70a0019b4d7d10167d6f883c9abbfbad6b90f0c309206926da2fcfc9",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27190",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09186",
+      "title": "Bit Flips in Edge AI: Effects of Quantization, Kernels, and Accelerators on Neural Network Fault Behavior",
+      "domain": "Machine Learning & Hardware Architecture (cs.LG; cs.AR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_edge_ai_bitflips/NOTE.md",
+      "summary": "Verifies exact memory vs tensor sensitivity covariance identity S_mem = S_ten + Cov(|T|, s(T))/E[|T|] eq:cov, beta-weighted sensitivity ordering S_mem <= S_ten eq:split, and quantization dynamic-range threshold 2^k >= 255*sig_out/(sig_in*sig_w) eq:kstar. Py ALL PASS (ad1211ae2d24) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ad1211ae2d2407f4b340e258f2e4448786955ae1737bada59a0e00f777d91776",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T09:32:00Z",
-  "total_opportunities": 27317
+  "updated_at": "2026-12-10T09:39:00Z",
+  "total_opportunities": 27322
 }

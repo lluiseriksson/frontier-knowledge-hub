@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T09:32:00Z",
+  "updated_utc": "2026-12-10T09:39:00Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -578399,8 +578399,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "2b7fa801194ded3dbb9cdfc8a41fd24ba0ffeecc7c7f716533eee7b0db7dbce9"
+    },
+    {
+      "id": "LEM-2026-12-10-656178554",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09198",
+      "name": "congruence_mod8_inherit",
+      "statement": "Constructive residue class inheritance for multiples of 8: (8*m)*n + (8*k + 7) = 8*(m*n + k) + 7 over Nat.",
+      "verifier": "contributions/2026-12-10_alpoge_rh_criterion/verify_alpoge_rh.py",
+      "lean_file": "contributions/2026-12-10_alpoge_rh_criterion/AlpogeRHCriterion.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "54ea819493b0897e9b532de28dc70e359e6c1db291d6ac859036f60e78468fa1"
+    },
+    {
+      "id": "LEM-2026-12-10-864373453",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09196",
+      "name": "liars_poker_orig_minus_rebid",
+      "statement": "Constructive Liar's Poker DP rebid separation: ((N-1)*(1+G0) + (1+G1)) - (N-1)*(1+G0) = 1 + G1 over Int.",
+      "verifier": "contributions/2026-12-10_liars_poker_rl/verify_liars_poker.py",
+      "lean_file": "contributions/2026-12-10_liars_poker_rl/LiarsPokerRL.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "43e14cb634b84c307b117f792f61ec8af13a5efeb353bcba9f3d296543ba5366"
+    },
+    {
+      "id": "LEM-2026-12-10-718337755",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09189",
+      "name": "cross_orthog_left",
+      "statement": "Constructive 3D spin precession conservation identity: s . (s x l) = 0 over Int^3.",
+      "verifier": "contributions/2026-12-10_spin_orbit_cassini/verify_spin_orbit_cassini.py",
+      "lean_file": "contributions/2026-12-10_spin_orbit_cassini/SpinOrbitCassini.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d93f07d5f0e4758ae2b17c6a9f0f8a5c8fb227a0df79101696f35ecd6b39b505"
+    },
+    {
+      "id": "LEM-2026-12-10-754405170",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09187",
+      "name": "routing_regret_bound_two_eps",
+      "statement": "Constructive empirical argmax regret bound: U*(m*) - U(m_hat) <= 2*eps under uniform utility estimation error eps over Int.",
+      "verifier": "contributions/2026-12-10_tokenspend_llm_routing/verify_tokenspend.py",
+      "lean_file": "contributions/2026-12-10_tokenspend_llm_routing/TokenSpendLLMRouting.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5ee8107f70a0019b4d7d10167d6f883c9abbfbad6b90f0c309206926da2fcfc9"
+    },
+    {
+      "id": "LEM-2026-12-10-263054052",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09186",
+      "name": "mem_ten_cov_two_tensors",
+      "statement": "Constructive 2-tensor memory vs tensor sensitivity covariance identity: 2*(t1*s1 + t2*s2) - (t1+t2)*(s1+s2) = (t1-t2)*(s1-s2) over Int.",
+      "verifier": "contributions/2026-12-10_edge_ai_bitflips/verify_edge_ai_bitflips.py",
+      "lean_file": "contributions/2026-12-10_edge_ai_bitflips/EdgeAIBitFlips.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ad1211ae2d2407f4b340e258f2e4448786955ae1737bada59a0e00f777d91776"
     }
   ],
-  "updated_at": "2026-12-10T09:32:00Z",
-  "total_lemmas": 51868
+  "updated_at": "2026-12-10T09:39:00Z",
+  "total_lemmas": 51873
 }
