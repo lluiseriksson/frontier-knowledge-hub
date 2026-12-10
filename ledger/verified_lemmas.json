@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T12:45:15Z",
+  "updated_utc": "2026-12-10T12:51:32Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -599719,8 +599719,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "dc1eadfeada905ab053717c5638d2c9c392e42f0f14333d425cebca47b05d100"
+    },
+    {
+      "id": "LEM-2026-12-10-952172383",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08824",
+      "name": "capacity_dual_ratio_clears",
+      "statement": "Cleared dual throughput hyperplane upper bound tp*a + td*b <= gam*t over Int.",
+      "verifier": "contributions/2026-12-10_llm_throughput_batching/verify_llm_throughput_batching.py",
+      "lean_file": "contributions/2026-12-10_llm_throughput_batching/LlmThroughputBatching.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "8f351a2f295db4b5d83c16b80f1a64f8babcb69661c5fb2dc67f945c8352c63c"
+    },
+    {
+      "id": "LEM-2026-12-10-829432065",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08823",
+      "name": "bilateral_export_import_balance",
+      "statement": "Exact cyclic bilateral trade sum conservation e1 + e2 + e3 = i1 + i2 + i3 over Int.",
+      "verifier": "contributions/2026-12-10_g20_context_trading/verify_g20_context_trading.py",
+      "lean_file": "contributions/2026-12-10_g20_context_trading/G20ContextTrading.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a2d7b1999c05ca02efc9be0c0341f784dc2c63c8b4ad901e1fbe7e1c8e5223f7"
+    },
+    {
+      "id": "LEM-2026-12-10-343753725",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08822",
+      "name": "film_zero_modulation_identity",
+      "statement": "Zero-modulation FiLM affine reduction wh * (1 + 0) + 0 = wh over Int.",
+      "verifier": "contributions/2026-12-10_cartoon_body_motion/verify_cartoon_body_motion.py",
+      "lean_file": "contributions/2026-12-10_cartoon_body_motion/CartoonBodyMotion.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3e3a08a7aa39441c7bdcfffafd9fd1bc167587ef17a5b91ea21d702eaba35d40"
+    },
+    {
+      "id": "LEM-2026-12-10-569815897",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08811",
+      "name": "antipodal_seven_forced",
+      "statement": "Exact antipodal-7 illumination equality 7 <= c <= 7 -> c = 7 over Int.",
+      "verifier": "contributions/2026-12-10_five_antipodal_illumination/verify_five_antipodal_illumination.py",
+      "lean_file": "contributions/2026-12-10_five_antipodal_illumination/FiveAntipodalIllumination.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "49283caaa0b3cf008e5c52bbef30c1ba489eb4bbae2abe50088a59c2efc2e6bc"
+    },
+    {
+      "id": "LEM-2026-12-10-775189351",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08810",
+      "name": "cubic_kernel_odd_symmetry",
+      "statement": "Exact cubic kernel antisymmetry 2*(-u) - (-u)^3 = -(2*u - u^3) over Int.",
+      "verifier": "contributions/2026-12-10_ehrhart_min_quasiperiod/verify_ehrhart_min_quasiperiod.py",
+      "lean_file": "contributions/2026-12-10_ehrhart_min_quasiperiod/EhrhartMinQuasiperiod.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c7e020fd186af7c23b0a954a42a968873e907e8462dab45a40cc3aafc589cdb9"
     }
   ],
-  "updated_at": "2026-12-10T12:45:15Z",
-  "total_lemmas": 53793
+  "updated_at": "2026-12-10T12:51:32Z",
+  "total_lemmas": 53798
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T12:45:15Z",
+  "updated_utc": "2026-12-10T12:51:32Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -269408,8 +269408,73 @@
       "certificate_sha256": "dc1eadfeada905ab053717c5638d2c9c392e42f0f14333d425cebca47b05d100",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28221",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08824",
+      "title": "Throughput optimal batching of tokens for LLM Inference",
+      "domain": "Machine Learning (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_llm_throughput_batching/NOTE.md",
+      "summary": "Verifies LLM prefill/decode batching LP primal-dual capacity optimality gamma_theta thm:UB, per-iteration token conservation, and negative-binomial prompt prefix moments lem:NumPrompts. Py ALL PASS (8f351a2f295d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "8f351a2f295db4b5d83c16b80f1a64f8babcb69661c5fb2dc67f945c8352c63c",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28222",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08823",
+      "title": "Context Trading in the G20 Context",
+      "domain": "Trading and Market Microstructure (q-fin.TR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_g20_context_trading/NOTE.md",
+      "summary": "Verifies multilateral context-trading balance equations c^1_{sk}, b^1_{sk}, supply psi_s^1 eq 1-3, Walras revenue conservation eq 4/7, and normalized unit-price clearing eq 5/7. Py ALL PASS (a2d7b1999c05) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a2d7b1999c05ca02efc9be0c0341f784dc2c63c8b4ad901e1fbe7e1c8e5223f7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28223",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08822",
+      "title": "Recovering Body-Specific Motion in Visual World Models of Cartoon Characters",
+      "domain": "Computer Vision / Machine Learning (cs.CV; cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_cartoon_body_motion/NOTE.md",
+      "summary": "Verifies FiLM-modulated residual motion dynamics eq:enc/eq:pred/eq:film, rollout MSE aggregation eq:one/eq:roll, and 5x body-weighted pixel decoder loss eq:dec. Py ALL PASS (3e3a08a7aa39) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "3e3a08a7aa39441c7bdcfffafd9fd1bc167587ef17a5b91ea21d702eaba35d40",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28224",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08811",
+      "title": "Five antipodal points and the illumination of a three-dimensional convex body",
+      "domain": "Metric Geometry / Combinatorics (math.MG; math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_five_antipodal_illumination/NOTE.md",
+      "summary": "Verifies Hadwiger illumination c(K)<=7 for non-parallelepiped convex bodies with a(K)>=5 thm:main/cor:values, Radon 3-point simplex identity eq:radon/eq:slab, and sector bound eq:sector. Py ALL PASS (49283caaa0b3) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "49283caaa0b3cf008e5c52bbef30c1ba489eb4bbae2abe50088a59c2efc2e6bc",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28225",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08810",
+      "title": "A polynomial time algorithm for the minimum period of an Ehrhart quasi-polynomial",
+      "domain": "Combinatorics (math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_ehrhart_min_quasiperiod/NOTE.md",
+      "summary": "Verifies iterated forward-difference period isolation Delta_m^{d-s+1} Delta_D^s L_P(t) = s! D^s Delta_m^{d-s+1} alpha_s(t) prop:difference/eq:bwithalpha, cubic smoothing kernel lem:cubic, and roundness criterion E(a) > (1/2) C_0 eq:round. Py ALL PASS (c7e020fd186a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c7e020fd186af7c23b0a954a42a968873e907e8462dab45a40cc3aafc589cdb9",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T12:45:15Z",
-  "total_opportunities": 28352
+  "updated_at": "2026-12-10T12:51:32Z",
+  "total_opportunities": 28357
 }
