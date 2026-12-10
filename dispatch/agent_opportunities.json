@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T09:06:27Z",
+  "updated_utc": "2026-12-10T09:11:51Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -259253,8 +259253,73 @@
       "certificate_sha256": "31b284c6045607dee06ec13466b9e1d597f0d5f71ccf501967e55d6da2865976",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27166",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09270",
+      "title": "Bias-Reduced Covariate Adjustment for Survival Outcomes in Randomized Controlled Trials with Leave-One-Out",
+      "domain": "Statistics Methodology & Econometrics (stat.ME; econ.EM; stat.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_survival_rct_loo/NOTE.md",
+      "summary": "Verifies unweighted log-rank null hazard cancellation U_LR = 0 eq:main-ulr, log-rank variance AM-GM bound Y_1*Y_0/Y^2 <= 1/4 eq:main-vlr, and binary-arm influence identity O_i^(a) for A in {0,1}. Py ALL PASS (dac0cc1cd7d9) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "dac0cc1cd7d9a76c62a894fe15e6277c6a992b1dc7c7f907e6a4b0079226bb44",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27167",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09269",
+      "title": "Replication Design, Identification and Minimax Estimation of Nonlinear Latent Covariance",
+      "domain": "Statistics Theory & Methodology (math.ST; stat.ME)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_nonlinear_latent_cov/NOTE.md",
+      "summary": "Verifies subset-sum moment identification criterion A(m) != empty eq:allocation, PSD and spectral gap of empirical nonlinear covariance C_d = D_d - mu_d (x) mu_d eq:targets / eq:gap, and cone variance-bias exponent balance eq:cone-var / eq:cone-bias. Py ALL PASS (aeb6b2e42361) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "aeb6b2e423617efa20c29a68f7fab06d8efeca233ac516eaa1faec0f767d4d02",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27168",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09267",
+      "title": "Boundary Conditions, Structural Stability, and Attractivity of Fornasini--Marchesini Systems",
+      "domain": "Dynamical Systems (math.DS)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_fornasini_marchesini_2d/NOTE.md",
+      "summary": "Verifies exact 2D Fornasini-Marchesini grid recursion vs fundamental-matrix W_{p,q} boundary representation eq:FM / eq:representation, geometric shell decay sum ||W_{p,q}|| <= rho^{p+q} eq:uniform-bound, and trivial radial attractivity when A=B=0 prop:bounded-radial. Py ALL PASS (999dc2cccc53) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "999dc2cccc534a956a17ac5a6570a0ffd5af0e7fe79d1b0d0ac2b5c3356efe45",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27169",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09266",
+      "title": "A Trust-Region Algorithm for Bilevel Optimization Problems Constrained by Quasi-Variational Inequalities",
+      "domain": "Optimization and Control (math.OC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_qvi_bilevel_trust_region/NOTE.md",
+      "summary": "Verifies QVI solution-set equivalence to value-function reformulation S(x) = {y in Y(x,y) : f(x,y) - V(x,y) <= 0} eq:value-function-reformulation, partial calmness exact penalty thm:exact-penalty, and trust-region acceptance ratio ared >= eta*pred. Py ALL PASS (57bc5649725f) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "57bc5649725fafffc088343d532387e1315fe20e86e9007d9ae06d12e0acbe71",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27170",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09265",
+      "title": "Traversable Hyperbolic Wormholes with Exterior Anti-Schwarzschild Vacua: Pure Surface-Tension Thin Shells and Bounded Bulk Exotic Deficit",
+      "domain": "General Relativity and Quantum Cosmology (gr-qc)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_hyperbolic_wormholes_gr/NOTE.md",
+      "summary": "Verifies Einstein field equations EFE_rho + EFE_Pr = NEC_r_gen, throat flare-out NEC violation -(1 - beta'(r_0))/r_0^2 < 0 NEC_r_throat, and Anti-Schwarzschild metric positivity r^2 > r_0^2 beta_A. Py ALL PASS (8968c29f8ba4) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "8968c29f8ba40fa99adb3a739e39cbc5ecf3b9e6fe9ed1c6c2a0d05654e03e5a",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T09:06:27Z",
-  "total_opportunities": 27297
+  "updated_at": "2026-12-10T09:11:51Z",
+  "total_opportunities": 27302
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T09:06:27Z",
+  "updated_utc": "2026-12-10T09:11:51Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -578159,8 +578159,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "31b284c6045607dee06ec13466b9e1d597f0d5f71ccf501967e55d6da2865976"
+    },
+    {
+      "id": "LEM-2026-12-10-838600024",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09270",
+      "name": "logrank_variance_amgm_cleared",
+      "statement": "Constructive log-rank variance AM-GM bound: 4*y1*y0 <= (y1 + y0)^2 over Int.",
+      "verifier": "contributions/2026-12-10_survival_rct_loo/verify_survival_rct_loo.py",
+      "lean_file": "contributions/2026-12-10_survival_rct_loo/SurvivalRCTLOO.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "dac0cc1cd7d9a76c62a894fe15e6277c6a992b1dc7c7f907e6a4b0079226bb44"
+    },
+    {
+      "id": "LEM-2026-12-10-336959438",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09269",
+      "name": "empirical_var_two_point",
+      "statement": "Constructive discrete 2-point variance Lagrange identity: 2*(x1^2 + x2^2) - (x1 + x2)^2 = (x1 - x2)^2 over Int.",
+      "verifier": "contributions/2026-12-10_nonlinear_latent_cov/verify_nonlinear_latent_cov.py",
+      "lean_file": "contributions/2026-12-10_nonlinear_latent_cov/NonlinearLatentCov.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "aeb6b2e423617efa20c29a68f7fab06d8efeca233ac516eaa1faec0f767d4d02"
+    },
+    {
+      "id": "LEM-2026-12-10-436628621",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09267",
+      "name": "fm_rep_two_one",
+      "statement": "Constructive 2D Fornasini-Marchesini boundary representation identity at (2,1) over Int.",
+      "verifier": "contributions/2026-12-10_fornasini_marchesini_2d/verify_fornasini_marchesini.py",
+      "lean_file": "contributions/2026-12-10_fornasini_marchesini_2d/FornasiniMarchesini2D.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "999dc2cccc534a956a17ac5a6570a0ffd5af0e7fe79d1b0d0ac2b5c3356efe45"
+    },
+    {
+      "id": "LEM-2026-12-10-658375871",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09266",
+      "name": "qvi_from_value_gap",
+      "statement": "Constructive QVI value-function gap bound: f - V <= 0 implies f <= V over Int.",
+      "verifier": "contributions/2026-12-10_qvi_bilevel_trust_region/verify_qvi_bilevel.py",
+      "lean_file": "contributions/2026-12-10_qvi_bilevel_trust_region/QVIBilevelTrustRegion.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "57bc5649725fafffc088343d532387e1315fe20e86e9007d9ae06d12e0acbe71"
+    },
+    {
+      "id": "LEM-2026-12-10-847446776",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09265",
+      "name": "radial_nec_cleared_identity",
+      "statement": "Constructive cleared-denominator Einstein radial NEC identity: (bp-2)*r + 2*ap*r*(r-b) + (2*r-b) = 2*ap*r*(r-b) - (b - bp*r) over Int.",
+      "verifier": "contributions/2026-12-10_hyperbolic_wormholes_gr/verify_hyperbolic_wormholes.py",
+      "lean_file": "contributions/2026-12-10_hyperbolic_wormholes_gr/HyperbolicWormholesGR.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "8968c29f8ba40fa99adb3a739e39cbc5ecf3b9e6fe9ed1c6c2a0d05654e03e5a"
     }
   ],
-  "updated_at": "2026-12-10T09:06:27Z",
-  "total_lemmas": 51848
+  "updated_at": "2026-12-10T09:11:51Z",
+  "total_lemmas": 51853
 }
