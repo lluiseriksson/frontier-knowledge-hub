@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T12:15:21Z",
+  "updated_utc": "2026-12-10T12:21:13Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -599419,8 +599419,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "1d2fa5c29f63439d06c36c421034ae91dc3459c3bd0ee07766003106be282daa"
+    },
+    {
+      "id": "LEM-2026-12-10-260736113",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08886",
+      "name": "mobius_schwarz_pick_denom",
+      "statement": "Mobius automorphism Schwarz-Pick denominator identity (1 - a*z)^2 - (a - z)^2 = (1 - a^2)*(1 - z^2) over Int.",
+      "verifier": "contributions/2026-12-10_weak_mobius_bloch/verify_weak_mobius_bloch.py",
+      "lean_file": "contributions/2026-12-10_weak_mobius_bloch/WeakMobiusBloch.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0d1885eec1a06c137efdbc9642dca08d49a3ea857aa08f7c5edf752b1e07c543"
+    },
+    {
+      "id": "LEM-2026-12-10-542909543",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08884",
+      "name": "ldp_posterior_le_one",
+      "statement": "Pure eps-LDP posterior bound denominator inequality e*p <= 1 + (e - 1)*p for 1 <= e and 0 <= p <= 1 over Int.",
+      "verifier": "contributions/2026-12-10_eeg_bci_identity_leakage/verify_eeg_bci_identity_leakage.py",
+      "lean_file": "contributions/2026-12-10_eeg_bci_identity_leakage/EegBciIdentityLeakage.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "fcbcdfb6bf475e7945ad986fbf280274e14e12db926097644cea310076455bae"
+    },
+    {
+      "id": "LEM-2026-12-10-775251447",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08882",
+      "name": "quartic_euler_char_zero",
+      "statement": "Vanishing Euler characteristic (1 + 1 + 1 + 1 + 2 + 1) - (2 + 3 + 2) = 0 for GIT-stable plane quartic quotient U/C^x over Int.",
+      "verifier": "contributions/2026-12-10_git_plane_quartics_cohom/verify_git_plane_quartics_cohom.py",
+      "lean_file": "contributions/2026-12-10_git_plane_quartics_cohom/GitPlaneQuarticsCohom.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "eb0887d09ad6b95dd7d869e4e50507b1760deac58c4269efb7078a8b0baf1a6c"
+    },
+    {
+      "id": "LEM-2026-12-10-677259968",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08880",
+      "name": "lsa_matrix_assoc_scalar",
+      "statement": "Associative linear-spiking attention scalar core q * (k * v) = (q * k) * v over Int.",
+      "verifier": "contributions/2026-12-10_spiking_multicompartment_fusion/verify_spiking_multicompartment_fusion.py",
+      "lean_file": "contributions/2026-12-10_spiking_multicompartment_fusion/SpikingMulticompartmentFusion.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "51a9e55a86f5cf8ab1859b9842248b23d26416d8095c68929b18b3f05b2061fd"
+    },
+    {
+      "id": "LEM-2026-12-10-292898489",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08877",
+      "name": "cut_identity_three_terms",
+      "statement": "Three-term ring pattern cut identity z1 - (z2 + z3) = 2*(x + z1) - (x + (x + z1 + z2 + z3)) over Int.",
+      "verifier": "contributions/2026-12-10_ring_loading_five_fourths/verify_ring_loading_five_fourths.py",
+      "lean_file": "contributions/2026-12-10_ring_loading_five_fourths/RingLoadingFiveFourths.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5d8719e4e99e356093378147a073a76589eb7f23b0e35ff9e67c5d47cf5fe056"
     }
   ],
-  "updated_at": "2026-12-10T12:15:21Z",
-  "total_lemmas": 53768
+  "updated_at": "2026-12-10T12:21:13Z",
+  "total_lemmas": 53773
 }

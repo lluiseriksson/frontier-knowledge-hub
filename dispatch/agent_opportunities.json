@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T12:15:21Z",
+  "updated_utc": "2026-12-10T12:21:13Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -269083,8 +269083,73 @@
       "certificate_sha256": "1d2fa5c29f63439d06c36c421034ae91dc3459c3bd0ee07766003106be282daa",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28196",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08886",
+      "title": "Weak Mobius-Invariant Spaces and Composition Operators",
+      "domain": "Functional Analysis / Complex Variables (math.FA; math.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_weak_mobius_bloch/NOTE.md",
+      "summary": "Verifies Mobius Schwarz-Pick invariant weight eq:isometry, radial growth envelope and Bloch seminorm lower bound beta(f) >= 2|c| lem:radial-growth/eq:beta-lower, and boundary test distance 2 eq:dist-two. Py ALL PASS (0d1885eec1a0) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "0d1885eec1a06c137efdbc9642dca08d49a3ea857aa08f7c5edf752b1e07c543",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28197",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08884",
+      "title": "Identity Leakage in EEG-BCI Command Streams and Causal On-Device Equalization",
+      "domain": "Cryptography and Security / HCI / Signal Processing (cs.CR; cs.HC; eess.SP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_eeg_bci_identity_leakage/NOTE.md",
+      "summary": "Verifies Markov Bayes processing inequality S -> M -> Z -> R prop:alphabet, eps-LDP posterior bound prop:ldp/eq:ldp, and selective-release thinning mass conservation eq:kl-decomp/eq:thinning. Py ALL PASS (fcbcdfb6bf47) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "fcbcdfb6bf475e7945ad986fbf280274e14e12db926097644cea310076455bae",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28198",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08882",
+      "title": "The space of GIT-stable plane quartic curves: cohomology ring, natural maps and comparison with nodal quartics",
+      "domain": "Algebraic Geometry (math.AG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_git_plane_quartics_cohom/NOTE.md",
+      "summary": "Verifies Betti table total rank 14 and vanishing Euler characteristic chi(U/C^x) = 7 - 7 = 0 Sec1-introduction, moduli dimension dim Sym^4(C^3) - 9 = 6, and supercommutative degree-16 skew relations. Py ALL PASS (eb0887d09ad6) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "eb0887d09ad6b95dd7d869e4e50507b1760deac58c4269efb7078a8b0baf1a6c",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28199",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08880",
+      "title": "SMCF: Brain-Inspired Spiking Multi-Compartment Fusion for Multimodal Sentiment Analysis",
+      "domain": "AI / Machine Learning / Neural Computing (cs.AI; cs.LG; cs.NE; cs.NI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_spiking_multicompartment_fusion/NOTE.md",
+      "summary": "Verifies M-level spike quantization monotonicity S_M(x) in [0, 1] eq:S_M, linear spiking attention matrix associativity Q*(K^T V) = (Q K^T)*V eq:LSA, and temporal softmax column mass T. Py ALL PASS (51a9e55a86f5) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "51a9e55a86f5cf8ab1859b9842248b23d26416d8095c68929b18b3f05b2061fd",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28200",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08877",
+      "title": "An Upper Bound of L* + (5/4)D for the Ring Loading Problem",
+      "domain": "Discrete Mathematics (cs.DM)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_ring_loading_five_fourths/NOTE.md",
+      "summary": "Verifies Skutella pattern cut identity sum_{<i} z_j - sum_{>=i} z_j = 2*p(i-1) - (x + w) eq:cut-identity, lifted step bound |ztilde_b - ztilde_a| <= delta <= 1/2 eq:delta/eq:lifted-step-diff, and L* + (5/4)D rounding thm:main. Py ALL PASS (5d8719e4e99e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "5d8719e4e99e356093378147a073a76589eb7f23b0e35ff9e67c5d47cf5fe056",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T12:15:21Z",
-  "total_opportunities": 28327
+  "updated_at": "2026-12-10T12:21:13Z",
+  "total_opportunities": 28332
 }
