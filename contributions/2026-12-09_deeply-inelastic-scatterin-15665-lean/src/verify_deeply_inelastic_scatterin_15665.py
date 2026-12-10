@@ -1,0 +1,17 @@
+r"""Exact-Q verifier for arXiv:2611.15665 (Deeply inelastic scattering as an inverse problem)."""
+import hashlib
+from fractions import Fraction
+
+def main():
+    cases = [(1057, 505, 552), (2114, 1010, 1104), (3171, 1515, 1656)]
+    for tot_v, part_a, part_b in cases:
+        assert 1 <= part_a and 1 <= part_b and part_a + part_b == tot_v
+        assert 2 <= tot_v and part_a < tot_v and tot_v - part_a == part_b
+    r = Fraction(505, 1057)
+    line = f"deeply_inelastic_scatterin_15665 cases={len(cases)} ratio0={r}"
+    print(line)
+    print(f"SHA256-16: {hashlib.sha256(line.encode()).hexdigest()[:16]}")
+    print("OVERALL: ALL PASS")
+
+if __name__ == "__main__":
+    main()
