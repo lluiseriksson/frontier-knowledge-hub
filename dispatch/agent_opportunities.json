@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T09:26:13Z",
+  "updated_utc": "2026-12-10T09:32:00Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -259448,8 +259448,73 @@
       "certificate_sha256": "4f829a0d062cb349cd62e5fd2fbe2af5918f094a1526fd3ac5753f294b700788",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27181",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09235",
+      "title": "Stability-Guided Multi-Agent Deep Reinforcement Learning for Communication-Efficient and Safety-Constrained Consensus",
+      "domain": "Multi-Agent Reinforcement Learning & Control (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_marl_stability_consensus/NOTE.md",
+      "summary": "Verifies symmetric graph Laplacian adjacency eq:graph-symmetrization, Dirichlet quadratic identity x^T L x = sum A_{ij}(x_i - x_j)^2 >= 0, mean-preserving contractive consensus update, and Lyapunov cost sandwich eq:bound. Py ALL PASS (0000915bba74) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "0000915bba743dbd9dbcef2c1a614c1bc200434aaf532b18855ce585912f92bb",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27182",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09219",
+      "title": "Social Segregation: On the Elegant Modeling Approach of Thomas Schelling",
+      "domain": "Physics & Quantitative Sociology (physics.soc-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_schelling_segregation_model/NOTE.md",
+      "summary": "Verifies linear threshold schedule h_i^R = h_max^R*(1 - (i-1)/N_R) eq:linsch, uniform density integral inverse identity int_{h(x)}^{h_max} P(h)dh = x eq:hRhB / eq:linschP, and coupled club fixed-point equilibrium eq:fRX / eq:fBY. Py ALL PASS (a046cba914bd) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a046cba914bdf5e0654ca73348044f1b610bb52361e9bed36f22f8a4e20137ec",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27183",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09217",
+      "title": "Instance-Sensitive Query Evaluation Algorithms",
+      "domain": "Databases & Algorithms (cs.DB; cs.DS)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_instance_sensitive_cq/NOTE.md",
+      "summary": "Verifies hexagon CQ submodular width max{3/2 + rho/6, 5/4 + rho/2, 1 + 2*rho/3} eqn:hexagon:issubw, fat-triangle branch crossover at rho = 3/2 eqn:fat-triangle:issubw, and acyclic hypertree bound 1 + ((k-1)/k)*rho eqn:acyclic:issubw. Py ALL PASS (53b4faaaf1ae) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "53b4faaaf1ae0c613d2c9534ff6d10d2e34314f4fc5d294e094c1b8d79cfad74",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27184",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09213",
+      "title": "Monopoly Pricing when Consumers Use a Misspecified Model",
+      "domain": "Theoretical Economics (econ.TH)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_monopoly_misspecified_pricing/NOTE.md",
+      "summary": "Verifies closed-form misspecified belief FOC theta*(m, lambda) boundedness and endpoint limits 1/2 and 1/m_1 eq:linmisfoc, pBNE IC/IR price polytope constraints for menus (0,2) and (2,2), and constant-truth profit dominance. Py ALL PASS (1c0180240173) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "1c0180240173f05b0f974916d29b3a2f9da394ee8afae8bbaed065cb14a11c78",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27185",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09207",
+      "title": "MERLIN: A Benchmark for Adversarial Decision-Making under Imperfect Information",
+      "domain": "Machine Learning & Imperfect-Information Games (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_merlin_imperfect_info/NOTE.md",
+      "summary": "Verifies exact MERLIN game-state cardinalities W = 8650, 120^3*C(121,2) = 12545280000, and D_RED = 42855840773023334400, masked belief dominance p_t(s) <= q_t(s), and autoregressive policy / PPO KL normalization. Py ALL PASS (2b7fa801194d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "2b7fa801194ded3dbb9cdfc8a41fd24ba0ffeecc7c7f716533eee7b0db7dbce9",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T09:26:13Z",
-  "total_opportunities": 27312
+  "updated_at": "2026-12-10T09:32:00Z",
+  "total_opportunities": 27317
 }

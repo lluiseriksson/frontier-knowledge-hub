@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T09:26:13Z",
+  "updated_utc": "2026-12-10T09:32:00Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -578339,8 +578339,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "4f829a0d062cb349cd62e5fd2fbe2af5918f094a1526fd3ac5753f294b700788"
+    },
+    {
+      "id": "LEM-2026-12-10-321134095",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09235",
+      "name": "laplacian_two_node_dirichlet",
+      "statement": "Constructive 2-node graph Laplacian Dirichlet identity: x1*(w*(x1-x2)) + x2*(w*(x2-x1)) = w*(x1-x2)^2 over Int.",
+      "verifier": "contributions/2026-12-10_marl_stability_consensus/verify_marl_stability.py",
+      "lean_file": "contributions/2026-12-10_marl_stability_consensus/MARLStabilityConsensus.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0000915bba743dbd9dbcef2c1a614c1bc200434aaf532b18855ce585912f92bb"
+    },
+    {
+      "id": "LEM-2026-12-10-902322298",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09219",
+      "name": "uniform_integral_inverse",
+      "statement": "Constructive uniform Schelling cumulative integral identity: hm - hm*(1 - x) = hm*x over Int.",
+      "verifier": "contributions/2026-12-10_schelling_segregation_model/verify_schelling_model.py",
+      "lean_file": "contributions/2026-12-10_schelling_segregation_model/SchellingSegregationModel.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a046cba914bdf5e0654ca73348044f1b610bb52361e9bed36f22f8a4e20137ec"
+    },
+    {
+      "id": "LEM-2026-12-10-368833519",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09217",
+      "name": "fat_triangle_crossover_low",
+      "statement": "Constructive fat-triangle submodular width branch bound: 2*rho <= 3 implies 6 + 4*rho <= 9 + 2*rho over Int.",
+      "verifier": "contributions/2026-12-10_instance_sensitive_cq/verify_instance_sensitive_cq.py",
+      "lean_file": "contributions/2026-12-10_instance_sensitive_cq/InstanceSensitiveCQ.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "53b4faaaf1ae0c613d2c9534ff6d10d2e34314f4fc5d294e094c1b8d79cfad74"
+    },
+    {
+      "id": "LEM-2026-12-10-286683025",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09213",
+      "name": "linmisfoc_le_one_cleared",
+      "statement": "Constructive misspecified-belief FOC upper bound: 2*m2^2*ol + m1*l <= 4*m2^2*ol + m1^2*l for 1 <= m1 over Int.",
+      "verifier": "contributions/2026-12-10_monopoly_misspecified_pricing/verify_monopoly_misspecified.py",
+      "lean_file": "contributions/2026-12-10_monopoly_misspecified_pricing/MonopolyMisspecifiedPricing.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1c0180240173f05b0f974916d29b3a2f9da394ee8afae8bbaed065cb14a11c78"
+    },
+    {
+      "id": "LEM-2026-12-10-552657506",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09207",
+      "name": "belief_prop_step_monotone",
+      "statement": "Constructive imperfect-information belief propagation dominance: a <= 1, p1 <= q1, p2 <= q2 imply a*(p1+p2) <= q1+q2 over Nat.",
+      "verifier": "contributions/2026-12-10_merlin_imperfect_info/verify_merlin_benchmark.py",
+      "lean_file": "contributions/2026-12-10_merlin_imperfect_info/MERLINImperfectInfo.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2b7fa801194ded3dbb9cdfc8a41fd24ba0ffeecc7c7f716533eee7b0db7dbce9"
     }
   ],
-  "updated_at": "2026-12-10T09:26:13Z",
-  "total_lemmas": 51863
+  "updated_at": "2026-12-10T09:32:00Z",
+  "total_lemmas": 51868
 }
