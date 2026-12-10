@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T11:07:51Z",
+  "updated_utc": "2026-12-10T11:14:20Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -588969,8 +588969,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "ed39c7a200b3218d60da0ced1041f9cbede649cf5b125f8729ea5e0cd2c68f2c"
+    },
+    {
+      "id": "LEM-2026-12-10-149940265",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09023",
+      "name": "interval_second_moment_cleared",
+      "statement": "Cleared interval cubic identity (2*b+2*a-1)^3 - (2*b-1)^3 = 2*a*(a^2 + 3*(2*b+a-1)^2) for piecewise Koopman Galerkin blocks over Int.",
+      "verifier": "contributions/2026-12-10_finite_koopman_ident/verify_finite_koopman_ident.py",
+      "lean_file": "contributions/2026-12-10_finite_koopman_ident/FiniteKoopmanIdent.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5b46c2291698ee18ce6d3f5e99b78b59fff2d4d0d74299da86dc5d0ecec7270b"
+    },
+    {
+      "id": "LEM-2026-12-10-376120775",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09020",
+      "name": "precedence_mutual_exclusion",
+      "statement": "Margin-gated precedence relation asymmetry ti < tj - m -> not (tj < ti - m) for m >= 0 over Int.",
+      "verifier": "contributions/2026-12-10_precedence_mode_repair/verify_precedence_mode_repair.py",
+      "lean_file": "contributions/2026-12-10_precedence_mode_repair/PrecedenceModeRepair.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ee9f7ae9435afc324e9f6ab7d97e0643fe5ba72e31e9faef9e32511e011dd9e6"
+    },
+    {
+      "id": "LEM-2026-12-10-844407379",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09019",
+      "name": "utility_split_gain_opp_sign_le",
+      "statement": "Exact opposite-sign pairwise tournament separation gain (a + b) - (b - a) = 2*a for 0 <= a <= b over Int.",
+      "verifier": "contributions/2026-12-10_ranking_query_order/verify_ranking_query_order.py",
+      "lean_file": "contributions/2026-12-10_ranking_query_order/RankingQueryOrder.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b2683a63e1a8dd757774aa812aca1c07695161bccb88a56bcad5de3d3f9eec1e"
+    },
+    {
+      "id": "LEM-2026-12-10-291061983",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09012",
+      "name": "c3_saddle_residual_factored",
+      "statement": "Exact double-root cubic factorization 4*a^3 - (27*a*b^2*q^2 - 27*b^3*q^3) = (3*b*q - 2*a)^2*(3*b*q + a) over Int.",
+      "verifier": "contributions/2026-12-10_lifshitz_wallpaper_fermi/verify_lifshitz_wallpaper_fermi.py",
+      "lean_file": "contributions/2026-12-10_lifshitz_wallpaper_fermi/LifshitzWallpaperFermi.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "762725394272c245cb7d49a68cc4f6c7f93976cfa6b243cbe4e55579493b7891"
+    },
+    {
+      "id": "LEM-2026-12-10-659271100",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09010",
+      "name": "dag_nodes_le_tree_nodes",
+      "statement": "Constructive induction bound k + 1 <= 2^k showing DAG compression beats exponential tree expansion over Nat.",
+      "verifier": "contributions/2026-12-10_dag_eq_derivations/verify_dag_eq_derivations.py",
+      "lean_file": "contributions/2026-12-10_dag_eq_derivations/DagEqDerivations.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c6fa3aa5148da4aeaa0a8107a676a5aa1c0586a1776833e49369158b4cafdf67"
     }
   ],
-  "updated_at": "2026-12-10T11:07:51Z",
-  "total_lemmas": 52823
+  "updated_at": "2026-12-10T11:14:20Z",
+  "total_lemmas": 52828
 }

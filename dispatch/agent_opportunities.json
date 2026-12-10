@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T11:07:51Z",
+  "updated_utc": "2026-12-10T11:14:20Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -264363,8 +264363,73 @@
       "certificate_sha256": "ed39c7a200b3218d60da0ced1041f9cbede649cf5b125f8729ea5e0cd2c68f2c",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27696",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09023",
+      "title": "On the Dynamical Information Contained in Finite Koopman Models",
+      "domain": "Dynamical Systems / Numerical Analysis (math.DS; math.NA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_finite_koopman_ident/NOTE.md",
+      "summary": "Verifies exact subinterval moment formula a^3/12 + a*(m - 1/2)^2, finite Galerkin matrix convex-combination trace linearity eq:entropy-common-combination, and peripheral eigen-certificate cor:ergodicity-mixing. Py ALL PASS (5b46c2291698) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "5b46c2291698ee18ce6d3f5e99b78b59fff2d4d0d74299da86dc5d0ecec7270b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27697",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09020",
+      "title": "PAMR: Precedence-Aware Mode Repair for Multimodal Trajectory Forecasting",
+      "domain": "Computer Vision and Pattern Recognition (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_precedence_mode_repair/NOTE.md",
+      "summary": "Verifies margin-gated precedence relation mutual exclusivity & transitivity eq:precedence, monotone time-warping knot anchors eq:warp_anchors, and PAMR filter compatibility eq:metrics. Py ALL PASS (ee9f7ae9435a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ee9f7ae9435afc324e9f6ab7d97e0643fe5ba72e31e9faef9e32511e011dd9e6",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27698",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09019",
+      "title": "When Query Order Changes the Cost of Ranking from Rounded Summaries",
+      "domain": "Statistics Theory / Machine Learning (stat.ML; cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_ranking_query_order/NOTE.md",
+      "summary": "Verifies exact split utility gain U(S0)+U(S1)-U(S) = sum min(|d0|,|d1|) eq:utility/eq:gain, scalar triangle surplus, and Lagrangian query-cost amplification eq:paid. Py ALL PASS (b2683a63e1a8) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b2683a63e1a8dd757774aa812aca1c07695161bccb88a56bcad5de3d3f9eec1e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27699",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09012",
+      "title": "Fermi-Sea Topology Changes and Lifshitz Transitions at High-Symmetry Points and Lines in Two Dimensions",
+      "domain": "Mesoscale Physics / High Energy Theory / Math Physics (cond-mat.mes-hall; hep-th; math-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_lifshitz_wallpaper_fermi/NOTE.md",
+      "summary": "Verifies C3 Lifshitz saddle energy 4*alpha^3/(27*b^2) and cubic factorization eq:c3split, p3 band-curvature sum rule alpha_Gamma + alpha_K + alpha_K' = 0 eq:p3model, and Cn selection rule lem:monomials. Py ALL PASS (762725394272) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "762725394272c245cb7d49a68cc4f6c7f93976cfa6b243cbe4e55579493b7891",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27700",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09010",
+      "title": "Consistency of DAG-like Equational Derivations and of Propositional Logic with Recursive Definitions in Bounded Arithmetic",
+      "domain": "Logic / Logic in Computer Science (math.LO; cs.LO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_dag_eq_derivations/NOTE.md",
+      "summary": "Verifies Cobham binary recursion semantics & DCon 0 != 1 separation eq:nice-rec/eq:dcon, DAG rewrite height termination s12:lem-ht, and polynomial DAG-vs-tree size compression. Py ALL PASS (c6fa3aa5148d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c6fa3aa5148da4aeaa0a8107a676a5aa1c0586a1776833e49369158b4cafdf67",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T11:07:51Z",
-  "total_opportunities": 27827
+  "updated_at": "2026-12-10T11:14:20Z",
+  "total_opportunities": 27832
 }
