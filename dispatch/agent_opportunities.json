@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T15:46:45Z",
+  "updated_utc": "2026-12-10T15:52:07Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -275493,8 +275493,73 @@
       "certificate_sha256": "3d2d74303f8507c1b8e6578768d589ac4227a5a0ce141c052988a94f803d9fe0",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28826",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08308",
+      "title": "Bipolarons and superconductivity in flat bands",
+      "domain": "Superconductivity (cond-mat.supr-con)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_flat_band_bipolaron_supercond/NOTE.md",
+      "summary": "Verifies tight-binding bipolaron binding energy gap -4*q < -2*q and inverse effective mass positivity, uniform Wannier metric norm lower bound 16 + 4*e^2 >= 16, and strong-coupling Holstein pair hopping balance. Py ALL PASS (47223e5acdb4) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "47223e5acdb46576c387362e3d72e61948c60c3d3326fbc1708134721ead828a",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28827",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08302",
+      "title": "Towards Certified Robustness of Feature-Engineered Malware Detectors via Randomized Smoothing",
+      "domain": "Machine Learning (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_malware_deletion_smoothing/NOTE.md",
+      "summary": "Verifies exact Bernoulli deletion distribution normalization sum s(eps, x) = 1 (eq:rsdel_subset_probability), restricted edit-radius lower bound cert_lb = 27/50 > 1/2 (thm:pe-radius-bound), and alignment slack bound 54/125 <= 27/50. Py ALL PASS (1d2ad97d0a40) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "1d2ad97d0a40228e0c7ea1d519578c98753999db7f5bccf8a11d5e77e7e8cb66",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28828",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08300",
+      "title": "Cutting Circles and Parabolas into Fewer Pseudosegments",
+      "domain": "Combinatorics (math.CO); Computational Geometry (cs.CG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_parabolas_circles_pseudosegments/NOTE.md",
+      "summary": "Verifies sub-3/2 pseudosegment cutting exponent 13/9 with gap 1/18 below 3/2 (thm:main), bipartite curve-slab-cell convexity weighting (5/9)*1 + (4/9)*2 = 13/9, and explicit quadratic lens splitting at x = 0. Py ALL PASS (081490260a21) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "081490260a210f281469566d878b6cb596e7c17d4ae6d794292d70a7e45fb87e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28829",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08295",
+      "title": "Quaoar's Shape and Gravity: Constraints on Differentiation and Nonhydrostatic Support",
+      "domain": "Earth and Planetary Astrophysics (astro-ph.EP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_quaoar_gravity_differentiation/NOTE.md",
+      "summary": "Verifies triaxial flattening/oblateness J2 and C22 sign inequalities relative to R = 549 km, two-component rock-ice density mixing conservation, and nonhydrostatic moment of inertia bounds. Py ALL PASS (85afa9ab8580) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "85afa9ab8580434b123e82f171d83eb7356aa06ed34643f8700cdef052a30259",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28830",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08292",
+      "title": "On the OpenAI resolution of the quasitrace problem for C*-algebras",
+      "domain": "Operator Algebras (math.OA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_open_ai_quasitrace_resolution/NOTE.md",
+      "summary": "Verifies Kaplansky-type stably finite obstruction trace gap 0 <= del*d - d, U_h conjugation trace invariance and dimension inequality eta*d1 <= d2, and positive Fuglede-Kadison log-determinant product lower bounds. Py ALL PASS (497262ff011b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "497262ff011b403dd639e9d6c81ae5e5562ad86ca12512fe21ac946fff70c8c8",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T15:46:45Z",
-  "total_opportunities": 28957
+  "updated_at": "2026-12-10T15:52:07Z",
+  "total_opportunities": 28962
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T15:46:45Z",
+  "updated_utc": "2026-12-10T15:52:07Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -611429,8 +611429,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "3d2d74303f8507c1b8e6578768d589ac4227a5a0ce141c052988a94f803d9fe0"
+    },
+    {
+      "id": "LEM-2026-12-10-992152553",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08308",
+      "name": "bipolaron_integer_gap",
+      "statement": "Strict bipolaron binding separation (-4) * q < (-2) * q for positive interaction scale 0 < q over Int.",
+      "verifier": "contributions/2026-12-10_flat_band_bipolaron_supercond/verify_flat_band_bipolaron_supercond.py",
+      "lean_file": "contributions/2026-12-10_flat_band_bipolaron_supercond/FlatBandBipolaronSupercond.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "47223e5acdb46576c387362e3d72e61948c60c3d3326fbc1708134721ead828a"
+    },
+    {
+      "id": "LEM-2026-12-10-482398754",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08302",
+      "name": "probability_simplex_complement",
+      "statement": "Exact probability simplex identity py + pother = 1 => 1 - py = pother for deletion-smoothed class probabilities over Int.",
+      "verifier": "contributions/2026-12-10_malware_deletion_smoothing/verify_malware_deletion_smoothing.py",
+      "lean_file": "contributions/2026-12-10_malware_deletion_smoothing/MalwareDeletionSmoothing.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1d2ad97d0a40228e0c7ea1d519578c98753999db7f5bccf8a11d5e77e7e8cb66"
+    },
+    {
+      "id": "LEM-2026-12-10-185679613",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08300",
+      "name": "vertical_decomposition_cells",
+      "statement": "Exact Euler planar decomposition identity v - e + f = 2 => f + v = e + 2 over Int.",
+      "verifier": "contributions/2026-12-10_parabolas_circles_pseudosegments/verify_parabolas_circles_pseudosegments.py",
+      "lean_file": "contributions/2026-12-10_parabolas_circles_pseudosegments/ParabolasCirclesPseudosegments.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "081490260a210f281469566d878b6cb596e7c17d4ae6d794292d70a7e45fb87e"
+    },
+    {
+      "id": "LEM-2026-12-10-449503291",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08295",
+      "name": "j2_oblateness_positive",
+      "statement": "Oblateness sign positivity 0 < 2*c - ab for polar vs equatorial semi-axis moments ab < 2*c over Int.",
+      "verifier": "contributions/2026-12-10_quaoar_gravity_differentiation/verify_quaoar_gravity_differentiation.py",
+      "lean_file": "contributions/2026-12-10_quaoar_gravity_differentiation/QuaoarGravityDifferentiation.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "85afa9ab8580434b123e82f171d83eb7356aa06ed34643f8700cdef052a30259"
+    },
+    {
+      "id": "LEM-2026-12-10-421177959",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08292",
+      "name": "log_det_product_lower",
+      "statement": "Multiplicative lower bound 1 <= a*b from unit-bounded determinant factors 1 <= a and 1 <= b over Int.",
+      "verifier": "contributions/2026-12-10_open_ai_quasitrace_resolution/verify_open_ai_quasitrace_resolution.py",
+      "lean_file": "contributions/2026-12-10_open_ai_quasitrace_resolution/OpenAiQuasitraceResolution.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "497262ff011b403dd639e9d6c81ae5e5562ad86ca12512fe21ac946fff70c8c8"
     }
   ],
-  "updated_at": "2026-12-10T15:46:45Z",
-  "total_lemmas": 54843
+  "updated_at": "2026-12-10T15:52:07Z",
+  "total_lemmas": 54848
 }
