@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T15:24:10Z",
+  "updated_utc": "2026-12-10T15:31:06Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -275233,8 +275233,73 @@
       "certificate_sha256": "512a096fb85c1f930aa716244b2765d5766b3160d9e76783c29ff18e6ec058c0",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28806",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08396",
+      "title": "Multiphase fluid flows on Riemannian manifolds with boundary",
+      "domain": "Differential Geometry / Analysis of PDEs (math.DG; math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_multiphase_riemann_euler/NOTE.md",
+      "summary": "Verifies divergence-free multiphase momentum flux sum rho_j u_j = 5 across periodic cells (eq:multiphase_flow_intro), exact advection mass conservation = 10, and curved Neumann second fundamental form correction -9/2 with kinetic energy 17. Py ALL PASS (db3eb70c0d47) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "db3eb70c0d47844dbe07ba6deb9b635c5c47b9ad98c115afea7cc53654c6873f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28807",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08392",
+      "title": "Count what repeats, spell what is rare: memories filled by counting mostly recall seen text",
+      "domain": "Artificial Intelligence (cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_count_spell_rare_memories/NOTE.md",
+      "summary": "Verifies sub-unit memory count shrinkage 10/11 < 1 with spelling mean update [1, 1/4] (eq:readsimple, eq:spell), softmax drift ratio 4/5 < 8/9 (eq:drift), and binomial survival 5/8 < (7/8)^3 = 343/512 < 1 (eq:survive). Py ALL PASS (53ebbd4cd52d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "53ebbd4cd52d962f12a3899f6d80d4e00e0270b25dcded58d9582745bc4d2487",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28808",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08385",
+      "title": "Erdos Matching Theorem for vector spaces",
+      "domain": "Combinatorics (math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_vector_space_erdos_matching/NOTE.md",
+      "summary": "Verifies exact q-binomial Pascal recurrences and bounds for q in {2, 3} (lemma:gauss), vector-space Erdos Matching phase transition between clique 155 and s-star 91 -> 187 at n=6..7 (thm:main), and subspace star complement identities. Py ALL PASS (931992363226) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "931992363226c957903b87b259d3319ceed7ff3ef4cbb2abc6064764a2f22d61",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28809",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08379",
+      "title": "What Carries Forward After Failure? Budgeted Recursive Self-Improvement in Embodied Agents",
+      "domain": "Machine Learning (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_budgeted_rsi_carry_forward/NOTE.md",
+      "summary": "Verifies binary task completion gates Y_j = 3/5 (eq:task-score), signed prefix carry-forward trajectory [-1, -1, 0, 1, 1, 2] with recovery time T_rec = 3 and transfer gain 1/3 > 0 (eq:process-prefix, eq:process-event-times), and process ledger normalization. Py ALL PASS (3ab6d1225daf) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "3ab6d1225daf969c838500e46c308986667437c34e5ff6da5c3ac2882f5d5252",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28810",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08370",
+      "title": "A Boundary Integral Equation Formulation for Generalized Impedance Boundary Conditions in 3D",
+      "domain": "Numerical Analysis (math.NA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_generalized_impedance_bie_3d/NOTE.md",
+      "summary": "Verifies exact spherical-harmonic Calderon identity S_0 D'_0 = -1/4 I + D_0^2 across 8 modes l=0..7 (eq:cald), double-layer & normal single-layer jump gaps equal to density 6/5 (eq:Djump, eq:S'jump), and exact symbol invariant 4*(s*d' - d^2) = -1. Py ALL PASS (aea06d69d66e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "aea06d69d66e73e3d7f19490ecb94549fb7114ed347dc12c45fc7ee79f89e764",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T15:24:10Z",
-  "total_opportunities": 28937
+  "updated_at": "2026-12-10T15:31:06Z",
+  "total_opportunities": 28942
 }

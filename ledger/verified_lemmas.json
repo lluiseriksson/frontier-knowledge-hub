@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T15:24:10Z",
+  "updated_utc": "2026-12-10T15:31:06Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -611189,8 +611189,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "512a096fb85c1f930aa716244b2765d5766b3160d9e76783c29ff18e6ec058c0"
+    },
+    {
+      "id": "LEM-2026-12-10-948089844",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08396",
+      "name": "phase_mass_conservation",
+      "statement": "Exact discrete multiphase density advection conservation (r1 - (f12 - f21)) + (r2 - (f21 - f12)) = r1 + r2 over Int.",
+      "verifier": "contributions/2026-12-10_multiphase_riemann_euler/verify_multiphase_riemann_euler.py",
+      "lean_file": "contributions/2026-12-10_multiphase_riemann_euler/MultiphaseRiemannEuler.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "db3eb70c0d47844dbe07ba6deb9b635c5c47b9ad98c115afea7cc53654c6873f"
+    },
+    {
+      "id": "LEM-2026-12-10-437597047",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08392",
+      "name": "softmax_drift_ratio_lt",
+      "statement": "Strict memory recall drift bound (n + 1)*m < n*v => 0 < n*v - (n + 1)*m over Int.",
+      "verifier": "contributions/2026-12-10_count_spell_rare_memories/verify_count_spell_rare_memories.py",
+      "lean_file": "contributions/2026-12-10_count_spell_rare_memories/CountSpellRareMemories.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "53ebbd4cd52d962f12a3899f6d80d4e00e0270b25dcded58d9582745bc4d2487"
+    },
+    {
+      "id": "LEM-2026-12-10-579992669",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08385",
+      "name": "hitting_plus_disjoint_eq_total",
+      "statement": "Exact vector-space Grassmannian star decomposition (tot - disj) + disj = tot for s-subspace disjointness over Int.",
+      "verifier": "contributions/2026-12-10_vector_space_erdos_matching/verify_vector_space_erdos_matching.py",
+      "lean_file": "contributions/2026-12-10_vector_space_erdos_matching/VectorSpaceErdosMatching.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "931992363226c957903b87b259d3319ceed7ff3ef4cbb2abc6064764a2f22d61"
+    },
+    {
+      "id": "LEM-2026-12-10-706913649",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08379",
+      "name": "reset_vs_keep_telescope",
+      "statement": "Exact trajectory balance telescoping (a - b) + (b - c) = a - c tracking carry-forward vs reset performance over Int.",
+      "verifier": "contributions/2026-12-10_budgeted_rsi_carry_forward/verify_budgeted_rsi_carry_forward.py",
+      "lean_file": "contributions/2026-12-10_budgeted_rsi_carry_forward/BudgetedRsiCarryForward.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3ab6d1225daf969c838500e46c308986667437c34e5ff6da5c3ac2882f5d5252"
+    },
+    {
+      "id": "LEM-2026-12-10-341396066",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08370",
+      "name": "spherical_calderon_polynomial",
+      "statement": "Exact spherical-harmonic Calderon eigenvalue identity (2*l + 1)^2 - 1 = 4*l*(l + 1) over Int.",
+      "verifier": "contributions/2026-12-10_generalized_impedance_bie_3d/verify_generalized_impedance_bie_3d.py",
+      "lean_file": "contributions/2026-12-10_generalized_impedance_bie_3d/GeneralizedImpedanceBie3d.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "aea06d69d66e73e3d7f19490ecb94549fb7114ed347dc12c45fc7ee79f89e764"
     }
   ],
-  "updated_at": "2026-12-10T15:24:10Z",
-  "total_lemmas": 54823
+  "updated_at": "2026-12-10T15:31:06Z",
+  "total_lemmas": 54828
 }
