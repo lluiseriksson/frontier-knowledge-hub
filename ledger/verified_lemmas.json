@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T02:56:11Z",
+  "updated_utc": "2026-12-10T03:01:01Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -535879,8 +535879,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "e978fb7e88228b011110c7424cac08e7751860c789e89d6626945715d7ba75fc"
+    },
+    {
+      "id": "LEM-2026-12-09-246638354",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09942",
+      "name": "peakSlack4_eq_square",
+      "statement": "Constructive maglev parabolic arc extremum identity: d*d - 4*s*(d - s) = (d - 2*s)*(d - 2*s).",
+      "verifier": "contributions/2026-12-09_flow_matching_maglev_ilc/verify_flow_matching_maglev.py",
+      "lean_file": "contributions/2026-12-09_flow_matching_maglev_ilc/lean/FlowMatchingMaglevILC.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "edc51b5534c1f75052c17e2b900713a3a7f47e89024becf196e60f4373bebf66"
+    },
+    {
+      "id": "LEM-2026-12-09-969965699",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09941",
+      "name": "empVarCleared2_eq_factor",
+      "statement": "Constructive 2-atom empirical variance identity: (p1+p2)*(p1*y1^2+p2*y2^2) - (p1*y1+p2*y2)^2 = p1*p2*(y1 - y2)^2.",
+      "verifier": "contributions/2026-12-09_double_bootstrap_random_forest/verify_double_bootstrap_forest.py",
+      "lean_file": "contributions/2026-12-09_double_bootstrap_random_forest/lean/DoubleBootstrapRandomForest.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "638c2793c988ba697ced198638f3fa3bfe4d604ed74a95e2e88e252942f64c6f"
+    },
+    {
+      "id": "LEM-2026-12-09-263909595",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09940",
+      "name": "deficiency_supermodular_from_cut",
+      "statement": "Constructive biset uncrossing supermodularity: cInt + cUni <= cA + cB implies deficiency k cA + deficiency k cB <= deficiency k cInt + deficiency k cUni.",
+      "verifier": "contributions/2026-12-09_kconnected_subgraphs_biset_lp/verify_kconnected_biset_lp.py",
+      "lean_file": "contributions/2026-12-09_kconnected_subgraphs_biset_lp/lean/KConnectedSubgraphLP.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "43ad6c0b55c1e2ba4c19a1894d4ecd162bbda4bf00e625069e9725769faaeb35"
+    },
+    {
+      "id": "LEM-2026-12-09-863897493",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09939",
+      "name": "enumPoly2_mul_identity",
+      "statement": "Constructive rank-enumerator disjoint-union polynomial product: enumPoly2 a1 a2 z * enumPoly2 b1 b2 z expands identically.",
+      "verifier": "contributions/2026-12-09_minrank_index_coding_low_treewidth/verify_minrank_index_coding.py",
+      "lean_file": "contributions/2026-12-09_minrank_index_coding_low_treewidth/lean/MinrankIndexCodingTreewidth.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "7da16983b0b1a67756997694d012e53c739274bad63c4953888e9f3a6e4b5eae"
+    },
+    {
+      "id": "LEM-2026-12-09-226113672",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09938",
+      "name": "holdTimeNum_ge_d2",
+      "statement": "Constructive quantum memory holding-time lower envelope: p <= den and d2 <= tauTo implies den*d2 <= holdTimeNum p den d2 tauTo.",
+      "verifier": "contributions/2026-12-09_satellite_quantum_network_qnsat/verify_qnsat_quantum_network.py",
+      "lean_file": "contributions/2026-12-09_satellite_quantum_network_qnsat/lean/SatelliteQuantumQNSat.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5e5f15313bedd1f68406f69a4ab492d0c1a9b55c31f05fb5ddb6535ae685e7fd"
     }
   ],
-  "updated_at": "2026-12-10T02:56:11Z",
-  "total_lemmas": 48028
+  "updated_at": "2026-12-10T03:01:01Z",
+  "total_lemmas": 48033
 }

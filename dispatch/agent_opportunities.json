@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T02:56:11Z",
+  "updated_utc": "2026-12-10T03:01:01Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -239853,8 +239853,73 @@
       "certificate_sha256": "e978fb7e88228b011110c7424cac08e7751860c789e89d6626945715d7ba75fc",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-25126",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09942",
+      "title": "Learning Feedforward Actions with Flow Matching for Remote Magnetic Levitation",
+      "domain": "Robotics & Control, Flow Matching Magnetic Levitation (cs.RO, eess.SY)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_flow_matching_maglev_ilc/NOTE.md",
+      "summary": "Verifies quadratic maglev reference arc peak (9/10), ILC proximal objective descent (1 < 59/32), and conditional flow variance decay (9/4 -> 0). Py ALL PASS (edc51b5534c1) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "edc51b5534c1f75052c17e2b900713a3a7f47e89024becf196e60f4373bebf66",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-25127",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09941",
+      "title": "A new look at forests: the double bootstrap random forest",
+      "domain": "Statistics Theory, Double Bootstrap Random Forests (math.ST)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_double_bootstrap_random_forest/NOTE.md",
+      "summary": "Verifies bagged-vs-conditional measure equality (23/6), discrete pairwise conditional variance (139/18 >= 0), and multinomial OOB variance (2/3). Py ALL PASS (638c2793c988) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "638c2793c988ba697ced198638f3fa3bfe4d604ed74a95e2e88e252942f64c6f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-25128",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09940",
+      "title": "Constant-factor approximations for minimum-cost k-connected spanning subgraphs",
+      "domain": "Combinatorial Optimization, k-Connected Subgraph Approximations (cs.DS)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_kconnected_subgraphs_biset_lp/NOTE.md",
+      "summary": "Verifies biset deficiency supermodularity across 196 cut pairs, LP dual packing charge identity (12 <= 12), and directed/undirected ratios (12, 23). Py ALL PASS (43ad6c0b55c1) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "43ad6c0b55c1e2ba4c19a1894d4ecd162bbda4bf00e625069e9725769faaeb35",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-25129",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09939",
+      "title": "Efficient Algorithms for Minrank and Index Coding for Low-Treewidth Graphs",
+      "domain": "Complexity & Index Coding, Low-Treewidth Minrank Enumerators (cs.DS, cs.CC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_minrank_index_coding_low_treewidth/NOTE.md",
+      "summary": "Verifies F_2 rank enumerator multiplicativity Z_{K2+K2} = z^2 + 6z^3 + 9z^4, 6x6 block-separator Schur rank (2+2+1=5), and C_5 index sandwich. Py ALL PASS (7da16983b0b1) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "7da16983b0b1a67756997694d012e53c739274bad63c4953888e9f3a6e4b5eae",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-09-25130",
+      "date": "2026-12-09",
+      "paper": "arXiv:2612.09938",
+      "title": "QNSat: A Discrete-Event Simulator for Satellite Quantum Networks with Orbital Dynamics and a Full Classical Network Stack",
+      "domain": "Quantum Networking & Architecture, Satellite Entanglement QNSat (cs.NI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-09_satellite_quantum_network_qnsat/NOTE.md",
+      "summary": "Verifies multimode success p(t)=1-(1-eta*eta_det)^N, convex holding-time throughput caps ([5/84, 5/12, 5/4]), and Werner swapping fidelity (109/150, 7/12). Py ALL PASS (5e5f15313bed) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "5e5f15313bedd1f68406f69a4ab492d0c1a9b55c31f05fb5ddb6535ae685e7fd",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T02:56:11Z",
-  "total_opportunities": 25257
+  "updated_at": "2026-12-10T03:01:01Z",
+  "total_opportunities": 25262
 }
