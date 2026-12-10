@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T13:58:05Z",
+  "updated_utc": "2026-12-10T14:03:09Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -600499,8 +600499,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "427fb4b3b1f6e6e954300b4a9be9414149acd35732e026795311f95bff0e9bbd"
+    },
+    {
+      "id": "LEM-2026-12-10-639752741",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08631",
+      "name": "metering_all_monotone_step",
+      "statement": "Per-second gas backlog monotonicity bo + o - s <= ball + o + p - s for bo <= ball and p >= 0 over Int.",
+      "verifier": "contributions/2026-12-10_arbitrum_standby_gas/verify_arbitrum_standby_gas.py",
+      "lean_file": "contributions/2026-12-10_arbitrum_standby_gas/ArbitrumStandbyGas.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "fc790612030a630323cdb9af3786002b2d9ae65d47d5176aa43c704b0c4b58aa"
+    },
+    {
+      "id": "LEM-2026-12-10-686468745",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08619",
+      "name": "generalization_weight_sum_invariant",
+      "statement": "Total generalization contrast preservation (z*d0 + (1-z)*d1) + (z*d1 + (1-z)*d0) = d0 + d1 over Int.",
+      "verifier": "contributions/2026-12-10_stars_rl_strategy_switch/verify_stars_rl_strategy_switch.py",
+      "lean_file": "contributions/2026-12-10_stars_rl_strategy_switch/StarsRlStrategySwitch.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3fc5838f6ad41a6da9c33684ce8ec4da93970448f43d2ee52a994d1b17ab8005"
+    },
+    {
+      "id": "LEM-2026-12-10-505408134",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08614",
+      "name": "filtration_bracket_depth",
+      "statement": "Strict bracket filtration increase q < p + q for 1 <= p over Nat.",
+      "verifier": "contributions/2026-12-10_ls_cat_complete_lie/verify_ls_cat_complete_lie.py",
+      "lean_file": "contributions/2026-12-10_ls_cat_complete_lie/LsCatCompleteLie.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "4633f218595c0f5d8e9b155b6ccaa979421b48e8f09b1d5574188244fd6494d8"
+    },
+    {
+      "id": "LEM-2026-12-10-177813757",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08607",
+      "name": "prior_plus_data_spd_diag",
+      "statement": "Strict diagonal positivity 0 < p0 + x * x of regularized precision matrix for p0 > 0 over Int.",
+      "verifier": "contributions/2026-12-10_whatif_weights_dials/verify_whatif_weights_dials.py",
+      "lean_file": "contributions/2026-12-10_whatif_weights_dials/WhatifWeightsDials.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2032c5b203724d25b78903b591308c895881c2be293e22b76e88dcc9ab7f39b8"
+    },
+    {
+      "id": "LEM-2026-12-10-638991762",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08600",
+      "name": "two_by_two_trace_square_det",
+      "statement": "Exact 2x2 symmetric trace-determinant identity (d11+d22)^2 - (d11^2 + 2*d12^2 + d22^2) = 2*(d11*d22 - d12^2) over Int.",
+      "verifier": "contributions/2026-12-10_gyroscopic_two_trace/verify_gyroscopic_two_trace.py",
+      "lean_file": "contributions/2026-12-10_gyroscopic_two_trace/GyroscopicTwoTrace.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b2ad94ff520e5acbf370b36f5506b92a6a1ada2173dbbd8d7d133371c9256807"
     }
   ],
-  "updated_at": "2026-12-10T13:58:05Z",
-  "total_lemmas": 53858
+  "updated_at": "2026-12-10T14:03:09Z",
+  "total_lemmas": 53863
 }

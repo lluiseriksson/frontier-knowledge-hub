@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T13:58:05Z",
+  "updated_utc": "2026-12-10T14:03:09Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -270253,8 +270253,73 @@
       "certificate_sha256": "427fb4b3b1f6e6e954300b4a9be9414149acd35732e026795311f95bff0e9bbd",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28286",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08631",
+      "title": "Stand-By Transactions: A Counter-Side to Priority Gas Auctions on Arbitrum One",
+      "domain": "Game Theory / Cryptography (cs.GT; cs.CR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_arbitrum_standby_gas/NOTE.md",
+      "summary": "Verifies M3 normal-gas metering vs all-gas backlog monotonicity B_all >= B_O (prop:camps, eq:backlog), sliding-window gas quota conservation O + P <= S_k W_k = 40 (lem:quota, cor:margin), and 6-bucket base-fee exponent ordering arg = 11/20 (eq:fee). Py ALL PASS (fc790612030a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "fc790612030a630323cdb9af3786002b2d9ae65d47d5176aa43c704b0c4b58aa",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28287",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08619",
+      "title": "Disentangling learning-rate shifts from strategy switches in human reward learning",
+      "domain": "Machine Learning / Statistics Methodology (cs.LG; stat.ME)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_stars_rl_strategy_switch/NOTE.md",
+      "summary": "Verifies Rescorla-Wagner convex update trajectory Q -> 335/512 (eq:huysupdate), asymmetric generalization barycenter invariance Delta Q_tilde(0) + Delta Q_tilde(1) = 3/5 (eq:prtchoice), and IGT deck choice/forgetting updates K -> 9/5 (eq:igtutility). Py ALL PASS (3fc5838f6ad4) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "3fc5838f6ad41a6da9c33684ce8ec4da93970448f43d2ee52a994d1b17ab8005",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28288",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08614",
+      "title": "LS category of commutative algebras and complete Lie algebras",
+      "domain": "Algebraic Topology (math.AT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_ls_cat_complete_lie/NOTE.md",
+      "summary": "Verifies homotopy fibre nilpotency increment (B^+)^n = 0 => (E^+)^{n+1} = 0 and cat(F) <= cat(A) + 1 (homofibra, catfibra), complete Lie filtration ideal depth [F^p, F^q] <= F^{p+q} (formula2), and coalgebra duality dimension conservation sum = 14 (formula). Py ALL PASS (4633f218595c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "4633f218595c0f5d8e9b155b6ccaa979421b48e8f09b1d5574188244fd6494d8",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28289",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08607",
+      "title": "What-If Weights: Adapting a Frozen World Model to Physical Faults with a Few Dials",
+      "domain": "Robotics / Vision / ML (cs.RO; cs.CV; cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_whatif_weights_dials/NOTE.md",
+      "summary": "Verifies affine dial adaptation W(c) = W_0 + sum c_i D_i (eq:wc), exact MAP normal equations solve c* = [19/23, 47/23] for SPD precision matrix det(Lambda) = 23 > 0 (eq:map, eq:precision), and strict quadratic convexity excess 29/18 > 0 (eq:cost). Py ALL PASS (2032c5b20372) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "2032c5b203724d25b78903b591308c895881c2be293e22b76e88dcc9ab7f39b8",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28290",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08600",
+      "title": "A Two-Trace Criterion for Gyroscopic Stabilization: Orthogonal Compression and Uniform Decay Margins",
+      "domain": "Artificial Intelligence / Systems and Control (cs.AI; eess.SY)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_gyroscopic_two_trace/NOTE.md",
+      "summary": "Verifies two-trace stabilization positivity T = tr(D) = 4 > 0, S = tr(ADA) = 1 > 0 on indefinite D=diag(1,-1,4) (thm:main), simultaneous Rayleigh line-split 0 < f < T and 0 < h < S (lem:line), and coercive trace-determinant identity tr(K) + ((tr D)^2 - tr(D^2) + ||G||_F^2)/2 = 17 (eq:coercive). Py ALL PASS (b2ad94ff520e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b2ad94ff520e5acbf370b36f5506b92a6a1ada2173dbbd8d7d133371c9256807",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T13:58:05Z",
-  "total_opportunities": 28417
+  "updated_at": "2026-12-10T14:03:09Z",
+  "total_opportunities": 28422
 }
