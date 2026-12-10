@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T15:03:30Z",
+  "updated_utc": "2026-12-10T15:07:59Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -610949,8 +610949,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "73829ecbafc13d0f1c4d683430c3959f95a3458e54adae7b17e85c0c8bf6a7d2"
+    },
+    {
+      "id": "LEM-2026-12-10-991591846",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08441",
+      "name": "available_plus_locked",
+      "statement": "Exact agent budget accounting conservation (beta - lock) + lock = beta over Int.",
+      "verifier": "contributions/2026-12-10_self_evolving_research_swarm/verify_self_evolving_research_swarm.py",
+      "lean_file": "contributions/2026-12-10_self_evolving_research_swarm/SelfEvolvingResearchSwarm.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6461e476a5cc6d134b67aaf6fd8d8c8a4c5b59028be260a0915aa263062d63b0"
+    },
+    {
+      "id": "LEM-2026-12-10-338954114",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08437",
+      "name": "area_pos_with_eps",
+      "statement": "Positivity denominator guard 0 < a + eps for non-negative bounding-box area a >= 0 and eps > 0 over Int.",
+      "verifier": "contributions/2026-12-10_graph_evidence_chain_3d/verify_graph_evidence_chain_3d.py",
+      "lean_file": "contributions/2026-12-10_graph_evidence_chain_3d/GraphEvidenceChain3d.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "4a54610d8ad0a34cbf13725d71eb9b4fef371b13c703f1b0fdeb94bfec3ad8da"
+    },
+    {
+      "id": "LEM-2026-12-10-533646643",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08436",
+      "name": "lyapunov_term_nonneg",
+      "statement": "Nonnegativity of dual and primal ADMM Lyapunov energy (l1^2 + l2^2) + rho*(b1^2 + b2^2) >= 0 for rho >= 0 over Int.",
+      "verifier": "contributions/2026-12-10_online_penalty_admm/verify_online_penalty_admm.py",
+      "lean_file": "contributions/2026-12-10_online_penalty_admm/OnlinePenaltyAdmm.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "778359c01e4424bdcf49d23de6a7bc6d679046647258b2352ac97e470bfb7257"
+    },
+    {
+      "id": "LEM-2026-12-10-785205010",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08433",
+      "name": "pythagorean_vertical_two",
+      "statement": "Exact barotropic-baroclinic Pythagorean splitting v1^2 + v2^2 = 2*vb^2 + (v1-vb)^2 + (v2-vb)^2 under v1 + v2 = 2*vb over Int.",
+      "verifier": "contributions/2026-12-10_compressible_primitive_2d/verify_compressible_primitive_2d.py",
+      "lean_file": "contributions/2026-12-10_compressible_primitive_2d/CompressiblePrimitive2d.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "350fcb19e8f66fa2d1a6673590c291d45444c51c1788c168259290221ba631cb"
+    },
+    {
+      "id": "LEM-2026-12-10-834377973",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08432",
+      "name": "sd_to_pac_accuracy",
+      "statement": "Accuracy monotonicity one - inv_a <= one - sd for statistical distance sd <= inv_a in SI-PAC to PAC reduction over Int.",
+      "verifier": "contributions/2026-12-10_comp_indistinguishable_learn/verify_comp_indistinguishable_learn.py",
+      "lean_file": "contributions/2026-12-10_comp_indistinguishable_learn/CompIndistinguishableLearn.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a8f95ac1a0afe938e908e5d46a6bd3ddaff716566a0dc4ae1ab59740253f3df5"
     }
   ],
-  "updated_at": "2026-12-10T15:03:30Z",
-  "total_lemmas": 54803
+  "updated_at": "2026-12-10T15:07:59Z",
+  "total_lemmas": 54808
 }
