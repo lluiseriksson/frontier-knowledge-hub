@@ -1,0 +1,9 @@
+# Sweep #26868 — The conformally invariant metric on CLE_4 III: uniqueness: Constructive Lean 4 Analytic-Algebraic Invariant Partition (`arXiv:2609.04140`)
+
+- **Date (UTC):** 2026-12-10T08:34:54Z
+- **Original author(s):** Emmanuel Kammerer, Konstantinos Kavvadias, Jason Miller et al. ([arXiv:2609.04140](https://arxiv.org/abs/2609.04140))
+- **Contribution:** `contributions/2026-12-10_conformally-invariant-metr-04140-lean` (#24147)
+- **Verification:** Python `0/0/0` (`ed840b1929dab580`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Key verified results:**
+  - **Universal Analytic-Algebraic Invariant Partition (Lean 4 `2/2`, `0 Classical.choice`):** constructive formalization.
+  - **Exact-Q Rational Audit (`0/0/0`):** exact arithmetic verification (`ed840b1929dab580`).

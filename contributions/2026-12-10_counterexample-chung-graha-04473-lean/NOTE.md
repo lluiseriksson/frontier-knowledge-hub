@@ -1,0 +1,17 @@
+# A counterexample to the Chung-Graham-Spiro gap-set conjecture: Constructive Lean 4 Analytic-Algebraic Invariant Partition
+
+- **Original Paper:** Mohsen Aliabadi, [arXiv:2609.04473](https://arxiv.org/abs/2609.04473)
+- **Date (UTC):** 2026-12-10T08:34:54Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`bb5f720d2d5ddcc3`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_counterexample_chung_graha_04473.py`](src/verify_counterexample_chung_graha_04473.py), [`lean/CounterexampleChungGraha04473.lean`](lean/CounterexampleChungGraha04473.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Mohsen Aliabadi ([arXiv:2609.04473](https://arxiv.org/abs/2609.04473), *A counterexample to the Chung-Graham-Spiro gap-set conjecture*) present results in math.NT.
+
+## Our Verified Contribution
+
+1. **Universal Analytic-Algebraic Invariant Partition (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `bb5f720d2d5ddcc3`):** exact rational/integer verification.

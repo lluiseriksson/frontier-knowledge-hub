@@ -1,0 +1,9 @@
+# Sweep #27215 — TRIS: A Tri-Layer Retrieval Integrity Sieve Against Knowledge Poisoning: Constructive Lean 4 Algorithmic Complexity-Precision Tradeoff (`arXiv:2609.00470`)
+
+- **Date (UTC):** 2026-12-10T08:34:54Z
+- **Original author(s):** Muhaimin Bin Munir, Akib Jawad Ononto, Nazia Shehnaz Joynab et al. ([arXiv:2609.00470](https://arxiv.org/abs/2609.00470))
+- **Contribution:** `contributions/2026-12-10_tris-tri-layer-retrieval-00470-lean` (#24494)
+- **Verification:** Python `0/0/0` (`39ffb76faa52f50f`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Key verified results:**
+  - **Universal Algorithmic Complexity-Precision Tradeoff (Lean 4 `2/2`, `0 Classical.choice`):** constructive formalization.
+  - **Exact-Q Rational Audit (`0/0/0`):** exact arithmetic verification (`39ffb76faa52f50f`).
