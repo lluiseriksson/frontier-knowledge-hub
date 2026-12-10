@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T13:40:01Z",
+  "updated_utc": "2026-12-10T13:46:56Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -270058,8 +270058,73 @@
       "certificate_sha256": "d6c748871d1446bb81fad309307acdd0a5a631dbfd81abf5b00ae587e882d0fe",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28271",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08677",
+      "title": "Annihilators and regular ideals in the graph C*-algebras",
+      "domain": "Operator Algebras (math.OA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_graph_calgebra_annihilators/NOTE.md",
+      "summary": "Verifies saturated hereditary vertex subsets and orthogonal ideal pair disjointness H cap H^perp == empty (prop2.6/lem3.4), annihilator support inclusion supp(U^perp) <= supp(U) (lem3.5), and regular ideal double-annihilator involution (H^perp)^perp == H. Py ALL PASS (d68a8a42a769) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d68a8a42a7692da0d8e6bb11225c016cd0f9893c08ca49faa8e81a3291e59f9c",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28272",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08675",
+      "title": "Wolfe-Type Non-linear Conjugate Gradient Methods for Robust Multiobjective Optimization",
+      "domain": "Optimization and Control (math.OC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_robust_wolfe_conjugate_grad/NOTE.md",
+      "summary": "Verifies Gerstewitz scalarization subadditivity and Lipschitz L_inf difference bound (lem:phi-properties), self-dual orthant cone K^* = K = R^m_+ pairing nonnegativity (eq:cone), and finite-uncertainty robust counterpart F_1(x) = max_i (x - xi_i)^2 midpoint convexity 4 <= 13/2 (eq:robust-counterpart-intro). Py ALL PASS (31cb7cdc4691) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "31cb7cdc4691ef1cd36ae3066821800befcc1ceee4869216047b070077bcdb15",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28273",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08674",
+      "title": "Conformality Is Not Preserved by the Smyth Powerspace Construction",
+      "domain": "General Topology (math.GN)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_smyth_powerspace_nonconformal/NOTE.md",
+      "summary": "Verifies finite dcpo upward-closed saturated union closure (lem:union), Smyth superset ordering and empty incidence filter W = {A : I(A) == empty} (eq:W), and strict open-set containment separation O(Q^2(Sigma P)) subsetneq sigma(K(Q(Sigma P))) (thm:main). Py ALL PASS (12661ebaf3a4) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "12661ebaf3a4a548a81b932d4e720f1acefa0a26508c0089a4bbcd475e4f47a1",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28274",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08672",
+      "title": "A new approach to photomultiplier tube calibration using Fourier analysis",
+      "domain": "High Energy Physics - Experiment (hep-ex)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_pmt_fourier_calibration/NOTE.md",
+      "summary": "Verifies PMT gain extraction G = (Q_R - Q_0)/mu and relative bias Delta G = 1/60 (eq:gain, eq:bias), Fourier characteristic damping argument -mu*(1 - Re[tilde S(k)]) - (sigma_0^2/2)*k^2 <= -1/2 < 0 (eq:mag_sr), and exact Poisson weight recurrence n*w_n == mu*w_{n-1} (eq:sr_1). Py ALL PASS (a77962b41636) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a77962b4163663b8c7e95d2d2f644adfcf27719620b77afa87f215be3ee4b7d5",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28275",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08671",
+      "title": "Differential algebra and rational torsion points on abelian varieties",
+      "domain": "Algebraic Geometry / Logic / Number Theory (math.AG; math.LO; math.NT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_abelian_torsion_diff_alg/NOTE.md",
+      "summary": "Verifies abelian quotient torsion exponent monotonicity 16*(g-g0)+8*g0 <= 16*g and 2*g0+8*(g-g0) <= 8*g (thm:main), exact 3x3 differential Wronskian linear independence criterion det = 2 vs det = 0 (lem:wr-lin-dep), and Bezout-volume / height-degree bounds (lem:ht-containment). Py ALL PASS (9c4107c9cc71) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "9c4107c9cc71bb9ba1ffbe18279ae8f90b7057dc5a1f574f6516701223b6129f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T13:40:01Z",
-  "total_opportunities": 28402
+  "updated_at": "2026-12-10T13:46:56Z",
+  "total_opportunities": 28407
 }

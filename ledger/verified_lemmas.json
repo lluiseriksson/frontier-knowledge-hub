@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T13:40:01Z",
+  "updated_utc": "2026-12-10T13:46:56Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -600319,8 +600319,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "d6c748871d1446bb81fad309307acdd0a5a631dbfd81abf5b00ae587e882d0fe"
+    },
+    {
+      "id": "LEM-2026-12-10-187429572",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08677",
+      "name": "regular_ideal_double_annihilator",
+      "statement": "Double-annihilator complement identity tot - (tot - h) = h for h + a = tot over Nat.",
+      "verifier": "contributions/2026-12-10_graph_calgebra_annihilators/verify_graph_calgebra_annihilators.py",
+      "lean_file": "contributions/2026-12-10_graph_calgebra_annihilators/GraphCalgebraAnnihilators.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d68a8a42a7692da0d8e6bb11225c016cd0f9893c08ca49faa8e81a3291e59f9c"
+    },
+    {
+      "id": "LEM-2026-12-10-828347729",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08675",
+      "name": "cone_ordering_transitive",
+      "statement": "Transitivity of cone partial ordering 0 <= y - x -> 0 <= z - y -> 0 <= z - x over Int.",
+      "verifier": "contributions/2026-12-10_robust_wolfe_conjugate_grad/verify_robust_wolfe_conjugate_grad.py",
+      "lean_file": "contributions/2026-12-10_robust_wolfe_conjugate_grad/RobustWolfeConjugateGrad.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "31cb7cdc4691ef1cd36ae3066821800befcc1ceee4869216047b070077bcdb15"
+    },
+    {
+      "id": "LEM-2026-12-10-711667331",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08674",
+      "name": "smyth_order_reverse_inclusion",
+      "statement": "Transitivity of Smyth reverse-inclusion order c <= b -> b <= a -> c <= a over Nat.",
+      "verifier": "contributions/2026-12-10_smyth_powerspace_nonconformal/verify_smyth_powerspace_nonconformal.py",
+      "lean_file": "contributions/2026-12-10_smyth_powerspace_nonconformal/SmythPowerspaceNonconformal.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "12661ebaf3a4a548a81b932d4e720f1acefa0a26508c0089a4bbcd475e4f47a1"
+    },
+    {
+      "id": "LEM-2026-12-10-206511929",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08672",
+      "name": "fourier_damping_exponent_nonpos",
+      "statement": "Nonpositivity of Fourier PMT characteristic damping exponent -(mu*(1 - re_s) + (s0*k)^2) <= 0 for mu >= 0 and re_s <= 1 over Int.",
+      "verifier": "contributions/2026-12-10_pmt_fourier_calibration/verify_pmt_fourier_calibration.py",
+      "lean_file": "contributions/2026-12-10_pmt_fourier_calibration/PmtFourierCalibration.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a77962b4163663b8c7e95d2d2f644adfcf27719620b77afa87f215be3ee4b7d5"
+    },
+    {
+      "id": "LEM-2026-12-10-544827974",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08671",
+      "name": "mixed_volume_scaling_pos",
+      "statement": "Positivity of multihomogeneous Bezout mixed-volume scaling product 0 < e1 * e2 * vol over Int.",
+      "verifier": "contributions/2026-12-10_abelian_torsion_diff_alg/verify_abelian_torsion_diff_alg.py",
+      "lean_file": "contributions/2026-12-10_abelian_torsion_diff_alg/AbelianTorsionDiffAlg.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9c4107c9cc71bb9ba1ffbe18279ae8f90b7057dc5a1f574f6516701223b6129f"
     }
   ],
-  "updated_at": "2026-12-10T13:40:01Z",
-  "total_lemmas": 53843
+  "updated_at": "2026-12-10T13:46:56Z",
+  "total_lemmas": 53848
 }
