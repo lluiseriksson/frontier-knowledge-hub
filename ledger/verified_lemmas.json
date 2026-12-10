@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T10:38:16Z",
+  "updated_utc": "2026-12-10T10:44:05Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -588669,8 +588669,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "ce15d1b3f1b9a2c949d395daa4884140a231a000865a0f6c74702b2cb4bf61ce"
+    },
+    {
+      "id": "LEM-2026-12-10-196713160",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09078",
+      "name": "circulant_three_det_identity",
+      "statement": "Exact 3x3 circulant determinant Fourier factorization det(C_3) = (c0+c1+c2)*(c0^2+c1^2+c2^2-c0*c1-c1*c2-c2*c0) over Int.",
+      "verifier": "contributions/2026-12-10_orbit_norms_cyclic/verify_orbit_norms_cyclic.py",
+      "lean_file": "contributions/2026-12-10_orbit_norms_cyclic/OrbitNormsCyclic.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0b44ecc193497fe658faad8d9e6010fe8f2e034b894eb9fa72a7514e355711f3"
+    },
+    {
+      "id": "LEM-2026-12-10-758390920",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09074",
+      "name": "mmd_linear_kernel_identity",
+      "statement": "Exact empirical weighted MMD kernel factorization mp^2 + mq^2 - 2*mp*mq = (mp - mq)^2 >= 0 over Int.",
+      "verifier": "contributions/2026-12-10_crystal_distincta/verify_crystal_distincta.py",
+      "lean_file": "contributions/2026-12-10_crystal_distincta/CrystalDistincta.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "00014237560b5ae2a9d2c8034106745d8fb1f3de684daee2df9446297208b163"
+    },
+    {
+      "id": "LEM-2026-12-10-361896872",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09070",
+      "name": "lagrange_two_point_identity",
+      "statement": "Exact 2-point Lagrange Cauchy-Schwarz identity (x1^2+x2^2)(y1^2+y2^2) - (x1*y1+x2*y2)^2 = (x1*y2 - x2*y1)^2 over Int.",
+      "verifier": "contributions/2026-12-10_pearson_fbst/verify_pearson_fbst.py",
+      "lean_file": "contributions/2026-12-10_pearson_fbst/BootstrappedPearsonFBST.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "005424e486f700d10c7bc88f78e33efef60886f1a822e8b13f77f792d9b2817d"
+    },
+    {
+      "id": "LEM-2026-12-10-757102252",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09068",
+      "name": "empty_u_set_below_threshold",
+      "statement": "Depth-n negative function-field MZV vanishing threshold: negS < n*(p - 1) and n*(p - 1) <= m imply negS < m over Nat.",
+      "verifier": "contributions/2026-12-10_function_field_mzv/verify_function_field_mzv.py",
+      "lean_file": "contributions/2026-12-10_function_field_mzv/FunctionFieldMZVs.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "48b9ab21463da5ba1876153eb2a29b5c6820686d88af813bed9cb17e531d1c27"
+    },
+    {
+      "id": "LEM-2026-12-10-754851849",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09067",
+      "name": "minimax_theta_equalization_cleared",
+      "statement": "Exact minimax risk equalization identity thNum*A = (thDen - thNum)*B for thNum = B and thDen = A + B over Int.",
+      "verifier": "contributions/2026-12-10_minimax_quantile/verify_minimax_quantile.py",
+      "lean_file": "contributions/2026-12-10_minimax_quantile/MinimaxQuantileRank.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "772c544904eeabc0146329a0955d7d16ab988f19072ba9bb0a9fec1a6cea9d78"
     }
   ],
-  "updated_at": "2026-12-10T10:38:16Z",
-  "total_lemmas": 52798
+  "updated_at": "2026-12-10T10:44:05Z",
+  "total_lemmas": 52803
 }

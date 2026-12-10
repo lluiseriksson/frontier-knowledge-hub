@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T10:38:16Z",
+  "updated_utc": "2026-12-10T10:44:05Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -264038,8 +264038,73 @@
       "certificate_sha256": "ce15d1b3f1b9a2c949d395daa4884140a231a000865a0f6c74702b2cb4bf61ce",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27671",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09078",
+      "title": "Orbit Norms and Cyclic Cohomology: From Circulant Determinants to Reciprocity",
+      "domain": "Number Theory (math.NT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_orbit_norms_cyclic/NOTE.md",
+      "summary": "Verifies circulant determinant Fourier product formula for 3x3 and 4x4 matrices eq:fourier-eig, cyclic G-set orbit divisibility thm:orbit-decomp, and odd Legendre class-number sum eq:L1-odd. Py ALL PASS (0b44ecc19349) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "0b44ecc193497fe658faad8d9e6010fe8f2e034b894eb9fa72a7514e355711f3",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27672",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09074",
+      "title": "DISTINCTA: Separating Distribution Matching from Discovery in Crystal Generation",
+      "domain": "Machine Learning & Materials Science (cs.LG; cond-mat.mtrl-sci)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_crystal_distincta/NOTE.md",
+      "summary": "Verifies weighted physical-kernel MMD^2(P,Q) = ||mu_P - mu_Q||_W^2 >= 0 eq:mmd, clipped rate agreement s_T eq:rate-agreement, collapse mixture calibration eq:pi-from-target, and energy above hull EaH. Py ALL PASS (00014237560b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "00014237560b5ae2a9d2c8034106745d8fb1f3de684daee2df9446297208b163",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27673",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09070",
+      "title": "Bootstrapped Bayesian Method for the Pearson Correlation Test: B-FBST Approach",
+      "domain": "Statistics Methodology (stat.ME)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_pearson_fbst/NOTE.md",
+      "summary": "Verifies sample Pearson r^2 <= 1 via exact Lagrange Cauchy-Schwarz defect identity eq:auto002, t_obs^2 = (n-2)*r^2/(1-r^2) eq:auto005, and full affine scale-shift invariance. Py ALL PASS (005424e486f7) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "005424e486f700d10c7bc88f78e33efef60886f1a822e8b13f77f792d9b2817d",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27674",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09068",
+      "title": "Vanishing of Multiple Zeta Values Over Global Function Fields",
+      "domain": "Number Theory (math.NT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_function_field_mzv/NOTE.md",
+      "summary": "Verifies F_p power-sum cancellation at p=3,5,7, Lucas multinomial mod-p carry-free decomposition eq:carry free decomposition, and empty U_n(-s) vanishing below n*(p-1) main thoerem_1. Py ALL PASS (48b9ab21463d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "48b9ab21463da5ba1876153eb2a29b5c6820686d88af813bed9cb17e531d1c27",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27675",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09067",
+      "title": "Minimax-Optimal Quantile Rank-Score Test Across Multiple Quantiles",
+      "domain": "Statistics Theory & Methodology (stat.ME; math.ST; cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_minimax_quantile/NOTE.md",
+      "summary": "Verifies closed-form minimax optimal mixture theta* = B/(A+B) in [0,1] eq:theta_star, equalized noncentrality th:closed-form-minimax under 1^T M psi = 0, and PSD covariance mixture kernel eq:cov. Py ALL PASS (772c544904ee) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "772c544904eeabc0146329a0955d7d16ab988f19072ba9bb0a9fec1a6cea9d78",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T10:38:16Z",
-  "total_opportunities": 27802
+  "updated_at": "2026-12-10T10:44:05Z",
+  "total_opportunities": 27807
 }
