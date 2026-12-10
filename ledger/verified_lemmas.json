@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T15:52:07Z",
+  "updated_utc": "2026-12-10T16:14:52Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -611489,8 +611489,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "497262ff011b403dd639e9d6c81ae5e5562ad86ca12512fe21ac946fff70c8c8"
+    },
+    {
+      "id": "LEM-2026-12-10-774856555",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15492",
+      "name": "cross_orthogonality_zero",
+      "statement": "Exact algebraic orthogonality (m x B) . B = 0 of magnetorquer control torque to geomagnetic vector B over Int.",
+      "verifier": "contributions/2026-12-10_satellite_three_plus_one_control/verify_satellite_three_plus_one_control.py",
+      "lean_file": "contributions/2026-12-10_satellite_three_plus_one_control/SatelliteThreePlusOneControl.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a8f6fdf80ca86da97261f6c27ad4bd372f51036b4aa34ea3dc4daa87a279a61a"
+    },
+    {
+      "id": "LEM-2026-12-10-227153969",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15491",
+      "name": "contrastive_order_equivalence",
+      "statement": "Order equivalence r0 < r1 -> p0 < p1 between negative-teacher contrastive rewards and log-policy ratios over Int.",
+      "verifier": "contributions/2026-12-10_contrastive_worse_teacher_distill/verify_contrastive_worse_teacher_distill.py",
+      "lean_file": "contributions/2026-12-10_contrastive_worse_teacher_distill/ContrastiveWorseTeacherDistill.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "25cc908e12f565b497799acc65f4dacaf9527d9ac2cabd0b89d417c0eff5c3fd"
+    },
+    {
+      "id": "LEM-2026-12-10-444143748",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15490",
+      "name": "dp_transition_mass_conservation",
+      "statement": "Exact probability conservation q*a0 + (q*a1 + p*a0) + p*a1 = a0 + a1 for StreamJIT sequence-supervision recurrence under p + q = 1.",
+      "verifier": "contributions/2026-12-10_stream_jit_duplex_video/verify_stream_jit_duplex_video.py",
+      "lean_file": "contributions/2026-12-10_stream_jit_duplex_video/StreamJitDuplexVideo.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ac10e93208e1cefea1ce0175f92852c8e8cace5833be8f6a9a81a2f67e7cfc3e"
+    },
+    {
+      "id": "LEM-2026-12-10-544347283",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15489",
+      "name": "dual_reward_convex_lower",
+      "statement": "Convex combination lower bound m <= lam*sm + om*sv from lam + om = 1, 0 <= lam, om, m <= sm, m <= sv over Int.",
+      "verifier": "contributions/2026-12-10_pix2mem_visual_memories/verify_pix2mem_visual_memories.py",
+      "lean_file": "contributions/2026-12-10_pix2mem_visual_memories/Pix2MemVisualMemories.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "daeb586bcf27bde16f251e50f165bca77115094bd8d51d824dfd2d14f8a747e1"
+    },
+    {
+      "id": "LEM-2026-12-10-135998271",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15488",
+      "name": "single_agent_efficiency_strict",
+      "statement": "Strict compute efficiency gap num < n*den for multiagent teams 1 < n when 0 < num <= den over Int.",
+      "verifier": "contributions/2026-12-10_mars_autonomous_science_scale/verify_mars_autonomous_science_scale.py",
+      "lean_file": "contributions/2026-12-10_mars_autonomous_science_scale/MarsAutonomousScienceScale.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9c880eb991320eae7b81c5b496f8ae429d3076ee616fa4c431ddd8e32f3b15fb"
     }
   ],
-  "updated_at": "2026-12-10T15:52:07Z",
-  "total_lemmas": 54848
+  "updated_at": "2026-12-10T16:14:52Z",
+  "total_lemmas": 54853
 }

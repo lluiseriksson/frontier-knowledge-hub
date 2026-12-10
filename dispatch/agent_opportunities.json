@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T15:52:07Z",
+  "updated_utc": "2026-12-10T16:14:52Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -275558,8 +275558,73 @@
       "certificate_sha256": "497262ff011b403dd639e9d6c81ae5e5562ad86ca12512fe21ac946fff70c8c8",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28831",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15492",
+      "title": "One Wheel Is Enough: Control Strategies for the 3+1 Actuator Architecture Across Small Satellite Mission Profiles",
+      "domain": "Systems and Control (eess.SY)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_satellite_three_plus_one_control/NOTE.md",
+      "summary": "Verifies pure magnetorquer orthogonality tau_m . B = 0 (eq:mtq_torque), 3+1 combined authority full-rank determinant det3 = B_z^2 = 1/4 != 0 when wheel axis a_w . B != 0 (eq:combined_torque_set), and discrete desaturation balance h1 = 3/20 < h0. Py ALL PASS (a8f6fdf80ca8) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a8f6fdf80ca86da97261f6c27ad4bd372f51036b4aa34ea3dc4daa87a279a61a",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28832",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15491",
+      "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
+      "domain": "Machine Learning (cs.LG); Artificial Intelligence (cs.AI); Computation and Language (cs.CL)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_contrastive_worse_teacher_distill/NOTE.md",
+      "summary": "Verifies closed-form KL-regularized optimal student Boltzmann reweighting & reward order preservation (eq:rx_closedform, eq:rx_order_R), Bradley-Terry win-rate conservation W(pi_1 > pi_0) + W(pi_0 > pi_1) = 1 (def:wr), and SSR asymmetry (def:ssr). Py ALL PASS (25cc908e12f5) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "25cc908e12f565b497799acc65f4dacaf9527d9ac2cabd0b89d417c0eff5c3fd",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28833",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15490",
+      "title": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
+      "domain": "Computer Vision and Pattern Recognition (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_stream_jit_duplex_video/NOTE.md",
+      "summary": "Verifies duplex remaining latency drop l_t^remain = max(0, c_t - d_t) < c_t (eq:remaining_latency), forward sequence supervision DP alpha_3(2) = 3/8 (eq:matching_window, eq:sequence_recurrence), and exact Request Fulfillment Rate RFR = 3/5 (eq:rfr). Py ALL PASS (ac10e93208e1) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ac10e93208e1cefea1ce0175f92852c8e8cace5833be8f6a9a81a2f67e7cfc3e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28834",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15489",
+      "title": "Learning to Write Contextualized Visual Memories for Personal AI Agents",
+      "domain": "Computer Vision and Pattern Recognition (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_pix2mem_visual_memories/NOTE.md",
+      "summary": "Verifies dual memory-visual convex reward sandwich min(s_mem, s_vis) <= r_i <= max(s_mem, s_vis), GRPO group-relative advantage zero-sum normalization sum_i (r_i - mean) = 0, and PPO clipped surrogate upper envelope. Py ALL PASS (daeb586bcf27) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "daeb586bcf27bde16f251e50f165bca77115094bd8d51d824dfd2d14f8a747e1",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28835",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15488",
+      "title": "On the science of autonomous research and discovery I",
+      "domain": "Artificial Intelligence (cs.AI); Disordered Systems and Neural Networks (cond-mat.dis-nn); Machine Learning (cs.LG); Multiagent Systems (cs.MA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_mars_autonomous_science_scale/NOTE.md",
+      "summary": "Verifies MARS normalized compute efficiency n * CE_n * TF_n = 1 and local exponents alpha + beta = 1 (eq:mars-normalized), Bernoulli efficiency cap CE_n <= 1, NK-landscape correlation decay rho(d) (eq:rough-app-nk-rho), and coupon-collector inclusion-exclusion CDF F_prop(4) = 1/12 & E[tau_1] = 11 (eq:mars-coupon). Py ALL PASS (9c880eb99132) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "9c880eb991320eae7b81c5b496f8ae429d3076ee616fa4c431ddd8e32f3b15fb",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T15:52:07Z",
-  "total_opportunities": 28962
+  "updated_at": "2026-12-10T16:14:52Z",
+  "total_opportunities": 28967
 }
