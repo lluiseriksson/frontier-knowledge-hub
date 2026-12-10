@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T21:09:11Z",
+  "updated_utc": "2026-12-10T21:18:59Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -631729,8 +631729,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "008f6bf573ad1164d871a37e5a7143af69672da3c30005a4e9a939d9ec444cd7"
+    },
+    {
+      "id": "LEM-2026-12-10-192290262",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15433",
+      "name": "smo_half_grad_identity",
+      "statement": "Exact CoRed smooth-odds gradient factorization s*(1 - s^2) = (1 - s)*(s + s^2) at gamma = 1/2 over Int.",
+      "verifier": "contributions/2026-12-10_cored_failure_only_ttt/verify_cored_failure_only_ttt.py",
+      "lean_file": "contributions/2026-12-10_cored_failure_only_ttt/CoredFailureOnlyTtt.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6700b8d1af0b7ba6735542f4265a9a8dd396464e5f228cb039d47d244ec2ada3"
+    },
+    {
+      "id": "LEM-2026-12-10-728650373",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15432",
+      "name": "limber_kernel_midpoint_max",
+      "statement": "Exact Limber lensing potential kernel completion 4*(chi*(cs - chi)) + (cs - 2*chi)^2 = cs^2 over Int.",
+      "verifier": "contributions/2026-12-10_two_loop_eftoflss_lensing/verify_two_loop_eftoflss_lensing.py",
+      "lean_file": "contributions/2026-12-10_two_loop_eftoflss_lensing/TwoLoopEftoflssLensing.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d71f764cef746f0fc8ba6c4e9084c12e215827368d5153b8fe79e375d441f802"
+    },
+    {
+      "id": "LEM-2026-12-10-745425104",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15431",
+      "name": "ib_hat_first_moment_zero",
+      "statement": "Exact discrete immersed-boundary linear hat kernel first-moment cancellation (0 - x)*(1 - x) + (1 - x)*x = 0 over Int.",
+      "verifier": "contributions/2026-12-10_immersa_ibpm_fsi_solver/verify_immersa_ibpm_fsi_solver.py",
+      "lean_file": "contributions/2026-12-10_immersa_ibpm_fsi_solver/ImmersaIbpmFsiSolver.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "7d427a1930cdc8a8c235eea05fe44c2eeae3f4d1ad2fce474a02f07caea8894c"
+    },
+    {
+      "id": "LEM-2026-12-10-770628011",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15430",
+      "name": "anisotropy_barrier_nonneg",
+      "statement": "Nonnegativity of uniaxial magnetocrystalline anisotropy energy k*(1 - c^2) >= 0 for k >= 0 and -1 <= c <= 1 over Int.",
+      "verifier": "contributions/2026-12-10_mof_ferrimagnet_magnetometry/verify_mof_ferrimagnet_magnetometry.py",
+      "lean_file": "contributions/2026-12-10_mof_ferrimagnet_magnetometry/MofFerrimagnetMagnetometry.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a4f066435e4d5884c724d691f1f19fb4a4e6e81ea3b280fb21fe7fa11693770a"
+    },
+    {
+      "id": "LEM-2026-12-10-754834630",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15429",
+      "name": "sfwm_quadratic_beats_linear",
+      "statement": "Quadratic spontaneous four-wave mixing dominance b*p < a*p^2 above crossover power b < a*p over Int.",
+      "verifier": "contributions/2026-12-10_sin_waveguide_single_photons/verify_sin_waveguide_single_photons.py",
+      "lean_file": "contributions/2026-12-10_sin_waveguide_single_photons/SinWaveguideSinglePhotons.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a8d437ee35daca4f54fd63777d506220a6fb55ee3e68113f1c63bcbf0b9ac2d1"
     }
   ],
-  "updated_at": "2026-12-10T21:09:11Z",
-  "total_lemmas": 56683
+  "updated_at": "2026-12-10T21:18:59Z",
+  "total_lemmas": 56688
 }

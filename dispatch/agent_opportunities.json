@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T21:09:11Z",
+  "updated_utc": "2026-12-10T21:18:59Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -284283,8 +284283,73 @@
       "certificate_sha256": "008f6bf573ad1164d871a37e5a7143af69672da3c30005a4e9a939d9ec444cd7",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-29776",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15433",
+      "title": "Can Language Models Learn from Failures Alone at Test Time?",
+      "domain": "Machine Learning (cs.LG); Computation and Language (cs.CL)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_cored_failure_only_ttt/NOTE.md",
+      "summary": "Verifies exact CoRed smooth-odds gradient identity c_{1/2}(p_y) = (p_y^{1/2} + p_y)/2 & unlikelihood relative boost (1 + p_y^{-1/2})/2 > 1 (eq:smo, eq:smo-grad), failure-only redistribution hit boost across 4,096 attempts, and chi-square KL anchor bound (eq:base-kl). Py ALL PASS (6700b8d1af0b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "6700b8d1af0b7ba6735542f4265a9a8dd396464e5f228cb039d47d244ec2ada3",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-29777",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15432",
+      "title": "Constraining the two-loop EFTofLSS dark matter counterterms with weak lensing",
+      "domain": "Cosmology and Nongalactic Astrophysics (astro-ph.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_two_loop_eftoflss_lensing/NOTE.md",
+      "summary": "Verifies EFTofLSS UV counterterm damping P_{c_s}(k,z) < 0 & exact k^2 scaling (1loop_cs), Planck CMB + DES Y3 S_8 constraint tightness sig_joint (0.00905) < sig_CMB (0.0155) < sig_DES (0.0355), and Limber lensing kernel midpoint maximum chi*(chi_* - chi)/chi_* <= chi_*/4 (eq:lensing_potential). Py ALL PASS (d71f764cef74) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d71f764cef746f0fc8ba6c4e9084c12e215827368d5153b8fe79e375d441f802",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-29778",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15431",
+      "title": "Immersa.jl: an auto-differentiable 2D/3D fluid-structure interaction solver",
+      "domain": "Fluid Dynamics (physics.flu-dyn); Computational Physics (physics.comp-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_immersa_ibpm_fsi_solver/NOTE.md",
+      "summary": "Verifies IBPM discrete Dirac kernel partition of unity, zero 1st moment & exact spread/interp adjointness <E u, f> = <u, E^T f>, staggered MAC divergence-free constraint D u = 0, and forward-mode AD dual-number exact drag derivative C_D'(2/5) = 12/5. Py ALL PASS (7d427a1930cd) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "7d427a1930cdc8a8c235eea05fe44c2eeae3f4d1ad2fce474a02f07caea8894c",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-29779",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15430",
+      "title": "Multiscale magnetometry reveals ferrimagnetism in single-crystalline flakes of a two-dimensional metal-organic framework",
+      "domain": "Materials Science (cond-mat.mtrl-sci)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_mof_ferrimagnet_magnetometry/NOTE.md",
+      "summary": "Verifies two-sublattice mixed-valence Fe^II/Fe^III Neel ferrimagnetic net moment |M_B - M_A| = 1 mu_B > 0 in [N(CH3)4]2[Fe2CA3], easy-axis Stoner-Wohlfarth anisotropy barrier & edge coercivity enhancement, and SNVM Zeeman splitting f_+ + f_- = 2D, f_+ - f_- = 2 gamma_NV B_z. Py ALL PASS (a4f066435e4d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a4f066435e4d5884c724d691f1f19fb4a4e6e81ea3b280fb21fe7fa11693770a",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-29780",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.15429",
+      "title": "Nonlinear sources of single photons at near-visible wavelengths using small cross-section silicon nitride waveguides",
+      "domain": "Quantum Physics (quant-ph); Optics (physics.optics)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_sin_waveguide_single_photons/NOTE.md",
+      "summary": "Verifies 140 nm SiN microresonator (Q_L = 3.65e4) CAR = 2.4 & 1 MHz PGR coincidence algebra (eq:PGR, eq:CAR), quadratic SFWM vs linear pump/Raman crossover at 5.0 mW (eq:singles), and heralded anti-bunching autocorrelation g_h^(2)(0) = 7/10 < 1. Py ALL PASS (a8d437ee35da) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a8d437ee35daca4f54fd63777d506220a6fb55ee3e68113f1c63bcbf0b9ac2d1",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T21:09:11Z",
-  "total_opportunities": 29907
+  "updated_at": "2026-12-10T21:18:59Z",
+  "total_opportunities": 29912
 }
