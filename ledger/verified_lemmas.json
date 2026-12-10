@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T14:32:31Z",
+  "updated_utc": "2026-12-10T14:36:30Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -610589,8 +610589,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "050495dc4d21116d3c06e0d6ae429d1af8c5f5867c58f989b998c3567f06d632"
+    },
+    {
+      "id": "LEM-2026-12-10-240246902",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08535",
+      "name": "potential_triangle_inequality",
+      "statement": "Telescoping potential distance inequality nx - nw <= dz1 -> nw - ny <= dz2 -> nx - ny <= dz1 + dz2 over Int.",
+      "verifier": "contributions/2026-12-10_teichmuller_renorm_volume/verify_teichmuller_renorm_volume.py",
+      "lean_file": "contributions/2026-12-10_teichmuller_renorm_volume/TeichmullerRenormVolume.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "70831aee4c94dfff4986a869668f1e235245e3b8a8d526c228311fe5eca86f96"
+    },
+    {
+      "id": "LEM-2026-12-10-321052753",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08534",
+      "name": "antisymmetric_quad_zero_2d",
+      "statement": "Vanishing of antisymmetric angular-velocity quadratic pairing v1*(-w*v2) + v2*(w*v1) = 0 over Int.",
+      "verifier": "contributions/2026-12-10_fermi_rotating_coords/verify_fermi_rotating_coords.py",
+      "lean_file": "contributions/2026-12-10_fermi_rotating_coords/FermiRotatingCoords.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6995e501711c97bf6f95db86b0e5864127efc83c97614cc29906d04f1f54d26c"
+    },
+    {
+      "id": "LEM-2026-12-10-723430297",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08533",
+      "name": "threshold_convex_balance",
+      "statement": "Threshold impact aggregation balance 2*gm + (1 - gm) = 1 + gm over Int.",
+      "verifier": "contributions/2026-12-10_interrelated_actor_impacts/verify_interrelated_actor_impacts.py",
+      "lean_file": "contributions/2026-12-10_interrelated_actor_impacts/InterrelatedActorImpacts.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e06e16aaa8bcc0070a0a1ae454a8470b5e996784dafef831b52713fbd4208009"
+    },
+    {
+      "id": "LEM-2026-12-10-990093637",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08532",
+      "name": "translation_invariant_annulus_width",
+      "statement": "Axial-shift invariance of cylindrical annulus span (z0 + s) - (z0 - s) = 2*s over Int.",
+      "verifier": "contributions/2026-12-10_axisymmetric_inviscid_limit/verify_axisymmetric_inviscid_limit.py",
+      "lean_file": "contributions/2026-12-10_axisymmetric_inviscid_limit/AxisymmetricInviscidLimit.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "30a50e2e97cdaa1fb954c3dc1c2967b87b94701167a08b66abe4c8084772d7d9"
+    },
+    {
+      "id": "LEM-2026-12-10-363843721",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08530",
+      "name": "frustrated_gap_strictly_larger",
+      "statement": "Spectral gap bottleneck inequality 2*(1 - z) < 2 - z whenever z > 0 over Int.",
+      "verifier": "contributions/2026-12-10_checkerboard_ising_plaquette/verify_checkerboard_ising_plaquette.py",
+      "lean_file": "contributions/2026-12-10_checkerboard_ising_plaquette/CheckerboardIsingPlaquette.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "37fa9a7029def42bda5a09df4302740f6d394bd909182362326d6f8964bebe78"
     }
   ],
-  "updated_at": "2026-12-10T14:32:31Z",
-  "total_lemmas": 54773
+  "updated_at": "2026-12-10T14:36:30Z",
+  "total_lemmas": 54778
 }
