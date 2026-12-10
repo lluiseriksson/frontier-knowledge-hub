@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T13:53:11Z",
+  "updated_utc": "2026-12-10T13:58:05Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -600439,8 +600439,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "8a19306bd29f3a809d60d7ac842b468490fb0d19cdeb434ae23d31c7f6cef213"
+    },
+    {
+      "id": "LEM-2026-12-10-582576184",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08653",
+      "name": "calibration_delta_upper_bound",
+      "statement": "Bounded gated calibration shift g * delta <= c for g in [0, 1], delta <= c, c >= 0 over Int.",
+      "verifier": "contributions/2026-12-10_bpbc_boundary_calibration/verify_bpbc_boundary_calibration.py",
+      "lean_file": "contributions/2026-12-10_bpbc_boundary_calibration/BpbcBoundaryCalibration.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e1419e16e0d9628267d67acbe7821c4a1fe6c8c19a9f769887cf9f103b719364"
+    },
+    {
+      "id": "LEM-2026-12-10-283186734",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08652",
+      "name": "fault_level_sensitivity_nonneg",
+      "statement": "Nonnegativity of nodal fault-level admittance sensitivity sb * ((zmi * zmm)^2) >= 0 for sb >= 0 over Int.",
+      "verifier": "contributions/2026-12-10_system_strength_equiv_machines/verify_system_strength_equiv_machines.py",
+      "lean_file": "contributions/2026-12-10_system_strength_equiv_machines/SystemStrengthEquivMachines.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0635b2e183384abd8df78db6e7c6e248e447a203731ec0cca44dc4700a778a26"
+    },
+    {
+      "id": "LEM-2026-12-10-867486221",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08647",
+      "name": "bmo_zero_mean_cube",
+      "statement": "Zero-mean BMO cube oscillation balance (b1 - bavg) + (b2 - bavg) = 0 under b1 + b2 = 2*bavg over Int.",
+      "verifier": "contributions/2026-12-10_weak_integral_compactness/verify_weak_integral_compactness.py",
+      "lean_file": "contributions/2026-12-10_weak_integral_compactness/WeakIntegralCompactness.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ec20f5339d3731334dfedbfe9bea093b36beb7577646c2a02ec8638961e3513f"
+    },
+    {
+      "id": "LEM-2026-12-10-987631598",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08642",
+      "name": "energy_form_coercive",
+      "statement": "Two-layer core-shell energy coercivity bmin*(g1^2 + g2^2) <= b1*g1^2 + b2*g2^2 over Int.",
+      "verifier": "contributions/2026-12-10_core_shell_attractor/verify_core_shell_attractor.py",
+      "lean_file": "contributions/2026-12-10_core_shell_attractor/CoreShellAttractor.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e231b41da6dde150ec24ce0e8a3fda38301ca54f06d5ad10764bd9ce022eaec4"
+    },
+    {
+      "id": "LEM-2026-12-10-550671597",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08636",
+      "name": "wedge_indicator_zero_or_one",
+      "statement": "Idempotent upper bound x * x <= 1 for wedge Bernoulli indicator 0 <= x <= 1 over Nat.",
+      "verifier": "contributions/2026-12-10_sublinear_triangle_counting/verify_sublinear_triangle_counting.py",
+      "lean_file": "contributions/2026-12-10_sublinear_triangle_counting/SublinearTriangleCounting.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "427fb4b3b1f6e6e954300b4a9be9414149acd35732e026795311f95bff0e9bbd"
     }
   ],
-  "updated_at": "2026-12-10T13:53:11Z",
-  "total_lemmas": 53853
+  "updated_at": "2026-12-10T13:58:05Z",
+  "total_lemmas": 53858
 }
