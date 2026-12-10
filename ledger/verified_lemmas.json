@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T05:59:18Z",
+  "updated_utc": "2026-12-10T06:15:19Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -557079,8 +557079,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "e2afe655b46f9d107790b096b2b0d38acbec4610dd20d773ed4009f4cfb6b301"
+    },
+    {
+      "id": "LEM-2026-12-10-299267552",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09561",
+      "name": "k73_strictly_below_line",
+      "statement": "Constructive Feller conjecture counterexample certificate: 6-braid K73 has b_1(73, 6) = 68 and 2*(-sigma) - b_1 = -4 < 0.",
+      "verifier": "contributions/2026-12-10_positive_braid_feller_knots/verify_positive_braid_knots.py",
+      "lean_file": "contributions/2026-12-10_positive_braid_feller_knots/PositiveBraidKnots.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c495839320f8a84202711304c1d043ac1785c9f5769175bf717007df46bb3991"
+    },
+    {
+      "id": "LEM-2026-12-10-988216588",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09563",
+      "name": "two_channel_reparam_identity",
+      "statement": "Constructive unified WAE prediction target cancellation: cSkip*(a*x + b*eps) + ((1 - cSkip*a)*x + (-cSkip*b)*eps) = x.",
+      "verifier": "contributions/2026-12-10_time_aware_wae_outsourcing/verify_time_aware_wae.py",
+      "lean_file": "contributions/2026-12-10_time_aware_wae_outsourcing/TimeAwareWAE.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "4fcbb37deb5d155d4ffba8ac78d004b84bf9858bbe06706b1fe6b49a7ac44e28"
+    },
+    {
+      "id": "LEM-2026-12-10-670739599",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09562",
+      "name": "risk_swap_identity",
+      "statement": "Constructive deferral exchange law: swapping two budget-balanced binary evidence allocations changes expected Bayes risk by dA - dB.",
+      "verifier": "contributions/2026-12-10_evidence_allocation_voc/verify_evidence_voc.py",
+      "lean_file": "contributions/2026-12-10_evidence_allocation_voc/EvidenceAllocationVOC.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "233f2fb0de089680cda25713152c4696d8b526a49304eb4d1ea29136b70cab5f"
+    },
+    {
+      "id": "LEM-2026-12-10-622888556",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09566",
+      "name": "k_budget_bounded_by_kmax",
+      "statement": "Constructive entropy-scheduled budget ceiling: h <= S and 1 <= kMax guarantee S + (kMax - 1)*h <= S*kMax.",
+      "verifier": "contributions/2026-12-10_eaar_speculative_decoding/verify_eaar_speculative.py",
+      "lean_file": "contributions/2026-12-10_eaar_speculative_decoding/EAARSpeculativeDecoding.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "96d556b73cd054a12083e945bd308e15518bf3cb32a44fe6684cf7294f981d8d"
+    },
+    {
+      "id": "LEM-2026-12-10-225810667",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09567",
+      "name": "selection_gain_lt_one_cleared",
+      "statement": "Constructive multi-seed QoR gain upper bound: 0 < qMin implies qMed - qMin < qMed.",
+      "verifier": "contributions/2026-12-10_rtl_gds_robustness/verify_rtl_gds_robustness.py",
+      "lean_file": "contributions/2026-12-10_rtl_gds_robustness/RtlGdsRobustness.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "40572e2311fcbe7da293ffaa930edaec3a5a817e9d05f9cc301387ebf48738c7"
     }
   ],
-  "updated_at": "2026-12-10T05:59:18Z",
-  "total_lemmas": 49943
+  "updated_at": "2026-12-10T06:15:19Z",
+  "total_lemmas": 49948
 }

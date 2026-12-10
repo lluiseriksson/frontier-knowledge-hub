@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T05:59:18Z",
+  "updated_utc": "2026-12-10T06:15:19Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -249618,8 +249618,73 @@
       "certificate_sha256": "e2afe655b46f9d107790b096b2b0d38acbec4610dd20d773ed4009f4cfb6b301",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26151",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09561",
+      "title": "Positive braid knots on and below the line -sigma = b_1/2",
+      "domain": "Geometric Topology & Knot Theory (math.GT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_positive_braid_feller_knots/NOTE.md",
+      "summary": "Verifies exact R3 canonical fibre symmetrized Seifert matrices and congruence diagonalization over Q on all 7 positive 5- and 6-braid knot counterexamples (gamma_4, E29, K47, K54, K58, K73, K88), reproducing signatures [16, 12, 20, 24, 26, 32, 40], determinants [1, 5, 17, 1, 11, 77, 13], and Feller excess <= 0. Py ALL PASS (c495839320f8) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c495839320f8a84202711304c1d043ac1785c9f5769175bf717007df46bb3991",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26152",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09563",
+      "title": "Time-Aware Wasserstein Autoencoders via the Noise Outsourcing Lemma",
+      "domain": "Machine Learning & Optimal Transport (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_time_aware_wae_outsourcing/NOTE.md",
+      "summary": "Verifies unified two-channel prediction coordinates eq:app-pr, RKHS polynomial MMD^2 non-negativity eq:mmd, Gaussian beta-flow contraction prop:gauss-beta, and fixed-point geometric series cor:fixed-point. Py ALL PASS (4fcbb37deb5d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "4fcbb37deb5d155d4ffba8ac78d004b84bf9858bbe06706b1fe6b49a7ac44e28",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26153",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09562",
+      "title": "Uncertainty Is Not Always the Value of Computation: A Two-Stage Evidence Allocation Benchmark",
+      "domain": "Machine Learning & Decision Theory (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_evidence_allocation_voc/NOTE.md",
+      "summary": "Verifies exact Bayes risk gap R(m_tilde) - R(m^*) = (1/N) sum (m^*_i - m_tilde_i)*Delta_i >= 0, stage-2 VOC upper bounds 0 <= Delta <= min(p, 1 - p), and uncertainty-vs-VOC threshold reversals. Py ALL PASS (233f2fb0de08) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "233f2fb0de089680cda25713152c4696d8b526a49304eb4d1ea29136b70cab5f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26154",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09566",
+      "title": "EAAR: Reliability-Controlled Verification for Visual Autoregressive Speculative Decoding",
+      "domain": "Artificial Intelligence & Speculative Decoding (cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_eaar_speculative_decoding/NOTE.md",
+      "summary": "Verifies entropy-scheduled local-support neighborhood budget K_j = floor(1 + (K_max - 1)*h_j), step compression ratio T/NFE, mass threshold gating monotonicity, and draft-prefix commits. Py ALL PASS (96d556b73cd0) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "96d556b73cd054a12083e945bd308e15518bf3cb32a44fe6684cf7294f981d8d",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26155",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09567",
+      "title": "Reproducible but Not Robust: An Empirical Study of Open-Source RTL-to-GDS Flows",
+      "domain": "Hardware Architecture & Design Automation (cs.AR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_rtl_gds_robustness/NOTE.md",
+      "summary": "Verifies relative QoR perturbation cocycle reciprocity & transitivity Delta_m(i, j), uniform scale invariance, P_95 quantile spread T_m, and multi-seed ensemble gain G_m(N) = 1 - min(Q)/median(Q). Py ALL PASS (40572e2311fc) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "40572e2311fcbe7da293ffaa930edaec3a5a817e9d05f9cc301387ebf48738c7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T05:59:18Z",
-  "total_opportunities": 26282
+  "updated_at": "2026-12-10T06:15:19Z",
+  "total_opportunities": 26287
 }
