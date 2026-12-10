@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T07:45:51Z",
+  "updated_utc": "2026-12-10T07:52:41Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -567709,8 +567709,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "7e97ab388264ff303805fa1b1e13f069eab1750b8cf144a15b5e751c247864ad"
+    },
+    {
+      "id": "LEM-2026-12-10-450118016",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09398",
+      "name": "abs_diff_via_min",
+      "statement": "Constructive TV L1-to-min identity: |p - q| = (p + q) - 2*min(p, q) over Int.",
+      "verifier": "contributions/2026-12-10_statistical_distances_divergences/verify_stat_divergences.py",
+      "lean_file": "contributions/2026-12-10_statistical_distances_divergences/StatisticalDistancesDivergences.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0391b2793b2537b2aebf83cb01a36f3a6ed1232f6dbedd063e27d6771b637fd1"
+    },
+    {
+      "id": "LEM-2026-12-10-128988889",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09393",
+      "name": "anisotropy_trace_zero",
+      "statement": "Constructive Reynolds-stress anisotropy tracelessness: sum_{i=1}^3 (3*r_i - (r1 + r2 + r3)) = 0.",
+      "verifier": "contributions/2026-12-10_elliptic_blending_reynolds_stress/verify_elliptic_blending_rsm.py",
+      "lean_file": "contributions/2026-12-10_elliptic_blending_reynolds_stress/EllipticBlendingRSM.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3552c4aaa1563c274b15c82c977148d50fc0ab1fe69cd12805cec9eb2c9440e1"
+    },
+    {
+      "id": "LEM-2026-12-10-191901262",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09385",
+      "name": "acoustic_envelope_am_gm",
+      "statement": "Constructive two-layer acoustic resonance AM-GM lower bound: 4*b <= 4 + b*b.",
+      "verifier": "contributions/2026-12-10_two_layer_stokes_acoustic/verify_two_layer_stokes.py",
+      "lean_file": "contributions/2026-12-10_two_layer_stokes_acoustic/TwoLayerStokesAcoustic.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "30c8c6a0e51ea4dcc0cd26bc5ed7a338ccfcb27e018d44cd7d481ccdf8542245"
+    },
+    {
+      "id": "LEM-2026-12-10-666026954",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09383",
+      "name": "rolling_window_length_bound",
+      "statement": "Constructive replay history window length invariance: 1 <= H <= e implies e - (e - H + 1) + 1 = H.",
+      "verifier": "contributions/2026-12-10_replay_policy_curriculum/verify_replay_curriculum.py",
+      "lean_file": "contributions/2026-12-10_replay_policy_curriculum/ReplayPolicyCurriculum.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "4424a05d12f27987e8271f2cb67860bf303ce9acf8ac8eba3c56baaaf1a8534a"
+    },
+    {
+      "id": "LEM-2026-12-10-835635686",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09381",
+      "name": "vieta_discriminant_identity",
+      "statement": "Constructive gravity-wave speed Vieta identity: (as + ap)^2 - ((as - ap)^2 + 4*delta*D) = 4*(as*ap - delta*D).",
+      "verifier": "contributions/2026-12-10_two_layer_gravity_waves/verify_gravity_waves_limit.py",
+      "lean_file": "contributions/2026-12-10_two_layer_gravity_waves/TwoLayerGravityWaves.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ef97ddd6914a09d349d882ccbd579fd1966268f00621bddea34e2ad4de1b0e8a"
     }
   ],
-  "updated_at": "2026-12-10T07:45:51Z",
-  "total_lemmas": 50903
+  "updated_at": "2026-12-10T07:52:41Z",
+  "total_lemmas": 50908
 }
