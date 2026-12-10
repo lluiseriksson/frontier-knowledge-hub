@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T07:36:00Z",
+  "updated_utc": "2026-12-10T07:40:43Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -567589,8 +567589,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "5b422592acdc92969f464347347c0f7710a9cacf73292ea14afd8cabeff2dab3"
+    },
+    {
+      "id": "LEM-2026-12-10-239415501",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09432",
+      "name": "hakim_minimizer_nonneg",
+      "statement": "Constructive Hakim steering optimality: 0 <= k and stationarity g*(g*xs - xt) + k*(xs - xo) = 0 imply J(xs) <= J(x).",
+      "verifier": "contributions/2026-12-10_gray_swan_sde_steering/verify_gray_swan_steering.py",
+      "lean_file": "contributions/2026-12-10_gray_swan_sde_steering/GraySwanSDESteering.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "26edc6fb80c421db00fe1866b6b32b4f2761622638516708f6bc20745e76f86c"
+    },
+    {
+      "id": "LEM-2026-12-10-824408641",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09428",
+      "name": "market_crash_peg_exact",
+      "statement": "Constructive Gluon W peg preservation: Lnt < qstar*R implies liability equals target Lnt without depeg.",
+      "verifier": "contributions/2026-12-10_gluon_w_crypto_stabilization/verify_gluon_w_protocol.py",
+      "lean_file": "contributions/2026-12-10_gluon_w_crypto_stabilization/GluonWCryptoStabilization.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6a07b4f5a836fa1b062f819c6d544ac14261f8958db08d7148fe379c89c50eeb"
+    },
+    {
+      "id": "LEM-2026-12-10-903973821",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09426",
+      "name": "null_chord_cubic_inner_2d",
+      "statement": "Constructive null-chord cubic Cartan contraction: v1*(l1*v1^2) + v2*(l2*v2^2) = l1*v1^3 + l2*v2^3.",
+      "verifier": "contributions/2026-12-10_minkowski_flat_hessian_rigidity/verify_minkowski_hessian.py",
+      "lean_file": "contributions/2026-12-10_minkowski_flat_hessian_rigidity/MinkowskiFlatHessianRigidity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b532645ef86fb4895745f6092d74123d83e8bf2001ebf8086e62b0ed67e14f5c"
+    },
+    {
+      "id": "LEM-2026-12-10-713259824",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09425",
+      "name": "min_monotone_waterlevel",
+      "statement": "Constructive reverse-waterfilling monotonicity: w1 <= w2 implies min(mu, w1) <= min(mu, w2).",
+      "verifier": "contributions/2026-12-10_complexity_thermal_resolution/verify_complexity_thermal_res.py",
+      "lean_file": "contributions/2026-12-10_complexity_thermal_resolution/ComplexityThermalResolution.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d3b99ecf0d7f43aede574f5e8257da794e8c8ac1a04295d1a12c0565c07da42a"
+    },
+    {
+      "id": "LEM-2026-12-10-467452189",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09423",
+      "name": "contraction_rate_lt_one",
+      "statement": "Constructive nonlinear Markov ergodicity gap: ell < b implies D - b + ell < D.",
+      "verifier": "contributions/2026-12-10_cross_sarymsakov_nonlinear_markov/verify_cross_sarymsakov.py",
+      "lean_file": "contributions/2026-12-10_cross_sarymsakov_nonlinear_markov/CrossSarymsakovMarkov.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "04811fa7ee9d2509ceb361f0b8141166d89dfcc53e513c9145f3ad6c67890610"
     }
   ],
-  "updated_at": "2026-12-10T07:36:00Z",
-  "total_lemmas": 50893
+  "updated_at": "2026-12-10T07:40:43Z",
+  "total_lemmas": 50898
 }

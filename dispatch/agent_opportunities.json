@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T07:36:00Z",
+  "updated_utc": "2026-12-10T07:40:43Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -254403,8 +254403,73 @@
       "certificate_sha256": "5b422592acdc92969f464347347c0f7710a9cacf73292ea14afd8cabeff2dab3",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26656",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09432",
+      "title": "Test-time steering of AI models to out-of-distribution gray-swan extremes",
+      "domain": "Atmospheric Physics & Generative Steering (physics.ao-ph; cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_gray_swan_sde_steering/NOTE.md",
+      "summary": "Verifies residual ANOVA orthogonality R = N + E eq:noise, Onsager-Machlup discrete trajectory action positivity eq:om, and convex Hakim steering optimality J(x0) - J(x*) = (g^2 + kappa)(x0 - x*)^2 eq:hakim. Py ALL PASS (26edc6fb80c4) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "26edc6fb80c421db00fe1866b6b32b4f2761622638516708f6bc20745e76f86c",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26657",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09428",
+      "title": "Gluon W: A Cryptocurrency Stabilization Protocol",
+      "domain": "DeFi Stabilization Mechanisms & Computational Economics (cs.CE)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_gluon_w_crypto_stabilization/NOTE.md",
+      "summary": "Verifies dual-token reserve conservation L + E = R and No-Insolvency theorem:NoInsolvency under q <= q*, crash-regime neutron peg preservation theorem:MarketCrashes, and dynamic beta+/beta- fee complementarity. Py ALL PASS (6a07b4f5a836) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "6a07b4f5a836fa1b062f819c6d544ac14261f8958db08d7148fe379c89c50eeb",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26658",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09426",
+      "title": "Rigidity of Minkowski Norms with Flat Hessian Metrics",
+      "domain": "Differential Geometry & Finsler/Hessian Geometry (math.DG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_minkowski_flat_hessian_rigidity/NOTE.md",
+      "summary": "Verifies Euler homogeneity identities eq:euler for 2-homogeneous energy E = F^2/2, orthonormal Cartan operator commutation [A_X, A_Y] = 0 lem:modal / eq:cubic, and null-chord cubic form <v, A_v v> = sum lambda_j <v, e_j>^3 eq:null-chord. Py ALL PASS (b532645ef86f) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b532645ef86fb4895745f6092d74123d83e8bf2001ebf8086e62b0ed67e14f5c",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26659",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09425",
+      "title": "Rise and fall of complexity at thermal resolution",
+      "domain": "Statistical Mechanics & Rate-Distortion Theory (cond-mat.stat-mech)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_complexity_thermal_resolution/NOTE.md",
+      "summary": "Verifies reverse waterfilling spectrum monotonicity eq:wf, weighted Euclidean thermal distortion S-eq:dist, and Kolmogorov-Shannon complexity hierarchy E[K] >= H >= C S-prop:basic. Py ALL PASS (d3b99ecf0d7f) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d3b99ecf0d7f43aede574f5e8257da794e8c8ac1a04295d1a12c0565c07da42a",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26660",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09423",
+      "title": "Cross-Sarymsakov Conditions for Ergodicity of Nonlinear Markov Chains",
+      "domain": "Probability Theory & Nonlinear Markov Chains (math.PR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_cross_sarymsakov_nonlinear_markov/NOTE.md",
+      "summary": "Verifies simplex invariance under density-dependent transitions eq:intromodel / eq:simplex, positive Cross-Sarymsakov Dobrushin overlap lem:uniform, and Lipschitz ergodic contraction 0 <= 1 - b + ell < 1 cor:bounds. Py ALL PASS (04811fa7ee9d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "04811fa7ee9d2509ceb361f0b8141166d89dfcc53e513c9145f3ad6c67890610",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T07:36:00Z",
-  "total_opportunities": 26787
+  "updated_at": "2026-12-10T07:40:43Z",
+  "total_opportunities": 26792
 }
