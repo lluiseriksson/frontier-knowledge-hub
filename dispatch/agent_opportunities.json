@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T15:17:42Z",
+  "updated_utc": "2026-12-10T15:24:10Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -275168,8 +275168,73 @@
       "certificate_sha256": "36598cc90fa51c566bc891055fda086f64340b0396fc117f21d61302bee9c73b",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28801",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08411",
+      "title": "Approximating Text-to-Pattern Hamming Distances via Sparse Colored Convolution",
+      "domain": "Data Structures and Algorithms (cs.DS)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_sparse_colored_hamming_approx/NOTE.md",
+      "summary": "Verifies exact shift Hamming distance match complement [2, 2, 4, 1, 3] (eq:distances, eq:identity), relative (1+eps) Hamming approximation guarantee (thm:all-shifts), and exact affine Bernoulli mask second moment 44/9 over all 16 masks (eq:affine-mask). Py ALL PASS (11688d769c91) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "11688d769c915d4940286fcdcc317db3c9536db1d916a078db975caaf3455b0f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28802",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08409",
+      "title": "R-linear preservers of nilpotence and quasinilpotence in semisimple Banach algebras",
+      "domain": "Functional Analysis / Operator Algebras / Spectral Theory (math.FA; math.OA; math.SP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_nilpotence_preserver_banach/NOTE.md",
+      "summary": "Verifies semisimple matrix algebra Z(M_2) cap Nil(M_2) = {0} and transpose commutator [T(A^2), T(A)] = 0 (eq:centrenilzero, eq:comm), upper-triangular radical coset closure r + Nil(C) = Nil(C) (nilkernel), and similarity nilpotence preservation. Py ALL PASS (4381fb84d9ef) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "4381fb84d9efcb7c543f33567335ca188252ae6efadf8fbb1123f89fc0d62e08",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28803",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08408",
+      "title": "A generic characterization of Boolean polynomial closure and application to the dot-depth hierarchy",
+      "domain": "Formal Languages and Automata Theory (cs.FL)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_boolean_poly_closure_dot_depth/NOTE.md",
+      "summary": "Verifies BPol finite-monoid equation (esete)^{omega+1} = (esete)^omega t (esete)^omega on all 27 triples of 3-element semilattice band (eq:bpolcapol), non-aperiodic Z/2Z H-group law s^omega = e (lem:htogroup), and all 729 generalized swap 6-tuples (eq:genswap). Py ALL PASS (654f3296eba5) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "654f3296eba5076254476e6aa676373333e256e524e724276c004e12711b4e15",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28804",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08407",
+      "title": "WeLD: Label-Free Distillation of Weak-Form Estimators for Physical World Models",
+      "domain": "Machine Learning (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_weld_weak_form_distillation/NOTE.md",
+      "summary": "Verifies exact weighted weak-form Galerkin normal equations scale invariance & orthogonal excess R(th) - R(th_t) = (th - th_t)^T H (th - th_t) (prop:loss, prop:convex), spectral SNR map s_mk = q/(1+q) in [0, 1) (eq:snr-feat), and Empirical Bayes shrinkage 3/4 (eq:eb-decomp). Py ALL PASS (2efd300448e1) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "2efd300448e1081536047e4099c2298cea296ac077aa8dcb8eb0851e1c8222b7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28805",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08403",
+      "title": "Upper bound on the protected zero-mode degeneracy in chirally stacked multilayer graphene",
+      "domain": "Mesoscale & Nanoscale Physics / Mathematical Physics (cond-mat.mes-hall; math-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_chiral_graphene_zero_mode_cap/NOTE.md",
+      "summary": "Verifies exact chiral graphene zero-mode degeneracy D_k = k*N - k*(k-1)/2 <= N*(N+1)/2 across N=1..9 with residual (N-k)(N-k+1)/2 (cota_modos_cero2), 2D Weyl-Dirac anticommutation H^2 = 25 I_2 (eq:H1), and discrete magnetic Peierls flux conservation -1/4 (eq:mag). Py ALL PASS (512a096fb85c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "512a096fb85c1f930aa716244b2765d5766b3160d9e76783c29ff18e6ec058c0",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T15:17:42Z",
-  "total_opportunities": 28932
+  "updated_at": "2026-12-10T15:24:10Z",
+  "total_opportunities": 28937
 }

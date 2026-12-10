@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T15:17:42Z",
+  "updated_utc": "2026-12-10T15:24:10Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -611129,8 +611129,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "36598cc90fa51c566bc891055fda086f64340b0396fc117f21d61302bee9c73b"
+    },
+    {
+      "id": "LEM-2026-12-10-163329003",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08411",
+      "name": "second_moment_decomposition_nonneg",
+      "statement": "Nonnegativity of Bernoulli mask variance decomposition p^2*a + p*(1-p)*n >= 0 for p in [0,1] over Int.",
+      "verifier": "contributions/2026-12-10_sparse_colored_hamming_approx/verify_sparse_colored_hamming_approx.py",
+      "lean_file": "contributions/2026-12-10_sparse_colored_hamming_approx/SparseColoredHammingApprox.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "11688d769c915d4940286fcdcc317db3c9536db1d916a078db975caaf3455b0f"
+    },
+    {
+      "id": "LEM-2026-12-10-558990787",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08409",
+      "name": "trace_zero_det_zero_sq",
+      "statement": "Cayley-Hamilton 2x2 nilpotence scalar identity a^2 + b*c = 0 from trace a+d=0 and determinant a*d - b*c = 0 over Int.",
+      "verifier": "contributions/2026-12-10_nilpotence_preserver_banach/verify_nilpotence_preserver_banach.py",
+      "lean_file": "contributions/2026-12-10_nilpotence_preserver_banach/NilpotencePreserverBanach.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "4381fb84d9efcb7c543f33567335ca188252ae6efadf8fbb1123f89fc0d62e08"
+    },
+    {
+      "id": "LEM-2026-12-10-234614844",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08408",
+      "name": "green_h_antisymm",
+      "statement": "Finite monoid Green H-equivalence antisymmetry collapsing poset-ordered classes over Nat.",
+      "verifier": "contributions/2026-12-10_boolean_poly_closure_dot_depth/verify_boolean_poly_closure_dot_depth.py",
+      "lean_file": "contributions/2026-12-10_boolean_poly_closure_dot_depth/BooleanPolyClosureDotDepth.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "654f3296eba5076254476e6aa676373333e256e524e724276c004e12711b4e15"
+    },
+    {
+      "id": "LEM-2026-12-10-432480272",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08407",
+      "name": "eb_decomp_identity",
+      "statement": "Exact Empirical Bayes error identity a*th + (1-a)*mu - ths = a*(th - ths) + (1-a)*(mu - ths) over Int.",
+      "verifier": "contributions/2026-12-10_weld_weak_form_distillation/verify_weld_weak_form_distillation.py",
+      "lean_file": "contributions/2026-12-10_weld_weak_form_distillation/WeldWeakFormDistillation.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2efd300448e1081536047e4099c2298cea296ac077aa8dcb8eb0851e1c8222b7"
+    },
+    {
+      "id": "LEM-2026-12-10-234597591",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08403",
+      "name": "chiral_zero_mode_triangular_cap",
+      "statement": "Exact algebraic inequality 2*k*n - k*(k-1) <= n*(n+1) bounding protected zero-mode degeneracy in chiral graphene for k <= n over Int.",
+      "verifier": "contributions/2026-12-10_chiral_graphene_zero_mode_cap/verify_chiral_graphene_zero_mode_cap.py",
+      "lean_file": "contributions/2026-12-10_chiral_graphene_zero_mode_cap/ChiralGrapheneZeroModeCap.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "512a096fb85c1f930aa716244b2765d5766b3160d9e76783c29ff18e6ec058c0"
     }
   ],
-  "updated_at": "2026-12-10T15:17:42Z",
-  "total_lemmas": 54818
+  "updated_at": "2026-12-10T15:24:10Z",
+  "total_lemmas": 54823
 }
