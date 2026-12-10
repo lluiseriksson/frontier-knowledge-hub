@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T04:16:17Z",
+  "updated_utc": "2026-12-10T04:23:41Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -546329,8 +546329,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "bb075ad9d8ef844934acb9a361ff869b7869940948be14bd7921981eedeabe7e"
+    },
+    {
+      "id": "LEM-2026-12-10-201200816",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09832",
+      "name": "prox_svrg_rho_exact_kappa",
+      "statement": "Constructive Prox-SVRG threshold bound: for 1 <= k, 100*k + 102 <= 2*(100*k + 1).",
+      "verifier": "contributions/2026-12-10_prox_svrg_variance_reduction/verify_prox_svrg_convergence.py",
+      "lean_file": "contributions/2026-12-10_prox_svrg_variance_reduction/lean/ProxSVRGConvergence.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "31ab5ad0582f1fc1a1c81af36b0386f994934011c28699f062c41a4aa0c2bd11"
+    },
+    {
+      "id": "LEM-2026-12-10-770570742",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09830",
+      "name": "euler_le_betti_sum",
+      "statement": "Constructive Betti-Euler enclosure: for 0 <= b_i, b0 - b1 + b2 - b3 <= b0 + b1 + b2 + b3.",
+      "verifier": "contributions/2026-12-10_mixed_curvature_betti_simplicial_vol/verify_mixed_curvature_betti.py",
+      "lean_file": "contributions/2026-12-10_mixed_curvature_betti_simplicial_vol/lean/MixedCurvatureBetti.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f650cde9627bdd25a436c27ea843846fe56e47f50d08d268de2f94ab56e2538a"
+    },
+    {
+      "id": "LEM-2026-12-10-610030648",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09828",
+      "name": "euler_discrete_split",
+      "statement": "Constructive restricted phase space Euler variation: Delta(T*S - P*A) = (T1*dS - P1*dA) + (S0*dT - A0*dP).",
+      "verifier": "contributions/2026-12-10_quasilocal_moving_observer_thermodynamics/verify_quasilocal_moving_thermo.py",
+      "lean_file": "contributions/2026-12-10_quasilocal_moving_observer_thermodynamics/lean/QuasilocalMovingThermo.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a7870a0ede937f1d4905613696aa66adbb7dbbda59eac3ab107a5ea03192af39"
+    },
+    {
+      "id": "LEM-2026-12-10-144597589",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09826",
+      "name": "traceless_shear_sq_identity",
+      "statement": "Constructive trace-free shear quadratic identity: s1^2 + s2^2 + (-(s1+s2))^2 = 2*(s1^2 + s1*s2 + s2^2).",
+      "verifier": "contributions/2026-12-10_bianchi_vi0_massless_einstein_vlasov/verify_bianchi_vi0_vlasov.py",
+      "lean_file": "contributions/2026-12-10_bianchi_vi0_massless_einstein_vlasov/lean/EinsteinVlasovVI0.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f6ec0f28dc4e55c9383f0f82562948f62ed75e603300b745b34f166cf0be9a07"
+    },
+    {
+      "id": "LEM-2026-12-10-369095522",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09825",
+      "name": "genus_star_upper_from_area",
+      "statement": "Constructive Gauss-Bonnet genus bound: 1 <= gs and 2*gs - 1 < 2*(2*g0 - 1) imply gs <= 2*g0 - 1.",
+      "verifier": "contributions/2026-12-10_hyperbolic_least_area_seifert_surfaces/verify_least_area_seifert.py",
+      "lean_file": "contributions/2026-12-10_hyperbolic_least_area_seifert_surfaces/lean/HyperbolicLeastAreaSeifert.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3004f09899efecfec40951fd08f96445dce6aa04ac67c5c0bf2fd24b50b6792b"
     }
   ],
-  "updated_at": "2026-12-10T04:16:17Z",
-  "total_lemmas": 48973
+  "updated_at": "2026-12-10T04:23:41Z",
+  "total_lemmas": 48978
 }

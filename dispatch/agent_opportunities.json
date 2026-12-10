@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T04:16:17Z",
+  "updated_utc": "2026-12-10T04:23:41Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -244573,8 +244573,73 @@
       "certificate_sha256": "bb075ad9d8ef844934acb9a361ff869b7869940948be14bd7921981eedeabe7e",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25626",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09832",
+      "title": "Variance Reduction Note 7: The Convergence of Prox-SVRG",
+      "domain": "Composite Optimization & Variance Reduction, Prox-SVRG (math.OC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_prox_svrg_variance_reduction/NOTE.md",
+      "summary": "Verifies exact contraction rate rho=1/2 at eta=1/(20L), m=100*kappa+1 (all kappa in {1,2,5,10}), proximal L1 Lyapunov step, and sparse activation bound 25/64. Py ALL PASS (31ab5ad0582f) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "31ab5ad0582f1fc1a1c81af36b0386f994934011c28699f062c41a4aa0c2bd11",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25627",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09830",
+      "title": "Betti Numbers, Ends, and Simplicial Volume under Mixed Curvature Bounds",
+      "domain": "Riemannian & Metric Geometry, Mixed Curvature RCD(K,N) & CBA(0) (math.DG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_mixed_curvature_betti_simplicial_vol/NOTE.md",
+      "summary": "Verifies Gromov simplicial volume densities (1/4 < 3/8 < 15/8 across n=2,4,6), floor(t/s)=3 essential-volume & injectivity bounds, and excision Betti sum 9 vs chi=-1. Py ALL PASS (f650cde9627b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f650cde9627bdd25a436c27ea843846fe56e47f50d08d268de2f94ab56e2538a",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25628",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09828",
+      "title": "Quasilocal restricted phase space thermodynamics for a radially moving observer",
+      "domain": "Black Hole Thermodynamics & Relativity, Quasilocal Moving Observers (gr-qc, hep-th)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_quasilocal_moving_observer_thermodynamics/NOTE.md",
+      "summary": "Verifies Euler + Gibbs-Duhem tangent decomposition (E0=17/2, dE=61/20), O(v^2) Tolman sign-flip at f=1/4 (101/100 -> 1 -> 99/100), and RN horizon f(4)=0 (f'=3/16). Py ALL PASS (a7870a0ede93) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a7870a0ede937f1d4905613696aa66adbb7dbbda59eac3ab107a5ea03192af39",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25629",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09826",
+      "title": "On the late-time behavior of the non-tilted massless Einstein--Vlasov system in Bianchi type VI_0 cosmologies",
+      "domain": "Mathematical General Relativity & Cosmology, Bianchi VI_0 Einstein-Vlasov (gr-qc, math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_bianchi_vi0_massless_einstein_vlasov/NOTE.md",
+      "summary": "Verifies 81-tensor Bianchi VI_0 Lie Jacobi identity (0 violations, Class A traces [0,0,0]), Collins radiation q=1 / H^{-1} rate 2 & shear^2=1/6, and null trace T^mu_mu=0. Py ALL PASS (f6ec0f28dc4e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f6ec0f28dc4e55c9383f0f82562948f62ed75e603300b745b34f166cf0be9a07",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-25630",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09825",
+      "title": "Globally least-area Seifert surfaces for hyperbolic links",
+      "domain": "Low-Dimensional & Hyperbolic Topology, Least-Area Seifert Surfaces (math.GT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_hyperbolic_least_area_seifert_surfaces/NOTE.md",
+      "summary": "Verifies knot area-genus doubling g_0 <= g_* <= 2*g_0 - 1 (g_0=1..6), pair-of-pants exact area 2*pi (chi=-1), and cusp isoperimetric invariance 7/9. Py ALL PASS (3004f09899ef) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "3004f09899efecfec40951fd08f96445dce6aa04ac67c5c0bf2fd24b50b6792b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T04:16:17Z",
-  "total_opportunities": 25757
+  "updated_at": "2026-12-10T04:23:41Z",
+  "total_opportunities": 25762
 }
