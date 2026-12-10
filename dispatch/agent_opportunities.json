@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T06:21:04Z",
+  "updated_utc": "2026-12-10T06:25:56Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -249748,8 +249748,73 @@
       "certificate_sha256": "35df338260d5c5ab65881c8d26eb7dec89c18f2efc8c902d4e3fe8f2c3821aa2",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26161",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09549",
+      "title": "Some problems on (0,1)-matrices with restricted permanental minors",
+      "domain": "Combinatorial Matrix Theory (math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_permanental_minors_binary/NOTE.md",
+      "summary": "Verifies Brualdi-Shader permanental contraction minors M(Z_5)={6,18} on J_4, cyclic doubly stochastic permanent ratios (I_m + P_m)/2, DAG path minor generation (2t+1)*2^{k-i}, and h(m) <= m^2. Py ALL PASS (92e64fdfe2a3) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "92e64fdfe2a3f600494e1c0fc14e370db5a4743c5e5c5c1d57ab94ef11aef7cb",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26162",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09548",
+      "title": "Exact Rank of the One-Layer Boundary of Matrix Multiplication",
+      "domain": "Algebraic Complexity & Tensor Rank (cs.CC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_matrix_mult_boundary_rank/NOTE.md",
+      "summary": "Verifies exact tensor rank R_F(Sh_lam) = ab + bc + ca + d + 1_{lam=0, min(a,b,c)>=2} t:ordinary, weighted matrix rank generalizations t:weighted, hollow completion jumps p:hollow, and one-leg slice rank 3n+1. Py ALL PASS (cb87dfda29ff) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "cb87dfda29ff9648ca72c1fe47df5c5eec3386055cb92d80efea3bee745e529b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26163",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09544",
+      "title": "On compactifications of stacks of shtukas",
+      "domain": "Algebraic Geometry & Stacks of Shtukas (math.AG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_shtukas_hn_polygons/NOTE.md",
+      "summary": "Verifies rational Harder-Narasimhan convex polygons def: HN polygon, coweight dominance partial order lambda <= mu, normalized degree zero-sum laws ndeg F + ndeg(E/F) = 0, and Hecke/shtuka relative smoothness dimensions. Py ALL PASS (c30a6f3a5013) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c30a6f3a5013463ff86e4c0bbaff5d4ec1f2b191b94fe04a37ec34f5aefe3345",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26164",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09545",
+      "title": "Evidence for a relativistic dipole in galaxy clustering on linear scales",
+      "domain": "Cosmology & Large-Scale Structure (astro-ph.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_relativistic_dipole_clustering/NOTE.md",
+      "summary": "Verifies relativistic clustering dipole antisymmetry C_rel(F, B) + C_rel(B, F) = 0 eq:linear-dipole, exact inverse-variance amplitude estimators A_k eq:Ak, RIC perturbation linearity, and linear interpolation convexity. Py ALL PASS (0dd45ae7f8c2) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "0dd45ae7f8c22cd459fff18d1d7178803a0393ba3172d5c7c307cc1e811dffd1",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-26165",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09540",
+      "title": "A Crop Is a Camera Change: Auditing Preprocessing-Induced Geometry Drift in Feed-Forward 3D Reconstruction",
+      "domain": "Computer Vision & Multi-View Geometry (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_crop_camera_affine_intrinsics/NOTE.md",
+      "summary": "Verifies projective crop-resize affine intrinsics update K' = A K eq:camera-update, affine group composition C = B A eq:composed-affine, exact SO(3) trace cosine bounds eq:rotation-error, and scale-invariant depth error cancellation. Py ALL PASS (c5914b73c34d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c5914b73c34d7254a5aa0abe2e01da75a54394f16732da70f0561a854255efb6",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T06:21:04Z",
-  "total_opportunities": 26292
+  "updated_at": "2026-12-10T06:25:56Z",
+  "total_opportunities": 26297
 }

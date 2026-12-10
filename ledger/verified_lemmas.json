@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T06:21:04Z",
+  "updated_utc": "2026-12-10T06:25:56Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -557199,8 +557199,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "35df338260d5c5ab65881c8d26eb7dec89c18f2efc8c902d4e3fe8f2c3821aa2"
+    },
+    {
+      "id": "LEM-2026-12-10-669425694",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09549",
+      "name": "hm_quadratic_lower_le_sq_cleared",
+      "statement": "Constructive binary permanental minor cardinality bound: 3 <= m guarantees (m - 1)*(m - 1) + 8 <= 4*(m*m).",
+      "verifier": "contributions/2026-12-10_permanental_minors_binary/verify_permanental_minors.py",
+      "lean_file": "contributions/2026-12-10_permanental_minors_binary/PermanentalMinorsBinary.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "92e64fdfe2a3f600494e1c0fc14e370db5a4743c5e5c5c1d57ab94ef11aef7cb"
+    },
+    {
+      "id": "LEM-2026-12-10-600021812",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09548",
+      "name": "square_case_boundary_rank_lam1",
+      "statement": "Constructive square-matrix boundary rank formula: oldBlockCost n n n + (1 + (n + n)) = 3*(n*n) + 2*n + 1.",
+      "verifier": "contributions/2026-12-10_matrix_mult_boundary_rank/verify_mm_boundary_rank.py",
+      "lean_file": "contributions/2026-12-10_matrix_mult_boundary_rank/MatrixMultBoundaryRank.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "cb87dfda29ff9648ca72c1fe47df5c5eec3386055cb92d80efea3bee745e529b"
+    },
+    {
+      "id": "LEM-2026-12-10-129292870",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09544",
+      "name": "normalized_degree_zero_sum",
+      "statement": "Constructive Harder-Narasimhan quotient balance: (rkE*degF - rkF*degE) + (rkE*(degE - degF) - (rkE - rkF)*degE) = 0.",
+      "verifier": "contributions/2026-12-10_shtukas_hn_polygons/verify_shtukas_hn_polygon.py",
+      "lean_file": "contributions/2026-12-10_shtukas_hn_polygons/ShtukasHNPolygons.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c30a6f3a5013463ff86e4c0bbaff5d4ec1f2b191b94fe04a37ec34f5aefe3345"
+    },
+    {
+      "id": "LEM-2026-12-10-545783474",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09545",
+      "name": "c_rel_antisymmetric",
+      "statement": "Constructive relativistic dipole F<->B swap antisymmetry: cRelNum bF bB qF qB f3 + cRelNum bB bF qB qF f3 = 0.",
+      "verifier": "contributions/2026-12-10_relativistic_dipole_clustering/verify_relativistic_dipole.py",
+      "lean_file": "contributions/2026-12-10_relativistic_dipole_clustering/RelativisticDipoleClustering.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0dd45ae7f8c22cd459fff18d1d7178803a0393ba3172d5c7c307cc1e811dffd1"
+    },
+    {
+      "id": "LEM-2026-12-10-170313805",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09540",
+      "name": "so3_trace_to_cos_bounds",
+      "statement": "Constructive SO(3) trace-to-angle containment: -1 <= tr and tr <= 3 imply -2 <= tr - 1 and tr - 1 <= 2.",
+      "verifier": "contributions/2026-12-10_crop_camera_affine_intrinsics/verify_crop_camera_intrinsics.py",
+      "lean_file": "contributions/2026-12-10_crop_camera_affine_intrinsics/CropCameraIntrinsics.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c5914b73c34d7254a5aa0abe2e01da75a54394f16732da70f0561a854255efb6"
     }
   ],
-  "updated_at": "2026-12-10T06:21:04Z",
-  "total_lemmas": 49953
+  "updated_at": "2026-12-10T06:25:56Z",
+  "total_lemmas": 49958
 }
