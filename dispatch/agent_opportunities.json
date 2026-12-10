@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T12:32:49Z",
+  "updated_utc": "2026-12-10T12:38:16Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -269278,8 +269278,73 @@
       "certificate_sha256": "19e8e8fd10a43a9f9614393f19b92a6409c7b9fbd94120558041f4f1c388f902",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28211",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08851",
+      "title": "Extremal problems for feasible and weakly feasible parameters in graphs of large minimum degree",
+      "domain": "Combinatorics (math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_feasible_circumference_graphs/NOTE.md",
+      "summary": "Verifies split-extremal graph W_{n,l,s} vertex partition & Erdos-Gallai circumference edge bound thm1/eq1/eq6, A_alpha spectral polynomial R_s(n, x) eq5, and extremal comparison thm2/thm3. Py ALL PASS (da6e14fda9cb) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "da6e14fda9cb5080de24de4585c87fce456cc928be8d89fcc825a184a4ec0a6e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28212",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08850",
+      "title": "A Linear Separation Between Classical and Adversarial Half-Duplex Communication Complexity for Total Boolean Predicates",
+      "domain": "Computational Complexity / Information Theory (cs.CC; cs.IT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_half_duplex_linear_gap/NOTE.md",
+      "summary": "Verifies 4-round adversarial half-duplex separation Cov(U_4) = 17 > 16 = 2^4 thm:main-base, exponential (4/5)*(5/2)^h cover ceiling eq:five-halves-bound, and rectangle LP duality eq:lp-cov1. Py ALL PASS (e28949e9e614) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e28949e9e6145334b30487e1682f0be513a7131e2d0c5505f747473104905c2f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28213",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08849",
+      "title": "An efficient delayed variable-and-constraint generation framework for the sequential competitive facility location problem",
+      "domain": "Optimization and Control (math.OC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_vcg_sequential_facility/NOTE.md",
+      "summary": "Verifies exact 2r competitive capture instance and 2r/11 + 5/154 mismatch surplus section_appendix, master-subproblem bounds Q(x) <= z <= theta_hat thm:ub/thm:lb, and zero-sum leader-follower duality eq:leader_follower. Py ALL PASS (32643dd28541) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "32643dd28541936823ecd0de256c4ec5b5b9a268c8203352fe782ceeb0dc49e4",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28214",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08848",
+      "title": "An explicit relative lower bound for the height",
+      "domain": "Number Theory (math.NT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_explicit_relative_height/NOTE.md",
+      "summary": "Verifies explicit Amoroso-Zannier/Dobrowolski constant threshold inequality eq:res1 against c = 1.4e42, degree-10 self-reciprocal Lehmer polynomial symmetry and evaluations +-1, and ramified prime subgroup H_p bound lem:H_p. Py ALL PASS (b650a58430e5) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b650a58430e5acccc9418a8c24b242cdd3c1f751cd4197a4eabbf7d12bcce506",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-28215",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08847",
+      "title": "Totally equimodular matrices: polarity and recognition",
+      "domain": "Discrete Mathematics / Combinatorics (cs.DM; math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_totally_equimodular_matrices/NOTE.md",
+      "summary": "Verifies totally equimodular equideterminant decomposition eqdet = 2^k = 2 prop:eqdet/eq:subsets, polarity inverse-transpose law eq:star, and eqdet(B)=1 TU equivalence on K_{2,2} lem:eqdet-one. Py ALL PASS (fa9bf7c3c063) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "fa9bf7c3c063d3ead18f02b71c96516302f4901c88ee17fc0c2e20e9a2c6110f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T12:32:49Z",
-  "total_opportunities": 28342
+  "updated_at": "2026-12-10T12:38:16Z",
+  "total_opportunities": 28347
 }

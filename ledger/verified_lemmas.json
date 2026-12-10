@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T12:32:49Z",
+  "updated_utc": "2026-12-10T12:38:16Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -599599,8 +599599,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "19e8e8fd10a43a9f9614393f19b92a6409c7b9fbd94120558041f4f1c388f902"
+    },
+    {
+      "id": "LEM-2026-12-10-167163037",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08851",
+      "name": "w_n_k_s_vertex_partition",
+      "statement": "Split-extremal vertex decomposition s + (n - l + s) + (l - 2*s) = n over Int.",
+      "verifier": "contributions/2026-12-10_feasible_circumference_graphs/verify_feasible_circumference_graphs.py",
+      "lean_file": "contributions/2026-12-10_feasible_circumference_graphs/FeasibleCircumferenceGraphs.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "da6e14fda9cb5080de24de4585c87fce456cc928be8d89fcc825a184a4ec0a6e"
+    },
+    {
+      "id": "LEM-2026-12-10-856485227",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08850",
+      "name": "power_seventeen_gt_sixteen",
+      "statement": "Strict direct-product exponential separation 16^n < 17^n for all n >= 1 over Nat.",
+      "verifier": "contributions/2026-12-10_half_duplex_linear_gap/verify_half_duplex_linear_gap.py",
+      "lean_file": "contributions/2026-12-10_half_duplex_linear_gap/HalfDuplexLinearGap.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e28949e9e6145334b30487e1682f0be513a7131e2d0c5505f747473104905c2f"
+    },
+    {
+      "id": "LEM-2026-12-10-827206426",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08849",
+      "name": "master_subproblem_sandwich",
+      "statement": "VCG delayed-constraint minimax convergence bracket q <= z <= th -> q <= th over Int.",
+      "verifier": "contributions/2026-12-10_vcg_sequential_facility/verify_vcg_sequential_facility.py",
+      "lean_file": "contributions/2026-12-10_vcg_sequential_facility/VcgSequentialFacility.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "32643dd28541936823ecd0de256c4ec5b5b9a268c8203352fe782ceeb0dc49e4"
+    },
+    {
+      "id": "LEM-2026-12-10-467425384",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08848",
+      "name": "relative_height_c_condition",
+      "statement": "Explicit relative height constant bound 2*C^4*lld <= c*ld from 2*C^4 <= c and 0 < lld <= ld over Int.",
+      "verifier": "contributions/2026-12-10_explicit_relative_height/verify_explicit_relative_height.py",
+      "lean_file": "contributions/2026-12-10_explicit_relative_height/ExplicitRelativeHeight.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b650a58430e5acccc9418a8c24b242cdd3c1f751cd4197a4eabbf7d12bcce506"
+    },
+    {
+      "id": "LEM-2026-12-10-421276357",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.08847",
+      "name": "eqdet_power_of_two_step",
+      "statement": "Inductive power-of-two te-brick equideterminant recurrence 2^(k + 1) = 2^k * 2 over Nat.",
+      "verifier": "contributions/2026-12-10_totally_equimodular_matrices/verify_totally_equimodular_matrices.py",
+      "lean_file": "contributions/2026-12-10_totally_equimodular_matrices/TotallyEquimodularMatrices.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "fa9bf7c3c063d3ead18f02b71c96516302f4901c88ee17fc0c2e20e9a2c6110f"
     }
   ],
-  "updated_at": "2026-12-10T12:32:49Z",
-  "total_lemmas": 53783
+  "updated_at": "2026-12-10T12:38:16Z",
+  "total_lemmas": 53788
 }
