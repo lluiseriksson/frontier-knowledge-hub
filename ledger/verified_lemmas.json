@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T09:19:06Z",
+  "updated_utc": "2026-12-10T09:26:13Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -578279,8 +578279,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "12386dea7d95d3198d31c0983e1ad1a3ed15e8759298f445ce20dd1385d4f3c0"
+    },
+    {
+      "id": "LEM-2026-12-10-575308043",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09251",
+      "name": "frw_ricci_gauss_bonnet_identity",
+      "statement": "Constructive FRW Gauss-Bonnet curvature identity: 4*h2*(6*(2*h2 + hd)) - 24*h2*(h2 + hd) = 24*h2*h2 over Int.",
+      "verifier": "contributions/2026-12-10_desi_string_gaussbonnet/verify_desi_gb.py",
+      "lean_file": "contributions/2026-12-10_desi_string_gaussbonnet/DESIStringGaussBonnet.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2b5ccf73fe6679f2f3bf252d5829f7028f8ab15a6ac1acb5887eafc585bae787"
+    },
+    {
+      "id": "LEM-2026-12-10-657596445",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09249",
+      "name": "l4_embed_l2_two",
+      "statement": "Constructive continuous embedding bound from l^2 into l^4: a^4 + b^4 <= (a^2 + b^2)^2 over Int.",
+      "verifier": "contributions/2026-12-10_nevanlinna_l2_jensen/verify_nevanlinna_l2.py",
+      "lean_file": "contributions/2026-12-10_nevanlinna_l2_jensen/NevanlinnaL2Jensen.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "cdd8ef46636331faa35219b7bc9a035e9b914a5cfe288c8ea60026f00e19cae3"
+    },
+    {
+      "id": "LEM-2026-12-10-535183472",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09248",
+      "name": "sym_antisym_contraction_2x2",
+      "statement": "Constructive 2x2 symmetric-antisymmetric tensor orthogonality: g^{mn} A_{mn} = 0 over Int.",
+      "verifier": "contributions/2026-12-10_magic_chronology_gravity/verify_magic_gravity.py",
+      "lean_file": "contributions/2026-12-10_magic_chronology_gravity/MagicChronologyGravity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6f149c167213fb8cc84f768608bf0f87057f4ce4c8432cca1cc70a9c6a703576"
+    },
+    {
+      "id": "LEM-2026-12-10-590715436",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09245",
+      "name": "priority_score_upper_100",
+      "statement": "Constructive PQC priority envelope bound: wc,ws,we,wt <= 1 imply 40*wc + 25*ws + 15*we + 20*wt <= 100 over Nat.",
+      "verifier": "contributions/2026-12-10_adaptive_pqc_mosca/verify_adaptive_pqc.py",
+      "lean_file": "contributions/2026-12-10_adaptive_pqc_mosca/AdaptivePQCMosca.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1222ab096a0196ae68e18e150d0770b0ae5a046e9bbaa2227318cee568757322"
+    },
+    {
+      "id": "LEM-2026-12-10-383660335",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09237",
+      "name": "so2_rational_norm_cleared",
+      "statement": "Constructive rational SO(2) Weierstrass norm preservation: ((1-t^2)*u - 2tv)^2 + (2tu + (1-t^2)*v)^2 = (1+t^2)^2*(u^2+v^2) over Int.",
+      "verifier": "contributions/2026-12-10_mav_monocular_nav/verify_mav_monocular.py",
+      "lean_file": "contributions/2026-12-10_mav_monocular_nav/MAVMonocularNav.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "4f829a0d062cb349cd62e5fd2fbe2af5918f094a1526fd3ac5753f294b700788"
     }
   ],
-  "updated_at": "2026-12-10T09:19:06Z",
-  "total_lemmas": 51858
+  "updated_at": "2026-12-10T09:26:13Z",
+  "total_lemmas": 51863
 }

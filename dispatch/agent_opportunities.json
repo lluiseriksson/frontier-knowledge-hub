@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T09:19:06Z",
+  "updated_utc": "2026-12-10T09:26:13Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -259383,8 +259383,73 @@
       "certificate_sha256": "12386dea7d95d3198d31c0983e1ad1a3ed15e8759298f445ce20dd1385d4f3c0",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27176",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09251",
+      "title": "DESI Observationally Compatible String-Inspired Gravity",
+      "domain": "Cosmology & General Relativity (astro-ph.CO; gr-qc)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_desi_string_gaussbonnet/NOTE.md",
+      "summary": "Verifies flat FRW Ricci and Gauss-Bonnet invariant decoupling 4*H^2*R - G = 24*H^4 eq:RG, de Sitter relation G = R^2/6, deceleration identities R = 6*H^2*(1-q) and G = -24*H^4*q, and dust-radiation continuity eq:cont / eq:rhoXr. Py ALL PASS (2b5ccf73fe66) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "2b5ccf73fe6679f2f3bf252d5829f7028f8ab15a6ac1acb5887eafc585bae787",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27177",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09249",
+      "title": "Bounded Jensen Measures on the Infinite Polydisc and Extension of Nevanlinna Functions to l^2",
+      "domain": "Functional & Complex Analysis (math.FA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_nevanlinna_l2_jensen/NOTE.md",
+      "summary": "Verifies polydisc Poisson >= Szego kernel inequality (1+|z|)/(1-|z|) >= 1/(1-|z|^2) >= 1, continuous l^2 -> l^4 norm embedding ||zeta||_4^4 <= ||zeta||_2^4 eq:K, and normalized Jensen measure density weights lem:jensen. Py ALL PASS (cdd8ef466363) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "cdd8ef46636331faa35219b7bc9a035e9b914a5cfe288c8ea60026f00e19cae3",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27178",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09248",
+      "title": "Metric-Affine Gravity with Dynamical Chronology Protection and No Gradient Instabilities",
+      "domain": "General Relativity & High Energy Theory (gr-qc; hep-th)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_magic_chronology_gravity/NOTE.md",
+      "summary": "Verifies 3D projective connection shift R'^r_{smn} = -R'^r_{snm} antisymmetry eq:projective, homothetic Ricci tensor cancellation g^{mn} R'_{mn} = 0 against symmetric inverse metric, and density ratio sqrt(m) = sqrt(f_m)/sqrt(g) eq:omega. Py ALL PASS (6f149c167213) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "6f149c167213fb8cc84f768608bf0f87057f4ce4c8432cca1cc70a9c6a703576",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27179",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09245",
+      "title": "AdaptivePQC: Human-Centered Adaptive Cryptographic Discovery for Trustworthy Post-Quantum Readiness Assessment",
+      "domain": "Cryptography and Security (cs.CR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_adaptive_pqc_mosca/NOTE.md",
+      "summary": "Verifies organizational risk high-watermark lattice monotonicity eq:rho / eq:rx / eq:hwm, 3-valued Mosca HNDL monotonicity l_d + mu >= Q eq:mosca, and normalized priority scoring weights 40+25+15+20 = 100 eq:score plus FSR eq:falsesafe. Py ALL PASS (1222ab096a01) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "1222ab096a0196ae68e18e150d0770b0ae5a046e9bbaa2227318cee568757322",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-10-27180",
+      "date": "2026-12-10",
+      "paper": "arXiv:2612.09237",
+      "title": "Goal-Directed Monocular Navigation for a Micro-Aerial Vehicle in Unknown Indoor Clutter",
+      "domain": "Robotics, Computer Vision & Control (cs.RO; cs.CV; eess.SY)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-10_mav_monocular_nav/NOTE.md",
+      "summary": "Verifies exact rational SO(2) Weierstrass rotation orthogonality R(-t)*R(t) = I_2 and velocity norm invariance eq:action / eq:memprop, quadratic depth uncertainty growth sigma_0 + kappa*z^2 eq:sigma, and convex Euler lag velocity envelope eq:lag. Py ALL PASS (4f829a0d062c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "4f829a0d062cb349cd62e5fd2fbe2af5918f094a1526fd3ac5753f294b700788",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-10T09:19:06Z",
-  "total_opportunities": 27307
+  "updated_at": "2026-12-10T09:26:13Z",
+  "total_opportunities": 27312
 }
