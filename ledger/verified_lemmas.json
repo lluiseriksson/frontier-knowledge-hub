@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T05:19:34Z",
+  "updated_utc": "2026-12-11T05:38:40Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -641939,8 +641939,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "c50129b826cc050edc58a2f6fc53f9a58dfd1b9d30e86b48ade693b41de96358"
+    },
+    {
+      "id": "LEM-2026-12-11-104281501",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17347",
+      "name": "accuracy_degrades_with_images",
+      "statement": "Strict monotonic transitivity a2 < a1 -> a3 < a2 -> a3 < a1 modeling multi-image accuracy degradation across 1, 2, and 3 input images over Int.",
+      "verifier": "contributions/2026-12-11_mi_mmsearch_multi_image/verify_mi_mmsearch_multi_image.py",
+      "lean_file": "contributions/2026-12-11_mi_mmsearch_multi_image/MiMmsearchMultiImage.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b1213fe1349851bce1e2c1201282968b082a008f0e7fcc6c1bd208925bcad790"
+    },
+    {
+      "id": "LEM-2026-12-11-196233734",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17346",
+      "name": "unified_velocity_equivalence",
+      "statement": "Exact algebraic equivalence (1-lam)*(vtar-(eps-x0)) + lam*(vtar-vsrc) = ((1-lam)*vtar + lam*(vtar-vsrc+eps-x0)) - (eps-x0) over Int.",
+      "verifier": "contributions/2026-12-11_code_as_pixels_diffusion/verify_code_as_pixels_diffusion.py",
+      "lean_file": "contributions/2026-12-11_code_as_pixels_diffusion/CodeAsPixelsDiffusion.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b704cd34d7ffaae73fcdade32181a4bcacc946d4ea3b4d3ae789be1a24099cad"
+    },
+    {
+      "id": "LEM-2026-12-11-114975242",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17345",
+      "name": "transmittance_telescoping_step",
+      "statement": "Exact ray-marching weight conservation t*a + t*(1 - a) = t at each refractive Gaussian step over Int.",
+      "verifier": "contributions/2026-12-11_vitro_refractive_gaussian_ray/verify_vitro_refractive_gaussian_ray.py",
+      "lean_file": "contributions/2026-12-11_vitro_refractive_gaussian_ray/VitroRefractiveGaussianRay.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9a0622374be149c0e027c372e81775e1fdeb1c1f9e2e3f76e8abf68c9c4d2353"
+    },
+    {
+      "id": "LEM-2026-12-11-194431780",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17344",
+      "name": "flow_matching_residual_velocity",
+      "statement": "Exact flow-matching linear-path velocity residual eps - ((1 - t)*z + t*eps) = (1 - t)*(eps - z) over Int.",
+      "verifier": "contributions/2026-12-11_sophy_self_distillation_video/verify_sophy_self_distillation_video.py",
+      "lean_file": "contributions/2026-12-11_sophy_self_distillation_video/SophySelfDistillationVideo.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "be0b54e7823a7265df1b7bdb6a921f8258ab05770b0f9328237b094af0307510"
+    },
+    {
+      "id": "LEM-2026-12-11-304086864",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17343",
+      "name": "micro_f1_decomp_identity",
+      "statement": "Exact audio-visual grounding F1 denominator identity (tp + fp) + (tp + fn) = 2*tp + fp + fn over Int.",
+      "verifier": "contributions/2026-12-11_sounding_boxes_audio_visual/verify_sounding_boxes_audio_visual.py",
+      "lean_file": "contributions/2026-12-11_sounding_boxes_audio_visual/SoundingBoxesAudioVisual.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ffedf9d5251b826269e3757e08ef3934babfe236e57a4bc4f53c5f1b9e6dc1ca"
     }
   ],
-  "updated_at": "2026-12-11T05:19:34Z",
-  "total_lemmas": 57608
+  "updated_at": "2026-12-11T05:38:40Z",
+  "total_lemmas": 57613
 }
