@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T04:59:40Z",
+  "updated_utc": "2026-12-11T05:19:34Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -288678,8 +288678,73 @@
       "certificate_sha256": "eef4f8854a7be236c898fe0c870347e6bd19c29129daaa794b2476222cdf70ee",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30251",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.15399",
+      "title": "Distinguished self-dual representations of metaplectic GL(2)",
+      "domain": "Representation Theory (math.RT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_metaplectic_gl2_orthogonal/NOTE.md",
+      "summary": "Verifies local-field square condition -1 in (F^x)^2 on primes p == 1 (mod 4) (5, 13, 17, 29), Frobenius-Schur indicator eps(rho) = +1 orthogonality & dualizing involution pi^sigma ~= pi^v fixing Z~ & U~, and Hilbert-symbol character triviality on squares. Py ALL PASS (ace21122ff32) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ace21122ff320193a36c2c193d517d2bbea18f124be471ded19fd3615ef1c3ec",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30252",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.15397",
+      "title": "The Learning Self-Tuning Regulator Revived and Extended for Robot Tasks That Repeat but Not Exactly",
+      "domain": "Systems and Control (eess.SY); Robotics (cs.RO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_elstr_information_floor_control/NOTE.md",
+      "summary": "Verifies ELSTR positive information floor Y_* = c_min / (1 - (a + b)) = 6/5 sustained under intra-trip excitation while unexcited LSTR decays below 1/2 (eq:kernel_rec), 48-condition & 38-changing-condition benchmark counts (48/48 vs ILC at 240 reps), and CI precision bounds (eq:ci). Py ALL PASS (f379ee7681e0) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f379ee7681e0981ce8032e785d2012bd1c73af88d5694ef57b31b025e1559cc3",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30253",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.15396",
+      "title": "SwitchXL-Think - Pick Any Language of Thought: A Cold-Start Recipe for Switchable Reasoning Languages in LLMs",
+      "domain": "Artificial Intelligence (cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_switchxl_think_language_control/NOTE.md",
+      "summary": "Verifies ReasonXL Cartesian cold-start dataset scaling (4,000 * 5 * 5 = 100K examples, 8 eval languages including 3 unseen), 5x5 CoT-tag compliance matrix (mean 239/250 > 90%) orthogonal to answer language, and SFT format-cost RL recovery margin. Py ALL PASS (2fb2b619955e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "2fb2b619955e268cfd3a3c4b6f5ef9dc7def73dc7fbdbf565b52a15aa2fe199c",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30254",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.15395",
+      "title": "Coding Agents Can Hide and Restore Facts in Model Weights",
+      "domain": "Artificial Intelligence (cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_agent_weight_fact_hiding_audit/NOTE.md",
+      "summary": "Verifies weight-editing audit table (10/100 hidden facts, 10/13 restored with 3 misses on embedding edits, 0/18 restored under true removal yet 13/18 retain 3-8 nats/token), zero-gradient linear cipher weight restoration (w + d) - d = w, and e^3 > 19x log-prob excess. Py ALL PASS (fba4e102d778) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "fba4e102d77889aca1ad6c8942055703e87646954a3ba30c12bbfc90ac533215",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30255",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.15394",
+      "title": "Nearly coplanar orbits of giant planets with periods between one month and a century, from Gaia DR4 and Hipparcos",
+      "domain": "Earth and Planetary Astrophysics (astro-ph.EP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_gaia_dr4_mutual_inclination/NOTE.md",
+      "summary": "Verifies exact 3D angular-momentum unit norm ||h_hat||^2 = 1 (eq:hvec) & mutual inclination cos Phi = h1 . h2 = cos i1 cos i2 + sin i1 sin i2 cos(Omega1 - Omega2) (eqmutincl), barycentric semi-major axis a_* < a & Kepler 3rd law scaling (eq:massratio), and 39-system (23 Hipparcos) 9.6 deg Fisher width. Py ALL PASS (c50129b826cc) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c50129b826cc050edc58a2f6fc53f9a58dfd1b9d30e86b48ade693b41de96358",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-11T04:59:40Z",
-  "total_opportunities": 30382
+  "updated_at": "2026-12-11T05:19:34Z",
+  "total_opportunities": 30387
 }

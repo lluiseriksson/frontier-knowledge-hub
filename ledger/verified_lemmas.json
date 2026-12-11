@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T04:59:40Z",
+  "updated_utc": "2026-12-11T05:19:34Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -641879,8 +641879,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "eef4f8854a7be236c898fe0c870347e6bd19c29129daaa794b2476222cdf70ee"
+    },
+    {
+      "id": "LEM-2026-12-11-754162833",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.15399",
+      "name": "frobenius_schur_sq_one",
+      "statement": "Exact Frobenius-Schur indicator involution identity eps*eps = 1 for eps in {+1, -1} over Int.",
+      "verifier": "contributions/2026-12-11_metaplectic_gl2_orthogonal/verify_metaplectic_gl2_orthogonal.py",
+      "lean_file": "contributions/2026-12-11_metaplectic_gl2_orthogonal/MetaplecticGl2Orthogonal.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ace21122ff320193a36c2c193d517d2bbea18f124be471ded19fd3615ef1c3ec"
+    },
+    {
+      "id": "LEM-2026-12-11-605474396",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.15397",
+      "name": "elstr_info_floor_preserved",
+      "statement": "Inductive information floor preservation ymin <= y -> ymin <= r*y + c under r >= 0 and fixed-point inequality over Int.",
+      "verifier": "contributions/2026-12-11_elstr_information_floor_control/verify_elstr_information_floor_control.py",
+      "lean_file": "contributions/2026-12-11_elstr_information_floor_control/ElstrInformationFloorControl.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f379ee7681e0981ce8032e785d2012bd1c73af88d5694ef57b31b025e1559cc3"
+    },
+    {
+      "id": "LEM-2026-12-11-362596135",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.15396",
+      "name": "cold_start_rl_recovery",
+      "statement": "Strict recovery transitivity sft < base < rl -> sft < rl for cold-start multilingual CoT SFT followed by RL over Int.",
+      "verifier": "contributions/2026-12-11_switchxl_think_language_control/verify_switchxl_think_language_control.py",
+      "lean_file": "contributions/2026-12-11_switchxl_think_language_control/SwitchxlThinkLanguageControl.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2fb2b619955e268cfd3a3c4b6f5ef9dc7def73dc7fbdbf565b52a15aa2fe199c"
+    },
+    {
+      "id": "LEM-2026-12-11-670455051",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.15395",
+      "name": "weight_cipher_exact_restore",
+      "statement": "Exact zero-gradient hidden-weight unmasking (w + d) - d = w over Int.",
+      "verifier": "contributions/2026-12-11_agent_weight_fact_hiding_audit/verify_agent_weight_fact_hiding_audit.py",
+      "lean_file": "contributions/2026-12-11_agent_weight_fact_hiding_audit/AgentWeightFactHidingAudit.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "fba4e102d77889aca1ad6c8942055703e87646954a3ba30c12bbfc90ac533215"
+    },
+    {
+      "id": "LEM-2026-12-11-973805209",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.15394",
+      "name": "mutual_inclination_dot_identity",
+      "statement": "Exact 3D orbital angular momentum inner-product identity (s1*co1)*(s2*co2) + (-s1*so1)*(-s2*so2) + (-c1)*(-c2) = c1*c2 + s1*s2*(co1*co2 + so1*so2) over Int.",
+      "verifier": "contributions/2026-12-11_gaia_dr4_mutual_inclination/verify_gaia_dr4_mutual_inclination.py",
+      "lean_file": "contributions/2026-12-11_gaia_dr4_mutual_inclination/GaiaDr4MutualInclination.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c50129b826cc050edc58a2f6fc53f9a58dfd1b9d30e86b48ade693b41de96358"
     }
   ],
-  "updated_at": "2026-12-11T04:59:40Z",
-  "total_lemmas": 57603
+  "updated_at": "2026-12-11T05:19:34Z",
+  "total_lemmas": 57608
 }
