@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T09:27:10Z",
+  "updated_utc": "2026-12-11T09:34:50Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -294893,8 +294893,73 @@
       "certificate_sha256": "5051e2ddd8856e05fe2d34b12cb3d03753fe8ddeaa72a0723c9520bc868d76eb",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30421",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17102",
+      "title": "Tailoring Ultrafast Optothermal and Surface Plasmon Polariton Regimes in Nickel via Double-Pulse Femtosecond Excitation and Neural Surrogate Modelling",
+      "domain": "Optics (physics.optics); Materials Science (cond-mat.mtrl-sci); Computational Physics (physics.comp-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_nickel_double_pulse_spp/NOTE.md",
+      "summary": "Verifies double-pulse femtosecond laser optothermal/SPP response bounds on Ni across lambda_L in [248, 1030] nm & delay [0, 10] ps: 8-output surrogate parameter regimes (5 regimes), melting threshold [3/50, 4/25] J/cm^2, 1-2 ps e-ph thermalization, and convex SPP normalized index brackets. Py ALL PASS (f42c1d377e5c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f42c1d377e5c14637d602ad0d1f15bf8aa6e96d97fe0c278f9dc279c77a89dfe",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30422",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17101",
+      "title": "Non-unique interpretations of turbulence measurements using dynamics-guided diffusion",
+      "domain": "Fluid Dynamics (physics.flu-dyn); Machine Learning (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_kolmogorov_ns_guided_diffusion/NOTE.md",
+      "summary": "Verifies Navier-Stokes-guided diffusion assimilation on 2D Kolmogorov flow at Re = 400 (eq:kf_eq, eq:da_cost, eq:ddpm_reverse): exact DDPM posterior variance shrinkage tilde_beta_n <= beta_n, rational forward schedule conservation alpha_bar_n = alpha_bar_{n-1}*alpha_n, and adjoint/Bayesian score decomposition. Py ALL PASS (b93854a6dc6f) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b93854a6dc6f8c632b73a3661a87578663306d4a8ca0fc873fa5d9f892220bff",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30423",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17099",
+      "title": "Incompleteness of the system of defining equations in the International System of Units",
+      "domain": "Classical Physics (physics.class-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_si_defining_equations_completeness/NOTE.md",
+      "summary": "Verifies 2018 CGPM SI defining-equations rank deficit (eq:seven-const, eq:eight-const): 7 defining constants vs 8 independent base+steradian dimensions due to K_cd = 683 cd*sr/W = cd*rad^2/(kg*m^2*s^-3), resolved by promoting radian (Phi = 2*pi rad, sr = rad^2) to an 8-equation full-rank system. Py ALL PASS (ff307d208b1e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ff307d208b1eb1821b360bedafda2bd12b61ec9a606e6fa23216ca86e4ddd663",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30424",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17095",
+      "title": "Quasifinite modules for polynomial ideals of differential operators on the circle",
+      "domain": "Representation Theory (math.RT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_quasifinite_modules_diff_ops_circle/NOTE.md",
+      "summary": "Verifies classification of graded-simple quasifinite modules over G_p = D p(D) & central extension: Lie bracket gcd ideal span [G_{-T}, G_{T+r}] = G_r for 2*T > |rho - sigma|, uniform width s_p + 1 bound, gl_infty Cartan eigenvalues, and annihilator polynomial degree deg Q <= kappa*(dim M_j)*(dim M_{j+k}). Py ALL PASS (7854a9ee7827) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "7854a9ee7827fe5a96307d14379312672f3e0f081ca92ad4ed937c315b503f50",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30425",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17094",
+      "title": "Uniqueness and two-sided local stability for partial inverse spectral problems of perturbed linear operators",
+      "domain": "Spectral Theory (math.SP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_perturbed_operator_inverse_spectral/NOTE.md",
+      "summary": "Verifies Baskakov-Polyakov similar-operator uniqueness & two-sided stability bounds (eq:polsimcond, eq:polM, eq:polstabcond): cleared proof that M = 6*pi*eps*(1 - 3*pi*eps)/(2 - 9*pi*eps) < 1/2 strictly whenever 12*pi*eps <= 1 (M = 3/10 at x = 1/12, yielding stability denominators 13/10 and 2/5). Py ALL PASS (a9b56725f4a1) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a9b56725f4a1597775a4f9e6657ea877d33d0fff4ea48080d8df8f89f507d0fa",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-11T09:27:10Z",
-  "total_opportunities": 30997
+  "updated_at": "2026-12-11T09:34:50Z",
+  "total_opportunities": 31002
 }
