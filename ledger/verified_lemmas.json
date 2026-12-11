@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T08:19:02Z",
+  "updated_utc": "2026-12-11T08:25:18Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -653289,8 +653289,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "12d274fc8d2d0cec92590023f1b69d48c69f2ea6d616f93f4e25183bd448ccb8"
+    },
+    {
+      "id": "LEM-2026-12-11-479416079",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17170",
+      "name": "polarization_quadratic_identity",
+      "statement": "Exact quadratic polarization identity (a + b)^2 - (a - b)^2 = 4*a*b recovering the full Dirichlet-to-Neumann pairing from boundary energies over Int (eq:dn-intro).",
+      "verifier": "contributions/2026-12-11_calderon_visibility_borderline/verify_calderon_visibility_borderline.py",
+      "lean_file": "contributions/2026-12-11_calderon_visibility_borderline/CalderonVisibilityBorderline.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1b74dca11506cbc43be753a0c458f1fa07c9e21c614fbbd7c00f0f51fa090977"
+    },
+    {
+      "id": "LEM-2026-12-11-646072049",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17168",
+      "name": "spherical_harmonic_dim_inductive_step",
+      "statement": "Exact spherical-harmonic dimension recurrence (l + 1)^2 + (2*(l + 1) + 1) = (l + 2)^2 verifying dim(Pi_L) = (L + 1)^2 over Nat.",
+      "verifier": "contributions/2026-12-11_adaptive_spherical_framelet_tv/verify_adaptive_spherical_framelet_tv.py",
+      "lean_file": "contributions/2026-12-11_adaptive_spherical_framelet_tv/AdaptiveSphericalFrameletTv.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "4ef5f165d39824daf6c651c1fcaedc7ddaaf9c455e7919367084af000c4325dc"
+    },
+    {
+      "id": "LEM-2026-12-11-718408212",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17167",
+      "name": "minimax_parallel_rate_sum",
+      "statement": "Exact two-bottleneck minimax risk domination showing inv_psi <= inv_psi + inv_gam and inv_gam <= inv_psi + inv_gam over Int (thm:minimax).",
+      "verifier": "contributions/2026-12-11_minimax_cold_start_prediction/verify_minimax_cold_start_prediction.py",
+      "lean_file": "contributions/2026-12-11_minimax_cold_start_prediction/MinimaxColdStartPrediction.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e9e8bbba21ce41cfc94487a43e86c937ca8b9027a6095dde645499e734217a0b"
+    },
+    {
+      "id": "LEM-2026-12-11-650318321",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17161",
+      "name": "rotational_energy_angular_mom_identity",
+      "statement": "Exact rigid/differential rotor angular momentum energy identity I * (I * omega^2) = (I * omega)^2 yielding L^2 = 2*I*E_rot over Int.",
+      "verifier": "contributions/2026-12-11_stellar_merger_blue_stragglers/verify_stellar_merger_blue_stragglers.py",
+      "lean_file": "contributions/2026-12-11_stellar_merger_blue_stragglers/StellarMergerBlueStragglers.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "beb5ae18edb4693674623d6c3e9c872a05a6bc7e9fc606a83f3a72368f622f4d"
+    },
+    {
+      "id": "LEM-2026-12-11-945869155",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17159",
+      "name": "radon_nikodym_splitting_invariance",
+      "statement": "Exact splitting-index cancellation (mw * mu_w) * lam_w = mu_w * (mw * lam_w) preserving Radon-Nikodym scaling across Galois towers over Int (eq:MainCorrespondenceEq).",
+      "verifier": "contributions/2026-12-11_haar_like_measure_places_qbar/verify_haar_like_measure_places_qbar.py",
+      "lean_file": "contributions/2026-12-11_haar_like_measure_places_qbar/HaarLikeMeasurePlacesQbar.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "96fce717800dcfe019f9ad8a4fe8f84acf9ce04e51798637409085069de45742"
     }
   ],
-  "updated_at": "2026-12-11T08:19:02Z",
-  "total_lemmas": 58628
+  "updated_at": "2026-12-11T08:25:18Z",
+  "total_lemmas": 58633
 }
