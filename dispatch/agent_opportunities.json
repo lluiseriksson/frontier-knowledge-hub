@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T07:56:34Z",
+  "updated_utc": "2026-12-11T08:03:01Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -294178,8 +294178,73 @@
       "certificate_sha256": "79939c992968936e81e08dd79fbd0590dd3e0a4941908ed6d16b760d40c23dc9",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30366",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17218",
+      "title": "A close look at a colliding starburst pair at cosmic noon with ALMA and JWST. I. Smooth and compact gaseous disks with signs of starburst-driven feedback",
+      "domain": "Astrophysics of Galaxies (astro-ph.GA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_pacs787_starburst_merger/NOTE.md",
+      "summary": "Verifies PACS-787 cosmic-noon major-merger kinematics at z = 61/40 (eq:q, eq:q_fg): Hubble oblate inclination identity cos^2(i) + sin^2(i) = 1, cleared Toomre gas-disk parameter f_gas^2 V^2 Q^2 = 2 sigma^2, and 35-mas resolution / CO(5-4) flux ratios. Py ALL PASS (6a94cae91640) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "6a94cae916404cdce9811cf64300139c3984be7355263df97b9cc4c27dd62e29",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30367",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17217",
+      "title": "Height-periodic gradient Gibbs measures for random homomorphisms on Cayley trees",
+      "domain": "Probability (math.PR); Mathematical Physics (math-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_cayley_tree_gradient_gibbs/NOTE.md",
+      "summary": "Verifies Cayley-tree height-periodic boundary laws (prop:small-periods, eq:five, eq:reduced, eq:dk): period-2 telescoping root-uniqueness, symmetric period-5 bifurcation for k >= 4 vs uniqueness for k in {2, 3}, and unit-jump homomorphism transfer support. Py ALL PASS (080a3b5929ce) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "080a3b5929ce1ad359aaab42414060637442a97dbc9e933713d3012aa249b8ec",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30368",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17216",
+      "title": "A Variational Approach to Elastic Curve Optimization on Deforming Surfaces",
+      "domain": "Optimization and Control (math.OC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_elastic_curve_deforming_surface/NOTE.md",
+      "summary": "Verifies discrete SRVT elastic curve variational calculus on deforming surfaces (eq:discrete-energy, Grad1, L^2 trapezoidal quadrature): ds * sum w_i = 1, discrete integration-by-parts D_t^* adjoint identity, and Neumann graph-Laplacian zero divergence. Py ALL PASS (17e3109312eb) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "17e3109312eb0e80adb78635fa8473fadd0779d0d6ecae4717747bcfc7a0c528",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30369",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17215",
+      "title": "Autoregressive proposals based upon Laplace approximations",
+      "domain": "Computation (stat.CO); Methodology (stat.ME)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_autoregressive_laplace_proposals/NOTE.md",
+      "summary": "Verifies AR-Laplace & PMH Markov chain scaling (eq:v15-derivative-Gram, eq:v8-minimal-calibration, eq:v8-cubic-operator-bound): Gram matrix det(Q_n) = (d+c)(d-c) > 0 for |rho| < 1, m_n + sigma^2/2 = 0 calibration, and (5/12)*c3^2*d_n^2/n stability for 199-param SV models. Py ALL PASS (66da571ce2d5) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "66da571ce2d5e5161368e08cfff3572092dd18d76aaee731d189dcf0dab2d574",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30370",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17214",
+      "title": "q-Mullineux involution from quantum monodromy",
+      "domain": "Representation Theory (math.RT); Mathematical Physics (math-ph); Algebraic Geometry (math.AG); Combinatorics (math.CO); Quantum Algebra (math.QA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_q_mullineux_quantum_monodromy/NOTE.md",
+      "summary": "Verifies level-one quantum Fock space & Hilbert-scheme half-monodromy B = H^2 (eq:hN, eq:heis, polyprop): total addable-minus-removable charge sum_{i mod n} eta_i(lam) = 1, geometric Heisenberg level sum_{j=0}^{n-1} q^{-2rj}, and H^2 eigenvalue squaring. Py ALL PASS (2b103eb8172e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "2b103eb8172e44fe877c86c5998916a95c25678061d45b9eff56c6fb60245d1c",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-11T07:56:34Z",
-  "total_opportunities": 30942
+  "updated_at": "2026-12-11T08:03:01Z",
+  "total_opportunities": 30947
 }
