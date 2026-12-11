@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T06:17:28Z",
+  "updated_utc": "2026-12-11T06:24:18Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -642299,8 +642299,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "28f12b54e61e189180ed1423dc7a1c352a6679a3282c3e63b28d95c317990e58"
+    },
+    {
+      "id": "LEM-2026-12-11-714543821",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17314",
+      "name": "adjoint_vjp_duality_2x2",
+      "statement": "Exact 2D forward-tangent vs reverse-adjoint VJP duality g . (M z) = (M^T g) . z over Int.",
+      "verifier": "contributions/2026-12-11_adjoint_symplectic_beam_dynamics/verify_adjoint_symplectic_beam_dynamics.py",
+      "lean_file": "contributions/2026-12-11_adjoint_symplectic_beam_dynamics/AdjointSymplecticBeamDynamics.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2f0485069ae22440da400a848f335ade9e53d0810fb72395a4515aefc552b9dc"
+    },
+    {
+      "id": "LEM-2026-12-11-170271989",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17313",
+      "name": "volume_3d_exceeds_planar",
+      "statement": "Strict volumetric array capacity expansion nx * ny < nx * ny * nz for nz >= 2 over Nat.",
+      "verifier": "contributions/2026-12-11_neutral_atom_3d_transport/verify_neutral_atom_3d_transport.py",
+      "lean_file": "contributions/2026-12-11_neutral_atom_3d_transport/NeutralAtom3dTransport.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0a2b5f9e312fb7dee6cd56ba1f0af2266b86d8abea0bc5c715ff1e0a550e32d3"
+    },
+    {
+      "id": "LEM-2026-12-11-523887512",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17312",
+      "name": "chebyshev_t3_recurrence",
+      "statement": "Exact ChebyKAN three-term recurrence 2*u*(2*(u*u) - 1) - u = 4*(u*u*u) - 3*u over Int.",
+      "verifier": "contributions/2026-12-11_scepa_spherical_chebyshev_dil/verify_scepa_spherical_chebyshev_dil.py",
+      "lean_file": "contributions/2026-12-11_scepa_spherical_chebyshev_dil/ScepaSphericalChebyshevDil.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2051c2586bcaed3f8194bd92eedba6b9edcfd6b06f920da09d392f0d4a84d857"
+    },
+    {
+      "id": "LEM-2026-12-11-339992016",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17311",
+      "name": "spot_contrast_exact_factor",
+      "statement": "Exact two-component spot contrast identity ((1-fi)*fp + fi*fs) - ((1-fi-df)*fp + (fi+df)*fs) = df*(fp - fs) over Int.",
+      "verifier": "contributions/2026-12-11_trappist1_nir_variability/verify_trappist1_nir_variability.py",
+      "lean_file": "contributions/2026-12-11_trappist1_nir_variability/Trappist1NirVariability.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "75f146a4a856cbc4ed0b65a5f7d45fb6e7a3a97ba698b5729251128389bef4cf"
+    },
+    {
+      "id": "LEM-2026-12-11-488748336",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17309",
+      "name": "mobius_third_order_exact",
+      "statement": "Exact third-order CCS Mobius inclusion-exclusion reconstruction over {X, Y, Z} giving F_{C+X+Y+Z} over Int.",
+      "verifier": "contributions/2026-12-11_coherent_core_quantum_dynamics/verify_coherent_core_quantum_dynamics.py",
+      "lean_file": "contributions/2026-12-11_coherent_core_quantum_dynamics/CoherentCoreQuantumDynamics.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d6b5ccf72cc7ec45b655deb0a9ddb17bdc841ffb1ec9f2e43b926d3f34efd2f3"
     }
   ],
-  "updated_at": "2026-12-11T06:17:28Z",
-  "total_lemmas": 57638
+  "updated_at": "2026-12-11T06:24:18Z",
+  "total_lemmas": 57643
 }

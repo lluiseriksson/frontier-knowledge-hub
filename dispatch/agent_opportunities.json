@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T06:17:28Z",
+  "updated_utc": "2026-12-11T06:24:18Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -289133,8 +289133,73 @@
       "certificate_sha256": "28f12b54e61e189180ed1423dc7a1c352a6679a3282c3e63b28d95c317990e58",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30286",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17314",
+      "title": "Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Method: Reversibility Is All You Need",
+      "domain": "Accelerator Physics (physics.acc-ph); Machine Learning (cs.LG); Computational Physics (physics.comp-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_adjoint_symplectic_beam_dynamics/NOTE.md",
+      "summary": "Verifies symplectic Jacobian identity M^T J M = J & tape-free reversible adjoint identity M^T = -J M^{-1} J (eq:symplectic), exact VJP inner-product conservation, and O(1) memory vs O(N) tape savings (39 quads, 1000 turns, 3.6x overhead). Py ALL PASS (2f0485069ae2) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "2f0485069ae22440da400a848f335ade9e53d0810fb72395a4515aefc552b9dc",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30287",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17313",
+      "title": "Three-dimensional coherent transport of neutral-atom qubit arrays",
+      "domain": "Quantum Physics (quant-ph); Atomic Physics (physics.atom-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_neutral_atom_3d_transport/NOTE.md",
+      "summary": "Verifies 44x hologram target-phase error reduction & 87Rb 98.5% (197/200) axial echo contrast across 30 um, 88Sr interlayer block permutation >99.8% atom retention (>99% over 10 hops) & >95% layer-selective fidelity, and 3D array capacity scaling. Py ALL PASS (0a2b5f9e312f) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "0a2b5f9e312fb7dee6cd56ba1f0af2266b86d8abea0bc5c715ff1e0a550e32d3",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30288",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17312",
+      "title": "Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning",
+      "domain": "Computer Vision and Pattern Recognition (cs.CV); Artificial Intelligence (cs.AI); Machine Learning (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_scepa_spherical_chebyshev_dil/NOTE.md",
+      "summary": "Verifies ChebyKAN exact recurrences T_2(u) = 2u^2 - 1 & T_3(u) = 4u^3 - 3u with m=0 frozen bias (eq:coeff_lora), linear threshold schedule (eq:threshold) & AT*/FT* metrics (eq:at-ft), and DomainNet/Office-Home/PACS routing & oracle accuracy gains. Py ALL PASS (2051c2586bca) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "2051c2586bcaed3f8194bd92eedba6b9edcfd6b06f920da09d392f0d4a84d857",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30289",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17311",
+      "title": "Unlocking HST's Stellar Treasure Trove: Long-term Near-infrared Spectral Variability of TRAPPIST-1 Suggests Evolving Stellar Activity",
+      "domain": "Solar and Stellar Astrophysics (astro-ph.SR); Earth and Planetary Astrophysics (astro-ph.EP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_trappist1_nir_variability/NOTE.md",
+      "summary": "Verifies Paschen-beta pseudo-continuum linear interpolation convexity (eq:PaB_pseudocont), two-component stellar spot contrast factor df(1 - alpha)F_phot, and 9-epoch 4.2-yr HST bounds (>=1.06% broadband, 170-320 ppm scatter, dT < 28 K). Py ALL PASS (75f146a4a856) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "75f146a4a856cbc4ed0b65a5f7d45fb6e7a3a97ba698b5729251128389bef4cf",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30290",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17309",
+      "title": "Coherent-core simulation for quantum dynamics",
+      "domain": "Quantum Physics (quant-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_coherent_core_quantum_dynamics/NOTE.md",
+      "summary": "Verifies exact Mobius subset inclusion-exclusion expansion eq:mobius/eq:correction-order over all 8 subsets of {X, Y, Z}, coherent-core subtraction identity eq:subtraction, and conditional-gate orthogonal projection sum P_B^+ + P_B^- = I (eq:conditional-gate). Py ALL PASS (d6b5ccf72cc7) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d6b5ccf72cc7ec45b655deb0a9ddb17bdc841ffb1ec9f2e43b926d3f34efd2f3",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-11T06:17:28Z",
-  "total_opportunities": 30417
+  "updated_at": "2026-12-11T06:24:18Z",
+  "total_opportunities": 30422
 }
