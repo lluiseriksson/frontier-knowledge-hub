@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T06:56:10Z",
+  "updated_utc": "2026-12-11T07:01:06Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -289523,8 +289523,73 @@
       "certificate_sha256": "51de1aac341f363b102195454fa59c67d52568edf2fc08da767fd6f04366358d",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30316",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17276",
+      "title": "Global well-posedness and scattering for defocusing nonlinear Schr\u00f6dinger equations on R^2 at almost critical regularity",
+      "domain": "Analysis of PDEs (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_planar_power_nls_scattering/NOTE.md",
+      "summary": "Verifies 2D defocusing power NLS scaling invariance critical index s_c = 1 - 1/kappa for integer kappa >= 2, modified energy exponent 2*kappa + 2 >= 6, bootstrap frequency bounds L^{-1/(2*kappa)} & N^{-5/4}, and 2*kappa-factor AM-GM inequality. Py ALL PASS (9e37a2038243) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "9e37a20382437eba77ea82f96f9eb798f0d77bfd0bb3aa2f2a8be25088753ef7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30317",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17275",
+      "title": "Characterising localised discreteness of disease progression in multiple sclerosis through guided perturbation",
+      "domain": "Methodology (stat.ME); Quantitative Methods (q-bio.QM)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_dpro_multiple_sclerosis_discreteness/NOTE.md",
+      "summary": "Verifies dPRO discreteness index I_m^omega = (F_obs - F_cont) / (F_disc - F_cont) calibration in 2,310 MS patients, positive median guided F1 perturbation gain (eq:guided-gain), and longitudinal random-walk trajectory step identity (eq:continuous-generator). Py ALL PASS (9b0a68a9912b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "9b0a68a9912b91efb12a02106735c914bd396ca53c01328f9e71cb445a1b7e5c",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30318",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17274",
+      "title": "Adaptive Load Balancing with Quadratic Cost: Extended Version",
+      "domain": "Systems and Control (eess.SY); Optimization and Control (math.OC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_adaptive_load_balancing_quad_cost/NOTE.md",
+      "summary": "Verifies adaptive load balancing (ALB) without persistent excitation: oblique projection pair identities Pi_{V1}^{V2} + Pi_{V2}^{V1} = I & Pi_1 Pi_2 = 0 (prop:LA:proj:props), Q-orthogonality complementarity, and constrained quadratic cost optimality on psi + W^perp. Py ALL PASS (7443592ed6c8) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "7443592ed6c80fc30f01614a1f78373e958d49d50b29cd91b1b4b9d858583368",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30319",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17272",
+      "title": "FACT: Curating Learned Dynamics for MPPI When Most Logs Are Wrong",
+      "domain": "Robotics (cs.RO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_fact_mppi_log_curation/NOTE.md",
+      "summary": "Verifies FACT gradient-alignment MPPI curation: fixed-weight failure retention fraction N_b/(N_b+N_g+W*n) (prop:add), 67%-faulty NeuroBEM crash reduction from 99% to 3.1% (vs 97-98% robust fit / 71-95% adding crash), +9.3pp look-alike gain, and 3,240 thrust-gain dives (1.4-1.9% vs 7.2-11.1%). Py ALL PASS (8ea29778f211) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "8ea29778f2114c392619e5f929752c7ab6533352f1e7fa07c4ac09e1159fafa8",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30320",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17271",
+      "title": "Intervened partial replay for multi-turn agent trajectory repair",
+      "domain": "Artificial Intelligence (cs.AI); Computation and Language (cs.CL); Multiagent Systems (cs.MA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_intervened_partial_replay_agent_repair/NOTE.md",
+      "summary": "Verifies intervened partial replay reliability equations: survival-integral MTTF(T_-, T_+) <= T_+ - T_- (eq:mttf), Markov prefix/post-intervention factorization length conservation (k-1) + (T-k+1) = T (eq:intv), and Best-of-N call savings (N-1)*m*MTTF (eq:ncall). Py ALL PASS (2280f1645ffa) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "2280f1645ffa81013b7e346e6a707ff25dc9136a3ed77bc33ffa0e9ac1cc8165",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-11T06:56:10Z",
-  "total_opportunities": 30447
+  "updated_at": "2026-12-11T07:01:06Z",
+  "total_opportunities": 30452
 }

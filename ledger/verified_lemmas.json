@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T06:56:10Z",
+  "updated_utc": "2026-12-11T07:01:06Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -642659,8 +642659,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "51de1aac341f363b102195454fa59c67d52568edf2fc08da767fd6f04366358d"
+    },
+    {
+      "id": "LEM-2026-12-11-422774865",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17276",
+      "name": "crit_regularity_monotone_cleared",
+      "statement": "Exact cleared critical Sobolev monotonicity inequality (k - 1)*(k + 1) <= k*k establishing s_c(k) = 1 - 1/k strictly increases with power k over Nat.",
+      "verifier": "contributions/2026-12-11_planar_power_nls_scattering/verify_planar_power_nls_scattering.py",
+      "lean_file": "contributions/2026-12-11_planar_power_nls_scattering/PlanarPowerNlsScattering.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9e37a20382437eba77ea82f96f9eb798f0d77bfd0bb3aa2f2a8be25088753ef7"
+    },
+    {
+      "id": "LEM-2026-12-11-443332153",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17275",
+      "name": "continuous_generator_step",
+      "statement": "Exact longitudinal state-space trajectory increment (nu + dt*beta + eta) - nu = dt*beta + eta over Int (eq:continuous-generator).",
+      "verifier": "contributions/2026-12-11_dpro_multiple_sclerosis_discreteness/verify_dpro_multiple_sclerosis_discreteness.py",
+      "lean_file": "contributions/2026-12-11_dpro_multiple_sclerosis_discreteness/DproMultipleSclerosisDiscreteness.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9b0a68a9912b91efb12a02106735c914bd396ca53c01328f9e71cb445a1b7e5c"
+    },
+    {
+      "id": "LEM-2026-12-11-792484548",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17274",
+      "name": "quadratic_cost_alb_optimality",
+      "statement": "Exact quadratic optimality bound j_star <= j_star + dq for non-PE manifold perturbations delta^T Q delta >= 0 over Int (eq:ALB:min).",
+      "verifier": "contributions/2026-12-11_adaptive_load_balancing_quad_cost/verify_adaptive_load_balancing_quad_cost.py",
+      "lean_file": "contributions/2026-12-11_adaptive_load_balancing_quad_cost/AdaptiveLoadBalancingQuadCost.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "7443592ed6c80fc30f01614a1f78373e958d49d50b29cd91b1b4b9d858583368"
+    },
+    {
+      "id": "LEM-2026-12-11-581922784",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17272",
+      "name": "majority_threshold_exceeded",
+      "statement": "Exact majority-fault condition 2*good < bad + good establishing logs alone cannot disambiguate wrong group when good < bad over Nat.",
+      "verifier": "contributions/2026-12-11_fact_mppi_log_curation/verify_fact_mppi_log_curation.py",
+      "lean_file": "contributions/2026-12-11_fact_mppi_log_curation/FactMppiLogCuration.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "8ea29778f2114c392619e5f929752c7ab6533352f1e7fa07c4ac09e1159fafa8"
+    },
+    {
+      "id": "LEM-2026-12-11-583721147",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17271",
+      "name": "partial_replay_cost_savings",
+      "statement": "Exact Best-of-N oracle call savings (c + n*m*th) - (c + mttf*m + n*m*(th - mttf)) = (n - 1)*m*mttf over Int (eq:ncall).",
+      "verifier": "contributions/2026-12-11_intervened_partial_replay_agent_repair/verify_intervened_partial_replay_agent_repair.py",
+      "lean_file": "contributions/2026-12-11_intervened_partial_replay_agent_repair/IntervenedPartialReplayAgentRepair.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2280f1645ffa81013b7e346e6a707ff25dc9136a3ed77bc33ffa0e9ac1cc8165"
     }
   ],
-  "updated_at": "2026-12-11T06:56:10Z",
-  "total_lemmas": 57668
+  "updated_at": "2026-12-11T07:01:06Z",
+  "total_lemmas": 57673
 }
