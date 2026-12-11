@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T07:39:37Z",
+  "updated_utc": "2026-12-11T07:45:50Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -652869,8 +652869,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "fefeafa3b1e296556cf071c55e0f4c9560138f1b48ba287e007baf28b0fb8c10"
+    },
+    {
+      "id": "LEM-2026-12-11-562083967",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17234",
+      "name": "simulation_dual_two_elements",
+      "statement": "Exact universal 2-element simulation dual domain cardinality 1 + 1 = 2 separating EL concepts via canonical homomorphisms over Nat.",
+      "verifier": "contributions/2026-12-11_el_eli_finite_characterizability/verify_el_eli_finite_characterizability.py",
+      "lean_file": "contributions/2026-12-11_el_eli_finite_characterizability/ElEliFiniteCharacterizability.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9b98fd356f20af7e66a42703483906a6c641ba6cdd9fcc090f095ec782d98cf2"
+    },
+    {
+      "id": "LEM-2026-12-11-150144701",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17233",
+      "name": "impedance_matrix_det_identity",
+      "statement": "Exact chiral Bohren impedance matrix determinant (z + zi)^2 - (zi - z)^2 = 4 whenever z * zi = 1 over Int.",
+      "verifier": "contributions/2026-12-11_chiral_inverse_scattering_impedance/verify_chiral_inverse_scattering_impedance.py",
+      "lean_file": "contributions/2026-12-11_chiral_inverse_scattering_impedance/ChiralInverseScatteringImpedance.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0c5082ae85437c90e6e7b55e5397389881f6c62ab9b80853f1244e36f4141c2b"
+    },
+    {
+      "id": "LEM-2026-12-11-481861122",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17232",
+      "name": "streaming_no_rebuild_linear_le_quadratic",
+      "statement": "Exact on-device streaming complexity domination 2 * n <= n * (n + 1) eliminating quadratic KV-cache rebuilds over Nat.",
+      "verifier": "contributions/2026-12-11_efficientstream_mobile_video/verify_efficientstream_mobile_video.py",
+      "lean_file": "contributions/2026-12-11_efficientstream_mobile_video/EfficientStreamMobileVideo.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9167d23d7494d462d547e0325a869a623a6be197464d27d75db40e46acc58cb0"
+    },
+    {
+      "id": "LEM-2026-12-11-560763730",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17231",
+      "name": "exact_harm_ratio_39_halves",
+      "statement": "Exact harmful-action reduction ratio 2 * 156 = 39 * 8 (19.5x safety factor) over Nat from typed-plan enforcement.",
+      "verifier": "contributions/2026-12-11_typed_plans_lightweight_judges/verify_typed_plans_lightweight_judges.py",
+      "lean_file": "contributions/2026-12-11_typed_plans_lightweight_judges/TypedPlansLightweightJudges.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d82775d7608819d8fad3b704509e9f7fd4931abd565801ecb923a94e1bf46c0a"
+    },
+    {
+      "id": "LEM-2026-12-11-234742164",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17230",
+      "name": "rollback_recovery_exact_inverse",
+      "statement": "Exact weight-edit rollback identity (w + d) - d = w ensuring deterministic checkpoint restoration over Int.",
+      "verifier": "contributions/2026-12-11_weight_space_misfolding_security/verify_weight_space_misfolding_security.py",
+      "lean_file": "contributions/2026-12-11_weight_space_misfolding_security/WeightSpaceMisfoldingSecurity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "80fc10795771d0146b986ca00deef507a7f7fd542b4860b0517f4c88bfc4ce40"
     }
   ],
-  "updated_at": "2026-12-11T07:39:37Z",
-  "total_lemmas": 58593
+  "updated_at": "2026-12-11T07:45:50Z",
+  "total_lemmas": 58598
 }

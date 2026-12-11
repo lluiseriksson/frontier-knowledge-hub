@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T07:39:37Z",
+  "updated_utc": "2026-12-11T07:45:50Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -293983,8 +293983,73 @@
       "certificate_sha256": "fefeafa3b1e296556cf071c55e0f4c9560138f1b48ba287e007baf28b0fb8c10",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30351",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17234",
+      "title": "Finite Characterizability of EL and ELI Ontologies",
+      "domain": "Artificial Intelligence (cs.AI); Logic in Computer Science (cs.LO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_el_eli_finite_characterizability/NOTE.md",
+      "summary": "Verifies exact EL/ELI ontology finite characterizability semantics: universal 2-element simulation dual J_A for ABox-free EL, left-atomic EL vs unpointed ELI finite-characterizability dichotomy, and minimal frontier counterexample separation. Py ALL PASS (9b98fd356f20) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "9b98fd356f20af7e66a42703483906a6c641ba6cdd9fcc090f095ec782d98cf2",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30352",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17233",
+      "title": "Inverse electromagnetic scattering in chiral media: shape reconstruction, junction localization and impedance identification",
+      "domain": "Analysis of PDEs (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_chiral_inverse_scattering_impedance/NOTE.md",
+      "summary": "Verifies Bohren-decomposed chiral Maxwell inverse scattering identities: det(Lambda_s) = 4 for z * zi = 1, Beltrami L/R polarization expansion ((z+zi)ul + (zi-z)ur)*pl + ((zi-z)ul + (z+zi)ur)*pr, and normal-trace coercivity z + 1/z >= 2. Py ALL PASS (0c5082ae8543) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "0c5082ae85437c90e6e7b55e5397389881f6c62ab9b80853f1244e36f4141c2b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30353",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17232",
+      "title": "EfficientStream: Towards Real-Time Streaming Video Understanding on Mobile Devices",
+      "domain": "Computer Vision and Pattern Recognition (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_efficientstream_mobile_video/NOTE.md",
+      "summary": "Verifies EfficientStream on-device KV streaming architecture: 2.6x GPU caching speedup with 120ms iPhone TTFT & 8%/h battery drain, OVO-Bench +0.078 timing F1 gain, N*(N+1)/2 KV-rebuild elimination, and hybrid NLL+KL relevance objective. Py ALL PASS (9167d23d7494) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "9167d23d7494d462d547e0325a869a623a6be197464d27d75db40e46acc58cb0",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30354",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17231",
+      "title": "Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents",
+      "domain": "Artificial Intelligence (cs.AI); Computer Vision and Pattern Recognition (cs.CV); Multiagent Systems (cs.MA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_typed_plans_lightweight_judges/NOTE.md",
+      "summary": "Verifies typed-IR tool-calling agent & selective 4B-judge verification gains: 94.9% BFCL accuracy beating GPT-4o alone (89.7%), 19.5x harmful-call reduction (15.6% -> 0.8%), 9.5x fewer heavy reviewer calls, and 2.96x helpful/harm ratio. Py ALL PASS (d82775d76088) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d82775d7608819d8fad3b704509e9f7fd4931abd565801ecb923a94e1bf46c0a",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30355",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17230",
+      "title": "Weight Space Misfolding",
+      "domain": "Artificial Intelligence (cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_weight_space_misfolding_security/NOTE.md",
+      "summary": "Verifies weight-space misfolding security & rank-1 perturbation algebra: 3-tier threat taxonomy across IWiBench case studies, subadditivity ||dW_1 + dW_2|| <= ||dW_1|| + ||dW_2||, and exact linear rollback recovery w + d - d = w. Py ALL PASS (80fc10795771) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "80fc10795771d0146b986ca00deef507a7f7fd542b4860b0517f4c88bfc4ce40",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-11T07:39:37Z",
-  "total_opportunities": 30927
+  "updated_at": "2026-12-11T07:45:50Z",
+  "total_opportunities": 30932
 }
