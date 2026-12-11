@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T06:11:42Z",
+  "updated_utc": "2026-12-11T06:17:28Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -642239,8 +642239,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "50e15d2c7fafcbd80d17a8445a880c8f81a147ea34faa84b145f34d8dc3db691"
+    },
+    {
+      "id": "LEM-2026-12-11-490161011",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17321",
+      "name": "ppkm_identity_no_censoring",
+      "statement": "Exact PP-KM survival/CDF identity (1-ybar) + (1-fbar_u) - (1-fbar_n) = 1 - (fbar_u + (ybar-fbar_n)) over Int.",
+      "verifier": "contributions/2026-12-11_ai_powered_kaplan_meier/verify_ai_powered_kaplan_meier.py",
+      "lean_file": "contributions/2026-12-11_ai_powered_kaplan_meier/AiPoweredKaplanMeier.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9f66760f61b58f8dbd81bfdd4bccf67ba6162efb2586392cb82785dddd43d4d0"
+    },
+    {
+      "id": "LEM-2026-12-11-688491756",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17319",
+      "name": "pvi_reasoning_telescoping",
+      "statement": "Exact usable V-information chain telescoping (l1 - l0) + (l2 - l1) = l2 - l0 over Int.",
+      "verifier": "contributions/2026-12-11_opsd_thinking_collapse/verify_opsd_thinking_collapse.py",
+      "lean_file": "contributions/2026-12-11_opsd_thinking_collapse/OpsdThinkingCollapse.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "813f6518d4032d9bb3b8c44f191990df7bd0ebf5a3f847847dedbced97a20f25"
+    },
+    {
+      "id": "LEM-2026-12-11-444873107",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17317",
+      "name": "discounted_geom_telescoping_3",
+      "statement": "Exact finite-horizon RL discount telescoping identity (1 - g)*(1 + g + g*g) = 1 - g*g*g over Int.",
+      "verifier": "contributions/2026-12-11_canonmimic_humanoid_tracking/verify_canonmimic_humanoid_tracking.py",
+      "lean_file": "contributions/2026-12-11_canonmimic_humanoid_tracking/CanonmimicHumanoidTracking.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5abae4e8020753f6c8ddcc72166e5e35caaae7da7591d75806336ead6742e36e"
+    },
+    {
+      "id": "LEM-2026-12-11-999534797",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17316",
+      "name": "stage2_minus_stage1_gap",
+      "statement": "Exact two-stage VOLT objective difference (lrec+a*s2+b*q+g*pcm) - (lrec+a*s1+b*q) = a*(s2-s1) + g*pcm over Int.",
+      "verifier": "contributions/2026-12-11_volt_3d_medical_tokenizer/verify_volt_3d_medical_tokenizer.py",
+      "lean_file": "contributions/2026-12-11_volt_3d_medical_tokenizer/Volt3dMedicalTokenizer.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6103655549ffdfce864728f122f026f651145b2976e73ed892f8d6e4e1d4de3c"
+    },
+    {
+      "id": "LEM-2026-12-11-242163792",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17315",
+      "name": "ghz_tradeoff_le_two_thirds",
+      "statement": "Exact GHZ separable spectral gap upper bound nu = 2/(3 + b) <= 2/3 cleared as 2*3 <= 2*(3 + b) for b >= 0 over Int.",
+      "verifier": "contributions/2026-12-11_graph_state_optimal_verification/verify_graph_state_optimal_verification.py",
+      "lean_file": "contributions/2026-12-11_graph_state_optimal_verification/GraphStateOptimalVerification.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "28f12b54e61e189180ed1423dc7a1c352a6679a3282c3e63b28d95c317990e58"
     }
   ],
-  "updated_at": "2026-12-11T06:11:42Z",
-  "total_lemmas": 57633
+  "updated_at": "2026-12-11T06:17:28Z",
+  "total_lemmas": 57638
 }
