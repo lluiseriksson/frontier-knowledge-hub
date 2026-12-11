@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T09:17:34Z",
+  "updated_utc": "2026-12-11T09:27:10Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -653649,8 +653649,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "296b9a33cdc2f827a34a7e15e84a1c70c9c085328f49e22c9abbbe480e321fb5"
+    },
+    {
+      "id": "LEM-2026-12-11-809038784",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17110",
+      "name": "marginal_product_am_gm",
+      "statement": "Exact constructive AM-GM inequality 2*(a*b) <= a*a + b*b bounding chance agreement P_e in Cohen's Kappa over Nat.",
+      "verifier": "contributions/2026-12-11_rubin_difference_cohen_kappa/verify_rubin_difference_cohen_kappa.py",
+      "lean_file": "contributions/2026-12-11_rubin_difference_cohen_kappa/RubinDifferenceCohenKappa.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "8d38d3c23c9f670d6185dfb6bf693ba6a99cb11caa6184c529b1f123b80f4b54"
+    },
+    {
+      "id": "LEM-2026-12-11-734154938",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17108",
+      "name": "mv_node_count_identity",
+      "statement": "Exact triangular CMB multipole-vector count sum_{l=2}^{20} l = (20*21)/2 - 1 = 209 for l_max = 20 full-sky GNN isotropy graphs over Nat.",
+      "verifier": "contributions/2026-12-11_agnnnostic_cmb_isotropy/verify_agnnnostic_cmb_isotropy.py",
+      "lean_file": "contributions/2026-12-11_agnnnostic_cmb_isotropy/AgnnnosticCmbIsotropy.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d3f6f286d54143fceff8e764f6651163ae0609e9809ceab449733611d66e12b8"
+    },
+    {
+      "id": "LEM-2026-12-11-752056257",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17107",
+      "name": "intermediate_visibility_three_fifths",
+      "statement": "Exact strict visibility witness (3/5)^2 = 9/25 separating three-Pauli incompatibility (1/3) from Bell nonlocality (1/2) via cleared integers over Nat.",
+      "verifier": "contributions/2026-12-11_one_sided_bell_polytope/verify_one_sided_bell_polytope.py",
+      "lean_file": "contributions/2026-12-11_one_sided_bell_polytope/OneSidedBellPolytope.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "39093f5103b6ef9f27e8a63cfb0b64a6974dbe6890ae4059508e00bfc95f0900"
+    },
+    {
+      "id": "LEM-2026-12-11-414755362",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17105",
+      "name": "miscut_chain_775_gt_332",
+      "statement": "Exact cleared-fraction miscut-angle monotonicity cos^2 theta_(332) = 64/66 < 361/369 = cos^2 theta_(775) wrt Si(111) over Nat.",
+      "verifier": "contributions/2026-12-11_au_si775_refaceting_plasmons/verify_au_si775_refaceting_plasmons.py",
+      "lean_file": "contributions/2026-12-11_au_si775_refaceting_plasmons/AuSi775RefacetingPlasmons.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "62a13a85f5ead71b0edcc9c4ca4d5e89dc07742305b3d572a878ca72304b5457"
+    },
+    {
+      "id": "LEM-2026-12-11-142701833",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17104",
+      "name": "konis_sum_ge_k_min",
+      "statement": "Exact Konis/minimax linear-program inequality 4*T <= r1 + r2 + r3 + r4 whenever r_i >= T over [-1, 1]^p in GLM separation detection over Int (eq:lp-konis, eq:lp-max-min).",
+      "verifier": "contributions/2026-12-11_glm_mle_linear_classification/verify_glm_mle_linear_classification.py",
+      "lean_file": "contributions/2026-12-11_glm_mle_linear_classification/GlmMleLinearClassification.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5051e2ddd8856e05fe2d34b12cb3d03753fe8ddeaa72a0723c9520bc868d76eb"
     }
   ],
-  "updated_at": "2026-12-11T09:17:34Z",
-  "total_lemmas": 58658
+  "updated_at": "2026-12-11T09:27:10Z",
+  "total_lemmas": 58663
 }
