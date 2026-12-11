@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T07:34:34Z",
+  "updated_utc": "2026-12-11T07:39:37Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -293918,8 +293918,73 @@
       "certificate_sha256": "a948fe764636b4ac03ea4d252d4ccbae6d1aa37ffbb17757ef7e6109f38403cc",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30346",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17240",
+      "title": "PRIMA: Plausible Human-Object-Scene Reconstruction with Interaction-Guided Multi-modal Agents",
+      "domain": "Computer Vision and Pattern Recognition (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_prima_3d_interaction_reconstruction/NOTE.md",
+      "summary": "Verifies PRIMA 3D HOI scene reconstruction benchmarks (PROX contact F1 = 0.44 (+22% relative) and HOI-M3 = 0.66 (+50% exact boost over 0.44)), geometric gap criteria g_r <= q_r <= tau (eq:contact-gap), and 4-term interaction contact objective (eq:solver). Py ALL PASS (254b59444ed8) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "254b59444ed830b754fc0d38264a6b244771f80cd182755adcfb56aeb80c583e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30347",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17239",
+      "title": "UpMimic: Unified Physical Grounding of Heterogeneous Motion and Diverse Shapes in Human-Object Interaction",
+      "domain": "Computer Vision and Pattern Recognition (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_upmimic_physical_hoi_grounding/NOTE.md",
+      "summary": "Verifies UpMimic unified HOI policy success rates (90.1% held-out mocap, 89.7% zero-shot text-generated, 70.0% video unseen-object), clipped adaptive budget N in [N_min, N_max] (eq:budget), convex grasp weight normalization (eq:grasp), and L1 range-prior penalty (eq:rangeprior). Py ALL PASS (2a816861861d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "2a816861861da77a70c8d282a130c446fe58179f5fd33beb9b7b8b3da5348efe",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30348",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17238",
+      "title": "TFA: Adapting Tabular Foundation Models for Query Execution Time Prediction",
+      "domain": "Databases (cs.DB)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_tfa_tabular_query_time_prediction/NOTE.md",
+      "summary": "Verifies TFA symmetric cosh Q-error loss L(eps_q) = (QE_q + QE_q^-1)/2 = 1 + (QE_q - 1)^2 / (2*QE_q) >= 1 (eq:cosh-loss), top-down query operator cardinality ratio targets (eq:operator-targets), and zero-finetuning PTFM residual log-correction (eq:time-correction). Py ALL PASS (373fa497130a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "373fa497130a2acd99ba54c61797bebfd1e31faab41878290048ee5a9732d555",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30349",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17236",
+      "title": "oxDNA3: Introducing sequence-dependent curvature and elasticity into a coarse-grained DNA model",
+      "domain": "Soft Condensed Matter (cond-mat.soft); Mesoscale and Nanoscale Physics (cond-mat.mes-hall); Biological Physics (physics.bio-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_oxdna3_curvature_elasticity/NOTE.md",
+      "summary": "Verifies oxDNA3 C1-smooth piecewise quadratic potential splicing equations: harmonic boundary coefficients b^low & r^{c,low} (eq:bl_f2, eq:rcl_f2), angular modulation b = a*dt*/(dt_c - dt*) (eq:b_f4), and sequence-dependent thermodynamic MSE (eq:thermocost). Py ALL PASS (b724d7a866ab) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b724d7a866ab33f68ef9f32ab0985bc6540beee52b8518e7d1e2fc9ac09391f2",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30350",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17235",
+      "title": "Reliability-based redundancy factor and cascade dynamics in structural system reliability",
+      "domain": "Applications (stat.AP); Methodology (stat.ME)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_daniels_system_redundancy_cascade/NOTE.md",
+      "summary": "Verifies Daniels structural system reliability ordering (Eq7, Eq8, Eq13) R_{(1)} <= (R_sys)_brittle <= (R_sys)_ductile, piecewise constitutive ductility ratio mu_i = delta_{u,i}/delta_{y,i} (Eq6, Eq12), and equicorrelated mean-resistance variance ((1+(N-1)*rho)/N)*sigma^2 (Eqb6). Py ALL PASS (fefeafa3b1e2) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "fefeafa3b1e296556cf071c55e0f4c9560138f1b48ba287e007baf28b0fb8c10",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-11T07:34:34Z",
-  "total_opportunities": 30922
+  "updated_at": "2026-12-11T07:39:37Z",
+  "total_opportunities": 30927
 }

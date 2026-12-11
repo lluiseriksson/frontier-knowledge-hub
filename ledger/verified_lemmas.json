@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T07:34:34Z",
+  "updated_utc": "2026-12-11T07:39:37Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -652809,8 +652809,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "a948fe764636b4ac03ea4d252d4ccbae6d1aa37ffbb17757ef7e6109f38403cc"
+    },
+    {
+      "id": "LEM-2026-12-11-949596012",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17240",
+      "name": "acceptance_requires_both_gaps",
+      "statement": "Exact PRIMA geometric verification slack 0 <= (tau - gr) + (tau - qr) requiring both median and worst-vertex gaps within threshold tau over Int (eq:acceptance).",
+      "verifier": "contributions/2026-12-11_prima_3d_interaction_reconstruction/verify_prima_3d_interaction_reconstruction.py",
+      "lean_file": "contributions/2026-12-11_prima_3d_interaction_reconstruction/Prima3dInteractionReconstruction.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "254b59444ed830b754fc0d38264a6b244771f80cd182755adcfb56aeb80c583e"
+    },
+    {
+      "id": "LEM-2026-12-11-735649164",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17239",
+      "name": "range_prior_in_bounds_zero",
+      "statement": "Exact joint range-prior zero penalty max(0, l - x) + max(0, x - u) = 0 whenever l <= x <= u over Int (eq:rangeprior).",
+      "verifier": "contributions/2026-12-11_upmimic_physical_hoi_grounding/verify_upmimic_physical_hoi_grounding.py",
+      "lean_file": "contributions/2026-12-11_upmimic_physical_hoi_grounding/UpmimicPhysicalHoiGrounding.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2a816861861da77a70c8d282a130c446fe58179f5fd33beb9b7b8b3da5348efe"
+    },
+    {
+      "id": "LEM-2026-12-11-490532463",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17238",
+      "name": "qerror_cosh_loss_ge_one",
+      "statement": "Exact denominator-cleared Q-error loss lower bound 2*qe <= qe*qe + 1 proving (QE + QE^-1)/2 >= 1 for qe > 0 over Int (eq:cosh-loss).",
+      "verifier": "contributions/2026-12-11_tfa_tabular_query_time_prediction/verify_tfa_tabular_query_time_prediction.py",
+      "lean_file": "contributions/2026-12-11_tfa_tabular_query_time_prediction/TfaTabularQueryTimePrediction.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "373fa497130a2acd99ba54c61797bebfd1e31faab41878290048ee5a9732d555"
+    },
+    {
+      "id": "LEM-2026-12-11-831855793",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17236",
+      "name": "f2_splice_value_derivative_algebra",
+      "statement": "Exact harmonic cutoff difference-of-squares identity d0*d0 - dc*dc = (d0 - dc)*(d0 + dc) governing C1-smooth bond splicing over Int (eq:rcl_f2).",
+      "verifier": "contributions/2026-12-11_oxdna3_curvature_elasticity/verify_oxdna3_curvature_elasticity.py",
+      "lean_file": "contributions/2026-12-11_oxdna3_curvature_elasticity/OxDna3CurvatureElasticity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b724d7a866ab33f68ef9f32ab0985bc6540beee52b8518e7d1e2fc9ac09391f2"
+    },
+    {
+      "id": "LEM-2026-12-11-707250218",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17235",
+      "name": "brittle_two_component_le_ductile",
+      "statement": "Exact 2-member Daniels brittle-vs-ductile bound 2*r1 <= r1 + r2 and r2 <= r1 + r2 for ordered nonnegative resistances 0 <= r1 <= r2 over Int (Eq13).",
+      "verifier": "contributions/2026-12-11_daniels_system_redundancy_cascade/verify_daniels_system_redundancy_cascade.py",
+      "lean_file": "contributions/2026-12-11_daniels_system_redundancy_cascade/DanielsSystemRedundancyCascade.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "fefeafa3b1e296556cf071c55e0f4c9560138f1b48ba287e007baf28b0fb8c10"
     }
   ],
-  "updated_at": "2026-12-11T07:34:34Z",
-  "total_lemmas": 58588
+  "updated_at": "2026-12-11T07:39:37Z",
+  "total_lemmas": 58593
 }
