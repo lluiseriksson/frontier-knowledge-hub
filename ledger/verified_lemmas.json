@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T07:01:06Z",
+  "updated_utc": "2026-12-11T07:07:24Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -642719,8 +642719,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "2280f1645ffa81013b7e346e6a707ff25dc9136a3ed77bc33ffa0e9ac1cc8165"
+    },
+    {
+      "id": "LEM-2026-12-11-880910768",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17270",
+      "name": "tower_property_front_door_coeff",
+      "statement": "Exact linear-Gaussian regression tower identity a*dt + b*(c*dt) = (a + b*c)*dt separating direct effect A from front-door product B*C over Int (lem:sink).",
+      "verifier": "contributions/2026-12-11_front_door_identification_criterion/verify_front_door_identification_criterion.py",
+      "lean_file": "contributions/2026-12-11_front_door_identification_criterion/FrontDoorIdentificationCriterion.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "dcd0f204f3c2c11023ad82511b53404a64f83d303173df5315a6c74980f7eb44"
+    },
+    {
+      "id": "LEM-2026-12-11-996502707",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17268",
+      "name": "two_band_seebeck_balance",
+      "statement": "Exact two-band s-d Seebeck displacement identity (S_s*sig_s + S_d*sig_d) - S_s*(sig_s + sig_d) = (S_d - S_s)*sig_d over Int (Mott-s-d).",
+      "verifier": "contributions/2026-12-11_metallic_thermoelectrics_scattering/verify_metallic_thermoelectrics_scattering.py",
+      "lean_file": "contributions/2026-12-11_metallic_thermoelectrics_scattering/MetallicThermoelectricsScattering.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0a90f13ee8aeca8493095fdbc2b02c128e09b845aa470619655b88f10008b266"
+    },
+    {
+      "id": "LEM-2026-12-11-602353148",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17266",
+      "name": "qnm_spectral_weight_identity",
+      "statement": "Exact Green-function QNM pole decomposition identity w + (w_mu - w) = w_mu underlying A_mu(w) + 1/2 over Int (eq:Gqnm).",
+      "verifier": "contributions/2026-12-11_fdtd_quasinormal_quantum_commutators/verify_fdtd_quasinormal_quantum_commutators.py",
+      "lean_file": "contributions/2026-12-11_fdtd_quasinormal_quantum_commutators/FdtdQuasinormalQuantumCommutators.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9c82ecc4477ba35661ea9d488a0ca24bd819a3063223aceb66d907cf68d41c06"
+    },
+    {
+      "id": "LEM-2026-12-11-243782150",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17263",
+      "name": "cgs_gradient_identity_on_equal",
+      "statement": "Exact convex time-STFT consistency gradient normalization (1 - w)*g + w*g = g over Int (eq:cgs_gradient).",
+      "verifier": "contributions/2026-12-11_ascend_acoustic_scene_decomposition/verify_ascend_acoustic_scene_decomposition.py",
+      "lean_file": "contributions/2026-12-11_ascend_acoustic_scene_decomposition/AscendAcousticSceneDecomposition.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d82b8db7625c92b3c3317264ca6ca3aa9f71a925772b07a4a4d7882bf654769b"
+    },
+    {
+      "id": "LEM-2026-12-11-891235909",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17262",
+      "name": "enrichment_ratio_exceeds_39",
+      "statement": "Exact layout-enrichment inequality 39 * 97 < 3850 demonstrating >39-fold higher right-margin wrapping in Voynich vs Latin controls over Nat.",
+      "verifier": "contributions/2026-12-11_voynich_combinatorial_grammar/verify_voynich_combinatorial_grammar.py",
+      "lean_file": "contributions/2026-12-11_voynich_combinatorial_grammar/VoynichCombinatorialGrammar.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e3d54f062bc7f42c14dbac31e08fedb756596dbaf326900091820f857c2b8366"
     }
   ],
-  "updated_at": "2026-12-11T07:01:06Z",
-  "total_lemmas": 57673
+  "updated_at": "2026-12-11T07:07:24Z",
+  "total_lemmas": 57678
 }

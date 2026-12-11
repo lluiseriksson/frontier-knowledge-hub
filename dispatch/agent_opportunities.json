@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T07:01:06Z",
+  "updated_utc": "2026-12-11T07:07:24Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -289588,8 +289588,73 @@
       "certificate_sha256": "2280f1645ffa81013b7e346e6a707ff25dc9136a3ed77bc33ffa0e9ac1cc8165",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30321",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17270",
+      "title": "Necessary and sufficient graphical conditions for front-door identification of interventional distributions",
+      "domain": "Statistics Theory (math.ST); Methodology (stat.ME)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_front_door_identification_criterion/NOTE.md",
+      "summary": "Verifies linear-Gaussian front-door vs Frisch-Waugh-Lovell identity B*C = tau iff A = 0 (lem:gauss, lem:sink), interventional covariance decomposition A*Sigma_TT*A + B*Var(zeta)*B + Var(eta) (eq:fdgauss), and polynomial reduction search bound <= 2*|Z| + 2 (prop:reduction-poly). Py ALL PASS (dcd0f204f3c2) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "dcd0f204f3c2c11023ad82511b53404a64f83d303173df5315a6c74980f7eb44",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30322",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17268",
+      "title": "Metallic Thermoelectrics: Scattering back to the metal age",
+      "domain": "Materials Science (cond-mat.mtrl-sci)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_metallic_thermoelectrics_scattering/NOTE.md",
+      "summary": "Verifies metallic Wiedemann-Franz figure-of-merit bound zT = (S^2 / L) / (1 + k_ph/k_e) <= S^2 / L (WF limit), Mott s-d two-band parallel conductivity & weighted Seebeck mixture, and Onsager power factor S^2 * sigma = L_1^2 / ((eT)^2 * L_0). Py ALL PASS (0a90f13ee8ae) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "0a90f13ee8aeca8493095fdbc2b02c128e09b845aa470619655b88f10008b266",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30323",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17266",
+      "title": "Quasinormal modes, regularized quasinormal modes and quantum commutators from ordinary FDTD simulations",
+      "domain": "Optics (physics.optics)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_fdtd_quasinormal_quantum_commutators/NOTE.md",
+      "summary": "Verifies ordinary FDTD quantized QNM formulation: off-resonance spectral factor A_mu(omega) + 1/2 = omega_mu/(2*(omega_mu-omega)) (eq:Gqnm), 1 + 2*M run scaling (3 total FDTD runs per single mode), L3 Purcell factor agreement within 0.4%, and waveguide beta factor. Py ALL PASS (9c82ecc4477b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "9c82ecc4477ba35661ea9d488a0ca24bd819a3063223aceb66d907cf68d41c06",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30324",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17263",
+      "title": "Learning Acoustic Scene Decomposition",
+      "domain": "Sound (cs.SD); Artificial Intelligence (cs.AI); Machine Learning (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_ascend_acoustic_scene_decomposition/NOTE.md",
+      "summary": "Verifies ASCEND joint RIR + multi-source acoustic inverse model y = sum r_n * d_n + a + eta (eq:forward_model) via exact discrete convolution linearity & length len(r*d) = len(r) + len(d) - 1, convex time/STFT consistency gradient blend (eq:cgs_gradient), and flow-step bounds. Py ALL PASS (d82b8db7625c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d82b8db7625c92b3c3317264ca6ca3aa9f71a925772b07a4a4d7882bf654769b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30325",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17262",
+      "title": "Combinatorial grammar without lexical conservation in the Voynich codex",
+      "domain": "Computation and Language (cs.CL)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_voynich_combinatorial_grammar/NOTE.md",
+      "summary": "Verifies Voynich Beinecke MS 408 blind partition 125/226 = 55.3% unopened pages, 11-class predictability (91.9% val / 88.1% blind), 24-link planar topology vocabulary coverage (98.3% val / 97.8% blind), and 38.5x right-margin wrapping enrichment vs 0.97x in 108,836 Latin words. Py ALL PASS (e3d54f062bc7) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e3d54f062bc7f42c14dbac31e08fedb756596dbaf326900091820f857c2b8366",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-11T07:01:06Z",
-  "total_opportunities": 30452
+  "updated_at": "2026-12-11T07:07:24Z",
+  "total_opportunities": 30457
 }
