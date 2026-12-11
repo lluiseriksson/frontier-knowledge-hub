@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T06:06:04Z",
+  "updated_utc": "2026-12-11T06:11:42Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -289003,8 +289003,73 @@
       "certificate_sha256": "a1b6f67c3880f675380f4f23baf6ed5351e98c06961e499a9836ca67c7539fb7",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30276",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17326",
+      "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
+      "domain": "Human-Computer Interaction (cs.HC); Artificial Intelligence (cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_cognitive_zeitgeist_tools/NOTE.md",
+      "summary": "Verifies multidimensional cognitive-impact simplex weighting across temporal, attentional, augmentation, diminishment, and memory axes (107/200 vs 137/400 tool profiles), KChart L1 differential triangle bounds, and >160-paper corpus + convex cohort aggregation. Py ALL PASS (538ea7dedae3) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "538ea7dedae36dc5a1aa61482380e64f4a60a82d4d28e0f7db49afefc7573df1",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30277",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17325",
+      "title": "An efficient quantum Fourier transform over the symmetric group",
+      "domain": "Quantum Physics (quant-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_symmetric_group_qft_amp/NOTE.md",
+      "summary": "Verifies Plancherel dimension identities sum d_lambda^2 = m! for S_1..S_5 (1..120, eq:dimension), unique coset cycle factorization across all 24 elements of S_4 (eq:factor/eq:cycle), and exact rational 2D S_3 representation matrices satisfying Artin braid relation & Schur orthogonality (eq:schur) with n^(5/2) vs n^3 scaling. Py ALL PASS (43c65c90faa4) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "43c65c90faa44f7142c5fa2e319de54e92188a3bef58b1bb6bb7468eafc58b03",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30278",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17324",
+      "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+      "domain": "Robotics (cs.RO); Artificial Intelligence (cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_physhow_physical_grounding/NOTE.md",
+      "summary": "Verifies physical fail-to-pass safety-and-goal functional J(s_0, 0) = 0 vs J(s_0, sigma) = 1 (eq:success/eq:acceptance), 500-environment PhysHow-Studio (>200K guides, >90% validity) & unseen 25.0% -> 37.5% (+1/8) + pi_{0.5} 0% -> 14.5% gains, and 5/5 vs 3/5 real tube-insertion trials with halved duration. Py ALL PASS (daa2a35f7c45) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "daa2a35f7c45012d9ba09f44a72eb2807815ae0eaa8e9b542172d536c9f4b6fa",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30279",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17323",
+      "title": "Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding",
+      "domain": "Computer Vision and Pattern Recognition (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_spatial_evidence_3d_video/NOTE.md",
+      "summary": "Verifies oriented 3D bounding-box 8-corner centroid recovery & antipodal midpoint cancellation (eq:box_corners), exact rational SE(3) rotation orthogonality R_t^T R_t = I & diagonal norm preservation (eq:cross_view_corners), and Stage-1 objective L_CE + lam L_reproj with +13.1 ReVSI gain. Py ALL PASS (6fd66b75eb53) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "6fd66b75eb53eb5456cb39e10e1a143b98f2cb58657407d4b33c5415c741bc91",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30280",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17322",
+      "title": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
+      "domain": "Robotics (cs.RO); Artificial Intelligence (cs.AI); Neural and Evolutionary Computing (cs.NE)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_warehouse_biconnected_layout/NOTE.md",
+      "summary": "Verifies MILP biconnectivity traversable-edge NAND constraints x_{uv} = (1 - s_u)(1 - s_v) (eq:biconnect:edge) & 4-category tile partition w + e + s + p = 1, Red/Blue arborescence flow conservation summing to K - 1 root flow (eq:root-flow/eq:flow-conservation), and [0.9, 1.1] capacity band with Pareto throughput-storage front. Py ALL PASS (50e15d2c7faf) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "50e15d2c7fafcbd80d17a8445a880c8f81a147ea34faa84b145f34d8dc3db691",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-11T06:06:04Z",
-  "total_opportunities": 30407
+  "updated_at": "2026-12-11T06:11:42Z",
+  "total_opportunities": 30412
 }
