@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T05:57:55Z",
+  "updated_utc": "2026-12-11T06:06:04Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -288938,8 +288938,73 @@
       "certificate_sha256": "246633531c6860d6a8ae39d12be89b46f4254e114b6f6a7f637bf26905c62241",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30271",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17332",
+      "title": "How Pressure Bump Morphology Dictates Planet Formation Efficiency in Protoplanetary Disks",
+      "domain": "Earth and Planetary Astrophysics (astro-ph.EP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_protoplanetary_pressure_bump_planet/NOTE.md",
+      "summary": "Verifies Gaussian pressure-bump gradient slope dlnP/dlnr = -11/4 - r0/Rc = -59/20 at r = r0 = 10 au & dust-trap eta sign reversal (eq:dlnP_dlnr), Stokes fragmentation quadratic velocity scaling & (Hd/Hg)^2 = alpha/(alpha + St) confinement (eq:Stfrag/eq:Hd), and 7x7 grid + 7.7% vs 32.7% second-gen rates. Py ALL PASS (f7189cbacffb) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f7189cbacffb25d1d620a2e1eddc6a1efc82be67c56ea8a8d08b277ecc2fc931",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30272",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17331",
+      "title": "DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering",
+      "domain": "Robotics (cs.RO); Systems and Control (eess.SY); Optimization and Control (math.OC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_dexreach_whole_body_grasp/NOTE.md",
+      "summary": "Verifies polyhedral task-wrench certificate A_w alpha = lambda w with joint torque limits (eq:capacity/eq:torque), Augmented Lagrangian exact feasibility collapse to J(z) = 1/10 (eq:al), and CAMP 99.2% vs 87.5%, HOPE 88% vs 56%, & RTX/Orin closed-loop timing margins. Py ALL PASS (fe087394fbcc) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "fe087394fbcce65a64ab746931942368cbf469ad8732f29da269889ed598212d",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30273",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17329",
+      "title": "Two-distance embeddings in R^d with fixed clique covering number",
+      "domain": "Combinatorics (math.CO); Metric Geometry (math.MG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_two_distance_clique_covering/NOTE.md",
+      "summary": "Verifies exact thm:two-point equivalence n(k - s^2 + 1) = (k - s + 1)^2 (eq:n-explicit/eq:n-explicit-rewritten) with exact solutions (s=2,k=4,n=9), (s=3,k=10,n=32), (s=3,k=11,n=27), LRS ratio integrality s = a^2/(a^2 - 1), and explicit R^1/R^2 two-distance certificates. Py ALL PASS (af5dc8b105fa) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "af5dc8b105fa9807d188143bb54a2f1514f53a582c430466b0b5b3277d1d6a1b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30274",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17328",
+      "title": "Spin Connection Can Switch Interaction-Driven Mass Generation on Hyperbolic Lattices",
+      "domain": "Strongly Correlated Electrons (cond-mat.str-el); High Energy Physics - Lattice (hep-lat); High Energy Physics - Theory (hep-th)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_hyperbolic_spin_connection_mass/NOTE.md",
+      "summary": "Verifies Gauss-Bonnet hyperbolic spin-connection holonomy (p-2)q - 2p = (p-2)(q-2) - 4 (eq:holonomy) & Kasteleyn parity switch between {10,3} (Phi_K/pi = 4 even) and {12,3} (Phi_K/pi = 5 odd, Phi_SC = pi), half-filled Hubbard particle-hole splitting, and U_* = 2 q V_* Stoner/CDW duality. Py ALL PASS (69273f5996b1) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "69273f5996b16468b9aa911def9697e4cab49c3790fc3ea66e04005e785da013",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30275",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17327",
+      "title": "Cosmic Magnetogenesis from Population III.1 Flash Induction",
+      "domain": "Cosmology and Nongalactic Astrophysics (astro-ph.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_pop3_flash_magnetogenesis/NOTE.md",
+      "summary": "Verifies R-type HII flash physical size 52 < 1100/21 < 53 kpc at z = 20 (eq:Rmax) & 8x photoionization mean-free-path cubic scaling, 1 G -> 10^-5 G frozen halo seed -> 10^-11 G today inside [10^-15, 10^-9] G blazar/RM bracket, and restoring timescale freeze balance. Py ALL PASS (a1b6f67c3880) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a1b6f67c3880f675380f4f23baf6ed5351e98c06961e499a9836ca67c7539fb7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-11T05:57:55Z",
-  "total_opportunities": 30402
+  "updated_at": "2026-12-11T06:06:04Z",
+  "total_opportunities": 30407
 }

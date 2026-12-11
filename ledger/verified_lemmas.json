@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T05:57:55Z",
+  "updated_utc": "2026-12-11T06:06:04Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -642119,8 +642119,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "246633531c6860d6a8ae39d12be89b46f4254e114b6f6a7f637bf26905c62241"
+    },
+    {
+      "id": "LEM-2026-12-11-245259785",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17332",
+      "name": "dust_scale_height_ratio_lt_one",
+      "statement": "Exact turbulent dust vertical confinement bound alpha < alpha + st for st > 0 over Int.",
+      "verifier": "contributions/2026-12-11_protoplanetary_pressure_bump_planet/verify_protoplanetary_pressure_bump_planet.py",
+      "lean_file": "contributions/2026-12-11_protoplanetary_pressure_bump_planet/ProtoplanetaryPressureBumpPlanet.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f7189cbacffb25d1d620a2e1eddc6a1efc82be67c56ea8a8d08b277ecc2fc931"
+    },
+    {
+      "id": "LEM-2026-12-11-382464298",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17331",
+      "name": "torque_bounds_nonneg_margins",
+      "statement": "Exact symmetric actuator torque interval -tmax <= tau /\\ tau <= tmax implies 0 <= tmax - tau /\\ 0 <= tau + tmax over Int.",
+      "verifier": "contributions/2026-12-11_dexreach_whole_body_grasp/verify_dexreach_whole_body_grasp.py",
+      "lean_file": "contributions/2026-12-11_dexreach_whole_body_grasp/DexreachWholeBodyGrasp.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "fe087394fbcce65a64ab746931942368cbf469ad8732f29da269889ed598212d"
+    },
+    {
+      "id": "LEM-2026-12-11-586067951",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17329",
+      "name": "two_point_eq_rewritten_identity",
+      "statement": "Exact Diophantine polynomial equivalence (k+(s-1)^2)*(k-s^2+1) + s^2*(s-1)^2 = (k-s+1)^2 for thm:two-point over Int.",
+      "verifier": "contributions/2026-12-11_two_distance_clique_covering/verify_two_distance_clique_covering.py",
+      "lean_file": "contributions/2026-12-11_two_distance_clique_covering/TwoDistanceCliqueCovering.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "af5dc8b105fa9807d188143bb54a2f1514f53a582c430466b0b5b3277d1d6a1b"
+    },
+    {
+      "id": "LEM-2026-12-11-227367923",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17328",
+      "name": "gauss_bonnet_holonomy_identity",
+      "statement": "Exact Schlaefli hyperbolic holonomy identity (p - 2)*q - 2*p = (p - 2)*(q - 2) - 4 over Int.",
+      "verifier": "contributions/2026-12-11_hyperbolic_spin_connection_mass/verify_hyperbolic_spin_connection_mass.py",
+      "lean_file": "contributions/2026-12-11_hyperbolic_spin_connection_mass/HyperbolicSpinConnectionMass.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "69273f5996b16468b9aa911def9697e4cab49c3790fc3ea66e04005e785da013"
+    },
+    {
+      "id": "LEM-2026-12-11-376165882",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17327",
+      "name": "bfield_exponent_hierarchy",
+      "statement": "Exact cosmological log10 magnetic-field hierarchy -15 < -11 < -9 < -5 < 0 spanning blazar bound, IGM today, RM upper bound, halo seed, and peak flash.",
+      "verifier": "contributions/2026-12-11_pop3_flash_magnetogenesis/verify_pop3_flash_magnetogenesis.py",
+      "lean_file": "contributions/2026-12-11_pop3_flash_magnetogenesis/Pop3FlashMagnetogenesis.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a1b6f67c3880f675380f4f23baf6ed5351e98c06961e499a9836ca67c7539fb7"
     }
   ],
-  "updated_at": "2026-12-11T05:57:55Z",
-  "total_lemmas": 57623
+  "updated_at": "2026-12-11T06:06:04Z",
+  "total_lemmas": 57628
 }
