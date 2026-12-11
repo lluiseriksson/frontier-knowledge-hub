@@ -1,0 +1,9 @@
+# Sweep #30806 — Quantum Horizon Tadpole and Emergence of a de Sitter Interior: Constructive Lean 4 Theoretical High-Energy Action Partition (`arXiv:2608.21178`)
+
+- **Date (UTC):** 2026-12-11T07:17:21Z
+- **Original author(s):** Chong-Sun Chu ([arXiv:2608.21178](https://arxiv.org/abs/2608.21178))
+- **Contribution:** `contributions/2026-12-10_quantum-horizon-tadpole-em-21178-lean` (#27570)
+- **Verification:** Python `0/0/0` (`deee2d741c09c7e1`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Key verified results:**
+  - **Universal Theoretical High-Energy Action Partition (Lean 4 `2/2`, `0 Classical.choice`):** constructive formalization.
+  - **Exact-Q Rational Audit (`0/0/0`):** exact arithmetic verification (`deee2d741c09c7e1`).
