@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T04:26:37Z",
+  "updated_utc": "2026-12-11T04:37:10Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -631969,8 +631969,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "b7c4c592e6b45f71adcce589a7b585b1397cd2cae4d2923903b21572014dd3f9"
+    },
+    {
+      "id": "LEM-2026-12-11-905976302",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.15411",
+      "name": "neyman_orthogonality_nuisance_shift",
+      "statement": "Exact Neyman orthogonality invariance under nuisance shift w1*eps*(t1 - mx) + w2*eps*(t2 - mx) = 0 when w1*(t1 - mx) + w2*(t2 - mx) = 0 over Int.",
+      "verifier": "contributions/2026-12-11_causal_agentic_dml_retail/verify_causal_agentic_dml_retail.py",
+      "lean_file": "contributions/2026-12-11_causal_agentic_dml_retail/CausalAgenticDmlRetail.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e3e11501bce31ae278ff04d88b79c9fba6a53ef67f40c3298eaa77f9eb2c51c1"
+    },
+    {
+      "id": "LEM-2026-12-11-235030785",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.15409",
+      "name": "least_squares_scale_optimality",
+      "statement": "Exact least-squares metric depth-scale normal equation factoring across d1, d2 over Int.",
+      "verifier": "contributions/2026-12-11_aion_4d_continuous_reconstruction/verify_aion_4d_continuous_reconstruction.py",
+      "lean_file": "contributions/2026-12-11_aion_4d_continuous_reconstruction/Aion4dContinuousReconstruction.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0d91f11fbc180f4d5cbf889b1490104907f7fe6588810fcac28a0708c7c1a594"
+    },
+    {
+      "id": "LEM-2026-12-11-678680350",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.15408",
+      "name": "ble_legacy_pdu_max_payload",
+      "statement": "Exact BLE legacy advertising PDU payload size 6 + 31 = 37 bytes across AdvA and AdvData over Nat.",
+      "verifier": "contributions/2026-12-11_ble_advertising_spam_dataset/verify_ble_advertising_spam_dataset.py",
+      "lean_file": "contributions/2026-12-11_ble_advertising_spam_dataset/BleAdvertisingSpamDataset.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "92e5a32807ab98f20386f097c9a0dc6e43f4698ccb64ff97305f06e3befee388"
+    },
+    {
+      "id": "LEM-2026-12-11-617559721",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.15407",
+      "name": "ledoux_stabilizes_convection",
+      "statement": "Ledoux composition gradient stabilization nav - nad < b -> 0 < nad - nav + b in stellar Brunt-Vaisala frequency over Int.",
+      "verifier": "contributions/2026-12-11_umwd_asteroseismology_models/verify_umwd_asteroseismology_models.py",
+      "lean_file": "contributions/2026-12-11_umwd_asteroseismology_models/UmdwAsteroseismologyModels.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "540ed651c51e1717a04828ffcdf0f28fd0f43760174e1035c4b787f01712e4e7"
+    },
+    {
+      "id": "LEM-2026-12-11-932026695",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.15405",
+      "name": "complex_projection_pythagoras_diagonal",
+      "statement": "Exact Pythagoras projection identity 2*((w11 - a)^2 + (w22 - a)^2) = (w11 - w22)^2 + (2*a - (w11 + w22))^2 for S_C structural floor over Int.",
+      "verifier": "contributions/2026-12-11_ris_ota_emulability_floor/verify_ris_ota_emulability_floor.py",
+      "lean_file": "contributions/2026-12-11_ris_ota_emulability_floor/RisOtaEmulabilityFloor.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "20b95af503997160cae0678f751b9acc5678a18e6c021bc40cffee5292f60fe4"
     }
   ],
-  "updated_at": "2026-12-11T04:26:37Z",
-  "total_lemmas": 56703
+  "updated_at": "2026-12-11T04:37:10Z",
+  "total_lemmas": 56708
 }

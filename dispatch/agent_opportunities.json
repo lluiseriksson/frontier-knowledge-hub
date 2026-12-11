@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T04:26:37Z",
+  "updated_utc": "2026-12-11T04:37:10Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -284543,8 +284543,73 @@
       "certificate_sha256": "b7c4c592e6b45f71adcce589a7b585b1397cd2cae4d2923903b21572014dd3f9",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-29796",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.15411",
+      "title": "From Predicting to Deciding: A Causal Agentic Framework for Conversational Intervention Analysis in Retail",
+      "domain": "Machine Learning (cs.LG); Artificial Intelligence (cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_causal_agentic_dml_retail/NOTE.md",
+      "summary": "Verifies Robinson/DML orthogonal moment score E[(Y_tilde - tau*T_tilde)*T_tilde] = 0 & exact Neyman nuisance-perturbation orthogonality (eq:tau-star, eq:moment), backdoor adjustment canceling holiday confounding bias (eq:backdoor), and refutation invariance. Py ALL PASS (e3e11501bce3) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e3e11501bce31ae278ff04d88b79c9fba6a53ef67f40c3298eaa77f9eb2c51c1",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-29797",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.15409",
+      "title": "Aion: Unified 4D Reconstruction, Tracking, and Forecasting in Continuous Time",
+      "domain": "Computer Vision and Pattern Recognition (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_aion_4d_continuous_reconstruction/NOTE.md",
+      "summary": "Verifies zero-degree scale-invariant relative pose normalization & composite objective L = L_query + L_cam + lam*L_metric (eq:training_objective), exact least-squares metric LiDAR scale alignment a* = 45/28 with zero normal-equation residual, and ~30% 3D forecasting reduction. Py ALL PASS (0d91f11fbc18) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "0d91f11fbc180f4d5cbf889b1490104907f7fe6588810fcac28a0708c7c1a594",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-29798",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.15408",
+      "title": "Bluetooth Low Energy in the Crosshairs: An Open Advertising-Layer Dataset and Lessons Learned from Spam Attack Analysis",
+      "domain": "Cryptography and Security (cs.CR); Emerging Technologies (cs.ET)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_ble_advertising_spam_dataset/NOTE.md",
+      "summary": "Verifies 100 ms BLE spammer traffic-rate parity with single laptop beacons (10 Hz = 600 pkt/min) while MAC address churn separates 1 vs 1/600, 37-byte legacy PDU header+payload geometry across channels 37-39, and >5.7M packet dataset coverage vs 6 prior benchmarks. Py ALL PASS (92e5a32807ab) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "92e5a32807ab98f20386f097c9a0dc6e43f4698ccb64ff97305f06e3befee388",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-29799",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.15407",
+      "title": "Ultramassive white dwarf models for asteroseismology",
+      "domain": "Solar and Stellar Astrophysics (astro-ph.SR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_umwd_asteroseismology_models/NOTE.md",
+      "summary": "Verifies asymptotic g-mode period spacing squared ratios (Delta Pi_1 / Delta Pi_2)^2 = 3 & (Delta Pi_1 / Delta Pi_3)^2 = 6 (eq:aps), Ledoux chemical-gradient stabilization B >= 0 turning Schwarzschild-unstable zones positive (eq:bv, eq:BLedoux), and ONe vs CO crystallization Coulomb scaling across 1.05..1.29 M_sun. Py ALL PASS (540ed651c51e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "540ed651c51e1717a04828ffcdf0f28fd0f43760174e1035c4b787f01712e4e7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-29800",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.15405",
+      "title": "On the Physical Emulability of RIS-Assisted Over-the-Air Neural Computation",
+      "domain": "Information Theory (cs.IT); Emerging Technologies (cs.ET); Machine Learning (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_ris_ota_emulability_floor/NOTE.md",
+      "summary": "Verifies exact orthogonal projection P_S onto complex-linear channel subspace S_C (eq:complex_space) yielding Pythagoras identity ||W_1 - H||_F^2 = E_str + ||H - P_S(W_1)||_F^2 (eq:structural_floor), Cauchy-Riemann characterization E_str = 0, and emulability-vs-noise transition. Py ALL PASS (20b95af50399) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "20b95af503997160cae0678f751b9acc5678a18e6c021bc40cffee5292f60fe4",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-11T04:26:37Z",
-  "total_opportunities": 29927
+  "updated_at": "2026-12-11T04:37:10Z",
+  "total_opportunities": 29932
 }
