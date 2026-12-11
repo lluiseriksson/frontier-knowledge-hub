@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T06:43:41Z",
+  "updated_utc": "2026-12-11T06:49:53Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -642539,8 +642539,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "f23dc2449a144de782faa366ef7ef9276604432209771bdd520f48197b0ff03b"
+    },
+    {
+      "id": "LEM-2026-12-11-414773351",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17288",
+      "name": "lightcone_disjoint_gap",
+      "statement": "Exact finite-speed lightcone separation bound x1 - x2 <= 2*t when x1 - y <= t - s, y - x2 <= t - s, and 0 <= s over Int.",
+      "verifier": "contributions/2026-12-11_spde_gaussian_fluctuations/verify_spde_gaussian_fluctuations.py",
+      "lean_file": "contributions/2026-12-11_spde_gaussian_fluctuations/SpdeGaussianFluctuations.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5416dec130358641d15b1691b1bd0fb8c78141bb1e1bb2f9e3cc711bbce3295b"
+    },
+    {
+      "id": "LEM-2026-12-11-764573913",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17287",
+      "name": "async_evidence_knowledge_sync",
+      "statement": "Exact synchronous invariant preserving evidence and accumulated knowledge cardinality e + c = k + c across async batch size c over Nat.",
+      "verifier": "contributions/2026-12-11_atlas_agentic_asr_tuning/verify_atlas_agentic_asr_tuning.py",
+      "lean_file": "contributions/2026-12-11_atlas_agentic_asr_tuning/AtlasAgenticAsrTuning.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6ff1470aee3560d02a82c621cd2039b380c4e12f782ba69246d998fb1ce55975"
+    },
+    {
+      "id": "LEM-2026-12-11-817287772",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17286",
+      "name": "estimator_variance_upper_one",
+      "statement": "Exact bounded per-sample variance envelope 1 - c*c <= 1 for PP-NQS Monte Carlo correlation estimators over Int.",
+      "verifier": "contributions/2026-12-11_pauli_propagated_nqs/verify_pauli_propagated_nqs.py",
+      "lean_file": "contributions/2026-12-11_pauli_propagated_nqs/PauliPropagatedNqs.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a3a10520700d338a6a36add82a9e3d40659d9f27dc4d04e75e8461b5f2bd2056"
+    },
+    {
+      "id": "LEM-2026-12-11-736465588",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17285",
+      "name": "conjunctive_solve_le_draw",
+      "statement": "Exact conjunctive bottleneck inequality sd <= sd + d_only bounding joint solve-and-draw success by drawing capability over Nat.",
+      "verifier": "contributions/2026-12-11_pixelprobe_visual_reasoning/verify_pixelprobe_visual_reasoning.py",
+      "lean_file": "contributions/2026-12-11_pixelprobe_visual_reasoning/PixelProbeVisualReasoning.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "aa6bcf80418a93579ec779cfc02936b3df6e160771178d29fce30ed001200b2b"
+    },
+    {
+      "id": "LEM-2026-12-11-674787857",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17284",
+      "name": "codec_shortcut_gap_equal_diff",
+      "statement": "Exact inclusion-exclusion recovery identifying AoT codec inflation a_fwd - a_cf = a_cc - ch when forward accuracy sums semantic and codec gains over Int.",
+      "verifier": "contributions/2026-12-11_arrow_of_time_codec_shortcuts/verify_arrow_of_time_codec_shortcuts.py",
+      "lean_file": "contributions/2026-12-11_arrow_of_time_codec_shortcuts/ArrowOfTimeCodecShortcuts.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "7b740411131423dc0f5e55a68ebcff62e4e2acce213249c06ba179a57ec81301"
     }
   ],
-  "updated_at": "2026-12-11T06:43:41Z",
-  "total_lemmas": 57658
+  "updated_at": "2026-12-11T06:49:53Z",
+  "total_lemmas": 57663
 }

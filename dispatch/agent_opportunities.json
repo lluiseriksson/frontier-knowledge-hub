@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T06:43:41Z",
+  "updated_utc": "2026-12-11T06:49:53Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -289393,8 +289393,73 @@
       "certificate_sha256": "f23dc2449a144de782faa366ef7ef9276604432209771bdd520f48197b0ff03b",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30306",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17288",
+      "title": "Gaussian Fluctuations of Measurable Observables of Stochastic Partial Differential Equations",
+      "domain": "Probability (math.PR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_spde_gaussian_fluctuations/NOTE.md",
+      "summary": "Verifies quantitative SPDE spatial-average Kolmogorov CLT rates (wave R^{1 - p/2} for p in (2, 3] with Stein/Chen-Shao factor 150 = 2*75 and heat R^{-1/2} for p > 4), finite-speed lightcone disjointness |x - x'| > 2t, and m_t = floor(2t) + 1 localization blocks. Py ALL PASS (5416dec13035) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "5416dec130358641d15b1691b1bd0fb8c78141bb1e1bb2f9e3cc711bbce3295b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30307",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17287",
+      "title": "ATLAS: Agentic ASR Tuning for Research Labor Scaling",
+      "domain": "Computation and Language (cs.CL); Audio and Speech Processing (eess.AS)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_atlas_agentic_asr_tuning/NOTE.md",
+      "summary": "Verifies ATLAS sequential and asynchronous research-state accumulation |E_t| = |K_t|, LibriSpeech 100h WER improvements (9.6->9.4 test-clean, 24.1->23.7 test-other, 0.938->0.942 val acc), and early-stopping epoch reduction (100 -> 72.1 avg epochs = 27.9% GPU savings). Py ALL PASS (6ff1470aee35) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "6ff1470aee3560d02a82c621cd2039b380c4e12f782ba69246d998fb1ce55975",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30308",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17286",
+      "title": "Sampling Pauli-Propagated Operators with Neural Quantum States: Real-Time Correlations and Excitation Spectra of 2D Quantum Magnets",
+      "domain": "Quantum Physics (quant-ph); Strongly Correlated Electrons (cond-mat.str-el); High Energy Physics - Lattice (hep-lat)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_pauli_propagated_nqs/NOTE.md",
+      "summary": "Verifies PP-NQS Pauli rotation L2 conservation, bounded per-sample estimator variance Var[K_j] <= 1 - |C_j(t)|^2 <= 1 independent of Pauli string count, exact RBM hyperbolic ratio cosh(theta+d)/cosh(theta) = rho*e^d + (1-rho)*e^{-d}, and 900/100/36-spin benchmarks. Py ALL PASS (a3a10520700d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a3a10520700d338a6a36add82a9e3d40659d9f27dc4d04e75e8461b5f2bd2056",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30309",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17285",
+      "title": "Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators",
+      "domain": "Computer Vision and Pattern Recognition (cs.CV); Artificial Intelligence (cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_pixelprobe_visual_reasoning/NOTE.md",
+      "summary": "Verifies PixelProbe 1,800-problem / 10-benchmark / 3-view (5,400 eval) decomposition, text-vs-pixel reasoning decoupling (28% correct numeric thinking trace vs 0% drawn vs 98% rewritten instruction rendering), and conjunctive Pr(solve and draw) <= min(know, draw) contingency bounds. Py ALL PASS (aa6bcf80418a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "aa6bcf80418a93579ec779cfc02936b3df6e160771178d29fce30ed001200b2b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30310",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17284",
+      "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+      "domain": "Computer Vision and Pattern Recognition (cs.CV); Artificial Intelligence (cs.AI); Machine Learning (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_arrow_of_time_codec_shortcuts/NOTE.md",
+      "summary": "Verifies asymmetric H.264/23 first-half video quality bias above 50% chance (PSNR 74.0% +/- 2.5%, SSIM 74.5% +/- 2.5%, Bytes 92.0% vs Raw 47.0%) and COCOCHAOS / AoT Codec-Free shortcut decomposition separating true temporal semantics from codec cues. Py ALL PASS (7b7404111314) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "7b740411131423dc0f5e55a68ebcff62e4e2acce213249c06ba179a57ec81301",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-11T06:43:41Z",
-  "total_opportunities": 30437
+  "updated_at": "2026-12-11T06:49:53Z",
+  "total_opportunities": 30442
 }
