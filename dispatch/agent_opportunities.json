@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T05:48:42Z",
+  "updated_utc": "2026-12-11T05:57:55Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -288873,8 +288873,73 @@
       "certificate_sha256": "168655b3070c2c580f88cd7df9e074369cb6c686e960b3e11bf8a5aea71657df",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30266",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17337",
+      "title": "Quantum dynamics of repeated Gutzwiller projection",
+      "domain": "Strongly Correlated Electrons (cond-mat.str-el); Statistical Mechanics (cond-mat.stat-mech); Quantum Physics (quant-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_gutzwiller_floquet_projection/NOTE.md",
+      "summary": "Verifies exact Floquet projected-gate equivalence M_{1,2} = P^t + cos(4J) P^s = c^2 I + s^2 Sigma (eq:projected-gate / eq:two-site-swap-form) across unit-circle Pythagorean pairs, orthogonal projector algebra & J = {0, pi/8, pi/4} special points, and singlet damping bounds |cos(4J)| <= 1 with 6-state two-fermion single-occupancy projection idempotence. Py ALL PASS (9fb9345b6778) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "9fb9345b6778ecefbd3d2f3e4dde3cd9dafb3a92948d916ee22c3adde61d87ae",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30267",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17336",
+      "title": "Agentic Video Motion Editing with Point Tracks",
+      "domain": "Computer Vision and Pattern Recognition (cs.CV); Artificial Intelligence (cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_agentic_video_track_editing/NOTE.md",
+      "summary": "Verifies rectified flow-matching secant invariance & exact target velocity eps - z_0 (eq:fm), point-track partition separating edited foreground shifts from zero-drift background tracks, and 10-pin action coverage + agentic review-loop error decrease. Py ALL PASS (f1a0bfb6a2d5) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f1a0bfb6a2d567b974d4b4beb72ffbf4b9178960e631f662253f253c3d2a848c",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30268",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17335",
+      "title": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval",
+      "domain": "Computer Vision and Pattern Recognition (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_rememsplat_streaming_3dgs/NOTE.md",
+      "summary": "Verifies ReMemSplat normalized geometric refinement weights w_n = (1, 2, 4, 8)/15 sum to 1 (L_refine), complementary coverage mask 1 - A_k & 7/16 query reduction ratio, and 6-term streaming objective L_stream = 353/1000 exact value. Py ALL PASS (51838b1261de) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "51838b1261deeab0381218d63d787c14175c29d46bfa582b6e6eb3e6259b13fc",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30269",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17334",
+      "title": "Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations",
+      "domain": "Robotics (cs.RO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_generative_action_synthesis/NOTE.md",
+      "summary": "Verifies command-state residual reconstruction a_t = s_t + r_t (eq:residual) distinguishing free-space zero offsets from contact force deltas, 4-term retargeting IK cost (eq:rt_ik), and exact inequality 0 <= Success <= Progress <= 1 with Beta(S+1, F+1) posterior mean. Py ALL PASS (44a51c444fb6) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "44a51c444fb6414658f070a0a24c88eee850cee10d1535c23c62dcb945366009",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30270",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17333",
+      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+      "domain": "Artificial Intelligence (cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_mini_frontier_lab_benchmark/NOTE.md",
+      "summary": "Verifies 29-task benchmark partition (5 full-loop chain-of-environments + 24 standalone) on an 8-GPU node across 8 frontier models, exact pass@1 ceiling 17/500 * 29 = 493/500 < 1 (single-task ceiling gap), and 5-stage sequential chain compounding & pass@4 bound. Py ALL PASS (246633531c68) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "246633531c6860d6a8ae39d12be89b46f4254e114b6f6a7f637bf26905c62241",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-11T05:48:42Z",
-  "total_opportunities": 30397
+  "updated_at": "2026-12-11T05:57:55Z",
+  "total_opportunities": 30402
 }

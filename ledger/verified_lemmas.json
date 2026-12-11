@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T05:48:42Z",
+  "updated_utc": "2026-12-11T05:57:55Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -642059,8 +642059,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "168655b3070c2c580f88cd7df9e074369cb6c686e960b3e11bf8a5aea71657df"
+    },
+    {
+      "id": "LEM-2026-12-11-719037727",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17337",
+      "name": "projected_gate_identity_coeff_i",
+      "statement": "Exact two-site projected-gate trigonometric decomposition 1 + (c*c - s*s) = 2*(c*c) under c*c + s*s = 1 over Int.",
+      "verifier": "contributions/2026-12-11_gutzwiller_floquet_projection/verify_gutzwiller_floquet_projection.py",
+      "lean_file": "contributions/2026-12-11_gutzwiller_floquet_projection/GutzwillerFloquetProjection.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "9fb9345b6778ecefbd3d2f3e4dde3cd9dafb3a92948d916ee22c3adde61d87ae"
+    },
+    {
+      "id": "LEM-2026-12-11-114131263",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17336",
+      "name": "flow_secant_identity",
+      "statement": "Exact linear flow-matching secant factorization ((1-s2)*z0+s2*eps) - ((1-s1)*z0+s1*eps) = (s2-s1)*(eps-z0) over Int.",
+      "verifier": "contributions/2026-12-11_agentic_video_track_editing/verify_agentic_video_track_editing.py",
+      "lean_file": "contributions/2026-12-11_agentic_video_track_editing/AgenticVideoTrackEditing.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f1a0bfb6a2d567b974d4b4beb72ffbf4b9178960e631f662253f253c3d2a848c"
+    },
+    {
+      "id": "LEM-2026-12-11-260426426",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17335",
+      "name": "geometric_telescoping_four",
+      "statement": "Exact geometric weight normalization telescoping identity (1-g)*(1 + g + g*g + g*g*g) = 1 - g^4 over Int.",
+      "verifier": "contributions/2026-12-11_rememsplat_streaming_3dgs/verify_rememsplat_streaming_3dgs.py",
+      "lean_file": "contributions/2026-12-11_rememsplat_streaming_3dgs/RememsplatStreaming3dgs.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "51838b1261deeab0381218d63d787c14175c29d46bfa582b6e6eb3e6259b13fc"
+    },
+    {
+      "id": "LEM-2026-12-11-481230465",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17334",
+      "name": "action_residual_reconstructs",
+      "statement": "Exact kinematic-to-command action reconstruction s + (a - s) = a over Int.",
+      "verifier": "contributions/2026-12-11_generative_action_synthesis/verify_generative_action_synthesis.py",
+      "lean_file": "contributions/2026-12-11_generative_action_synthesis/GenerativeActionSynthesis.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "44a51c444fb6414658f070a0a24c88eee850cee10d1535c23c62dcb945366009"
+    },
+    {
+      "id": "LEM-2026-12-11-169590408",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17333",
+      "name": "mfl_pass1_17_500_lt_one_29th",
+      "statement": "Exact pass@1 single-task threshold 17 * 29 < 500 matching the 3.4% best score on 29 MFL tasks over Nat.",
+      "verifier": "contributions/2026-12-11_mini_frontier_lab_benchmark/verify_mini_frontier_lab_benchmark.py",
+      "lean_file": "contributions/2026-12-11_mini_frontier_lab_benchmark/MiniFrontierLabBenchmark.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "246633531c6860d6a8ae39d12be89b46f4254e114b6f6a7f637bf26905c62241"
     }
   ],
-  "updated_at": "2026-12-11T05:48:42Z",
-  "total_lemmas": 57618
+  "updated_at": "2026-12-11T05:57:55Z",
+  "total_lemmas": 57623
 }
