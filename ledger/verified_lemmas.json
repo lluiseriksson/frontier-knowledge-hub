@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T06:24:18Z",
+  "updated_utc": "2026-12-11T06:29:45Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -642359,8 +642359,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "d6b5ccf72cc7ec45b655deb0a9ddb17bdc841ffb1ec9f2e43b926d3f34efd2f3"
+    },
+    {
+      "id": "LEM-2026-12-11-180082897",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17307",
+      "name": "fusion_logz_difference_invariant",
+      "statement": "Exact log-prior pairwise score-margin invariance under log partition constant subtraction over Int.",
+      "verifier": "contributions/2026-12-11_geonames_place_prior_geoloc/verify_geonames_place_prior_geoloc.py",
+      "lean_file": "contributions/2026-12-11_geonames_place_prior_geoloc/GeonamesPlacePriorGeoloc.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6111532870cf0d50c27eff1cf0996514f899b13d3e2919a0b384d58f52669b9f"
+    },
+    {
+      "id": "LEM-2026-12-11-525854078",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17306",
+      "name": "convex_assurance_between",
+      "statement": "Exact two-axis convex assurance sandwich s2 <= w1*s1 + w2*s2 <= s1 for w1+w2=1 over Int.",
+      "verifier": "contributions/2026-12-11_dual_alignment_accountability/verify_dual_alignment_accountability.py",
+      "lean_file": "contributions/2026-12-11_dual_alignment_accountability/DualAlignmentAccountability.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ae8f4c065262b406dc6fb2b5eed873c8970178ca6f2fb8879e3848157199108e"
+    },
+    {
+      "id": "LEM-2026-12-11-101973628",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17305",
+      "name": "sparse_commute_residual_identity",
+      "statement": "Exact sparse-map syndrome stabilizer equivalence r0y + r1pe = e + s implies (e + r0y + r1pe) - s = 2*e over Int.",
+      "verifier": "contributions/2026-12-11_confined_qldpc_local_decoders/verify_confined_qldpc_local_decoders.py",
+      "lean_file": "contributions/2026-12-11_confined_qldpc_local_decoders/ConfinedQldpcLocalDecoders.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "7bb350d476e72a6da03cebf0ce96468ef00d2549787a52c627555aa80a1e8eba"
+    },
+    {
+      "id": "LEM-2026-12-11-125635939",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17303",
+      "name": "kendall_tau_half_exact",
+      "statement": "Exact 8-model rank-correlation balance (21 - 7 = 14) with 2*14 = 28 = C(8,2) yielding Kendall tau = 1/2 over Nat.",
+      "verifier": "contributions/2026-12-11_kt_timeline_cutoff_protocol/verify_kt_timeline_cutoff_protocol.py",
+      "lean_file": "contributions/2026-12-11_kt_timeline_cutoff_protocol/KtTimelineCutoffProtocol.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b49df3b35e9168f0b42a86f4feca8da73b76eaa7d72d515ba5e75ba70c7f1fc8"
+    },
+    {
+      "id": "LEM-2026-12-11-386934350",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17301",
+      "name": "filtered_cubic_momentum_recovery",
+      "statement": "Exact 3-1 kurto-spectrum convolution momentum sum p + (q - p) + (k - q) = k over Int.",
+      "verifier": "contributions/2026-12-11_isotropic_trispectrum_estimator/verify_isotropic_trispectrum_estimator.py",
+      "lean_file": "contributions/2026-12-11_isotropic_trispectrum_estimator/IsotropicTrispectrumEstimator.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f99b835f81ec28a1448e94bde8e3902fd7e51b7255e98eee4a4e3a55aecd7170"
     }
   ],
-  "updated_at": "2026-12-11T06:24:18Z",
-  "total_lemmas": 57643
+  "updated_at": "2026-12-11T06:29:45Z",
+  "total_lemmas": 57648
 }

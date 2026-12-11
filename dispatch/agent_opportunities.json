@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T06:24:18Z",
+  "updated_utc": "2026-12-11T06:29:45Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -289198,8 +289198,73 @@
       "certificate_sha256": "d6b5ccf72cc7ec45b655deb0a9ddb17bdc841ffb1ec9f2e43b926d3f34efd2f3",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30291",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17307",
+      "title": "Know Where Photos Don't: A Place-Knowledge Prior for Image Geolocation",
+      "domain": "Computer Vision and Pattern Recognition (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_geonames_place_prior_geoloc/NOTE.md",
+      "summary": "Verifies log-softmax GeoNames cell prior fusion s_model(y) + beta log p_text(cell(y)|v) exact pairwise-margin invariance to partition constant Z (eq:fusion), 15,850-cell 28%/59% spatial sparsity counts, and 31/38 comparison wins with +2.1..+11.5 gains at 750 km. Py ALL PASS (6111532870cf) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "6111532870cf0d50c27eff1cf0996514f899b13d3e2919a0b384d58f52669b9f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30292",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17306",
+      "title": "Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts",
+      "domain": "Artificial Intelligence (cs.AI); Computers and Society (cs.CY)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_dual_alignment_accountability/NOTE.md",
+      "summary": "Verifies Dual Alignment Framework Boolean lattice B_ok * I_ok separating behavioral control from institutional accountability, 7-shift/5-proposition/3-pillar governance structure, and convex technical-vs-institutional assurance risk bounds. Py ALL PASS (ae8f4c065262) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ae8f4c065262b406dc6fb2b5eed873c8970178ca6f2fb8879e3848157199108e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30293",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17305",
+      "title": "Universal local decoders for confined quantum LDPC codes",
+      "domain": "Quantum Physics (quant-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_confined_qldpc_local_decoders/NOTE.md",
+      "summary": "Verifies hypergraph-product CSS orthogonality H_X H_Z^T == 0 (mod 2) on finite 13-qubit repetition HGP code, exact sparse mapping chain commutation H' P = B H (eq:sparse-commute) & linear confinement threshold eps <= 1/24 (margin 1/6, c_* = 3) with O(n) bounded local descent. Py ALL PASS (7bb350d476e7) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "7bb350d476e72a6da03cebf0ce96468ef00d2549787a52c627555aa80a1e8eba",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30294",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17303",
+      "title": "Random Splits Overstate Knowledge Tracing",
+      "domain": "Machine Learning (cs.LG); Computers and Society (cs.CY)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_kt_timeline_cutoff_protocol/NOTE.md",
+      "summary": "Verifies KT-Timeline S - G AUC inflation table across 5 benchmarks x 3 cutoffs x 5 models (74/75 positive gaps, 0.5..7.2 pp general & +11.9 pp unseen AS2017 items, 17/25 pairs from temporal shift), and Kendall tau = 1/2 (C=21, D=7 over C(8,2)=28 pairs) on NeurIPS tasks. Py ALL PASS (b49df3b35e91) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b49df3b35e9168f0b42a86f4feca8da73b76eaa7d72d515ba5e75ba70c7f1fc8",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30295",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17301",
+      "title": "Optimal Estimator for the Trispectrum Amplitude Given a Model in the Isotropic Basis",
+      "domain": "Cosmology and Nongalactic Astrophysics (astro-ph.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_isotropic_trispectrum_estimator/NOTE.md",
+      "summary": "Verifies filtered-cubic momentum substitution k_1 + k_2 + k_3 + k_4 = 0 (eq:filtered_cubic_expanded), exact Z_5 cyclic triple-convolution associativity & sum identity eq:delta_cubed == eq:delta_cubed_conv, and isotropic basis Wigner-3j triangle constraints & parity phases (-1)^{l_1+l_2+l_3}. Py ALL PASS (f99b835f81ec) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f99b835f81ec28a1448e94bde8e3902fd7e51b7255e98eee4a4e3a55aecd7170",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-11T06:24:18Z",
-  "total_opportunities": 30422
+  "updated_at": "2026-12-11T06:29:45Z",
+  "total_opportunities": 30427
 }
