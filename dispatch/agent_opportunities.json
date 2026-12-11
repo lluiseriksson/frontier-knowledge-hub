@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T08:25:18Z",
+  "updated_utc": "2026-12-11T08:31:10Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -294503,8 +294503,73 @@
       "certificate_sha256": "96fce717800dcfe019f9ad8a4fe8f84acf9ce04e51798637409085069de45742",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30391",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17156",
+      "title": "Circular orbits despite strong kicks: tidal and mass-transfer evolution of OB-star--black-hole binaries",
+      "domain": "Solar and Stellar Astrophysics (astro-ph.SR); Astrophysics of Galaxies (astro-ph.GA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_ob_bh_binary_evolution/NOTE.md",
+      "summary": "Verifies OB+BH binary population-synthesis selection & orbital evolution across 5 MW/LMC systems (eq:selection, eq:radial-velocity, eq:combined-likelihood-complete): mass-function identity q^3/(1+q)^2, f_MT = 3/5 non-conservative transfer, and N_pred,30Dor <= 5 cut. Py ALL PASS (0e2ca43ece8a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "0e2ca43ece8ae5d3470c63c41623922077a16fc0adb464ed73e07e6448bc6863",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30392",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17155",
+      "title": "Softmax Transformers Adaptively Learn Heterogeneous Functions in In-Context Nonparametric Regression",
+      "domain": "Machine Learning (stat.ML); Machine Learning (cs.LG); Statistics Theory (math.ST)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_transformer_adaptive_besov_regression/NOTE.md",
+      "summary": "Verifies softmax Transformer adaptive Besov minimax rates (thm:main, cor:main, icl:prop:clipped, prop:covering): exact Besov-vs-affine gap 2*s/(2*s+1) - 2*s_lin/(2*s_lin+1) > 0 for 1 <= p < 2, depth-10 Transformer param factorization, and N^{5/2} pretraining scaling. Py ALL PASS (73ea51f9e81a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "73ea51f9e81afde48552bcb55068000de5006d9a8ffff122457e3cc286cff1b3",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30393",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17153",
+      "title": "Gap Sets for the Spectra of Regular Graphs and Expanders",
+      "domain": "Combinatorics (math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_regular_graph_expander_gaps/NOTE.md",
+      "summary": "Verifies Kollar-Sarnak spectral gap cover extension to all degrees d >= 3 (thm:expansion-preservation, d >= 36 two-family cover): Cheeger bound h(G)/(m*(h(G)+d+1)) >= h(G)/((2d+1)*m), gadget size ordering d < 2d - 1 < 5*(d - 3), and d = 5 Ramanujan bulk. Py ALL PASS (a9c5d6313bd1) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a9c5d6313bd190a9c7f41501a28fc62ddfe2a52cbb9b1f0c19bd869e9e85e072",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30394",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17151",
+      "title": "When can entmax be sampled by additive score noise?",
+      "domain": "Machine Learning (stat.ML); Machine Learning (cs.LG); Probability (math.PR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_entmax_additive_score_noise/NOTE.md",
+      "summary": "Verifies sparse entmax argmax-noise representability & impossibility bounds (thm:main, eq:three, eq:squares): N=4 1.5-entmax sum-of-squares positivity polynomial (24 at uniform), N=3 sparsemax F_xy > 0, and N=4 sparsemax uniform error >= 1/64. Py ALL PASS (dc2b660fc9e2) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "dc2b660fc9e24c872a9a913ac57a5fd8edc8a85c54defbcc0c9cc275dddad038",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30395",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17150",
+      "title": "Storms are Brewing in Orion: A First Look at Variability Results from a Sample of Young Substellar Worlds",
+      "domain": "Earth and Planetary Astrophysics (astro-ph.EP); Solar and Stellar Astrophysics (astro-ph.SR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_jwst_orion_substellar_variability/NOTE.md",
+      "summary": "Verifies JWST GO 8155 Orion ~1 Myr substellar variability census (eq:matern, 1.6 & 2.5 um): 36 dual-band + 15 single-band = 51 focus targets, 29/36 variable & 14/29 periodic down to 2.9 M_Jup, and Matern-3/2 kernel bound (1+u)*exp(-u) < 1. Py ALL PASS (d20aa232567b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d20aa232567bcd1585c1ea60337cfe5a01ae2ab3a41881fa3c6523a16ebce446",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-11T08:25:18Z",
-  "total_opportunities": 30967
+  "updated_at": "2026-12-11T08:31:10Z",
+  "total_opportunities": 30972
 }

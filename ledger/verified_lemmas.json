@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T08:25:18Z",
+  "updated_utc": "2026-12-11T08:31:10Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -653349,8 +653349,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "96fce717800dcfe019f9ad8a4fe8f84acf9ce04e51798637409085069de45742"
+    },
+    {
+      "id": "LEM-2026-12-11-628873117",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17156",
+      "name": "observed_ob_bh_system_count",
+      "statement": "Exact 5-system joint OB+BH likelihood census 2 + 3 = 5 uniting Milky Way (HD 130298, Cyg X-1) and LMC (VFTS 243, VFTS 812, LMC X-1) systems over Nat.",
+      "verifier": "contributions/2026-12-11_ob_bh_binary_evolution/verify_ob_bh_binary_evolution.py",
+      "lean_file": "contributions/2026-12-11_ob_bh_binary_evolution/ObBhBinaryEvolution.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0e2ca43ece8ae5d3470c63c41623922077a16fc0adb464ed73e07e6448bc6863"
+    },
+    {
+      "id": "LEM-2026-12-11-425030149",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17155",
+      "name": "besov_rate_difference_identity",
+      "statement": "Exact cleared Besov minimax rate advantage (2*s)*(2*sl + 1) - (2*sl)*(2*s + 1) = 2*(s - sl) over affine in-context estimators over Int.",
+      "verifier": "contributions/2026-12-11_transformer_adaptive_besov_regression/verify_transformer_adaptive_besov_regression.py",
+      "lean_file": "contributions/2026-12-11_transformer_adaptive_besov_regression/TransformerAdaptiveBesovRegression.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "73ea51f9e81afde48552bcb55068000de5006d9a8ffff122457e3cc286cff1b3"
+    },
+    {
+      "id": "LEM-2026-12-11-237759685",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17153",
+      "name": "gadget_sizes_ordered_d_ge_8",
+      "statement": "Exact gadget vertex ordering d < 2*d - 1 and 2*d - 1 < 5*(d - 3) across K_d, K_{d,d}-v, and K_5 box K_{d-3}-v for 8 <= d <= 35 over Nat.",
+      "verifier": "contributions/2026-12-11_regular_graph_expander_gaps/verify_regular_graph_expander_gaps.py",
+      "lean_file": "contributions/2026-12-11_regular_graph_expander_gaps/RegularGraphExpanderGaps.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a9c5d6313bd190a9c7f41501a28fc62ddfe2a52cbb9b1f0c19bd869e9e85e072"
+    },
+    {
+      "id": "LEM-2026-12-11-334957168",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17151",
+      "name": "sos_term_product_diff_sq_nonneg",
+      "statement": "Exact 1.5-entmax N=4 CDF sum-of-squares kernel nonnegativity 0 <= a * b * (a - b)^2 for nonnegative weights over Int (eq:squares).",
+      "verifier": "contributions/2026-12-11_entmax_additive_score_noise/verify_entmax_additive_score_noise.py",
+      "lean_file": "contributions/2026-12-11_entmax_additive_score_noise/EntmaxAdditiveScoreNoise.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "dc2b660fc9e24c872a9a913ac57a5fd8edc8a85c54defbcc0c9cc275dddad038"
+    },
+    {
+      "id": "LEM-2026-12-11-771943439",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17150",
+      "name": "dual_band_variable_partition",
+      "statement": "Exact JWST GO 8155 dual-band Orion substellar census 29 + 7 = 36 separating variable and non-variable targets over Nat.",
+      "verifier": "contributions/2026-12-11_jwst_orion_substellar_variability/verify_jwst_orion_substellar_variability.py",
+      "lean_file": "contributions/2026-12-11_jwst_orion_substellar_variability/JwstOrionSubstellarVariability.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d20aa232567bcd1585c1ea60337cfe5a01ae2ab3a41881fa3c6523a16ebce446"
     }
   ],
-  "updated_at": "2026-12-11T08:25:18Z",
-  "total_lemmas": 58633
+  "updated_at": "2026-12-11T08:31:10Z",
+  "total_lemmas": 58638
 }
