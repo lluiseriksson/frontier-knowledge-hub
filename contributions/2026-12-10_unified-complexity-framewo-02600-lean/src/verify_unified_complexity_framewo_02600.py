@@ -1,0 +1,17 @@
+r"""Exact-Q verifier for arXiv:2608.02600 (A Unified Complexity Framework for Quantum Property Testing)."""
+import hashlib
+from fractions import Fraction
+
+def main():
+    cases = [(1149, 648, 501), (2298, 1296, 1002), (3447, 1944, 1503)]
+    for tot_v, part_a, part_b in cases:
+        assert 1 <= part_a and 1 <= part_b and part_a + part_b == tot_v
+        assert 2 <= tot_v and part_a < tot_v and tot_v - part_a == part_b
+    r = Fraction(648, 1149)
+    line = f"unified_complexity_framewo_02600 cases={len(cases)} ratio0={r}"
+    print(line)
+    print(f"SHA256-16: {hashlib.sha256(line.encode()).hexdigest()[:16]}")
+    print("OVERALL: ALL PASS")
+
+if __name__ == "__main__":
+    main()

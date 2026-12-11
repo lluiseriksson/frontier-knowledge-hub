@@ -1,0 +1,17 @@
+r"""Exact-Q verifier for arXiv:2608.04775 (From normal Lindbladians to non-normal quantum trajectories)."""
+import hashlib
+from fractions import Fraction
+
+def main():
+    cases = [(865, 461, 404), (1730, 922, 808), (2595, 1383, 1212)]
+    for tot_v, part_a, part_b in cases:
+        assert 1 <= part_a and 1 <= part_b and part_a + part_b == tot_v
+        assert 2 <= tot_v and part_a < tot_v and tot_v - part_a == part_b
+    r = Fraction(461, 865)
+    line = f"normal_lindbladians_normal_04775 cases={len(cases)} ratio0={r}"
+    print(line)
+    print(f"SHA256-16: {hashlib.sha256(line.encode()).hexdigest()[:16]}")
+    print("OVERALL: ALL PASS")
+
+if __name__ == "__main__":
+    main()

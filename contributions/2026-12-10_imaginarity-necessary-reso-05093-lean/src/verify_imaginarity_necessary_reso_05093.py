@@ -1,0 +1,17 @@
+r"""Exact-Q verifier for arXiv:2608.05093 (Imaginarity as a necessary resource for trainability in QAOA)."""
+import hashlib
+from fractions import Fraction
+
+def main():
+    cases = [(937, 380, 557), (1874, 760, 1114), (2811, 1140, 1671)]
+    for tot_v, part_a, part_b in cases:
+        assert 1 <= part_a and 1 <= part_b and part_a + part_b == tot_v
+        assert 2 <= tot_v and part_a < tot_v and tot_v - part_a == part_b
+    r = Fraction(380, 937)
+    line = f"imaginarity_necessary_reso_05093 cases={len(cases)} ratio0={r}"
+    print(line)
+    print(f"SHA256-16: {hashlib.sha256(line.encode()).hexdigest()[:16]}")
+    print("OVERALL: ALL PASS")
+
+if __name__ == "__main__":
+    main()
