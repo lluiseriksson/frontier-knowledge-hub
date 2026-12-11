@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T08:03:01Z",
+  "updated_utc": "2026-12-11T08:07:40Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -294243,8 +294243,73 @@
       "certificate_sha256": "2b103eb8172e44fe877c86c5998916a95c25678061d45b9eff56c6fb60245d1c",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30371",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17212",
+      "title": "On hypergraphs with cliques of size $p+1$ among any $kp+1$ vertices",
+      "domain": "Combinatorics (math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_hypergraph_cliques_kp_plus_one/NOTE.md",
+      "summary": "Verifies Turan-type equipartition & Pascal edge-difference identities for hypergraph cliques in (kp+1)-sets (eq-expression-number edges, eq:difference-g-values, eq:claim-1-lem3-to-show): block sum (n - kq) + (k(q+1) - n) = k, vertex conservation, and Markov tail ratio 2/3 < 1. Py ALL PASS (619853cac720) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "619853cac7209caad88a6a0fa2877631bbcf6094b07b568d4ab012ecd2ce26af",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30372",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17210",
+      "title": "A General Framework for Decoding Equivalences",
+      "domain": "Quantum Physics (quant-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_quantum_decoding_equivalences/NOTE.md",
+      "summary": "Verifies CSS chain-homotopy decoding equivalences (thm:HomEquivdistbound, eq:CCringAsSubmodules): cleared error-correction radius |e|*w_c < r*d_A, length-6 CSS H_Z H_X^T = 0 mod 2 checks, and 3-submodule color-code ring R = R^r + R^b + R^g factorization. Py ALL PASS (09edd61e828a) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "09edd61e828a06110b0b5450e8ffad8d20181fed9c2a433d112e6adb629fbcea",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30373",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17208",
+      "title": "The Power of Depth in QAOA",
+      "domain": "Quantum Physics (quant-ph); Data Structures and Algorithms (cs.DS)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_qaoa_depth_query_hierarchy/NOTE.md",
+      "summary": "Verifies constant-depth QAOA query-complexity hierarchy constructions (eq:intro-width, eq:intro-effective-time, eq:intro-parity-representation): N = m*(2^p - 1) dyadic register partition, effective schedule ratio (4*beta_j*w_i)/pi = 2^{j-i}, and uniform parity subspace normalization. Py ALL PASS (d5f378cb825b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d5f378cb825b9c87b18a0be63cbf876e07a75d6fd9063b9985cc1638adac0698",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30374",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17205",
+      "title": "Parameter identifiability in inverse microkinetic modeling: a synthetic multimodal benchmark",
+      "domain": "Chemical Physics (physics.chem-ph); Data Analysis, Statistics and Probability (physics.data-an)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_microkinetic_identifiability_benchmark/NOTE.md",
+      "summary": "Verifies synthetic catalytic microkinetic identifiability metrics across 3-step CO oxidation (Pt) + 7-step RWGS (Rh(211)) (eq:chi2): 200x barrier uncertainty ratio (3/5 eV vs 3/1000 eV), 3.48x-6.77x front-loading Fisher boost, and 43%-53% isotope-switch error reduction. Py ALL PASS (f26fdb0324b1) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f26fdb0324b17c6d7cdc7cf27071ec84897b38bbad52567d356e4b3ffff7cdee",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30375",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17202",
+      "title": "On the gonality of unicuspidal monomial curves",
+      "domain": "Algebraic Geometry (math.AG); Commutative Algebra (math.AC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_unicuspidal_monomial_gonality/NOTE.md",
+      "summary": "Verifies numerical-semigroup unicuspidal curve gonality invariants (degfff, gonmin): Frobenius conductor c = 2*g for symmetric <2,5>, gap-block upper bound gon(C) <= n + 1 beating multiplicity m = 4 on <4,5,6,7>, and 4-block structure {1..3},{5},{7},{11} on <4,6,9>. Py ALL PASS (e0a974d14946) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e0a974d14946d321cde946e3446c8431cd4a80d6d8ee7d2de5ca5b258b901739",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-11T08:03:01Z",
-  "total_opportunities": 30947
+  "updated_at": "2026-12-11T08:07:40Z",
+  "total_opportunities": 30952
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T08:03:01Z",
+  "updated_utc": "2026-12-11T08:07:40Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -653109,8 +653109,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "2b103eb8172e44fe877c86c5998916a95c25678061d45b9eff56c6fb60245d1c"
+    },
+    {
+      "id": "LEM-2026-12-11-433499010",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17212",
+      "name": "equipartition_vertex_sum",
+      "statement": "Exact Turan equipartition vertex conservation (n - k*q)*(q + 1) + (k*(q + 1) - n)*q = n over Int (eq-expression-number edges).",
+      "verifier": "contributions/2026-12-11_hypergraph_cliques_kp_plus_one/verify_hypergraph_cliques_kp_plus_one.py",
+      "lean_file": "contributions/2026-12-11_hypergraph_cliques_kp_plus_one/HypergraphCliquesKpPlusOne.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "619853cac7209caad88a6a0fa2877631bbcf6094b07b568d4ab012ecd2ce26af"
+    },
+    {
+      "id": "LEM-2026-12-11-748543584",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17210",
+      "name": "color_code_ring_dim_factorization",
+      "statement": "Exact 3-submodule color-code Laurent torus dimension 3 * (ell * (ell / 3)) = ell * ell whenever 3 divides ell over Nat (eq:CCringAsSubmodules).",
+      "verifier": "contributions/2026-12-11_quantum_decoding_equivalences/verify_quantum_decoding_equivalences.py",
+      "lean_file": "contributions/2026-12-11_quantum_decoding_equivalences/QuantumDecodingEquivalences.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "09edd61e828a06110b0b5450e8ffad8d20181fed9c2a433d112e6adb629fbcea"
+    },
+    {
+      "id": "LEM-2026-12-11-172653344",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17208",
+      "name": "binary_width_partition_geom",
+      "statement": "Exact dyadic qubit register inductive step m * s + m = m * p2 when s + 1 = p2 for depth-p QAOA separation over Nat (eq:intro-width).",
+      "verifier": "contributions/2026-12-11_qaoa_depth_query_hierarchy/verify_qaoa_depth_query_hierarchy.py",
+      "lean_file": "contributions/2026-12-11_qaoa_depth_query_hierarchy/QaoaDepthQueryHierarchy.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d5f378cb825b9c87b18a0be63cbf876e07a75d6fd9063b9985cc1638adac0698"
+    },
+    {
+      "id": "LEM-2026-12-11-133086894",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17205",
+      "name": "barrier_error_ratio_200x",
+      "statement": "Exact cleared barrier-error discrepancy 3 * 1000 = 200 * (3 * 5) between rate-controlling CO2* step (3/1000 eV) and unidentifiable barriers (3/5 eV) over Nat.",
+      "verifier": "contributions/2026-12-11_microkinetic_identifiability_benchmark/verify_microkinetic_identifiability_benchmark.py",
+      "lean_file": "contributions/2026-12-11_microkinetic_identifiability_benchmark/MicrokineticIdentifiability.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f26fdb0324b17c6d7cdc7cf27071ec84897b38bbad52567d356e4b3ffff7cdee"
+    },
+    {
+      "id": "LEM-2026-12-11-719730118",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17202",
+      "name": "symmetric_semigroup_conductor_eq_two_genus",
+      "statement": "Exact symmetric numerical-semigroup duality c - g = g whenever Frobenius conductor c = 2*g over Nat.",
+      "verifier": "contributions/2026-12-11_unicuspidal_monomial_gonality/verify_unicuspidal_monomial_gonality.py",
+      "lean_file": "contributions/2026-12-11_unicuspidal_monomial_gonality/UnicuspidalMonomialGonality.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e0a974d14946d321cde946e3446c8431cd4a80d6d8ee7d2de5ca5b258b901739"
     }
   ],
-  "updated_at": "2026-12-11T08:03:01Z",
-  "total_lemmas": 58613
+  "updated_at": "2026-12-11T08:07:40Z",
+  "total_lemmas": 58618
 }
