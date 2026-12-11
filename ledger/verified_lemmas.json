@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-10T21:38:45Z",
+  "updated_utc": "2026-12-11T04:26:37Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -631909,8 +631909,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "8cb439d4eafb4c70c9c04d3d4ba27803157fa114e1ab4de9ee0a83ef09efe433"
+    },
+    {
+      "id": "LEM-2026-12-11-128046338",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.15417",
+      "name": "block_index_euclidean_reconstruct",
+      "statement": "Exact 2D rectangular block coordinate reconstruction ((a - 1) / bc)*bc + (a - 1) % bc = a - 1 for bc > 0 over Nat.",
+      "verifier": "contributions/2026-12-10_field_to_llm_spatial_interface/verify_field_to_llm_spatial_interface.py",
+      "lean_file": "contributions/2026-12-10_field_to_llm_spatial_interface/FieldToLlmSpatialInterface.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "00f46120d7448adee352bfff22ae416f884f6e5e5b1d909da2938c1f4e4f0a34"
+    },
+    {
+      "id": "LEM-2026-12-11-872033007",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.15416",
+      "name": "phase_min_length_exceeds_amp",
+      "statement": "Strict BO-FDTR minimum heater length ordering 4*mu < 10*mu for phase vs amplitude trends over Int.",
+      "verifier": "contributions/2026-12-10_line_heater_dimensional_heat_flow/verify_line_heater_dimensional_heat_flow.py",
+      "lean_file": "contributions/2026-12-10_line_heater_dimensional_heat_flow/LineHeaterDimensionalHeatFlow.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0a16ed591f3bffec0260c08fd843eaf52151dadd3fc06d53fc36512b799cdcd3"
+    },
+    {
+      "id": "LEM-2026-12-11-714249337",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.15415",
+      "name": "dual_core_amdahl_beats_single",
+      "statement": "Dual-core Amdahl speedup margin 0 < p - 2*d under ghost-IPC overhead 2*d < p over Int.",
+      "verifier": "contributions/2026-12-10_gluttony_hubris_multikernel_ipc/verify_gluttony_hubris_multikernel_ipc.py",
+      "lean_file": "contributions/2026-12-10_gluttony_hubris_multikernel_ipc/GluttonyHubrisMultikernelIpc.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c9869144b7939869ca4410213e6d884be2cf91bbec8f2930074968326c9b285f"
+    },
+    {
+      "id": "LEM-2026-12-11-663033280",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.15413",
+      "name": "overdamped_cooling_strictly_below_ep",
+      "statement": "Strict overdamped cooling turnover 2*g < r + (k - 2*g) above exceptional point 4*g < k over Int.",
+      "verifier": "contributions/2026-12-10_exceptional_point_sympathetic_cooling/verify_exceptional_point_sympathetic_cooling.py",
+      "lean_file": "contributions/2026-12-10_exceptional_point_sympathetic_cooling/ExceptionalPointSympatheticCooling.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a0212ad3514441d67ea4657aaa9eab1ddac1a860c4af7bb9e52db02a2b343677"
+    },
+    {
+      "id": "LEM-2026-12-11-705328661",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.15412",
+      "name": "cov_intersection_harmonic_lower",
+      "statement": "Exact Covariance Intersection lower bound inv_min <= pi*inv_t + (1 - pi)*inv_r for pi in [0, 1] over Int.",
+      "verifier": "contributions/2026-12-10_elstr_learning_self_tuning_regulator/verify_elstr_learning_self_tuning_regulator.py",
+      "lean_file": "contributions/2026-12-10_elstr_learning_self_tuning_regulator/ElstrLearningSelfTuningRegulator.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b7c4c592e6b45f71adcce589a7b585b1397cd2cae4d2923903b21572014dd3f9"
     }
   ],
-  "updated_at": "2026-12-10T21:38:45Z",
-  "total_lemmas": 56698
+  "updated_at": "2026-12-11T04:26:37Z",
+  "total_lemmas": 56703
 }
