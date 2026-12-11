@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T06:29:45Z",
+  "updated_utc": "2026-12-11T06:35:07Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -289263,8 +289263,73 @@
       "certificate_sha256": "f99b835f81ec28a1448e94bde8e3902fd7e51b7255e98eee4a4e3a55aecd7170",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30296",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17300",
+      "title": "Testing Milky Way Satellite Candidates Identified in Legacy Surveys Imaging with Gaia DR4 Proper Motions",
+      "domain": "Astrophysics of Galaxies (astro-ph.GA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_gaia_dr4_mw_satellites/NOTE.md",
+      "summary": "Verifies Gaia DR4 <=2/300 aperture false-positive criterion predicting 1760/2303 < 1 background match across 160 Legacy DR11 candidates (11/2303 = 0.48% held-out peak rate), 59/96 known-satellite & 3+2+3=8 candidate partitions, and new dwarf distances 81/68/10-14 kpc. Py ALL PASS (67f2cedd7d2e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "67f2cedd7d2ea6cbeda0301f5b3e542e6cacabfb0a6242500cd66d09abe0ac9d",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30297",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17299",
+      "title": "Connes-Stormer Bernoulli shifts of same entropy are isomorphic",
+      "domain": "Operator Algebras (math.OA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_connes_stormer_bernoulli/NOTE.md",
+      "summary": "Verifies exact dyadic Shannon entropy equivalence between 4-letter uniform (1/4)^4 and 5-letter (1/2, (1/8)^4) Connes-Stormer Bernoulli shifts (H = 2 bits) & product entropy additivity (cor:product), modular carry identity eq:mart & reset eq:reset, and Palm return weight eq:palm. Py ALL PASS (58bc82c9c538) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "58bc82c9c5388648ce5e1339790b178b8d2b016283dae31e9df0df61868f9321",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30298",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17297",
+      "title": "Gaussian Process Regression with Ordinal Mixed Inputs",
+      "domain": "Methodology (stat.ME); Machine Learning (stat.ML)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_ordinal_mixed_eiv_gp/NOTE.md",
+      "summary": "Verifies stick-breaking ordinal mass conservation t_k v_k + t_k(1 - v_k) = t_k = pi_k + pi_{k+1} & truncated interval equivalence (eq:threshold-gibbs-main), exact rational 2x2 Schur-complement GP posterior variance contraction (eq:surface-gp-conditional-app), and L2/L4 metric sandwich. Py ALL PASS (d86333375e21) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d86333375e21efcc4cdafa7eaadc30dafc5c4b9c9ed9ecf907186270aa4b0f29",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30299",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17296",
+      "title": "High-rate Quantum LDPC codes on a near-term shuttling spin-qubit processor under correlated noise",
+      "domain": "Quantum Physics (quant-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_shuttling_spin_qldpc_noise/NOTE.md",
+      "summary": "Verifies exact single-qubit Pauli twirl unit normalization q_I + sum q_a = 1 (eq:single-qubit-twirl) on (3,4,12)/13 & (5,12,13) Pythagorean triples, 54-dot shuttling layout 2x27/3x18 & 1/7 < 1/6 < 1/4 qLDPC rates, and 4x CPMG cubic variance drop (eq:cpmgvar). Py ALL PASS (a91da10f1deb) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a91da10f1debc2d1e7d92928145d8f54a769dce72eea1d5976445599714e27c7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30300",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17295",
+      "title": "The Circumbinary Disk of HD 34700A: III. Methanol and formaldehyde line detections",
+      "domain": "Earth and Planetary Astrophysics (astro-ph.EP); Astrophysics of Galaxies (astro-ph.GA); Solar and Stellar Astrophysics (astro-ph.SR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_hd34700a_methanol_formaldehyde/NOTE.md",
+      "summary": "Verifies 1 CH3OH + 3 p-H2CO + 2 = 6 ALMA Band 6 detections, H2CO column density log N_T = 13.6 +/- 0.2 ([67/5, 69/5]) at T_rot ~ 100 K, and CH3OH/H2CO abundance ratio 4.9^{+1.8}_{-1.3} remaining strictly above unity ([18/5, 67/10]) with N_T/Q cancellation. Py ALL PASS (1ec2a196a131) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "1ec2a196a131ca295a2672ae4a67fcf881764705133e70ff0fdeac886cdad16e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-11T06:29:45Z",
-  "total_opportunities": 30427
+  "updated_at": "2026-12-11T06:35:07Z",
+  "total_opportunities": 30432
 }

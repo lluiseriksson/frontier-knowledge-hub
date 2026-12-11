@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T06:29:45Z",
+  "updated_utc": "2026-12-11T06:35:07Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -642419,8 +642419,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "f99b835f81ec28a1448e94bde8e3902fd7e51b7255e98eee4a4e3a55aecd7170"
+    },
+    {
+      "id": "LEM-2026-12-11-714638822",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17300",
+      "name": "predicted_false_positives_lt_one",
+      "statement": "Exact Gaia DR4 background control bound 160 * 11 < 2303 proving < 1 expected false positive among 160 candidates over Nat.",
+      "verifier": "contributions/2026-12-11_gaia_dr4_mw_satellites/verify_gaia_dr4_mw_satellites.py",
+      "lean_file": "contributions/2026-12-11_gaia_dr4_mw_satellites/GaiaDr4MwSatellites.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "67f2cedd7d2ea6cbeda0301f5b3e542e6cacabfb0a6242500cd66d09abe0ac9d"
+    },
+    {
+      "id": "LEM-2026-12-11-217049165",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17299",
+      "name": "mart_euclid_carry_nat",
+      "statement": "Exact odometer division-carry identity (u + a) - ((u + a) % kn) = kn * ((u + a) / kn) over Nat.",
+      "verifier": "contributions/2026-12-11_connes_stormer_bernoulli/verify_connes_stormer_bernoulli.py",
+      "lean_file": "contributions/2026-12-11_connes_stormer_bernoulli/ConnesStormerBernoulli.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "58bc82c9c5388648ce5e1339790b178b8d2b016283dae31e9df0df61868f9321"
+    },
+    {
+      "id": "LEM-2026-12-11-678774250",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17297",
+      "name": "stick_breaking_pair_mass_conserved",
+      "statement": "Exact ordinal Gibbs stick-breaking pair mass conservation t*v + t*(1 - v) = t over Int.",
+      "verifier": "contributions/2026-12-11_ordinal_mixed_eiv_gp/verify_ordinal_mixed_eiv_gp.py",
+      "lean_file": "contributions/2026-12-11_ordinal_mixed_eiv_gp/OrdinalMixedEivGp.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d86333375e21efcc4cdafa7eaadc30dafc5c4b9c9ed9ecf907186270aa4b0f29"
+    },
+    {
+      "id": "LEM-2026-12-11-952151552",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17296",
+      "name": "twirl_normalization_identity",
+      "statement": "Exact single-qubit Pauli twirl conservation cs2*r2 + (tx2+ty2+tz2)*sn2 = r2 when sum t_a^2 = r2 and cs2+sn2 = 1 over Int.",
+      "verifier": "contributions/2026-12-11_shuttling_spin_qldpc_noise/verify_shuttling_spin_qldpc_noise.py",
+      "lean_file": "contributions/2026-12-11_shuttling_spin_qldpc_noise/ShuttlingSpinQldpcNoise.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a91da10f1debc2d1e7d92928145d8f54a769dce72eea1d5976445599714e27c7"
+    },
+    {
+      "id": "LEM-2026-12-11-847441420",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17295",
+      "name": "abundance_ratio_above_unity_lower",
+      "statement": "Exact 1-sigma lower bound confirmation 49 - 13 > 10 showing CH3OH/H2CO exceeds 1.0 across uncertainty over Nat.",
+      "verifier": "contributions/2026-12-11_hd34700a_methanol_formaldehyde/verify_hd34700a_methanol_formaldehyde.py",
+      "lean_file": "contributions/2026-12-11_hd34700a_methanol_formaldehyde/Hd34700aMethanolFormaldehyde.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "1ec2a196a131ca295a2672ae4a67fcf881764705133e70ff0fdeac886cdad16e"
     }
   ],
-  "updated_at": "2026-12-11T06:29:45Z",
-  "total_lemmas": 57648
+  "updated_at": "2026-12-11T06:35:07Z",
+  "total_lemmas": 57653
 }
