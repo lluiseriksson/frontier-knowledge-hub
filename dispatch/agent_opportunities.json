@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T07:29:07Z",
+  "updated_utc": "2026-12-11T07:34:34Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -293853,8 +293853,73 @@
       "certificate_sha256": "e9c796647aa0d737a40b376290b3fd4467b94b45a267438ffb5ce9bbf76c7cfe",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30341",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17245",
+      "title": "Reconfiguration of acyclic sets in tournaments",
+      "domain": "Combinatorics (math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_tournament_acyclic_reconfiguration/NOTE.md",
+      "summary": "Verifies tournament acyclic-set reconfiguration combinatorics: C_5^(1,2) regular tournament acyclic-3 enumeration (5 triples, 0 quads) & n(n-1)/2 arc count, E1/E2/E3 vertex-doubling TAR gadget conservation (C(8,2) = 28 arcs), and transitive tripartition 3*max(|X+Y|, |Y+Z|, |Z+X|) >= 2*n. Py ALL PASS (3f1350c7a015) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "3f1350c7a015d9bf5d2acb625f87d577efab0759777ac8a463f01f959178ac73",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30342",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17244",
+      "title": "Local-global properties of the Dilworth number",
+      "domain": "Commutative Algebra (math.AC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_local_global_dilworth_number/NOTE.md",
+      "summary": "Verifies local-global Dilworth dichotomy mu*(M) = rk_A(M) + 1 vs mu_*(M) = rk_A(M) over nonfactorial Dedekind domains (thm:connected, lem:dimred), short-exact-sequence subadditivity mu*(E) <= mu*(M) + mu*(N) (lem:add), product-ring max formula, and Forster-Swan dim <= 1 bounds. Py ALL PASS (867dcf225c7d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "867dcf225c7db082b0a91fe4b123c8a3a9b4a6940794e696ec3d8f8982f6425c",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30343",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17243",
+      "title": "Parallel embedding for efficient magic in high-rate qLDPC codes",
+      "domain": "Quantum Physics (quant-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_parallel_qldpc_magic_embedding/NOTE.md",
+      "summary": "Verifies parallel magic-code embedding bounds m * n_Q <= n, m <= k & d_esc <= d_Q (eq:embedding_packing_bound), commuting tricycle CSS orthogonality H_X H_Z^T = 0 mod 2 & 9x11 HGP checks, depolarizing normalization (eq:depol), and 8x spacetime / 40x logical error savings. Py ALL PASS (31ffb061d839) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "31ffb061d839185435f17459cbf0fd72b47814910b860ac7994b355ca0c81145",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30344",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17242",
+      "title": "The source of the Riemann xi-function",
+      "domain": "Number Theory (math.NT); Functional Analysis (math.FA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_riemann_xi_source_de_branges/NOTE.md",
+      "summary": "Verifies Lagarias-Weil canonical de Branges ODE system for the Riemann xi-function (eq_103, eq_110): symplectic matrix J^2 = -I_2 & det(J) = 1, unimodular Hamiltonian H(a) = diag(gamma^-1, gamma) with Tr(J H) = 0, SL(2) invariance of det(U_a [v1, v2]), and Hermite-Biehler slice 4*A*B. Py ALL PASS (b75db7f05ae9) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b75db7f05ae9d79a1a19a33b60294d14c668fcc441e48c08f72c44ed1f9560f9",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30345",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17241",
+      "title": "FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning",
+      "domain": "Artificial Intelligence (cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_fm_pochi_32b_imo_medalist/NOTE.md",
+      "summary": "Verifies FM-Pochi-32B competition benchmarks (21/42 = 1/2 on IMO 2026 beating 16/42 Bronze via full credit on P1/P4/P5, and 28/42 = 2/3 on IMO 2025 Silver), SFT compute identity (22.3B / (133k * 3600) in (46, 47) h & 64-H200 ~3,000 GPU-h), and attention-sink denominator subunity. Py ALL PASS (a948fe764636) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a948fe764636b4ac03ea4d252d4ccbae6d1aa37ffbb17757ef7e6109f38403cc",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-11T07:29:07Z",
-  "total_opportunities": 30917
+  "updated_at": "2026-12-11T07:34:34Z",
+  "total_opportunities": 30922
 }

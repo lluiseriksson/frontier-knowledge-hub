@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T07:29:07Z",
+  "updated_utc": "2026-12-11T07:34:34Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -652749,8 +652749,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "e9c796647aa0d737a40b376290b3fd4467b94b45a267438ffb5ce9bbf76c7cfe"
+    },
+    {
+      "id": "LEM-2026-12-11-263795079",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17245",
+      "name": "tripartition_pair_lower_bound",
+      "statement": "Exact Liu tripartition identity 2*(x + y + z) = (x + y) + (y + z) + (z + x) proving two-part transitive subset sum >= ceil(2n/3) over Nat (thm:liu).",
+      "verifier": "contributions/2026-12-11_tournament_acyclic_reconfiguration/verify_tournament_acyclic_reconfiguration.py",
+      "lean_file": "contributions/2026-12-11_tournament_acyclic_reconfiguration/TournamentAcyclicReconfiguration.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3f1350c7a015d9bf5d2acb625f87d577efab0759777ac8a463f01f959178ac73"
+    },
+    {
+      "id": "LEM-2026-12-11-559545401",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17244",
+      "name": "product_ring_max_vs_sum",
+      "statement": "Exact product-ring Dilworth inequality max(a, b) <= a + b bounding decomposed module generators over Nat (prop:product-special-ranks).",
+      "verifier": "contributions/2026-12-11_local_global_dilworth_number/verify_local_global_dilworth_number.py",
+      "lean_file": "contributions/2026-12-11_local_global_dilworth_number/LocalGlobalDilworthNumber.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "867dcf225c7db082b0a91fe4b123c8a3a9b4a6940794e696ec3d8f8982f6425c"
+    },
+    {
+      "id": "LEM-2026-12-11-651217834",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17243",
+      "name": "tricycle_css_orthogonality_mod2",
+      "statement": "Exact tricycle CSS parity commutativity (a*c + c*a) % 2 = 0 ensuring H_X * H_Z^T = 0 mod 2 for commuting circulant polynomials over Nat.",
+      "verifier": "contributions/2026-12-11_parallel_qldpc_magic_embedding/verify_parallel_qldpc_magic_embedding.py",
+      "lean_file": "contributions/2026-12-11_parallel_qldpc_magic_embedding/ParallelQldpcMagicEmbedding.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "31ffb061d839185435f17459cbf0fd72b47814910b860ac7994b355ca0c81145"
+    },
+    {
+      "id": "LEM-2026-12-11-407009510",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17242",
+      "name": "symplectic_bilinear_sl2_invariance",
+      "statement": "Exact symplectic transfer identity (u11*x1+u12*y1)*(u21*x2+u22*y2) - (u21*x1+u22*y1)*(u11*x2+u12*y2) = det(U)*(x1*y2 - y1*x2) over Int (eq_108).",
+      "verifier": "contributions/2026-12-11_riemann_xi_source_de_branges/verify_riemann_xi_source_de_branges.py",
+      "lean_file": "contributions/2026-12-11_riemann_xi_source_de_branges/RiemannXiSourceDeBranges.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b75db7f05ae9d79a1a19a33b60294d14c668fcc441e48c08f72c44ed1f9560f9"
+    },
+    {
+      "id": "LEM-2026-12-11-531280374",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17241",
+      "name": "attention_sink_weight_subunity",
+      "statement": "Exact attention-sink strict subunity sum_a < exp(s) + sum_a when exp(s) > 0 and weights >= 0 over Int (eq:sink).",
+      "verifier": "contributions/2026-12-11_fm_pochi_32b_imo_medalist/verify_fm_pochi_32b_imo_medalist.py",
+      "lean_file": "contributions/2026-12-11_fm_pochi_32b_imo_medalist/FmPochi32BImoMedalist.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a948fe764636b4ac03ea4d252d4ccbae6d1aa37ffbb17757ef7e6109f38403cc"
     }
   ],
-  "updated_at": "2026-12-11T07:29:07Z",
-  "total_lemmas": 58583
+  "updated_at": "2026-12-11T07:34:34Z",
+  "total_lemmas": 58588
 }
