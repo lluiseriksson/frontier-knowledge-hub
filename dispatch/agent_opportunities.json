@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T07:45:50Z",
+  "updated_utc": "2026-12-11T07:51:26Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -294048,8 +294048,73 @@
       "certificate_sha256": "80fc10795771d0146b986ca00deef507a7f7fd542b4860b0517f4c88bfc4ce40",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30356",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17229",
+      "title": "A Judge Is All You Need: Adding Control to Editing Models without Paired Data",
+      "domain": "Computer Vision and Pattern Recognition (cs.CV); Graphics (cs.GR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_judge_control_editing_models/NOTE.md",
+      "summary": "Verifies judge-guided unpaired controllable image editing objectives (eq:total, eq:localizing, eq:relighting, eq:reposing, eq:reframing): mask partition |Omega_1| + |Omega_0|, SO(3) trace cosine bracket (tr(R) - 1)/2 in [-1, 1], and 4-modality marginal convexity. Py ALL PASS (a36295e15325) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "a36295e1532587812d339d4a339c5493e729800331d5f7866f3028456e0d1297",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30357",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17228",
+      "title": "AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems",
+      "domain": "Machine Learning (cs.LG); Artificial Intelligence (cs.AI); Multiagent Systems (cs.MA); Software Engineering (cs.SE)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_agentopt_cc_gittins_pareto/NOTE.md",
+      "summary": "Verifies AgentOpt v0.2 Cost-Coupled Gittins (CC-Gittins) Pareto assignment optimization: 41^2 = 1,681 multi-role search space over 8 benchmarks x 20 seeds = 160 runs, and 30% eval checkpoint yielding 82-100% precision & 65-100% recall. Py ALL PASS (fce77b043002) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "fce77b0430020ba528f3a1aef7c316a6cec3718bd54dc96d0d856d3e71fedcfd",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30358",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17227",
+      "title": "The numerical optimizer's ADAM",
+      "domain": "Optimization and Control (math.OC)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_noah_newton_adam_hessian/NOTE.md",
+      "summary": "Verifies NOAH (Numerical Optimizer's ADAM with Hessian) exact linear algebra (eq:musig, eq:shifted-factor, eq:experiment-objective): exact EMA sum (1-alpha)*sum alpha^{k-j} = 1 - alpha^k, SPD coercion (R+R^T)/2 >= lambda I, and O(n) tridiagonal nnz bounds. Py ALL PASS (f5ab199797f8) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f5ab199797f8bc5a851ae925471235f797103ea048cc5eaae22319213654ed90",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30359",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17226",
+      "title": "Self-similar solutions and asymptotic behaviour for anisotropic diffusion in the mixed regime",
+      "domain": "Analysis of PDEs (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_anisotropic_mixed_diffusion_ssfs/NOTE.md",
+      "summary": "Verifies mixed-regime anisotropic porous-medium self-similar exponents (H1, H2, H3, alfa, ai): L^1 mass conservation sum_{i=1}^N sigma_i = 1 guaranteeing sum a_i = alpha, critical mass positivity N*(m_bar - 1) + 2 > 0, and H3 positivity sigma_i > 0. Py ALL PASS (8fda8b9949be) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "8fda8b9949be482cf62bf00432e3c7889eb3116a58a6ad17fa8b99045effbaab",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30360",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17225",
+      "title": "Projectable connections",
+      "domain": "Differential Geometry (math.DG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_projectable_connections_foliations/NOTE.md",
+      "summary": "Verifies torsion-free V-projectable connection geometry (lem:lccoo, eq:dch, thm:trodc): Christoffel symmetry & leaf-independence d_alpha Gamma^k_{ij} = 0, flat normal connection R^perp = 0, and codimension-1 all-compact vs all-noncompact leaf dichotomy. Py ALL PASS (c1eb43a4c161) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c1eb43a4c16121ba0fb7e116a5fd247e959efe637f60ab0f3b356d42a6623543",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-11T07:45:50Z",
-  "total_opportunities": 30932
+  "updated_at": "2026-12-11T07:51:26Z",
+  "total_opportunities": 30937
 }

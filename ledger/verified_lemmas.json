@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T07:45:50Z",
+  "updated_utc": "2026-12-11T07:51:26Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -652929,8 +652929,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "80fc10795771d0146b986ca00deef507a7f7fd542b4860b0517f4c88bfc4ce40"
+    },
+    {
+      "id": "LEM-2026-12-11-466754816",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17229",
+      "name": "rotation_trace_bounds_cleared",
+      "statement": "Exact SO(3) trace bracket -2 <= tr(R) - 1 <= 2 ensuring geodesic framing angle cos(theta) = (tr(R) - 1)/2 stays in [-1, 1] over Int (eq:reframing).",
+      "verifier": "contributions/2026-12-11_judge_control_editing_models/verify_judge_control_editing_models.py",
+      "lean_file": "contributions/2026-12-11_judge_control_editing_models/JudgeControlEditingModels.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a36295e1532587812d339d4a339c5493e729800331d5f7866f3028456e0d1297"
+    },
+    {
+      "id": "LEM-2026-12-11-978410720",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17228",
+      "name": "f1_exceeds_seven_tenths_cleared",
+      "statement": "Exact cleared F1 lower bound 7 * (82 + 65) < 10 * (2 * 82 * 65) proving empirical reference Pareto F1 > 0.7 at 30% evaluation budget over Nat.",
+      "verifier": "contributions/2026-12-11_agentopt_cc_gittins_pareto/verify_agentopt_cc_gittins_pareto.py",
+      "lean_file": "contributions/2026-12-11_agentopt_cc_gittins_pareto/AgentOptCcGittinsPareto.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "fce77b0430020ba528f3a1aef7c316a6cec3718bd54dc96d0d856d3e71fedcfd"
+    },
+    {
+      "id": "LEM-2026-12-11-859340841",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17227",
+      "name": "tridiagonal_nnz_le_dense_one",
+      "statement": "Exact O(n) tridiagonal vs dense preconditioner storage domination 3 * n - 2 <= n * n for all n >= 2 over Nat (NOAH sparse Hessian factorization).",
+      "verifier": "contributions/2026-12-11_noah_newton_adam_hessian/verify_noah_newton_adam_hessian.py",
+      "lean_file": "contributions/2026-12-11_noah_newton_adam_hessian/NoahNewtonAdamHessian.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f5ab199797f8bc5a851ae925471235f797103ea048cc5eaae22319213654ed90"
+    },
+    {
+      "id": "LEM-2026-12-11-431219402",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17226",
+      "name": "sigma_sum_conservation_three",
+      "statement": "Exact cleared 3D anisotropic SSFS mass conservation (2 + s - 3*m1) + (2 + s - 3*m2) + (2 + s - 3*m3) = 6 for s = m1 + m2 + m3 over Int (ai).",
+      "verifier": "contributions/2026-12-11_anisotropic_mixed_diffusion_ssfs/verify_anisotropic_mixed_diffusion_ssfs.py",
+      "lean_file": "contributions/2026-12-11_anisotropic_mixed_diffusion_ssfs/AnisotropicMixedDiffusionSsfs.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "8fda8b9949be482cf62bf00432e3c7889eb3116a58a6ad17fa8b99045effbaab"
+    },
+    {
+      "id": "LEM-2026-12-11-195405091",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17225",
+      "name": "vertical_rank_identity",
+      "statement": "Exact horizontal codimension plus vertical leaf rank conservation d + (n - d) = n for any foliation of codimension d <= n over Nat.",
+      "verifier": "contributions/2026-12-11_projectable_connections_foliations/verify_projectable_connections_foliations.py",
+      "lean_file": "contributions/2026-12-11_projectable_connections_foliations/ProjectableConnectionsFoliations.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c1eb43a4c16121ba0fb7e116a5fd247e959efe637f60ab0f3b356d42a6623543"
     }
   ],
-  "updated_at": "2026-12-11T07:45:50Z",
-  "total_lemmas": 58598
+  "updated_at": "2026-12-11T07:51:26Z",
+  "total_lemmas": 58603
 }
