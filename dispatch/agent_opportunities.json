@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T07:51:26Z",
+  "updated_utc": "2026-12-11T07:56:34Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -294113,8 +294113,73 @@
       "certificate_sha256": "c1eb43a4c16121ba0fb7e116a5fd247e959efe637f60ab0f3b356d42a6623543",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30361",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17224",
+      "title": "MatterGen2: Inverse design of inorganic materials with up to 100 atoms",
+      "domain": "Materials Science (cond-mat.mtrl-sci); Artificial Intelligence (cs.AI); Machine Learning (cs.LG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_mattergen2_inverse_inorganic_design/NOTE.md",
+      "summary": "Verifies MatterGen2 crystal diffusion design constraints (eq:mg2-step-budget, eq:mg2-batch-limits, eq:dielectric-ft-thresholds, eq:dielectric-ft-replay): N_max <= 100 step schedule K in {250, 500, 750}, joint dielectric threshold E_g >= 3 eV, kappa >= 30 & E_g * kappa >= 210 eV, and 260 inverse targets. Py ALL PASS (3e0e579c92ca) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "3e0e579c92ca7bf3f97bc4b76230997dfa15920fe064de3837c62fa7acb8f0ac",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30362",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17222",
+      "title": "Stellar streams as a way to classify the tiniest satellites of the Milky Way",
+      "domain": "Astrophysics of Galaxies (astro-ph.GA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_u1_umaiii_stellar_stream/NOTE.md",
+      "summary": "Verifies UNIONS1/Ursa Major III N-body tidal-stream scaling (eq:tid_rad, IMF breakpoints, v_kick fallback): cleared Jacobi tidal law 2 * r_t^3 * V_G^2 = G * M_c * R_G^2, 30% MW+LMC mass-threshold reduction, and >= 2,600 M_sun / >= 80 stream stars within +/- 3 deg. Py ALL PASS (ecbf1c989f20) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ecbf1c989f2064aacf8ba236d7414f132f2f5e7f9574dc67e7d46fe0fabc1162",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30363",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17221",
+      "title": "Tilted-Vat Photopolymerization for High-Density Heterogeneous Lattice Architectures with Functional Integration",
+      "domain": "Applied Physics (physics.app-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_tilted_vat_photopolymerization_lattices/NOTE.md",
+      "summary": "Verifies t-VPP high-density lattice geometry & trapped-resin suppression: 2-pixel 40 um lateral pores & 20 um vertical gaps above 50% relative density (23/27 & 19/27 voxel cells) and tilted-drain dose staying strictly below the cure threshold. Py ALL PASS (9b58b2c84888) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "9b58b2c848888e68c7bd5d9e8167317cf239b67026b51a6c5680bcb279f37da1",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30364",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17220",
+      "title": "Pathwise nonuniqueness among nonnegative solutions to the density SPDE of super-Brownian motion",
+      "domain": "Probability (math.PR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_super_brownian_spde_nonuniqueness/NOTE.md",
+      "summary": "Verifies super-Brownian density SPDE nonuniqueness mechanics (thm:main, eq:sigma, eq:intro-sep): tent profile L^1 normalization on [-1, 1], completing-the-square identity (sigma_eta + sqrt(eta))^2 = z + eta, and zero-sum symmetric drift coupling over [1, 3] x [-3, 3]. Py ALL PASS (2587afa3e99f) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "2587afa3e99f41b9d24b96622320e7912fbe42addcb1fb2309454d1926ee2d5f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30365",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17219",
+      "title": "A Bridging Identity Between the Group Fourier Transform and the Strichartz Fourier Transform on the Heisenberg Group",
+      "domain": "Classical Analysis and ODEs (math.CA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_heisenberg_gft_sft_bridge/NOTE.md",
+      "summary": "Verifies Heisenberg GFT-SFT Weyl bridging identities (thm:weylbridge, eq:weylplancherel, R_k): spectral projection P_k idempotence & orthogonality, Landau ray progression tau = (2k + n)*|lam|, and symplectic twisted-convolution skew-symmetry. Py ALL PASS (79939c992968) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "79939c992968936e81e08dd79fbd0590dd3e0a4941908ed6d16b760d40c23dc9",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-11T07:51:26Z",
-  "total_opportunities": 30937
+  "updated_at": "2026-12-11T07:56:34Z",
+  "total_opportunities": 30942
 }
