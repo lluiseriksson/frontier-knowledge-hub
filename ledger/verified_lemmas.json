@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T05:38:40Z",
+  "updated_utc": "2026-12-11T05:48:42Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -641999,8 +641999,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "ffedf9d5251b826269e3757e08ef3934babfe236e57a4bc4f53c5f1b9e6dc1ca"
+    },
+    {
+      "id": "LEM-2026-12-11-272124207",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17342",
+      "name": "student_t_variance_sum_identity",
+      "statement": "Exact Student-t empirical variance identity (x1 - mu)^2 + (x2 - mu)^2 = x1^2 + x2^2 - 2*mu^2 for 2*mu = x1 + x2 over Int.",
+      "verifier": "contributions/2026-12-11_mage_accidental_rulers/verify_mage_accidental_rulers.py",
+      "lean_file": "contributions/2026-12-11_mage_accidental_rulers/MageAccidentalRulers.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "06bfbbea4ada773ff1d8296f8346596e69d20148f033829a99eb5c6fba774e34"
+    },
+    {
+      "id": "LEM-2026-12-11-949787422",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17341",
+      "name": "antistokes_energy_deficit_identity",
+      "statement": "Exact exciton anti-Stokes energy conservation e_exc = e_pump + delta -> e_exc - e_pump = delta over Int.",
+      "verifier": "contributions/2026-12-11_nanocavity_trion_antistokes/verify_nanocavity_trion_antistokes.py",
+      "lean_file": "contributions/2026-12-11_nanocavity_trion_antistokes/NanocavityTrionAntistokes.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "773dd4d3797b39428ddc4abe55d58d43e44088f70c14f52aa5242cad9d2e6e65"
+    },
+    {
+      "id": "LEM-2026-12-11-174432813",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17340",
+      "name": "hirshfeld_charge_conservation_two",
+      "statement": "Exact two-atom Hirshfeld partial-charge conservation (z1 - n1) + (z2 - n2) = (z1 + z2) - (n1 + n2) over Int.",
+      "verifier": "contributions/2026-12-11_rhover_electron_density/verify_rhover_electron_density.py",
+      "lean_file": "contributions/2026-12-11_rhover_electron_density/RhoverElectronDensity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "92ff8df3e887b100dd87ae7a5aa733c91defff3ac7d3b0647116ff47ffe85a01"
+    },
+    {
+      "id": "LEM-2026-12-11-703884650",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17339",
+      "name": "tr3_tr7_dimension_identity",
+      "statement": "Exact Tverberg ambient-dimension reduction identity (r-2)*((r-1)*(d+1)+1)-1 = (r-1)*(d+1)+((r-1)*(d+1)+1)*(r-3) over Int.",
+      "verifier": "contributions/2026-12-11_exact_tverberg_caratheodory/verify_exact_tverberg_caratheodory.py",
+      "lean_file": "contributions/2026-12-11_exact_tverberg_caratheodory/ExactTverbergCaratheodory.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2d14cb8ecd8be94782b6455aca3b534a9745db5413f93c059ac07511c5ce82e7"
+    },
+    {
+      "id": "LEM-2026-12-11-730853738",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17338",
+      "name": "two_state_contraction_factor",
+      "statement": "Exact Dobrushin simplex contraction difference (p*x1 + (1-p)*x2) - (q*x1 + (1-q)*x2) = (p-q)*(x1-x2) over Int.",
+      "verifier": "contributions/2026-12-11_cut_and_paste_gaussian_cutoff/verify_cut_and_paste_gaussian_cutoff.py",
+      "lean_file": "contributions/2026-12-11_cut_and_paste_gaussian_cutoff/CutAndPasteGaussianCutoff.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "168655b3070c2c580f88cd7df9e074369cb6c686e960b3e11bf8a5aea71657df"
     }
   ],
-  "updated_at": "2026-12-11T05:38:40Z",
-  "total_lemmas": 57613
+  "updated_at": "2026-12-11T05:48:42Z",
+  "total_lemmas": 57618
 }

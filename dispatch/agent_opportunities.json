@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T05:38:40Z",
+  "updated_utc": "2026-12-11T05:48:42Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -288808,8 +288808,73 @@
       "certificate_sha256": "ffedf9d5251b826269e3757e08ef3934babfe236e57a4bc4f53c5f1b9e6dc1ca",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30261",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17342",
+      "title": "MAGE: Metric Agentic Geometry Estimation using Accidental Rulers",
+      "domain": "Computer Vision and Pattern Recognition (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_mage_accidental_rulers/NOTE.md",
+      "summary": "Verifies accidental-ruler support extent interval [-3/20 y, 23/20 y] (eq:supp-extent) with 13/10 y span & 1/2 y midpoint, exact Student-t sample mean/variance/DOF nu = M - 1 identities, and convex loss weight bounds [w_min, 1] + 24.2% AbsRel reduction across 100K/2.3M curated frames. Py ALL PASS (06bfbbea4ada) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "06bfbbea4ada773ff1d8296f8346596e69d20148f033829a99eb5c6fba774e34",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30262",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17341",
+      "title": "Nanocavity-enabled anti-Stokes initialisation of trions in quantum dots",
+      "domain": "Mesoscale and Nanoscale Physics (cond-mat.mes-hall); Materials Science (cond-mat.mtrl-sci); Optics (physics.optics); Quantum Physics (quant-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_nanocavity_trion_antistokes/NOTE.md",
+      "summary": "Verifies sub-gap anti-Stokes detuning up to 400 meV & surface-state resonance at 360 meV (< 400 meV) above Stokes PL, linear pump-power 2x scaling vs 4x two-photon discrimination, and prompt decay rate / bright-dim probability gating. Py ALL PASS (773dd4d3797b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "773dd4d3797b39428ddc4abe55d58d43e44088f70c14f52aa5242cad9d2e6e65",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30263",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17340",
+      "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
+      "domain": "Chemical Physics (physics.chem-ph); Machine Learning (cs.LG); Biomolecules (q-bio.BM)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_rhover_electron_density/NOTE.md",
+      "summary": "Verifies RhoVER density+gradient loss L(rho, rho~) + 1/10 L(grad rho, grad rho~) (eq:loss) & Hirshfeld partition-of-unity total-charge conservation, NMAE positive-weight scale invariance (eq:nmae), and quantum/molecular virial kinetic relation 2 T = -sum x_k . F_k. Py ALL PASS (92ff8df3e887) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "92ff8df3e887b100dd87ae7a5aa733c91defff3ac7d3b0647116ff47ffe85a01",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30264",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17339",
+      "title": "Exact Tverberg Partitions and Colorful Caratheodory in Polynomial Time",
+      "domain": "Data Structures and Algorithms (cs.DS)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_exact_tverberg_caratheodory/NOTE.md",
+      "summary": "Verifies general-(d,r) Tverberg threshold n0 = (r - 1)(d + 1) + 1 (eq:intro-threshold) & lifted ambient dimension equivalence N = (r - 2)n0 - 1 = D + (D + 1)(r - 3) (eq:TR3/eq:TR7), explicit exact rational Tverberg certificate (d=2, r=3), and eq:TR1 split-decoder height cancellations + Monte Carlo error boost. Py ALL PASS (2d14cb8ecd8b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "2d14cb8ecd8be94782b6455aca3b534a9745db5413f93c059ac07511c5ce82e7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30265",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17338",
+      "title": "Gaussian limit profiles for cut-and-paste processes",
+      "domain": "Probability (math.PR); Combinatorics (math.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_cut_and_paste_gaussian_cutoff/NOTE.md",
+      "summary": "Verifies cut-and-paste random matrix product transpose reversal Q_2 = S_2^T S_1^T & simplex diameter contraction, exact rational Bose-Einstein Markov chain reversibility pi_BE(x) K_BE(x, y) = pi_BE(y) K_BE(y, x) on [2]^3, and matrix-moment variance identity E[Z^2] - E[Z]^2 >= 0. Py ALL PASS (168655b3070c) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "168655b3070c2c580f88cd7df9e074369cb6c686e960b3e11bf8a5aea71657df",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-11T05:38:40Z",
-  "total_opportunities": 30392
+  "updated_at": "2026-12-11T05:48:42Z",
+  "total_opportunities": 30397
 }
