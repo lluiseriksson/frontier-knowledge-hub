@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T08:31:10Z",
+  "updated_utc": "2026-12-11T08:37:27Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -653409,8 +653409,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "d20aa232567bcd1585c1ea60337cfe5a01ae2ab3a41881fa3c6523a16ebce446"
+    },
+    {
+      "id": "LEM-2026-12-11-252060772",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17147",
+      "name": "lax_matrix_det_independent_of_b",
+      "statement": "Exact Riccati Lax operator determinant b*(-b) - 1*(-(b^2 + z)) = z independent of Darboux shift parameter b over Int (eq:ode).",
+      "verifier": "contributions/2026-12-11_white_noise_kdv_mixing/verify_white_noise_kdv_mixing.py",
+      "lean_file": "contributions/2026-12-11_white_noise_kdv_mixing/WhiteNoiseKdvMixing.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c841c9835d1009f0d052612d36e9173b2b0c70ce39fc79aa0c73216b795ddb69"
+    },
+    {
+      "id": "LEM-2026-12-11-357897802",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17145",
+      "name": "ex_denominator_simplification",
+      "statement": "Exact QKD X-basis detector denominator collapse ((1-r2)^2 + (1-r2)*r2) + ((1-r1)*r1 + (1-r1)^2) = (1-r2) + (1-r1) over Int (eq:E_x).",
+      "verifier": "contributions/2026-12-11_integrated_photonic_qkd_security/verify_integrated_photonic_qkd_security.py",
+      "lean_file": "contributions/2026-12-11_integrated_photonic_qkd_security/IntegratedPhotonicQkdSecurity.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "5e64a44c3f2bf2ad64dc03946a7b30bbbc780bee992c255798d5f1c11b54a54a"
+    },
+    {
+      "id": "LEM-2026-12-11-814912611",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17142",
+      "name": "norm_poly_telescoping",
+      "statement": "Exact pro-p norm polynomial telescoping identity (x - 1) * (1 + x + x*x) = m - 1 for m = x^3 over Int (eq:full).",
+      "verifier": "contributions/2026-12-11_periodic_profinite_exponent/verify_periodic_profinite_exponent.py",
+      "lean_file": "contributions/2026-12-11_periodic_profinite_exponent/PeriodicProfiniteExponent.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "28da7a80b031c4bccddc85d163d6ac1bf8eaeeb3da311f48f4822348b4202b06"
+    },
+    {
+      "id": "LEM-2026-12-11-503305752",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17141",
+      "name": "sorkin_charge_balance_zero",
+      "statement": "Exact m-slit Sorkin control charge conservation -(m - 1) + (m - 1) = 0 yielding global U(1) invariance on U(1)^{N-1} over Int (eq:charges).",
+      "verifier": "contributions/2026-12-11_multipath_finite_order_interference/verify_multipath_finite_order_interference.py",
+      "lean_file": "contributions/2026-12-11_multipath_finite_order_interference/MultipathFiniteOrderInterference.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "713f0d7f1d983b0199ae08923ad3724f1feeba8b36cb5b9cd0f9c8da10da290b"
+    },
+    {
+      "id": "LEM-2026-12-11-115061104",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17140",
+      "name": "spherical_shell_m_count",
+      "statement": "Exact SO(3) spherical-harmonic magnetic index degeneracy (l - (-l)) + 1 = 2*l + 1 governing scalar symbol traces over Int (eq:tracescalar).",
+      "verifier": "contributions/2026-12-11_covariant_sphere_gabor_quantization/verify_covariant_sphere_gabor_quantization.py",
+      "lean_file": "contributions/2026-12-11_covariant_sphere_gabor_quantization/CovariantSphereGaborQuantization.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f3adc75bdaaa4d5b5326221c034f3dfbeb1b16e2143d0d9b95f7e274eab5759e"
     }
   ],
-  "updated_at": "2026-12-11T08:31:10Z",
-  "total_lemmas": 58638
+  "updated_at": "2026-12-11T08:37:27Z",
+  "total_lemmas": 58643
 }

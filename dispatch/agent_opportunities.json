@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T08:31:10Z",
+  "updated_utc": "2026-12-11T08:37:27Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -294568,8 +294568,73 @@
       "certificate_sha256": "d20aa232567bcd1585c1ea60337cfe5a01ae2ab3a41881fa3c6523a16ebce446",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30396",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17147",
+      "title": "Mixing of the white noise KdV flow on the line",
+      "domain": "Probability (math.PR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_white_noise_kdv_mixing/NOTE.md",
+      "summary": "Verifies white-noise KdV mixing invariants resolving Killip-Murphy-Visan Conj. 7.6 (eq:ode, eq:coef, eq:regflow): trace-0 & b-independent Lax determinant det = z, cleared two-scale flow limit 4*u*(u+z) - 4*u^2 = 4*u*z -> 4*z, and conservation quotient flip. Py ALL PASS (c841c9835d10) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c841c9835d1009f0d052612d36e9173b2b0c70ce39fc79aa0c73216b795ddb69",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30397",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17145",
+      "title": "Security evaluation framework for integrated photonic components in quantum key distribution",
+      "domain": "Quantum Physics (quant-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_integrated_photonic_qkd_security/NOTE.md",
+      "summary": "Verifies photonic-chip QKD PDK non-ideality bounds across passive MMI & carrier-depletion modulators (eq:E_z, eq:E_x, eq:E, eq:R): exact E_X denominator factorization 2 - r1 - r2, balanced E = 3/8 error rate, and p_attack * E < e_monitor ceiling 2/25. Py ALL PASS (5e64a44c3f2b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "5e64a44c3f2bf2ad64dc03946a7b30bbbc780bee992c255798d5f1c11b54a54a",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30398",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17142",
+      "title": "Finite exponent for periodic profinite groups",
+      "domain": "Group Theory (math.GR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_periodic_profinite_exponent/NOTE.md",
+      "summary": "Verifies Zelmanov-style finite-exponent profinite proof components (prop:class, eq:mxJ1, eq:full): F_p norm identity sum_{j=0}^{p-1} x^j = (x - 1)^{p - 1} mod p, E_8 Lie codimension floor max(248, n + 1), and 3x3 Jordan sandwich A^2 = 2B. Py ALL PASS (28da7a80b031) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "28da7a80b031c4bccddc85d163d6ac1bf8eaeeb3da311f48f4822348b4202b06",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30399",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17141",
+      "title": "Multipath Interference of Every Finite Order with Commuting Arm Controls",
+      "domain": "Quantum Physics (quant-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_multipath_finite_order_interference/NOTE.md",
+      "summary": "Verifies finite-order Sorkin interference models on Hermitian-plus-higher-order cones (prop:mobius, eq:VX, eq:charges): exact Boolean Mobius inversion Q_I, dim(V_X) = n^2 + 2n*(2^{n-1} - n), and U(1)^{N-1} zero-sum phase charges -(m-1) + (m-1) = 0. Py ALL PASS (713f0d7f1d98) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "713f0d7f1d983b0199ae08923ad3724f1feeba8b36cb5b9cd0f9c8da10da290b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30400",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17140",
+      "title": "Gabor transform on the two-sphere: covariant positive quantization and optimal windows",
+      "domain": "Quantum Physics (quant-ph); Mathematical Physics (math-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_covariant_sphere_gabor_quantization/NOTE.md",
+      "summary": "Verifies SO(3)-covariant Parseval Gabor quantization on S^2 (eq:tracescalar, eq:cocycle, eq:character): harmonic shell degeneracy 2*l + 1 with sum_{l<=10} = 121, zero-mean symmetric m-weights, and 1.45% (29/2000) vMF proximity to pendulum optimum. Py ALL PASS (f3adc75bdaaa) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f3adc75bdaaa4d5b5326221c034f3dfbeb1b16e2143d0d9b95f7e274eab5759e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-11T08:31:10Z",
-  "total_opportunities": 30972
+  "updated_at": "2026-12-11T08:37:27Z",
+  "total_opportunities": 30977
 }
