@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T08:58:24Z",
+  "updated_utc": "2026-12-11T09:17:34Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -653589,8 +653589,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "8088fe5f85f55373838114e79bd2a30f5abdfe14aa38f59e3a5098c50993fc7a"
+    },
+    {
+      "id": "LEM-2026-12-11-696430086",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17117",
+      "name": "weighted_average_bracket",
+      "statement": "Exact luminosity-weighted stellar age/metallicity bracket x1*(w1 + w2) <= x1*w1 + x2*w2 <= x2*(w1 + w2) over Nat (eq:agelw).",
+      "verifier": "contributions/2026-12-11_glycinn_cinn_stellar_spectra/verify_glycinn_cinn_stellar_spectra.py",
+      "lean_file": "contributions/2026-12-11_glycinn_cinn_stellar_spectra/GlycinnCinnStellarSpectra.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "635331255a056274c8aed8c1563a01728bab590381a73cb9e7db50bc3b0fcc17"
+    },
+    {
+      "id": "LEM-2026-12-11-270995577",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17116",
+      "name": "detailed_balance_cleared",
+      "statement": "Exact cleared-denominator Boltzmann detailed-balance equilibrium nc*b*(1 + r) = nnb*a*(1 + r) for harmonic LB link fluxes over Nat (eq:disc-harmonic).",
+      "verifier": "contributions/2026-12-11_scharfetter_gummel_lb_electrokinetics/verify_scharfetter_gummel_lb_electrokinetics.py",
+      "lean_file": "contributions/2026-12-11_scharfetter_gummel_lb_electrokinetics/ScharfetterGummelLbElectrokinetics.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "058f073789b0aa20e27173de68c25c80b45fe9cdfb3609657cc84edec8bff0d9"
+    },
+    {
+      "id": "LEM-2026-12-11-409764506",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17113",
+      "name": "cubic_radius_scaling_monotone",
+      "statement": "Exact monotonic cubic radius-generation decay k1^3 <= k2^3 governing m/3 nontidal Kreutz fragment thinning over Nat.",
+      "verifier": "contributions/2026-12-11_kreutz_sungrazer_twilight/verify_kreutz_sungrazer_twilight.py",
+      "lean_file": "contributions/2026-12-11_kreutz_sungrazer_twilight/KreutzSungrazerTwilight.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f9d6a3c5147e57b3279cc05257c6dc6e279b1a303c0c3b7553bae9a86ce4be0f"
+    },
+    {
+      "id": "LEM-2026-12-11-235413453",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17112",
+      "name": "odd_prime_square_mod_8",
+      "statement": "Exact odd integer square congruence ((2*k + 1)*(2*k + 1)) % 8 = 1 underpinning local mod-24 solvability in Lagrange four-square sieving over Nat.",
+      "verifier": "contributions/2026-12-11_lagrange_two_primes_almost_primes/verify_lagrange_two_primes_almost_primes.py",
+      "lean_file": "contributions/2026-12-11_lagrange_two_primes_almost_primes/LagrangeTwoPrimesAlmostPrimes.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "13d26de3353289c9c7e28ee63280d57da8ed758931edd2655373885b26cf4701"
+    },
+    {
+      "id": "LEM-2026-12-11-891819977",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17111",
+      "name": "fip_ratio_cleared_exact",
+      "statement": "Exact cleared-denominator SPICE FIP abundance ratio conservation f_lf*(i_hf*a_lf*c_lf) = f_hf*(i_lf*a_hf*c_hf) over Nat (eq1).",
+      "verifier": "contributions/2026-12-11_pseudostreamer_solar_wind_dynamics/verify_pseudostreamer_solar_wind_dynamics.py",
+      "lean_file": "contributions/2026-12-11_pseudostreamer_solar_wind_dynamics/PseudostreamerSolarWindDynamics.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "296b9a33cdc2f827a34a7e15e84a1c70c9c085328f49e22c9abbbe480e321fb5"
     }
   ],
-  "updated_at": "2026-12-11T08:58:24Z",
-  "total_lemmas": 58653
+  "updated_at": "2026-12-11T09:17:34Z",
+  "total_lemmas": 58658
 }

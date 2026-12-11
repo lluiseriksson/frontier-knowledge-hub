@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T08:58:24Z",
+  "updated_utc": "2026-12-11T09:17:34Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -294763,8 +294763,73 @@
       "certificate_sha256": "8088fe5f85f55373838114e79bd2a30f5abdfe14aa38f59e3a5098c50993fc7a",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30411",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17117",
+      "title": "GlycINN: Stellar Population Inference from Optical Spectra with Conditional Invertible Neural Networks",
+      "domain": "Astrophysics of Galaxies (astro-ph.GA); Instrumentation (astro-ph.IM)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_glycinn_cinn_stellar_spectra/NOTE.md",
+      "summary": "Verifies GlycINN conditional invertible neural network (cINN) SBI stellar-population inference on SDSS spectra (eq:agelw): rms error < 17/100 dex at S/N=20, scaling ~(S/N)^{-21/100}, delayed-tau SFH metallicity enrichment bounds, and convex light-weighted age/metallicity averages. Py ALL PASS (635331255a05) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "635331255a056274c8aed8c1563a01728bab590381a73cb9e7db50bc3b0fcc17",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30412",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17116",
+      "title": "Strong ion partitioning at diffuse liquid-liquid interfaces in lattice-Boltzmann electrokinetics",
+      "domain": "Computational Physics (physics.comp-ph); Soft Condensed Matter (cond-mat.soft)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_scharfetter_gummel_lb_electrokinetics/NOTE.md",
+      "summary": "Verifies Scharfetter-Gummel & harmonic lattice-Boltzmann ion partitioning fluxes across diffuse 4-cell interfaces up to 30 k_B T (eq:disc-general, eq:disc-harmonic, eq:disc-sg, eq:model-phi): exact harmonic sum a+b=2, Boltzmann equilibrium detailed balance nc*b = nnb*a, and momentum-conserving ion/fluid force cancellation. Py ALL PASS (058f073789b0) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "058f073789b0aa20e27173de68c25c80b45fe9cdfb3609657cc84edec8bff0d9",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30413",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17113",
+      "title": "Do We Witness a Twilight of the Kreutz Sungrazer System?",
+      "domain": "Earth and Planetary Astrophysics (astro-ph.EP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_kreutz_sungrazer_twilight/NOTE.md",
+      "summary": "Verifies Kreutz sungrazer binary nontidal fragmentation cascade & Population II spaceborne brightness deficit: exact binary fragment count sum_{k=0}^nu 2^k = 2^{nu+1} - 1, 650-year 19th->26th century revisit span, cubic radius thinning m/3 exponent monotonicity, and sub-threshold Pop II detection gap. Py ALL PASS (f9d6a3c5147e) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f9d6a3c5147e57b3279cc05257c6dc6e279b1a303c0c3b7553bae9a86ce4be0f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30414",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17112",
+      "title": "Lagrange's four-square theorem with two prime and two almost prime variables",
+      "domain": "Number Theory (math.NT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_lagrange_two_primes_almost_primes/NOTE.md",
+      "summary": "Verifies analytic-number-theory sieve geometry for N = p_1^2 + p_2^2 + A^2 + B^2 (N = 4 mod 24, eq:four, eq:modulus, eq:rot, lem:unit-solutions): explicit mod-24 witnesses 52/76/124, Gaussian rotation norm multiplication (c*a+d*b)^2+(c*b+d*a)^2 = (c^2+d^2)*(a^2+b^2)+4*a*b*c*d, and odd-prime square congruence (2k+1)^2 = 1 mod 8. Py ALL PASS (13d26de33532) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "13d26de3353289c9c7e28ee63280d57da8ed758931edd2655373885b26cf4701",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30415",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17111",
+      "title": "Probing Dynamics in a Pseudostreamer and Implications for the Solar Wind Origin in Large-Scale Coronal Structures",
+      "domain": "Solar and Stellar Astrophysics (astro-ph.SR)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_pseudostreamer_solar_wind_dynamics/NOTE.md",
+      "summary": "Verifies Solar Orbiter FSI/HRI_EUV/SPICE multi-instrument pseudostreamer diagnostics (eq1): HRI_EUV propagating disturbances 27-250 km/s at period 11.6 +- 2.4 min, strictly separated FSI cusp downflows [66, 88] < [140, 240] km/s, and cleared SPICE FIP bias abundance inversion. Py ALL PASS (296b9a33cdc2) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "296b9a33cdc2f827a34a7e15e84a1c70c9c085328f49e22c9abbbe480e321fb5",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-11T08:58:24Z",
-  "total_opportunities": 30987
+  "updated_at": "2026-12-11T09:17:34Z",
+  "total_opportunities": 30992
 }
