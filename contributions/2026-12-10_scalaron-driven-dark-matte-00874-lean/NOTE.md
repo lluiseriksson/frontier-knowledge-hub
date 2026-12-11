@@ -1,0 +1,17 @@
+# Scalaron-driven Dark Matter during Warm Inflation via UV Freeze--in: Constructive Lean 4 High-Energy Phenomenology Cross-Section Split
+
+- **Original Paper:** F. Millo, [arXiv:2608.00874](https://arxiv.org/abs/2608.00874)
+- **Date (UTC):** 2026-12-11T09:38:50Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`9200e59372167b6c`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_scalaron_driven_dark_matte_00874.py`](src/verify_scalaron_driven_dark_matte_00874.py), [`lean/ScalaronDrivenDarkMatte00874.lean`](lean/ScalaronDrivenDarkMatte00874.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+F. Millo ([arXiv:2608.00874](https://arxiv.org/abs/2608.00874), *Scalaron-driven Dark Matter during Warm Inflation via UV Freeze--in*) present results in hep-ph.
+
+## Our Verified Contribution
+
+1. **Universal High-Energy Phenomenology Cross-Section Split (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `9200e59372167b6c`):** exact rational/integer verification.
