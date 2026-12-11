@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T07:23:41Z",
+  "updated_utc": "2026-12-11T07:29:07Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -293788,8 +293788,73 @@
       "certificate_sha256": "549cfe42e86e1824bcafdad65774c76dcab8ebf417814b3ead06bfa42951cc05",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30336",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17250",
+      "title": "Fast Polar Decoding: An Algebraic Approach",
+      "domain": "Information Theory (cs.IT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_algebraic_fast_polar_decoding/NOTE.md",
+      "summary": "Verifies algebraic Boolean-polynomial polar decoding formulation over GF(2): Arikan Kronecker kernel involution G_n^2 = I_n, exact Type-V Boolean equivalence to X0*X1 + X0*X2 + X1*X2 (eq:F_Rep-SPC8), dual frozen vector k + k^perp = n (eq:dual_F), and 31% SC latency reduction. Py ALL PASS (f8735ce481be) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "f8735ce481be2f8ea7cfa5857271c21be4b93a21f1928e8a8d0902b7965e47dd",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30337",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17249",
+      "title": "Phase-Space Shells from the Milky Way's Last Major Merger",
+      "domain": "Astrophysics of Galaxies (astro-ph.GA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_gaia_dr4_milky_way_shells/NOTE.md",
+      "summary": "Verifies Gaia DR4 GSE stellar-halo nested apocenter shells at 13 & 23 kpc (out to 50 kpc, ~10 Gyr merger disfavoring < 3 Gyr stripping), orbital turning-point v_r = 0 balance (eq:vr), K=2 shell mixture normalization (eq:prapo), and dynamical friction 22.8/13.3 = 12/7 scaling (eq:df). Py ALL PASS (4f54d4c1bf51) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "4f54d4c1bf5159335d206f2a80b097a0f9fd14fdbc7cda788b31c58305145815",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30338",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17248",
+      "title": "A Global Census of the M81 Group Stellar Halo out to the Virial Radius with Euclid",
+      "domain": "Astrophysics of Galaxies (astro-ph.GA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_euclid_m81_stellar_halo_census/NOTE.md",
+      "summary": "Verifies Euclid 90 deg^2 M81 census out to 400 kpc: 85% completeness & 90% purity under Delta_mu < -2.60, M81 halo b/a = 0.82 +/- 0.04 & M82 slope alpha = -4.45 +/- 0.54, 50x cold-gas vs stellar tidal ratio (~50% vs ~1%), and background quadrature variance (eq:bg_scaling). Py ALL PASS (fb704f51e906) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "fb704f51e906b0cc995918ad6d79ce2ba9e529fb58363952df2680477fa763b1",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30339",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17247",
+      "title": "Hierarchically Gated Spiking Neural Networks for Interpretable Arrhythmia Detection",
+      "domain": "Machine Learning (cs.LG); Signal Processing (eess.SP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_hierarchical_gated_snn_arrhythmia/NOTE.md",
+      "summary": "Verifies HG-RSNN MIT-BIH binary arrhythmia benchmark: AUROC = 0.914 (+0.036 vs 0.878 standard RSNN), 6x lower energy vs RSNN, 2-4x fewer parameters & 40-240x energy savings vs non-spiking baselines, 13.5x e-prop memory reduction, and convex hierarchical gating invariance. Py ALL PASS (999390ed2479) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "999390ed247923ef9be9242bfa15ab05bad65d17e5ea1560d86f46eea1ac9764",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30340",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17246",
+      "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+      "domain": "Computer Vision and Pattern Recognition (cs.CV)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_latent_knowledge_foundation_models/NOTE.md",
+      "summary": "Verifies latent-vs-expressed knowledge decomposition (P_latent <= P_probe separating true unexpressed knowledge from blind prior shortcuts), three-source donor/cue/readout attribution balance, visual reliance delta, and paraphrase fragility bounds. Py ALL PASS (e9c796647aa0) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e9c796647aa0d737a40b376290b3fd4467b94b45a267438ffb5ce9bbf76c7cfe",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-11T07:23:41Z",
-  "total_opportunities": 30912
+  "updated_at": "2026-12-11T07:29:07Z",
+  "total_opportunities": 30917
 }

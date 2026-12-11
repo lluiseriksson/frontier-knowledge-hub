@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T07:23:41Z",
+  "updated_utc": "2026-12-11T07:29:07Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -652689,8 +652689,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "549cfe42e86e1824bcafdad65774c76dcab8ebf417814b3ead06bfa42951cc05"
+    },
+    {
+      "id": "LEM-2026-12-11-814583242",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17250",
+      "name": "polar_dual_rate_sum_one",
+      "statement": "Exact dual polar frozen dimension identity k <= n when k + kp = n from f^d[i] = 1 - f[n - 1 - i] over Nat (eq:dual_F).",
+      "verifier": "contributions/2026-12-11_algebraic_fast_polar_decoding/verify_algebraic_fast_polar_decoding.py",
+      "lean_file": "contributions/2026-12-11_algebraic_fast_polar_decoding/AlgebraicFastPolarDecoding.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f8735ce481be2f8ea7cfa5857271c21be4b93a21f1928e8a8d0902b7965e47dd"
+    },
+    {
+      "id": "LEM-2026-12-11-107992905",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17249",
+      "name": "mixture_fraction_sum_le_one",
+      "statement": "Exact K=2 halo shell mixture probability bound f0 <= 1 when f0 + f1 + f2 = 1 and f1, f2 >= 0 over Int (eq:prapo).",
+      "verifier": "contributions/2026-12-11_gaia_dr4_milky_way_shells/verify_gaia_dr4_milky_way_shells.py",
+      "lean_file": "contributions/2026-12-11_gaia_dr4_milky_way_shells/GaiaDr4MilkyWayShells.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "4f54d4c1bf5159335d206f2a80b097a0f9fd14fdbc7cda788b31c58305145815"
+    },
+    {
+      "id": "LEM-2026-12-11-183239624",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17248",
+      "name": "bg_variance_exceeds_shot_noise",
+      "statement": "Exact Euclid background variance dominance shot <= shot + clust confirming spatial clustering adds nonnegatively to Poisson noise over Int (eq:bg_scaling).",
+      "verifier": "contributions/2026-12-11_euclid_m81_stellar_halo_census/verify_euclid_m81_stellar_halo_census.py",
+      "lean_file": "contributions/2026-12-11_euclid_m81_stellar_halo_census/EuclidM81StellarHaloCensus.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "fb704f51e906b0cc995918ad6d79ce2ba9e529fb58363952df2680477fa763b1"
+    },
+    {
+      "id": "LEM-2026-12-11-481647054",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17247",
+      "name": "convex_gate_monotone_interval",
+      "statement": "Exact hierarchical spiking gate monotonicity h_prev <= (1 - g)*h_prev + g*u when 0 <= g <= 1 and h_prev <= u over Int.",
+      "verifier": "contributions/2026-12-11_hierarchical_gated_snn_arrhythmia/verify_hierarchical_gated_snn_arrhythmia.py",
+      "lean_file": "contributions/2026-12-11_hierarchical_gated_snn_arrhythmia/HierarchicalGatedSnnArrhythmia.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "999390ed247923ef9be9242bfa15ab05bad65d17e5ea1560d86f46eea1ac9764"
+    },
+    {
+      "id": "LEM-2026-12-11-108734209",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17246",
+      "name": "mean_bounded_by_endpoints",
+      "statement": "Exact cleared 4-paraphrase accuracy sandwich 4*lo <= a + b + c + d <= 4*hi bounding mean accuracy by min/max fragility endpoints over Int.",
+      "verifier": "contributions/2026-12-11_latent_knowledge_foundation_models/verify_latent_knowledge_foundation_models.py",
+      "lean_file": "contributions/2026-12-11_latent_knowledge_foundation_models/LatentKnowledgeFoundationModels.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e9c796647aa0d737a40b376290b3fd4467b94b45a267438ffb5ce9bbf76c7cfe"
     }
   ],
-  "updated_at": "2026-12-11T07:23:41Z",
-  "total_lemmas": 58578
+  "updated_at": "2026-12-11T07:29:07Z",
+  "total_lemmas": 58583
 }
