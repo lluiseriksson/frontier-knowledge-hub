@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T08:07:40Z",
+  "updated_utc": "2026-12-11T08:13:53Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -653169,8 +653169,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "e0a974d14946d321cde946e3446c8431cd4a80d6d8ee7d2de5ca5b258b901739"
+    },
+    {
+      "id": "LEM-2026-12-11-522064432",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17198",
+      "name": "diagonal_separable_alternating_zero",
+      "statement": "Exact 2x2 alternating trace cancellation ((u1 + v1) + (u2 + v2)) - ((u1 + v2) + (u2 + v1)) = 0 proving separable monoid arrays cannot realize nonzero sigma over Int (prop:diagonalbound).",
+      "verifier": "contributions/2026-12-11_contractible_fillings_four_sphere/verify_contractible_fillings_four_sphere.py",
+      "lean_file": "contributions/2026-12-11_contractible_fillings_four_sphere/ContractibleFillingsFourSphere.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "41712a3a06a69c1420fbf31fb3ba1f22a14bbce32e2aa34ebc29f665fb41ecc5"
+    },
+    {
+      "id": "LEM-2026-12-11-282469515",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17196",
+      "name": "five_cycle_visibility_pass_7_10",
+      "statement": "Exact cleared C_5 genuine-multipartite-steering visibility guarantee 7 * (6 * 70 - 2 * 99) > 2 * (10 * 70) at v = 7/10 using 99/70 > sqrt(2) over Nat.",
+      "verifier": "contributions/2026-12-11_genuine_multipartite_steering_bounds/verify_genuine_multipartite_steering_bounds.py",
+      "lean_file": "contributions/2026-12-11_genuine_multipartite_steering_bounds/GenuineMultipartiteSteeringBounds.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "aba43311b2375c69a53258e0f0afeb35dc4a6ec1296d57b934b5e9aef0ccff3f"
+    },
+    {
+      "id": "LEM-2026-12-11-316854023",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17194",
+      "name": "dark_sector_effective_density_conservation",
+      "statement": "Exact interacting DM-DE total density invariance dmg + (de + (dm - dmg)) = dm + de matching CPL expansion over Int (eq:DE energy density).",
+      "verifier": "contributions/2026-12-11_phantom_dark_energy_evolving_dm_mass/verify_phantom_dark_energy_evolving_dm_mass.py",
+      "lean_file": "contributions/2026-12-11_phantom_dark_energy_evolving_dm_mass/PhantomDarkEnergyEvolvingDmMass.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d3d04132ae43c38c074d8e2578aa9b631205e0860f1b48bea853f7afeb4bf888"
+    },
+    {
+      "id": "LEM-2026-12-11-908873234",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17193",
+      "name": "partial_spearman_beats_3x_residual",
+      "statement": "Exact partial Spearman dominance 3 * 65 < 200 showing M*/R_e exceeds three times residual M* correlation at all four apertures over Nat.",
+      "verifier": "contributions/2026-12-11_enclosed_dark_matter_mass_ratio/verify_enclosed_dark_matter_mass_ratio.py",
+      "lean_file": "contributions/2026-12-11_enclosed_dark_matter_mass_ratio/EnclosedDarkMatterMassRatio.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "e43974c45e070665697f34548d14a3b40260c0a84d3200b1129fa66745983e6e"
+    },
+    {
+      "id": "LEM-2026-12-11-959338023",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17190",
+      "name": "gl_effective_temp_shift_cleared",
+      "statement": "Exact Ginzburg-Landau field-shift collapse s*tc - (s*t + h) = s*(tc - t) - h governing perpendicular H_{c2}(T) scaling over Int (eq:GL, eq:Tstar).",
+      "verifier": "contributions/2026-12-11_strained_epitaxial_v_pd_bilayers/verify_strained_epitaxial_v_pd_bilayers.py",
+      "lean_file": "contributions/2026-12-11_strained_epitaxial_v_pd_bilayers/StrainedEpitaxialVPdBilayers.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "0008bbf0e25781119dfed7b542ef03ded8f754dcf9df5165bb5359ed5ce3ece7"
     }
   ],
-  "updated_at": "2026-12-11T08:07:40Z",
-  "total_lemmas": 58618
+  "updated_at": "2026-12-11T08:13:53Z",
+  "total_lemmas": 58623
 }

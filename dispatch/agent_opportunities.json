@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T08:07:40Z",
+  "updated_utc": "2026-12-11T08:13:53Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -294308,8 +294308,73 @@
       "certificate_sha256": "e0a974d14946d321cde946e3446c8431cd4a80d6d8ee7d2de5ca5b258b901739",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30376",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17198",
+      "title": "Contractible Fillings, Exotic Embeddings of Homology Three-Spheres, and Braided Surface Bundles",
+      "domain": "Geometric Topology (math.GT); Symplectic Geometry (math.SG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_contractible_fillings_four_sphere/NOTE.md",
+      "summary": "Verifies exotic homology-sphere gluing combinatorics & cobordism nonseparability (eq:modular, eq:cell, prop:diagonalbound): mod-m periodic S^4 gluing partition, r x s homotopy-sphere array selector, and alternating 2x2 separable trace vanishing. Py ALL PASS (41712a3a06a6) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "41712a3a06a69c1420fbf31fb3ba1f22a14bbce32e2aa34ebc29f665fb41ecc5",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30377",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17196",
+      "title": "Exact Activation Boundaries and Robust Certification of Genuine Multipartite Steering",
+      "domain": "Quantum Physics (quant-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_genuine_multipartite_steering_bounds/NOTE.md",
+      "summary": "Verifies exact GMS sharpness & 5-cycle visibility thresholds (eq:cut-rank, depolarized C_5): 2 * prod(eta_j^2) > 1 boundary (6/7 active vs 4/5 biseparable for k = 2), Pell convergent C_5 bound v*(6 - 2*sqrt(2)) > 2, and |L_4> Schmidt cut-rank asymmetry. Py ALL PASS (aba43311b237) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "aba43311b2375c69a53258e0f0afeb35dc4a6ec1296d57b934b5e9aef0ccff3f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30378",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17194",
+      "title": "Phantom Dark Energy from Evolving Dark Matter Mass in light of Cosmological Data",
+      "domain": "Cosmology and Nongalactic Astrophysics (astro-ph.CO)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_phantom_dark_energy_evolving_dm_mass/NOTE.md",
+      "summary": "Verifies interacting non-phantom quintessence DM-DE duality matching CPL backgrounds (eq:background conservation DM-DE, eq:DE energy density, eq:linear phi): exact dark-sector sum rho_DM_eff + rho_DE_eff = rho_DM + rho_DE, 6% DM drop g_chi = 47/50, and (-6/7, +1/7) perturbation splitting. Py ALL PASS (d3d04132ae43) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d3d04132ae43c38c074d8e2578aa9b631205e0860f1b48bea853f7afeb4bf888",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30379",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17193",
+      "title": "Enclosed Dark Matter Mass and the Stellar Mass-to-Size Ratio in Nearby Galaxies",
+      "domain": "Astrophysics of Galaxies (astro-ph.GA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_enclosed_dark_matter_mass_ratio/NOTE.md",
+      "summary": "Verifies enclosed dark-matter scaling across 136 nearby galaxies & 4 radial apertures (2, 5, 10, 20 kpc; eq:einasto-ratio): partial Spearman 0.200-0.238 (> 3x residual |rho| <= 0.065), universal log-log slope 272/1000 in 95% CI [160/1000, 389/1000], and F(10 kpc) = 1 normalization. Py ALL PASS (e43974c45e07) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "e43974c45e070665697f34548d14a3b40260c0a84d3200b1129fa66745983e6e",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30380",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17190",
+      "title": "Field-induced shift and broadening of the superconducting transition in strained epitaxial V/Pd bilayers",
+      "domain": "Materials Science (cond-mat.mtrl-sci)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_strained_epitaxial_v_pd_bilayers/NOTE.md",
+      "summary": "Verifies strained V/Pd superconducting bilayer scaling (122 A vs 90 A; eq:GL, eq:Tstar, eq:elastic): GL temperature-field shift collapse S*(T_c - T*) = S*(T_c - T) - mu0*H, Poisson out-of-plane expansion under in-plane compression a_in < a_V, and 16-denominator AL fluctuations. Py ALL PASS (0008bbf0e257) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "0008bbf0e25781119dfed7b542ef03ded8f754dcf9df5165bb5359ed5ce3ece7",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-11T08:07:40Z",
-  "total_opportunities": 30952
+  "updated_at": "2026-12-11T08:13:53Z",
+  "total_opportunities": 30957
 }
