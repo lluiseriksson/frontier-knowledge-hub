@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T06:35:07Z",
+  "updated_utc": "2026-12-11T06:43:41Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -642479,8 +642479,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "1ec2a196a131ca295a2672ae4a67fcf881764705133e70ff0fdeac886cdad16e"
+    },
+    {
+      "id": "LEM-2026-12-11-380979933",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17294",
+      "name": "cluster_telescoping_degree_three",
+      "statement": "Exact degree-3 cluster expansion telescoping identity (d - 1)*(1 + d + d*d + d*d*d) = d*d*d*d - 1 over Int.",
+      "verifier": "contributions/2026-12-11_quantum_thermal_phase_stability/verify_quantum_thermal_phase_stability.py",
+      "lean_file": "contributions/2026-12-11_quantum_thermal_phase_stability/QuantumThermalPhaseStability.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "52201e456d62593c104f29c262882447253afe2e572eba722241561648c6eadd"
+    },
+    {
+      "id": "LEM-2026-12-11-532445840",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17293",
+      "name": "metric_norm_invariant_so2",
+      "statement": "Exact local SO(2) invariant Riemannian norm identity (c*x - s*y)^2 + (s*x + c*y)^2 = x^2 + y^2 when c^2 + s^2 = 1 over Int.",
+      "verifier": "contributions/2026-12-11_zimmer_property_t_conjecture/verify_zimmer_property_t_conjecture.py",
+      "lean_file": "contributions/2026-12-11_zimmer_property_t_conjecture/ZimmerPropertyTConjecture.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "27868e30298903ed7da6972c114e9ff1b5e9bee347ea7384be4db42d014b3ddd"
+    },
+    {
+      "id": "LEM-2026-12-11-508212256",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17292",
+      "name": "completion_cost_parallelogram",
+      "statement": "Exact parallelogram completion identity 2*(h1^2 + h2^2) = (h1 + h2)^2 + (h1 - h2)^2 over Int (eq:completion-cost).",
+      "verifier": "contributions/2026-12-11_erdoes_sparse_halves_one_third/verify_erdoes_sparse_halves_one_third.py",
+      "lean_file": "contributions/2026-12-11_erdoes_sparse_halves_one_third/ErdoesSparseHalvesOneThird.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "32ffa16a5be30886c6bdfb5cedb6bae5fe162a42b24898f32406a34ac2dfa96e"
+    },
+    {
+      "id": "LEM-2026-12-11-340496545",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17291",
+      "name": "step_identity_algebra",
+      "statement": "Exact step identity 3*(a1 - a0) - a1 = u_{p(n)} - u_{p(n-1)} governing Conway-Guy tail twin transitions over Int.",
+      "verifier": "contributions/2026-12-11_conway_guy_extension_dichotomy/verify_conway_guy_extension_dichotomy.py",
+      "lean_file": "contributions/2026-12-11_conway_guy_extension_dichotomy/ConwayGuyExtensionDichotomy.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "720e42500c028ed3d6eb39299b784cc9b2617544ca385e3e1474c2b24546e544"
+    },
+    {
+      "id": "LEM-2026-12-11-562413893",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17290",
+      "name": "n4_infidelity_cubic_doubling",
+      "statement": "Exact N=4 SSH channel asymptotic infidelity O(v^{-3}) 8x suppression scaling upon coupling doubling over Int.",
+      "verifier": "contributions/2026-12-11_ssh_edge_quantum_transfer/verify_ssh_edge_quantum_transfer.py",
+      "lean_file": "contributions/2026-12-11_ssh_edge_quantum_transfer/SshEdgeQuantumTransfer.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "f23dc2449a144de782faa366ef7ef9276604432209771bdd520f48197b0ff03b"
     }
   ],
-  "updated_at": "2026-12-11T06:35:07Z",
-  "total_lemmas": 57653
+  "updated_at": "2026-12-11T06:43:41Z",
+  "total_lemmas": 57658
 }
