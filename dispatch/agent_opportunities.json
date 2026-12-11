@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T08:50:07Z",
+  "updated_utc": "2026-12-11T08:58:24Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -294698,8 +294698,73 @@
       "certificate_sha256": "d84b1b0126d24cb85c1d02b56d3f479ee3ad2a84cc8ec014d7ff8b6d63aebfc4",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30406",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17131",
+      "title": "A Distributed Fault-Tolerant Quantum Computing Architecture Matching Monolithic Running Times",
+      "domain": "Quantum Physics (quant-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_distributed_quantum_walking_cat/NOTE.md",
+      "summary": "Verifies trapped-ion Walking Cat Architecture (WCA) across 19 modules x 22 qubits/module = 418 logical qubits matching monolithic surface-code runtime at 122/125 (97.6%) Bell fidelity and 21/10 kHz entanglement distribution rate. Py ALL PASS (b8f56812bf23) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b8f56812bf232d9b02769cc7d92f24c071f4cef6fd62556c57278cdb74cf1905",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30407",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17130",
+      "title": "Geomechanical Behavior of Low-Modulus Epoxy Mortar for Wellbore Sealing: Extreme Plastic Flow and Constitutive Modeling",
+      "domain": "Geophysics (physics.geo-ph); Materials Science (cond-mat.mtrl-sci)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_epoxy_mortar_wellbore_sealing/NOTE.md",
+      "summary": "Verifies extreme plastic-flow epoxy mortar triaxial sealing mechanics (0-30 MPa confining pressure, 30% axial strain, 49.40 MPa peak deviatoric stress): porosity compaction 1139/10000 -> 196/10000 (>5x drop), throat-area reduction 695/1000 (>2/3), and cleared Mohr-Coulomb peak envelope (eq:model_qpeak, eq:model_backbone). Py ALL PASS (c90d5bb911e0) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "c90d5bb911e0d546fd3dbdf47736d22489df2cf371ca14a59b8f5a5d9e95acb4",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30408",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17127",
+      "title": "K-energy for the coupled constant scalar curvature Kahler equation, II: Coercivity and uniform K-stability",
+      "domain": "Differential Geometry (math.DG)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_coupled_csck_k_energy/NOTE.md",
+      "summary": "Verifies Datar-Pingali coupled cscK K-energy coercivity & Aut_0(X)_r-uniform K-stability across (m+1) Kahler classes (eq:ccscK, thm:main, thm:Regularity, thm:UniformStability): scalar-volume compatibility, Aubin-Yau/Chen-Tian weight normalization (n+1) vs n, and reduced orbit J-properness bounds. Py ALL PASS (2b12d45ad31b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "2b12d45ad31b6014541d226114f25208701b65d9ad47539d54b28bbc209d081f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30409",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17125",
+      "title": "UMD spaces, UMD+ spaces, and Bourgain's vector-valued Stein inequality",
+      "domain": "Functional Analysis (math.FA)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_umd_plus_stein_spaces/NOTE.md",
+      "summary": "Verifies strict Banach-space separation UMD -> UMD+ -> Stein via dual complex spaces X and X* (thm:main, eq:branch:comparison, lem:scale, lem:dual:stop): tree branch martingale norm sandwich M_n/sqrt(N), dyadic block factor 8*(2*(C+1))^2 = 32*(C+1)^2, and stopping-time jump count R^2*E[J-1] <= N. Py ALL PASS (3a7f60c841dd) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "3a7f60c841ddb67f0bc55d20ddce3096d00878aa6a6412044d149a964c57db63",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30410",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17118",
+      "title": "Strong convergence of the degree regular block model by the polynomial method",
+      "domain": "Probability (math.PR); Combinatorics (math.CO); Spectral Theory (math.SP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_drbm_strong_convergence/NOTE.md",
+      "summary": "Verifies degree regular block model (DRBM) strong convergence & Friedman-Ramanujan bulk spectral gap 2*sqrt(2d-1) + eps (eq:friedman, eq:marginals, lem:degree, lem:unicyclic, prop:cycles): doubly-stochastic color marginals, rational expected fixed-point degree bound D_q <= 2*|A|*q*(1 + l), and connected unicyclic quotient Euler bound |E| >= |V|. Py ALL PASS (8088fe5f85f5) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "8088fe5f85f55373838114e79bd2a30f5abdfe14aa38f59e3a5098c50993fc7a",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-11T08:50:07Z",
-  "total_opportunities": 30982
+  "updated_at": "2026-12-11T08:58:24Z",
+  "total_opportunities": 30987
 }

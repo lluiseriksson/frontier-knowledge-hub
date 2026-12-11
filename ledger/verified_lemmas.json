@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T08:50:07Z",
+  "updated_utc": "2026-12-11T08:58:24Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -653529,8 +653529,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "d84b1b0126d24cb85c1d02b56d3f479ee3ad2a84cc8ec014d7ff8b6d63aebfc4"
+    },
+    {
+      "id": "LEM-2026-12-11-212211356",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17131",
+      "name": "buffer_pipeline_clearance",
+      "statement": "Exact pipelined Bell buffer clearance 20*10 < 19*21 proving distributed entanglement generation stays ahead of monolithic gate cycles over Nat.",
+      "verifier": "contributions/2026-12-11_distributed_quantum_walking_cat/verify_distributed_quantum_walking_cat.py",
+      "lean_file": "contributions/2026-12-11_distributed_quantum_walking_cat/DistributedQuantumWalkingCat.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b8f56812bf232d9b02769cc7d92f24c071f4cef6fd62556c57278cdb74cf1905"
+    },
+    {
+      "id": "LEM-2026-12-11-448946724",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17130",
+      "name": "mohr_coulomb_cleared_linear",
+      "statement": "Exact cleared-denominator Mohr-Coulomb peak deviatoric stress envelope q*(den - sin_phi) = 2*c*cos_phi + 2*sigma3*sin_phi over Nat (eq:model_qpeak).",
+      "verifier": "contributions/2026-12-11_epoxy_mortar_wellbore_sealing/verify_epoxy_mortar_wellbore_sealing.py",
+      "lean_file": "contributions/2026-12-11_epoxy_mortar_wellbore_sealing/EpoxyMortarWellboreSealing.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c90d5bb911e0d546fd3dbdf47736d22489df2cf371ca14a59b8f5a5d9e95acb4"
+    },
+    {
+      "id": "LEM-2026-12-11-273678659",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17127",
+      "name": "infimum_orbit_bound",
+      "statement": "Exact reduced automorphism orbit coercivity bound c*j_orb - d <= m_val from j_orb <= j_g and c >= 0 over Int (thm:main).",
+      "verifier": "contributions/2026-12-11_coupled_csck_k_energy/verify_coupled_csck_k_energy.py",
+      "lean_file": "contributions/2026-12-11_coupled_csck_k_energy/CoupledCsckKEnergy.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "2b12d45ad31b6014541d226114f25208701b65d9ad47539d54b28bbc209d081f"
+    },
+    {
+      "id": "LEM-2026-12-11-155012675",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17125",
+      "name": "dyadic_block_gluing_const",
+      "statement": "Exact dyadic block gluing quadratic scaling 8*(2*(c + 1))^2 = 32*(c + 1)^2 over Nat enabling multi-scale L^2(X_n) synthesis (lem:scale).",
+      "verifier": "contributions/2026-12-11_umd_plus_stein_spaces/verify_umd_plus_stein_spaces.py",
+      "lean_file": "contributions/2026-12-11_umd_plus_stein_spaces/UmdPlusSteinSpaces.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3a7f60c841ddb67f0bc55d20ddce3096d00878aa6a6412044d149a964c57db63"
+    },
+    {
+      "id": "LEM-2026-12-11-214439377",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17118",
+      "name": "ramanujan_bulk_square",
+      "statement": "Exact DRBM squared Friedman-Ramanujan spectral edge identity 4*(2*d - 1) + 4 = 8*d for 1 <= d over Nat (eq:friedman, thm:gap).",
+      "verifier": "contributions/2026-12-11_drbm_strong_convergence/verify_drbm_strong_convergence.py",
+      "lean_file": "contributions/2026-12-11_drbm_strong_convergence/DrbmStrongConvergence.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "8088fe5f85f55373838114e79bd2a30f5abdfe14aa38f59e3a5098c50993fc7a"
     }
   ],
-  "updated_at": "2026-12-11T08:50:07Z",
-  "total_lemmas": 58648
+  "updated_at": "2026-12-11T08:58:24Z",
+  "total_lemmas": 58653
 }
