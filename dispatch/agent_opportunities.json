@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T08:13:53Z",
+  "updated_utc": "2026-12-11T08:19:02Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -294373,8 +294373,73 @@
       "certificate_sha256": "0008bbf0e25781119dfed7b542ef03ded8f754dcf9df5165bb5359ed5ce3ece7",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30381",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17187",
+      "title": "Kirchhoff-type elliptic problems with critical growth: existence and asymptotic behavior",
+      "domain": "Analysis of PDEs (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_kirchhoff_critical_elliptic_pde/NOTE.md",
+      "summary": "Verifies nonlocal critical Kirchhoff-Sobolev PDE scaling in R^N for N >= 3 (eq:qua758a12, eq:fruts1): cleared 2* = 2N/(N-2) & subcritical 2*(sigma+1) < 2* <-> sigma < 2/(N-2) equivalence, and Nehari second-variation negative mountain-pass signature. Py ALL PASS (ea838aa9add5) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ea838aa9add51569a152564ff66f4cbd600df53110ab9236dd8f67adecf08b85",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30382",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17183",
+      "title": "High-Contrast Thermoelastic Resonances",
+      "domain": "Analysis of PDEs (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_high_contrast_thermoelastic_resonances/NOTE.md",
+      "summary": "Verifies high-contrast Biot thermoelastic inclusion scattering (c:setup-modal, c:setup-factorization, c:setup-coefficients): exact coupled wavenumber polynomial identity, Onsager symmetry lam0*eta = T0*gamma, and tau^1 < tau^{3/4} < tau^{1/2} width hierarchy. Py ALL PASS (72708dcbdb4f) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "72708dcbdb4fc4b8470e8f88a6082aaf0bef341329ea322222027cf9bd2abc2b",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30383",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17178",
+      "title": "Joint Optimization of Shallow Clifford Measurements for Molecular Energy Estimation",
+      "domain": "Quantum Physics (quant-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_shallow_clifford_measurements/NOTE.md",
+      "summary": "Verifies shallow-Clifford shot-allocation & spectral variance bounds (prop:cert-spectral, eq:cert-geometry, eq:em-dir-deriv): exact AM-HM term gap (N_P + N_Q)^2 - 4*N_P*N_Q = (N_P - N_Q)^2, negative directional gradient for score > 1, and 55%/64% median shot savings. Py ALL PASS (ced8573364f8) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ced8573364f8240f3dcdfb4226ed95787f837c9f64d81fdd4e3c52e5ef6b5d5c",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30384",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17176",
+      "title": "Physical inference of superluminous supernovae with energy-conserving flexible spectral energy distributions",
+      "domain": "High Energy Astrophysical Phenomena (astro-ph.HE); Instrumentation and Methods for Astrophysics (astro-ph.IM)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_superluminous_supernova_seds/NOTE.md",
+      "summary": "Verifies SLSN flexible-SED Bayesian inference & magnetar energetics across 154 objects (eq:engineinput, eq:sed, eq:decomposition): n = 3 spin-down total energy E_in = ((n-1)/2)*L_0*tau_sd, 144/154 flexible-SED preference, 88 CSM + 66 magnetar + 0 radioactive split, and +32% M_ej scaling. Py ALL PASS (d6b9b7cbc2cb) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d6b9b7cbc2cbf8c9d6fe611d5dfbdb91dcad6b459db41086623ba2a193ea70bc",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30385",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17173",
+      "title": "Quantum-Battery Readout of Spatial and Dynamical Critical Exponents",
+      "domain": "Strongly Correlated Electrons (cond-mat.str-el); Statistical Mechanics (cond-mat.stat-mech)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_quantum_battery_critical_exponents/NOTE.md",
+      "summary": "Verifies DNPT quantum-battery critical exponent readout (eq:emratio, eq:S1_low_energy, eq:S1_Q): universal drift-slope ratio z_QB = A_N / A_infty = z canceling conversion factors at z in {2, 4}, exact dispersion relation 2*c = h_c*u, and beta_bar = 1/2 incommensurability. Py ALL PASS (12d274fc8d2d) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "12d274fc8d2d0cec92590023f1b69d48c69f2ea6d616f93f4e25183bd448ccb8",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-11T08:13:53Z",
-  "total_opportunities": 30957
+  "updated_at": "2026-12-11T08:19:02Z",
+  "total_opportunities": 30962
 }

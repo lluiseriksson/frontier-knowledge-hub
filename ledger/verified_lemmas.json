@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T08:13:53Z",
+  "updated_utc": "2026-12-11T08:19:02Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -653229,8 +653229,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "0008bbf0e25781119dfed7b542ef03ded8f754dcf9df5165bb5359ed5ce3ece7"
+    },
+    {
+      "id": "LEM-2026-12-11-907736076",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17187",
+      "name": "subcritical_sigma_cleared_equivalence",
+      "statement": "Exact cleared Kirchhoff threshold equivalence s_num*(n - 2) < 2*s_den -> 2*(s_num + s_den)*(n - 2) < 2*n*s_den ensuring 2*(sigma + 1) < 2* over Nat.",
+      "verifier": "contributions/2026-12-11_kirchhoff_critical_elliptic_pde/verify_kirchhoff_critical_elliptic_pde.py",
+      "lean_file": "contributions/2026-12-11_kirchhoff_critical_elliptic_pde/KirchhoffCriticalEllipticPde.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ea838aa9add51569a152564ff66f4cbd600df53110ab9236dd8f67adecf08b85"
+    },
+    {
+      "id": "LEM-2026-12-11-848538251",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17183",
+      "name": "biot_operator_factorization_identity",
+      "statement": "Exact Biot coupled wavenumber Vieta polynomial identity (x + kp2)*(x + q) + q*cc*x = x*x + (q*(1 + cc) + kp2)*x + q*kp2 over Int (c:setup-factorization).",
+      "verifier": "contributions/2026-12-11_high_contrast_thermoelastic_resonances/verify_high_contrast_thermoelastic_resonances.py",
+      "lean_file": "contributions/2026-12-11_high_contrast_thermoelastic_resonances/HighContrastThermoelasticResonances.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "72708dcbdb4fc4b8470e8f88a6082aaf0bef341329ea322222027cf9bd2abc2b"
+    },
+    {
+      "id": "LEM-2026-12-11-636544284",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17178",
+      "name": "am_hm_covariance_bound",
+      "statement": "Exact squared AM-HM identity (np + nq)^2 - 4*(np*nq) = (np - nq)^2 proving the commuting-pair bound v_c <= sigma^2 term-by-term over Int (eq:cert-geometry).",
+      "verifier": "contributions/2026-12-11_shallow_clifford_measurements/verify_shallow_clifford_measurements.py",
+      "lean_file": "contributions/2026-12-11_shallow_clifford_measurements/ShallowCliffordMeasurements.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ced8573364f8240f3dcdfb4226ed95787f837c9f64d81fdd4e3c52e5ef6b5d5c"
+    },
+    {
+      "id": "LEM-2026-12-11-435417479",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17176",
+      "name": "population_engine_partition",
+      "statement": "Exact 154-object superluminous supernova Bayesian evidence census 88 + 66 + 0 = 154 partitioning interaction, magnetar, and radioactivity winners over Nat.",
+      "verifier": "contributions/2026-12-11_superluminous_supernova_seds/verify_superluminous_supernova_seds.py",
+      "lean_file": "contributions/2026-12-11_superluminous_supernova_seds/SuperluminousSupernovaSeds.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d6b9b7cbc2cbf8c9d6fe611d5dfbdb91dcad6b459db41086623ba2a193ea70bc"
+    },
+    {
+      "id": "LEM-2026-12-11-180273013",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17173",
+      "name": "low_energy_curvature_speed_relation",
+      "statement": "Exact DNPT soft-mode quadratic curvature vs linear field-gap identity 2*(rho*hc) = hc*(2*rho) relating u = 2*rho/D and c = rho*hc/D over Int (eq:S1_low_energy).",
+      "verifier": "contributions/2026-12-11_quantum_battery_critical_exponents/verify_quantum_battery_critical_exponents.py",
+      "lean_file": "contributions/2026-12-11_quantum_battery_critical_exponents/QuantumBatteryCriticalExponents.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "12d274fc8d2d0cec92590023f1b69d48c69f2ea6d616f93f4e25183bd448ccb8"
     }
   ],
-  "updated_at": "2026-12-11T08:13:53Z",
-  "total_lemmas": 58623
+  "updated_at": "2026-12-11T08:19:02Z",
+  "total_lemmas": 58628
 }
