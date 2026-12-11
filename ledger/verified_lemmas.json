@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T07:07:24Z",
+  "updated_utc": "2026-12-11T07:12:48Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -642779,8 +642779,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "e3d54f062bc7f42c14dbac31e08fedb756596dbaf326900091820f857c2b8366"
+    },
+    {
+      "id": "LEM-2026-12-11-266606860",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17261",
+      "name": "duke_iwaniec_improved_exponent",
+      "statement": "Exact rational exponent improvement 31*156 < 155*32 sharpening Duke-Iwaniec 155/156 to 31/32 over Nat (thm:primes).",
+      "verifier": "contributions/2026-12-11_half_integral_cusp_bilinear_forms/verify_half_integral_cusp_bilinear_forms.py",
+      "lean_file": "contributions/2026-12-11_half_integral_cusp_bilinear_forms/HalfIntegralCuspBilinearForms.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "c0844907d65e3857522bb3ca7307659ea18ea99d3a29e74a87595d228e977c32"
+    },
+    {
+      "id": "LEM-2026-12-11-464846901",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17260",
+      "name": "pipetempo_unit_staleness_ceiling",
+      "statement": "Exact unit-staleness bracket m <= d + m - 1 and d + m - 1 < 2*m guaranteeing ceil(d/m) = 1 when 0 < d <= m over Nat (prop:storage).",
+      "verifier": "contributions/2026-12-11_pipetempo_stagewise_accumulation/verify_pipetempo_stagewise_accumulation.py",
+      "lean_file": "contributions/2026-12-11_pipetempo_stagewise_accumulation/PipeTempoStagewiseAccumulation.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "4bc6e096cb4b97fcfcab937f4b74c095cc1e2e8855ba8a570f03ca57f4bf71af"
+    },
+    {
+      "id": "LEM-2026-12-11-143050449",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17259",
+      "name": "bdg_block_det_diff_squares",
+      "statement": "Exact 2x2 BdG Kitaev bond determinant factorization g*g - t*t = (g - t)*(g + t) separating trivial vs topological phase over Int (eq:bond-bdg-block).",
+      "verifier": "contributions/2026-12-11_floquet_majorana_antiphase_limits/verify_floquet_majorana_antiphase_limits.py",
+      "lean_file": "contributions/2026-12-11_floquet_majorana_antiphase_limits/FloquetMajoranaAntiphaseLimits.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b99e34f21c6c77a24e026d28c2c6f8b5e6cfcf522dbe05d92ced9f2a26a46e66"
+    },
+    {
+      "id": "LEM-2026-12-11-849788735",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17258",
+      "name": "pushforward_normal_lipschitz_ge_one",
+      "statement": "Exact Lipschitz pushforward monotonicity lm <= l*lm governing normal and flat chain bounds for Lip F >= 1 over Int (eq:normalMassBound).",
+      "verifier": "contributions/2026-12-11_nuclear_currents_flat_chains/verify_nuclear_currents_flat_chains.py",
+      "lean_file": "contributions/2026-12-11_nuclear_currents_flat_chains/NuclearCurrentsFlatChains.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "17c2631213036ea6e3a331f06ee3ea62106cd19c05c52106430e704d1ff02c3c"
+    },
+    {
+      "id": "LEM-2026-12-11-456086845",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17257",
+      "name": "gross_p4_acceptance_exceeds_third",
+      "statement": "Exact whole-block Gross code acceptance bound 376*3 > 1000 proving 12-state parallel teleportation yield exceeds 1/3 at p = 10^-4 over Nat.",
+      "verifier": "contributions/2026-12-11_qldpc_parallel_magic_escape/verify_qldpc_parallel_magic_escape.py",
+      "lean_file": "contributions/2026-12-11_qldpc_parallel_magic_escape/QldpcParallelMagicEscape.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "a6919b046cdc643a540c2ca5da707408dd3b4c2ad5205b994e57a31fb31c4dbe"
     }
   ],
-  "updated_at": "2026-12-11T07:07:24Z",
-  "total_lemmas": 57678
+  "updated_at": "2026-12-11T07:12:48Z",
+  "total_lemmas": 57683
 }
