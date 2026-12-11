@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T08:37:27Z",
+  "updated_utc": "2026-12-11T08:50:07Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -294633,8 +294633,73 @@
       "certificate_sha256": "f3adc75bdaaa4d5b5326221c034f3dfbeb1b16e2143d0d9b95f7e274eab5759e",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30401",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17138",
+      "title": "Wide ultracool companions to white dwarfs in Euclid DR1",
+      "domain": "Solar and Stellar Astrophysics (astro-ph.SR); Earth and Planetary Astrophysics (astro-ph.EP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_euclid_white_dwarf_companions/NOTE.md",
+      "summary": "Verifies Euclid DR1 resolved white-dwarf ultracool companion associations & Bayesian odds scaling: 9 associated pairs (6 new + 2 benchmarks + 1 M6), 12 spectroscopic + 34 photometric systems, clipped 3000 au search cones, and P_bound = O/(1 + O) monotonicity. Py ALL PASS (521ac296a8f1) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "521ac296a8f1003c4d93b38ed90ecf5fb94022a01a812121c6a3baba7f387ac5",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30402",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17136",
+      "title": "Does quantum wave-particle duality relation warrant nonclassicality?",
+      "domain": "Quantum Physics (quant-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_wave_particle_nonclassicality/NOTE.md",
+      "summary": "Verifies quantum wave-particle duality nonclassicality certification vs preparation noncontextuality (eq:V, eq:D, eq:qudratic reln, eq:eqn2): exact D^2 + V^2 = 1 saturation, AM-GM path balance 1 - 4q(1-q) = (2q - 1)^2, and strict PNC violation gap (1 - c) - (1 - c)^2 = c*(1 - c) > 0. Py ALL PASS (675c831ebc97) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "675c831ebc97aea7f995442ef2cafe534862e7117d6d4864fce407720e783094",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30403",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17135",
+      "title": "The frequency-dependent energy distribution of FRB 20240114A as revealed by the Nan\u00e7ay Radio Telescope",
+      "domain": "High Energy Astrophysical Phenomena (astro-ph.HE)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_frb20240114a_frequency_energy/NOTE.md",
+      "summary": "Verifies ECLAT Nancay radio monitoring of FRB 20240114A across 102h / 817 bursts (762 at 1.2-1.7 GHz + 55 at 2.2-2.8 GHz): critical spectral flattening gamma = -1.43 -> -0.94 crossing gamma = -1 (flipping gamma + 1 from -43/100 to +6/100) and DM drift +7/2370 pc/cm^3/day. Py ALL PASS (6c2922804e83) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "6c2922804e834fa9a36fecf40a552df5603b8344db6b29c3ea9989085eab1ab4",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30404",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17134",
+      "title": "Correlated disorder as the microscopic mechanism of subgap absorption in superconductors",
+      "domain": "Superconductivity (cond-mat.supr-con)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_correlated_disorder_subgap_sc/NOTE.md",
+      "summary": "Verifies two-fluid plasma/London superconducting electrodynamics & correlated disorder thresholds (eq:S1, eq:S2): exact temperature invariance (nu_pl(T)*lam_L(T))^2 = (nu_pl(0)*lam_L(0))^2 via 1 - t^4 = (1-t)(1+t)(1+t^2), and subgap puddle condition l_corr > xi_0. Py ALL PASS (3f7cdbd971e7) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "3f7cdbd971e7b00347bdc1923c0e0e9d1346571bbfb9e74a60fac4cbc9b82893",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30405",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17133",
+      "title": "Infinitely many solutions for a nonhomogeneous Kirchhoff problem with vanishing coefficients and a nonnegative source",
+      "domain": "Analysis of PDEs (math.AP)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_degenerate_kirchhoff_nonunique_pde/NOTE.md",
+      "summary": "Verifies degenerate nonhomogeneous Kirchhoff PDE solvability dichotomy |Z| = 0 vs |Z| > 0 (eq:domination, eq:quadratic, prop:atoms): cleared domination min(1, t)*(a + b) <= a + t*b for both t <= 1 and t >= 1, energy continuity Phi_0(T) + s^2*E(w), and measure-atom root t_c*(1 + t_c)^2. Py ALL PASS (d84b1b0126d2) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "d84b1b0126d24cb85c1d02b56d3f479ee3ad2a84cc8ec014d7ff8b6d63aebfc4",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-11T08:37:27Z",
-  "total_opportunities": 30977
+  "updated_at": "2026-12-11T08:50:07Z",
+  "total_opportunities": 30982
 }

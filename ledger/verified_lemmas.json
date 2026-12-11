@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T08:37:27Z",
+  "updated_utc": "2026-12-11T08:50:07Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -653469,8 +653469,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "f3adc75bdaaa4d5b5326221c034f3dfbeb1b16e2143d0d9b95f7e274eab5759e"
+    },
+    {
+      "id": "LEM-2026-12-11-408567953",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17138",
+      "name": "bayesian_odds_monotone_cleared",
+      "statement": "Exact cleared Bayesian posterior-odds monotonicity o1*(1 + o2) < o2*(1 + o1) whenever o1 < o2 over Nat.",
+      "verifier": "contributions/2026-12-11_euclid_white_dwarf_companions/verify_euclid_white_dwarf_companions.py",
+      "lean_file": "contributions/2026-12-11_euclid_white_dwarf_companions/EuclidWhiteDwarfCompanions.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "521ac296a8f1003c4d93b38ed90ecf5fb94022a01a812121c6a3baba7f387ac5"
+    },
+    {
+      "id": "LEM-2026-12-11-214767128",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17136",
+      "name": "balanced_pnc_violation_gap",
+      "statement": "Exact algebraic nonclassicality gap (1 - c) - (1 - c)^2 = c * (1 - c) proving quantum D_Q^2 = 1 - c exceeds any preparation-noncontextual bound for 0 < c < 1 over Int.",
+      "verifier": "contributions/2026-12-11_wave_particle_nonclassicality/verify_wave_particle_nonclassicality.py",
+      "lean_file": "contributions/2026-12-11_wave_particle_nonclassicality/WaveParticleNonclassicality.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "675c831ebc97aea7f995442ef2cafe534862e7117d6d4864fce407720e783094"
+    },
+    {
+      "id": "LEM-2026-12-11-724975849",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17135",
+      "name": "energy_integrand_sign_flip",
+      "statement": "Exact cumulative burst-energy integrand sign flip -143 + 100 = -43 < 0 < 6 = -94 + 100 explaining high-frequency energy dominance above 1.94e30 erg/Hz over Int.",
+      "verifier": "contributions/2026-12-11_frb20240114a_frequency_energy/verify_frb20240114a_frequency_energy.py",
+      "lean_file": "contributions/2026-12-11_frb20240114a_frequency_energy/Frb20240114aFrequencyEnergy.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "6c2922804e834fa9a36fecf40a552df5603b8344db6b29c3ea9989085eab1ab4"
+    },
+    {
+      "id": "LEM-2026-12-11-376699280",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17134",
+      "name": "two_fluid_quartic_factorization",
+      "statement": "Exact superconducting two-fluid quartic factorization (1 - t)*(1 + t)*(1 + t*t) = 1 - t^4 ensuring real plasma frequency & penetration depth below T_c over Int (eq:S1, eq:S2).",
+      "verifier": "contributions/2026-12-11_correlated_disorder_subgap_sc/verify_correlated_disorder_subgap_sc.py",
+      "lean_file": "contributions/2026-12-11_correlated_disorder_subgap_sc/CorrelatedDisorderSubgapSc.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "3f7cdbd971e7b00347bdc1923c0e0e9d1346571bbfb9e74a60fac4cbc9b82893"
+    },
+    {
+      "id": "LEM-2026-12-11-903932845",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17133",
+      "name": "domination_small_t",
+      "statement": "Exact L^p continuity domination inequality t*(a + b) <= a + t*b for t <= 1 and a, b >= 0 guaranteeing |q_t| <= |q_1| / min(1, t) over Int (eq:domination).",
+      "verifier": "contributions/2026-12-11_degenerate_kirchhoff_nonunique_pde/verify_degenerate_kirchhoff_nonunique_pde.py",
+      "lean_file": "contributions/2026-12-11_degenerate_kirchhoff_nonunique_pde/DegenerateKirchhoffNonuniquePde.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "d84b1b0126d24cb85c1d02b56d3f479ee3ad2a84cc8ec014d7ff8b6d63aebfc4"
     }
   ],
-  "updated_at": "2026-12-11T08:37:27Z",
-  "total_lemmas": 58643
+  "updated_at": "2026-12-11T08:50:07Z",
+  "total_lemmas": 58648
 }
