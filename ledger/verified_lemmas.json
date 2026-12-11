@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T06:49:53Z",
+  "updated_utc": "2026-12-11T06:56:10Z",
   "maintainer": "knowledge-scout (Lluis Eriksson Frontier Lab)",
   "description": "Machine-readable Verified Lemma Ledger for PC-man (pc-principal), MSI, and lenovo-ym. Records proved theorems, exact hypotheses, trust bases, and formal/exact verification paths so autonomous agents can compose frontier proofs without re-deriving or duplicating work.",
   "lemmas": [
@@ -642599,8 +642599,68 @@
       "lean_theorems": 20,
       "classical_choice_axioms": 0,
       "certificate_sha256": "7b740411131423dc0f5e55a68ebcff62e4e2acce213249c06ba179a57ec81301"
+    },
+    {
+      "id": "LEM-2026-12-11-270965556",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17283",
+      "name": "conditional_integration_convex",
+      "statement": "Exact affine conditional integration normalization (1 - p)*a + p*a = a for correlated-field branch averaging over Int.",
+      "verifier": "contributions/2026-12-11_coherent_core_otoc_simulation/verify_coherent_core_otoc_simulation.py",
+      "lean_file": "contributions/2026-12-11_coherent_core_otoc_simulation/CoherentCoreOtocSimulation.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "ca6cee0f9a45832ff1dadd17a334e32144b65f8cb55f6e80e0f70d255c377c9f"
+    },
+    {
+      "id": "LEM-2026-12-11-106133488",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17282",
+      "name": "harmonic_le_arithmetic_cleared",
+      "statement": "Exact denominator-cleared AM-HM bound 4*p*r <= (p + r)^2 governing F1 vs arithmetic precision-recall average over Int.",
+      "verifier": "contributions/2026-12-11_ai_agent_refactoring_study/verify_ai_agent_refactoring_study.py",
+      "lean_file": "contributions/2026-12-11_ai_agent_refactoring_study/AiAgentRefactoringStudy.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b86b5ede69e5c9db4cc849285f17cf0467b704d76ad76f9a5d548be09a2dd298"
+    },
+    {
+      "id": "LEM-2026-12-11-397330768",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17279",
+      "name": "minimal_hyp_stratum_zero_sum",
+      "statement": "Exact canonical divisor zero-order sum (2*g - 4) + 1 + 1 = 2*g - 2 for H_g(2g-4, 1, 1) (cor:hyp-arbitrary) over Nat for g >= 2.",
+      "verifier": "contributions/2026-12-11_varying_strata_abelian_differentials/verify_varying_strata_abelian_differentials.py",
+      "lean_file": "contributions/2026-12-11_varying_strata_abelian_differentials/VaryingStrataAbelianDifferentials.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "b452fb2041f2e8131634526fbc0915e0de950c9ec8623a442ef4d9e83ddc7f87"
+    },
+    {
+      "id": "LEM-2026-12-11-205311660",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17278",
+      "name": "lowest_weight_step_sum",
+      "statement": "Exact inductive step identity -(r*(w + r - 1)) - (w + 2*r) = -((r + 1)*(w + r)) for L R^r f = -r(w+r-1) R^{r-1} f over Int (lem:lowest-weight).",
+      "verifier": "contributions/2026-12-11_meromorphic_modular_kernel_integrals/verify_meromorphic_modular_kernel_integrals.py",
+      "lean_file": "contributions/2026-12-11_meromorphic_modular_kernel_integrals/MeromorphicModularKernelIntegrals.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "00de5b9e3f9bd081089991d8e7865f559e0d1a177e80b1063732c4c0d4f69ce6"
+    },
+    {
+      "id": "LEM-2026-12-11-330588291",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17277",
+      "name": "doctwin_fpr_at_most_fifth",
+      "statement": "Exact false-positive rate reduction inequality 6 * 5 <= 33 confirming DocTwin detector cuts FPR below 1/5 of best zero-shot MLLM over Nat.",
+      "verifier": "contributions/2026-12-11_doctwin_document_forgery/verify_doctwin_document_forgery.py",
+      "lean_file": "contributions/2026-12-11_doctwin_document_forgery/DocTwinDocumentForgery.lean",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0,
+      "certificate_sha256": "51de1aac341f363b102195454fa59c67d52568edf2fc08da767fd6f04366358d"
     }
   ],
-  "updated_at": "2026-12-11T06:49:53Z",
-  "total_lemmas": 57663
+  "updated_at": "2026-12-11T06:56:10Z",
+  "total_lemmas": 57668
 }

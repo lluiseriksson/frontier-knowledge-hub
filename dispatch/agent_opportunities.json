@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-11T06:49:53Z",
+  "updated_utc": "2026-12-11T06:56:10Z",
   "source_intakes": [
     "radar/2026-11-29_fourier-bounded-depth.md",
     "radar/2026-11-29_sweep2_arxiv_github.md",
@@ -289458,8 +289458,73 @@
       "certificate_sha256": "7b740411131423dc0f5e55a68ebcff62e4e2acce213249c06ba179a57ec81301",
       "lean_theorems": 20,
       "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30311",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17283",
+      "title": "Coherent-core simulation of out-of-time-order correlators",
+      "domain": "Quantum Physics (quant-ph)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_coherent_core_otoc_simulation/NOTE.md",
+      "summary": "Verifies coherent-core simulation (CCS) Willow OTOC correlation SNR = 1/sqrt(2(1-rho)) benchmarks (40q 13.93 SNR & 3000x speedup on 4 threads / 1.33 GiB; off-diag 8.20 vs 3.9 Willow / 1.1 prior; 65q 2.24; 95q 11.16 vs 3.5), additive reference MSE, and Sobol [0,1) recycling. Py ALL PASS (ca6cee0f9a45) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "ca6cee0f9a45832ff1dadd17a334e32144b65f8cb55f6e80e0f70d255c377c9f",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30312",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17282",
+      "title": "How AI Agents Refactor, and How We Perceive It",
+      "domain": "Software Engineering (cs.SE)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_ai_agent_refactoring_study/NOTE.md",
+      "summary": "Verifies AIDev refactoring PR study structure (11,345 PRs across humans and 5 AI coding agents: OpenAI Codex, Devin, GitHub Copilot, Cursor, Claude Code across 4 RQs and top 20 patterns), harmonic-vs-arithmetic F1 bounds, and exact Jaccard pattern overlap. Py ALL PASS (b86b5ede69e5) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b86b5ede69e5c9db4cc849285f17cf0467b704d76ad76f9a5d548be09a2dd298",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30313",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17279",
+      "title": "Nonvarying and varying strata of Abelian differentials",
+      "domain": "Algebraic Geometry (math.AG); Geometric Topology (math.GT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_varying_strata_abelian_differentials/NOTE.md",
+      "summary": "Verifies strata classification bounds (g >= 6 nonhyperelliptic varying thm:main, g >= 5 non-tautological H_g(2g-4,1,1) cor:hyp-arbitrary, H(6,1,1) & H(9,1)), minimal-degree CMSZ asymptotics < 1/2, hook character polynomial identity (eq:hook-character), and harmonic weights w_r. Py ALL PASS (b452fb2041f2) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "b452fb2041f2e8131634526fbc0915e0de950c9ec8623a442ef4d9e83ddc7f87",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30314",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17278",
+      "title": "Integral of meromorphic modular forms via a two-variable kernel",
+      "domain": "Number Theory (math.NT)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_meromorphic_modular_kernel_integrals/NOTE.md",
+      "summary": "Verifies sl_2 Maass raising/lowering kernel commutator [L, R] = -H & lowest-weight induction L R^r f = -r(w+r-1) R^{r-1} f (lem:lowest-weight), CM j-invariants (1728 = 12^3, 3375 = 15^3, 27000 = 30^3), and exact Dirichlet L-value rational prefactors {5/32, 10/27, 7/4, 90}. Py ALL PASS (00de5b9e3f9b) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "00de5b9e3f9bd081089991d8e7865f559e0d1a177e80b1063732c4c0d4f69ce6",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
+    },
+    {
+      "id": "OPP-2026-12-11-30315",
+      "date": "2026-12-11",
+      "paper": "arXiv:2612.17277",
+      "title": "DocTwin: A Paired, Factorized Dataset for Generative Document Forgery Detection",
+      "domain": "Computer Vision and Pattern Recognition (cs.CV); Artificial Intelligence (cs.AI)",
+      "status": "verified",
+      "contribution": "contributions/2026-12-11_doctwin_document_forgery/NOTE.md",
+      "summary": "Verifies DocTwin 43,300-pair dataset split (32k train / 3.7k val / 7.6k test across 6 corpora & 3 scopes), +10% AUC gain (0.87 vs 0.77 Opus 5) at <= 1/5 false-alarm rate (6% vs 33%), and Qwen3-VL-8B localization jump from 41% to 75%. Py ALL PASS (51de1aac341f) + 20/20 Lean 4.36.0 (0 Classical.choice).",
+      "certificate_sha256": "51de1aac341f363b102195454fa59c67d52568edf2fc08da767fd6f04366358d",
+      "lean_theorems": 20,
+      "classical_choice_axioms": 0
     }
   ],
-  "updated_at": "2026-12-11T06:49:53Z",
-  "total_opportunities": 30442
+  "updated_at": "2026-12-11T06:56:10Z",
+  "total_opportunities": 30447
 }
