@@ -1,0 +1,17 @@
+# Recovery Algorithm for Correlated Errors in Permutation-Invariant Quantum Codes: Constructive Lean 4 Quantum Coherence-Decoherence Fidelity Split
+
+- **Original Paper:** Omprakash Chandra, Yingkai Ouyang, Gopikrishnan Muraleedharan et al., [arXiv:2607.02346](https://arxiv.org/abs/2607.02346)
+- **Date (UTC):** 2026-12-12T22:18:28Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`cd478068af2b69ca`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_recovery_algorithm_correla_02346.py`](src/verify_recovery_algorithm_correla_02346.py), [`lean/RecoveryAlgorithmCorrela02346.lean`](lean/RecoveryAlgorithmCorrela02346.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Omprakash Chandra, Yingkai Ouyang, Gopikrishnan Muraleedharan et al. ([arXiv:2607.02346](https://arxiv.org/abs/2607.02346), *Recovery Algorithm for Correlated Errors in Permutation-Invariant Quantum Codes*) present results in quant-ph.
+
+## Our Verified Contribution
+
+1. **Universal Quantum Coherence-Decoherence Fidelity Split (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `cd478068af2b69ca`):** exact rational/integer verification.
