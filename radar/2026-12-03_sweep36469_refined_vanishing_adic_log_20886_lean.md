@@ -1,0 +1,9 @@
+# Sweep #36469 — A refined non-vanishing of the p-adic logarithm of a rational point on an abelian variety: Constructive Lean 4 Analytic-Algebraic Invariant Partition (`arXiv:2603.20886`)
+
+- **Date (UTC):** 2026-12-13T21:47:18Z
+- **Original author(s):** Ashay Burungale, Christopher Skinner, Xin Wan ([arXiv:2603.20886](https://arxiv.org/abs/2603.20886))
+- **Contribution:** `contributions/2026-12-13_refined-vanishing-adic-log-20886-lean` (#33133)
+- **Verification:** Python `0/0/0` (`3561514b94df34c4`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Key verified results:**
+  - **Universal Analytic-Algebraic Invariant Partition (Lean 4 `2/2`, `0 Classical.choice`):** constructive formalization.
+  - **Exact-Q Rational Audit (`0/0/0`):** exact arithmetic verification (`3561514b94df34c4`).

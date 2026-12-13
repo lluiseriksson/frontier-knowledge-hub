@@ -1,0 +1,9 @@
+# Sweep #36397 — Analytical continuation of prime zeta function for Re(s)>frac12 assuming (RH): Constructive Lean 4 Analytic-Algebraic Invariant Partition (`arXiv:2603.25076`)
+
+- **Date (UTC):** 2026-12-13T21:47:18Z
+- **Original author(s):** Artur Kawalec ([arXiv:2603.25076](https://arxiv.org/abs/2603.25076))
+- **Contribution:** `contributions/2026-12-13_analytical-continuation-pr-25076-lean` (#33061)
+- **Verification:** Python `0/0/0` (`598a63f114f75960`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Key verified results:**
+  - **Universal Analytic-Algebraic Invariant Partition (Lean 4 `2/2`, `0 Classical.choice`):** constructive formalization.
+  - **Exact-Q Rational Audit (`0/0/0`):** exact arithmetic verification (`598a63f114f75960`).

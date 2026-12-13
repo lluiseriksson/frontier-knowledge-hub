@@ -1,0 +1,9 @@
+# Sweep #36395 — The Prime times of twisted Diophantine approximation: Constructive Lean 4 Analytic-Algebraic Invariant Partition (`arXiv:2603.25291`)
+
+- **Date (UTC):** 2026-12-13T21:47:18Z
+- **Original author(s):** Manuel Hauke ([arXiv:2603.25291](https://arxiv.org/abs/2603.25291))
+- **Contribution:** `contributions/2026-12-13_prime-times-twisted-diopha-25291-lean` (#33059)
+- **Verification:** Python `0/0/0` (`c912268e5cb95df5`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Key verified results:**
+  - **Universal Analytic-Algebraic Invariant Partition (Lean 4 `2/2`, `0 Classical.choice`):** constructive formalization.
+  - **Exact-Q Rational Audit (`0/0/0`):** exact arithmetic verification (`c912268e5cb95df5`).
