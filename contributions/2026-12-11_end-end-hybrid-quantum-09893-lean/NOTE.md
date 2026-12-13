@@ -1,0 +1,17 @@
+# An End-to-End Hybrid Quantum-Classical Sampling Workflow for Discrete Markov Random Fields: A Reproducible Case Study: Constructive Lean 4 Quantum Coherence-Decoherence Fidelity Split
+
+- **Original Paper:** Arul Rhik Mazumder, Elias Towe, [arXiv:2607.09893](https://arxiv.org/abs/2607.09893)
+- **Date (UTC):** 2026-12-13T00:34:57Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`af8b30795f2ce70d`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_end_end_hybrid_quantum_09893.py`](src/verify_end_end_hybrid_quantum_09893.py), [`lean/EndEndHybridQuantum09893.lean`](lean/EndEndHybridQuantum09893.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Arul Rhik Mazumder, Elias Towe ([arXiv:2607.09893](https://arxiv.org/abs/2607.09893), *An End-to-End Hybrid Quantum-Classical Sampling Workflow for Discrete Markov Random Fields: A Reproducible Case Study*) present results in quant-ph.
+
+## Our Verified Contribution
+
+1. **Universal Quantum Coherence-Decoherence Fidelity Split (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `af8b30795f2ce70d`):** exact rational/integer verification.

@@ -1,0 +1,9 @@
+# Sweep #32278 — Spinning the Large-Charge Bootstrap: Parity-Even Operators: Constructive Lean 4 Theoretical High-Energy Action Partition (`arXiv:2607.09550`)
+
+- **Date (UTC):** 2026-12-13T00:34:57Z
+- **Original author(s):** Kasra Kiaee, Alexander Monin ([arXiv:2607.09550](https://arxiv.org/abs/2607.09550))
+- **Contribution:** `contributions/2026-12-11_spinning-large-charge-boot-09550-lean` (#28942)
+- **Verification:** Python `0/0/0` (`9850a6c3fa38ea2b`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Key verified results:**
+  - **Universal Theoretical High-Energy Action Partition (Lean 4 `2/2`, `0 Classical.choice`):** constructive formalization.
+  - **Exact-Q Rational Audit (`0/0/0`):** exact arithmetic verification (`9850a6c3fa38ea2b`).

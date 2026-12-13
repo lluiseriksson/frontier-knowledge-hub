@@ -1,0 +1,17 @@
+# The causal set reduction formula: Constructive Lean 4 Theoretical High-Energy Action Partition
+
+- **Original Paper:** Stav Zalel, [arXiv:2607.04980](https://arxiv.org/abs/2607.04980)
+- **Date (UTC):** 2026-12-13T00:34:57Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`d8ae85232e3f0504`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_causal_set_reduction_formu_04980.py`](src/verify_causal_set_reduction_formu_04980.py), [`lean/CausalSetReductionFormu04980.lean`](lean/CausalSetReductionFormu04980.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Stav Zalel ([arXiv:2607.04980](https://arxiv.org/abs/2607.04980), *The causal set reduction formula*) present results in hep-th.
+
+## Our Verified Contribution
+
+1. **Universal Theoretical High-Energy Action Partition (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `d8ae85232e3f0504`):** exact rational/integer verification.

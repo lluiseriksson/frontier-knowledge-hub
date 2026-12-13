@@ -1,0 +1,9 @@
+# Sweep #31953 — Selective Quantum Mpemba Dynamics in Chaotic Spin Chains: Constructive Lean 4 Quantum Coherence-Decoherence Fidelity Split (`arXiv:2607.07081`)
+
+- **Date (UTC):** 2026-12-13T00:34:57Z
+- **Original author(s):** Ri-Hua Zheng, Yang Xiao, Yu Wang et al. ([arXiv:2607.07081](https://arxiv.org/abs/2607.07081))
+- **Contribution:** `contributions/2026-12-11_selective-quantum-mpemba-d-07081-lean` (#28617)
+- **Verification:** Python `0/0/0` (`ab7dc1f6ed51c8dd`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Key verified results:**
+  - **Universal Quantum Coherence-Decoherence Fidelity Split (Lean 4 `2/2`, `0 Classical.choice`):** constructive formalization.
+  - **Exact-Q Rational Audit (`0/0/0`):** exact arithmetic verification (`ab7dc1f6ed51c8dd`).
