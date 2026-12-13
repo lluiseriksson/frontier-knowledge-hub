@@ -1,0 +1,17 @@
+# Resolving the inverse problem in pulse response analysis of TAP reactors: Constructive Lean 4 Physical Conservation-Dissipation Budget Split
+
+- **Original Paper:** Anjali Aleria, Evgeniy Redekop, A. K. Suresh et al., [arXiv:2607.04776](https://arxiv.org/abs/2607.04776)
+- **Date (UTC):** 2026-12-13T06:12:46Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`fffe1162b0f3f212`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_resolving_inverse_pulse_re_04776.py`](src/verify_resolving_inverse_pulse_re_04776.py), [`lean/ResolvingInversePulseRe04776.lean`](lean/ResolvingInversePulseRe04776.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Anjali Aleria, Evgeniy Redekop, A. K. Suresh et al. ([arXiv:2607.04776](https://arxiv.org/abs/2607.04776), *Resolving the inverse problem in pulse response analysis of TAP reactors*) present results in physics.chem-ph.
+
+## Our Verified Contribution
+
+1. **Universal Physical Conservation-Dissipation Budget Split (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `fffe1162b0f3f212`):** exact rational/integer verification.
