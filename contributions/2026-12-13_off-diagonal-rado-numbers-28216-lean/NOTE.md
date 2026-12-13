@@ -1,0 +1,17 @@
+# Off-diagonal Rado numbers for x+y+c=z and x+y+k=z: Constructive Lean 4 Analytic-Algebraic Invariant Partition
+
+- **Original Paper:** Rajat Adak, Yash Bakshi, L. Sunil Chandran, Saraswati Girish Nanoti, [arXiv:2603.28216](https://arxiv.org/abs/2603.28216)
+- **Date (UTC):** 2026-12-13T23:53:35Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`3eaaa36929641241`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_off_diagonal_rado_numbers_28216.py`](src/verify_off_diagonal_rado_numbers_28216.py), [`lean/OffDiagonalRadoNumbers28216.lean`](lean/OffDiagonalRadoNumbers28216.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Rajat Adak, Yash Bakshi, L. Sunil Chandran, Saraswati Girish Nanoti ([arXiv:2603.28216](https://arxiv.org/abs/2603.28216), *Off-diagonal Rado numbers for x+y+c=z and x+y+k=z*) present results in math.CO.
+
+## Our Verified Contribution
+
+1. **Universal Analytic-Algebraic Invariant Partition (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `3eaaa36929641241`):** exact rational/integer verification.

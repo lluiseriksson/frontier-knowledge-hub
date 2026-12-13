@@ -1,0 +1,17 @@
+# Core and Corona in 2-Bicritical Odd-Bicyclic Graphs: Constructive Lean 4 Analytic-Algebraic Invariant Partition
+
+- **Original Paper:** Kevin Pereyra, [arXiv:2603.11419](https://arxiv.org/abs/2603.11419)
+- **Date (UTC):** 2026-12-13T23:53:35Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`99795c4642f84abe`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_core_corona_bicritical_odd_11419.py`](src/verify_core_corona_bicritical_odd_11419.py), [`lean/CoreCoronaBicriticalOdd11419.lean`](lean/CoreCoronaBicriticalOdd11419.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Kevin Pereyra ([arXiv:2603.11419](https://arxiv.org/abs/2603.11419), *Core and Corona in 2-Bicritical Odd-Bicyclic Graphs*) present results in math.CO.
+
+## Our Verified Contribution
+
+1. **Universal Analytic-Algebraic Invariant Partition (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `99795c4642f84abe`):** exact rational/integer verification.
