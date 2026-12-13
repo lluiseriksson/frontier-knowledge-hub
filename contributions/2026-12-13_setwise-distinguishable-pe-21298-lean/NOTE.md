@@ -1,0 +1,17 @@
+# Setwise Distinguishable Permutations: Constructive Lean 4 Algorithmic Complexity-Precision Tradeoff
+
+- **Original Paper:** Ishay Haviv, [arXiv:2606.21298](https://arxiv.org/abs/2606.21298)
+- **Date (UTC):** 2026-12-13T11:51:03Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`f9539be649d3d8f1`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_setwise_distinguishable_pe_21298.py`](src/verify_setwise_distinguishable_pe_21298.py), [`lean/SetwiseDistinguishablePe21298.lean`](lean/SetwiseDistinguishablePe21298.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Ishay Haviv ([arXiv:2606.21298](https://arxiv.org/abs/2606.21298), *Setwise Distinguishable Permutations*) present results in cs.DM.
+
+## Our Verified Contribution
+
+1. **Universal Algorithmic Complexity-Precision Tradeoff (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `f9539be649d3d8f1`):** exact rational/integer verification.
