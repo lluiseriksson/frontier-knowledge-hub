@@ -1,6 +1,6 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-13 04:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `3`
+- **Updated:** `2026-12-13 06:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `4`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
@@ -25,11 +25,11 @@
 - `2026-12-11T03:47` `c991e615` — Add 3 new verified results (545 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
+- `2026-12-13T04:40` `8d74a57a` — feat(Arxiv): Equality of real and integer Golomb ruler optima (#10396)
 - `2026-12-13T03:23` `e9d6584f` — feat(OEIS): Permutations with prime adjacent products plus one (#10356)
 - `2026-12-13T03:23` `540d4bf9` — feat(OEIS): Opposite primality conditions for two differences (#10358)
 - `2026-12-13T03:23` `189b2608` — feat(OEIS): Sums of twin and cousin primes (#10360)
 - `2026-12-13T03:23` `561b0fe9` — feat(OEIS): Lesser twin primes in dyadic intervals (#10354)
-- `2026-12-13T03:22` `eb1a8f35` — feat(OEIS): Infinitude of primes in the concatenation of consecutive positive integers (#10362)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
@@ -37,6 +37,11 @@
 - `2026-11-13T04:06` `10e0ab6e` — Merge pull request #5578 from Federico2014/codex/unify-award-register-20261113
 - `2026-11-13T04:01` `15f0c2db` — Use one shared award register for all contributions
 - `2026-11-13T03:54` `22e65fcb` — docs: prepare award migration for JSP-000110 and JSP-000697 (#5577)
+
+### Skolem Problem Frontier Repo (`https://github.com/fcescob/skolem`)
+- `2026-12-13T02:08` `2427e330` — Point the paper’s proof links to fcescob/skolem
+- `2026-12-13T01:38` `552de357` — Explain the OpenAI Jacobian input and cite the prior statements in the paper
+- `2026-12-13T01:30` `31fa2fa0` — The Skolem problem in arbitrary order and positivity for simple recurrences
 
 ## 2. Filtered arXiv Frontier Submissions (Latest 25 Matches)
 - `2026-12-10` **[2612.17341v1](https://arxiv.org/abs/2612.17341v1)** — Nanocavity-enabled anti-Stokes initialisation of trions in quantum dots *[quantum]*
