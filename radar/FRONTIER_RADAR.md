@@ -1,6 +1,6 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-13 10:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `5`
+- **Updated:** `2026-12-13 14:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `2`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
@@ -25,11 +25,11 @@
 - `2026-12-11T03:47` `c991e615` — Add 3 new verified results (545 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
+- `2026-12-13T12:06` `f35ed296` — feat(ErdosProblems/1015): covering a 2-coloured K_n by monochromatic copies of K_t (#8454)
+- `2026-12-13T11:49` `d7360753` — Formalise Erdős Problem 1208 (distinct-distance subsets) (#4258)
 - `2026-12-13T04:40` `8d74a57a` — feat(Arxiv): Equality of real and integer Golomb ruler optima (#10396)
 - `2026-12-13T03:23` `e9d6584f` — feat(OEIS): Permutations with prime adjacent products plus one (#10356)
 - `2026-12-13T03:23` `540d4bf9` — feat(OEIS): Opposite primality conditions for two differences (#10358)
-- `2026-12-13T03:23` `189b2608` — feat(OEIS): Sums of twin and cousin primes (#10360)
-- `2026-12-13T03:23` `561b0fe9` — feat(OEIS): Lesser twin primes in dyadic intervals (#10354)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
