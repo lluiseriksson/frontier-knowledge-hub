@@ -1,6 +1,6 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-13 03:27 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `40`
+- **Updated:** `2026-12-13 04:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `3`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
@@ -25,11 +25,11 @@
 - `2026-12-11T03:47` `c991e615` — Add 3 new verified results (545 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
-- `2026-12-13T03:00` `6f1a546a` — feat(Arxiv): Instantaneous uniform mixing on cycles (#10384)
-- `2026-12-13T02:56` `fae05962` — feat(Arxiv): Packing one fewer disk in an equilateral triangle (#10400)
-- `2026-12-12T22:54` `fcc65ae9` — feat(ErdosProblems/393): add factorial-width arithmetic and computations (#6935)
-- `2026-12-12T22:53` `d5f19569` — feat(ErdosProblems/217): add the eventual nonexistence variant (#6784)
-- `2026-12-12T18:46` `80b5e122` — feat(WrittenOnTheWallII/GraphConjecture392f): add solved minDegree >= 2 variant with Palomar proof (#10255)
+- `2026-12-13T03:23` `e9d6584f` — feat(OEIS): Permutations with prime adjacent products plus one (#10356)
+- `2026-12-13T03:23` `540d4bf9` — feat(OEIS): Opposite primality conditions for two differences (#10358)
+- `2026-12-13T03:23` `189b2608` — feat(OEIS): Sums of twin and cousin primes (#10360)
+- `2026-12-13T03:23` `561b0fe9` — feat(OEIS): Lesser twin primes in dyadic intervals (#10354)
+- `2026-12-13T03:22` `eb1a8f35` — feat(OEIS): Infinitude of primes in the concatenation of consecutive positive integers (#10362)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
