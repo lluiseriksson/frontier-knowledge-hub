@@ -1,14 +1,14 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-13 06:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `4`
+- **Updated:** `2026-12-13 10:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `5`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
-- `2026-12-12T20:05` `201e0147` — Standing decisions from #688: no proofs on the pages, and what clears an asterisk
-- `2026-12-12T18:49` `8ee5e6da` — Queue: the 18:09 burst merged, 35b merged, and a rounding gap in README
-- `2026-12-12T18:48` `51e92126` — README: three decimals beside a closed form rounded the wrong way
-- `2026-12-12T18:47` `92116dd7` — Merge #700: 35b: Deterministic Heavy-Ball Exponent (Bounded Momentum)
-- `2026-12-12T18:44` `20c06aa9` — Merge #742: 4c: update [Kaw2026] to v5.0 of the deposit
+- `2026-12-13T09:13` `d3dec88e` — Queue: correct the #760 reasoning -- there is no numbering disagreement
+- `2026-12-13T09:10` `9e01c745` — Queue: the 13 Dec pass -- 24 merged, 6 escalated, two clusters asked
+- `2026-12-13T09:05` `26a512e2` — 37a: record A. Canli's independent replay of the H_9 bounds, nothing cleared
+- `2026-12-13T09:01` `7c08622e` — Merge #779: 95a: upper bound 19999/16000* [Qian2026], and record 5/4* [Und2026]
+- `2026-12-13T09:01` `99d51dc2` — Merge #778: 59a: lower bound K_2 >= 2101/6938 = 0.302825021620* [Du2026-59a]
 
 ### LuminaBench Solved Conjectures (`https://github.com/LuminaBench/solved-conjectures`)
 - `2026-12-12T00:21` `3095af08` — Add verified solve orozco-autonomous-4a-third
@@ -43,29 +43,9 @@
 - `2026-12-13T01:38` `552de357` — Explain the OpenAI Jacobian input and cite the prior statements in the paper
 - `2026-12-13T01:30` `31fa2fa0` — The Skolem problem in arbitrary order and positivity for simple recurrences
 
+### Twin Primes & Goldbach in F_q[t] (`https://github.com/primitiveprime/TwinGoldFqt`)
+- `2026-12-12T13:26` `67d6ad6b` — Add the original TwinGoldFqt paper
+- `2026-12-12T13:26` `80c8638e` — Add the paper title, abstract and proof link
+
 ## 2. Filtered arXiv Frontier Submissions (Latest 25 Matches)
-- `2026-12-10` **[2612.17341v1](https://arxiv.org/abs/2612.17341v1)** — Nanocavity-enabled anti-Stokes initialisation of trions in quantum dots *[quantum]*
-- `2026-12-10` **[2612.17338v1](https://arxiv.org/abs/2612.17338v1)** — Gaussian limit profiles for cut-and-paste processes *[conjecture]*
-- `2026-12-10` **[2612.17337v1](https://arxiv.org/abs/2612.17337v1)** — Quantum dynamics of repeated Gutzwiller projection *[quantum]*
-- `2026-12-10` **[2612.17330v1](https://arxiv.org/abs/2612.17330v1)** — Instantons in Two-dimensional Yang-Mills from D1-Branes in Dual String Theory *[yang-mills]*
-- `2026-12-10` **[2612.17325v1](https://arxiv.org/abs/2612.17325v1)** — An efficient quantum Fourier transform over the symmetric group *[beal, quantum]*
-- `2026-12-10` **[2612.17315v1](https://arxiv.org/abs/2612.17315v1)** — Optimal Verification of Graph States with Minimal Measurement Settings *[quantum, conjecture]*
-- `2026-12-10` **[2612.17313v1](https://arxiv.org/abs/2612.17313v1)** — Three-dimensional coherent transport of neutral-atom qubit arrays *[quantum]*
-- `2026-12-10` **[2612.17309v1](https://arxiv.org/abs/2612.17309v1)** — Coherent-core simulation for quantum dynamics *[quantum]*
-- `2026-12-10` **[2612.17305v1](https://arxiv.org/abs/2612.17305v1)** — Universal local decoders for confined quantum LDPC codes *[quantum]*
-- `2026-12-10` **[2612.17296v1](https://arxiv.org/abs/2612.17296v1)** — High-rate Quantum LDPC codes on a near-term shuttling spin-qubit processor under correlated noise *[quantum]*
-- `2026-12-10` **[2612.17294v1](https://arxiv.org/abs/2612.17294v1)** — Provably stable quantum thermal phases of matter *[quantum]*
-- `2026-12-10` **[2612.17292v1](https://arxiv.org/abs/2612.17292v1)** — Sparse halves above one third *[erdős, conjecture]*
-- `2026-12-10` **[2612.17291v1](https://arxiv.org/abs/2612.17291v1)** — Two-Element Extension Dichotomy for Conway-Guy Tails and a Machine-Checked Classification for n = 11 *[lean 4, formalization]*
-- `2026-12-10` **[2612.17290v1](https://arxiv.org/abs/2612.17290v1)** — Edge-mediated quantum state transfer in Su-Schrieffer-Heeger chains: Resonance, scalability, and disorder compensation *[quantum]*
-- `2026-12-10` **[2612.17286v1](https://arxiv.org/abs/2612.17286v1)** — Sampling Pauli-Propagated Operators with Neural Quantum States: Real-Time Correlations and Excitation Spectra of 2D Quantum Magnets *[quantum]*
-- `2026-12-10` **[2612.17283v1](https://arxiv.org/abs/2612.17283v1)** — Coherent-core simulation of out-of-time-order correlators *[quantum]*
-- `2026-12-10` **[2612.17273v1](https://arxiv.org/abs/2612.17273v1)** — Neural Wavefunctions in Quantum Field Theory II: Spontaneous Symmetry Breaking *[quantum]*
-- `2026-12-10` **[2612.17261v1](https://arxiv.org/abs/2612.17261v1)** — Improved bilinear forms in the Fourier coefficients of half-integral weight cusp forms *[conjecture]*
-- `2026-12-10` **[2612.17258v1](https://arxiv.org/abs/2612.17258v1)** — Nuclear currents: a characterization of flat chains among metric currents via projective tensor products of Lipschitz-free spaces *[conjecture]*
-- `2026-12-10` **[2612.17257v1](https://arxiv.org/abs/2612.17257v1)** — Parallel escape of cultivated magic states into quantum LDPC codes *[quantum]*
-- `2026-12-10` **[2612.17255v1](https://arxiv.org/abs/2612.17255v1)** — Masking of quantum channels in arbitrary dimension *[quantum]*
-- `2026-12-10` **[2612.17243v1](https://arxiv.org/abs/2612.17243v1)** — Parallel embedding for efficient magic in high-rate qLDPC codes *[quantum]*
-- `2026-12-10` **[2612.17219v1](https://arxiv.org/abs/2612.17219v1)** — A Bridging Identity Between the Group Fourier Transform and the Strichartz Fourier Transform on the Heisenberg Group *[sobolev, hardy]*
-- `2026-12-10` **[2612.17217v1](https://arxiv.org/abs/2612.17217v1)** — Height-periodic gradient Gibbs measures for random homomorphisms on Cayley trees *[extremal]*
-- `2026-12-10` **[2612.17214v1](https://arxiv.org/abs/2612.17214v1)** — q-Mullineux involution from quantum monodromy *[quantum]*
+- `` **[ERR]()** — arXiv fetch error: HTTP Error 429: Unknown Error *[]*
