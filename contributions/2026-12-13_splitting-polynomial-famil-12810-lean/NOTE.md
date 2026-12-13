@@ -1,0 +1,17 @@
+# Splitting of Polynomial Families via Galois Theory: Constructive Lean 4 Analytic-Algebraic Invariant Partition
+
+- **Original Paper:** Tianhao Wang, [arXiv:2606.12810](https://arxiv.org/abs/2606.12810)
+- **Date (UTC):** 2026-12-13T09:43:58Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`1352224a954bc7b4`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_splitting_polynomial_famil_12810.py`](src/verify_splitting_polynomial_famil_12810.py), [`lean/SplittingPolynomialFamil12810.lean`](lean/SplittingPolynomialFamil12810.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Tianhao Wang ([arXiv:2606.12810](https://arxiv.org/abs/2606.12810), *Splitting of Polynomial Families via Galois Theory*) present results in math.NT.
+
+## Our Verified Contribution
+
+1. **Universal Analytic-Algebraic Invariant Partition (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `1352224a954bc7b4`):** exact rational/integer verification.
