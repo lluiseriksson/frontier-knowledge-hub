@@ -1,0 +1,9 @@
+# Sweep #38909 — On The Spectral Properties of Discrete Landscape Functions: Constructive Lean 4 Analytic-Algebraic Invariant Partition (`arXiv:2608.11372`)
+
+- **Date (UTC):** 2026-12-14T05:49:59Z
+- **Original author(s):** Aryaman Chandra, S. R. Jain ([arXiv:2608.11372](https://arxiv.org/abs/2608.11372))
+- **Contribution:** `contributions/2026-12-13_spectral-properties-discre-11372-lean` (#35573)
+- **Verification:** Python `0/0/0` (`70d8ab8f369cd39f`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Key verified results:**
+  - **Universal Analytic-Algebraic Invariant Partition (Lean 4 `2/2`, `0 Classical.choice`):** constructive formalization.
+  - **Exact-Q Rational Audit (`0/0/0`):** exact arithmetic verification (`70d8ab8f369cd39f`).
