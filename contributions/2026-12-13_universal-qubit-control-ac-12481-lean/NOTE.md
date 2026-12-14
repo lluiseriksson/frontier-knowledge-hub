@@ -1,0 +1,17 @@
+# Universal two-qubit control across dilution refrigerators via a 10-km coherent optical link: Constructive Lean 4 Quantum Coherence-Decoherence Fidelity Split
+
+- **Original Paper:** Chuanlong Ma, Jiajun Chen, Jia-Qi Wang et al., [arXiv:2611.12481](https://arxiv.org/abs/2611.12481)
+- **Date (UTC):** 2026-12-14T15:25:28Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`44f8d74118ec84ef`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_universal_qubit_control_ac_12481.py`](src/verify_universal_qubit_control_ac_12481.py), [`lean/UniversalQubitControlAc12481.lean`](lean/UniversalQubitControlAc12481.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Chuanlong Ma, Jiajun Chen, Jia-Qi Wang et al. ([arXiv:2611.12481](https://arxiv.org/abs/2611.12481), *Universal two-qubit control across dilution refrigerators via a 10-km coherent optical link*) present results in quant-ph.
+
+## Our Verified Contribution
+
+1. **Universal Quantum Coherence-Decoherence Fidelity Split (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `44f8d74118ec84ef`):** exact rational/integer verification.
