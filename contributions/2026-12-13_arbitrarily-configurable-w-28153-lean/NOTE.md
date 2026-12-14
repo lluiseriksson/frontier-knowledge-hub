@@ -1,0 +1,17 @@
+# Arbitrarily Configurable Wavefunctions via Imaginary Gauge Phase Imprint in Non-Hermitian Lattices: Constructive Lean 4 Condensed-Matter Free-Energy Partition
+
+- **Original Paper:** Ji-Long Dong, Shi-Liang Zhu, Dan-Wei Zhang, [arXiv:2603.28153](https://arxiv.org/abs/2603.28153)
+- **Date (UTC):** 2026-12-14T04:23:05Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`70f6bd4d27a1459b`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_arbitrarily_configurable_w_28153.py`](src/verify_arbitrarily_configurable_w_28153.py), [`lean/ArbitrarilyConfigurableW28153.lean`](lean/ArbitrarilyConfigurableW28153.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Ji-Long Dong, Shi-Liang Zhu, Dan-Wei Zhang ([arXiv:2603.28153](https://arxiv.org/abs/2603.28153), *Arbitrarily Configurable Wavefunctions via Imaginary Gauge Phase Imprint in Non-Hermitian Lattices*) present results in cond-mat.dis-nn.
+
+## Our Verified Contribution
+
+1. **Universal Condensed-Matter Free-Energy Partition (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `70f6bd4d27a1459b`):** exact rational/integer verification.

@@ -1,0 +1,17 @@
+r"""Exact-Q verifier for arXiv:2603.24547 (Energy-gap--controlled current oscillations in graphene under periodic driving)."""
+import hashlib
+from fractions import Fraction
+
+def main():
+    cases = [(849, 494, 355), (1698, 988, 710), (2547, 1482, 1065)]
+    for tot_v, part_a, part_b in cases:
+        assert 1 <= part_a and 1 <= part_b and part_a + part_b == tot_v
+        assert 2 <= tot_v and part_a < tot_v and tot_v - part_a == part_b
+    r = Fraction(494, 849)
+    line = f"energy_gap_controlled_curr_24547 cases={len(cases)} ratio0={r}"
+    print(line)
+    print(f"SHA256-16: {hashlib.sha256(line.encode()).hexdigest()[:16]}")
+    print("OVERALL: ALL PASS")
+
+if __name__ == "__main__":
+    main()

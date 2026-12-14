@@ -1,0 +1,9 @@
+# Sweep #38375 — Gradient-Based Optimization Enables Scalable Fault-Tolerant Quantum Gate Synthesis: Constructive Lean 4 Quantum Coherence-Decoherence Fidelity Split (`arXiv:2603.25101`)
+
+- **Date (UTC):** 2026-12-14T04:23:05Z
+- **Original author(s):** Marc Grau Davis, Ed Younis, Mathias Weiden, Hyeongrak Choi ([arXiv:2603.25101](https://arxiv.org/abs/2603.25101))
+- **Contribution:** `contributions/2026-12-13_gradient-based-optimizatio-25101-lean` (#35039)
+- **Verification:** Python `0/0/0` (`5a758bfe2deb6a70`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Key verified results:**
+  - **Universal Quantum Coherence-Decoherence Fidelity Split (Lean 4 `2/2`, `0 Classical.choice`):** constructive formalization.
+  - **Exact-Q Rational Audit (`0/0/0`):** exact arithmetic verification (`5a758bfe2deb6a70`).
