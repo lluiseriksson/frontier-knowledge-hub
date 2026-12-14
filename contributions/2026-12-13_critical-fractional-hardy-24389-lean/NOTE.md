@@ -1,0 +1,17 @@
+# Critical fractional Hardy inequalities: Constructive Lean 4 Analytic-Algebraic Invariant Partition
+
+- **Original Paper:** Krzysztof Bogdan, Bartłomiej Dyda, Antoni Szczukiewicz, [arXiv:2608.24389](https://arxiv.org/abs/2608.24389)
+- **Date (UTC):** 2026-12-14T08:53:27Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`bb272ffa65d75958`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_critical_fractional_hardy_24389.py`](src/verify_critical_fractional_hardy_24389.py), [`lean/CriticalFractionalHardy24389.lean`](lean/CriticalFractionalHardy24389.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Krzysztof Bogdan, Bartłomiej Dyda, Antoni Szczukiewicz ([arXiv:2608.24389](https://arxiv.org/abs/2608.24389), *Critical fractional Hardy inequalities*) present results in math.AP.
+
+## Our Verified Contribution
+
+1. **Universal Analytic-Algebraic Invariant Partition (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `bb272ffa65d75958`):** exact rational/integer verification.

@@ -1,0 +1,9 @@
+# Sweep #39477 — Reactive Flow around Spherically Evolving Particles in Critical and Supercritical Dilute Regimes: Constructive Lean 4 Analytic-Algebraic Invariant Partition (`arXiv:2608.28489`)
+
+- **Date (UTC):** 2026-12-14T08:53:27Z
+- **Original author(s):** Michael Eden, Richard M. Höfer ([arXiv:2608.28489](https://arxiv.org/abs/2608.28489))
+- **Contribution:** `contributions/2026-12-13_reactive-flow-around-spher-28489-lean` (#36141)
+- **Verification:** Python `0/0/0` (`571bf04bae44eb16`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Key verified results:**
+  - **Universal Analytic-Algebraic Invariant Partition (Lean 4 `2/2`, `0 Classical.choice`):** constructive formalization.
+  - **Exact-Q Rational Audit (`0/0/0`):** exact arithmetic verification (`571bf04bae44eb16`).

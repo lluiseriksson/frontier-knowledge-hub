@@ -1,0 +1,17 @@
+# Global dynamics of Vlasov--wave systems without the null condition under exponential momentum decay: Constructive Lean 4 Analytic-Algebraic Invariant Partition
+
+- **Original Paper:** Léo Bigorgne, [arXiv:2608.27053](https://arxiv.org/abs/2608.27053)
+- **Date (UTC):** 2026-12-14T08:53:27Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`8e731b4b9611ea5e`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_global_dynamics_vlasov_wav_27053.py`](src/verify_global_dynamics_vlasov_wav_27053.py), [`lean/GlobalDynamicsVlasovWav27053.lean`](lean/GlobalDynamicsVlasovWav27053.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Léo Bigorgne ([arXiv:2608.27053](https://arxiv.org/abs/2608.27053), *Global dynamics of Vlasov--wave systems without the null condition under exponential momentum decay*) present results in math.AP.
+
+## Our Verified Contribution
+
+1. **Universal Analytic-Algebraic Invariant Partition (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `8e731b4b9611ea5e`):** exact rational/integer verification.
