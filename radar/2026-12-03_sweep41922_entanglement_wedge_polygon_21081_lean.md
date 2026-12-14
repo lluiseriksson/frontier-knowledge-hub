@@ -1,0 +1,9 @@
+# Sweep #41922 — The Entanglement Wedge Polygon: Constructive Lean 4 Theoretical High-Energy Action Partition (`arXiv:2606.21081`)
+
+- **Date (UTC):** 2026-12-14T17:04:07Z
+- **Original author(s):** Kosei Fujiki, Jonathan Harper, Tadashi Takayanagi, Nicolò Zenoni ([arXiv:2606.21081](https://arxiv.org/abs/2606.21081))
+- **Contribution:** `contributions/2026-12-13_entanglement-wedge-polygon-21081-lean` (#38586)
+- **Verification:** Python `0/0/0` (`b7e29b7177712854`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Key verified results:**
+  - **Universal Theoretical High-Energy Action Partition (Lean 4 `2/2`, `0 Classical.choice`):** constructive formalization.
+  - **Exact-Q Rational Audit (`0/0/0`):** exact arithmetic verification (`b7e29b7177712854`).

@@ -1,0 +1,9 @@
+# Sweep #42019 — Quasi-local probability averaging in the context of cutoff regularization: Constructive Lean 4 Structural Budget Conservation (`arXiv:2603.28235`)
+
+- **Date (UTC):** 2026-12-14T17:04:07Z
+- **Original author(s):** A. V. Ivanov, I. V. Korenev ([arXiv:2603.28235](https://arxiv.org/abs/2603.28235))
+- **Contribution:** `contributions/2026-12-13_quasi-local-probability-av-28235-lean` (#38683)
+- **Verification:** Python `0/0/0` (`ec2d27ac7c01f1e3`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Key verified results:**
+  - **Universal Structural Budget Conservation (Lean 4 `2/2`, `0 Classical.choice`):** constructive formalization.
+  - **Exact-Q Rational Audit (`0/0/0`):** exact arithmetic verification (`ec2d27ac7c01f1e3`).
