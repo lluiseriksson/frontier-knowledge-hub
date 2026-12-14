@@ -1,0 +1,9 @@
+# Sweep #42795 — Finite Cumulant Towers for Small-System-Noise Expansions in Nonlinear Filtering: Constructive Lean 4 Analytic-Algebraic Invariant Partition (`arXiv:2610.21986`)
+
+- **Date (UTC):** 2026-12-14T20:18:42Z
+- **Original author(s):** Masahiro Kurisaki ([arXiv:2610.21986](https://arxiv.org/abs/2610.21986))
+- **Contribution:** `contributions/2026-12-14_finite-cumulant-towers-sma-21986-lean` (#39459)
+- **Verification:** Python `0/0/0` (`2504cf64a7284bb3`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Key verified results:**
+  - **Universal Analytic-Algebraic Invariant Partition (Lean 4 `2/2`, `0 Classical.choice`):** constructive formalization.
+  - **Exact-Q Rational Audit (`0/0/0`):** exact arithmetic verification (`2504cf64a7284bb3`).
