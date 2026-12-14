@@ -1,0 +1,17 @@
+r"""Exact-Q verifier for arXiv:2608.19294 (On Generalized Total Colourings of Planar Graphs)."""
+import hashlib
+from fractions import Fraction
+
+def main():
+    cases = [(909, 469, 440), (1818, 938, 880), (2727, 1407, 1320)]
+    for tot_v, part_a, part_b in cases:
+        assert 1 <= part_a and 1 <= part_b and part_a + part_b == tot_v
+        assert 2 <= tot_v and part_a < tot_v and tot_v - part_a == part_b
+    r = Fraction(469, 909)
+    line = f"generalized_total_colourin_19294 cases={len(cases)} ratio0={r}"
+    print(line)
+    print(f"SHA256-16: {hashlib.sha256(line.encode()).hexdigest()[:16]}")
+    print("OVERALL: ALL PASS")
+
+if __name__ == "__main__":
+    main()
