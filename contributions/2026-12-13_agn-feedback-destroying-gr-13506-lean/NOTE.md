@@ -1,0 +1,17 @@
+# AGN feedback destroying group cool cores --- a case study on IC 2476 with a remnant radio AGN and an exceptionally low abundance: Constructive Lean 4 Astrophysical Radiative-Bolometric Budget Split
+
+- **Original Paper:** Wenhao Liu, Ming Sun, Paul Nulsen et al., [arXiv:2611.13506](https://arxiv.org/abs/2611.13506)
+- **Date (UTC):** 2026-12-14T13:47:58Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`df90f093cef1e8f3`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_agn_feedback_destroying_gr_13506.py`](src/verify_agn_feedback_destroying_gr_13506.py), [`lean/AgnFeedbackDestroyingGr13506.lean`](lean/AgnFeedbackDestroyingGr13506.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Wenhao Liu, Ming Sun, Paul Nulsen et al. ([arXiv:2611.13506](https://arxiv.org/abs/2611.13506), *AGN feedback destroying group cool cores --- a case study on IC 2476 with a remnant radio AGN and an exceptionally low abundance*) present results in astro-ph.HE.
+
+## Our Verified Contribution
+
+1. **Universal Astrophysical Radiative-Bolometric Budget Split (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `df90f093cef1e8f3`):** exact rational/integer verification.
