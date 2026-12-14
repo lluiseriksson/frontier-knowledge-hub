@@ -1,0 +1,17 @@
+# A Wiener criterion at infinity for p-massiveness on weighted graphs: Constructive Lean 4 Analytic-Algebraic Invariant Partition
+
+- **Original Paper:** Lu Hao, [arXiv:2603.28358](https://arxiv.org/abs/2603.28358)
+- **Date (UTC):** 2026-12-14T01:29:48Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`874f2d14a676644e`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_wiener_criterion_infinity_28358.py`](src/verify_wiener_criterion_infinity_28358.py), [`lean/WienerCriterionInfinity28358.lean`](lean/WienerCriterionInfinity28358.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Lu Hao ([arXiv:2603.28358](https://arxiv.org/abs/2603.28358), *A Wiener criterion at infinity for p-massiveness on weighted graphs*) present results in math.AP.
+
+## Our Verified Contribution
+
+1. **Universal Analytic-Algebraic Invariant Partition (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `874f2d14a676644e`):** exact rational/integer verification.

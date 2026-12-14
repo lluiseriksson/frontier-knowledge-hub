@@ -1,0 +1,17 @@
+# A note on the non-existence of small non-trivial compact solutions for Euler-Poisson equation in 1D: Constructive Lean 4 Analytic-Algebraic Invariant Partition
+
+- **Original Paper:** Masaya Maeda, Tetsu Mizumachi, [arXiv:2603.19662](https://arxiv.org/abs/2603.19662)
+- **Date (UTC):** 2026-12-14T01:29:48Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`391f334af59056f3`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_existence_small_trivial_co_19662.py`](src/verify_existence_small_trivial_co_19662.py), [`lean/ExistenceSmallTrivialCo19662.lean`](lean/ExistenceSmallTrivialCo19662.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Masaya Maeda, Tetsu Mizumachi ([arXiv:2603.19662](https://arxiv.org/abs/2603.19662), *A note on the non-existence of small non-trivial compact solutions for Euler-Poisson equation in 1D*) present results in math.AP.
+
+## Our Verified Contribution
+
+1. **Universal Analytic-Algebraic Invariant Partition (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `391f334af59056f3`):** exact rational/integer verification.

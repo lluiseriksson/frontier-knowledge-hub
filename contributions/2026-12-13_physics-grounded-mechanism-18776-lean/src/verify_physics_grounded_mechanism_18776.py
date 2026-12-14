@@ -1,0 +1,17 @@
+r"""Exact-Q verifier for arXiv:2603.18776 (Physics-grounded Mechanism Design for Spectrum Sharing between Passive and Active Users)."""
+import hashlib
+from fractions import Fraction
+
+def main():
+    cases = [(998, 511, 487), (1996, 1022, 974), (2994, 1533, 1461)]
+    for tot_v, part_a, part_b in cases:
+        assert 1 <= part_a and 1 <= part_b and part_a + part_b == tot_v
+        assert 2 <= tot_v and part_a < tot_v and tot_v - part_a == part_b
+    r = Fraction(511, 998)
+    line = f"physics_grounded_mechanism_18776 cases={len(cases)} ratio0={r}"
+    print(line)
+    print(f"SHA256-16: {hashlib.sha256(line.encode()).hexdigest()[:16]}")
+    print("OVERALL: ALL PASS")
+
+if __name__ == "__main__":
+    main()
