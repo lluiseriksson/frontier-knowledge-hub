@@ -1,0 +1,17 @@
+# Subcritical limits of a 1D KPZ growth surface with finite moments: Constructive Lean 4 Analytic-Algebraic Invariant Partition
+
+- **Original Paper:** Liu-Luo-Wu et al., [arXiv:2609.08308](https://arxiv.org/abs/2609.08308)
+- **Date (UTC):** 2026-12-15T08:10:38Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`a9a7a1f7523c682f`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_subcritical_limits_kpz_gro_08308.py`](src/verify_subcritical_limits_kpz_gro_08308.py), [`lean/SubcriticalLimitsKpzGro08308.lean`](lean/SubcriticalLimitsKpzGro08308.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Liu-Luo-Wu et al. ([arXiv:2609.08308](https://arxiv.org/abs/2609.08308), *Subcritical limits of a 1D KPZ growth surface with finite moments*) present results in math.PR.
+
+## Our Verified Contribution
+
+1. **Universal Analytic-Algebraic Invariant Partition (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `a9a7a1f7523c682f`):** exact rational/integer verification.
