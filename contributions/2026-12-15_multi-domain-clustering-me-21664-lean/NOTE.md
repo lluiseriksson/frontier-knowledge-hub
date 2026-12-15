@@ -1,0 +1,17 @@
+# Multi-Domain Clustering via Measure Quantization: Constructive Lean 4 Statistical Risk-Variance Decomposition
+
+- **Original Paper:** Eufrazio-Montesuma-Cavalcante, [arXiv:2609.21664](https://arxiv.org/abs/2609.21664)
+- **Date (UTC):** 2026-12-15T16:52:31Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`7177e6a98e96d016`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_multi_domain_clustering_me_21664.py`](src/verify_multi_domain_clustering_me_21664.py), [`lean/MultiDomainClusteringMe21664.lean`](lean/MultiDomainClusteringMe21664.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Eufrazio-Montesuma-Cavalcante ([arXiv:2609.21664](https://arxiv.org/abs/2609.21664), *Multi-Domain Clustering via Measure Quantization*) present results in stat.ML.
+
+## Our Verified Contribution
+
+1. **Universal Statistical Risk-Variance Decomposition (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `7177e6a98e96d016`):** exact rational/integer verification.
