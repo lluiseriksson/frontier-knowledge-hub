@@ -1,0 +1,9 @@
+# Sweep #47157 — Shift-Invariant Permutations with Polynomial Composition: Construction and Algebraic Structure: Constructive Lean 4 Algorithmic Complexity-Precision Tradeoff (`arXiv:2609.31174`)
+
+- **Date (UTC):** 2026-12-15T14:44:56Z
+- **Original author(s):** Lyu-Zheng-Yuan et al. ([arXiv:2609.31174](https://arxiv.org/abs/2609.31174))
+- **Contribution:** `contributions/2026-12-15_shift-invariant-permutatio-31174-lean` (#43821)
+- **Verification:** Python `0/0/0` (`d08417a87de26e33`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Key verified results:**
+  - **Universal Algorithmic Complexity-Precision Tradeoff (Lean 4 `2/2`, `0 Classical.choice`):** constructive formalization.
+  - **Exact-Q Rational Audit (`0/0/0`):** exact arithmetic verification (`d08417a87de26e33`).

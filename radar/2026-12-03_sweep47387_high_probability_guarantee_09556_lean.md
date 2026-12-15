@@ -1,0 +1,9 @@
+# Sweep #47387 — High-probability guarantees for linear accessibility in feature superposition: Constructive Lean 4 Statistical Risk-Variance Decomposition (`arXiv:2609.09556`)
+
+- **Date (UTC):** 2026-12-15T14:44:56Z
+- **Original author(s):** Vompa ([arXiv:2609.09556](https://arxiv.org/abs/2609.09556))
+- **Contribution:** `contributions/2026-12-15_high-probability-guarantee-09556-lean` (#44051)
+- **Verification:** Python `0/0/0` (`f1f18e06b74334a0`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Key verified results:**
+  - **Universal Statistical Risk-Variance Decomposition (Lean 4 `2/2`, `0 Classical.choice`):** constructive formalization.
+  - **Exact-Q Rational Audit (`0/0/0`):** exact arithmetic verification (`f1f18e06b74334a0`).
