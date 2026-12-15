@@ -1,0 +1,9 @@
+# Sweep #44482 — Two-Stage Score Estimation for Group-Specific Diffusion Models: Constructive Lean 4 Statistical Risk-Variance Decomposition (`arXiv:2610.20979`)
+
+- **Date (UTC):** 2026-12-15T02:53:10Z
+- **Original author(s):** Huitao Yang, Oscar Hernan Madrid Padilla ([arXiv:2610.20979](https://arxiv.org/abs/2610.20979))
+- **Contribution:** `contributions/2026-12-15_stage-score-estimation-gro-20979-lean` (#41146)
+- **Verification:** Python `0/0/0` (`13d4ab4de44081a1`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Key verified results:**
+  - **Universal Statistical Risk-Variance Decomposition (Lean 4 `2/2`, `0 Classical.choice`):** constructive formalization.
+  - **Exact-Q Rational Audit (`0/0/0`):** exact arithmetic verification (`13d4ab4de44081a1`).

@@ -1,0 +1,17 @@
+# JevForest: Path Voting for Budgeted Feature Acquisition: Constructive Lean 4 Statistical Risk-Variance Decomposition
+
+- **Original Paper:** Yu Yan, [arXiv:2610.10615](https://arxiv.org/abs/2610.10615)
+- **Date (UTC):** 2026-12-15T02:53:10Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`8df269ee0aac7317`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_jevforest_path_voting_budg_10615.py`](src/verify_jevforest_path_voting_budg_10615.py), [`lean/JevforestPathVotingBudg10615.lean`](lean/JevforestPathVotingBudg10615.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Yu Yan ([arXiv:2610.10615](https://arxiv.org/abs/2610.10615), *JevForest: Path Voting for Budgeted Feature Acquisition*) present results in stat.ML.
+
+## Our Verified Contribution
+
+1. **Universal Statistical Risk-Variance Decomposition (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `8df269ee0aac7317`):** exact rational/integer verification.

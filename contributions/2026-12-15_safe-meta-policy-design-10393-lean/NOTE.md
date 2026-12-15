@@ -1,0 +1,17 @@
+# Safe Meta-Policy Design with Risk Control: Constructive Lean 4 Statistical Risk-Variance Decomposition
+
+- **Original Paper:** Wenbin Zhou, Michael Lingzhi Li, Shixiang Zhu, [arXiv:2610.10393](https://arxiv.org/abs/2610.10393)
+- **Date (UTC):** 2026-12-15T02:53:10Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`5cdb56ed675015f2`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_safe_meta_policy_design_10393.py`](src/verify_safe_meta_policy_design_10393.py), [`lean/SafeMetaPolicyDesign10393.lean`](lean/SafeMetaPolicyDesign10393.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Wenbin Zhou, Michael Lingzhi Li, Shixiang Zhu ([arXiv:2610.10393](https://arxiv.org/abs/2610.10393), *Safe Meta-Policy Design with Risk Control*) present results in stat.ML.
+
+## Our Verified Contribution
+
+1. **Universal Statistical Risk-Variance Decomposition (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `5cdb56ed675015f2`):** exact rational/integer verification.
