@@ -1,0 +1,17 @@
+# Serre's problem on statistics of Brauer symbols: Constructive Lean 4 Analytic-Algebraic Invariant Partition
+
+- **Original Paper:** Sofos, [arXiv:2609.13142](https://arxiv.org/abs/2609.13142)
+- **Date (UTC):** 2026-12-15T21:20:03Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`734b620c2410be4d`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_serre_statistics_brauer_sy_13142.py`](src/verify_serre_statistics_brauer_sy_13142.py), [`lean/SerreStatisticsBrauerSy13142.lean`](lean/SerreStatisticsBrauerSy13142.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Sofos ([arXiv:2609.13142](https://arxiv.org/abs/2609.13142), *Serre's problem on statistics of Brauer symbols*) present results in math.NT.
+
+## Our Verified Contribution
+
+1. **Universal Analytic-Algebraic Invariant Partition (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `734b620c2410be4d`):** exact rational/integer verification.

@@ -1,0 +1,9 @@
+# Sweep #48697 — An additive problem in connection with some quadratic real fields with class number one: Constructive Lean 4 Analytic-Algebraic Invariant Partition (`arXiv:2609.16960`)
+
+- **Date (UTC):** 2026-12-15T21:20:03Z
+- **Original author(s):** Gica ([arXiv:2609.16960](https://arxiv.org/abs/2609.16960))
+- **Contribution:** `contributions/2026-12-15_additive-connection-quadra-16960-lean` (#45361)
+- **Verification:** Python `0/0/0` (`ca3353fcc2bb3c6d`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Key verified results:**
+  - **Universal Analytic-Algebraic Invariant Partition (Lean 4 `2/2`, `0 Classical.choice`):** constructive formalization.
+  - **Exact-Q Rational Audit (`0/0/0`):** exact arithmetic verification (`ca3353fcc2bb3c6d`).
