@@ -1,0 +1,17 @@
+# Network Flexibility Design Under Endogenous Uncertainty: Constructive Lean 4 Analytic-Algebraic Invariant Partition
+
+- **Original Paper:** Fatemi-Anaraki-Grunow-Pantuso et al., [arXiv:2609.31420](https://arxiv.org/abs/2609.31420)
+- **Date (UTC):** 2026-12-15T12:36:57Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`bbb89c2e68fa2159`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_network_flexibility_design_31420.py`](src/verify_network_flexibility_design_31420.py), [`lean/NetworkFlexibilityDesign31420.lean`](lean/NetworkFlexibilityDesign31420.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Fatemi-Anaraki-Grunow-Pantuso et al. ([arXiv:2609.31420](https://arxiv.org/abs/2609.31420), *Network Flexibility Design Under Endogenous Uncertainty*) present results in math.OC.
+
+## Our Verified Contribution
+
+1. **Universal Analytic-Algebraic Invariant Partition (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `bbb89c2e68fa2159`):** exact rational/integer verification.

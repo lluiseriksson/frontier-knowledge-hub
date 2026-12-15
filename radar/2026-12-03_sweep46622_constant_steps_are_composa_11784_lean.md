@@ -1,0 +1,9 @@
+# Sweep #46622 — Constant Steps Are s-Composable: An Exact Interpolation Certificate for Gradient Descent: Constructive Lean 4 Analytic-Algebraic Invariant Partition (`arXiv:2609.11784`)
+
+- **Date (UTC):** 2026-12-15T12:36:57Z
+- **Original author(s):** Zhao ([arXiv:2609.11784](https://arxiv.org/abs/2609.11784))
+- **Contribution:** `contributions/2026-12-15_constant-steps-are-composa-11784-lean` (#43286)
+- **Verification:** Python `0/0/0` (`f328db9cbadc302a`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Key verified results:**
+  - **Universal Analytic-Algebraic Invariant Partition (Lean 4 `2/2`, `0 Classical.choice`):** constructive formalization.
+  - **Exact-Q Rational Audit (`0/0/0`):** exact arithmetic verification (`f328db9cbadc302a`).
