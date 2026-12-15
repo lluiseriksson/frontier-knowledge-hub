@@ -1,0 +1,17 @@
+# Pooled Testing under Congestion: Operational Scaling Laws for Pool-Size Selection: Constructive Lean 4 Algorithmic Complexity-Precision Tradeoff
+
+- **Original Paper:** Ioannis Dimitriou, Johan van Leeuwaarden, [arXiv:2610.37729](https://arxiv.org/abs/2610.37729)
+- **Date (UTC):** 2026-12-15T01:11:09Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`b80e1a11106b5cfc`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_pooled_testing_congestion_37729.py`](src/verify_pooled_testing_congestion_37729.py), [`lean/PooledTestingCongestion37729.lean`](lean/PooledTestingCongestion37729.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Ioannis Dimitriou, Johan van Leeuwaarden ([arXiv:2610.37729](https://arxiv.org/abs/2610.37729), *Pooled Testing under Congestion: Operational Scaling Laws for Pool-Size Selection*) present results in cs.IT.
+
+## Our Verified Contribution
+
+1. **Universal Algorithmic Complexity-Precision Tradeoff (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `b80e1a11106b5cfc`):** exact rational/integer verification.

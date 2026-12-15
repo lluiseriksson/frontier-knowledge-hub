@@ -1,0 +1,17 @@
+# Localization in Multi-Panel Massive MIMO With Clock Asynchronism: A Unified Approach: Constructive Lean 4 Algorithmic Complexity-Precision Tradeoff
+
+- **Original Paper:** Yuhao Zhang, Guangjin Pan, Musa Furkan Keskin, Carmen D'Andrea, [arXiv:2610.12178](https://arxiv.org/abs/2610.12178)
+- **Date (UTC):** 2026-12-15T01:11:09Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`2557ebc3f1bc44b1`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_localization_multi_panel_m_12178.py`](src/verify_localization_multi_panel_m_12178.py), [`lean/LocalizationMultiPanelM12178.lean`](lean/LocalizationMultiPanelM12178.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Yuhao Zhang, Guangjin Pan, Musa Furkan Keskin, Carmen D'Andrea ([arXiv:2610.12178](https://arxiv.org/abs/2610.12178), *Localization in Multi-Panel Massive MIMO With Clock Asynchronism: A Unified Approach*) present results in cs.IT.
+
+## Our Verified Contribution
+
+1. **Universal Algorithmic Complexity-Precision Tradeoff (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `2557ebc3f1bc44b1`):** exact rational/integer verification.

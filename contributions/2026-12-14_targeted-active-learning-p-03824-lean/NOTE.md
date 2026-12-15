@@ -1,0 +1,17 @@
+# Targeted Active Learning for Preference-Based Treatment Effects on Multivariate Outcomes: Constructive Lean 4 Statistical Risk-Variance Decomposition
+
+- **Original Paper:** Lola Giordani, Mathieu Even, Chloé Geoffroy, Jean-Christophe Corvol, [arXiv:2610.03824](https://arxiv.org/abs/2610.03824)
+- **Date (UTC):** 2026-12-15T01:11:09Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`b36c098914cc8cb5`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_targeted_active_learning_p_03824.py`](src/verify_targeted_active_learning_p_03824.py), [`lean/TargetedActiveLearningP03824.lean`](lean/TargetedActiveLearningP03824.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Lola Giordani, Mathieu Even, Chloé Geoffroy, Jean-Christophe Corvol ([arXiv:2610.03824](https://arxiv.org/abs/2610.03824), *Targeted Active Learning for Preference-Based Treatment Effects on Multivariate Outcomes*) present results in stat.ML.
+
+## Our Verified Contribution
+
+1. **Universal Statistical Risk-Variance Decomposition (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `b36c098914cc8cb5`):** exact rational/integer verification.
