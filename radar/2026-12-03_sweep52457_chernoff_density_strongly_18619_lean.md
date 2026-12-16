@@ -1,0 +1,9 @@
+# Sweep #52457 — Chernoff's Density Is Strongly Log-Concave: Constructive Lean 4 Analytic-Algebraic Invariant Partition (`arXiv:2607.18619`)
+
+- **Date (UTC):** 2026-12-16T19:25:12Z
+- **Original author(s):** Zhang-Zhou ([arXiv:2607.18619](https://arxiv.org/abs/2607.18619))
+- **Contribution:** `contributions/2026-12-16_chernoff-density-strongly-18619-lean` (#49121)
+- **Verification:** Python `0/0/0` (`e7ae45566b23ca94`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Key verified results:**
+  - **Universal Analytic-Algebraic Invariant Partition (Lean 4 `2/2`, `0 Classical.choice`):** constructive formalization.
+  - **Exact-Q Rational Audit (`0/0/0`):** exact arithmetic verification (`e7ae45566b23ca94`).
