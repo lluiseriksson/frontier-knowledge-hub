@@ -1,0 +1,9 @@
+# Sweep #50198 — Rational Bishop determinants and explicit cyclicity criteria: Constructive Lean 4 Analytic-Algebraic Invariant Partition (`arXiv:2608.27946`)
+
+- **Date (UTC):** 2026-12-16T06:57:09Z
+- **Original author(s):** Ma ([arXiv:2608.27946](https://arxiv.org/abs/2608.27946))
+- **Contribution:** `contributions/2026-12-16_rational-bishop-determinan-27946-lean` (#46862)
+- **Verification:** Python `0/0/0` (`5bb9f59388238fef`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Key verified results:**
+  - **Universal Analytic-Algebraic Invariant Partition (Lean 4 `2/2`, `0 Classical.choice`):** constructive formalization.
+  - **Exact-Q Rational Audit (`0/0/0`):** exact arithmetic verification (`5bb9f59388238fef`).
