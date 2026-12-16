@@ -1,0 +1,9 @@
+# Sweep #51078 — Agentic Autoresearch for Cell-Edge Power Control: Radically Redefining the Researcher's Role: Constructive Lean 4 Algorithmic Complexity-Precision Tradeoff (`arXiv:2608.26093`)
+
+- **Date (UTC):** 2026-12-16T11:53:29Z
+- **Original author(s):** Khan-Sediq-Naeini et al. ([arXiv:2608.26093](https://arxiv.org/abs/2608.26093))
+- **Contribution:** `contributions/2026-12-16_agentic-autoresearch-cell-26093-lean` (#47742)
+- **Verification:** Python `0/0/0` (`0a02ff68bd221559`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Key verified results:**
+  - **Universal Algorithmic Complexity-Precision Tradeoff (Lean 4 `2/2`, `0 Classical.choice`):** constructive formalization.
+  - **Exact-Q Rational Audit (`0/0/0`):** exact arithmetic verification (`0a02ff68bd221559`).

@@ -1,0 +1,17 @@
+# Quantum Gaussian processes for prediction of channel observations: Constructive Lean 4 Statistical Risk-Variance Decomposition
+
+- **Original Paper:** Jäger-Khmelnitskiy-Braccia et al., [arXiv:2608.19306](https://arxiv.org/abs/2608.19306)
+- **Date (UTC):** 2026-12-16T11:53:29Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`ed6e757423121303`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_quantum_gaussian_processes_19306.py`](src/verify_quantum_gaussian_processes_19306.py), [`lean/QuantumGaussianProcesses19306.lean`](lean/QuantumGaussianProcesses19306.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Jäger-Khmelnitskiy-Braccia et al. ([arXiv:2608.19306](https://arxiv.org/abs/2608.19306), *Quantum Gaussian processes for prediction of channel observations*) present results in stat.ML.
+
+## Our Verified Contribution
+
+1. **Universal Statistical Risk-Variance Decomposition (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `ed6e757423121303`):** exact rational/integer verification.

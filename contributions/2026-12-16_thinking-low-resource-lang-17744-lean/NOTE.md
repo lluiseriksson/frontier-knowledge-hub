@@ -1,0 +1,17 @@
+# Thinking in a Low-Resource Language: What SFT Builds, What RL Fixes, What Accuracy Cannot See: Constructive Lean 4 Statistical Risk-Variance Decomposition
+
+- **Original Paper:** Kirouane-Petrocheilos, [arXiv:2608.17744](https://arxiv.org/abs/2608.17744)
+- **Date (UTC):** 2026-12-16T11:53:29Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`7af055c5f94894e8`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_thinking_low_resource_lang_17744.py`](src/verify_thinking_low_resource_lang_17744.py), [`lean/ThinkingLowResourceLang17744.lean`](lean/ThinkingLowResourceLang17744.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Kirouane-Petrocheilos ([arXiv:2608.17744](https://arxiv.org/abs/2608.17744), *Thinking in a Low-Resource Language: What SFT Builds, What RL Fixes, What Accuracy Cannot See*) present results in stat.ML.
+
+## Our Verified Contribution
+
+1. **Universal Statistical Risk-Variance Decomposition (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `7af055c5f94894e8`):** exact rational/integer verification.
