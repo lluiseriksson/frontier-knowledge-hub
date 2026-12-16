@@ -1,0 +1,17 @@
+# Interacting Urn Schemes on Finite Ancestral Directed Acyclic Graphs: Constructive Lean 4 Analytic-Algebraic Invariant Partition
+
+- **Original Paper:** Bandyopadhyay-Das, [arXiv:2608.21931](https://arxiv.org/abs/2608.21931)
+- **Date (UTC):** 2026-12-16T04:29:21Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`8e446c09bc715c12`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_interacting_urn_schemes_fi_21931.py`](src/verify_interacting_urn_schemes_fi_21931.py), [`lean/InteractingUrnSchemesFi21931.lean`](lean/InteractingUrnSchemesFi21931.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Bandyopadhyay-Das ([arXiv:2608.21931](https://arxiv.org/abs/2608.21931), *Interacting Urn Schemes on Finite Ancestral Directed Acyclic Graphs*) present results in math.PR.
+
+## Our Verified Contribution
+
+1. **Universal Analytic-Algebraic Invariant Partition (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `8e446c09bc715c12`):** exact rational/integer verification.

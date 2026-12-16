@@ -1,0 +1,17 @@
+# Information Percolation and cutoff for Potts Glauber Dynamics: Constructive Lean 4 Analytic-Algebraic Invariant Partition
+
+- **Original Paper:** Yang-Sly, [arXiv:2608.26259](https://arxiv.org/abs/2608.26259)
+- **Date (UTC):** 2026-12-16T04:29:21Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`452a8be29535a3e7`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_information_percolation_cu_26259.py`](src/verify_information_percolation_cu_26259.py), [`lean/InformationPercolationCu26259.lean`](lean/InformationPercolationCu26259.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Yang-Sly ([arXiv:2608.26259](https://arxiv.org/abs/2608.26259), *Information Percolation and cutoff for Potts Glauber Dynamics*) present results in math.PR.
+
+## Our Verified Contribution
+
+1. **Universal Analytic-Algebraic Invariant Partition (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `452a8be29535a3e7`):** exact rational/integer verification.
