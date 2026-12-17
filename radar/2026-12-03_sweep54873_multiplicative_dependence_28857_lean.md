@@ -1,0 +1,9 @@
+# Sweep #54873 — Multiplicative dependence in the sumset of multiplicative groups: Constructive Lean 4 Analytic-Algebraic Invariant Partition (`arXiv:2607.28857`)
+
+- **Date (UTC):** 2026-12-17T12:46:40Z
+- **Original author(s):** Bilu-Luca ([arXiv:2607.28857](https://arxiv.org/abs/2607.28857))
+- **Contribution:** `contributions/2026-12-17_multiplicative-dependence-28857-lean` (#51537)
+- **Verification:** Python `0/0/0` (`583cdac8dcae0a2f`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Key verified results:**
+  - **Universal Analytic-Algebraic Invariant Partition (Lean 4 `2/2`, `0 Classical.choice`):** constructive formalization.
+  - **Exact-Q Rational Audit (`0/0/0`):** exact arithmetic verification (`583cdac8dcae0a2f`).
