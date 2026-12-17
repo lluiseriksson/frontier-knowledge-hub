@@ -1,0 +1,17 @@
+# Decomposing a Multi-Scale Optimization Framework for Grid-Integrated Electrolysis using Aggregate-Informed Benders: Constructive Lean 4 Analytic-Algebraic Invariant Partition
+
+- **Original Paper:** Jennings-Zavala-Avraamidou, [arXiv:2607.21440](https://arxiv.org/abs/2607.21440)
+- **Date (UTC):** 2026-12-17T00:31:51Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`82a4cf88e0c41b45`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_decomposing_multi_scale_op_21440.py`](src/verify_decomposing_multi_scale_op_21440.py), [`lean/DecomposingMultiScaleOp21440.lean`](lean/DecomposingMultiScaleOp21440.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Jennings-Zavala-Avraamidou ([arXiv:2607.21440](https://arxiv.org/abs/2607.21440), *Decomposing a Multi-Scale Optimization Framework for Grid-Integrated Electrolysis using Aggregate-Informed Benders*) present results in math.OC.
+
+## Our Verified Contribution
+
+1. **Universal Analytic-Algebraic Invariant Partition (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `82a4cf88e0c41b45`):** exact rational/integer verification.

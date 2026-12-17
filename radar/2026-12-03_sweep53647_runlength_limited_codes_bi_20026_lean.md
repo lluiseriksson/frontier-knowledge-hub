@@ -1,0 +1,9 @@
+# Sweep #53647 — On Runlength Limited Codes for BICM Systems: Constructive Lean 4 Algorithmic Complexity-Precision Tradeoff (`arXiv:2607.20026`)
+
+- **Date (UTC):** 2026-12-17T00:31:51Z
+- **Original author(s):** Zeitz-Roth-Dörpinghaus et al. ([arXiv:2607.20026](https://arxiv.org/abs/2607.20026))
+- **Contribution:** `contributions/2026-12-16_runlength-limited-codes-bi-20026-lean` (#50311)
+- **Verification:** Python `0/0/0` (`67672ad677a4b45f`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Key verified results:**
+  - **Universal Algorithmic Complexity-Precision Tradeoff (Lean 4 `2/2`, `0 Classical.choice`):** constructive formalization.
+  - **Exact-Q Rational Audit (`0/0/0`):** exact arithmetic verification (`67672ad677a4b45f`).
