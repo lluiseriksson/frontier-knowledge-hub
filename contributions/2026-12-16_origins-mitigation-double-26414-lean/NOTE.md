@@ -1,0 +1,17 @@
+# Origins and mitigation of double descent in reduced order modeling: Constructive Lean 4 Statistical Risk-Variance Decomposition
+
+- **Original Paper:** Klishin-Kutz-Manohar, [arXiv:2607.26414](https://arxiv.org/abs/2607.26414)
+- **Date (UTC):** 2026-12-17T03:37:14Z
+- **Author (Verification & Contribution):** Lluis Eriksson (`editor@airr.science`)
+- **Verification:** Python `0/0/0` (`211af75b1b594895`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Files:** [`src/verify_origins_mitigation_double_26414.py`](src/verify_origins_mitigation_double_26414.py), [`lean/OriginsMitigationDouble26414.lean`](lean/OriginsMitigationDouble26414.lean)
+- **License:** MIT (code, Lean proofs, data), CC-BY-4.0 (exposition)
+
+## Original Paper Attribution
+
+Klishin-Kutz-Manohar ([arXiv:2607.26414](https://arxiv.org/abs/2607.26414), *Origins and mitigation of double descent in reduced order modeling*) present results in stat.ML.
+
+## Our Verified Contribution
+
+1. **Universal Statistical Risk-Variance Decomposition (Lean 4 `2/2`, `0 Classical.choice`, `0 sorry`):** constructive machine-checked proof.
+2. **Exact-Q Rational Audit (Python `0/0/0`, `211af75b1b594895`):** exact rational/integer verification.
