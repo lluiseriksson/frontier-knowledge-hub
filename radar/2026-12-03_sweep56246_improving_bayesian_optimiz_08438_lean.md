@@ -1,0 +1,9 @@
+# Sweep #56246 — Improving Bayesian Optimization via Training-Aware Conditional Diffusion Models: Constructive Lean 4 Statistical Risk-Variance Decomposition (`arXiv:2606.08438`)
+
+- **Date (UTC):** 2026-12-17T21:55:43Z
+- **Original author(s):** Zheng-Wang-Ng et al. ([arXiv:2606.08438](https://arxiv.org/abs/2606.08438))
+- **Contribution:** `contributions/2026-12-17_improving-bayesian-optimiz-08438-lean` (#52910)
+- **Verification:** Python `0/0/0` (`f1d0d5cc30bc5aa5`), Lean 4.36.0 `2/2` (`0 Classical.choice`)
+- **Key verified results:**
+  - **Universal Statistical Risk-Variance Decomposition (Lean 4 `2/2`, `0 Classical.choice`):** constructive formalization.
+  - **Exact-Q Rational Audit (`0/0/0`):** exact arithmetic verification (`f1d0d5cc30bc5aa5`).
