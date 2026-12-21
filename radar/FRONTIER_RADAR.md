@@ -1,6 +1,6 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-21 18:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `7`
+- **Updated:** `2026-12-21 20:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `8`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
@@ -18,18 +18,18 @@
 - `2026-12-11T23:56` `ba5ee241` — Add verified solve dekking-van-loon-silver-negative-runs
 
 ### Kolin Huang Open Math Results (`https://github.com/kolinhuang0427/open-math-results`)
+- `2026-12-21T19:10` `64a1ea69` — Add 2 new verified results (1079 total)
+- `2026-12-21T18:21` `ecf247d9` — Add 1 new verified result (1077 total)
 - `2026-12-21T17:37` `25fba4a3` — Add 1 new verified result (1076 total)
 - `2026-12-21T16:46` `81285c4f` — Add 3 new verified results (1075 total)
 - `2026-12-21T16:06` `bc83a155` — Add 22 new verified results (1072 total)
-- `2026-12-21T05:32` `ba1dc5bd` — Add 1 new verified result (1050 total)
-- `2026-12-21T04:46` `88088b96` — Add 3 new verified results (1049 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
-- `2026-12-21T14:31` `b1e4c59e` — test(Wikipedia): check zero multiplicity in word representations (#10955)
-- `2026-12-21T14:29` `f526848c` — chore: upgrade Lean and Mathlib to v4.35.0 (#10071)
-- `2026-12-21T14:28` `5f895c05` — feat(GroupTheory): simplify prime divisor counts for infinite groups (#10954)
-- `2026-12-21T14:27` `0dbb2507` — test(ErdosProblems/1199): distinguish diagonal and distinct sums (#10968)
-- `2026-12-21T12:43` `2b2948b7` — fix(ErdosProblems/133): characterize the guaranteed degree threshold (#10971)
+- `2026-12-21T16:17` `3d02c2c4` — fix(ErdosProblems/1017): state the sharp estimate for clique partitions (#9296)
+- `2026-12-21T16:16` `37eea7f5` — feat(Arxiv/2511.02892): mark strong_colouring_cycles_four as solved (#10900)
+- `2026-12-21T16:16` `ab166ee7` — feat(Arxiv/2610.39116): mark kalai_triangulations solved (PALOMAR-2026-12-19-000246) (#10879)
+- `2026-12-21T16:16` `a8bd86cf` — feat(Paper/KnuthStableMarriage): mark the maximum and uniqueness conjectures as solved (#10836)
+- `2026-12-21T16:16` `a24a8eac` — feat(Arxiv/2505.12941): mark the Frame–Stewart conjecture as solved (#10827)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
@@ -60,11 +60,11 @@
 - `2026-12-12T17:28` `0a7d702b` — Merge pull request #8 from openai/codex/update-12-12
 
 ### Meta FAIR Atlas-Lean (`https://github.com/facebookresearch/atlas-lean`)
-- `2026-12-20T21:39` `4186b1c6` — Merge 1 changes onto cfb55673eb9a
-- `2026-12-20T21:39` `cfb55673` — Merge pull request #60790 from Paul-Antoine-Bonin
-- `2026-12-20T21:39` `4f504171` — Merge pull request #58016 from Paul-Antoine-Bonin
-- `2026-12-20T21:39` `9ee88e86` — Merge pull request #59863 from akiezun
-- `2026-12-20T21:39` `119fe39e` — Merge pull request #59845 from akiezun
+- `2026-12-21T17:37` `e3648d35` — Merge 1 changes onto 55beb6f38ad8
+- `2026-12-21T17:37` `2b149d77` — Point a reference entry to a catalogue record
+- `2026-12-21T11:17` `55beb6f3` — Merge 1 changes onto 1951f4bcc0c4
+- `2026-12-21T11:17` `4c4e4442` — Merge: Split the Robin limit into compactness and a sharp trial-space bound
+- `2026-12-21T11:12` `cd67cb21` — Merge pull request #61380 from facebookresearch/atlas-lean
 
 ### Left to Solve Lean Open Problems (`https://github.com/DanielZagaynov/lean-open-problems`)
 - `2026-11-30T10:38` `d9e39034` — Showcase sync: 338 new proof(s), statuses updated
