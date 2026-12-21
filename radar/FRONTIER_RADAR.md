@@ -1,14 +1,14 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-21 14:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `6`
+- **Updated:** `2026-12-21 16:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `9`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
-- `2026-12-21T09:09` `5196f843` — MAINTENANCE: record the 21 Dec scheduled pass
-- `2026-12-21T09:03` `c2648f9a` — Merge #1371: 6a: cite the author-provided [Qian2026] Lean formalization
-- `2026-12-21T09:01` `a2497a92` — 89a: escape $C\\_{89a}$ in the row merged from #1359
-- `2026-12-21T09:01` `6ab855a6` — Merge #1370: 104a: improve the lower bound to 3841/12500 = 0.30728* ([Tir2026-104a-v2])
-- `2026-12-21T09:00` `041488aa` — Merge #1369: 57c: improve the lower bound to 123/200 = 0.615* ([Tir2026-57c-lb-v3])
+- `2026-12-21T16:06` `35cc8aa3` — Merge #1376: 91a lower bound 0.2821* [Xu2026-91a-square]
+- `2026-12-21T16:06` `dff9a973` — Merge #1375: 13a lower bound 0.2395* without reflections [BG2026-13aL]
+- `2026-12-21T16:06` `6a2ac3c6` — Merge #1373: 9a: provisional seven-cycle lower bound 3.258852163679515* [Champagne2026-9a-v8]
+- `2026-12-21T16:06` `0e82de01` — Merge #1372: 3b: credit T. Shin's independent proof of the log2(2 sqrt 3) lower bound [Shi2026-3b]
+- `2026-12-21T16:02` `81fdb272` — Update 9a to Champagne2026-9a-v8
 
 ### LuminaBench Solved Conjectures (`https://github.com/LuminaBench/solved-conjectures`)
 - `2026-12-12T00:21` `3095af08` — Add verified solve orozco-autonomous-4a-third
@@ -18,18 +18,18 @@
 - `2026-12-11T23:56` `ba5ee241` — Add verified solve dekking-van-loon-silver-negative-runs
 
 ### Kolin Huang Open Math Results (`https://github.com/kolinhuang0427/open-math-results`)
+- `2026-12-21T16:06` `bc83a155` — Add 22 new verified results (1072 total)
 - `2026-12-21T05:32` `ba1dc5bd` — Add 1 new verified result (1050 total)
 - `2026-12-21T04:46` `88088b96` — Add 3 new verified results (1049 total)
 - `2026-12-21T04:01` `1ff677b7` — Add 2 new verified results (1046 total)
 - `2026-12-21T03:16` `94d63f17` — Add 3 new verified results (1044 total)
-- `2026-12-21T02:26` `3e37f0b4` — Add 2 new verified results (1041 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
+- `2026-12-21T14:28` `5f895c05` — feat(GroupTheory): simplify prime divisor counts for infinite groups (#10954)
+- `2026-12-21T14:27` `0dbb2507` — test(ErdosProblems/1199): distinguish diagonal and distinct sums (#10968)
 - `2026-12-21T12:43` `2b2948b7` — fix(ErdosProblems/133): characterize the guaranteed degree threshold (#10971)
 - `2026-12-21T12:38` `644b358e` — test(ErdosProblems/265): prove cantor_example (#10972)
 - `2026-12-21T12:34` `41ac37c5` — feat(Wikipedia/RotaBasisConjecture): link a proof of the halfway theorem (#10973)
-- `2026-12-21T10:39` `667e4fd3` — feat(Other/EvenOddLatinSquares): prove alon_tarsi.variants.odd (#10975)
-- `2026-12-21T10:36` `bf138c75` — feat(ErdosProblems/399): link Palomar proof of Erdős–Obláth (#10969)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
@@ -60,11 +60,11 @@
 - `2026-12-12T17:28` `0a7d702b` — Merge pull request #8 from openai/codex/update-12-12
 
 ### Meta FAIR Atlas-Lean (`https://github.com/facebookresearch/atlas-lean`)
-- `2026-12-20T21:30` `dc08b34f` — Merge 1 changes onto 00b1d54f4b60
-- `2026-12-20T21:30` `00b1d54f` — Merge pull request #60119 from akiezun
-- `2026-12-20T21:30` `4f5db66e` — Merge pull request #58824 from akiezun
-- `2026-12-20T21:30` `6477d8e5` — Merge pull request #60345 from akiezun
-- `2026-12-20T21:30` `3c0a0432` — Merge pull request #60267 from akiezun
+- `2026-12-20T21:39` `4186b1c6` — Merge 1 changes onto cfb55673eb9a
+- `2026-12-20T21:39` `cfb55673` — Merge pull request #60790 from Paul-Antoine-Bonin
+- `2026-12-20T21:39` `4f504171` — Merge pull request #58016 from Paul-Antoine-Bonin
+- `2026-12-20T21:39` `9ee88e86` — Merge pull request #59863 from akiezun
+- `2026-12-20T21:39` `119fe39e` — Merge pull request #59845 from akiezun
 
 ### Left to Solve Lean Open Problems (`https://github.com/DanielZagaynov/lean-open-problems`)
 - `2026-11-30T10:38` `d9e39034` — Showcase sync: 338 new proof(s), statuses updated
@@ -81,4 +81,28 @@
 - `2026-11-30T16:21` `98047bee` — create_markets.py: a market without its problem doesn't stop the run
 
 ## 2. Filtered arXiv Frontier Submissions (Latest 25 Matches)
-- `` **[ERR]()** — arXiv fetch error: HTTP Error 429: Unknown Error *[]*
+- `2026-12-18` **[2612.31354v1](https://arxiv.org/abs/2612.31354v1)** — Bypassing slow metastable relaxation by shaping quantum fluctuations *[quantum]*
+- `2026-12-18` **[2612.31353v1](https://arxiv.org/abs/2612.31353v1)** — The generalized Landau paradigm for quasi-local algebras *[lieb, quantum]*
+- `2026-12-18` **[2612.31349v1](https://arxiv.org/abs/2612.31349v1)** — An exponential gap in fixed-block estimates of quantum capacity *[quantum]*
+- `2026-12-18` **[2612.31347v1](https://arxiv.org/abs/2612.31347v1)** — Highly correlated charge jumps in gamma-irradiated semiconductor quantum devices *[quantum]*
+- `2026-12-18` **[2612.31343v1](https://arxiv.org/abs/2612.31343v1)** — Flexible quantum error correction in silicon *[quantum]*
+- `2026-12-18` **[2612.31332v1](https://arxiv.org/abs/2612.31332v1)** — Investigation of single graphene quantum dots - hexagonal boron nitride heterostructures *[quantum]*
+- `2026-12-18` **[2612.31330v1](https://arxiv.org/abs/2612.31330v1)** — Computational complexity of sample-based quantum diagonalization *[quantum]*
+- `2026-12-18` **[2612.31320v1](https://arxiv.org/abs/2612.31320v1)** — Two Resource Thresholds for Entanglement in Collective Atomic Dark States *[quantum]*
+- `2026-12-18` **[2612.31319v1](https://arxiv.org/abs/2612.31319v1)** — Fisher Information, the Quantum Geometric Tensor, and the Geometry of Pure States *[quantum]*
+- `2026-12-18` **[2612.31314v1](https://arxiv.org/abs/2612.31314v1)** — An exact solution to the three-dimensional Ising model: the arithmetic construction *[lean 4]*
+- `2026-12-18` **[2612.31305v1](https://arxiv.org/abs/2612.31305v1)** — Spectral chaos in discrete classical systems *[quantum]*
+- `2026-12-18` **[2612.31301v1](https://arxiv.org/abs/2612.31301v1)** — Intertwining between bosonic and classical Ornstein-Uhlenbeck semigroups *[quantum]*
+- `2026-12-18` **[2612.31282v1](https://arxiv.org/abs/2612.31282v1)** — Multimodal Characterization of Interfacial Niobium Silicide in Niobium Superconducting Quantum Devices *[quantum]*
+- `2026-12-18` **[2612.31247v1](https://arxiv.org/abs/2612.31247v1)** — Radiative memory from light-front constraints in phase space *[permanent]*
+- `2026-12-18` **[2612.31234v1](https://arxiv.org/abs/2612.31234v1)** — Postselection in Thermal Correlations: The Sign of Spin Influence in the Ising Model at Fixed Temperature *[quantum]*
+- `2026-12-18` **[2612.31227v1](https://arxiv.org/abs/2612.31227v1)** — Virtually transparent: a quantum computing framework for tunnelling of the third kind *[quantum]*
+- `2026-12-18` **[2612.31224v1](https://arxiv.org/abs/2612.31224v1)** — Brauer's Problem 41 and character conductors *[conjecture]*
+- `2026-12-18` **[2612.31219v1](https://arxiv.org/abs/2612.31219v1)** — Three-Time Predictability and Quantum Random Number Generators *[quantum]*
+- `2026-12-18` **[2612.31205v1](https://arxiv.org/abs/2612.31205v1)** — Counterexamples to the girth conjecture for stepwise transmission irregular graphs *[conjecture]*
+- `2026-12-18` **[2612.31200v1](https://arxiv.org/abs/2612.31200v1)** — A characterization of quantum logics admitting simultaneous extensions of states *[quantum, conjecture]*
+- `2026-12-18` **[2612.31197v1](https://arxiv.org/abs/2612.31197v1)** — Low-Schmidt-rank approximation of bipartite pure quantum states *[quantum]*
+- `2026-12-18` **[2612.31186v1](https://arxiv.org/abs/2612.31186v1)** — Algebraic approach to decoherence: why boundary terms are harmless *[quantum]*
+- `2026-12-18` **[2612.31182v1](https://arxiv.org/abs/2612.31182v1)** — Quantum Kovacs Effect and the Role of Bath-Induced Coherence *[quantum]*
+- `2026-12-18` **[2612.31157v1](https://arxiv.org/abs/2612.31157v1)** — A combinatorial formula for modified $(q,t)$-Kostka polynomials *[conjecture]*
+- `2026-12-18` **[2612.31149v1](https://arxiv.org/abs/2612.31149v1)** — Heisenberg-scaling precision of parameter estimation with uncorrelated non-unitary encoding *[quantum]*
