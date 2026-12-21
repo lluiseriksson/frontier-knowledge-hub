@@ -1,5 +1,5 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-21 10:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **Updated:** `2026-12-21 12:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
 - **New items detected this sweep:** `3`
 
 ## 1. Tracked Frontier GitHub Repositories
@@ -25,11 +25,11 @@
 - `2026-12-21T02:26` `3e37f0b4` — Add 2 new verified results (1041 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
+- `2026-12-21T10:39` `667e4fd3` — feat(Other/EvenOddLatinSquares): prove alon_tarsi.variants.odd (#10975)
+- `2026-12-21T10:36` `bf138c75` — feat(ErdosProblems/399): link Palomar proof of Erdős–Obláth (#10969)
+- `2026-12-21T10:29` `d0b02dda` — feat(FormalConjectures/Other): Four-colour Sands, Sauer and Woodrow: a formalization (the answer is no) (#1097
 - `2026-12-20T21:40` `280e5a84` — docs(OEIS/111291): cite claimed proof of colton_conjecture and fix a theorem number (#7725)
 - `2026-12-20T20:36` `131f2543` — feat: Formalize Degree-1 Fourier Weight Conjecture (O'Donnell) (#3807)
-- `2026-12-20T20:35` `4e27c67f` — feat(Kourovka/20_15): add Problem 20.15 (#8049)
-- `2026-12-20T20:34` `cfd863ef` — Add Haagerup's conjecture over complex Grothendieck constant (#8060)
-- `2026-12-20T20:31` `8d2ea001` — feat(ErdosProblems/413): prove that 99840 is the largest Ω-barrier below 10^5 (#10276)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
