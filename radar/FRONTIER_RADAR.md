@@ -1,14 +1,14 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-21 16:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `9`
+- **Updated:** `2026-12-21 18:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `7`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
-- `2026-12-21T16:06` `35cc8aa3` — Merge #1376: 91a lower bound 0.2821* [Xu2026-91a-square]
-- `2026-12-21T16:06` `dff9a973` — Merge #1375: 13a lower bound 0.2395* without reflections [BG2026-13aL]
-- `2026-12-21T16:06` `6a2ac3c6` — Merge #1373: 9a: provisional seven-cycle lower bound 3.258852163679515* [Champagne2026-9a-v8]
-- `2026-12-21T16:06` `0e82de01` — Merge #1372: 3b: credit T. Shin's independent proof of the log2(2 sqrt 3) lower bound [Shi2026-3b]
-- `2026-12-21T16:02` `81fdb272` — Update 9a to Champagne2026-9a-v8
+- `2026-12-21T16:24` `6bea031e` — MAINTENANCE: record the 21 Dec 23b marker decision and the #1354 application
+- `2026-12-21T16:23` `0f7d46f5` — Merge #1354: 5a all-N bound h(N) <= N^{1/2} + (2 sqrt2/3) N^{1/4} + 4/9 [Vos26]
+- `2026-12-21T16:23` `dc4a07fb` — Merge #1246: 23b lower bound 1/4* [Mar2026], [Kol2026], [Tir2026-23b-v2]
+- `2026-12-21T16:15` `f036405a` — Merge #1236: 70a consolidation, upper 1.7419* [Tir2026-70a-v2]
+- `2026-12-21T16:14` `689b3677` — Merge #1367: 45a lower bound 0.10834 [Du2026-45a], Palomar
 
 ### LuminaBench Solved Conjectures (`https://github.com/LuminaBench/solved-conjectures`)
 - `2026-12-12T00:21` `3095af08` — Add verified solve orozco-autonomous-4a-third
@@ -18,18 +18,18 @@
 - `2026-12-11T23:56` `ba5ee241` — Add verified solve dekking-van-loon-silver-negative-runs
 
 ### Kolin Huang Open Math Results (`https://github.com/kolinhuang0427/open-math-results`)
+- `2026-12-21T17:37` `25fba4a3` — Add 1 new verified result (1076 total)
+- `2026-12-21T16:46` `81285c4f` — Add 3 new verified results (1075 total)
 - `2026-12-21T16:06` `bc83a155` — Add 22 new verified results (1072 total)
 - `2026-12-21T05:32` `ba1dc5bd` — Add 1 new verified result (1050 total)
 - `2026-12-21T04:46` `88088b96` — Add 3 new verified results (1049 total)
-- `2026-12-21T04:01` `1ff677b7` — Add 2 new verified results (1046 total)
-- `2026-12-21T03:16` `94d63f17` — Add 3 new verified results (1044 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
+- `2026-12-21T14:31` `b1e4c59e` — test(Wikipedia): check zero multiplicity in word representations (#10955)
+- `2026-12-21T14:29` `f526848c` — chore: upgrade Lean and Mathlib to v4.35.0 (#10071)
 - `2026-12-21T14:28` `5f895c05` — feat(GroupTheory): simplify prime divisor counts for infinite groups (#10954)
 - `2026-12-21T14:27` `0dbb2507` — test(ErdosProblems/1199): distinguish diagonal and distinct sums (#10968)
 - `2026-12-21T12:43` `2b2948b7` — fix(ErdosProblems/133): characterize the guaranteed degree threshold (#10971)
-- `2026-12-21T12:38` `644b358e` — test(ErdosProblems/265): prove cantor_example (#10972)
-- `2026-12-21T12:34` `41ac37c5` — feat(Wikipedia/RotaBasisConjecture): link a proof of the halfway theorem (#10973)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
