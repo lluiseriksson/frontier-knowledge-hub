@@ -1,6 +1,6 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-21 12:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `3`
+- **Updated:** `2026-12-21 14:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `6`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
@@ -25,11 +25,11 @@
 - `2026-12-21T02:26` `3e37f0b4` — Add 2 new verified results (1041 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
+- `2026-12-21T12:43` `2b2948b7` — fix(ErdosProblems/133): characterize the guaranteed degree threshold (#10971)
+- `2026-12-21T12:38` `644b358e` — test(ErdosProblems/265): prove cantor_example (#10972)
+- `2026-12-21T12:34` `41ac37c5` — feat(Wikipedia/RotaBasisConjecture): link a proof of the halfway theorem (#10973)
 - `2026-12-21T10:39` `667e4fd3` — feat(Other/EvenOddLatinSquares): prove alon_tarsi.variants.odd (#10975)
 - `2026-12-21T10:36` `bf138c75` — feat(ErdosProblems/399): link Palomar proof of Erdős–Obláth (#10969)
-- `2026-12-21T10:29` `d0b02dda` — feat(FormalConjectures/Other): Four-colour Sands, Sauer and Woodrow: a formalization (the answer is no) (#1097
-- `2026-12-20T21:40` `280e5a84` — docs(OEIS/111291): cite claimed proof of colton_conjecture and fix a theorem number (#7725)
-- `2026-12-20T20:36` `131f2543` — feat: Formalize Degree-1 Fourier Weight Conjecture (O'Donnell) (#3807)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
@@ -60,11 +60,11 @@
 - `2026-12-12T17:28` `0a7d702b` — Merge pull request #8 from openai/codex/update-12-12
 
 ### Meta FAIR Atlas-Lean (`https://github.com/facebookresearch/atlas-lean`)
-- `2026-12-20T17:57` `696b1189` — Merge: speed up the taxonomy folder checks on be34b1e3 (tip bcc030ba)
-- `2026-12-20T17:57` `bcc030ba` — Speed up the taxonomy folder checks the graph script tests run
-- `2026-12-20T16:28` `752a224c` — Merge: card fix for the shallow term rewriting systems page on 04006808 (tip 4979f496)
-- `2026-12-20T16:28` `442a2bb6` — Merge: split the Hanan grid node on adf12ef2 (tip 757432e2)
-- `2026-12-20T16:28` `8ec69d5a` — Merge: correct the Rayleigh-van der Pol estimate page on 2e0d1005 (tip 3eb53f9d)
+- `2026-12-20T21:30` `dc08b34f` — Merge 1 changes onto 00b1d54f4b60
+- `2026-12-20T21:30` `00b1d54f` — Merge pull request #60119 from akiezun
+- `2026-12-20T21:30` `4f5db66e` — Merge pull request #58824 from akiezun
+- `2026-12-20T21:30` `6477d8e5` — Merge pull request #60345 from akiezun
+- `2026-12-20T21:30` `3c0a0432` — Merge pull request #60267 from akiezun
 
 ### Left to Solve Lean Open Problems (`https://github.com/DanielZagaynov/lean-open-problems`)
 - `2026-11-30T10:38` `d9e39034` — Showcase sync: 338 new proof(s), statuses updated
@@ -81,28 +81,4 @@
 - `2026-11-30T16:21` `98047bee` — create_markets.py: a market without its problem doesn't stop the run
 
 ## 2. Filtered arXiv Frontier Submissions (Latest 25 Matches)
-- `2026-12-18` **[2612.31354v1](https://arxiv.org/abs/2612.31354v1)** — Bypassing slow metastable relaxation by shaping quantum fluctuations *[quantum]*
-- `2026-12-18` **[2612.31353v1](https://arxiv.org/abs/2612.31353v1)** — The generalized Landau paradigm for quasi-local algebras *[lieb, quantum]*
-- `2026-12-18` **[2612.31349v1](https://arxiv.org/abs/2612.31349v1)** — An exponential gap in fixed-block estimates of quantum capacity *[quantum]*
-- `2026-12-18` **[2612.31347v1](https://arxiv.org/abs/2612.31347v1)** — Highly correlated charge jumps in gamma-irradiated semiconductor quantum devices *[quantum]*
-- `2026-12-18` **[2612.31343v1](https://arxiv.org/abs/2612.31343v1)** — Flexible quantum error correction in silicon *[quantum]*
-- `2026-12-18` **[2612.31332v1](https://arxiv.org/abs/2612.31332v1)** — Investigation of single graphene quantum dots - hexagonal boron nitride heterostructures *[quantum]*
-- `2026-12-18` **[2612.31330v1](https://arxiv.org/abs/2612.31330v1)** — Computational complexity of sample-based quantum diagonalization *[quantum]*
-- `2026-12-18` **[2612.31320v1](https://arxiv.org/abs/2612.31320v1)** — Two Resource Thresholds for Entanglement in Collective Atomic Dark States *[quantum]*
-- `2026-12-18` **[2612.31319v1](https://arxiv.org/abs/2612.31319v1)** — Fisher Information, the Quantum Geometric Tensor, and the Geometry of Pure States *[quantum]*
-- `2026-12-18` **[2612.31314v1](https://arxiv.org/abs/2612.31314v1)** — An exact solution to the three-dimensional Ising model: the arithmetic construction *[lean 4]*
-- `2026-12-18` **[2612.31305v1](https://arxiv.org/abs/2612.31305v1)** — Spectral chaos in discrete classical systems *[quantum]*
-- `2026-12-18` **[2612.31301v1](https://arxiv.org/abs/2612.31301v1)** — Intertwining between bosonic and classical Ornstein-Uhlenbeck semigroups *[quantum]*
-- `2026-12-18` **[2612.31282v1](https://arxiv.org/abs/2612.31282v1)** — Multimodal Characterization of Interfacial Niobium Silicide in Niobium Superconducting Quantum Devices *[quantum]*
-- `2026-12-18` **[2612.31247v1](https://arxiv.org/abs/2612.31247v1)** — Radiative memory from light-front constraints in phase space *[permanent]*
-- `2026-12-18` **[2612.31234v1](https://arxiv.org/abs/2612.31234v1)** — Postselection in Thermal Correlations: The Sign of Spin Influence in the Ising Model at Fixed Temperature *[quantum]*
-- `2026-12-18` **[2612.31227v1](https://arxiv.org/abs/2612.31227v1)** — Virtually transparent: a quantum computing framework for tunnelling of the third kind *[quantum]*
-- `2026-12-18` **[2612.31224v1](https://arxiv.org/abs/2612.31224v1)** — Brauer's Problem 41 and character conductors *[conjecture]*
-- `2026-12-18` **[2612.31219v1](https://arxiv.org/abs/2612.31219v1)** — Three-Time Predictability and Quantum Random Number Generators *[quantum]*
-- `2026-12-18` **[2612.31205v1](https://arxiv.org/abs/2612.31205v1)** — Counterexamples to the girth conjecture for stepwise transmission irregular graphs *[conjecture]*
-- `2026-12-18` **[2612.31200v1](https://arxiv.org/abs/2612.31200v1)** — A characterization of quantum logics admitting simultaneous extensions of states *[quantum, conjecture]*
-- `2026-12-18` **[2612.31197v1](https://arxiv.org/abs/2612.31197v1)** — Low-Schmidt-rank approximation of bipartite pure quantum states *[quantum]*
-- `2026-12-18` **[2612.31186v1](https://arxiv.org/abs/2612.31186v1)** — Algebraic approach to decoherence: why boundary terms are harmless *[quantum]*
-- `2026-12-18` **[2612.31182v1](https://arxiv.org/abs/2612.31182v1)** — Quantum Kovacs Effect and the Role of Bath-Induced Coherence *[quantum]*
-- `2026-12-18` **[2612.31157v1](https://arxiv.org/abs/2612.31157v1)** — A combinatorial formula for modified $(q,t)$-Kostka polynomials *[conjecture]*
-- `2026-12-18` **[2612.31149v1](https://arxiv.org/abs/2612.31149v1)** — Heisenberg-scaling precision of parameter estimation with uncorrelated non-unitary encoding *[quantum]*
+- `` **[ERR]()** — arXiv fetch error: HTTP Error 429: Unknown Error *[]*
