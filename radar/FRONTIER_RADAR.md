@@ -1,6 +1,6 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-21 20:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `8`
+- **Updated:** `2026-12-21 22:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `4`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
@@ -18,18 +18,18 @@
 - `2026-12-11T23:56` `ba5ee241` — Add verified solve dekking-van-loon-silver-negative-runs
 
 ### Kolin Huang Open Math Results (`https://github.com/kolinhuang0427/open-math-results`)
+- `2026-12-21T21:30` `1b621e79` — Add 2 new verified results (1081 total)
 - `2026-12-21T19:10` `64a1ea69` — Add 2 new verified results (1079 total)
 - `2026-12-21T18:21` `ecf247d9` — Add 1 new verified result (1077 total)
 - `2026-12-21T17:37` `25fba4a3` — Add 1 new verified result (1076 total)
 - `2026-12-21T16:46` `81285c4f` — Add 3 new verified results (1075 total)
-- `2026-12-21T16:06` `bc83a155` — Add 22 new verified results (1072 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
+- `2026-12-21T16:17` `c35e03d1` — feat(Palomar): link PALOMAR-2026-12-20-000034 (Erdos916.erdos_916) (#10908)
+- `2026-12-21T16:17` `9bc1943d` — feat(Palomar): link PALOMAR-2026-12-19-000291 (`DeligneGroupSchemesCancellationQuantumLoopsAndSemiringsVI`, 10
+- `2026-12-21T16:17` `9d27881b` — feat(ErdosProblems/223): link a proof of the planar case (#10893)
+- `2026-12-21T16:17` `3858303e` — feat(ErdosProblems/910): link Lean 4 formal proof for erdos_910.variants.rudin_CH (#10475)
 - `2026-12-21T16:17` `3d02c2c4` — fix(ErdosProblems/1017): state the sharp estimate for clique partitions (#9296)
-- `2026-12-21T16:16` `37eea7f5` — feat(Arxiv/2511.02892): mark strong_colouring_cycles_four as solved (#10900)
-- `2026-12-21T16:16` `ab166ee7` — feat(Arxiv/2610.39116): mark kalai_triangulations solved (PALOMAR-2026-12-19-000246) (#10879)
-- `2026-12-21T16:16` `a8bd86cf` — feat(Paper/KnuthStableMarriage): mark the maximum and uniqueness conjectures as solved (#10836)
-- `2026-12-21T16:16` `a24a8eac` — feat(Arxiv/2505.12941): mark the Frame–Stewart conjecture as solved (#10827)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
