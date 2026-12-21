@@ -1,14 +1,14 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-21 06:51 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `49`
+- **Updated:** `2026-12-21 10:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `3`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
-- `2026-12-20T21:35` `17acb035` — MAINTENANCE: record the 20 Dec evening merges (#1346-#1352)
-- `2026-12-20T21:35` `cf7ad092` — Merge #1352: 47a: add Palomar-registered Lean upper bound 3.588453
-- `2026-12-20T21:34` `a06c33c0` — Merge #1346: 49a: improve sunflower-free capacity upper bound (Palomar verified)
-- `2026-12-20T21:34` `bcccc9ae` — Merge #1351: 1c: improved upper bound C_1c <= 821507/2000000 = 0.4107535* [Iqb2026v]
-- `2026-12-20T21:34` `4bbb3655` — Merge #1350: 9a: improve lower bound to > 3.25885212667413311* ([Kamieth2026-9a])
+- `2026-12-21T09:09` `5196f843` — MAINTENANCE: record the 21 Dec scheduled pass
+- `2026-12-21T09:03` `c2648f9a` — Merge #1371: 6a: cite the author-provided [Qian2026] Lean formalization
+- `2026-12-21T09:01` `a2497a92` — 89a: escape $C\\_{89a}$ in the row merged from #1359
+- `2026-12-21T09:01` `6ab855a6` — Merge #1370: 104a: improve the lower bound to 3841/12500 = 0.30728* ([Tir2026-104a-v2])
+- `2026-12-21T09:00` `041488aa` — Merge #1369: 57c: improve the lower bound to 123/200 = 0.615* ([Tir2026-57c-lb-v3])
 
 ### LuminaBench Solved Conjectures (`https://github.com/LuminaBench/solved-conjectures`)
 - `2026-12-12T00:21` `3095af08` — Add verified solve orozco-autonomous-4a-third
