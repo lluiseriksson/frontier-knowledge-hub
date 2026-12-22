@@ -1,6 +1,6 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-21 22:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `4`
+- **Updated:** `2026-12-22 00:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `6`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
@@ -18,18 +18,18 @@
 - `2026-12-11T23:56` `ba5ee241` — Add verified solve dekking-van-loon-silver-negative-runs
 
 ### Kolin Huang Open Math Results (`https://github.com/kolinhuang0427/open-math-results`)
+- `2026-12-21T23:56` `f9853741` — Add 1 new verified result (1089 total)
+- `2026-12-21T23:11` `86afe32d` — Add 4 new verified results (1088 total)
+- `2026-12-21T22:20` `d1fa85ff` — Add 3 new verified results (1084 total)
 - `2026-12-21T21:30` `1b621e79` — Add 2 new verified results (1081 total)
 - `2026-12-21T19:10` `64a1ea69` — Add 2 new verified results (1079 total)
-- `2026-12-21T18:21` `ecf247d9` — Add 1 new verified result (1077 total)
-- `2026-12-21T17:37` `25fba4a3` — Add 1 new verified result (1076 total)
-- `2026-12-21T16:46` `81285c4f` — Add 3 new verified results (1075 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
-- `2026-12-21T16:17` `c35e03d1` — feat(Palomar): link PALOMAR-2026-12-20-000034 (Erdos916.erdos_916) (#10908)
-- `2026-12-21T16:17` `9bc1943d` — feat(Palomar): link PALOMAR-2026-12-19-000291 (`DeligneGroupSchemesCancellationQuantumLoopsAndSemiringsVI`, 10
-- `2026-12-21T16:17` `9d27881b` — feat(ErdosProblems/223): link a proof of the planar case (#10893)
-- `2026-12-21T16:17` `3858303e` — feat(ErdosProblems/910): link Lean 4 formal proof for erdos_910.variants.rudin_CH (#10475)
-- `2026-12-21T16:17` `3d02c2c4` — fix(ErdosProblems/1017): state the sharp estimate for clique partitions (#9296)
+- `2026-12-21T17:47` `d4399c97` — Add Lean 4 formal_proof link for Gourevitch's 1/pi^3 identity (#10256)
+- `2026-12-21T17:43` `428fa023` — test(OEIS): verify the prime minima in A007918 and A167918 (#11021)
+- `2026-12-21T17:39` `a2e347e2` — test(OEIS/182126): relate the gap identity to the prime-value question (#11022)
+- `2026-12-21T16:18` `3b9d6e27` — feat(WrittenOnTheWallII): mark Graph Conjecture 169 as solved (#10922)
+- `2026-12-21T16:18` `e916320d` — feat(ErdosProblems/872): link Palomar proof for part (i) and quantitative bounds (#10817)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
