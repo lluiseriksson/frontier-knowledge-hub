@@ -1,6 +1,6 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-22 06:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `5`
+- **Updated:** `2026-12-22 08:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `25`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
@@ -81,4 +81,28 @@
 - `2026-11-30T16:21` `98047bee` — create_markets.py: a market without its problem doesn't stop the run
 
 ## 2. Filtered arXiv Frontier Submissions (Latest 25 Matches)
-- `` **[ERR]()** — arXiv fetch error: The read operation timed out *[]*
+- `2026-12-21` **[2612.35339v1](https://arxiv.org/abs/2612.35339v1)** — Quantum Acceleration Limits and Entanglement in Interacting Two-Qubit Systems *[quantum]*
+- `2026-12-21` **[2612.35335v1](https://arxiv.org/abs/2612.35335v1)** — The minimum degree of a point of period five for a quadratic polynomial over the rationals *[conjecture]*
+- `2026-12-21` **[2612.35334v1](https://arxiv.org/abs/2612.35334v1)** — Nonvanishing of Siegel Poincaré Series of Arbitrary Degree *[poincaré]*
+- `2026-12-21` **[2612.35329v1](https://arxiv.org/abs/2612.35329v1)** — Farey fractions, triangular numbers, and two conjectures of Yang on random toric surfaces *[conjecture]*
+- `2026-12-21` **[2612.35328v1](https://arxiv.org/abs/2612.35328v1)** — From Imaginary- to Real-time Path Integrals: Classification of Saddles and Intersection Numbers with Tilted Double-well Potential *[quantum]*
+- `2026-12-21` **[2612.35322v1](https://arxiv.org/abs/2612.35322v1)** — Quantum teleportation between atomic and telecommunication wavelengths using whispering gallery mode resonators *[quantum]*
+- `2026-12-21` **[2612.35308v1](https://arxiv.org/abs/2612.35308v1)** — Symmetry-protected entanglement in quantum registers: global versus independent local Markovian noise *[quantum]*
+- `2026-12-21` **[2612.35306v1](https://arxiv.org/abs/2612.35306v1)** — The maximum size of a two-distance set in dimension 23 *[extremal]*
+- `2026-12-21` **[2612.35293v1](https://arxiv.org/abs/2612.35293v1)** — Wide-Field Quantum Imaging with Undetected Photons for Macroscopic Binary Objects *[quantum]*
+- `2026-12-21` **[2612.35241v1](https://arxiv.org/abs/2612.35241v1)** — On the Least Prime Factor of a Binomial Coefficient *[conjecture]*
+- `2026-12-21` **[2612.35235v1](https://arxiv.org/abs/2612.35235v1)** — Event-Anchored Arrival-Time Quantum Random Number Generation Using Correlated Photon Pairs *[quantum]*
+- `2026-12-21` **[2612.35228v1](https://arxiv.org/abs/2612.35228v1)** — Soficity of Minor-Excluded Unimodular Random Graphs *[conjecture]*
+- `2026-12-21` **[2612.35223v1](https://arxiv.org/abs/2612.35223v1)** — Rapid state expansion of a levitated nanoparticle in an optical bottle beam *[quantum]*
+- `2026-12-21` **[2612.35220v1](https://arxiv.org/abs/2612.35220v1)** — A general construction of locally finite two-loop amplitudes in massless Quantum Electrodynamics *[quantum]*
+- `2026-12-21` **[2612.35214v1](https://arxiv.org/abs/2612.35214v1)** — Inner product is hard for randomized PP protocols *[conjecture, hadamard]*
+- `2026-12-21` **[2612.35207v1](https://arxiv.org/abs/2612.35207v1)** — A Quantum Gravity in the Schrödinger Picture *[quantum]*
+- `2026-12-21` **[2612.35205v1](https://arxiv.org/abs/2612.35205v1)** — The chromatic number of the intersection of matroids *[matroid]*
+- `2026-12-21` **[2612.35186v1](https://arxiv.org/abs/2612.35186v1)** — Ono-type congruences for $r$-colored partition function *[conjecture]*
+- `2026-12-21` **[2612.35183v1](https://arxiv.org/abs/2612.35183v1)** — Envelope-BP for delayed erasure decoding in high-rate quantum LDPC codes *[quantum]*
+- `2026-12-21` **[2612.35172v1](https://arxiv.org/abs/2612.35172v1)** — Second compounds and the one-parameter Böttcher-Wenzel conjecture for $q<-1$ *[conjecture]*
+- `2026-12-21` **[2612.35169v1](https://arxiv.org/abs/2612.35169v1)** — A unifying approach to generative denoising and classical and quantum annealing *[quantum]*
+- `2026-12-21` **[2612.35167v1](https://arxiv.org/abs/2612.35167v1)** — The pseudorandomness threshold for the triangle removal lemma and Roth's theorem from discrete Knapp caps *[conjecture]*
+- `2026-12-21` **[2612.35166v1](https://arxiv.org/abs/2612.35166v1)** — Low-latency surface-code decoding on an FPGA with local sparse matching and neural network fallback *[quantum]*
+- `2026-12-21` **[2612.35147v1](https://arxiv.org/abs/2612.35147v1)** — The inducibility of long paths and cycles *[conjecture, extremal]*
+- `2026-12-21` **[2612.35136v1](https://arxiv.org/abs/2612.35136v1)** — GPU-Based Sieving-GRAND for qLDPC Codes *[quantum]*
