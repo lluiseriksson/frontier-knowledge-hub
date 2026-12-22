@@ -1,6 +1,6 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-22 10:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `28`
+- **Updated:** `2026-12-22 12:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `4`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
@@ -25,11 +25,11 @@
 - `2026-12-22T02:21` `c659e459` — Add 1 new verified result (1094 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
+- `2026-12-22T09:08` `e67fd72e` — chore: upgrade Lean and Mathlib to v4.36.0 (#10086)
 - `2026-12-21T17:47` `d4399c97` — Add Lean 4 formal_proof link for Gourevitch's 1/pi^3 identity (#10256)
 - `2026-12-21T17:43` `428fa023` — test(OEIS): verify the prime minima in A007918 and A167918 (#11021)
 - `2026-12-21T17:39` `a2e347e2` — test(OEIS/182126): relate the gap identity to the prime-value question (#11022)
 - `2026-12-21T16:18` `3b9d6e27` — feat(WrittenOnTheWallII): mark Graph Conjecture 169 as solved (#10922)
-- `2026-12-21T16:18` `e916320d` — feat(ErdosProblems/872): link Palomar proof for part (i) and quantitative bounds (#10817)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
@@ -60,11 +60,11 @@
 - `2026-12-12T17:28` `0a7d702b` — Merge pull request #8 from openai/codex/update-12-12
 
 ### Meta FAIR Atlas-Lean (`https://github.com/facebookresearch/atlas-lean`)
-- `2026-12-21T17:37` `e3648d35` — Merge 1 changes onto 55beb6f38ad8
-- `2026-12-21T17:37` `2b149d77` — Point a reference entry to a catalogue record
-- `2026-12-21T11:17` `55beb6f3` — Merge 1 changes onto 1951f4bcc0c4
-- `2026-12-21T11:17` `4c4e4442` — Merge: Split the Robin limit into compactness and a sharp trial-space bound
-- `2026-12-21T11:12` `cd67cb21` — Merge pull request #61380 from facebookresearch/atlas-lean
+- `2026-12-21T17:49` `7498ee48` — Merge 1 changes onto 49d88fee8d56
+- `2026-12-21T17:49` `49d88fee` — Merge 1 changes onto 959b5a21eb9e
+- `2026-12-21T17:49` `959b5a21` — Merge 1 changes onto aa97d706a25f
+- `2026-12-21T17:49` `aa97d706` — Merge 1 changes onto be37b6374452
+- `2026-12-21T17:49` `be37b637` — Merge 1 changes onto 29c7477b2bba
 
 ### Left to Solve Lean Open Problems (`https://github.com/DanielZagaynov/lean-open-problems`)
 - `2026-11-30T10:38` `d9e39034` — Showcase sync: 338 new proof(s), statuses updated
