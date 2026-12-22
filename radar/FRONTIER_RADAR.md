@@ -1,6 +1,6 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-22 20:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `5`
+- **Updated:** `2026-12-22 22:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `3`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
@@ -25,11 +25,11 @@
 - `2026-12-22T03:05` `ee9d964e` — Add 2 new verified results (1096 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
-- `2026-12-22T18:54` `f7c94ead` — feat(ErdosProblems/663): mark the growing-k variant as disproved (#10878)
-- `2026-12-22T09:08` `e67fd72e` — chore: upgrade Lean and Mathlib to v4.36.0 (#10086)
-- `2026-12-21T17:47` `d4399c97` — Add Lean 4 formal_proof link for Gourevitch's 1/pi^3 identity (#10256)
-- `2026-12-21T17:43` `428fa023` — test(OEIS): verify the prime minima in A007918 and A167918 (#11021)
-- `2026-12-21T17:39` `a2e347e2` — test(OEIS/182126): relate the gap identity to the prime-value question (#11022)
+- `2026-12-22T21:01` `51d7a0b5` — feat(ErdosProblems/367): prove k_le_two variant (#8117)
+- `2026-12-22T21:01` `b87e1b82` — Add arXiv 2201.04225: algebraic connectivity lower bound from vertices of high eccentricity (#10081)
+- `2026-12-22T21:01` `65fea27a` — feat(Arxiv): Stanley tree isomorphism question from 2609.13464 (#9833)
+- `2026-12-22T21:01` `92fd2124` — feat(Arxiv/2612.03591): Erdős threshold and Subocz conjecture on Olson constants (#9802)
+- `2026-12-22T21:01` `88e216e1` — Disprove WOWII Conjecture 209 (#4508)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
