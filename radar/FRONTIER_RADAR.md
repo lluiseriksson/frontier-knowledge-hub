@@ -1,14 +1,14 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-22 04:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `28`
+- **Updated:** `2026-12-22 06:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `5`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
-- `2026-12-21T16:24` `6bea031e` — MAINTENANCE: record the 21 Dec 23b marker decision and the #1354 application
-- `2026-12-21T16:23` `0f7d46f5` — Merge #1354: 5a all-N bound h(N) <= N^{1/2} + (2 sqrt2/3) N^{1/4} + 4/9 [Vos26]
-- `2026-12-21T16:23` `dc4a07fb` — Merge #1246: 23b lower bound 1/4* [Mar2026], [Kol2026], [Tir2026-23b-v2]
-- `2026-12-21T16:15` `f036405a` — Merge #1236: 70a consolidation, upper 1.7419* [Tir2026-70a-v2]
-- `2026-12-21T16:14` `689b3677` — Merge #1367: 45a lower bound 0.10834 [Du2026-45a], Palomar
+- `2026-12-22T05:38` `30104602` — progress: escape two 16a asterisk markers that kramdown paired into emphasis
+- `2026-12-22T05:36` `208b8ae5` — Merge #1250: 12a bounds 0.66905* <= C <= 0.83034* [KC2026b], carrying #1235
+- `2026-12-22T05:36` `5dec66ab` — Merge #1377: 52a threshold claimed determined, 4.266784294...* [AV2026b]
+- `2026-12-22T05:27` `f4080b1c` — Merge #1383: 1b upper bound 0.380854836288324860* [Sam2026p]
+- `2026-12-22T05:27` `ab4516bc` — Merge #1381: 1b upper bound 0.380854836288324906* [PF2026-1b]
 
 ### LuminaBench Solved Conjectures (`https://github.com/LuminaBench/solved-conjectures`)
 - `2026-12-12T00:21` `3095af08` — Add verified solve orozco-autonomous-4a-third
@@ -18,11 +18,11 @@
 - `2026-12-11T23:56` `ba5ee241` — Add verified solve dekking-van-loon-silver-negative-runs
 
 ### Kolin Huang Open Math Results (`https://github.com/kolinhuang0427/open-math-results`)
+- `2026-12-22T05:31` `c5231dee` — Add 1 new verified result (1101 total)
+- `2026-12-22T04:41` `edb9b5dd` — Add 1 new verified result (1100 total)
 - `2026-12-22T03:51` `caa59999` — Add 3 new verified results (1099 total)
 - `2026-12-22T03:05` `ee9d964e` — Add 2 new verified results (1096 total)
 - `2026-12-22T02:21` `c659e459` — Add 1 new verified result (1094 total)
-- `2026-12-22T01:30` `f00314b8` — Add 2 new verified results (1093 total)
-- `2026-12-22T00:41` `407601ab` — Add 2 new verified results (1091 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
 - `2026-12-21T17:47` `d4399c97` — Add Lean 4 formal_proof link for Gourevitch's 1/pi^3 identity (#10256)
@@ -81,28 +81,4 @@
 - `2026-11-30T16:21` `98047bee` — create_markets.py: a market without its problem doesn't stop the run
 
 ## 2. Filtered arXiv Frontier Submissions (Latest 25 Matches)
-- `2026-12-20` **[2612.33111v1](https://arxiv.org/abs/2612.33111v1)** — Hardy Spaces on Product Spheres *[hardy]*
-- `2026-12-20` **[2612.33097v1](https://arxiv.org/abs/2612.33097v1)** — Chirality-induced microwave nonreciprocity in a paramagnetic crystal at room temperature *[quantum]*
-- `2026-12-20` **[2612.33086v1](https://arxiv.org/abs/2612.33086v1)** — Gate-free SU(2) twirling: rotating the classical input turns hardware noise in equivariant quantum circuits into depolarizing noise *[quantum]*
-- `2026-12-20` **[2612.33078v1](https://arxiv.org/abs/2612.33078v1)** — Long Berge cycles in 2-connected uniform hypergraphs *[conjecture]*
-- `2026-12-20` **[2612.33054v1](https://arxiv.org/abs/2612.33054v1)** — Non-Hermitian topology of quantum many-body feedback control *[quantum]*
-- `2026-12-20` **[2612.33039v1](https://arxiv.org/abs/2612.33039v1)** — Extending Mason's Conjecture to Polymatroids *[matroid, conjecture]*
-- `2026-12-20` **[2612.33035v1](https://arxiv.org/abs/2612.33035v1)** — Sharp tail bounds for adapted sums in terms of their compensators *[lieb, conjecture]*
-- `2026-12-20` **[2612.33024v1](https://arxiv.org/abs/2612.33024v1)** — The Spectrum and Essential Spectrum of Composition Operators on $H^2(\D)$ *[hardy]*
-- `2026-12-20` **[2612.33014v1](https://arxiv.org/abs/2612.33014v1)** — Evolving dark dimension and the refined trans-Planckian censorship conjecture *[conjecture]*
-- `2026-12-20` **[2612.33011v1](https://arxiv.org/abs/2612.33011v1)** — Divisibility of solvable-pair counts in finite Lie algebras *[conjecture]*
-- `2026-12-20` **[2612.32993v1](https://arxiv.org/abs/2612.32993v1)** — The inducibility of long cycles *[conjecture, extremal]*
-- `2026-12-20` **[2612.32990v1](https://arxiv.org/abs/2612.32990v1)** — Sharp bounds on the strong clique number of graphs with excluded minors *[extremal]*
-- `2026-12-20` **[2612.32966v1](https://arxiv.org/abs/2612.32966v1)** — Attainment of the optimal Adams--Choquard stability constant and a degree formula for small perturbations on the four-sphere *[extremal]*
-- `2026-12-20` **[2612.32961v1](https://arxiv.org/abs/2612.32961v1)** — Generalized Bicycle Codes and Logical Gates on Spin-Qubit Railways *[quantum, hadamard]*
-- `2026-12-20` **[2612.32958v1](https://arxiv.org/abs/2612.32958v1)** — The exact maximal anti-Ramsey function for odd cycles of length at least seven *[ramsey]*
-- `2026-12-20` **[2612.32930v1](https://arxiv.org/abs/2612.32930v1)** — Regular bipartite counterexamples to Zaker's conjecture on the Grundy number *[conjecture]*
-- `2026-12-20` **[2612.32923v1](https://arxiv.org/abs/2612.32923v1)** — Maximum $k$-cuts under minimum degree and connectivity conditions *[conjecture]*
-- `2026-12-20` **[2612.32917v1](https://arxiv.org/abs/2612.32917v1)** — Asymmetric entanglement generation in de Sitter spacetime: The role of clock rates *[quantum]*
-- `2026-12-20` **[2612.32915v1](https://arxiv.org/abs/2612.32915v1)** — Quantum Batteries: From Energy Charging to Work Extraction *[quantum]*
-- `2026-12-20` **[2612.32912v1](https://arxiv.org/abs/2612.32912v1)** — The critical zeros of symmetric square $L$-functions on families *[hardy]*
-- `2026-12-20` **[2612.32903v1](https://arxiv.org/abs/2612.32903v1)** — The McCuaig-Ota conjecture for cubic graphs *[conjecture]*
-- `2026-12-20` **[2612.32878v1](https://arxiv.org/abs/2612.32878v1)** — Reconstructing finite-dimensional quantum correlations,steering, and entanglement from probability records *[quantum]*
-- `2026-12-20` **[2612.32870v1](https://arxiv.org/abs/2612.32870v1)** — Electroweak open quantum systems *[quantum]*
-- `2026-12-20` **[2612.32853v1](https://arxiv.org/abs/2612.32853v1)** — Ranges of Reverse Derivations on Banach Algebras *[conjecture]*
-- `2026-12-20` **[2612.32851v1](https://arxiv.org/abs/2612.32851v1)** — Many-Body Physics of Two-Dimensional Electrons in Vacuum: Comparison with Semiconductor Counterparts, Recent Progress, and Future Prospects *[quantum]*
+- `` **[ERR]()** — arXiv fetch error: The read operation timed out *[]*
