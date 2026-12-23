@@ -1,6 +1,6 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-23 10:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `9`
+- **Updated:** `2026-12-23 12:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `3`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
@@ -60,11 +60,11 @@
 - `2026-12-12T17:28` `0a7d702b` — Merge pull request #8 from openai/codex/update-12-12
 
 ### Meta FAIR Atlas-Lean (`https://github.com/facebookresearch/atlas-lean`)
-- `2026-12-23T02:39` `0f836bb3` — Merge 1 changes onto fb230afd5353
-- `2026-12-23T02:39` `fb230afd` — Merge 1 changes onto 1e17ebd4c9ec
-- `2026-12-23T02:39` `1e17ebd4` — Merge 1 changes onto 51461df5bc2d
-- `2026-12-23T02:39` `51461df5` — Merge 1 changes onto 25d09a85e031
-- `2026-12-23T02:39` `25d09a85` — Merge 1 changes onto 93fa3d2ebf38
+- `2026-12-23T02:50` `efa65a81` — Merge pull request #59006 from Paul-Antoine-Bonin/alexandrov-directions-tangent-cones
+- `2026-12-23T02:50` `9a9eaac6` — Merge pull request #60341 from Paul-Antoine-Bonin/expand-repaired-radius-rrt-star
+- `2026-12-23T02:50` `835e4700` — Merge pull request #57783 from Paul-Antoine-Bonin/expand-cap-partial-synchrony
+- `2026-12-23T02:49` `6c3ba0d0` — Merge pull request #36715 from facebookresearch/charlesarnal/binary-blackwell-parallelogram
+- `2026-12-23T02:49` `4b6a9eab` — Merge pull request #36683 from facebookresearch/charlesarnal/transfer-cdf-error-to-all-interval-endpoint-tests
 
 ### Left to Solve Lean Open Problems (`https://github.com/DanielZagaynov/lean-open-problems`)
 - `2026-11-30T10:38` `d9e39034` — Showcase sync: 338 new proof(s), statuses updated
