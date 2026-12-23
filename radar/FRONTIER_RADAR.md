@@ -1,6 +1,6 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-23 20:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `5`
+- **Updated:** `2026-12-23 22:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `6`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
@@ -25,11 +25,11 @@
 - `2026-12-22T05:31` `c5231dee` — Add 1 new verified result (1101 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
-- `2026-12-23T15:24` `064100a8` — feat(Wikipedia/RadoCoveringProblem): formalize the covering problem of Rado (#11197)
-- `2026-12-23T15:24` `ba317aa1` — feat(OpenQuantumProblems/34): algebraic nature of quantum nonlocality (#11058)
-- `2026-12-23T15:24` `74ceaac1` — feat(Wikipedia/LeylandPrime): formalize the question of infinitely many Leyland primes (#11177)
-- `2026-12-23T15:24` `7c6cbb87` — feat(Wikipedia): Bell primes (#10495)
-- `2026-12-23T15:24` `d7cb5546` — feat(Wikipedia/QuartanPrime): formalize the question of infinitely many quartan primes (#11176)
+- `2026-12-23T15:24` `ca3d298a` — feat(Paper/KleitmanWestProblem): formalize the Kleitman–West problem (#11339)
+- `2026-12-23T15:24` `d074ce88` — feat(OEIS/371823): Maximum number of length-$k$ patterns in the rows of A371822 (#10481)
+- `2026-12-23T15:24` `16bac192` — feat(Paper/GonekConjecture): formalize Gonek's conjecture on negative second moment of zeta'(rho) (#11337)
+- `2026-12-23T15:24` `dc398e15` — feat(Mathoverflow/484861): Rational points on the Fermat quintic surface (#9916)
+- `2026-12-23T15:24` `8c5eae1a` — feat(Paper/PiatetskiShapiroConjecture): formalize the Piatetski-Shapiro prime number conjecture (#11334)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
@@ -60,11 +60,11 @@
 - `2026-12-12T17:28` `0a7d702b` — Merge pull request #8 from openai/codex/update-12-12
 
 ### Meta FAIR Atlas-Lean (`https://github.com/facebookresearch/atlas-lean`)
-- `2026-12-23T12:45` `98116930` — Merge pull request #59278 from Paul-Antoine-Bonin/ng-jordan-sample-bounds
-- `2026-12-23T12:45` `b4c2b9fb` — Merge pull request #56101 from facebookresearch/dedup-imported-statement-copies
-- `2026-12-23T12:45` `975f0a62` — Merge pull request #56088 from facebookresearch/dedup-wald-equation-lemmas
-- `2026-12-23T12:45` `95fd63a3` — Merge pull request #56025 from facebookresearch/dedup-cpython-listsort-trace
-- `2026-12-23T12:45` `9bacf703` — Merge pull request #55860 from facebookresearch/proof/forced-harmonic-oscillator-vacuum
+- `2026-12-23T12:54` `59c15124` — Merge pull request #56569 from facebookresearch/atlas-expand/theory-of-ordered-origami-planes-is--c9302a
+- `2026-12-23T12:54` `ea53beec` — Merge pull request #50209 from facebookresearch/charlesarnal/returnable-first-component-procurement
+- `2026-12-23T12:54` `8749397d` — Merge pull request #50858 from facebookresearch/charlesarnal/batched-polarity-mean-identification
+- `2026-12-23T12:54` `b2831d53` — Merge pull request #50735 from facebookresearch/charlesarnal/count-hidden-degree-two-and-degree-four-closed-po
+- `2026-12-23T12:54` `f8cce6fb` — Merge pull request #54333 from facebookresearch/atlas/ddh-fails-small-prime-factor-af_2091b96238bd9afe0902a9ce
 
 ### Left to Solve Lean Open Problems (`https://github.com/DanielZagaynov/lean-open-problems`)
 - `2026-11-30T10:38` `d9e39034` — Showcase sync: 338 new proof(s), statuses updated
