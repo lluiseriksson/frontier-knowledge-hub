@@ -1,6 +1,6 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-23 12:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `3`
+- **Updated:** `2026-12-23 16:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `7`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
@@ -18,18 +18,18 @@
 - `2026-12-11T23:56` `ba5ee241` — Add verified solve dekking-van-loon-silver-negative-runs
 
 ### Kolin Huang Open Math Results (`https://github.com/kolinhuang0427/open-math-results`)
+- `2026-12-23T16:01` `c1303db6` — Add 2 new verified results (1110 total)
 - `2026-12-23T06:06` `6cf2c992` — Add 2 new verified results (1108 total)
 - `2026-12-22T22:16` `f07c23ec` — Add 2 new verified results (1106 total)
 - `2026-12-22T18:21` `434818b8` — Add 3 new verified results (1104 total)
 - `2026-12-22T05:31` `c5231dee` — Add 1 new verified result (1101 total)
-- `2026-12-22T04:41` `edb9b5dd` — Add 1 new verified result (1100 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
-- `2026-12-23T09:38` `c92e9b90` — test(Wikipedia): characterize the three-prime multiset threshold (#11003)
-- `2026-12-23T09:00` `0652f46c` — feat(Kourovka/6_21): add Problem 6.21 (#10868)
-- `2026-12-23T09:00` `806e41d8` — feat(Kourovka/20_70b): add Problem 20.70(b) (#10866)
-- `2026-12-23T09:00` `3739266f` — feat(Kourovka/19_13): add Problem 19.13 (#10864)
-- `2026-12-23T09:00` `a0eff3bf` — feat(Kourovka/19_108): add Problem 19.108 (#10863)
+- `2026-12-23T15:23` `1318f92a` — feat(Kourovka/12_63): add Problem 12.63 (#10855)
+- `2026-12-23T15:23` `82f2e4ad` — feat(Arxiv): add a partition and elementary symmetric polynomial conjecture (2408.13346) (#10016)
+- `2026-12-23T15:22` `dca83ba5` — feat(Paper): formalise convex n-gon extension complexity conjectures (#9884)
+- `2026-12-23T15:22` `cb6653f8` — feat(Paper): formalise Koldobsky's linear discrete slicing conjecture (#9883)
+- `2026-12-23T15:22` `4466bb0e` — feat(Wikipedia): add the largest pathwidth of cubic graphs (#9627)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
@@ -60,11 +60,11 @@
 - `2026-12-12T17:28` `0a7d702b` — Merge pull request #8 from openai/codex/update-12-12
 
 ### Meta FAIR Atlas-Lean (`https://github.com/facebookresearch/atlas-lean`)
-- `2026-12-23T02:50` `efa65a81` — Merge pull request #59006 from Paul-Antoine-Bonin/alexandrov-directions-tangent-cones
-- `2026-12-23T02:50` `9a9eaac6` — Merge pull request #60341 from Paul-Antoine-Bonin/expand-repaired-radius-rrt-star
-- `2026-12-23T02:50` `835e4700` — Merge pull request #57783 from Paul-Antoine-Bonin/expand-cap-partial-synchrony
-- `2026-12-23T02:49` `6c3ba0d0` — Merge pull request #36715 from facebookresearch/charlesarnal/binary-blackwell-parallelogram
-- `2026-12-23T02:49` `4b6a9eab` — Merge pull request #36683 from facebookresearch/charlesarnal/transfer-cdf-error-to-all-interval-endpoint-tests
+- `2026-12-23T03:03` `3b8036fc` — Merge pull request #60717 from Paul-Antoine-Bonin/eds-residue-reduction
+- `2026-12-23T03:03` `773f3e0d` — Merge pull request #60502 from facebookresearch/roadmap/normalized-radial-coulomb-eigenfunct-x1ac-077
+- `2026-12-23T03:03` `f96b0980` — Merge pull request #60206 from facebookresearch/roadmap/inverse-map-xa9e-45e
+- `2026-12-23T03:03` `bb72a9bf` — Merge pull request #56790 from facebookresearch/atlas-expand/convex-boundary-87cdbd
+- `2026-12-23T03:03` `3b333a69` — Merge pull request #56590 from facebookresearch/atlas-expand/tso-games-with-fairness-undecidable-254916
 
 ### Left to Solve Lean Open Problems (`https://github.com/DanielZagaynov/lean-open-problems`)
 - `2026-11-30T10:38` `d9e39034` — Showcase sync: 338 new proof(s), statuses updated
