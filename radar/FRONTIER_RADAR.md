@@ -1,14 +1,14 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-23 08:07 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `28`
+- **Updated:** `2026-12-23 10:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `9`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
-- `2026-12-22T08:59` `7478b967` — MAINTENANCE: record #1399 (41b), which arrived mid-pass and was verified
-- `2026-12-22T08:57` `04d84983` — MAINTENANCE: record the 22 Dec scheduled pass in the deferred queue
-- `2026-12-22T08:51` `2ea5861d` — Merge #1397: 50a lower bound 1564509/2500000 = 0.6258036* [Tir2026-50a-v2]
-- `2026-12-22T08:51` `23e5ca95` — Merge #1396: 104a lower bound 30729/100000 = 0.30729* [Tir2026-104a-v3]
-- `2026-12-22T08:50` `8fe0eada` — Merge #1394: 10b upper bound 1.40489687* [Tir2026-10b-v3]
+- `2026-12-23T09:15` `7ff9fcd4` — MAINTENANCE: record the 23 Dec scheduled pass in the deferred queue
+- `2026-12-23T09:05` `b5630486` — Merge #1391: 90a consolidation, upper bound 12899* [Zhou2026-90a-v2], carrying #1398
+- `2026-12-23T08:56` `8955e6e4` — Merge #1428: 57a lower bound 471/1000 = 0.471* for Bloch's constant [Choi2026-57a]
+- `2026-12-23T08:56` `602f1a40` — Merge #1424: 47a lower bound > 1.7085241729946* [Tir2026-47a-v5]
+- `2026-12-23T08:55` `da0eb48f` — Merge #1422: 1a upper bound 1.502640212416471052* [Geb2026K]
 
 ### LuminaBench Solved Conjectures (`https://github.com/LuminaBench/solved-conjectures`)
 - `2026-12-12T00:21` `3095af08` — Add verified solve orozco-autonomous-4a-third
@@ -25,11 +25,11 @@
 - `2026-12-22T04:41` `edb9b5dd` — Add 1 new verified result (1100 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
-- `2026-12-22T21:03` `e1e1fae5` — feat(util): Palomar linter looks at all formal proof links (#9942)
-- `2026-12-22T21:03` `44bd286c` — feat(WrittenOnTheWallII): mark Graph Conjecture 157 as solved (#10992)
-- `2026-12-22T21:03` `0906281d` — feat(ErdosProblems/169): state Gerver’s bound and the improvement over one half (#11034)
-- `2026-12-22T21:03` `bd2ce980` — feat(ErdosProblems/1157): state the Brown–Erdős–Sós conjecture and lower bound (#11033)
-- `2026-12-22T21:03` `80e512b4` — feat(ErdosProblems/460): prove invariance of the rough subsum under the zero test (#11032)
+- `2026-12-23T09:38` `c92e9b90` — test(Wikipedia): characterize the three-prime multiset threshold (#11003)
+- `2026-12-23T09:00` `0652f46c` — feat(Kourovka/6_21): add Problem 6.21 (#10868)
+- `2026-12-23T09:00` `806e41d8` — feat(Kourovka/20_70b): add Problem 20.70(b) (#10866)
+- `2026-12-23T09:00` `3739266f` — feat(Kourovka/19_13): add Problem 19.13 (#10864)
+- `2026-12-23T09:00` `a0eff3bf` — feat(Kourovka/19_108): add Problem 19.108 (#10863)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
@@ -60,11 +60,11 @@
 - `2026-12-12T17:28` `0a7d702b` — Merge pull request #8 from openai/codex/update-12-12
 
 ### Meta FAIR Atlas-Lean (`https://github.com/facebookresearch/atlas-lean`)
-- `2026-12-23T02:20` `e87e3ca3` — Merge pull request #39880 from CharlesArnal
-- `2026-12-23T02:20` `7e8c2af0` — Merge pull request #39674 from CharlesArnal
-- `2026-12-23T02:20` `769d3ecb` — Merge pull request #33654 from CharlesArnal
-- `2026-12-23T02:20` `1e6eabbb` — Merge pull request #51690 from CharlesArnal
-- `2026-12-23T02:20` `bfc78f68` — Merge pull request #47014 from CharlesArnal
+- `2026-12-23T02:39` `0f836bb3` — Merge 1 changes onto fb230afd5353
+- `2026-12-23T02:39` `fb230afd` — Merge 1 changes onto 1e17ebd4c9ec
+- `2026-12-23T02:39` `1e17ebd4` — Merge 1 changes onto 51461df5bc2d
+- `2026-12-23T02:39` `51461df5` — Merge 1 changes onto 25d09a85e031
+- `2026-12-23T02:39` `25d09a85` — Merge 1 changes onto 93fa3d2ebf38
 
 ### Left to Solve Lean Open Problems (`https://github.com/DanielZagaynov/lean-open-problems`)
 - `2026-11-30T10:38` `d9e39034` — Showcase sync: 338 new proof(s), statuses updated
