@@ -1,6 +1,6 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-22 22:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `3`
+- **Updated:** `2026-12-23 00:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `4`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
@@ -18,18 +18,18 @@
 - `2026-12-11T23:56` `ba5ee241` — Add verified solve dekking-van-loon-silver-negative-runs
 
 ### Kolin Huang Open Math Results (`https://github.com/kolinhuang0427/open-math-results`)
+- `2026-12-22T22:16` `f07c23ec` — Add 2 new verified results (1106 total)
 - `2026-12-22T18:21` `434818b8` — Add 3 new verified results (1104 total)
 - `2026-12-22T05:31` `c5231dee` — Add 1 new verified result (1101 total)
 - `2026-12-22T04:41` `edb9b5dd` — Add 1 new verified result (1100 total)
 - `2026-12-22T03:51` `caa59999` — Add 3 new verified results (1099 total)
-- `2026-12-22T03:05` `ee9d964e` — Add 2 new verified results (1096 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
-- `2026-12-22T21:01` `51d7a0b5` — feat(ErdosProblems/367): prove k_le_two variant (#8117)
-- `2026-12-22T21:01` `b87e1b82` — Add arXiv 2201.04225: algebraic connectivity lower bound from vertices of high eccentricity (#10081)
-- `2026-12-22T21:01` `65fea27a` — feat(Arxiv): Stanley tree isomorphism question from 2609.13464 (#9833)
-- `2026-12-22T21:01` `92fd2124` — feat(Arxiv/2612.03591): Erdős threshold and Subocz conjecture on Olson constants (#9802)
-- `2026-12-22T21:01` `88e216e1` — Disprove WOWII Conjecture 209 (#4508)
+- `2026-12-22T21:02` `0c764cae` — feat(Other/ThomassenLineGraphConjecture): link a proof of Zhan's 7-connected case (#11085)
+- `2026-12-22T21:02` `47c7a04c` — feat(ErdosProblems/635): link two formal proofs for admissible sets (#11067)
+- `2026-12-22T21:02` `f9a82e53` — feat(ErdosProblems/822): link positive lower density formal proof (#11066)
+- `2026-12-22T21:02` `9ef0bdd3` — feat(Wikipedia/BrauerKBConjecture): link Brauer–Feit formal proof (#11065)
+- `2026-12-22T21:02` `3f577070` — feat(Wikipedia/LangtonsAnt): prove step_parity and step_bijective (#11240)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
