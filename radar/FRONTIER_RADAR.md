@@ -1,6 +1,6 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-23 16:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `7`
+- **Updated:** `2026-12-23 18:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `6`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
@@ -25,11 +25,11 @@
 - `2026-12-22T05:31` `c5231dee` — Add 1 new verified result (1101 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
-- `2026-12-23T15:23` `1318f92a` — feat(Kourovka/12_63): add Problem 12.63 (#10855)
-- `2026-12-23T15:23` `82f2e4ad` — feat(Arxiv): add a partition and elementary symmetric polynomial conjecture (2408.13346) (#10016)
-- `2026-12-23T15:22` `dca83ba5` — feat(Paper): formalise convex n-gon extension complexity conjectures (#9884)
-- `2026-12-23T15:22` `cb6653f8` — feat(Paper): formalise Koldobsky's linear discrete slicing conjecture (#9883)
-- `2026-12-23T15:22` `4466bb0e` — feat(Wikipedia): add the largest pathwidth of cubic graphs (#9627)
+- `2026-12-23T15:24` `74ceaac1` — feat(Wikipedia/LeylandPrime): formalize the question of infinitely many Leyland primes (#11177)
+- `2026-12-23T15:24` `7c6cbb87` — feat(Wikipedia): Bell primes (#10495)
+- `2026-12-23T15:24` `d7cb5546` — feat(Wikipedia/QuartanPrime): formalize the question of infinitely many quartan primes (#11176)
+- `2026-12-23T15:24` `4ef8d218` — feat(OEIS/45917): state Masad's exact Goldbach partition count conjecture (#10458)
+- `2026-12-23T15:24` `df165fd1` — feat(Wikipedia/LebesgueUniversalCovering): formalize Lebesgue's universal covering problem (#11174)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
@@ -60,11 +60,11 @@
 - `2026-12-12T17:28` `0a7d702b` — Merge pull request #8 from openai/codex/update-12-12
 
 ### Meta FAIR Atlas-Lean (`https://github.com/facebookresearch/atlas-lean`)
-- `2026-12-23T03:03` `3b8036fc` — Merge pull request #60717 from Paul-Antoine-Bonin/eds-residue-reduction
-- `2026-12-23T03:03` `773f3e0d` — Merge pull request #60502 from facebookresearch/roadmap/normalized-radial-coulomb-eigenfunct-x1ac-077
-- `2026-12-23T03:03` `f96b0980` — Merge pull request #60206 from facebookresearch/roadmap/inverse-map-xa9e-45e
-- `2026-12-23T03:03` `bb72a9bf` — Merge pull request #56790 from facebookresearch/atlas-expand/convex-boundary-87cdbd
-- `2026-12-23T03:03` `3b333a69` — Merge pull request #56590 from facebookresearch/atlas-expand/tso-games-with-fairness-undecidable-254916
+- `2026-12-23T12:42` `8ff4caa3` — Merge 1 changes onto d86d3c60741b
+- `2026-12-23T12:42` `d86d3c60` — Merge 1 changes onto 1fad925753c4
+- `2026-12-23T12:42` `1fad9257` — Merge 1 changes onto 7a4ef19d4f7f
+- `2026-12-23T12:42` `7a4ef19d` — Merge 1 changes onto b7137ea48953
+- `2026-12-23T12:42` `b7137ea4` — Merge 1 changes onto 76f2dff6db55
 
 ### Left to Solve Lean Open Problems (`https://github.com/DanielZagaynov/lean-open-problems`)
 - `2026-11-30T10:38` `d9e39034` — Showcase sync: 338 new proof(s), statuses updated
