@@ -1,6 +1,6 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-23 00:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `4`
+- **Updated:** `2026-12-23 02:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `28`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
@@ -25,11 +25,11 @@
 - `2026-12-22T03:51` `caa59999` — Add 3 new verified results (1099 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
-- `2026-12-22T21:02` `0c764cae` — feat(Other/ThomassenLineGraphConjecture): link a proof of Zhan's 7-connected case (#11085)
-- `2026-12-22T21:02` `47c7a04c` — feat(ErdosProblems/635): link two formal proofs for admissible sets (#11067)
-- `2026-12-22T21:02` `f9a82e53` — feat(ErdosProblems/822): link positive lower density formal proof (#11066)
-- `2026-12-22T21:02` `9ef0bdd3` — feat(Wikipedia/BrauerKBConjecture): link Brauer–Feit formal proof (#11065)
-- `2026-12-22T21:02` `3f577070` — feat(Wikipedia/LangtonsAnt): prove step_parity and step_bijective (#11240)
+- `2026-12-22T21:03` `e59248cf` — test(Wikipedia/TwinPrimes): check implications to Chen and bounded gaps (#10998)
+- `2026-12-22T21:03` `b93da995` — feat(Palomar): link PALOMAR-2026-12-22-000123 (ErdosProblems/576 missing_edge) (#11319)
+- `2026-12-22T21:03` `e95b3226` — feat(Palomar): link PALOMAR-2026-12-22-000122 (WrittenOnTheWallII 234, 248, 264) (#11318)
+- `2026-12-22T21:03` `8f487122` — feat(Palomar): link PALOMAR-2026-12-22-000120 (ErdosProblems/301 lower_half & upper_twenty_five_twenty_eighths
+- `2026-12-22T21:02` `a5c40c8c` — feat: link proofs of Erdős 1208 (plane), Erdős 589 (Füredi) and the two cliques theorem (#11303)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
@@ -60,11 +60,6 @@
 - `2026-12-12T17:28` `0a7d702b` — Merge pull request #8 from openai/codex/update-12-12
 
 ### Meta FAIR Atlas-Lean (`https://github.com/facebookresearch/atlas-lean`)
-- `2026-12-22T13:11` `c9d567d5` — Drop quoted passages of entry 256 from six citations
-- `2026-12-22T13:02` `e423a62d` — Drop a link to a copy of entry 256
-- `2026-12-21T17:49` `3ac9fa96` — Remap machine-read commit ids after the history rewrite
-- `2026-12-21T17:49` `4334859b` — Merge 1 changes onto 233aa30c50b4
-- `2026-12-21T17:49` `233aa30c` — Merge 1 changes onto e87200a57c8d
 
 ### Left to Solve Lean Open Problems (`https://github.com/DanielZagaynov/lean-open-problems`)
 - `2026-11-30T10:38` `d9e39034` — Showcase sync: 338 new proof(s), statuses updated
@@ -81,28 +76,28 @@
 - `2026-11-30T16:21` `98047bee` — create_markets.py: a market without its problem doesn't stop the run
 
 ## 2. Filtered arXiv Frontier Submissions (Latest 25 Matches)
-- `2026-12-21` **[2612.35504v1](https://arxiv.org/abs/2612.35504v1)** — Resolutions of random designs and regular hypergraphs *[conjecture]*
-- `2026-12-21` **[2612.35500v1](https://arxiv.org/abs/2612.35500v1)** — A Brascamp--Lieb inequality for the Gaussian relative entropy power *[lieb]*
-- `2026-12-21` **[2612.35487v1](https://arxiv.org/abs/2612.35487v1)** — Predicting the Power-Law Tail of Tunneling Decay from the Resonance Width *[lean 4]*
-- `2026-12-21` **[2612.35486v1](https://arxiv.org/abs/2612.35486v1)** — Coherent out-of-light-cone excitations in a subwavelength atom array *[quantum]*
-- `2026-12-21` **[2612.35481v1](https://arxiv.org/abs/2612.35481v1)** — Super- to Subradiance - Catch and Release in a Programmable Atomic Array *[quantum]*
-- `2026-12-21` **[2612.35480v1](https://arxiv.org/abs/2612.35480v1)** — AdS Virasoro-Shapiro Order 4: A New Hope *[conjecture]*
-- `2026-12-21` **[2612.35474v1](https://arxiv.org/abs/2612.35474v1)** — Quantum capacity of qubit channels in Gaussian-land *[quantum]*
-- `2026-12-21` **[2612.35472v1](https://arxiv.org/abs/2612.35472v1)** — Real-time scheduling of probabilistic syndrome extraction in maximally-modular quantum networks *[quantum]*
-- `2026-12-21` **[2612.35464v1](https://arxiv.org/abs/2612.35464v1)** — Statistical and numerical precision for scaling classical IQP training on GPUs *[discrepancy, quantum, conjecture]*
-- `2026-12-21` **[2612.35432v1](https://arxiv.org/abs/2612.35432v1)** — Approximate quantum Fourier transform with linear gate complexity *[quantum]*
-- `2026-12-21` **[2612.35413v1](https://arxiv.org/abs/2612.35413v1)** — Computational Complexity of Optimally Encoding a Qubit *[quantum]*
-- `2026-12-21` **[2612.35411v1](https://arxiv.org/abs/2612.35411v1)** — Symmetric Polynomials Are Nearly Optimal for Modular Counting *[conjecture]*
-- `2026-12-21` **[2612.35409v1](https://arxiv.org/abs/2612.35409v1)** — On Boyd's conjecture and the spectrum of the Mahler measure for non-reciprocal polynomials *[conjecture]*
-- `2026-12-21` **[2612.35408v1](https://arxiv.org/abs/2612.35408v1)** — Simulated annealing and non-reconstruction for general spin systems on random regular graphs *[poincaré]*
-- `2026-12-21` **[2612.35403v1](https://arxiv.org/abs/2612.35403v1)** — Exact Sum Rules on the Coulomb Branch of $\mathcal{N}=4$ Super Yang-Mills *[yang-mills]*
-- `2026-12-21` **[2612.35401v1](https://arxiv.org/abs/2612.35401v1)** — Multipartite entanglement under relativistic mode decomposition *[quantum]*
-- `2026-12-21` **[2612.35392v1](https://arxiv.org/abs/2612.35392v1)** — EFTs in de Sitter: Limits on Locality and a Path towards Positivity *[mass gap, quantum]*
-- `2026-12-21` **[2612.35384v1](https://arxiv.org/abs/2612.35384v1)** — Scaling the Resource-Centric, Task-based (ReCeTa) Framework for Quantum Network Control *[quantum]*
-- `2026-12-21` **[2612.35380v1](https://arxiv.org/abs/2612.35380v1)** — The Cost of Local Readout in Amplitude-Encoded Quantum Simulations *[quantum]*
-- `2026-12-21` **[2612.35373v1](https://arxiv.org/abs/2612.35373v1)** — Error-bounded adaptive quantum simulation of open quantum dynamics *[quantum]*
-- `2026-12-21` **[2612.35370v1](https://arxiv.org/abs/2612.35370v1)** — A new perspective on the Erdos-Salmhofer-Yau algorithm *[erdos, quantum]*
-- `2026-12-21` **[2612.35363v1](https://arxiv.org/abs/2612.35363v1)** — Local Connectivity in Quantum Generative Models: When Less Is Enough *[quantum]*
-- `2026-12-21` **[2612.35360v1](https://arxiv.org/abs/2612.35360v1)** — Can Both Parties Get Richer? A Theory for the Trade of Quantum Resources *[quantum]*
-- `2026-12-21` **[2612.35356v1](https://arxiv.org/abs/2612.35356v1)** — An Exponential Lower Bound for Parity in $\mathsf{QAC}^0$ *[quantum]*
-- `2026-12-21` **[2612.35351v1](https://arxiv.org/abs/2612.35351v1)** — Fault-Tolerant Quantum Chemistry in Contextual Subspaces *[quantum]*
+- `2026-12-22` **[2612.36152v1](https://arxiv.org/abs/2612.36152v1)** — Regularity of multi-parameter Fourier integral operators *[hardy]*
+- `2026-12-22` **[2612.36123v1](https://arxiv.org/abs/2612.36123v1)** — Projectivization of complete toric threefolds and flip graphs of tetrahedralizations *[conjecture]*
+- `2026-12-22` **[2612.36114v1](https://arxiv.org/abs/2612.36114v1)** — Joint Continuous-Discrete Variable Code for Correcting Oscillator and Qubit Errors *[quantum]*
+- `2026-12-22` **[2612.36103v1](https://arxiv.org/abs/2612.36103v1)** — Singletons and the Flato-Fronsdal theorem for $so(d+1,1)$: A group-theoretic basis for higher-spin de Sitter quantum gravity *[quantum]*
+- `2026-12-22` **[2612.36101v1](https://arxiv.org/abs/2612.36101v1)** — The Erdős--Szekeres Problem in Higher Dimensions *[erdős]*
+- `2026-12-22` **[2612.36095v1](https://arxiv.org/abs/2612.36095v1)** — Constrained Cyclic Roots of Prime-Power Length and Uniform Mixing *[conjecture]*
+- `2026-12-22` **[2612.36093v1](https://arxiv.org/abs/2612.36093v1)** — A unified complete $t$-intersection theorem for multiply intersecting families *[extremal]*
+- `2026-12-22` **[2612.36091v1](https://arxiv.org/abs/2612.36091v1)** — Determinantal identities and negative coefficients in Schur and Schur $Q$ expansions *[conjecture]*
+- `2026-12-22` **[2612.36080v1](https://arxiv.org/abs/2612.36080v1)** — A proof of the Average Degree Conjecture for edge-$Δ$-critical multigraphs *[conjecture]*
+- `2026-12-22` **[2612.36079v1](https://arxiv.org/abs/2612.36079v1)** — Decoherence Turns Logarithmic Regret into Square-Root Regret in Online Quantum Control *[ramsey, quantum]*
+- `2026-12-22` **[2612.36062v1](https://arxiv.org/abs/2612.36062v1)** — QCeNN-Laya: Routing, Sampling, and Noise in Fixed Householder Circuits for Typed Decisions *[quantum]*
+- `2026-12-21` **[2612.35997v1](https://arxiv.org/abs/2612.35997v1)** — Counting labelled copies of tight trees *[erdős, conjecture]*
+- `2026-12-21` **[2612.35996v1](https://arxiv.org/abs/2612.35996v1)** — Ergodicity and quantum resources in the compact Abelian Higgs model *[quantum]*
+- `2026-12-21` **[2612.35974v1](https://arxiv.org/abs/2612.35974v1)** — Quantum spin squeezing and signal amplification with a single spin qudit *[quantum]*
+- `2026-12-21` **[2612.35973v1](https://arxiv.org/abs/2612.35973v1)** — Near-Heisenberg-limited sensing with two-axis counter-twisting in a single trapped-ion qudit *[quantum]*
+- `2026-12-21` **[2612.35971v1](https://arxiv.org/abs/2612.35971v1)** — Quantum Magic in Integrable Quantum Field Theories *[quantum, conjecture]*
+- `2026-12-21` **[2612.35956v1](https://arxiv.org/abs/2612.35956v1)** — Enhancing ballistic spreading and coin-position entanglement in quantum walks with symmetric phase defects *[quantum, hadamard]*
+- `2026-12-21` **[2612.35953v1](https://arxiv.org/abs/2612.35953v1)** — Mixing of Symmetry-Aware Markov Chains *[poincaré]*
+- `2026-12-21` **[2612.35941v1](https://arxiv.org/abs/2612.35941v1)** — Fourier Geometry and the Effective Rank of Hankel Matrices *[sidon]*
+- `2026-12-21` **[2612.35938v1](https://arxiv.org/abs/2612.35938v1)** — On-shell Bethe Ansatz scalar products in open quantum particle models and hyperoctahedral Hall--Littlewood polynomials *[lieb, quantum, conjecture]*
+- `2026-12-21` **[2612.35934v1](https://arxiv.org/abs/2612.35934v1)** — Gravity as a side channel in quantum key distribution *[poincaré, quantum]*
+- `2026-12-21` **[2612.35914v1](https://arxiv.org/abs/2612.35914v1)** — Symmetric spectral extremal graphs for families whose decomposition family contains a linear forest *[extremal]*
+- `2026-12-21` **[2612.35905v1](https://arxiv.org/abs/2612.35905v1)** — The game of Cops and Attacking Robbers: when the cops need backup *[conjecture]*
+- `2026-12-21` **[2612.35869v1](https://arxiv.org/abs/2612.35869v1)** — Vortex functional renormalization group for two-dimensional quantum gases *[quantum]*
+- `2026-12-21` **[2612.35863v1](https://arxiv.org/abs/2612.35863v1)** — Sharp vertex counts for counterexamples to Smilansky's vertex--facet conjecture *[conjecture]*
