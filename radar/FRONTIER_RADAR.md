@@ -1,14 +1,14 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-24 06:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `28`
+- **Updated:** `2026-12-24 10:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `3`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
-- `2026-12-24T04:17` `144a5078` — MAINTENANCE, CONTRIBUTING: record the 23 Dec maintainer session
-- `2026-12-24T04:16` `592266e0` — progress.md: restore newest-first order among the 18-23 Dec entries
-- `2026-12-24T04:15` `b275b192` — 6a: round 65283/161507 to nearest beside \\approx (…582161, not …582160)
-- `2026-12-24T04:15` `69a49659` — Merge #1449: 4b: Record the Furstenberg–Sárközy upper bound of 0.9999872215
-- `2026-12-24T04:14` `82efd1f7` — Merge #1442: 57a: record the Lean-formalized Bloch lower bound 229/500 = 0.458 [Zeng2026-57a-458]
+- `2026-12-24T09:03` `25e9ad2a` — MAINTENANCE: record the 24 Dec scheduled pass
+- `2026-12-24T08:59` `743ab360` — Record four independent replays sitting unused in merged threads, markers kept
+- `2026-12-24T08:52` `bb682382` — Merge #1456: 109a: record the upper bound 0.6595027* [Gup2026-109a]
+- `2026-12-24T08:52` `5d56c193` — Merge #1455: 1b: record the upper bound 0.380854836238248473341* [Maj2026-1b]
+- `2026-12-24T08:51` `7e6e057a` — Merge #1454: 111a: record the upper bound 300/11 = 27.2727273* [Gup2026-111a-v3]
 
 ### LuminaBench Solved Conjectures (`https://github.com/LuminaBench/solved-conjectures`)
 - `2026-12-12T00:21` `3095af08` — Add verified solve orozco-autonomous-4a-third
