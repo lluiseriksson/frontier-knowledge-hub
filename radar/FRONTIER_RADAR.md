@@ -1,6 +1,6 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-23 22:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `6`
+- **Updated:** `2026-12-24 00:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `3`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
@@ -25,11 +25,11 @@
 - `2026-12-22T05:31` `c5231dee` — Add 1 new verified result (1101 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
-- `2026-12-23T15:24` `ca3d298a` — feat(Paper/KleitmanWestProblem): formalize the Kleitman–West problem (#11339)
-- `2026-12-23T15:24` `d074ce88` — feat(OEIS/371823): Maximum number of length-$k$ patterns in the rows of A371822 (#10481)
-- `2026-12-23T15:24` `16bac192` — feat(Paper/GonekConjecture): formalize Gonek's conjecture on negative second moment of zeta'(rho) (#11337)
-- `2026-12-23T15:24` `dc398e15` — feat(Mathoverflow/484861): Rational points on the Fermat quintic surface (#9916)
-- `2026-12-23T15:24` `8c5eae1a` — feat(Paper/PiatetskiShapiroConjecture): formalize the Piatetski-Shapiro prime number conjecture (#11334)
+- `2026-12-23T15:24` `62916908` — Formalize the Modular Isomorphism Problem for Odd Primes (#11387)
+- `2026-12-23T15:24` `2cb2ecb6` — Formalize Vu’s zero-permanent conjecture for random sign matrices (#8575)
+- `2026-12-23T15:24` `53e8e57a` — Formalize Chowla's Non-Vanishing Conjecture for quadratic Dirichlet L-functions (#11373)
+- `2026-12-23T15:24` `243319a7` — feat(Paper): formalize the mixed-logit vanishing-derivative conjecture (#7947)
+- `2026-12-23T15:24` `9c7f5d14` — Formalize the Mąkowski–Schinzel Conjecture on σ(φ(n)) ≥ n/2 (#11372)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
