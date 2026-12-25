@@ -1,6 +1,6 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-24 10:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `3`
+- **Updated:** `2026-12-25 02:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `25`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
@@ -81,28 +81,28 @@
 - `2026-11-30T16:21` `98047bee` — create_markets.py: a market without its problem doesn't stop the run
 
 ## 2. Filtered arXiv Frontier Submissions (Latest 25 Matches)
-- `2026-12-23` **[2612.39764v1](https://arxiv.org/abs/2612.39764v1)** — Morita Equivalence and Quantum Complementarity in M2-Branes *[quantum]*
-- `2026-12-23` **[2612.39759v1](https://arxiv.org/abs/2612.39759v1)** — Explicit logarithmic-depth block encodings of the Fermi-Hubbard model *[quantum]*
-- `2026-12-23` **[2612.39753v1](https://arxiv.org/abs/2612.39753v1)** — The Strong Littlewood Conjecture for Every N and a Simpler Inverse Theorem *[conjecture]*
-- `2026-12-23` **[2612.39750v1](https://arxiv.org/abs/2612.39750v1)** — Tight examples for the Szemerédi--Trotter theorem *[erdős, conjecture]*
-- `2026-12-23` **[2612.39746v1](https://arxiv.org/abs/2612.39746v1)** — An asymptotically tight bound on the defect in the list version of Hadwiger's conjecture *[conjecture]*
-- `2026-12-23` **[2612.39733v1](https://arxiv.org/abs/2612.39733v1)** — The Sharper Erdős-Turán Inequality *[erdős, turán, extremal]*
-- `2026-12-23` **[2612.39720v1](https://arxiv.org/abs/2612.39720v1)** — One-loop thermodynamics and classical transport in near-extremal black branes *[extremal]*
-- `2026-12-23` **[2612.39719v1](https://arxiv.org/abs/2612.39719v1)** — Proof of a conjecture on missing integers in overpartition $k$-tuples *[conjecture]*
-- `2026-12-23` **[2612.39709v1](https://arxiv.org/abs/2612.39709v1)** — Classical Simulation of Quantum Annealing via Coherent Cores *[quantum]*
-- `2026-12-23` **[2612.39705v1](https://arxiv.org/abs/2612.39705v1)** — Higher-Spin Charge Aspects beyond Self-Dual Yang-Mills *[yang-mills]*
-- `2026-12-23` **[2612.39693v1](https://arxiv.org/abs/2612.39693v1)** — The random wave conjecture for the fourth moment of Hecke-Maass forms *[conjecture]*
-- `2026-12-23` **[2612.39692v1](https://arxiv.org/abs/2612.39692v1)** — Planar scaffold duality in association schemes *[conjecture]*
-- `2026-12-23` **[2612.39688v1](https://arxiv.org/abs/2612.39688v1)** — On the minimum number of balls in finite metric spaces *[conjecture, extremal]*
-- `2026-12-23` **[2612.39675v1](https://arxiv.org/abs/2612.39675v1)** — Where does the charge go? Encrypted quantum cloning under a conservation law *[quantum]*
-- `2026-12-23` **[2612.39674v1](https://arxiv.org/abs/2612.39674v1)** — Complexity of Real-Time Quantum Impurity Dynamics *[quantum, lean 4]*
-- `2026-12-23` **[2612.39670v1](https://arxiv.org/abs/2612.39670v1)** — Minimum degree and $2$-connected subgraphs *[conjecture]*
-- `2026-12-23` **[2612.39659v1](https://arxiv.org/abs/2612.39659v1)** — Universal multi-time correlations in non-conventional fluctuating hydrodynamics *[quantum]*
-- `2026-12-23` **[2612.39649v1](https://arxiv.org/abs/2612.39649v1)** — An infinite family of shellable independence complexes that are not vertex decomposable *[conjecture]*
-- `2026-12-23` **[2612.39642v1](https://arxiv.org/abs/2612.39642v1)** — Conway's thrackle conjecture: an upper bound of $6n/5$ *[lean 4, conjecture]*
-- `2026-12-23` **[2612.39636v1](https://arxiv.org/abs/2612.39636v1)** — Lossless Sequential Readout of Quantum Sensors *[quantum]*
-- `2026-12-23` **[2612.39635v1](https://arxiv.org/abs/2612.39635v1)** — Maximally universal quantum protocols *[quantum]*
-- `2026-12-23` **[2612.39626v1](https://arxiv.org/abs/2612.39626v1)** — Heat flow on polynomials: A proof of the heat flow conjecture and universality *[conjecture]*
-- `2026-12-23` **[2612.39619v1](https://arxiv.org/abs/2612.39619v1)** — Addressable T Gates on Good Quantum LDPC Codes via p-adic Chern--Simons Theory *[quantum]*
-- `2026-12-23` **[2612.39609v1](https://arxiv.org/abs/2612.39609v1)** — Minimal counterexamples to the Everett--Reed and Hougardy conjectures *[conjecture]*
-- `2026-12-23` **[2612.39589v1](https://arxiv.org/abs/2612.39589v1)** — Champions of the Riemann zeta function *[conjecture]*
+- `2026-12-24` **[2612.40289v1](https://arxiv.org/abs/2612.40289v1)** — Tile Codes on Semi-Hyperbolic Tiles: High-Rate Quantum Codes on Fine-Grained Hyperbolic Lattices *[quantum]*
+- `2026-12-24` **[2612.40278v1](https://arxiv.org/abs/2612.40278v1)** — Measurement Geometry and the Identifiability of Quantum Entanglement *[quantum]*
+- `2026-12-24` **[2612.40272v1](https://arxiv.org/abs/2612.40272v1)** — Gap-Agnostic Ground-State Preparation via Quantum Bandits *[quantum]*
+- `2026-12-24` **[2612.40270v1](https://arxiv.org/abs/2612.40270v1)** — CASCO: Communication-Aware Circuit Co-Design Compiler for Zoned Neutral-Atom Architectures *[quantum]*
+- `2026-12-24` **[2612.40265v1](https://arxiv.org/abs/2612.40265v1)** — Generalized Relativistic Bregman-Nesterov Dynamics for Optimization and Quantum Implementation *[quantum]*
+- `2026-12-24` **[2612.40258v1](https://arxiv.org/abs/2612.40258v1)** — DQI-Inspired Polynomial Filters for Molecular Trial States *[quantum]*
+- `2026-12-24` **[2612.40249v1](https://arxiv.org/abs/2612.40249v1)** — The Bruhat-Tits stratification and the $\mathbb{J}$-stratifications of affine Deligne-Lusztig varieties *[conjecture]*
+- `2026-12-24` **[2612.40240v1](https://arxiv.org/abs/2612.40240v1)** — Progress in Electrically Driven Quantum Dot Photon Sources *[quantum]*
+- `2026-12-24` **[2612.40234v1](https://arxiv.org/abs/2612.40234v1)** — On the Dupuis-Wagon conjecture for vertex-transitive graphs *[conjecture]*
+- `2026-12-24` **[2612.40224v1](https://arxiv.org/abs/2612.40224v1)** — A Proof of the Linear Arboricity Conjecture for Graphs with Large Constant Maximum Degree *[conjecture]*
+- `2026-12-24` **[2612.40211v1](https://arxiv.org/abs/2612.40211v1)** — On the coarse Hadwiger conjecture and Scott's conjecture *[conjecture]*
+- `2026-12-24` **[2612.40178v1](https://arxiv.org/abs/2612.40178v1)** — On the Observability of a Covariant Natural UV Cutoff in Primordial Power Spectra *[quantum]*
+- `2026-12-24` **[2612.40177v1](https://arxiv.org/abs/2612.40177v1)** — Fast and robust implementation of three-qubit quantum gates via an auxiliary level of Rydberg atoms *[quantum, hadamard]*
+- `2026-12-24` **[2612.40175v1](https://arxiv.org/abs/2612.40175v1)** — The Exact Minimum Distance of the Two-Dimensional Sobol' Sequence *[conjecture]*
+- `2026-12-24` **[2612.40167v1](https://arxiv.org/abs/2612.40167v1)** — Algebraic Rigidity and Statistical Equivalence of Quantum Systems *[quantum]*
+- `2026-12-24` **[2612.40165v1](https://arxiv.org/abs/2612.40165v1)** — The lower bound theorem for cubical polytopes *[conjecture]*
+- `2026-12-24` **[2612.40163v1](https://arxiv.org/abs/2612.40163v1)** — Trapped charge from ionizing radiation in silicon spin-qubit devices *[quantum]*
+- `2026-12-24` **[2612.40157v1](https://arxiv.org/abs/2612.40157v1)** — Quantum limits on the charging waveform of batteries *[quantum]*
+- `2026-12-24` **[2612.40142v1](https://arxiv.org/abs/2612.40142v1)** — A proof of Bouchet's $6$-flow conjecture *[conjecture]*
+- `2026-12-24` **[2612.40139v1](https://arxiv.org/abs/2612.40139v1)** — Classically trained IQP ensembles for Gibbs state preparation on a quantum computer *[quantum]*
+- `2026-12-24` **[2612.40130v1](https://arxiv.org/abs/2612.40130v1)** — A sharp $L^{4/3}$ estimate for the maximal Bochner--Riesz operator in the plane *[conjecture]*
+- `2026-12-24` **[2612.40125v1](https://arxiv.org/abs/2612.40125v1)** — Agentic $q$-Series and Modular Forms *[formalization]*
+- `2026-12-24` **[2612.40116v1](https://arxiv.org/abs/2612.40116v1)** — Quantum-Enhanced Machine-Learned Force Fields: A Hybrid End-to-End Workflow for Precursor Design in Semiconductor Atomic Layer Deposition *[quantum]*
+- `2026-12-24` **[2612.40109v1](https://arxiv.org/abs/2612.40109v1)** — Nonreciprocity-Enabled Dynamical Remote Charging of Quantum Batteries *[quantum]*
+- `2026-12-24` **[2612.40105v1](https://arxiv.org/abs/2612.40105v1)** — Flags, faces and Kalai's $3^d$ conjecture *[conjecture]*
