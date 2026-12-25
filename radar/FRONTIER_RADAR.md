@@ -1,6 +1,6 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-25 20:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `4`
+- **Updated:** `2026-12-25 22:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `6`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
@@ -11,11 +11,11 @@
 - `2026-12-25T09:00` `9966e9da` — Merge #1475: 98a: record a proposed lower bound >1.57802* with shared moduli [A2026d]
 
 ### LuminaBench Solved Conjectures (`https://github.com/LuminaBench/solved-conjectures`)
+- `2026-12-25T21:30` `f19616e1` — Add verified solve midpoint-gamma-gap
+- `2026-12-25T21:16` `a6afe14a` — Add verified solve joined-triangles
+- `2026-12-25T21:00` `72e163a4` — Add verified solve paw-cartesian-powers
+- `2026-12-25T20:45` `c377fe12` — Add verified solve renewal-queue-reversal
 - `2026-12-12T00:21` `3095af08` — Add verified solve orozco-autonomous-4a-third
-- `2026-12-12T00:16` `ea8f35a4` — Add verified solve orozco-autonomous-3a-subdiagonal
-- `2026-12-12T00:12` `9b03b558` — Add verified solve orozco-autonomous-2a-subdiagonal
-- `2026-12-12T00:09` `c6e515cc` — Add verified solve orozco-stirling-transform-shift
-- `2026-12-11T23:56` `ba5ee241` — Add verified solve dekking-van-loon-silver-negative-runs
 
 ### Kolin Huang Open Math Results (`https://github.com/kolinhuang0427/open-math-results`)
 - `2026-12-25T19:51` `f2342652` — Add 5 new verified results (1306 total)
@@ -25,11 +25,11 @@
 - `2026-12-23T06:06` `6cf2c992` — Add 2 new verified results (1108 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
-- `2026-12-25T09:32` `6eefab96` — Add arXiv 2208.08809: Local Irregularity Conjecture for 2-multigraphs (#10073)
-- `2026-12-25T09:32` `802124e8` — Add arXiv 2209.08507: list version of steady square-free words (#10070)
-- `2026-12-25T09:32` `8481b77d` — feat(Arxiv/2212.03100): multiplicity Ryser-Brualdi-Stein conjecture (#10065)
-- `2026-12-25T09:32` `d6b7fa17` — feat(Arxiv/2302.00757): Cooper’s four-term Apéry-like sequence congruences (#10061)
-- `2026-12-25T09:32` `c5869fd1` — feat(Arxiv/2302.04986): eta-boundedness of forest-free graphs (#10058)
+- `2026-12-25T09:33` `2b49a08b` — feat(WrittenOnTheWallII/GraphConjecture401a): prove conjecture401a (#10145)
+- `2026-12-25T09:33` `17829be3` — feat(ErdosProblems/762): prove erdos_762.variants.steiner (#10144)
+- `2026-12-25T09:33` `14695707` — feat(WrittenOnTheWallII/GraphConjecture255): prove fixed_total_domination_sharp (#10143)
+- `2026-12-25T09:33` `9389d98f` — feat(ErdosProblems/1127): prove erdos_1127.variants.erdos_kakutani (#10142)
+- `2026-12-25T09:33` `9c279d79` — feat(ErdosProblems/1127): prove erdos_1127.variants.erdos_hajnal (#10141)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
