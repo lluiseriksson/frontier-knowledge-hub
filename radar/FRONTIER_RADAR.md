@@ -1,6 +1,6 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-25 10:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `4`
+- **Updated:** `2026-12-25 12:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `1`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
@@ -25,11 +25,11 @@
 - `2026-12-22T05:31` `c5231dee` — Add 1 new verified result (1101 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
+- `2026-12-25T09:29` `4266d98a` — feat(ForMathlib/Density): density of multiples (#6870)
 - `2026-12-25T09:29` `b8e02458` — feat(ErdosProblems): add solved problem 1153 (#5478)
 - `2026-12-25T05:15` `2413e93d` — docs(GreensOpenProblems/9): record OpenAI's bound for green_9_ii (#9398)
 - `2026-12-25T05:11` `ca5c0a7b` — docs(ErdosProblems/1083): record OpenAI's solution and Xu's Lean proof (#9394)
 - `2026-12-23T21:23` `5f2098d5` — feat(Other/BorodinKostochkaConjecture): link a proof of the Cranston–Rabern theorem on big cliques (#11392)
-- `2026-12-23T18:24` `ba9d8e56` — chore(ErdosProblems/606): link the Palomar entry for `erdos_606.variants.lower_bound` (#11273)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
