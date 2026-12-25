@@ -1,6 +1,6 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-25 04:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `25`
+- **Updated:** `2026-12-25 06:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `10`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
@@ -25,11 +25,11 @@
 - `2026-12-22T05:31` `c5231dee` — Add 1 new verified result (1101 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
+- `2026-12-25T05:15` `2413e93d` — docs(GreensOpenProblems/9): record OpenAI's bound for green_9_ii (#9398)
+- `2026-12-25T05:11` `ca5c0a7b` — docs(ErdosProblems/1083): record OpenAI's solution and Xu's Lean proof (#9394)
 - `2026-12-23T21:23` `5f2098d5` — feat(Other/BorodinKostochkaConjecture): link a proof of the Cranston–Rabern theorem on big cliques (#11392)
 - `2026-12-23T18:24` `ba9d8e56` — chore(ErdosProblems/606): link the Palomar entry for `erdos_606.variants.lower_bound` (#11273)
 - `2026-12-23T18:14` `629122a8` — docs(Paper/EisenbudGreenHarris): record the claimed characteristic-zero case (#11172)
-- `2026-12-23T16:37` `254ca336` — test(Arxiv/2612.03591): add API bounds and small-group Olson constants (#11462)
-- `2026-12-23T15:40` `630bc209` — add Hilbert's seventh problem (#8083)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
@@ -81,6 +81,14 @@
 - `2026-11-30T16:21` `98047bee` — create_markets.py: a market without its problem doesn't stop the run
 
 ## 2. Filtered arXiv Frontier Submissions (Latest 25 Matches)
+- `2026-12-24` **[2612.41452v1](https://arxiv.org/abs/2612.41452v1)** — Spherical reduction of five-dimensional torsionless Chern-Simons gravity: eternal and evaporating BTZ black holes *[quantum, polya]*
+- `2026-12-24` **[2612.41445v1](https://arxiv.org/abs/2612.41445v1)** — Theory and applications of Hardy-space resultants *[hardy]*
+- `2026-12-24` **[2612.41438v1](https://arxiv.org/abs/2612.41438v1)** — Quantum optics with native excitations of a quantum magnet *[quantum]*
+- `2026-12-24` **[2612.41430v1](https://arxiv.org/abs/2612.41430v1)** — A counterexample to Tuza's saturation conjecture *[tuza, conjecture]*
+- `2026-12-24` **[2612.41427v1](https://arxiv.org/abs/2612.41427v1)** — Eikonals, Saddles and Observables *[quantum]*
+- `2026-12-24` **[2612.41425v1](https://arxiv.org/abs/2612.41425v1)** — Automating Coherent-Error Compensation with a Learned Quantum Compiler *[quantum]*
+- `2026-12-24` **[2612.41419v1](https://arxiv.org/abs/2612.41419v1)** — Classical Obfuscation of Quantum Channels *[quantum]*
+- `2026-12-24` **[2612.41417v1](https://arxiv.org/abs/2612.41417v1)** — Continuous Symmetry Breaking and Multi-partite Entanglement Witness *[quantum]*
 - `2026-12-24` **[2612.41411v1](https://arxiv.org/abs/2612.41411v1)** — Classifying transversal non-Clifford gates on quantum LDPC codes via cohomology operation and topology: generating the full diagonal Clifford hierarchies *[quantum]*
 - `2026-12-24` **[2612.41402v1](https://arxiv.org/abs/2612.41402v1)** — A Gaussian Hierarchy of Lie Bracket Fluctuations *[quantum]*
 - `2026-12-24` **[2612.41399v1](https://arxiv.org/abs/2612.41399v1)** — The mean-field limit of the log Sobolev constant *[sobolev, conjecture, polya]*
@@ -98,11 +106,3 @@
 - `2026-12-24` **[2612.41305v1](https://arxiv.org/abs/2612.41305v1)** — A quadratic bound for Stanley--Wilf limits and weighted enumeration of pattern-avoiding matrices *[extremal]*
 - `2026-12-24` **[2612.41299v1](https://arxiv.org/abs/2612.41299v1)** — A Superquadratic Quantum Speedup in the Random Oracle Model *[quantum, conjecture]*
 - `2026-12-24` **[2612.41296v1](https://arxiv.org/abs/2612.41296v1)** — There is silence in the primes *[quantum]*
-- `2026-12-24` **[2612.41294v1](https://arxiv.org/abs/2612.41294v1)** — A Sharp Threshold for Extremal Characteristic Gluing *[conjecture, extremal]*
-- `2026-12-24` **[2612.41288v1](https://arxiv.org/abs/2612.41288v1)** — Higher-derivative N = 4 supergravity from conformal supergravity *[poincare]*
-- `2026-12-24` **[2612.41286v1](https://arxiv.org/abs/2612.41286v1)** — Exact Locality Bound for Two-Qubit Werner States *[quantum]*
-- `2026-12-24` **[2612.41282v1](https://arxiv.org/abs/2612.41282v1)** — A Caro--Wei bound for $k$-independence *[conjecture]*
-- `2026-12-24` **[2612.41279v1](https://arxiv.org/abs/2612.41279v1)** — Quantum theory from correlations *[quantum]*
-- `2026-12-24` **[2612.41271v1](https://arxiv.org/abs/2612.41271v1)** — And spacetime emerges as already being *[quantum]*
-- `2026-12-24` **[2612.41269v1](https://arxiv.org/abs/2612.41269v1)** — Breaking the Gaussian barrier for subset sums *[erdős]*
-- `2026-12-24` **[2612.41267v1](https://arxiv.org/abs/2612.41267v1)** — Tunable Coupling Scheme with Control-Free Coupler for Two-Qubit Gates *[quantum]*
