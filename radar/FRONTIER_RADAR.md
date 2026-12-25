@@ -1,5 +1,5 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-25 16:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **Updated:** `2026-12-25 18:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
 - **New items detected this sweep:** `4`
 
 ## 1. Tracked Frontier GitHub Repositories
@@ -18,18 +18,18 @@
 - `2026-12-11T23:56` `ba5ee241` — Add verified solve dekking-van-loon-silver-negative-runs
 
 ### Kolin Huang Open Math Results (`https://github.com/kolinhuang0427/open-math-results`)
+- `2026-12-25T16:45` `05cb8678` — Add 5 new verified results (1301 total)
 - `2026-12-25T16:04` `7ac217c0` — Add 186 new verified results (1296 total)
 - `2026-12-23T16:01` `c1303db6` — Add 2 new verified results (1110 total)
 - `2026-12-23T06:06` `6cf2c992` — Add 2 new verified results (1108 total)
 - `2026-12-22T22:16` `f07c23ec` — Add 2 new verified results (1106 total)
-- `2026-12-22T18:21` `434818b8` — Add 3 new verified results (1104 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
-- `2026-12-25T09:31` `d8c875bc` — feat(Mathoverflow/343742): irreducible representations of S_n as eigenspaces of class sums (#9706)
-- `2026-12-25T09:31` `be580fbf` — feat(Wikipedia): add the 1-factorization and perfect 1-factorization conjectures (#9646)
-- `2026-12-25T09:30` `458a8622` — feat(Wikipedia): add the missing Moore graph of degree 57 (#9642)
-- `2026-12-25T09:30` `a6808840` — feat(Wikipedia): add Cereceda's conjecture (#9371)
-- `2026-12-25T09:30` `216cc75b` — feat(ErdosProblems/36): add 38058/100000 (0.380580) lower bound and link Palomar proof (#9297)
+- `2026-12-25T09:32` `1a9960cd` — Add the question of a Z^2 * Z subgroup of SL_3(Z) (arXiv 2505.13639) (#9988)
+- `2026-12-25T09:31` `773965e1` — Add Zhi-Wei Sun's series for 1/π involving S_n^(2)(x) (arXiv 2505.02767) (#9983)
+- `2026-12-25T09:31` `84a9ae40` — Add the symmetric group tiling conjectures (arXiv 2506.00360) (#9981)
+- `2026-12-25T09:31` `4929c7e0` — Add the Toda primes conjecture (arXiv 2511.19744) (#9979)
+- `2026-12-25T09:31` `41cca671` — Add Sierpinski Hypothesis H1 (arXiv 2512.22413) (#9977)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
