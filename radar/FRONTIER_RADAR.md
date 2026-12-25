@@ -1,6 +1,6 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-25 12:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `1`
+- **Updated:** `2026-12-25 14:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `3`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
@@ -25,11 +25,11 @@
 - `2026-12-22T05:31` `c5231dee` — Add 1 new verified result (1101 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
-- `2026-12-25T09:29` `4266d98a` — feat(ForMathlib/Density): density of multiples (#6870)
-- `2026-12-25T09:29` `b8e02458` — feat(ErdosProblems): add solved problem 1153 (#5478)
-- `2026-12-25T05:15` `2413e93d` — docs(GreensOpenProblems/9): record OpenAI's bound for green_9_ii (#9398)
-- `2026-12-25T05:11` `ca5c0a7b` — docs(ErdosProblems/1083): record OpenAI's solution and Xu's Lean proof (#9394)
-- `2026-12-23T21:23` `5f2098d5` — feat(Other/BorodinKostochkaConjecture): link a proof of the Cranston–Rabern theorem on big cliques (#11392)
+- `2026-12-25T09:29` `15bd5c6c` — Formalize Marcus’s block permanent conjecture and prove the nonnegative case (#8560)
+- `2026-12-25T09:29` `5e36b3aa` — Formalize Lieb’s permanental dominance conjecture (#8546)
+- `2026-12-25T09:29` `dd29e871` — Formalize the Goreinov–Tyrtyshnikov–Zamarashkin submatrix conjecture (#8540)
+- `2026-12-25T09:29` `5622fd50` — Formalize the boundary conjecture for doubly stochastic matrices (#8536)
+- `2026-12-25T09:29` `3eb6469c` — Formalize the Lih–Wang permanent conjecture (#8535)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
@@ -81,28 +81,4 @@
 - `2026-11-30T16:21` `98047bee` — create_markets.py: a market without its problem doesn't stop the run
 
 ## 2. Filtered arXiv Frontier Submissions (Latest 25 Matches)
-- `2026-12-24` **[2612.41452v1](https://arxiv.org/abs/2612.41452v1)** — Spherical reduction of five-dimensional torsionless Chern-Simons gravity: eternal and evaporating BTZ black holes *[quantum, polya]*
-- `2026-12-24` **[2612.41445v1](https://arxiv.org/abs/2612.41445v1)** — Theory and applications of Hardy-space resultants *[hardy]*
-- `2026-12-24` **[2612.41438v1](https://arxiv.org/abs/2612.41438v1)** — Quantum optics with native excitations of a quantum magnet *[quantum]*
-- `2026-12-24` **[2612.41430v1](https://arxiv.org/abs/2612.41430v1)** — A counterexample to Tuza's saturation conjecture *[tuza, conjecture]*
-- `2026-12-24` **[2612.41427v1](https://arxiv.org/abs/2612.41427v1)** — Eikonals, Saddles and Observables *[quantum]*
-- `2026-12-24` **[2612.41425v1](https://arxiv.org/abs/2612.41425v1)** — Automating Coherent-Error Compensation with a Learned Quantum Compiler *[quantum]*
-- `2026-12-24` **[2612.41419v1](https://arxiv.org/abs/2612.41419v1)** — Classical Obfuscation of Quantum Channels *[quantum]*
-- `2026-12-24` **[2612.41417v1](https://arxiv.org/abs/2612.41417v1)** — Continuous Symmetry Breaking and Multi-partite Entanglement Witness *[quantum]*
-- `2026-12-24` **[2612.41411v1](https://arxiv.org/abs/2612.41411v1)** — Classifying transversal non-Clifford gates on quantum LDPC codes via cohomology operation and topology: generating the full diagonal Clifford hierarchies *[quantum]*
-- `2026-12-24` **[2612.41402v1](https://arxiv.org/abs/2612.41402v1)** — A Gaussian Hierarchy of Lie Bracket Fluctuations *[quantum]*
-- `2026-12-24` **[2612.41399v1](https://arxiv.org/abs/2612.41399v1)** — The mean-field limit of the log Sobolev constant *[sobolev, conjecture, polya]*
-- `2026-12-24` **[2612.41390v1](https://arxiv.org/abs/2612.41390v1)** — A criterion for the concentration of zeros of orthogonal polynomials on the unit circle, and random Verblunsky coefficients *[conjecture]*
-- `2026-12-24` **[2612.41381v1](https://arxiv.org/abs/2612.41381v1)** — A Linear Upper Bound in Paz's Length Conjecture *[lean 4, conjecture]*
-- `2026-12-24` **[2612.41378v1](https://arxiv.org/abs/2612.41378v1)** — Sharpness of Uchiyama's lemma and its harmonic analogue *[conjecture, sharp constant]*
-- `2026-12-24` **[2612.41373v1](https://arxiv.org/abs/2612.41373v1)** — A spectator-oscillator proof of a spectral gap for the bosonic Moore-Read parent Hamiltonian *[quantum]*
-- `2026-12-24` **[2612.41357v1](https://arxiv.org/abs/2612.41357v1)** — The self-consistent rho: vector meson scattering at large $N$ *[mass gap, quantum]*
-- `2026-12-24` **[2612.41354v1](https://arxiv.org/abs/2612.41354v1)** — Criteria for the quasi-Riemann hypothesis for automorphic $L$-functions *[conjecture]*
-- `2026-12-24` **[2612.41348v1](https://arxiv.org/abs/2612.41348v1)** — State Determinants, Compressions and Toeplitz Operators *[hardy]*
-- `2026-12-24` **[2612.41343v1](https://arxiv.org/abs/2612.41343v1)** — Late-time asymptotics for cold extremal Reissner--Nordström--de Sitter *[extremal]*
-- `2026-12-24` **[2612.41340v1](https://arxiv.org/abs/2612.41340v1)** — Supersymmetric Observables in All $\mathcal{N}=2$ Superconformal Quivers at All Couplings *[extremal]*
-- `2026-12-24` **[2612.41324v1](https://arxiv.org/abs/2612.41324v1)** — Trading qubit count for runtime in fermionic quantum computation and simulation *[quantum]*
-- `2026-12-24` **[2612.41312v1](https://arxiv.org/abs/2612.41312v1)** — Accelerating, Rotating Eight-Charge Dyonic AdS Black Holes in Gauged STU Supergravity *[conjecture]*
-- `2026-12-24` **[2612.41305v1](https://arxiv.org/abs/2612.41305v1)** — A quadratic bound for Stanley--Wilf limits and weighted enumeration of pattern-avoiding matrices *[extremal]*
-- `2026-12-24` **[2612.41299v1](https://arxiv.org/abs/2612.41299v1)** — A Superquadratic Quantum Speedup in the Random Oracle Model *[quantum, conjecture]*
-- `2026-12-24` **[2612.41296v1](https://arxiv.org/abs/2612.41296v1)** — There is silence in the primes *[quantum]*
+- `` **[ERR]()** — arXiv fetch error: HTTP Error 429: Unknown Error *[]*
