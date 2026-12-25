@@ -1,5 +1,5 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-25 02:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **Updated:** `2026-12-25 04:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
 - **New items detected this sweep:** `25`
 
 ## 1. Tracked Frontier GitHub Repositories
@@ -81,28 +81,28 @@
 - `2026-11-30T16:21` `98047bee` — create_markets.py: a market without its problem doesn't stop the run
 
 ## 2. Filtered arXiv Frontier Submissions (Latest 25 Matches)
-- `2026-12-24` **[2612.40289v1](https://arxiv.org/abs/2612.40289v1)** — Tile Codes on Semi-Hyperbolic Tiles: High-Rate Quantum Codes on Fine-Grained Hyperbolic Lattices *[quantum]*
-- `2026-12-24` **[2612.40278v1](https://arxiv.org/abs/2612.40278v1)** — Measurement Geometry and the Identifiability of Quantum Entanglement *[quantum]*
-- `2026-12-24` **[2612.40272v1](https://arxiv.org/abs/2612.40272v1)** — Gap-Agnostic Ground-State Preparation via Quantum Bandits *[quantum]*
-- `2026-12-24` **[2612.40270v1](https://arxiv.org/abs/2612.40270v1)** — CASCO: Communication-Aware Circuit Co-Design Compiler for Zoned Neutral-Atom Architectures *[quantum]*
-- `2026-12-24` **[2612.40265v1](https://arxiv.org/abs/2612.40265v1)** — Generalized Relativistic Bregman-Nesterov Dynamics for Optimization and Quantum Implementation *[quantum]*
-- `2026-12-24` **[2612.40258v1](https://arxiv.org/abs/2612.40258v1)** — DQI-Inspired Polynomial Filters for Molecular Trial States *[quantum]*
-- `2026-12-24` **[2612.40249v1](https://arxiv.org/abs/2612.40249v1)** — The Bruhat-Tits stratification and the $\mathbb{J}$-stratifications of affine Deligne-Lusztig varieties *[conjecture]*
-- `2026-12-24` **[2612.40240v1](https://arxiv.org/abs/2612.40240v1)** — Progress in Electrically Driven Quantum Dot Photon Sources *[quantum]*
-- `2026-12-24` **[2612.40234v1](https://arxiv.org/abs/2612.40234v1)** — On the Dupuis-Wagon conjecture for vertex-transitive graphs *[conjecture]*
-- `2026-12-24` **[2612.40224v1](https://arxiv.org/abs/2612.40224v1)** — A Proof of the Linear Arboricity Conjecture for Graphs with Large Constant Maximum Degree *[conjecture]*
-- `2026-12-24` **[2612.40211v1](https://arxiv.org/abs/2612.40211v1)** — On the coarse Hadwiger conjecture and Scott's conjecture *[conjecture]*
-- `2026-12-24` **[2612.40178v1](https://arxiv.org/abs/2612.40178v1)** — On the Observability of a Covariant Natural UV Cutoff in Primordial Power Spectra *[quantum]*
-- `2026-12-24` **[2612.40177v1](https://arxiv.org/abs/2612.40177v1)** — Fast and robust implementation of three-qubit quantum gates via an auxiliary level of Rydberg atoms *[quantum, hadamard]*
-- `2026-12-24` **[2612.40175v1](https://arxiv.org/abs/2612.40175v1)** — The Exact Minimum Distance of the Two-Dimensional Sobol' Sequence *[conjecture]*
-- `2026-12-24` **[2612.40167v1](https://arxiv.org/abs/2612.40167v1)** — Algebraic Rigidity and Statistical Equivalence of Quantum Systems *[quantum]*
-- `2026-12-24` **[2612.40165v1](https://arxiv.org/abs/2612.40165v1)** — The lower bound theorem for cubical polytopes *[conjecture]*
-- `2026-12-24` **[2612.40163v1](https://arxiv.org/abs/2612.40163v1)** — Trapped charge from ionizing radiation in silicon spin-qubit devices *[quantum]*
-- `2026-12-24` **[2612.40157v1](https://arxiv.org/abs/2612.40157v1)** — Quantum limits on the charging waveform of batteries *[quantum]*
-- `2026-12-24` **[2612.40142v1](https://arxiv.org/abs/2612.40142v1)** — A proof of Bouchet's $6$-flow conjecture *[conjecture]*
-- `2026-12-24` **[2612.40139v1](https://arxiv.org/abs/2612.40139v1)** — Classically trained IQP ensembles for Gibbs state preparation on a quantum computer *[quantum]*
-- `2026-12-24` **[2612.40130v1](https://arxiv.org/abs/2612.40130v1)** — A sharp $L^{4/3}$ estimate for the maximal Bochner--Riesz operator in the plane *[conjecture]*
-- `2026-12-24` **[2612.40125v1](https://arxiv.org/abs/2612.40125v1)** — Agentic $q$-Series and Modular Forms *[formalization]*
-- `2026-12-24` **[2612.40116v1](https://arxiv.org/abs/2612.40116v1)** — Quantum-Enhanced Machine-Learned Force Fields: A Hybrid End-to-End Workflow for Precursor Design in Semiconductor Atomic Layer Deposition *[quantum]*
-- `2026-12-24` **[2612.40109v1](https://arxiv.org/abs/2612.40109v1)** — Nonreciprocity-Enabled Dynamical Remote Charging of Quantum Batteries *[quantum]*
-- `2026-12-24` **[2612.40105v1](https://arxiv.org/abs/2612.40105v1)** — Flags, faces and Kalai's $3^d$ conjecture *[conjecture]*
+- `2026-12-24` **[2612.41411v1](https://arxiv.org/abs/2612.41411v1)** — Classifying transversal non-Clifford gates on quantum LDPC codes via cohomology operation and topology: generating the full diagonal Clifford hierarchies *[quantum]*
+- `2026-12-24` **[2612.41402v1](https://arxiv.org/abs/2612.41402v1)** — A Gaussian Hierarchy of Lie Bracket Fluctuations *[quantum]*
+- `2026-12-24` **[2612.41399v1](https://arxiv.org/abs/2612.41399v1)** — The mean-field limit of the log Sobolev constant *[sobolev, conjecture, polya]*
+- `2026-12-24` **[2612.41390v1](https://arxiv.org/abs/2612.41390v1)** — A criterion for the concentration of zeros of orthogonal polynomials on the unit circle, and random Verblunsky coefficients *[conjecture]*
+- `2026-12-24` **[2612.41381v1](https://arxiv.org/abs/2612.41381v1)** — A Linear Upper Bound in Paz's Length Conjecture *[lean 4, conjecture]*
+- `2026-12-24` **[2612.41378v1](https://arxiv.org/abs/2612.41378v1)** — Sharpness of Uchiyama's lemma and its harmonic analogue *[conjecture, sharp constant]*
+- `2026-12-24` **[2612.41373v1](https://arxiv.org/abs/2612.41373v1)** — A spectator-oscillator proof of a spectral gap for the bosonic Moore-Read parent Hamiltonian *[quantum]*
+- `2026-12-24` **[2612.41357v1](https://arxiv.org/abs/2612.41357v1)** — The self-consistent rho: vector meson scattering at large $N$ *[mass gap, quantum]*
+- `2026-12-24` **[2612.41354v1](https://arxiv.org/abs/2612.41354v1)** — Criteria for the quasi-Riemann hypothesis for automorphic $L$-functions *[conjecture]*
+- `2026-12-24` **[2612.41348v1](https://arxiv.org/abs/2612.41348v1)** — State Determinants, Compressions and Toeplitz Operators *[hardy]*
+- `2026-12-24` **[2612.41343v1](https://arxiv.org/abs/2612.41343v1)** — Late-time asymptotics for cold extremal Reissner--Nordström--de Sitter *[extremal]*
+- `2026-12-24` **[2612.41340v1](https://arxiv.org/abs/2612.41340v1)** — Supersymmetric Observables in All $\mathcal{N}=2$ Superconformal Quivers at All Couplings *[extremal]*
+- `2026-12-24` **[2612.41324v1](https://arxiv.org/abs/2612.41324v1)** — Trading qubit count for runtime in fermionic quantum computation and simulation *[quantum]*
+- `2026-12-24` **[2612.41312v1](https://arxiv.org/abs/2612.41312v1)** — Accelerating, Rotating Eight-Charge Dyonic AdS Black Holes in Gauged STU Supergravity *[conjecture]*
+- `2026-12-24` **[2612.41305v1](https://arxiv.org/abs/2612.41305v1)** — A quadratic bound for Stanley--Wilf limits and weighted enumeration of pattern-avoiding matrices *[extremal]*
+- `2026-12-24` **[2612.41299v1](https://arxiv.org/abs/2612.41299v1)** — A Superquadratic Quantum Speedup in the Random Oracle Model *[quantum, conjecture]*
+- `2026-12-24` **[2612.41296v1](https://arxiv.org/abs/2612.41296v1)** — There is silence in the primes *[quantum]*
+- `2026-12-24` **[2612.41294v1](https://arxiv.org/abs/2612.41294v1)** — A Sharp Threshold for Extremal Characteristic Gluing *[conjecture, extremal]*
+- `2026-12-24` **[2612.41288v1](https://arxiv.org/abs/2612.41288v1)** — Higher-derivative N = 4 supergravity from conformal supergravity *[poincare]*
+- `2026-12-24` **[2612.41286v1](https://arxiv.org/abs/2612.41286v1)** — Exact Locality Bound for Two-Qubit Werner States *[quantum]*
+- `2026-12-24` **[2612.41282v1](https://arxiv.org/abs/2612.41282v1)** — A Caro--Wei bound for $k$-independence *[conjecture]*
+- `2026-12-24` **[2612.41279v1](https://arxiv.org/abs/2612.41279v1)** — Quantum theory from correlations *[quantum]*
+- `2026-12-24` **[2612.41271v1](https://arxiv.org/abs/2612.41271v1)** — And spacetime emerges as already being *[quantum]*
+- `2026-12-24` **[2612.41269v1](https://arxiv.org/abs/2612.41269v1)** — Breaking the Gaussian barrier for subset sums *[erdős]*
+- `2026-12-24` **[2612.41267v1](https://arxiv.org/abs/2612.41267v1)** — Tunable Coupling Scheme with Control-Free Coupler for Two-Qubit Gates *[quantum]*
