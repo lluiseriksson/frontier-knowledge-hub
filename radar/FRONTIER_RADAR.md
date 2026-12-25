@@ -1,14 +1,14 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-25 06:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `10`
+- **Updated:** `2026-12-25 10:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `4`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
-- `2026-12-24T09:03` `25e9ad2a` — MAINTENANCE: record the 24 Dec scheduled pass
-- `2026-12-24T08:59` `743ab360` — Record four independent replays sitting unused in merged threads, markers kept
-- `2026-12-24T08:52` `bb682382` — Merge #1456: 109a: record the upper bound 0.6595027* [Gup2026-109a]
-- `2026-12-24T08:52` `5d56c193` — Merge #1455: 1b: record the upper bound 0.380854836238248473341* [Maj2026-1b]
-- `2026-12-24T08:51` `7e6e057a` — Merge #1454: 111a: record the upper bound 300/11 = 27.2727273* [Gup2026-111a-v3]
+- `2026-12-25T09:11` `0252d21c` — MAINTENANCE: record the 25 Dec scheduled pass
+- `2026-12-25T09:05` `63b08c30` — progress.md: restore newest-first order among the 24-25 Dec entries
+- `2026-12-25T09:04` `f9cb1b7c` — 89a: the stale-replay-clause correction the maintainer asked for has been posted
+- `2026-12-25T09:03` `5a2f1a58` — Record two independent replays sitting unused in merged threads, markers kept
+- `2026-12-25T09:00` `9966e9da` — Merge #1475: 98a: record a proposed lower bound >1.57802* with shared moduli [A2026d]
 
 ### LuminaBench Solved Conjectures (`https://github.com/LuminaBench/solved-conjectures`)
 - `2026-12-12T00:21` `3095af08` — Add verified solve orozco-autonomous-4a-third
@@ -25,11 +25,11 @@
 - `2026-12-22T05:31` `c5231dee` — Add 1 new verified result (1101 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
+- `2026-12-25T09:29` `b8e02458` — feat(ErdosProblems): add solved problem 1153 (#5478)
 - `2026-12-25T05:15` `2413e93d` — docs(GreensOpenProblems/9): record OpenAI's bound for green_9_ii (#9398)
 - `2026-12-25T05:11` `ca5c0a7b` — docs(ErdosProblems/1083): record OpenAI's solution and Xu's Lean proof (#9394)
 - `2026-12-23T21:23` `5f2098d5` — feat(Other/BorodinKostochkaConjecture): link a proof of the Cranston–Rabern theorem on big cliques (#11392)
 - `2026-12-23T18:24` `ba9d8e56` — chore(ErdosProblems/606): link the Palomar entry for `erdos_606.variants.lower_bound` (#11273)
-- `2026-12-23T18:14` `629122a8` — docs(Paper/EisenbudGreenHarris): record the claimed characteristic-zero case (#11172)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
