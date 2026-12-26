@@ -1,5 +1,5 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-26 18:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **Updated:** `2026-12-26 20:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
 - **New items detected this sweep:** `3`
 
 ## 1. Tracked Frontier GitHub Repositories
@@ -18,11 +18,11 @@
 - `2026-12-12T00:21` `3095af08` — Add verified solve orozco-autonomous-4a-third
 
 ### Kolin Huang Open Math Results (`https://github.com/kolinhuang0427/open-math-results`)
+- `2026-12-26T19:51` `67fa0252` — Add 7 new verified results (1416 total)
+- `2026-12-26T19:05` `d55f3474` — Add 8 new verified results (1409 total)
+- `2026-12-26T18:16` `c3ccfcac` — Add 4 new verified results (1401 total)
 - `2026-12-26T16:01` `3042c1d0` — Add 33 new verified results (1397 total)
 - `2026-12-26T05:41` `5d9976f9` — Add 3 new verified results (1364 total)
-- `2026-12-26T04:01` `a381c0b6` — Add 5 new verified results (1361 total)
-- `2026-12-26T03:11` `7b792498` — Add 6 new verified results (1356 total)
-- `2026-12-26T02:21` `6be10c68` — Add 6 new verified results (1350 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
 - `2026-12-26T14:34` `d3dbc6f0` — fix(ErdosProblems/69): mark erdos_69 as research solved and cite [TaTe25] (#10289)
