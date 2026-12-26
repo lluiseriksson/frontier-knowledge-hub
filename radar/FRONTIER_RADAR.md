@@ -1,14 +1,14 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-26 06:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `4`
+- **Updated:** `2026-12-26 10:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `3`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
-- `2026-12-25T09:11` `0252d21c` — MAINTENANCE: record the 25 Dec scheduled pass
-- `2026-12-25T09:05` `63b08c30` — progress.md: restore newest-first order among the 24-25 Dec entries
-- `2026-12-25T09:04` `f9cb1b7c` — 89a: the stale-replay-clause correction the maintainer asked for has been posted
-- `2026-12-25T09:03` `5a2f1a58` — Record two independent replays sitting unused in merged threads, markers kept
-- `2026-12-25T09:00` `9966e9da` — Merge #1475: 98a: record a proposed lower bound >1.57802* with shared moduli [A2026d]
+- `2026-12-26T09:19` `ad40c0f8` — MAINTENANCE: record the 26 Dec scheduled pass
+- `2026-12-26T09:05` `206142e1` — Merge #1530: 108a: two-anchor disjoint-CRT lower bound C_108a >= 1.08197291841* [Col2026-108a]
+- `2026-12-26T09:03` `49774487` — progress.md: restore newest-first order among the 25-26 Dec entries
+- `2026-12-26T09:00` `27318f09` — Merge #1529: 22a: improve lower bound to >= 3069/500 = 6.138* [Col2026-22a]
+- `2026-12-26T09:00` `86c4529d` — Merge #1527: 31b: add seven auxiliary upper bounds for alphabets of size 5-11
 
 ### LuminaBench Solved Conjectures (`https://github.com/LuminaBench/solved-conjectures`)
 - `2026-12-25T21:30` `f19616e1` — Add verified solve midpoint-gamma-gap
