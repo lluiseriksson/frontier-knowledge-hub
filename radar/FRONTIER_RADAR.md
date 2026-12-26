@@ -1,6 +1,6 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-26 00:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `4`
+- **Updated:** `2026-12-26 02:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `5`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
@@ -18,18 +18,18 @@
 - `2026-12-12T00:21` `3095af08` — Add verified solve orozco-autonomous-4a-third
 
 ### Kolin Huang Open Math Results (`https://github.com/kolinhuang0427/open-math-results`)
+- `2026-12-26T01:36` `dc4e17c8` — Add 12 new verified results (1344 total)
+- `2026-12-26T00:45` `7c829bc6` — Add 4 new verified results (1332 total)
 - `2026-12-25T23:11` `454647d2` — Add 22 new verified results (1328 total)
 - `2026-12-25T19:51` `f2342652` — Add 5 new verified results (1306 total)
 - `2026-12-25T16:45` `05cb8678` — Add 5 new verified results (1301 total)
-- `2026-12-25T16:04` `7ac217c0` — Add 186 new verified results (1296 total)
-- `2026-12-23T16:01` `c1303db6` — Add 2 new verified results (1110 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
-- `2026-12-25T09:35` `573f52e9` — feat(ErdosProblems/540): add Balandraud's theorem for prime moduli as a solved variant (#10808)
-- `2026-12-25T09:35` `d0bf6f49` — feat(ErdosProblems/41): add the even case (Nash, Chen) as a solved variant (#10807)
-- `2026-12-25T09:35` `e40e0591` — feat(ErdosProblems/850): add two-consecutive and Erdős–Woods variants (#10747)
-- `2026-12-25T09:34` `60c20a3c` — feat(ErdosProblems/1052): add the v_2(n) <= 6 classification as a solved variant (#10742)
-- `2026-12-25T09:34` `ed926760` — feat(ErdosProblems/552): add Parsons' theorems as solved variants (#10735)
+- `2026-12-25T09:36` `dcfa7ca3` — feat(Wikipedia/SuperEdgeMagicTree): formalize the super edge-magic tree conjecture (#11106)
+- `2026-12-25T09:36` `69a8daf6` — feat(Wikipedia/OddGracefulTree): formalize Gnanajothi's odd-graceful tree conjecture (#11102)
+- `2026-12-25T09:36` `0377f571` — feat(Wikipedia/EdgeGracefulTree): formalize Lee's edge-graceful tree conjecture (#11101)
+- `2026-12-25T09:36` `ab233e66` — feat(Wikipedia/AntimagicGraph): formalize the Hartsfield-Ringel antimagic graph conjecture (#11100)
+- `2026-12-25T09:36` `adbb082e` — feat(Palomar): link PALOMAR-2026-12-21-000090 (Green38.green_38.variants.best_lower) (#11077)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
