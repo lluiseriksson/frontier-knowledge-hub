@@ -1,6 +1,6 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-26 10:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `3`
+- **Updated:** `2026-12-26 16:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `2`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
@@ -18,18 +18,18 @@
 - `2026-12-12T00:21` `3095af08` — Add verified solve orozco-autonomous-4a-third
 
 ### Kolin Huang Open Math Results (`https://github.com/kolinhuang0427/open-math-results`)
+- `2026-12-26T16:01` `3042c1d0` — Add 33 new verified results (1397 total)
 - `2026-12-26T05:41` `5d9976f9` — Add 3 new verified results (1364 total)
 - `2026-12-26T04:01` `a381c0b6` — Add 5 new verified results (1361 total)
 - `2026-12-26T03:11` `7b792498` — Add 6 new verified results (1356 total)
 - `2026-12-26T02:21` `6be10c68` — Add 6 new verified results (1350 total)
-- `2026-12-26T01:36` `dc4e17c8` — Add 12 new verified results (1344 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
+- `2026-12-26T14:34` `d3dbc6f0` — fix(ErdosProblems/69): mark erdos_69 as research solved and cite [TaTe25] (#10289)
 - `2026-12-25T20:28` `685248b9` — chore(ErdosProblems/782): link the Palomar entry for `erdos_782.parts.ii` (#11354)
 - `2026-12-25T20:28` `73cce28b` — chore(ErdosProblems/885): link the Palomar entry for `erdos_885` (#11353)
 - `2026-12-25T20:27` `03f98f2d` — feat(ErdosProblems/936): link three conditional proofs under abc (#10793)
 - `2026-12-25T20:27` `d8be6513` — feat(ErdosProblems/943): link the Palomar proof of the subpower bound (#10746)
-- `2026-12-25T11:24` `e004ce99` — Formalize the KPZ Fluctuation Exponent Conjecture for 2D First-Passage Percolation (#11423)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
