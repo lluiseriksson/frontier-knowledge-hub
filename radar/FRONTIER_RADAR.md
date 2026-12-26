@@ -1,6 +1,6 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-26 02:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `5`
+- **Updated:** `2026-12-26 04:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `6`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
@@ -18,18 +18,18 @@
 - `2026-12-12T00:21` `3095af08` — Add verified solve orozco-autonomous-4a-third
 
 ### Kolin Huang Open Math Results (`https://github.com/kolinhuang0427/open-math-results`)
+- `2026-12-26T04:01` `a381c0b6` — Add 5 new verified results (1361 total)
+- `2026-12-26T03:11` `7b792498` — Add 6 new verified results (1356 total)
+- `2026-12-26T02:21` `6be10c68` — Add 6 new verified results (1350 total)
 - `2026-12-26T01:36` `dc4e17c8` — Add 12 new verified results (1344 total)
 - `2026-12-26T00:45` `7c829bc6` — Add 4 new verified results (1332 total)
-- `2026-12-25T23:11` `454647d2` — Add 22 new verified results (1328 total)
-- `2026-12-25T19:51` `f2342652` — Add 5 new verified results (1306 total)
-- `2026-12-25T16:45` `05cb8678` — Add 5 new verified results (1301 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
-- `2026-12-25T09:36` `dcfa7ca3` — feat(Wikipedia/SuperEdgeMagicTree): formalize the super edge-magic tree conjecture (#11106)
-- `2026-12-25T09:36` `69a8daf6` — feat(Wikipedia/OddGracefulTree): formalize Gnanajothi's odd-graceful tree conjecture (#11102)
-- `2026-12-25T09:36` `0377f571` — feat(Wikipedia/EdgeGracefulTree): formalize Lee's edge-graceful tree conjecture (#11101)
-- `2026-12-25T09:36` `ab233e66` — feat(Wikipedia/AntimagicGraph): formalize the Hartsfield-Ringel antimagic graph conjecture (#11100)
-- `2026-12-25T09:36` `adbb082e` — feat(Palomar): link PALOMAR-2026-12-21-000090 (Green38.green_38.variants.best_lower) (#11077)
+- `2026-12-25T09:37` `ba098c2f` — feat: link proofs of Gutwirth's theorem (dimension 2) and Shen's theorem on tournaments (#11361)
+- `2026-12-25T09:37` `8fb7a8b0` — Add Lean 4 formal_proof links for Constant 6a bounds (c6a_upper_bound & c6a_lower_bound_first) (#11357)
+- `2026-12-25T09:37` `1970f42c` — feat(Palomar): link PALOMAR-2026-12-22-000163 (ErdosProblems/833 erdos_833) (#11356)
+- `2026-12-25T09:37` `0dceb112` — feat(Other/KahnPermanentConjecture): prove textbook variant `char_two` (#11350)
+- `2026-12-25T09:37` `9bfd065c` — chore(GreensOpenProblems/49): link the Palomar entry for `green_49` (#11345)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
@@ -81,28 +81,4 @@
 - `2026-11-30T16:21` `98047bee` — create_markets.py: a market without its problem doesn't stop the run
 
 ## 2. Filtered arXiv Frontier Submissions (Latest 25 Matches)
-- `2026-12-24` **[2612.41452v1](https://arxiv.org/abs/2612.41452v1)** — Spherical reduction of five-dimensional torsionless Chern-Simons gravity: eternal and evaporating BTZ black holes *[quantum, polya]*
-- `2026-12-24` **[2612.41445v1](https://arxiv.org/abs/2612.41445v1)** — Theory and applications of Hardy-space resultants *[hardy]*
-- `2026-12-24` **[2612.41438v1](https://arxiv.org/abs/2612.41438v1)** — Quantum optics with native excitations of a quantum magnet *[quantum]*
-- `2026-12-24` **[2612.41430v1](https://arxiv.org/abs/2612.41430v1)** — A counterexample to Tuza's saturation conjecture *[tuza, conjecture]*
-- `2026-12-24` **[2612.41427v1](https://arxiv.org/abs/2612.41427v1)** — Eikonals, Saddles and Observables *[quantum]*
-- `2026-12-24` **[2612.41425v1](https://arxiv.org/abs/2612.41425v1)** — Automating Coherent-Error Compensation with a Learned Quantum Compiler *[quantum]*
-- `2026-12-24` **[2612.41419v1](https://arxiv.org/abs/2612.41419v1)** — Classical Obfuscation of Quantum Channels *[quantum]*
-- `2026-12-24` **[2612.41417v1](https://arxiv.org/abs/2612.41417v1)** — Continuous Symmetry Breaking and Multi-partite Entanglement Witness *[quantum]*
-- `2026-12-24` **[2612.41411v1](https://arxiv.org/abs/2612.41411v1)** — Classifying transversal non-Clifford gates on quantum LDPC codes via cohomology operation and topology: generating the full diagonal Clifford hierarchies *[quantum]*
-- `2026-12-24` **[2612.41402v1](https://arxiv.org/abs/2612.41402v1)** — A Gaussian Hierarchy of Lie Bracket Fluctuations *[quantum]*
-- `2026-12-24` **[2612.41399v1](https://arxiv.org/abs/2612.41399v1)** — The mean-field limit of the log Sobolev constant *[sobolev, conjecture, polya]*
-- `2026-12-24` **[2612.41390v1](https://arxiv.org/abs/2612.41390v1)** — A criterion for the concentration of zeros of orthogonal polynomials on the unit circle, and random Verblunsky coefficients *[conjecture]*
-- `2026-12-24` **[2612.41381v1](https://arxiv.org/abs/2612.41381v1)** — A Linear Upper Bound in Paz's Length Conjecture *[lean 4, conjecture]*
-- `2026-12-24` **[2612.41378v1](https://arxiv.org/abs/2612.41378v1)** — Sharpness of Uchiyama's lemma and its harmonic analogue *[conjecture, sharp constant]*
-- `2026-12-24` **[2612.41373v1](https://arxiv.org/abs/2612.41373v1)** — A spectator-oscillator proof of a spectral gap for the bosonic Moore-Read parent Hamiltonian *[quantum]*
-- `2026-12-24` **[2612.41357v1](https://arxiv.org/abs/2612.41357v1)** — The self-consistent rho: vector meson scattering at large $N$ *[mass gap, quantum]*
-- `2026-12-24` **[2612.41354v1](https://arxiv.org/abs/2612.41354v1)** — Criteria for the quasi-Riemann hypothesis for automorphic $L$-functions *[conjecture]*
-- `2026-12-24` **[2612.41348v1](https://arxiv.org/abs/2612.41348v1)** — State Determinants, Compressions and Toeplitz Operators *[hardy]*
-- `2026-12-24` **[2612.41343v1](https://arxiv.org/abs/2612.41343v1)** — Late-time asymptotics for cold extremal Reissner--Nordström--de Sitter *[extremal]*
-- `2026-12-24` **[2612.41340v1](https://arxiv.org/abs/2612.41340v1)** — Supersymmetric Observables in All $\mathcal{N}=2$ Superconformal Quivers at All Couplings *[extremal]*
-- `2026-12-24` **[2612.41324v1](https://arxiv.org/abs/2612.41324v1)** — Trading qubit count for runtime in fermionic quantum computation and simulation *[quantum]*
-- `2026-12-24` **[2612.41312v1](https://arxiv.org/abs/2612.41312v1)** — Accelerating, Rotating Eight-Charge Dyonic AdS Black Holes in Gauged STU Supergravity *[conjecture]*
-- `2026-12-24` **[2612.41305v1](https://arxiv.org/abs/2612.41305v1)** — A quadratic bound for Stanley--Wilf limits and weighted enumeration of pattern-avoiding matrices *[extremal]*
-- `2026-12-24` **[2612.41299v1](https://arxiv.org/abs/2612.41299v1)** — A Superquadratic Quantum Speedup in the Random Oracle Model *[quantum, conjecture]*
-- `2026-12-24` **[2612.41296v1](https://arxiv.org/abs/2612.41296v1)** — There is silence in the primes *[quantum]*
+- `` **[ERR]()** — arXiv fetch error: The read operation timed out *[]*
