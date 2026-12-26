@@ -1,14 +1,14 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-26 16:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `2`
+- **Updated:** `2026-12-26 18:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `3`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
-- `2026-12-26T09:19` `ad40c0f8` — MAINTENANCE: record the 26 Dec scheduled pass
-- `2026-12-26T09:05` `206142e1` — Merge #1530: 108a: two-anchor disjoint-CRT lower bound C_108a >= 1.08197291841* [Col2026-108a]
-- `2026-12-26T09:03` `49774487` — progress.md: restore newest-first order among the 25-26 Dec entries
-- `2026-12-26T09:00` `27318f09` — Merge #1529: 22a: improve lower bound to >= 3069/500 = 6.138* [Col2026-22a]
-- `2026-12-26T09:00` `86c4529d` — Merge #1527: 31b: add seven auxiliary upper bounds for alphabets of size 5-11
+- `2026-12-26T17:28` `ce3f5bfc` — MAINTENANCE: 26 Dec maintainer session; standing decisions on family numbering and same-author bursts
+- `2026-12-26T17:27` `eb0d6943` — scripts: W15 progress date order, close the W6/W7 short-cell hole, post-merge comments in triage
+- `2026-12-26T17:14` `99acb347` — 97a, 13a: record @fortunto2's AI-run checks of [Col2026-97a] and [dW2026-13a] (not counted)
+- `2026-12-26T17:13` `5f7b4707` — Merge #1490: dimension-free Euclidean Steiner ratio as 43b
+- `2026-12-26T17:12` `550c6944` — Merge #1538: three-dimensional Lieb-Oxford constant, numbered 116a
 
 ### LuminaBench Solved Conjectures (`https://github.com/LuminaBench/solved-conjectures`)
 - `2026-12-25T21:30` `f19616e1` — Add verified solve midpoint-gamma-gap
