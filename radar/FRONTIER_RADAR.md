@@ -1,6 +1,6 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-25 22:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `6`
+- **Updated:** `2026-12-26 00:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `4`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
@@ -18,18 +18,18 @@
 - `2026-12-12T00:21` `3095af08` — Add verified solve orozco-autonomous-4a-third
 
 ### Kolin Huang Open Math Results (`https://github.com/kolinhuang0427/open-math-results`)
+- `2026-12-25T23:11` `454647d2` — Add 22 new verified results (1328 total)
 - `2026-12-25T19:51` `f2342652` — Add 5 new verified results (1306 total)
 - `2026-12-25T16:45` `05cb8678` — Add 5 new verified results (1301 total)
 - `2026-12-25T16:04` `7ac217c0` — Add 186 new verified results (1296 total)
 - `2026-12-23T16:01` `c1303db6` — Add 2 new verified results (1110 total)
-- `2026-12-23T06:06` `6cf2c992` — Add 2 new verified results (1108 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
-- `2026-12-25T09:33` `2b49a08b` — feat(WrittenOnTheWallII/GraphConjecture401a): prove conjecture401a (#10145)
-- `2026-12-25T09:33` `17829be3` — feat(ErdosProblems/762): prove erdos_762.variants.steiner (#10144)
-- `2026-12-25T09:33` `14695707` — feat(WrittenOnTheWallII/GraphConjecture255): prove fixed_total_domination_sharp (#10143)
-- `2026-12-25T09:33` `9389d98f` — feat(ErdosProblems/1127): prove erdos_1127.variants.erdos_kakutani (#10142)
-- `2026-12-25T09:33` `9c279d79` — feat(ErdosProblems/1127): prove erdos_1127.variants.erdos_hajnal (#10141)
+- `2026-12-25T09:35` `573f52e9` — feat(ErdosProblems/540): add Balandraud's theorem for prime moduli as a solved variant (#10808)
+- `2026-12-25T09:35` `d0bf6f49` — feat(ErdosProblems/41): add the even case (Nash, Chen) as a solved variant (#10807)
+- `2026-12-25T09:35` `e40e0591` — feat(ErdosProblems/850): add two-consecutive and Erdős–Woods variants (#10747)
+- `2026-12-25T09:34` `60c20a3c` — feat(ErdosProblems/1052): add the v_2(n) <= 6 classification as a solved variant (#10742)
+- `2026-12-25T09:34` `ed926760` — feat(ErdosProblems/552): add Parsons' theorems as solved variants (#10735)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
