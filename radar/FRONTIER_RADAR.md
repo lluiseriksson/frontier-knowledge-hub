@@ -1,5 +1,5 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-27 18:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **Updated:** `2026-12-27 20:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
 - **New items detected this sweep:** `3`
 
 ## 1. Tracked Frontier GitHub Repositories
@@ -25,11 +25,11 @@
 - `2026-12-27T00:41` `fd317146` — Add 4 new verified results (1442 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
+- `2026-12-27T18:16` `862ce93a` — feat(Mathoverflow/446469): Formalize questions on odd integers as two squares and two fourth powers (#12506)
+- `2026-12-27T18:10` `ce89bfad` — feat(Mathoverflow/421739): Formalize the infinitude of primes from concatenating an even integer and its succe
+- `2026-12-27T18:05` `2d6c14d3` — feat(Mathoverflow/383413): formalize transcendence questions for two series built from initial primes (#12490)
 - `2026-12-27T16:27` `46eee3e1` — feat(Mathoverflow/268590): formalize palindromes in four consecutive number bases (#12575)
 - `2026-12-27T16:21` `02d2b801` — feat(Mathoverflow/405593): formalize irreducibility of Erdős polynomials (#12577)
-- `2026-12-27T16:17` `4dfc4556` — feat(Mathoverflow/419523): formalize algebraic sums of reciprocals of factorials (#12576)
-- `2026-12-27T14:46` `007eaf78` — feat(ErdosProblems/738): mark erdos_738 as solved and link Palomar proof (#11047)
-- `2026-12-27T14:41` `887c59d4` — feat(Arxiv/2205.11204): add question 40 on homogeneous compact spaces (#11816)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
