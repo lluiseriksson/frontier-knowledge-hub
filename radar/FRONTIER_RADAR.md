@@ -1,5 +1,5 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-27 10:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **Updated:** `2026-12-27 12:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
 - **New items detected this sweep:** `3`
 
 ## 1. Tracked Frontier GitHub Repositories
@@ -25,11 +25,11 @@
 - `2026-12-26T23:51` `d00b968f` — Add 4 new verified results (1438 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
+- `2026-12-27T10:55` `43e3765f` — feat(ErdosProblems/256): link a proof of the bound √(2n) < f(n) (#11904)
+- `2026-12-27T10:51` `1e839552` — feat(Other/WoodallConjecture): link a proof of the Abdi–Cornuéjols–Zlatin theorem (#11903)
+- `2026-12-27T10:45` `168b1d87` — feat(Arxiv/2610.09474): mark Conjecture 4.3 disproved (PALOMAR-2026-12-25-000121) (#11915)
 - `2026-12-26T14:34` `d3dbc6f0` — fix(ErdosProblems/69): mark erdos_69 as research solved and cite [TaTe25] (#10289)
 - `2026-12-25T20:28` `685248b9` — chore(ErdosProblems/782): link the Palomar entry for `erdos_782.parts.ii` (#11354)
-- `2026-12-25T20:28` `73cce28b` — chore(ErdosProblems/885): link the Palomar entry for `erdos_885` (#11353)
-- `2026-12-25T20:27` `03f98f2d` — feat(ErdosProblems/936): link three conditional proofs under abc (#10793)
-- `2026-12-25T20:27` `d8be6513` — feat(ErdosProblems/943): link the Palomar proof of the subpower bound (#10746)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
