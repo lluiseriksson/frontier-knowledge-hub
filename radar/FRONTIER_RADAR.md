@@ -1,6 +1,6 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-27 16:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `4`
+- **Updated:** `2026-12-27 18:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `3`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
@@ -25,11 +25,11 @@
 - `2026-12-27T00:41` `fd317146` — Add 4 new verified results (1442 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
+- `2026-12-27T16:27` `46eee3e1` — feat(Mathoverflow/268590): formalize palindromes in four consecutive number bases (#12575)
+- `2026-12-27T16:21` `02d2b801` — feat(Mathoverflow/405593): formalize irreducibility of Erdős polynomials (#12577)
+- `2026-12-27T16:17` `4dfc4556` — feat(Mathoverflow/419523): formalize algebraic sums of reciprocals of factorials (#12576)
 - `2026-12-27T14:46` `007eaf78` — feat(ErdosProblems/738): mark erdos_738 as solved and link Palomar proof (#11047)
 - `2026-12-27T14:41` `887c59d4` — feat(Arxiv/2205.11204): add question 40 on homogeneous compact spaces (#11816)
-- `2026-12-27T14:35` `e7ca89fd` — feat(Other/WeakPentagonProblem): add the weak pentagon problem (#11780)
-- `2026-12-27T13:02` `624d63ef` — feat(ErdosProblems/660): link Palomar proof for erdos_660.variants.altman_planar (#11877)
-- `2026-12-27T12:59` `2f16bba4` — feat(OEIS/234346): primes one less than a sum of two powers (#11999)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
