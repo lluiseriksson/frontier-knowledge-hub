@@ -1,14 +1,14 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-27 20:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `3`
+- **Updated:** `2026-12-27 21:51 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `6`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
-- `2026-12-27T09:11` `3a1c4652` — MAINTENANCE: #1076 (43a) answered the 24 Dec request; registration verified here
-- `2026-12-27T09:09` `136546f2` — MAINTENANCE: record the 27 Dec scheduled pass
-- `2026-12-27T09:05` `57ba1167` — Merge #1570: 116a upper bound < 1.450787584121* ([Col2026-116a])
-- `2026-12-27T09:04` `2b67ae7e` — Improve C_116a Lieb-Oxford upper bound to < 1.450787584121* [Col2026-116a]
-- `2026-12-27T09:00` `81eed0a4` — progress.md: restore newest-first order at the head after 21 merges
+- `2026-12-27T20:49` `cf8f9a10` — MAINTENANCE: record 27 Dec decisions on #1076 (merged unmarked) and 113a/113b (assigned as filed)
+- `2026-12-27T20:49` `da105119` — Merge #1542: 113b three-dimensional random Euclidean minimum matching constant (new page)
+- `2026-12-27T20:48` `d2f77848` — Merge #1565: 113a planar random Euclidean minimum matching constant (new page)
+- `2026-12-27T20:48` `c2a8c8f8` — Merge #1076: Merge #1076: 43a lower bound sqrt(3)/2 [Bar2026-43a], marker cleared
+- `2026-12-27T20:44` `079e8797` — 110a: record T. Raso's independent replay of S(7) >= 6 [Roe26HC] (#1423); marker kept
 
 ### LuminaBench Solved Conjectures (`https://github.com/LuminaBench/solved-conjectures`)
 - `2026-12-25T21:30` `f19616e1` — Add verified solve midpoint-gamma-gap
@@ -25,11 +25,11 @@
 - `2026-12-27T00:41` `fd317146` — Add 4 new verified results (1442 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
+- `2026-12-27T20:11` `d323179c` — feat(Mathoverflow/418058): formalize representations of $12n+5$ as $2x^2+5y^2+9z^2+xyz$ (#12397)
+- `2026-12-27T20:04` `4a7f938e` — feat(Mathoverflow/383495): formalize small primes modulo which $x^n-x-1$ is irreducible (#12399)
+- `2026-12-27T19:58` `fe1c5f1e` — feat(Mathoverflow/432432): formalize powerful values of a cube plus one (#12389)
 - `2026-12-27T18:16` `862ce93a` — feat(Mathoverflow/446469): Formalize questions on odd integers as two squares and two fourth powers (#12506)
 - `2026-12-27T18:10` `ce89bfad` — feat(Mathoverflow/421739): Formalize the infinitude of primes from concatenating an even integer and its succe
-- `2026-12-27T18:05` `2d6c14d3` — feat(Mathoverflow/383413): formalize transcendence questions for two series built from initial primes (#12490)
-- `2026-12-27T16:27` `46eee3e1` — feat(Mathoverflow/268590): formalize palindromes in four consecutive number bases (#12575)
-- `2026-12-27T16:21` `02d2b801` — feat(Mathoverflow/405593): formalize irreducibility of Erdős polynomials (#12577)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
