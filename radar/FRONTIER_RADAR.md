@@ -1,5 +1,5 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-27 04:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **Updated:** `2026-12-27 08:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
 - **New items detected this sweep:** `2`
 
 ## 1. Tracked Frontier GitHub Repositories
@@ -53,11 +53,11 @@
 - `2026-12-12T16:13` `6c703810` — Pin Lean 4.24.0 for the Chowla companion
 
 ### OpenAI Math (`https://github.com/openai/math`)
+- `2026-12-27T07:10` `0364b3e0` — Merge pull request #11 from openai/codex/update-12-25
+- `2026-12-27T06:53` `5fb5af03` — Add December 25 mathematics manuscripts and Lean formalizations
 - `2026-12-20T01:19` `25d68c07` — Merge pull request #10 from openai/codex/update-12-19
 - `2026-12-20T01:14` `da599f2c` — Add December 19 mathematics manuscripts and Lean formalizations
 - `2026-12-15T07:46` `d8a83e95` — Merge pull request #9 from openai/codex/update-12-14
-- `2026-12-15T07:37` `b114a055` — Add December 14 mathematics manuscripts and Lean formalizations
-- `2026-12-12T17:28` `0a7d702b` — Merge pull request #8 from openai/codex/update-12-12
 
 ### Meta FAIR Atlas-Lean (`https://github.com/facebookresearch/atlas-lean`)
 - `2026-12-23T12:54` `59c15124` — Merge pull request #56569 from facebookresearch/atlas-expand/theory-of-ordered-origami-planes-is--c9302a
