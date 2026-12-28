@@ -1,14 +1,14 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-28 06:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `2`
+- **Updated:** `2026-12-28 10:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `3`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
-- `2026-12-27T20:49` `cf8f9a10` — MAINTENANCE: record 27 Dec decisions on #1076 (merged unmarked) and 113a/113b (assigned as filed)
-- `2026-12-27T20:49` `da105119` — Merge #1542: 113b three-dimensional random Euclidean minimum matching constant (new page)
-- `2026-12-27T20:48` `d2f77848` — Merge #1565: 113a planar random Euclidean minimum matching constant (new page)
-- `2026-12-27T20:48` `c2a8c8f8` — Merge #1076: Merge #1076: 43a lower bound sqrt(3)/2 [Bar2026-43a], marker cleared
-- `2026-12-27T20:44` `079e8797` — 110a: record T. Raso's independent replay of S(7) >= 6 [Roe26HC] (#1423); marker kept
+- `2026-12-28T09:12` `0a990b53` — MAINTENANCE: record the 28 Dec pass, and correct the #803 reading that froze seven branches
+- `2026-12-28T09:10` `5de369e7` — progress.md: add the entries #1599 and #1600 did not carry (22a, 84b)
+- `2026-12-28T09:04` `e28a2cc8` — 110a, 110b: record H. Moriceau's independent replay from issue #1498; markers kept
+- `2026-12-28T08:59` `cf99fa2a` — progress.md: restore date order at the head of the list
+- `2026-12-28T08:58` `41fce17c` — Merge #1613: 109b 0.643111* and 112b 0.435732* [Haz2026-109b112b], carrying [Eri2026-109b]
 
 ### LuminaBench Solved Conjectures (`https://github.com/LuminaBench/solved-conjectures`)
 - `2026-12-25T21:30` `f19616e1` — Add verified solve midpoint-gamma-gap
