@@ -1,5 +1,5 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-28 14:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **Updated:** `2026-12-28 16:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
 - **New items detected this sweep:** `1`
 
 ## 1. Tracked Frontier GitHub Repositories
@@ -18,11 +18,11 @@
 - `2026-12-12T00:21` `3095af08` — Add verified solve orozco-autonomous-4a-third
 
 ### Kolin Huang Open Math Results (`https://github.com/kolinhuang0427/open-math-results`)
+- `2026-12-28T16:01` `6c644708` — Add 36 new verified results (1561 total)
 - `2026-12-28T05:22` `19c82b14` — Add 10 new verified results (1525 total)
 - `2026-12-28T04:35` `b503e786` — Add 9 new verified results (1515 total)
 - `2026-12-28T03:46` `bd3a9316` — Add 4 new verified results (1506 total)
 - `2026-12-28T03:01` `73ff4c95` — Add 5 new verified results (1502 total)
-- `2026-12-28T02:15` `e3f7048b` — Add 5 new verified results (1497 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
 - `2026-12-28T13:12` `02b08aaf` — feat(Mathoverflow/153426): formalize primes among floors of powers of rational numbers (#12221)
