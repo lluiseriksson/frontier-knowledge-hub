@@ -1,5 +1,5 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-28 00:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **Updated:** `2026-12-28 02:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
 - **New items detected this sweep:** `5`
 
 ## 1. Tracked Frontier GitHub Repositories
@@ -18,18 +18,18 @@
 - `2026-12-12T00:21` `3095af08` — Add verified solve orozco-autonomous-4a-third
 
 ### Kolin Huang Open Math Results (`https://github.com/kolinhuang0427/open-math-results`)
+- `2026-12-28T01:31` `cd998372` — Add 4 new verified results (1492 total)
+- `2026-12-28T00:46` `c4532555` — Add 7 new verified results (1488 total)
 - `2026-12-28T00:01` `7172fea8` — Add 7 new verified results (1481 total)
 - `2026-12-27T23:16` `52a93d8d` — Add 9 new verified results (1474 total)
 - `2026-12-27T16:01` `4c622669` — Add 15 new verified results (1465 total)
-- `2026-12-27T03:11` `31809c95` — Add 2 new verified results (1450 total)
-- `2026-12-27T02:21` `42f6e352` — Add 4 new verified results (1448 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
+- `2026-12-28T00:23` `017f9f77` — feat(Mathoverflow/135608): formalize Euler's conjecture on numbers of the form 8n + 3 (#12220)
+- `2026-12-28T00:16` `7b67f493` — feat(Mathoverflow/13444): formalize squared prime divisors of 2^n + 3 (#12217)
+- `2026-12-28T00:11` `e727b44d` — feat(Mathoverflow/113959): formalize iterating with the largest proper divisor (#12219)
 - `2026-12-27T22:19` `cb7ce829` — feat(Mathoverflow/484996): formalize whether an irrational can have only two recurrent digits in every base (#
 - `2026-12-27T22:12` `5270e965` — feat(Mathoverflow/519838): formalize the infinitude of non-Wieferich primes with primitive root 2 (#12286)
-- `2026-12-27T22:05` `06211003` — feat(Mathoverflow/366273): formalize Alkan's conjecture on sums of three values of x²(x − 1) (#12278)
-- `2026-12-27T20:11` `d323179c` — feat(Mathoverflow/418058): formalize representations of $12n+5$ as $2x^2+5y^2+9z^2+xyz$ (#12397)
-- `2026-12-27T20:04` `4a7f938e` — feat(Mathoverflow/383495): formalize small primes modulo which $x^n-x-1$ is irreducible (#12399)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
@@ -81,4 +81,28 @@
 - `2026-11-30T16:21` `98047bee` — create_markets.py: a market without its problem doesn't stop the run
 
 ## 2. Filtered arXiv Frontier Submissions (Latest 25 Matches)
-- `` **[ERR]()** — arXiv fetch error: HTTP Error 429: Unknown Error *[]*
+- `2026-12-24` **[2612.41452v1](https://arxiv.org/abs/2612.41452v1)** — Spherical reduction of five-dimensional torsionless Chern-Simons gravity: eternal and evaporating BTZ black holes *[quantum, polya]*
+- `2026-12-24` **[2612.41445v1](https://arxiv.org/abs/2612.41445v1)** — Theory and applications of Hardy-space resultants *[hardy]*
+- `2026-12-24` **[2612.41438v1](https://arxiv.org/abs/2612.41438v1)** — Quantum optics with native excitations of a quantum magnet *[quantum]*
+- `2026-12-24` **[2612.41430v1](https://arxiv.org/abs/2612.41430v1)** — A counterexample to Tuza's saturation conjecture *[tuza, conjecture]*
+- `2026-12-24` **[2612.41427v1](https://arxiv.org/abs/2612.41427v1)** — Eikonals, Saddles and Observables *[quantum]*
+- `2026-12-24` **[2612.41425v1](https://arxiv.org/abs/2612.41425v1)** — Automating Coherent-Error Compensation with a Learned Quantum Compiler *[quantum]*
+- `2026-12-24` **[2612.41419v1](https://arxiv.org/abs/2612.41419v1)** — Classical Obfuscation of Quantum Channels *[quantum]*
+- `2026-12-24` **[2612.41417v1](https://arxiv.org/abs/2612.41417v1)** — Continuous Symmetry Breaking and Multi-partite Entanglement Witness *[quantum]*
+- `2026-12-24` **[2612.41411v1](https://arxiv.org/abs/2612.41411v1)** — Classifying transversal non-Clifford gates on quantum LDPC codes via cohomology operation and topology: generating the full diagonal Clifford hierarchies *[quantum]*
+- `2026-12-24` **[2612.41402v1](https://arxiv.org/abs/2612.41402v1)** — A Gaussian Hierarchy of Lie Bracket Fluctuations *[quantum]*
+- `2026-12-24` **[2612.41399v1](https://arxiv.org/abs/2612.41399v1)** — The mean-field limit of the log Sobolev constant *[sobolev, conjecture, polya]*
+- `2026-12-24` **[2612.41390v1](https://arxiv.org/abs/2612.41390v1)** — A criterion for the concentration of zeros of orthogonal polynomials on the unit circle, and random Verblunsky coefficients *[conjecture]*
+- `2026-12-24` **[2612.41381v1](https://arxiv.org/abs/2612.41381v1)** — A Linear Upper Bound in Paz's Length Conjecture *[lean 4, conjecture]*
+- `2026-12-24` **[2612.41378v1](https://arxiv.org/abs/2612.41378v1)** — Sharpness of Uchiyama's lemma and its harmonic analogue *[conjecture, sharp constant]*
+- `2026-12-24` **[2612.41373v1](https://arxiv.org/abs/2612.41373v1)** — A spectator-oscillator proof of a spectral gap for the bosonic Moore-Read parent Hamiltonian *[quantum]*
+- `2026-12-24` **[2612.41357v1](https://arxiv.org/abs/2612.41357v1)** — The self-consistent rho: vector meson scattering at large $N$ *[mass gap, quantum]*
+- `2026-12-24` **[2612.41354v1](https://arxiv.org/abs/2612.41354v1)** — Criteria for the quasi-Riemann hypothesis for automorphic $L$-functions *[conjecture]*
+- `2026-12-24` **[2612.41348v1](https://arxiv.org/abs/2612.41348v1)** — State Determinants, Compressions and Toeplitz Operators *[hardy]*
+- `2026-12-24` **[2612.41343v1](https://arxiv.org/abs/2612.41343v1)** — Late-time asymptotics for cold extremal Reissner--Nordström--de Sitter *[extremal]*
+- `2026-12-24` **[2612.41340v1](https://arxiv.org/abs/2612.41340v1)** — Supersymmetric Observables in All $\mathcal{N}=2$ Superconformal Quivers at All Couplings *[extremal]*
+- `2026-12-24` **[2612.41324v1](https://arxiv.org/abs/2612.41324v1)** — Trading qubit count for runtime in fermionic quantum computation and simulation *[quantum]*
+- `2026-12-24` **[2612.41312v1](https://arxiv.org/abs/2612.41312v1)** — Accelerating, Rotating Eight-Charge Dyonic AdS Black Holes in Gauged STU Supergravity *[conjecture]*
+- `2026-12-24` **[2612.41305v1](https://arxiv.org/abs/2612.41305v1)** — A quadratic bound for Stanley--Wilf limits and weighted enumeration of pattern-avoiding matrices *[extremal]*
+- `2026-12-24` **[2612.41299v1](https://arxiv.org/abs/2612.41299v1)** — A Superquadratic Quantum Speedup in the Random Oracle Model *[quantum, conjecture]*
+- `2026-12-24` **[2612.41296v1](https://arxiv.org/abs/2612.41296v1)** — There is silence in the primes *[quantum]*
