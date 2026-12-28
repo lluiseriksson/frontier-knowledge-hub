@@ -1,6 +1,6 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-28 10:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `3`
+- **Updated:** `2026-12-28 14:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `1`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
@@ -25,11 +25,11 @@
 - `2026-12-28T02:15` `e3f7048b` — Add 5 new verified results (1497 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
+- `2026-12-28T13:12` `02b08aaf` — feat(Mathoverflow/153426): formalize primes among floors of powers of rational numbers (#12221)
 - `2026-12-28T00:23` `017f9f77` — feat(Mathoverflow/135608): formalize Euler's conjecture on numbers of the form 8n + 3 (#12220)
 - `2026-12-28T00:16` `7b67f493` — feat(Mathoverflow/13444): formalize squared prime divisors of 2^n + 3 (#12217)
 - `2026-12-28T00:11` `e727b44d` — feat(Mathoverflow/113959): formalize iterating with the largest proper divisor (#12219)
 - `2026-12-27T22:19` `cb7ce829` — feat(Mathoverflow/484996): formalize whether an irrational can have only two recurrent digits in every base (#
-- `2026-12-27T22:12` `5270e965` — feat(Mathoverflow/519838): formalize the infinitude of non-Wieferich primes with primitive root 2 (#12286)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
