@@ -1,6 +1,6 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-28 18:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `3`
+- **Updated:** `2026-12-28 20:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `2`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
@@ -25,11 +25,11 @@
 - `2026-12-28T03:01` `73ff4c95` — Add 5 new verified results (1502 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
+- `2026-12-28T15:34` `46d4a9ff` — feat(Paper/KnuthStableMarriage): mark Knuth's minimum proposal conjecture as solved (#10552)
+- `2026-12-28T15:34` `6674213f` — feat(Books/Equidistribution): relate accumulation points and equidistribution for powers of 3/2 (#10264)
 - `2026-12-28T17:12` `056f89f5` — chore(Wikipedia/Catalan): link the Palomar entry for `pillais_conjecture` (#11136)
 - `2026-12-28T16:34` `75c90c8d` — chore(Wikipedia/TarskiExponentialFunctionProblem): link the Palomar entry for `tarski_exponential_function_pro
 - `2026-12-28T15:34` `da9f6a1d` — feat(WrittenOnTheWallII): add 24 refuted lower bounds on forest and tree numbers (#10162)
-- `2026-12-28T15:34` `b29b94bd` — feat(WrittenOnTheWallII): add 11 refuted total domination upper bounds (#10159)
-- `2026-12-28T15:34` `fa911196` — docs(ErdosProblems/21): cite the claimed lower bounds of [Si26] (#11712)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
