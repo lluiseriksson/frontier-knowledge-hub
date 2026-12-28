@@ -1,6 +1,6 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-28 02:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `5`
+- **Updated:** `2026-12-28 04:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `3`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
@@ -18,11 +18,11 @@
 - `2026-12-12T00:21` `3095af08` — Add verified solve orozco-autonomous-4a-third
 
 ### Kolin Huang Open Math Results (`https://github.com/kolinhuang0427/open-math-results`)
+- `2026-12-28T03:46` `bd3a9316` — Add 4 new verified results (1506 total)
+- `2026-12-28T03:01` `73ff4c95` — Add 5 new verified results (1502 total)
+- `2026-12-28T02:15` `e3f7048b` — Add 5 new verified results (1497 total)
 - `2026-12-28T01:31` `cd998372` — Add 4 new verified results (1492 total)
 - `2026-12-28T00:46` `c4532555` — Add 7 new verified results (1488 total)
-- `2026-12-28T00:01` `7172fea8` — Add 7 new verified results (1481 total)
-- `2026-12-27T23:16` `52a93d8d` — Add 9 new verified results (1474 total)
-- `2026-12-27T16:01` `4c622669` — Add 15 new verified results (1465 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
 - `2026-12-28T00:23` `017f9f77` — feat(Mathoverflow/135608): formalize Euler's conjecture on numbers of the form 8n + 3 (#12220)
