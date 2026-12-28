@@ -1,6 +1,6 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-28 16:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `1`
+- **Updated:** `2026-12-28 18:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `3`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
@@ -25,11 +25,11 @@
 - `2026-12-28T03:01` `73ff4c95` — Add 5 new verified results (1502 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
-- `2026-12-28T13:12` `02b08aaf` — feat(Mathoverflow/153426): formalize primes among floors of powers of rational numbers (#12221)
-- `2026-12-28T00:23` `017f9f77` — feat(Mathoverflow/135608): formalize Euler's conjecture on numbers of the form 8n + 3 (#12220)
-- `2026-12-28T00:16` `7b67f493` — feat(Mathoverflow/13444): formalize squared prime divisors of 2^n + 3 (#12217)
-- `2026-12-28T00:11` `e727b44d` — feat(Mathoverflow/113959): formalize iterating with the largest proper divisor (#12219)
-- `2026-12-27T22:19` `cb7ce829` — feat(Mathoverflow/484996): formalize whether an irrational can have only two recurrent digits in every base (#
+- `2026-12-28T17:12` `056f89f5` — chore(Wikipedia/Catalan): link the Palomar entry for `pillais_conjecture` (#11136)
+- `2026-12-28T16:34` `75c90c8d` — chore(Wikipedia/TarskiExponentialFunctionProblem): link the Palomar entry for `tarski_exponential_function_pro
+- `2026-12-28T15:34` `da9f6a1d` — feat(WrittenOnTheWallII): add 24 refuted lower bounds on forest and tree numbers (#10162)
+- `2026-12-28T15:34` `b29b94bd` — feat(WrittenOnTheWallII): add 11 refuted total domination upper bounds (#10159)
+- `2026-12-28T15:34` `fa911196` — docs(ErdosProblems/21): cite the claimed lower bounds of [Si26] (#11712)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
