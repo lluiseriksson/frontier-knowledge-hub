@@ -1,14 +1,14 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-29 08:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `28`
+- **Updated:** `2026-12-29 10:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `31`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
-- `2026-12-29T05:44` `4e949cff` — MAINTENANCE: unshallow before triage (#1627); OPEN ISSUES section (#1629)
-- `2026-12-29T05:44` `bfc8ab00` — Merge #1629: triage reports open issues
-- `2026-12-29T05:44` `04efdf8a` — Merge #1627: triage refuses to run in a shallow clone
-- `2026-12-29T05:29` `7998b6c1` — Merge #1638: 89g: new constant, the Ramsey multiplicity of K_9, upper bound 0.5934728012 * 2^-35* ([Bus2026-89
-- `2026-12-29T05:29` `368f129d` — Merge #1636: 22d: Minimum distortion of a trefoil and proposed exact solution
+- `2026-12-29T09:03` `493c2489` — MAINTENANCE: record the hexagon identifier checked for #1639's 22g row
+- `2026-12-29T09:02` `8c3995a0` — MAINTENANCE: deferred queue for the 29 December scheduled pass
+- `2026-12-29T08:55` `1a3125d8` — Merge #1644: 89e: asterisked upper bound 0.612541344340 * 2^-27 ([Kin2026b-89e])
+- `2026-12-29T08:54` `a6a4bce3` — Merge #1643: 22a: asterisked upper bound < 8.568830824320 ([Sch2026-22a])
+- `2026-12-29T08:54` `8d3e1d28` — Merge #1642: 22b: asterisked bounds 1.81846 and 6.961982326570 for alternating knots
 
 ### LuminaBench Solved Conjectures (`https://github.com/LuminaBench/solved-conjectures`)
 - `2026-12-25T21:30` `f19616e1` — Add verified solve midpoint-gamma-gap
@@ -25,11 +25,11 @@
 - `2026-12-29T01:30` `535e2cb6` — Add 37 new verified results (1609 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
-- `2026-12-29T06:02` `6c1210ed` — feat(Mathoverflow/518031): formalize a finite divisibility criterion for integer polynomials (#12284)
-- `2026-12-29T06:02` `0066dd7b` — feat(Mathoverflow/509588): formalize whether infinitely many n(n + 1) have exactly an initial segment of prime
-- `2026-12-29T06:02` `5c5c1101` — feat(Mathoverflow/497117): formalize the inequality for the floor of powers of 3/2 (#12280)
-- `2026-12-29T06:02` `8cb68e3e` — feat(Mathoverflow/501545): formalize Sun's conjecture on moduli separating squares of primes minus one (#12281
-- `2026-12-29T06:02` `3efc95dc` — feat(Mathoverflow/433862): formalize the greatest prime factor race modulo four (#12268)
+- `2026-12-29T08:32` `132b443e` — feat(Mathoverflow/480766): formalize the infinitude of integer solutions to x⁴ + y³ + z² + 1 = 0 (#12288)
+- `2026-12-29T08:32` `e65e9057` — feat(Mathoverflow/450483): formalize rational solutions of $z^3-z=x^4+y^4$ (#12297)
+- `2026-12-29T08:31` `da62c798` — feat(Mathoverflow/445553): formalize a variant of the infinitude of abc triples (#12296)
+- `2026-12-29T08:31` `ccf48909` — feat(Mathoverflow/518465): formalize the unique perfect power of n^(n+1) + (n+1)^(n+2) (#12294)
+- `2026-12-29T08:31` `51833ae5` — feat(Mathoverflow/452005): formalize the infinitude of cyclic numbers of the form 2^n + 1 (#12290)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
@@ -81,28 +81,28 @@
 - `2026-11-30T16:21` `98047bee` — create_markets.py: a market without its problem doesn't stop the run
 
 ## 2. Filtered arXiv Frontier Submissions (Latest 25 Matches)
-- `2026-12-28` **[2612.45188v1](https://arxiv.org/abs/2612.45188v1)** — Complex Nature of Time-like Entanglement Entropy *[quantum]*
-- `2026-12-28` **[2612.45187v1](https://arxiv.org/abs/2612.45187v1)** — Limit Points of Normalised Prime Gaps Under the Elliott-Halberstam Conjecture *[erdős, conjecture]*
-- `2026-12-28` **[2612.45182v1](https://arxiv.org/abs/2612.45182v1)** — Classical shadows from untrusted devices *[quantum]*
-- `2026-12-28` **[2612.45178v1](https://arxiv.org/abs/2612.45178v1)** — Decoding high-rate quantum LDPC codes by Pauli-frame adjudication *[quantum]*
-- `2026-12-28` **[2612.45171v1](https://arxiv.org/abs/2612.45171v1)** — Pair Creation: from Virtual to Real *[quantum]*
-- `2026-12-28` **[2612.45165v1](https://arxiv.org/abs/2612.45165v1)** — The list packing number is polynomially bounded by the choice number *[conjecture]*
-- `2026-12-28` **[2612.45154v1](https://arxiv.org/abs/2612.45154v1)** — Mixed moment of quadratic twists of modular $L$-functions *[conjecture]*
-- `2026-12-28` **[2612.45152v1](https://arxiv.org/abs/2612.45152v1)** — Sharp degree sums for Hamilton cycles in large oriented graphs *[conjecture]*
-- `2026-12-28` **[2612.45139v1](https://arxiv.org/abs/2612.45139v1)** — Quantum KdV charges in Carrollian conformal field theory *[quantum]*
-- `2026-12-28` **[2612.45132v1](https://arxiv.org/abs/2612.45132v1)** — Extremal Mostar Indices of Graphs of Given Order *[extremal]*
-- `2026-12-28` **[2612.45120v1](https://arxiv.org/abs/2612.45120v1)** — Photon-scattering suppression in fast multi-atom tweezer imaging *[quantum]*
-- `2026-12-28` **[2612.45113v1](https://arxiv.org/abs/2612.45113v1)** — On the Turán numbers of tight cycles *[turán, conjecture]*
-- `2026-12-28` **[2612.45099v1](https://arxiv.org/abs/2612.45099v1)** — Nonisomorphic hyperfinite subfactors with the same Jones index and $A_\infty$ principal graphs *[lieb]*
-- `2026-12-28` **[2612.45091v1](https://arxiv.org/abs/2612.45091v1)** — Gravitational Memory from Quantum Mechanics: Generalized Scarf profiles with exact solutions *[quantum]*
-- `2026-12-28` **[2612.45088v1](https://arxiv.org/abs/2612.45088v1)** — Exact transducers from approximate unitaries with an application to the quantum Fourier transform *[quantum]*
-- `2026-12-28` **[2612.45084v1](https://arxiv.org/abs/2612.45084v1)** — Nonreciprocal generation of magnon cat states via photon counting *[quantum]*
-- `2026-12-28` **[2612.45083v1](https://arxiv.org/abs/2612.45083v1)** — An Exposition on Stein's $L^p$ Inequality for the Vector of Riesz Transforms *[sharp constant]*
-- `2026-12-28` **[2612.45082v1](https://arxiv.org/abs/2612.45082v1)** — Herrero's conjecture and the distance from self-adjoint matrices to nilpotents *[conjecture]*
-- `2026-12-28` **[2612.45069v1](https://arxiv.org/abs/2612.45069v1)** — An odd prime labeling for any tree and a sharp feedback vertex threshold *[conjecture]*
-- `2026-12-28` **[2612.45064v1](https://arxiv.org/abs/2612.45064v1)** — Ramanujan's Unclosed Asymptotic Expansion and Exact $5$-adic Valuations *[hardy]*
-- `2026-12-28` **[2612.45049v1](https://arxiv.org/abs/2612.45049v1)** — Robustness Under Stochastic Noise in Stern-Gerlach Interferometers Driven by an Inverted Harmonic Potential *[ramsey]*
-- `2026-12-28` **[2612.45038v1](https://arxiv.org/abs/2612.45038v1)** — Commutants and a Canonical Organization of Quantum Resources *[quantum]*
-- `2026-12-28` **[2612.45030v1](https://arxiv.org/abs/2612.45030v1)** — The Exact Circuit Complexity of Counting Modulo 3 *[conjecture]*
-- `2026-12-28` **[2612.45005v1](https://arxiv.org/abs/2612.45005v1)** — Kempe Equivalence on Odd Wheels and Unbounded Generator Degrees for Toric Ideals of Matching Polytopes *[conjecture]*
-- `2026-12-28` **[2612.45004v1](https://arxiv.org/abs/2612.45004v1)** — The Spectrum of Strings on $AdS_5\times S^5$ *[quantum]*
+- `2026-12-28` **[2612.45379v1](https://arxiv.org/abs/2612.45379v1)** — Arbitrated quantum digital signature based on a secret sharing protocol *[secret sharing, quantum]*
+- `2026-12-28` **[2612.45378v1](https://arxiv.org/abs/2612.45378v1)** — A New Exactly Solvable Model of a Linear Harmonic Oscillator with Position-Dependent Mass and a Limiting Relation between Laguerre and Hermite Polynomials *[quantum]*
+- `2026-12-28` **[2612.45375v1](https://arxiv.org/abs/2612.45375v1)** — On the Cubic Moment of Hardy's Function *[hardy]*
+- `2026-12-28` **[2612.45367v1](https://arxiv.org/abs/2612.45367v1)** — Domain Walls and Dynamical Chern-Simons Levels in Adjusted Higher Gauge Theory *[yang-mills]*
+- `2026-12-28` **[2612.45366v1](https://arxiv.org/abs/2612.45366v1)** — Motion of primitive coherent configurations *[conjecture]*
+- `2026-12-28` **[2612.45360v1](https://arxiv.org/abs/2612.45360v1)** — Emergence of Programmable Hydrodynamics from Qubit Decoherence *[quantum]*
+- `2026-12-28` **[2612.45347v1](https://arxiv.org/abs/2612.45347v1)** — The $R$-matrix for Nazarov-Sklyanin Lax operators *[quantum]*
+- `2026-12-28` **[2612.45344v1](https://arxiv.org/abs/2612.45344v1)** — Whittaker coefficients of cuspidal representations of $G_2$ *[conjecture]*
+- `2026-12-28` **[2612.45339v1](https://arxiv.org/abs/2612.45339v1)** — Fast Learning Requires Good Memory, Even Quantum Memory: A Tight Time-Space Lower Bound for Parity Learning *[quantum]*
+- `2026-12-28` **[2612.45332v1](https://arxiv.org/abs/2612.45332v1)** — Local Refinements of Spectral Bounds for $K_{2,t}$-Free and Induced $K_{1,t}$-Free Graphs *[extremal]*
+- `2026-12-28` **[2612.45326v1](https://arxiv.org/abs/2612.45326v1)** — Equal positive critical values for the contact process on a supercritical Galton-Watson tree *[conjecture]*
+- `2026-12-28` **[2612.45321v1](https://arxiv.org/abs/2612.45321v1)** — The Maximum Purity Conjecture for Absolutely PPT States *[conjecture]*
+- `2026-12-28` **[2612.45314v1](https://arxiv.org/abs/2612.45314v1)** — An irreducible Markov chain on most parsimonious reversal sorting scenarios with large Metropolis--Hastings ratio *[conjecture]*
+- `2026-12-28` **[2612.45311v1](https://arxiv.org/abs/2612.45311v1)** — Geometric Resummation, Coherent Krylov Return, and Non-Gaussian Correlations in a Gauge-Invariant Chiral-Current Ensemble *[quantum]*
+- `2026-12-28` **[2612.45309v1](https://arxiv.org/abs/2612.45309v1)** — The Weight of Three Flags *[conjecture]*
+- `2026-12-28` **[2612.45289v1](https://arxiv.org/abs/2612.45289v1)** — The Single-Trace Structure of the Strongly Coupled Infinite-$N$ BMN Ground State *[quantum]*
+- `2026-12-28` **[2612.45285v1](https://arxiv.org/abs/2612.45285v1)** — Multi-joining Quench via Inhomogeneous State Preparation and Time Evolution *[quantum]*
+- `2026-12-28` **[2612.45283v1](https://arxiv.org/abs/2612.45283v1)** — MonSobel: Quantum-Assisted Sobel Edge Detection on NISQ Hardware *[quantum]*
+- `2026-12-28` **[2612.45275v1](https://arxiv.org/abs/2612.45275v1)** — Extremal permanents of regular matrices, symmetric designs and girth *[permanent, extremal]*
+- `2026-12-28` **[2612.45274v1](https://arxiv.org/abs/2612.45274v1)** — Filling punctures in quantum Teichmüller theory *[quantum]*
+- `2026-12-28` **[2612.45270v1](https://arxiv.org/abs/2612.45270v1)** — Perfect matchings in quadrilateral-free graphs and graphs with cyclic structure *[permanent, conjecture, extremal]*
+- `2026-12-28` **[2612.45264v1](https://arxiv.org/abs/2612.45264v1)** — Quantum thermometry, geometric quantum speed limits, and nonlinear qubits *[quantum]*
+- `2026-12-28` **[2612.45260v1](https://arxiv.org/abs/2612.45260v1)** — Poincaré polynomials of smooth Schubert varieties in $\mathrm{SO}(2n)/B$ *[poincaré]*
+- `2026-12-28` **[2612.45257v1](https://arxiv.org/abs/2612.45257v1)** — Partial Accessibility and Nonlocal Magic in Long-Range Spin Systems *[quantum]*
+- `2026-12-28` **[2612.45253v1](https://arxiv.org/abs/2612.45253v1)** — Correlators in Two Holographic Ensembles *[quantum]*
