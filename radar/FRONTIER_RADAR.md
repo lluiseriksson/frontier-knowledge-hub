@@ -1,6 +1,6 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-29 10:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `31`
+- **Updated:** `2026-12-29 12:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `3`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
@@ -25,11 +25,11 @@
 - `2026-12-29T01:30` `535e2cb6` — Add 37 new verified results (1609 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
-- `2026-12-29T08:32` `132b443e` — feat(Mathoverflow/480766): formalize the infinitude of integer solutions to x⁴ + y³ + z² + 1 = 0 (#12288)
-- `2026-12-29T08:32` `e65e9057` — feat(Mathoverflow/450483): formalize rational solutions of $z^3-z=x^4+y^4$ (#12297)
-- `2026-12-29T08:31` `da62c798` — feat(Mathoverflow/445553): formalize a variant of the infinitude of abc triples (#12296)
-- `2026-12-29T08:31` `ccf48909` — feat(Mathoverflow/518465): formalize the unique perfect power of n^(n+1) + (n+1)^(n+2) (#12294)
-- `2026-12-29T08:31` `51833ae5` — feat(Mathoverflow/452005): formalize the infinitude of cyclic numbers of the form 2^n + 1 (#12290)
+- `2026-12-29T11:29` `6caac0dc` — Add OEIS A006881 conjecture (Forberg) (#8009)
+- `2026-12-29T10:51` `0aa5d58b` — feat(Mathoverflow/514686): formalize a conjecture on the degree of a logarithmic cosine integral constant (#12
+- `2026-12-29T10:51` `2c8275cc` — feat(Mathoverflow/519913): formalize a conjecture on Pythagorean areas and congruent primes (#12307)
+- `2026-12-29T10:51` `48578496` — feat(Mathoverflow/515573): formalize whether large integers are sums of two numbers with equal totients (#1230
+- `2026-12-29T10:51` `6043b32b` — feat(Mathoverflow/512367): formalize the equation for products of iterated powers (#12305)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
