@@ -1,14 +1,14 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-29 16:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `4`
+- **Updated:** `2026-12-29 18:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `7`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
-- `2026-12-29T09:03` `493c2489` — MAINTENANCE: record the hexagon identifier checked for #1639's 22g row
-- `2026-12-29T09:02` `8c3995a0` — MAINTENANCE: deferred queue for the 29 December scheduled pass
-- `2026-12-29T08:55` `1a3125d8` — Merge #1644: 89e: asterisked upper bound 0.612541344340 * 2^-27 ([Kin2026b-89e])
-- `2026-12-29T08:54` `a6a4bce3` — Merge #1643: 22a: asterisked upper bound < 8.568830824320 ([Sch2026-22a])
-- `2026-12-29T08:54` `8d3e1d28` — Merge #1642: 22b: asterisked bounds 1.81846 and 6.961982326570 for alternating knots
+- `2026-12-29T17:41` `65f29209` — Merge #1658: 89g: improve upper bound to 0.5911913258 * 2^-35* ([Bus2026-89g])
+- `2026-12-29T17:40` `059c5c42` — Merge #1660: 30a: 11.000001* <= C_30 <= 11.999*, with a Lean proof
+- `2026-12-29T17:40` `18e9562b` — Merge #1652: 30a: lower the Stanley–Wilf upper bound for 1324 to 12.477359*
+- `2026-12-29T17:40` `cea866bf` — Merge #1662: 109a, 112a: proposed lower bounds 0.644813217842* and 0.558424627*
+- `2026-12-29T17:39` `6f6c3538` — Merge #1651: 109a, 112a: lower bounds >0.64350573* and >0.5572923*
 
 ### LuminaBench Solved Conjectures (`https://github.com/LuminaBench/solved-conjectures`)
 - `2026-12-25T21:30` `f19616e1` — Add verified solve midpoint-gamma-gap
@@ -18,18 +18,18 @@
 - `2026-12-12T00:21` `3095af08` — Add verified solve orozco-autonomous-4a-third
 
 ### Kolin Huang Open Math Results (`https://github.com/kolinhuang0427/open-math-results`)
+- `2026-12-29T17:31` `30564a08` — Add 5 new verified results (1844 total)
+- `2026-12-29T16:45` `524957e5` — Add 5 new verified results (1839 total)
 - `2026-12-29T16:04` `94668e8a` — Add 144 new verified results (1834 total)
 - `2026-12-29T04:40` `c9b334bc` — Add 28 new verified results (1690 total)
 - `2026-12-29T03:51` `e5083908` — Add 19 new verified results (1662 total)
-- `2026-12-29T03:06` `8b535e40` — Add 19 new verified results (1643 total)
-- `2026-12-29T02:22` `040cd3f9` — Add 15 new verified results (1624 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
+- `2026-12-29T11:31` `d3b74b25` — feat(Wikipedia/NonGenerousPrime): formalize the question of non-generous primes beyond the three known ones (#
+- `2026-12-29T11:31` `76f28654` — feat(Wikipedia/OpaqueSet): formalize the opaque set problem for the unit square (#11175)
 - `2026-12-29T11:31` `81b9ece3` — feat(Wikipedia/McMullenProblem): formalize the McMullen problem (#11168)
 - `2026-12-29T11:30` `57222353` — feat(Wikipedia/DegreeDiameterProblem): formalize the degree–diameter problem (#11164)
 - `2026-12-29T11:30` `5428d8b6` — feat(Wikipedia/DiskCoveringProblem): formalize the disk covering problem (#11159)
-- `2026-12-29T11:30` `f070367b` — feat(ErdosProblems/654): mark the one-third bound in part (ii) as solved (#11155)
-- `2026-12-29T11:30` `f6b389bb` — feat(Wikipedia/SociableNumber): formalize the question of sociable numbers of order 3 (#11151)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
