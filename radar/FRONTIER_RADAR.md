@@ -1,5 +1,5 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-28 22:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **Updated:** `2026-12-29 00:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
 - **New items detected this sweep:** `3`
 
 ## 1. Tracked Frontier GitHub Repositories
@@ -25,11 +25,11 @@
 - `2026-12-28T03:01` `73ff4c95` — Add 5 new verified results (1502 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
-- `2026-12-28T15:35` `eaef1164` — feat(ErdosProblems): link proofs of 389, 396 and 727 (#11083)
-- `2026-12-28T15:35` `a17ae39e` — feat(ErdosProblems/373): link the Lean proof of Hickerson's maximal solution (#11038)
-- `2026-12-28T15:35` `5575b03e` — feat(ErdosProblems/373): mark `erdos_373.variants.suranyi` solved with Palomar proof (#10842)
-- `2026-12-28T15:34` `977f73c2` — feat(Kourovka/17_1): add Problem 17.1 (#11632)
-- `2026-12-28T15:34` `352fad2d` — feat: formalize Kimmerle's prime graph question for integral group rings (#11411)
+- `2026-12-28T23:22` `2f51450d` — feat(Mathoverflow/10223): formalize integers with infinitely many representations as 2q - p (#12228)
+- `2026-12-28T21:10` `c3ef1670` — feat(Mathoverflow/516812): formalize near-repunit primes from composite repunits in every base (#12241)
+- `2026-12-28T21:10` `aaf3cc75` — feat(Mathoverflow/519878): formalize iterating by the difference of extreme prime factors (#12233)
+- `2026-12-28T21:10` `89389a3d` — feat(Mathoverflow/46444): formalize the existence of group-perfect numbers greater than one (#12239)
+- `2026-12-28T21:10` `675b0848` — feat(Mathoverflow/515053): formalize four integer fifth powers summing to one (#12236)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
