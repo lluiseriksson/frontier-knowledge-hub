@@ -1,6 +1,6 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-29 06:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `7`
+- **Updated:** `2026-12-29 08:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `28`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
@@ -25,11 +25,11 @@
 - `2026-12-29T01:30` `535e2cb6` — Add 37 new verified results (1609 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
-- `2026-12-29T03:42` `d6154d8a` — feat(Mathoverflow/243771): formalize a conjecture on primes congruent to factorials (#12273)
-- `2026-12-29T03:42` `b638a60d` — feat(Mathoverflow/177996): formalize the question of runs of ones in a recursively extended binary sequence (#
-- `2026-12-29T03:42` `82481853` — feat(Mathoverflow/519933): formalize a conjecture on additive conditions in normal magic squares (#12271)
-- `2026-12-29T03:42` `50d0973c` — feat(Mathoverflow/516457): formalize the question of whether five can be the least restless prime (#12270)
-- `2026-12-29T03:41` `bfadd982` — feat(Mathoverflow/518350): formalize a transversal question for arrays with permuted rows (#12258)
+- `2026-12-29T06:02` `6c1210ed` — feat(Mathoverflow/518031): formalize a finite divisibility criterion for integer polynomials (#12284)
+- `2026-12-29T06:02` `0066dd7b` — feat(Mathoverflow/509588): formalize whether infinitely many n(n + 1) have exactly an initial segment of prime
+- `2026-12-29T06:02` `5c5c1101` — feat(Mathoverflow/497117): formalize the inequality for the floor of powers of 3/2 (#12280)
+- `2026-12-29T06:02` `8cb68e3e` — feat(Mathoverflow/501545): formalize Sun's conjecture on moduli separating squares of primes minus one (#12281
+- `2026-12-29T06:02` `3efc95dc` — feat(Mathoverflow/433862): formalize the greatest prime factor race modulo four (#12268)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
@@ -81,4 +81,28 @@
 - `2026-11-30T16:21` `98047bee` — create_markets.py: a market without its problem doesn't stop the run
 
 ## 2. Filtered arXiv Frontier Submissions (Latest 25 Matches)
-- `` **[ERR]()** — arXiv fetch error: HTTP Error 429: Unknown Error *[]*
+- `2026-12-28` **[2612.45188v1](https://arxiv.org/abs/2612.45188v1)** — Complex Nature of Time-like Entanglement Entropy *[quantum]*
+- `2026-12-28` **[2612.45187v1](https://arxiv.org/abs/2612.45187v1)** — Limit Points of Normalised Prime Gaps Under the Elliott-Halberstam Conjecture *[erdős, conjecture]*
+- `2026-12-28` **[2612.45182v1](https://arxiv.org/abs/2612.45182v1)** — Classical shadows from untrusted devices *[quantum]*
+- `2026-12-28` **[2612.45178v1](https://arxiv.org/abs/2612.45178v1)** — Decoding high-rate quantum LDPC codes by Pauli-frame adjudication *[quantum]*
+- `2026-12-28` **[2612.45171v1](https://arxiv.org/abs/2612.45171v1)** — Pair Creation: from Virtual to Real *[quantum]*
+- `2026-12-28` **[2612.45165v1](https://arxiv.org/abs/2612.45165v1)** — The list packing number is polynomially bounded by the choice number *[conjecture]*
+- `2026-12-28` **[2612.45154v1](https://arxiv.org/abs/2612.45154v1)** — Mixed moment of quadratic twists of modular $L$-functions *[conjecture]*
+- `2026-12-28` **[2612.45152v1](https://arxiv.org/abs/2612.45152v1)** — Sharp degree sums for Hamilton cycles in large oriented graphs *[conjecture]*
+- `2026-12-28` **[2612.45139v1](https://arxiv.org/abs/2612.45139v1)** — Quantum KdV charges in Carrollian conformal field theory *[quantum]*
+- `2026-12-28` **[2612.45132v1](https://arxiv.org/abs/2612.45132v1)** — Extremal Mostar Indices of Graphs of Given Order *[extremal]*
+- `2026-12-28` **[2612.45120v1](https://arxiv.org/abs/2612.45120v1)** — Photon-scattering suppression in fast multi-atom tweezer imaging *[quantum]*
+- `2026-12-28` **[2612.45113v1](https://arxiv.org/abs/2612.45113v1)** — On the Turán numbers of tight cycles *[turán, conjecture]*
+- `2026-12-28` **[2612.45099v1](https://arxiv.org/abs/2612.45099v1)** — Nonisomorphic hyperfinite subfactors with the same Jones index and $A_\infty$ principal graphs *[lieb]*
+- `2026-12-28` **[2612.45091v1](https://arxiv.org/abs/2612.45091v1)** — Gravitational Memory from Quantum Mechanics: Generalized Scarf profiles with exact solutions *[quantum]*
+- `2026-12-28` **[2612.45088v1](https://arxiv.org/abs/2612.45088v1)** — Exact transducers from approximate unitaries with an application to the quantum Fourier transform *[quantum]*
+- `2026-12-28` **[2612.45084v1](https://arxiv.org/abs/2612.45084v1)** — Nonreciprocal generation of magnon cat states via photon counting *[quantum]*
+- `2026-12-28` **[2612.45083v1](https://arxiv.org/abs/2612.45083v1)** — An Exposition on Stein's $L^p$ Inequality for the Vector of Riesz Transforms *[sharp constant]*
+- `2026-12-28` **[2612.45082v1](https://arxiv.org/abs/2612.45082v1)** — Herrero's conjecture and the distance from self-adjoint matrices to nilpotents *[conjecture]*
+- `2026-12-28` **[2612.45069v1](https://arxiv.org/abs/2612.45069v1)** — An odd prime labeling for any tree and a sharp feedback vertex threshold *[conjecture]*
+- `2026-12-28` **[2612.45064v1](https://arxiv.org/abs/2612.45064v1)** — Ramanujan's Unclosed Asymptotic Expansion and Exact $5$-adic Valuations *[hardy]*
+- `2026-12-28` **[2612.45049v1](https://arxiv.org/abs/2612.45049v1)** — Robustness Under Stochastic Noise in Stern-Gerlach Interferometers Driven by an Inverted Harmonic Potential *[ramsey]*
+- `2026-12-28` **[2612.45038v1](https://arxiv.org/abs/2612.45038v1)** — Commutants and a Canonical Organization of Quantum Resources *[quantum]*
+- `2026-12-28` **[2612.45030v1](https://arxiv.org/abs/2612.45030v1)** — The Exact Circuit Complexity of Counting Modulo 3 *[conjecture]*
+- `2026-12-28` **[2612.45005v1](https://arxiv.org/abs/2612.45005v1)** — Kempe Equivalence on Odd Wheels and Unbounded Generator Degrees for Toric Ideals of Matching Polytopes *[conjecture]*
+- `2026-12-28` **[2612.45004v1](https://arxiv.org/abs/2612.45004v1)** — The Spectrum of Strings on $AdS_5\times S^5$ *[quantum]*
