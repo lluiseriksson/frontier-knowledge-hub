@@ -1,14 +1,14 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-29 04:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `28`
+- **Updated:** `2026-12-29 06:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `7`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
-- `2026-12-28T09:12` `0a990b53` — MAINTENANCE: record the 28 Dec pass, and correct the #803 reading that froze seven branches
-- `2026-12-28T09:10` `5de369e7` — progress.md: add the entries #1599 and #1600 did not carry (22a, 84b)
-- `2026-12-28T09:04` `e28a2cc8` — 110a, 110b: record H. Moriceau's independent replay from issue #1498; markers kept
-- `2026-12-28T08:59` `cf99fa2a` — progress.md: restore date order at the head of the list
-- `2026-12-28T08:58` `41fce17c` — Merge #1613: 109b 0.643111* and 112b 0.435732* [Haz2026-109b112b], carrying [Eri2026-109b]
+- `2026-12-29T05:44` `4e949cff` — MAINTENANCE: unshallow before triage (#1627); OPEN ISSUES section (#1629)
+- `2026-12-29T05:44` `bfc8ab00` — Merge #1629: triage reports open issues
+- `2026-12-29T05:44` `04efdf8a` — Merge #1627: triage refuses to run in a shallow clone
+- `2026-12-29T05:29` `7998b6c1` — Merge #1638: 89g: new constant, the Ramsey multiplicity of K_9, upper bound 0.5934728012 * 2^-35* ([Bus2026-89
+- `2026-12-29T05:29` `368f129d` — Merge #1636: 22d: Minimum distortion of a trefoil and proposed exact solution
 
 ### LuminaBench Solved Conjectures (`https://github.com/LuminaBench/solved-conjectures`)
 - `2026-12-25T21:30` `f19616e1` — Add verified solve midpoint-gamma-gap
@@ -18,18 +18,18 @@
 - `2026-12-12T00:21` `3095af08` — Add verified solve orozco-autonomous-4a-third
 
 ### Kolin Huang Open Math Results (`https://github.com/kolinhuang0427/open-math-results`)
+- `2026-12-29T04:40` `c9b334bc` — Add 28 new verified results (1690 total)
 - `2026-12-29T03:51` `e5083908` — Add 19 new verified results (1662 total)
 - `2026-12-29T03:06` `8b535e40` — Add 19 new verified results (1643 total)
 - `2026-12-29T02:22` `040cd3f9` — Add 15 new verified results (1624 total)
 - `2026-12-29T01:30` `535e2cb6` — Add 37 new verified results (1609 total)
-- `2026-12-29T00:45` `2235f93c` — Add 11 new verified results (1572 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
-- `2026-12-29T01:17` `01fdb69a` — feat(Mathoverflow/518420): formalize a conjecture on the largest prime factor of 2^n p_n + 1 (#12259)
-- `2026-12-29T01:17` `640c4882` — feat(Mathoverflow/459516): formalize the question of three consecutive integers in Pascal's triangle (#12263)
-- `2026-12-29T01:17` `d2033c86` — feat(Mathoverflow/282159): formalize the existence of an integer sequence for a quadratic recurrence (#12262)
-- `2026-12-29T01:17` `cb2b0f1b` — feat(Mathoverflow/176314): formalize representations of integers as two fourth powers minus a cube (#12260)
-- `2026-12-29T01:17` `4c7c38eb` — feat(Mathoverflow/400686): formalize convergence of reciprocal squared orders of 2 modulo primes (#12255)
+- `2026-12-29T03:42` `d6154d8a` — feat(Mathoverflow/243771): formalize a conjecture on primes congruent to factorials (#12273)
+- `2026-12-29T03:42` `b638a60d` — feat(Mathoverflow/177996): formalize the question of runs of ones in a recursively extended binary sequence (#
+- `2026-12-29T03:42` `82481853` — feat(Mathoverflow/519933): formalize a conjecture on additive conditions in normal magic squares (#12271)
+- `2026-12-29T03:42` `50d0973c` — feat(Mathoverflow/516457): formalize the question of whether five can be the least restless prime (#12270)
+- `2026-12-29T03:41` `bfadd982` — feat(Mathoverflow/518350): formalize a transversal question for arrays with permuted rows (#12258)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
@@ -81,28 +81,4 @@
 - `2026-11-30T16:21` `98047bee` — create_markets.py: a market without its problem doesn't stop the run
 
 ## 2. Filtered arXiv Frontier Submissions (Latest 25 Matches)
-- `2026-12-26` **[2612.43008v1](https://arxiv.org/abs/2612.43008v1)** — Quantitative stability of Vaaler-Meyer-Pajor extremal volume sections *[extremal]*
-- `2026-12-26` **[2612.43004v1](https://arxiv.org/abs/2612.43004v1)** — Strong and weak induced Ramsey numbers *[erdős, ramsey, conjecture]*
-- `2026-12-26` **[2612.42953v1](https://arxiv.org/abs/2612.42953v1)** — From Distance Verification to Quantum LDPC Code Design *[quantum]*
-- `2026-12-26` **[2612.42944v1](https://arxiv.org/abs/2612.42944v1)** — The fractional quadratic mass of tempered $k$-currents *[sobolev]*
-- `2026-12-26` **[2612.42940v1](https://arxiv.org/abs/2612.42940v1)** — Transport problems and reduced $\ell^p$-cohomology in degree one *[sobolev]*
-- `2026-12-26` **[2612.42934v1](https://arxiv.org/abs/2612.42934v1)** — The numerical radius power inequality: the fractional conjecture and a complete characterization of the exponents *[conjecture]*
-- `2026-12-26` **[2612.42933v1](https://arxiv.org/abs/2612.42933v1)** — Entropy minimization by spin alignment on three quantum systems *[quantum, lean 4, conjecture]*
-- `2026-12-26` **[2612.42916v1](https://arxiv.org/abs/2612.42916v1)** — The Aharonov Bohm phase of an exactly solvable quantum solenoid, ring by ring *[quantum]*
-- `2026-12-26` **[2612.42908v1](https://arxiv.org/abs/2612.42908v1)** — On four problems concerning generalized saturation numbers *[extremal]*
-- `2026-12-26` **[2612.42902v1](https://arxiv.org/abs/2612.42902v1)** — What machine learning contributes to quantum computing *[quantum]*
-- `2026-12-26` **[2612.42898v1](https://arxiv.org/abs/2612.42898v1)** — Function optimization based on higher-order quantum genetic algorithm *[quantum]*
-- `2026-12-26` **[2612.42891v1](https://arxiv.org/abs/2612.42891v1)** — Manin-Mumford for Anderson modules *[conjecture]*
-- `2026-12-26` **[2612.42889v1](https://arxiv.org/abs/2612.42889v1)** — Which Weights on a Finite Interval Admit \(L_p\) Jackson Theorems? Hardy Inequalities, Compactness, and Endpoint Interpolation *[hardy]*
-- `2026-12-26` **[2612.42881v1](https://arxiv.org/abs/2612.42881v1)** — A direct approach to transferring Poincaré inequalities from diffusions to Markov chains *[poincaré]*
-- `2026-12-26` **[2612.42878v1](https://arxiv.org/abs/2612.42878v1)** — Mixing of conformal spins by the running coupling in the six-gluon Mandelstam cut of planar QCD *[yang-mills]*
-- `2026-12-26` **[2612.42871v1](https://arxiv.org/abs/2612.42871v1)** — Polynomial-time quantum advantage in language recognition for all sublogarithmic space bounds *[quantum]*
-- `2026-12-26` **[2612.42843v1](https://arxiv.org/abs/2612.42843v1)** — Conditions for quantization of the Gauss-Bonnet coupling in four-dimensional gravity *[quantum, conjecture]*
-- `2026-12-26` **[2612.42810v1](https://arxiv.org/abs/2612.42810v1)** — The reconstruction cost of destructive interference with a finite quantum reference *[quantum]*
-- `2026-12-26` **[2612.42801v1](https://arxiv.org/abs/2612.42801v1)** — Regularizing Weight Sequences for Bounded Composition Operators on Weighted Hardy Spaces *[hardy]*
-- `2026-12-26` **[2612.42789v1](https://arxiv.org/abs/2612.42789v1)** — Pfaffian graphs with the maximum number of edges *[conjecture]*
-- `2026-12-26` **[2612.42785v1](https://arxiv.org/abs/2612.42785v1)** — Even delta-matroids with small beta invariants *[matroid]*
-- `2026-12-26` **[2612.42780v1](https://arxiv.org/abs/2612.42780v1)** — From a $π$ jump to a metrologically useful finite-width transition in the lock-in phase of color centers *[quantum]*
-- `2026-12-26` **[2612.42778v1](https://arxiv.org/abs/2612.42778v1)** — Quantum Metrology with Weighted Graph States under Imperfect Preparation and Parameter Encoding *[quantum]*
-- `2026-12-26` **[2612.42776v1](https://arxiv.org/abs/2612.42776v1)** — A Novel Approach to Optimize Frequency Synthesizers for Quantum Computers *[quantum]*
-- `2026-12-26` **[2612.42754v1](https://arxiv.org/abs/2612.42754v1)** — The critical density of transversal cliques and stability of Nagy's construction *[conjecture]*
+- `` **[ERR]()** — arXiv fetch error: HTTP Error 429: Unknown Error *[]*
