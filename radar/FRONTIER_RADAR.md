@@ -1,6 +1,6 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-29 20:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `6`
+- **Updated:** `2026-12-29 22:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `5`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
@@ -18,18 +18,18 @@
 - `2026-12-12T00:21` `3095af08` — Add verified solve orozco-autonomous-4a-third
 
 ### Kolin Huang Open Math Results (`https://github.com/kolinhuang0427/open-math-results`)
+- `2026-12-29T21:27` `8715dd2b` — Add 9 new verified results (1864 total)
+- `2026-12-29T20:35` `6d4ddf55` — Add 1 new verified result (1855 total)
 - `2026-12-29T19:51` `a33debc2` — Add 6 new verified results (1854 total)
 - `2026-12-29T19:00` `15f8f00c` — Add 3 new verified results (1848 total)
 - `2026-12-29T18:15` `e9678550` — Add 1 new verified result (1845 total)
-- `2026-12-29T17:31` `30564a08` — Add 5 new verified results (1844 total)
-- `2026-12-29T16:45` `524957e5` — Add 5 new verified results (1839 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
-- `2026-12-29T11:32` `d8846cee` — feat(Paper): formalize Shelah's $\\aleph_{\\omega_1}$ bound question for $2^{\\aleph_\\omega}$ (#11498)
-- `2026-12-29T11:32` `95934abc` — feat(Paper): formalize the Cherlin–Zilber algebraicity conjecture (#11493)
-- `2026-12-29T11:32` `c84e30a2` — feat(OpenQuantumProblems/15): add two-qubit & VADD variants linked to PALOMAR-2026-12-23-000036 (#11490)
-- `2026-12-29T11:32` `ede78d88` — feat(Palomar): link PALOMAR-2026-12-23-000059 (RuskeySavage perfect & perfect_complete) (#11488)
-- `2026-12-29T11:32` `74f4c20a` — feat(ErdosProblems/489): link a second Lean proof for thin divisor sieves (#11485)
+- `2026-12-29T11:32` `6c60b83a` — feat(Kourovka/12_58a): add Problem 12.58(a) (#11550)
+- `2026-12-29T11:32` `0d5bcedb` — feat(Kourovka/11_87): add Problem 11.87 (#11549)
+- `2026-12-29T11:32` `8d5c6aa3` — feat(Kourovka/10_11): add Problem 10.11 (#11548)
+- `2026-12-29T11:32` `da446a37` — feat(Kourovka/8_72): add Problem 8.72 (#11547)
+- `2026-12-29T11:32` `d49f8ec7` — feat(Kourovka/18_40): add Problem 18.40 (#11545)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
