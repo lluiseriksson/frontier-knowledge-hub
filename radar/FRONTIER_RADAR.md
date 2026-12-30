@@ -1,14 +1,14 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-30 08:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `5`
+- **Updated:** `2026-12-30 10:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `6`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
-- `2026-12-29T17:41` `65f29209` — Merge #1658: 89g: improve upper bound to 0.5911913258 * 2^-35* ([Bus2026-89g])
-- `2026-12-29T17:40` `059c5c42` — Merge #1660: 30a: 11.000001* <= C_30 <= 11.999*, with a Lean proof
-- `2026-12-29T17:40` `18e9562b` — Merge #1652: 30a: lower the Stanley–Wilf upper bound for 1324 to 12.477359*
-- `2026-12-29T17:40` `cea866bf` — Merge #1662: 109a, 112a: proposed lower bounds 0.644813217842* and 0.558424627*
-- `2026-12-29T17:39` `6f6c3538` — Merge #1651: 109a, 112a: lower bounds >0.64350573* and >0.5572923*
+- `2026-12-30T09:24` `01774fda` — MAINTENANCE: deferred queue for the 30 December scheduled pass
+- `2026-12-30T09:12` `1941097f` — 41b: record the NIGHTFALL independent review of the single-Z deduction, marker kept
+- `2026-12-30T09:06` `5c26399b` — Merge #1696: 87a: improve upper bound to 524.757662* via three-break Witt-vector dyadic quotients [Col2026-87a
+- `2026-12-30T09:05` `e1b34cd1` — Merge #1676 (updated head): 36a: add Zenodo DOI 10.5281/zenodo.25785568
+- `2026-12-30T09:03` `daa54599` — Merge #1695: 6a: improve lower bound to 2807169/6944650 (~0.4042203710*, rho = 7.00e-5)
 
 ### LuminaBench Solved Conjectures (`https://github.com/LuminaBench/solved-conjectures`)
 - `2026-12-25T21:30` `f19616e1` — Add verified solve midpoint-gamma-gap
@@ -25,11 +25,11 @@
 - `2026-12-30T02:51` `57e11a45` — Add 1 new verified result (1881 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
-- `2026-12-29T14:21` `ba190105` — feat(Mathoverflow/510668): formalize irrationality of the sum of absolute sine powers (#12336)
-- `2026-12-29T14:21` `ccf9d7df` — feat(Mathoverflow/519638): formalize partitioning unit fractions into additive triples (#12334)
-- `2026-12-29T14:20` `ebd85626` — feat(Mathoverflow/501356): formalize sums of primes with square indices (#12335)
-- `2026-12-29T14:20` `692e46ae` — feat(Mathoverflow/500007): formalize non-Wieferich primes in general arithmetic progressions (#12332)
-- `2026-12-29T14:20` `1be5aa6d` — feat(Mathoverflow/508497): formalize multiplicative orders modulo differences of prime powers (#12321)
+- `2026-12-30T06:13` `82794efd` — feat(Mathoverflow/229878): Primes one more than an integer with prime factors in a fixed finite set (#12537)
+- `2026-12-30T03:54` `8ff88e48` — feat(Mathoverflow/220902): Formalize the infinitude question for primes of the form an odd square minus an odd
+- `2026-12-30T03:54` `91858bf8` — feat(Mathoverflow/334687): Formalize the divisibility questions for binary digits interpreted in base three (#
+- `2026-12-30T03:54` `2693d4a4` — feat(Mathoverflow/383481): Formalize the question on primes with small multiplicative order of two (#12522)
+- `2026-12-30T03:53` `a0aa0235` — feat(Mathoverflow/503999): Formalize the conjecture on palindromic products of consecutive primes (#12516)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
