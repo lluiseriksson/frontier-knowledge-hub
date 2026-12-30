@@ -1,6 +1,6 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-30 18:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `5`
+- **Updated:** `2026-12-30 20:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `1`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
@@ -18,11 +18,11 @@
 - `2026-12-12T00:21` `3095af08` — Add verified solve orozco-autonomous-4a-third
 
 ### Kolin Huang Open Math Results (`https://github.com/kolinhuang0427/open-math-results`)
+- `2026-12-30T18:26` `853b6751` — Add 1 new verified result (1914 total)
 - `2026-12-30T17:36` `5fe75141` — Add 11 new verified results (1913 total)
 - `2026-12-30T16:51` `747ad033` — Add 16 new verified results (1902 total)
 - `2026-12-30T06:00` `bbd14feb` — Add 1 new verified result (1886 total)
 - `2026-12-30T05:11` `087bb0cb` — Add 2 new verified results (1885 total)
-- `2026-12-30T04:26` `c88dbddf` — Add 1 new verified result (1883 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
 - `2026-12-30T10:37` `384a0d0e` — feat(Palomar): link PALOMAR-2026-12-18-000108 (Erdos52.erdos_52) (#11595)
@@ -81,8 +81,8 @@
 - `2026-11-30T16:21` `98047bee` — create_markets.py: a market without its problem doesn't stop the run
 
 ## 2. Filtered arXiv Frontier Submissions (Latest 25 Matches)
-- `2026-12-29` **[2612.47190v1](https://arxiv.org/abs/2612.47190v1)** — Achieving fairness with hard constraints in scheduling, matching, and matroid intersection *[matroid]*
 - `2026-12-29` **[2612.47189v1](https://arxiv.org/abs/2612.47189v1)** — Wall Crossing and Refined Kontsevich-Soibelman Operator *[conjecture]*
+- `2026-12-29` **[2612.47190v1](https://arxiv.org/abs/2612.47190v1)** — Achieving fairness with hard constraints in scheduling, matching, and matroid intersection *[matroid]*
 - `2026-12-29` **[2612.47183v1](https://arxiv.org/abs/2612.47183v1)** — Quantum Simulation of Heavy Element Chemistry with the X2C Hamiltonian *[quantum]*
 - `2026-12-29` **[2612.47182v1](https://arxiv.org/abs/2612.47182v1)** — New Characterization of the Minimum Distance of Matrix-Product Codes and Related Quantum Error-Correcting Codes *[quantum]*
 - `2026-12-29` **[2612.47180v1](https://arxiv.org/abs/2612.47180v1)** — Products of Rectangular Macdonald Polynomials *[conjecture]*
