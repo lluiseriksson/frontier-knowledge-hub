@@ -1,5 +1,5 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-30 10:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **Updated:** `2026-12-30 12:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
 - **New items detected this sweep:** `6`
 
 ## 1. Tracked Frontier GitHub Repositories
@@ -25,11 +25,11 @@
 - `2026-12-30T02:51` `57e11a45` — Add 1 new verified result (1881 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
-- `2026-12-30T06:13` `82794efd` — feat(Mathoverflow/229878): Primes one more than an integer with prime factors in a fixed finite set (#12537)
-- `2026-12-30T03:54` `8ff88e48` — feat(Mathoverflow/220902): Formalize the infinitude question for primes of the form an odd square minus an odd
-- `2026-12-30T03:54` `91858bf8` — feat(Mathoverflow/334687): Formalize the divisibility questions for binary digits interpreted in base three (#
-- `2026-12-30T03:54` `2693d4a4` — feat(Mathoverflow/383481): Formalize the question on primes with small multiplicative order of two (#12522)
-- `2026-12-30T03:53` `a0aa0235` — feat(Mathoverflow/503999): Formalize the conjecture on palindromic products of consecutive primes (#12516)
+- `2026-12-30T10:37` `384a0d0e` — feat(Palomar): link PALOMAR-2026-12-18-000108 (Erdos52.erdos_52) (#11595)
+- `2026-12-30T10:16` `579966ed` — docs: document AI contribution labels and GitHub disclosures (#11052)
+- `2026-12-30T09:42` `01df0ba2` — feat(ErdosProblems/60): link formal disproof of Erdos60.erdos_60 (#9348)
+- `2026-12-30T07:28` `3eab762c` — chore(ErdosProblems/212): link the Palomar entry for `erdos_212` (#11355)
+- `2026-12-30T06:14` `3194f260` — feat(Mathoverflow/418927): formalize the question on totients dividing sums of divisors (#12528)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
@@ -60,11 +60,11 @@
 - `2026-12-15T07:46` `d8a83e95` — Merge pull request #9 from openai/codex/update-12-14
 
 ### Meta FAIR Atlas-Lean (`https://github.com/facebookresearch/atlas-lean`)
-- `2026-12-23T12:54` `59c15124` — Merge pull request #56569 from facebookresearch/atlas-expand/theory-of-ordered-origami-planes-is--c9302a
-- `2026-12-23T12:54` `ea53beec` — Merge pull request #50209 from facebookresearch/charlesarnal/returnable-first-component-procurement
-- `2026-12-23T12:54` `8749397d` — Merge pull request #50858 from facebookresearch/charlesarnal/batched-polarity-mean-identification
-- `2026-12-23T12:54` `b2831d53` — Merge pull request #50735 from facebookresearch/charlesarnal/count-hidden-degree-two-and-degree-four-closed-po
-- `2026-12-23T12:54` `f8cce6fb` — Merge pull request #54333 from facebookresearch/atlas/ddh-fails-small-prime-factor-af_2091b96238bd9afe0902a9ce
+- `2026-12-29T13:01` `7c953a04` — Merge 1 changes onto 227f0c400d63
+- `2026-12-29T12:32` `227f0c40` — Merge 1 changes onto 6d6c1db8ddec
+- `2026-12-29T12:32` `6d6c1db8` — Merge 1 changes onto 82af71227750
+- `2026-12-29T12:32` `82af7122` — Merge 1 changes onto 5edefe94b724
+- `2026-12-29T12:32` `5edefe94` — Merge 1 changes onto 4fd7dadd9a90
 
 ### Left to Solve Lean Open Problems (`https://github.com/DanielZagaynov/lean-open-problems`)
 - `2026-11-30T10:38` `d9e39034` — Showcase sync: 338 new proof(s), statuses updated
