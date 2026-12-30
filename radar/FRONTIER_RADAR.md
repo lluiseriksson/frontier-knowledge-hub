@@ -1,6 +1,6 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-30 12:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `6`
+- **Updated:** `2026-12-30 14:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `4`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
@@ -60,11 +60,11 @@
 - `2026-12-15T07:46` `d8a83e95` — Merge pull request #9 from openai/codex/update-12-14
 
 ### Meta FAIR Atlas-Lean (`https://github.com/facebookresearch/atlas-lean`)
-- `2026-12-29T13:01` `7c953a04` — Merge 1 changes onto 227f0c400d63
-- `2026-12-29T12:32` `227f0c40` — Merge 1 changes onto 6d6c1db8ddec
-- `2026-12-29T12:32` `6d6c1db8` — Merge 1 changes onto 82af71227750
-- `2026-12-29T12:32` `82af7122` — Merge 1 changes onto 5edefe94b724
-- `2026-12-29T12:32` `5edefe94` — Merge 1 changes onto 4fd7dadd9a90
+- `2026-12-30T06:32` `708a9271` — Merge 1 changes onto ae58a2d01679
+- `2026-12-30T06:32` `ae58a2d0` — Merge 1 changes onto 1f98d6d526d6
+- `2026-12-30T06:32` `1f98d6d5` — Merge 1 changes onto b51f9af78ace
+- `2026-12-30T06:32` `b51f9af7` — Merge 1 changes onto be62d821993f
+- `2026-12-30T04:10` `be62d821` — Merge 1 changes onto 83d34239f982
 
 ### Left to Solve Lean Open Problems (`https://github.com/DanielZagaynov/lean-open-problems`)
 - `2026-11-30T10:38` `d9e39034` — Showcase sync: 338 new proof(s), statuses updated
@@ -81,28 +81,4 @@
 - `2026-11-30T16:21` `98047bee` — create_markets.py: a market without its problem doesn't stop the run
 
 ## 2. Filtered arXiv Frontier Submissions (Latest 25 Matches)
-- `2026-12-29` **[2612.47190v1](https://arxiv.org/abs/2612.47190v1)** — Achieving fairness with hard constraints in scheduling, matching, and matroid intersection *[matroid]*
-- `2026-12-29` **[2612.47189v1](https://arxiv.org/abs/2612.47189v1)** — Wall Crossing and Refined Kontsevich-Soibelman Operator *[conjecture]*
-- `2026-12-29` **[2612.47183v1](https://arxiv.org/abs/2612.47183v1)** — Quantum Simulation of Heavy Element Chemistry with the X2C Hamiltonian *[quantum]*
-- `2026-12-29` **[2612.47182v1](https://arxiv.org/abs/2612.47182v1)** — New Characterization of the Minimum Distance of Matrix-Product Codes and Related Quantum Error-Correcting Codes *[quantum]*
-- `2026-12-29` **[2612.47180v1](https://arxiv.org/abs/2612.47180v1)** — Products of Rectangular Macdonald Polynomials *[conjecture]*
-- `2026-12-29` **[2612.47171v1](https://arxiv.org/abs/2612.47171v1)** — Elliptic cohomology at the M2-M5 intersection *[extremal]*
-- `2026-12-29` **[2612.47159v1](https://arxiv.org/abs/2612.47159v1)** — The generic splitting type and Terao's conjecture for arrangements of at most twenty lines *[discrepancy, conjecture]*
-- `2026-12-29` **[2612.47156v1](https://arxiv.org/abs/2612.47156v1)** — PhaseRetrieval: a Lean 4 library *[lean 4, formalization]*
-- `2026-12-29` **[2612.47149v1](https://arxiv.org/abs/2612.47149v1)** — Weak majorization and sharp commutator inequalities for powers of positive operators *[conjecture]*
-- `2026-12-29` **[2612.47148v1](https://arxiv.org/abs/2612.47148v1)** — Which Noise Levels Matter in Diffusion on Discrete Data? Learning and Sampling via Log-Sobolev Inequalities *[sobolev]*
-- `2026-12-29` **[2612.47144v1](https://arxiv.org/abs/2612.47144v1)** — Query-Optimal Simulation of Non-Unitary Dynamics with Noncommuting Transport and Dissipation via Passive Quantum Feedback *[quantum]*
-- `2026-12-29` **[2612.47143v1](https://arxiv.org/abs/2612.47143v1)** — Counting elliptic curves over $\mathbb{Q}$ with prescribed torsion by discriminant and conductor *[conjecture]*
-- `2026-12-29` **[2612.47142v1](https://arxiv.org/abs/2612.47142v1)** — Uniform functional inequalities, Wasserstein and entropic contraction for Langevin diffusion without global dissipativity *[sobolev, poincaré]*
-- `2026-12-29` **[2612.47141v1](https://arxiv.org/abs/2612.47141v1)** — Exact multiplicativity under conjugate pairing: $\mathsf{QMA}(k)$ parallel repetition, channel norms, and entanglement *[conjecture]*
-- `2026-12-29` **[2612.47138v1](https://arxiv.org/abs/2612.47138v1)** — Projective Quantum Phase Estimation and Corresponding Fault Tolerant Cost *[quantum]*
-- `2026-12-29` **[2612.47129v1](https://arxiv.org/abs/2612.47129v1)** — Landau singularities of celestial amplitudes *[yang-mills]*
-- `2026-12-29` **[2612.47112v1](https://arxiv.org/abs/2612.47112v1)** — The Five-Loop Cusp Anomalous Dimension in Planar N=4 Super Yang-Mills Theory *[yang-mills]*
-- `2026-12-29` **[2612.47089v1](https://arxiv.org/abs/2612.47089v1)** — Approximation and power gains on weighted projective lines *[conjecture, extremal]*
-- `2026-12-29` **[2612.47071v1](https://arxiv.org/abs/2612.47071v1)** — Exponential Predictive Advantage of Qubits over Bits *[quantum]*
-- `2026-12-29` **[2612.47054v1](https://arxiv.org/abs/2612.47054v1)** — An $n^{O(\log\log n)}$-Time Algorithm for Strongly Regular Graph Isomorphism *[conjecture]*
-- `2026-12-29` **[2612.47014v1](https://arxiv.org/abs/2612.47014v1)** — Higgsless Argyres-Douglas SCFTs and non-rational VOAs *[conjecture]*
-- `2026-12-29` **[2612.47012v1](https://arxiv.org/abs/2612.47012v1)** — Four-point correlators with a double-particle operator from bubbling geometries *[yang-mills]*
-- `2026-12-29` **[2612.47010v1](https://arxiv.org/abs/2612.47010v1)** — Holograms of matrix configurations *[quantum, conjecture]*
-- `2026-12-29` **[2612.47008v1](https://arxiv.org/abs/2612.47008v1)** — Parallel Entanglement Buffering with Staged Purification for Quantum Networks *[quantum]*
-- `2026-12-29` **[2612.47007v1](https://arxiv.org/abs/2612.47007v1)** — Cyclic Noncommutative Two-Valued Groups and Non-Backtracking Walks on Graphene and Fullerenes *[conjecture]*
+- `` **[ERR]()** — arXiv fetch error: The read operation timed out *[]*
