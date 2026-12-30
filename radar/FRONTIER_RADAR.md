@@ -1,6 +1,6 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-30 06:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `25`
+- **Updated:** `2026-12-30 08:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `5`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
@@ -25,11 +25,11 @@
 - `2026-12-30T02:51` `57e11a45` — Add 1 new verified result (1881 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
-- `2026-12-29T11:39` `53841f2d` — test(OEIS): relate A101779 to prime tuples and A103151 to weak Goldbach (#10997)
-- `2026-12-29T11:39` `d9d93acd` — feat(OEIS): give short proofs for A100434, A103311 and A103425 (#10996)
-- `2026-12-29T11:39` `f07b3003` — fix(Util): report missing module docstrings in source order (#10926)
-- `2026-12-29T11:39` `b663546e` — fix(Wikipedia/ModularityConjecture): use cusp width 1 and minimal-model L-function coefficients (#10924)
-- `2026-12-29T11:39` `de33c7b4` — feat(Wikipedia/LonelyRunnerConjecture): up to ten runners (n <= 9) (#10839)
+- `2026-12-29T14:21` `ba190105` — feat(Mathoverflow/510668): formalize irrationality of the sum of absolute sine powers (#12336)
+- `2026-12-29T14:21` `ccf9d7df` — feat(Mathoverflow/519638): formalize partitioning unit fractions into additive triples (#12334)
+- `2026-12-29T14:20` `ebd85626` — feat(Mathoverflow/501356): formalize sums of primes with square indices (#12335)
+- `2026-12-29T14:20` `692e46ae` — feat(Mathoverflow/500007): formalize non-Wieferich primes in general arithmetic progressions (#12332)
+- `2026-12-29T14:20` `1be5aa6d` — feat(Mathoverflow/508497): formalize multiplicative orders modulo differences of prime powers (#12321)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
