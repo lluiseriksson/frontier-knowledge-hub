@@ -1,5 +1,5 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-30 00:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **Updated:** `2026-12-30 02:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
 - **New items detected this sweep:** `6`
 
 ## 1. Tracked Frontier GitHub Repositories
@@ -18,18 +18,18 @@
 - `2026-12-12T00:21` `3095af08` — Add verified solve orozco-autonomous-4a-third
 
 ### Kolin Huang Open Math Results (`https://github.com/kolinhuang0427/open-math-results`)
+- `2026-12-30T02:07` `def2aa2d` — Add 2 new verified results (1880 total)
+- `2026-12-30T01:21` `d3a10178` — Add 3 new verified results (1878 total)
+- `2026-12-30T00:31` `bfccf93b` — Add 1 new verified result (1875 total)
 - `2026-12-29T23:46` `6611dfa2` — Add 1 new verified result (1874 total)
 - `2026-12-29T23:01` `4d35ac08` — Add 8 new verified results (1873 total)
-- `2026-12-29T22:11` `4d33b057` — Add 1 new verified result (1865 total)
-- `2026-12-29T21:27` `8715dd2b` — Add 9 new verified results (1864 total)
-- `2026-12-29T20:35` `6d4ddf55` — Add 1 new verified result (1855 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
-- `2026-12-29T11:33` `e6db13a9` — feat(Wikipedia): irrationality of the Kepler–Bouwkamp constant (#11615)
-- `2026-12-29T11:33` `cad935bf` — feat(Wikipedia): Hamiltonicity of zero-symmetric graphs (#11614)
-- `2026-12-29T11:33` `448da255` — feat(Wikipedia): first-row periods of Laver tables (#11612)
-- `2026-12-29T11:33` `65236b27` — feat(Wikipedia): separating words problem (#11611)
-- `2026-12-29T11:33` `1bd94f22` — feat(Palomar): link PALOMAR-2026-12-23-000111 (WrittenOnTheWallII 3, 6, 60, 62, 87, 88, 90, 132, 210, 214) (#1
+- `2026-12-29T11:38` `afa871bc` — feat(ErdosProblems/174): state the tensor criterion and correct the LRW conjecture (#10580)
+- `2026-12-29T11:38` `9592fe83` — fix(ErdosProblems/142): record the logarithmic bound for progression-free sets (#10565)
+- `2026-12-29T11:38` `764809d9` — fix(ErdosProblems/143): `erdos_143.parts.ii` is false (#10545)
+- `2026-12-29T11:38` `c56f9297` — feat(GreensOpenProblems/21): mark Rado's Boundedness Conjecture as disproven. (#10543)
+- `2026-12-29T11:38` `859b1d92` — feat(Millennium/BSD): add the original BSD partial Euler product asymptotic and Goldfeld's theorem (#9714)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
@@ -81,28 +81,4 @@
 - `2026-11-30T16:21` `98047bee` — create_markets.py: a market without its problem doesn't stop the run
 
 ## 2. Filtered arXiv Frontier Submissions (Latest 25 Matches)
-- `2026-12-28` **[2612.45379v1](https://arxiv.org/abs/2612.45379v1)** — Arbitrated quantum digital signature based on a secret sharing protocol *[secret sharing, quantum]*
-- `2026-12-28` **[2612.45378v1](https://arxiv.org/abs/2612.45378v1)** — A New Exactly Solvable Model of a Linear Harmonic Oscillator with Position-Dependent Mass and a Limiting Relation between Laguerre and Hermite Polynomials *[quantum]*
-- `2026-12-28` **[2612.45375v1](https://arxiv.org/abs/2612.45375v1)** — On the Cubic Moment of Hardy's Function *[hardy]*
-- `2026-12-28` **[2612.45367v1](https://arxiv.org/abs/2612.45367v1)** — Domain Walls and Dynamical Chern-Simons Levels in Adjusted Higher Gauge Theory *[yang-mills]*
-- `2026-12-28` **[2612.45366v1](https://arxiv.org/abs/2612.45366v1)** — Motion of primitive coherent configurations *[conjecture]*
-- `2026-12-28` **[2612.45360v1](https://arxiv.org/abs/2612.45360v1)** — Emergence of Programmable Hydrodynamics from Qubit Decoherence *[quantum]*
-- `2026-12-28` **[2612.45347v1](https://arxiv.org/abs/2612.45347v1)** — The $R$-matrix for Nazarov-Sklyanin Lax operators *[quantum]*
-- `2026-12-28` **[2612.45344v1](https://arxiv.org/abs/2612.45344v1)** — Whittaker coefficients of cuspidal representations of $G_2$ *[conjecture]*
-- `2026-12-28` **[2612.45339v1](https://arxiv.org/abs/2612.45339v1)** — Fast Learning Requires Good Memory, Even Quantum Memory: A Tight Time-Space Lower Bound for Parity Learning *[quantum]*
-- `2026-12-28` **[2612.45332v1](https://arxiv.org/abs/2612.45332v1)** — Local Refinements of Spectral Bounds for $K_{2,t}$-Free and Induced $K_{1,t}$-Free Graphs *[extremal]*
-- `2026-12-28` **[2612.45326v1](https://arxiv.org/abs/2612.45326v1)** — Equal positive critical values for the contact process on a supercritical Galton-Watson tree *[conjecture]*
-- `2026-12-28` **[2612.45321v1](https://arxiv.org/abs/2612.45321v1)** — The Maximum Purity Conjecture for Absolutely PPT States *[conjecture]*
-- `2026-12-28` **[2612.45314v1](https://arxiv.org/abs/2612.45314v1)** — An irreducible Markov chain on most parsimonious reversal sorting scenarios with large Metropolis--Hastings ratio *[conjecture]*
-- `2026-12-28` **[2612.45311v1](https://arxiv.org/abs/2612.45311v1)** — Geometric Resummation, Coherent Krylov Return, and Non-Gaussian Correlations in a Gauge-Invariant Chiral-Current Ensemble *[quantum]*
-- `2026-12-28` **[2612.45309v1](https://arxiv.org/abs/2612.45309v1)** — The Weight of Three Flags *[conjecture]*
-- `2026-12-28` **[2612.45289v1](https://arxiv.org/abs/2612.45289v1)** — The Single-Trace Structure of the Strongly Coupled Infinite-$N$ BMN Ground State *[quantum]*
-- `2026-12-28` **[2612.45285v1](https://arxiv.org/abs/2612.45285v1)** — Multi-joining Quench via Inhomogeneous State Preparation and Time Evolution *[quantum]*
-- `2026-12-28` **[2612.45283v1](https://arxiv.org/abs/2612.45283v1)** — MonSobel: Quantum-Assisted Sobel Edge Detection on NISQ Hardware *[quantum]*
-- `2026-12-28` **[2612.45275v1](https://arxiv.org/abs/2612.45275v1)** — Extremal permanents of regular matrices, symmetric designs and girth *[permanent, extremal]*
-- `2026-12-28` **[2612.45274v1](https://arxiv.org/abs/2612.45274v1)** — Filling punctures in quantum Teichmüller theory *[quantum]*
-- `2026-12-28` **[2612.45270v1](https://arxiv.org/abs/2612.45270v1)** — Perfect matchings in quadrilateral-free graphs and graphs with cyclic structure *[permanent, conjecture, extremal]*
-- `2026-12-28` **[2612.45264v1](https://arxiv.org/abs/2612.45264v1)** — Quantum thermometry, geometric quantum speed limits, and nonlinear qubits *[quantum]*
-- `2026-12-28` **[2612.45260v1](https://arxiv.org/abs/2612.45260v1)** — Poincaré polynomials of smooth Schubert varieties in $\mathrm{SO}(2n)/B$ *[poincaré]*
-- `2026-12-28` **[2612.45257v1](https://arxiv.org/abs/2612.45257v1)** — Partial Accessibility and Nonlocal Magic in Long-Range Spin Systems *[quantum]*
-- `2026-12-28` **[2612.45253v1](https://arxiv.org/abs/2612.45253v1)** — Correlators in Two Holographic Ensembles *[quantum]*
+- `` **[ERR]()** — arXiv fetch error: HTTP Error 429: Unknown Error *[]*
