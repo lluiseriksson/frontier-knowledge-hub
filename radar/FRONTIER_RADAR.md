@@ -1,6 +1,6 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-29 22:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `5`
+- **Updated:** `2026-12-30 00:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `6`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
@@ -18,18 +18,18 @@
 - `2026-12-12T00:21` `3095af08` — Add verified solve orozco-autonomous-4a-third
 
 ### Kolin Huang Open Math Results (`https://github.com/kolinhuang0427/open-math-results`)
+- `2026-12-29T23:46` `6611dfa2` — Add 1 new verified result (1874 total)
+- `2026-12-29T23:01` `4d35ac08` — Add 8 new verified results (1873 total)
+- `2026-12-29T22:11` `4d33b057` — Add 1 new verified result (1865 total)
 - `2026-12-29T21:27` `8715dd2b` — Add 9 new verified results (1864 total)
 - `2026-12-29T20:35` `6d4ddf55` — Add 1 new verified result (1855 total)
-- `2026-12-29T19:51` `a33debc2` — Add 6 new verified results (1854 total)
-- `2026-12-29T19:00` `15f8f00c` — Add 3 new verified results (1848 total)
-- `2026-12-29T18:15` `e9678550` — Add 1 new verified result (1845 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
-- `2026-12-29T11:32` `6c60b83a` — feat(Kourovka/12_58a): add Problem 12.58(a) (#11550)
-- `2026-12-29T11:32` `0d5bcedb` — feat(Kourovka/11_87): add Problem 11.87 (#11549)
-- `2026-12-29T11:32` `8d5c6aa3` — feat(Kourovka/10_11): add Problem 10.11 (#11548)
-- `2026-12-29T11:32` `da446a37` — feat(Kourovka/8_72): add Problem 8.72 (#11547)
-- `2026-12-29T11:32` `d49f8ec7` — feat(Kourovka/18_40): add Problem 18.40 (#11545)
+- `2026-12-29T11:33` `e6db13a9` — feat(Wikipedia): irrationality of the Kepler–Bouwkamp constant (#11615)
+- `2026-12-29T11:33` `cad935bf` — feat(Wikipedia): Hamiltonicity of zero-symmetric graphs (#11614)
+- `2026-12-29T11:33` `448da255` — feat(Wikipedia): first-row periods of Laver tables (#11612)
+- `2026-12-29T11:33` `65236b27` — feat(Wikipedia): separating words problem (#11611)
+- `2026-12-29T11:33` `1bd94f22` — feat(Palomar): link PALOMAR-2026-12-23-000111 (WrittenOnTheWallII 3, 6, 60, 62, 87, 88, 90, 132, 210, 214) (#1
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
