@@ -1,6 +1,6 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-31 00:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `1`
+- **Updated:** `2026-12-31 02:10 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `27`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
@@ -18,11 +18,11 @@
 - `2026-12-12T00:21` `3095af08` — Add verified solve orozco-autonomous-4a-third
 
 ### Kolin Huang Open Math Results (`https://github.com/kolinhuang0427/open-math-results`)
+- `2026-12-31T01:41` `ed5cf2ae` — Add 1 new verified result (1917 total)
+- `2026-12-31T00:50` `706af83c` — Add 1 new verified result (1916 total)
 - `2026-12-30T23:16` `6cb130fb` — Add 1 new verified result (1915 total)
 - `2026-12-30T18:26` `853b6751` — Add 1 new verified result (1914 total)
 - `2026-12-30T17:36` `5fe75141` — Add 11 new verified results (1913 total)
-- `2026-12-30T16:51` `747ad033` — Add 16 new verified results (1902 total)
-- `2026-12-30T06:00` `bbd14feb` — Add 1 new verified result (1886 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
 - `2026-12-30T10:37` `384a0d0e` — feat(Palomar): link PALOMAR-2026-12-18-000108 (Erdos52.erdos_52) (#11595)
@@ -81,28 +81,28 @@
 - `2026-11-30T16:21` `98047bee` — create_markets.py: a market without its problem doesn't stop the run
 
 ## 2. Filtered arXiv Frontier Submissions (Latest 25 Matches)
-- `2026-12-29` **[2612.47189v1](https://arxiv.org/abs/2612.47189v1)** — Wall Crossing and Refined Kontsevich-Soibelman Operator *[conjecture]*
-- `2026-12-29` **[2612.47190v1](https://arxiv.org/abs/2612.47190v1)** — Achieving fairness with hard constraints in scheduling, matching, and matroid intersection *[matroid]*
-- `2026-12-29` **[2612.47183v1](https://arxiv.org/abs/2612.47183v1)** — Quantum Simulation of Heavy Element Chemistry with the X2C Hamiltonian *[quantum]*
-- `2026-12-29` **[2612.47182v1](https://arxiv.org/abs/2612.47182v1)** — New Characterization of the Minimum Distance of Matrix-Product Codes and Related Quantum Error-Correcting Codes *[quantum]*
-- `2026-12-29` **[2612.47180v1](https://arxiv.org/abs/2612.47180v1)** — Products of Rectangular Macdonald Polynomials *[conjecture]*
-- `2026-12-29` **[2612.47171v1](https://arxiv.org/abs/2612.47171v1)** — Elliptic cohomology at the M2-M5 intersection *[extremal]*
-- `2026-12-29` **[2612.47159v1](https://arxiv.org/abs/2612.47159v1)** — The generic splitting type and Terao's conjecture for arrangements of at most twenty lines *[discrepancy, conjecture]*
-- `2026-12-29` **[2612.47156v1](https://arxiv.org/abs/2612.47156v1)** — PhaseRetrieval: a Lean 4 library *[lean 4, formalization]*
-- `2026-12-29` **[2612.47149v1](https://arxiv.org/abs/2612.47149v1)** — Weak majorization and sharp commutator inequalities for powers of positive operators *[conjecture]*
-- `2026-12-29` **[2612.47148v1](https://arxiv.org/abs/2612.47148v1)** — Which Noise Levels Matter in Diffusion on Discrete Data? Learning and Sampling via Log-Sobolev Inequalities *[sobolev]*
-- `2026-12-29` **[2612.47144v1](https://arxiv.org/abs/2612.47144v1)** — Query-Optimal Simulation of Non-Unitary Dynamics with Noncommuting Transport and Dissipation via Passive Quantum Feedback *[quantum]*
-- `2026-12-29` **[2612.47143v1](https://arxiv.org/abs/2612.47143v1)** — Counting elliptic curves over $\mathbb{Q}$ with prescribed torsion by discriminant and conductor *[conjecture]*
-- `2026-12-29` **[2612.47142v1](https://arxiv.org/abs/2612.47142v1)** — Uniform functional inequalities, Wasserstein and entropic contraction for Langevin diffusion without global dissipativity *[sobolev, poincaré]*
-- `2026-12-29` **[2612.47141v1](https://arxiv.org/abs/2612.47141v1)** — Exact multiplicativity under conjugate pairing: $\mathsf{QMA}(k)$ parallel repetition, channel norms, and entanglement *[conjecture]*
-- `2026-12-29` **[2612.47138v1](https://arxiv.org/abs/2612.47138v1)** — Projective Quantum Phase Estimation and Corresponding Fault Tolerant Cost *[quantum]*
-- `2026-12-29` **[2612.47129v1](https://arxiv.org/abs/2612.47129v1)** — Landau singularities of celestial amplitudes *[yang-mills]*
-- `2026-12-29` **[2612.47112v1](https://arxiv.org/abs/2612.47112v1)** — The Five-Loop Cusp Anomalous Dimension in Planar N=4 Super Yang-Mills Theory *[yang-mills]*
-- `2026-12-29` **[2612.47089v1](https://arxiv.org/abs/2612.47089v1)** — Approximation and power gains on weighted projective lines *[conjecture, extremal]*
-- `2026-12-29` **[2612.47071v1](https://arxiv.org/abs/2612.47071v1)** — Exponential Predictive Advantage of Qubits over Bits *[quantum]*
-- `2026-12-29` **[2612.47054v1](https://arxiv.org/abs/2612.47054v1)** — An $n^{O(\log\log n)}$-Time Algorithm for Strongly Regular Graph Isomorphism *[conjecture]*
-- `2026-12-29` **[2612.47014v1](https://arxiv.org/abs/2612.47014v1)** — Higgsless Argyres-Douglas SCFTs and non-rational VOAs *[conjecture]*
-- `2026-12-29` **[2612.47012v1](https://arxiv.org/abs/2612.47012v1)** — Four-point correlators with a double-particle operator from bubbling geometries *[yang-mills]*
-- `2026-12-29` **[2612.47010v1](https://arxiv.org/abs/2612.47010v1)** — Holograms of matrix configurations *[quantum, conjecture]*
-- `2026-12-29` **[2612.47008v1](https://arxiv.org/abs/2612.47008v1)** — Parallel Entanglement Buffering with Staged Purification for Quantum Networks *[quantum]*
-- `2026-12-29` **[2612.47007v1](https://arxiv.org/abs/2612.47007v1)** — Cyclic Noncommutative Two-Valued Groups and Non-Backtracking Walks on Graphene and Fullerenes *[conjecture]*
+- `2026-12-30` **[2612.47754v1](https://arxiv.org/abs/2612.47754v1)** — Tight Bounds and Extremal Structures for the Maximum Linear Arrangement of Bicyclic Graphs *[extremal]*
+- `2026-12-30` **[2612.47748v1](https://arxiv.org/abs/2612.47748v1)** — Neural Calibration of Priors for Circuit-Level Quantum LDPC Decoding *[quantum]*
+- `2026-12-30` **[2612.47671v1](https://arxiv.org/abs/2612.47671v1)** — Exotic Aharonov-Bohm caging, stable multicellularity and coexisting topological modes from hidden symmetries *[quantum]*
+- `2026-12-30` **[2612.47665v1](https://arxiv.org/abs/2612.47665v1)** — The splitting variety of the bichain $3_n$ *[conjecture]*
+- `2026-12-30` **[2612.47663v1](https://arxiv.org/abs/2612.47663v1)** — Single forbidden mixed graphs whose Turán density coefficients have prescribed algebraic degree *[turán]*
+- `2026-12-30` **[2612.47644v1](https://arxiv.org/abs/2612.47644v1)** — Stability of invariant measures for the stochastic Navier-Stokes equations in unbounded domains *[sobolev]*
+- `2026-12-30` **[2612.47638v1](https://arxiv.org/abs/2612.47638v1)** — Experimental observation of the operational quantum speed limit *[quantum]*
+- `2026-12-30` **[2612.47631v1](https://arxiv.org/abs/2612.47631v1)** — Intrinsic BBM formulas and the Rademacher property *[sobolev]*
+- `2026-12-30` **[2612.47623v1](https://arxiv.org/abs/2612.47623v1)** — A Cycle-Level Simulator for FTQC Architecture Exploration *[quantum]*
+- `2026-12-30` **[2612.47614v1](https://arxiv.org/abs/2612.47614v1)** — Maximal independent sets in $k$-connected graphs with a given matching number *[extremal]*
+- `2026-12-30` **[2612.47574v1](https://arxiv.org/abs/2612.47574v1)** — Quantum Key Distribution with Time-Bin Entangled Photon Pairs from Quantum Dots *[quantum]*
+- `2026-12-30` **[2612.47572v1](https://arxiv.org/abs/2612.47572v1)** — Exact realization of quantum natural gradient descent by directly measuring the quantum Fisher information matrix *[quantum]*
+- `2026-12-30` **[2612.47564v1](https://arxiv.org/abs/2612.47564v1)** — Concurrence and nonlocality relation for different Bell inequalities *[quantum]*
+- `2026-12-30` **[2612.47545v1](https://arxiv.org/abs/2612.47545v1)** — A scheme for measurement-based mixed-boundary punctures on the toric code *[quantum]*
+- `2026-12-30` **[2612.47533v1](https://arxiv.org/abs/2612.47533v1)** — The Magic Hierarchy Collapses *[quantum]*
+- `2026-12-30` **[2612.47521v1](https://arxiv.org/abs/2612.47521v1)** — Nanoscale gradient imaging of a magnetic tip with a single spin in diamond *[quantum]*
+- `2026-12-30` **[2612.47519v1](https://arxiv.org/abs/2612.47519v1)** — Milliken's theorem for trees with boring extensions *[ramsey]*
+- `2026-12-30` **[2612.47518v1](https://arxiv.org/abs/2612.47518v1)** — Edge-Isoperimetric Extremizers and Minimum Extra Edge-Cuts in the Hypercube *[conjecture, extremal]*
+- `2026-12-30` **[2612.47504v1](https://arxiv.org/abs/2612.47504v1)** — A General Formula for Quantum Capacity of Quantum Channels via Information-Spectrum Methods *[quantum]*
+- `2026-12-30` **[2612.47500v1](https://arxiv.org/abs/2612.47500v1)** — Output-sensitive quantum query complexity of calculating Pareto fronts in posets *[quantum]*
+- `2026-12-29` **[2612.47485v1](https://arxiv.org/abs/2612.47485v1)** — Unit $p$-norm vector flows, integer flows and circular flows *[conjecture]*
+- `2026-12-29` **[2612.47480v1](https://arxiv.org/abs/2612.47480v1)** — Open-quantum-system theory of superradiant crossovers in solid-state emitter arrays *[quantum]*
+- `2026-12-29` **[2612.47476v1](https://arxiv.org/abs/2612.47476v1)** — Low Depth Quantum Circuits are Gate Set Dependent *[quantum]*
+- `2026-12-29` **[2612.47472v1](https://arxiv.org/abs/2612.47472v1)** — Superconvergent Supersymmetric Quantum Mechanics: Hamiltonian Twists, Finite Orders and Analytic Continuation *[quantum]*
+- `2026-12-29` **[2612.47470v1](https://arxiv.org/abs/2612.47470v1)** — Scalable Quantum Feature Mapping for Predictive Analytics and Risk Intelligence in Healthcare *[quantum]*
