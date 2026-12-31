@@ -1,6 +1,6 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-31 10:13 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `4`
+- **Updated:** `2026-12-31 14:13 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `3`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
@@ -60,11 +60,11 @@
 - `2026-12-15T07:46` `d8a83e95` — Merge pull request #9 from openai/codex/update-12-14
 
 ### Meta FAIR Atlas-Lean (`https://github.com/facebookresearch/atlas-lean`)
-- `2026-12-30T06:32` `708a9271` — Merge 1 changes onto ae58a2d01679
-- `2026-12-30T06:32` `ae58a2d0` — Merge 1 changes onto 1f98d6d526d6
-- `2026-12-30T06:32` `1f98d6d5` — Merge 1 changes onto b51f9af78ace
-- `2026-12-30T06:32` `b51f9af7` — Merge 1 changes onto be62d821993f
-- `2026-12-30T04:10` `be62d821` — Merge 1 changes onto 83d34239f982
+- `2026-12-31T01:07` `35cb73ac` — Merge 1 changes onto 1ad88ce2da3f
+- `2026-12-31T01:07` `1ad88ce2` — Merge 1 changes onto 77a00fe22ab0
+- `2026-12-31T01:07` `77a00fe2` — Merge 1 changes onto 08d57428d804
+- `2026-12-31T01:05` `08d57428` — Merge 1 changes onto 3416581b8880
+- `2026-12-30T19:26` `3416581b` — Merge 1 changes onto b92bbacb503a
 
 ### Left to Solve Lean Open Problems (`https://github.com/DanielZagaynov/lean-open-problems`)
 - `2026-11-30T10:38` `d9e39034` — Showcase sync: 338 new proof(s), statuses updated
