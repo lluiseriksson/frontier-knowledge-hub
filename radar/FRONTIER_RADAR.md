@@ -1,14 +1,14 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-31 08:13 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `5`
+- **Updated:** `2026-12-31 10:13 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `4`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
-- `2026-12-30T16:30` `fb28f7ff` — Merge #1708: 117a: improve lower bound to 1.145209* ([Tit2026-117a])
-- `2026-12-30T16:29` `35c2eab7` — Merge #1707: 89e: improve upper bound to 0.6125377816 * 2^-27* ([Kin2026c-89e])
-- `2026-12-30T16:29` `7ab824db` — Merge #1706: 84a: improve lower bound to 1.048048066* [Col2026-84a]
-- `2026-12-30T16:29` `2ea808bc` — Merge #1705: 109a: raise the proposed planar Euclidean MST lower bound to 0.644851684142758830*
-- `2026-12-30T16:29` `7ced466c` — Merge #1704: 1c: upper bound 0.410742* via signed arc masses and an annular term [Xu2026-1c]
+- `2026-12-31T09:15` `da7d0d05` — MAINTENANCE.md: record #1728, merged after the triage snapshot
+- `2026-12-31T09:14` `f2d123d8` — Merge #1728: 13a: lower bound 0.244600* and upper bound 0.2473294827*
+- `2026-12-31T09:13` `bb71567a` — MAINTENANCE.md: unbold #1709 and #1715 so held_numbers() stops parking them
+- `2026-12-31T09:11` `dffb4e7f` — MAINTENANCE.md: record the 31 December pass in the deferred queue
+- `2026-12-31T09:07` `9cc81115` — 13a: improved bounds 0.244600* [dW2026-13aL] and 0.2473294827* [dW2026-13aR4]
 
 ### LuminaBench Solved Conjectures (`https://github.com/LuminaBench/solved-conjectures`)
 - `2026-12-25T21:30` `f19616e1` — Add verified solve midpoint-gamma-gap
