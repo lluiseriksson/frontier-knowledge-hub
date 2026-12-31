@@ -1,6 +1,6 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-31 14:13 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `3`
+- **Updated:** `2026-12-31 16:13 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `5`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
@@ -18,11 +18,11 @@
 - `2026-12-12T00:21` `3095af08` — Add verified solve orozco-autonomous-4a-third
 
 ### Kolin Huang Open Math Results (`https://github.com/kolinhuang0427/open-math-results`)
+- `2026-12-31T16:03` `9e38b0df` — Add 26 new verified results (1976 total)
 - `2026-12-31T05:50` `0d41d1a8` — Add 5 new verified results (1950 total)
 - `2026-12-31T05:01` `bc29ed2d` — Add 25 new verified results (1945 total)
 - `2026-12-31T02:30` `90b4e104` — Add 3 new verified results (1920 total)
 - `2026-12-31T01:41` `ed5cf2ae` — Add 1 new verified result (1917 total)
-- `2026-12-31T00:50` `706af83c` — Add 1 new verified result (1916 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
 - `2026-12-30T10:37` `384a0d0e` — feat(Palomar): link PALOMAR-2026-12-18-000108 (Erdos52.erdos_52) (#11595)
@@ -60,11 +60,11 @@
 - `2026-12-15T07:46` `d8a83e95` — Merge pull request #9 from openai/codex/update-12-14
 
 ### Meta FAIR Atlas-Lean (`https://github.com/facebookresearch/atlas-lean`)
-- `2026-12-31T01:07` `35cb73ac` — Merge 1 changes onto 1ad88ce2da3f
-- `2026-12-31T01:07` `1ad88ce2` — Merge 1 changes onto 77a00fe22ab0
-- `2026-12-31T01:07` `77a00fe2` — Merge 1 changes onto 08d57428d804
-- `2026-12-31T01:05` `08d57428` — Merge 1 changes onto 3416581b8880
-- `2026-12-30T19:26` `3416581b` — Merge 1 changes onto b92bbacb503a
+- `2026-12-31T09:50` `97ec02d0` — Merge 1 changes onto 690e4e0a99f5
+- `2026-12-31T09:50` `690e4e0a` — Merge 1 changes onto 41ce7cbcbbc3
+- `2026-12-31T09:50` `41ce7cbc` — Merge 1 changes onto b44e06ae37e3
+- `2026-12-31T09:50` `b44e06ae` — Merge 1 changes onto e24a7a7b4c42
+- `2026-12-31T09:50` `e24a7a7b` — Merge 1 changes onto d28821bd85bf
 
 ### Left to Solve Lean Open Problems (`https://github.com/DanielZagaynov/lean-open-problems`)
 - `2026-11-30T10:38` `d9e39034` — Showcase sync: 338 new proof(s), statuses updated
