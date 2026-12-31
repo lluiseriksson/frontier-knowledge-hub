@@ -1,6 +1,6 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-31 20:13 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `4`
+- **Updated:** `2026-12-31 22:13 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `5`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
@@ -25,11 +25,11 @@
 - `2026-12-31T01:41` `ed5cf2ae` — Add 1 new verified result (1917 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
-- `2026-12-31T16:55` `55ebacaa` — feat(Kourovka/2_45): formalize Problem 2.45 (finiteness of verbal subgroups for marginal subgroups of finite i
-- `2026-12-31T16:55` `84fc7d94` — feat(Kourovka/11_72): formalize Problem 11.72 (embeddings of countable groups in non-regular varieties) (#1214
-- `2026-12-31T16:55` `d4c0ae4f` — feat(Kourovka/18_54): formalize Kourovka 18.54: Groups equal to the union of conjugates of a proper finite non
-- `2026-12-31T16:55` `43f6999c` — feat(Kourovka/12_88): add Problem 12.88 (#11551)
-- `2026-12-31T16:55` `6e630e14` — feat(Wikipedia/PathPartitionConjecture): formalize the path partition conjecture (#11226)
+- `2026-12-31T16:57` `4a4db6c3` — feat(OpenQuantumProblems/30): formalize asymptotic quantum Birkhoff problem (#12724)
+- `2026-12-31T16:56` `12e94b11` — feat(Arxiv/2612.40025): formalize wild-matching Ramsey growth (#12715)
+- `2026-12-31T16:56` `8ad6fd45` — feat(Arxiv/2612.29788): formalize polynomial numerators for Rajchgot series (#12713)
+- `2026-12-31T16:56` `dbc1e9c8` — feat(WrittenOnTheWallII): add 8 refuted total domination bounds for trees (#10160)
+- `2026-12-31T16:56` `7290469c` — feat(Paper): formalize Chomp and infinite 3D Chomp (#9970)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
