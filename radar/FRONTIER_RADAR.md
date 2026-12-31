@@ -1,6 +1,6 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-31 18:13 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `6`
+- **Updated:** `2026-12-31 20:13 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `4`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
@@ -25,11 +25,11 @@
 - `2026-12-31T01:41` `ed5cf2ae` — Add 1 new verified result (1917 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
-- `2026-12-31T16:55` `7c03ccd3` — feat(Wikipedia/FermatCatalanConjecture): deduce Fermat–Catalan from abc (#10794)
-- `2026-12-31T16:55` `73631a2c` — feat(ErdosProblems): formalize problem 380 and structural results (#6890)
-- `2026-12-31T16:55` `85735af9` — chore(ErdosProblems/801): link the Palomar entry for erdos_801 (#11794)
-- `2026-12-31T16:55` `a9f79f97` — chore(ErdosProblems/305): link the Palomar entry for erdos_305 (#11793)
-- `2026-12-31T16:55` `c22dc323` — chore(ErdosProblems/1214): link the Palomar entry for erdos_1214 (#11787)
+- `2026-12-31T16:55` `55ebacaa` — feat(Kourovka/2_45): formalize Problem 2.45 (finiteness of verbal subgroups for marginal subgroups of finite i
+- `2026-12-31T16:55` `84fc7d94` — feat(Kourovka/11_72): formalize Problem 11.72 (embeddings of countable groups in non-regular varieties) (#1214
+- `2026-12-31T16:55` `d4c0ae4f` — feat(Kourovka/18_54): formalize Kourovka 18.54: Groups equal to the union of conjugates of a proper finite non
+- `2026-12-31T16:55` `43f6999c` — feat(Kourovka/12_88): add Problem 12.88 (#11551)
+- `2026-12-31T16:55` `6e630e14` — feat(Wikipedia/PathPartitionConjecture): formalize the path partition conjecture (#11226)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
