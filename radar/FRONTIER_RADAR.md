@@ -1,14 +1,14 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-31 16:13 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `5`
+- **Updated:** `2026-12-31 18:13 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `6`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
-- `2026-12-31T09:15` `da7d0d05` — MAINTENANCE.md: record #1728, merged after the triage snapshot
-- `2026-12-31T09:14` `f2d123d8` — Merge #1728: 13a: lower bound 0.244600* and upper bound 0.2473294827*
-- `2026-12-31T09:13` `bb71567a` — MAINTENANCE.md: unbold #1709 and #1715 so held_numbers() stops parking them
-- `2026-12-31T09:11` `dffb4e7f` — MAINTENANCE.md: record the 31 December pass in the deferred queue
-- `2026-12-31T09:07` `9cc81115` — 13a: improved bounds 0.244600* [dW2026-13aL] and 0.2473294827* [dW2026-13aR4]
+- `2026-12-31T17:15` `7ae97081` — MAINTENANCE.md: 31 Dec maintainer decisions; 22h progress entry in the standard form
+- `2026-12-31T17:14` `1fab73e2` — Merge #1733: 22h: trefoil pearl number with Klotz's proposal and a lower bound of 14*
+- `2026-12-31T17:13` `b8edc938` — Merge #1722: Create 22h: Pearl necklace number of the trefoil knot
+- `2026-12-31T17:13` `2901188d` — Merge #1715: 22g: consolidate #1684 and #1692 and propose a 3.34* lower bound
+- `2026-12-31T17:12` `6eabcea6` — Merge #1677: 41b: sharp single-Z theorem and matching construction at each sufficiently large fixed gap (Lean,
 
 ### LuminaBench Solved Conjectures (`https://github.com/LuminaBench/solved-conjectures`)
 - `2026-12-25T21:30` `f19616e1` — Add verified solve midpoint-gamma-gap
@@ -25,11 +25,11 @@
 - `2026-12-31T01:41` `ed5cf2ae` — Add 1 new verified result (1917 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
-- `2026-12-30T10:37` `384a0d0e` — feat(Palomar): link PALOMAR-2026-12-18-000108 (Erdos52.erdos_52) (#11595)
-- `2026-12-30T10:16` `579966ed` — docs: document AI contribution labels and GitHub disclosures (#11052)
-- `2026-12-30T09:42` `01df0ba2` — feat(ErdosProblems/60): link formal disproof of Erdos60.erdos_60 (#9348)
-- `2026-12-30T07:28` `3eab762c` — chore(ErdosProblems/212): link the Palomar entry for `erdos_212` (#11355)
-- `2026-12-30T06:14` `3194f260` — feat(Mathoverflow/418927): formalize the question on totients dividing sums of divisors (#12528)
+- `2026-12-31T16:55` `7c03ccd3` — feat(Wikipedia/FermatCatalanConjecture): deduce Fermat–Catalan from abc (#10794)
+- `2026-12-31T16:55` `73631a2c` — feat(ErdosProblems): formalize problem 380 and structural results (#6890)
+- `2026-12-31T16:55` `85735af9` — chore(ErdosProblems/801): link the Palomar entry for erdos_801 (#11794)
+- `2026-12-31T16:55` `a9f79f97` — chore(ErdosProblems/305): link the Palomar entry for erdos_305 (#11793)
+- `2026-12-31T16:55` `c22dc323` — chore(ErdosProblems/1214): link the Palomar entry for erdos_1214 (#11787)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
