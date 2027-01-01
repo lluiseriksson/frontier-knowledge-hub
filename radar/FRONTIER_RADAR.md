@@ -1,6 +1,6 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2027-01-01 02:13 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `25`
+- **Updated:** `2027-01-01 04:13 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `32`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
@@ -18,18 +18,18 @@
 - `2026-12-12T00:21` `3095af08` — Add verified solve orozco-autonomous-4a-third
 
 ### Kolin Huang Open Math Results (`https://github.com/kolinhuang0427/open-math-results`)
+- `2027-01-01T04:06` `fa441097` — Add 7 new verified results (1983 total)
 - `2026-12-31T16:03` `9e38b0df` — Add 26 new verified results (1976 total)
 - `2026-12-31T05:50` `0d41d1a8` — Add 5 new verified results (1950 total)
 - `2026-12-31T05:01` `bc29ed2d` — Add 25 new verified results (1945 total)
 - `2026-12-31T02:30` `90b4e104` — Add 3 new verified results (1920 total)
-- `2026-12-31T01:41` `ed5cf2ae` — Add 1 new verified result (1917 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
-- `2026-12-31T16:57` `e0fc400b` — [Hilbert 17] State the homogeneous quadratic sum-of-squares case (#10207)
-- `2026-12-31T16:57` `3d6c1414` — feat(WrittenOnTheWallII): refute conjecture 389a floor variant (#10203)
-- `2026-12-31T16:57` `a2635d3f` — feat(ErdosProblems/459): prove erdos_459 and upper_tight inline (#9913)
-- `2026-12-31T16:57` `c5f870e9` — feat(ErdosProblems/712): prove erdos_712.variants.limit_exists (#9818)
-- `2026-12-31T16:57` `a3620e9c` — feat(OEIS/391017): Collatz orbits with a new minimum of a product over terms $\\equiv 4... (#9752)
+- `2026-12-31T16:58` `374e25f3` — feat(Wikipedia/OctalGamePeriodicity): formalize Guy's periodicity problem for finite octal games (#11110)
+- `2026-12-31T16:58` `e4c2fc89` — feat(Wikipedia/ThrackleConjecture): formalize Conway's thrackle conjecture (#11103)
+- `2026-12-31T16:58` `9d60c637` — fix(Arxiv/2602.02349): record nonunique minimizing boxes (#11012)
+- `2026-12-31T16:57` `099d2229` — feat(ErdosProblems/263): add harmonic/log perturbation variants (#10724)
+- `2026-12-31T16:57` `f2cedd8d` — fix(OEIS/157237): refute the proposed zero set with a gcd certificate (#10563)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
@@ -81,28 +81,28 @@
 - `2026-11-30T16:21` `98047bee` — create_markets.py: a market without its problem doesn't stop the run
 
 ## 2. Filtered arXiv Frontier Submissions (Latest 25 Matches)
-- `2026-12-31` **[2612.49704v1](https://arxiv.org/abs/2612.49704v1)** — A universal extension of the normalized Jacobi triple product tails *[conjecture]*
-- `2026-12-31` **[2612.49701v1](https://arxiv.org/abs/2612.49701v1)** — A linear bound for cyclability in k-connected k-regular graphs *[conjecture]*
-- `2026-12-31` **[2612.49697v1](https://arxiv.org/abs/2612.49697v1)** — The Schwarzian limit of the hyperbolic quantum rotor *[quantum, formalization]*
-- `2026-12-31` **[2612.49696v1](https://arxiv.org/abs/2612.49696v1)** — A proof of the Burris--Schelp Conjecture *[conjecture]*
-- `2026-12-31` **[2612.49691v1](https://arxiv.org/abs/2612.49691v1)** — A symmetrized $B_2$ Bailey lemma and Rogers--Ramanujan-type identities *[conjecture]*
-- `2026-12-31` **[2612.49686v1](https://arxiv.org/abs/2612.49686v1)** — One Incorrect Guess: Hat-Guessing Games on Arbitrary Linear Orders *[conjecture]*
-- `2026-12-31` **[2612.49678v1](https://arxiv.org/abs/2612.49678v1)** — Improved bounds on selecting the $i$-th largest of $n$ elements for $n \le 32$ *[conjecture]*
-- `2026-12-31` **[2612.49666v1](https://arxiv.org/abs/2612.49666v1)** — Perfect Quantum Encrypted Cloning: Share Dimension and Clifford Realizations *[quantum]*
-- `2026-12-31` **[2612.49654v1](https://arxiv.org/abs/2612.49654v1)** — On the maximal index of $\mathcal K_{t,t}^{-}$-free unbalanced signed graphs of prescribed size *[extremal]*
-- `2026-12-31` **[2612.49649v1](https://arxiv.org/abs/2612.49649v1)** — Separability probability of two-qubit states with a fixed spectrum *[conjecture]*
-- `2026-12-31` **[2612.49608v1](https://arxiv.org/abs/2612.49608v1)** — ultrafastQ: an open-source library for strong-field and attosecond quantum optics *[quantum]*
-- `2026-12-31` **[2612.49592v1](https://arxiv.org/abs/2612.49592v1)** — Certifying a Frozen Dynamic Quantum Circuit with Deferred Corrections in Lean *[quantum]*
-- `2026-12-31` **[2612.49591v1](https://arxiv.org/abs/2612.49591v1)** — Photonic Quantum Computing: Architectures, Error Correction and Applications *[quantum]*
-- `2026-12-31` **[2612.49578v1](https://arxiv.org/abs/2612.49578v1)** — The size of matchings in 1-planar graphs with minimum degree 7 *[conjecture]*
-- `2026-12-31` **[2612.49565v1](https://arxiv.org/abs/2612.49565v1)** — Matching extendability and factor-criticality of primitive strongly regular graphs *[conjecture]*
-- `2026-12-31` **[2612.49542v1](https://arxiv.org/abs/2612.49542v1)** — Infinite WARM graphs II: Critical regime *[conjecture, polya]*
-- `2026-12-31` **[2612.49537v1](https://arxiv.org/abs/2612.49537v1)** — An explicit Fourier-odd Schwartz function on $\R^{2c}$ vanishing on the integral-spin locus *[conjecture]*
-- `2026-12-31` **[2612.49528v1](https://arxiv.org/abs/2612.49528v1)** — Multicycles in matroids, oriented matroids, and valuated matroids *[matroid]*
-- `2026-12-31` **[2612.49524v1](https://arxiv.org/abs/2612.49524v1)** — QU-MERGE: A Unitary Parallel Quantum State Preparation Algorithm *[quantum]*
-- `2026-12-31` **[2612.49523v1](https://arxiv.org/abs/2612.49523v1)** — The bipartite Ramsey number of $K_{t,t}$ is at most $2^{t-(\log_2 t)^2/1000}$ for sufficiently large $t$ *[ramsey]*
-- `2026-12-31` **[2612.49507v1](https://arxiv.org/abs/2612.49507v1)** — A convergence theorem for quantum feedback networks *[quantum]*
-- `2026-12-31` **[2612.49501v1](https://arxiv.org/abs/2612.49501v1)** — Reducing master-clock phase-noise infidelity in quantum processors with a room-temperature sapphire oscillator *[quantum]*
-- `2026-12-30` **[2612.49476v1](https://arxiv.org/abs/2612.49476v1)** — Multi-mode QED for x-ray waveguides with multiple layers of Mössbauer nuclei *[quantum]*
-- `2026-12-30` **[2612.49465v1](https://arxiv.org/abs/2612.49465v1)** — Multiplier interpolation preservers and their boundary traces *[hardy]*
-- `2026-12-30` **[2612.49452v1](https://arxiv.org/abs/2612.49452v1)** — A sharp inequality between permanents and hafnians, and graphs with a given degree sequence *[permanent, hadamard]*
+- `2026-12-31` **[2612.50957v1](https://arxiv.org/abs/2612.50957v1)** — Comparing Hybrid KEM Combiners Across Component Pairs *[quantum]*
+- `2026-12-31` **[2612.50952v1](https://arxiv.org/abs/2612.50952v1)** — Spectral truncations: the compact hypergroup case *[quantum]*
+- `2026-12-31` **[2612.50945v1](https://arxiv.org/abs/2612.50945v1)** — Matching Stability in Balanced Partite Hypergraphs *[conjecture, extremal]*
+- `2026-12-31` **[2612.50940v1](https://arxiv.org/abs/2612.50940v1)** — What Does Thermodynamic Geometry Know About the Kerr Horizon? *[extremal]*
+- `2026-12-31` **[2612.50904v1](https://arxiv.org/abs/2612.50904v1)** — Quantum codes from noncommuting product checks *[quantum]*
+- `2026-12-31` **[2612.50897v1](https://arxiv.org/abs/2612.50897v1)** — Quantum Memory for Learning to Decode a Qubit *[quantum]*
+- `2026-12-31` **[2612.50880v1](https://arxiv.org/abs/2612.50880v1)** — Asymptotic detectors in an expanding quantum fluid *[quantum]*
+- `2026-12-31` **[2612.50879v1](https://arxiv.org/abs/2612.50879v1)** — $L^q$-log-Sobolev and $L^q$-Poincaré inequalities via $β$-concentration *[sobolev, poincaré]*
+- `2026-12-31` **[2612.50877v1](https://arxiv.org/abs/2612.50877v1)** — Fast multi-qubit gates compilation via global interactions *[quantum]*
+- `2026-12-31` **[2612.50866v1](https://arxiv.org/abs/2612.50866v1)** — A minimum degree theorem for nontrivial $d$-wise $t$-intersecting families *[extremal]*
+- `2026-12-31` **[2612.50858v1](https://arxiv.org/abs/2612.50858v1)** — Quantum Machine Learning through Quantum Jumps with Provable Guarantees *[quantum]*
+- `2026-12-31` **[2612.50839v1](https://arxiv.org/abs/2612.50839v1)** — Uniform stability of self-correcting quantum memories *[quantum]*
+- `2026-12-31` **[2612.50838v1](https://arxiv.org/abs/2612.50838v1)** — Circulation of attracting and repelling limit cycles in Liouvillian eigenoperators *[quantum]*
+- `2026-12-31` **[2612.50831v1](https://arxiv.org/abs/2612.50831v1)** — Vector Flows with Arbitrary Norms *[conjecture]*
+- `2026-12-31` **[2612.50825v1](https://arxiv.org/abs/2612.50825v1)** — Long properly colored paths in connected graphs *[conjecture]*
+- `2026-12-31` **[2612.50812v1](https://arxiv.org/abs/2612.50812v1)** — Task-dependent optimality in reservoir-engineered quantum batteries *[quantum]*
+- `2026-12-31` **[2612.50811v1](https://arxiv.org/abs/2612.50811v1)** — Trapped-ion quantum simulation of the traversable wormhole protocol in a binary sparse SYK model with symmetry verification *[quantum]*
+- `2026-12-31` **[2612.50810v1](https://arxiv.org/abs/2612.50810v1)** — Evaluating the Contribution of Entangling Gates to Variational Quantum Machine Learning: Controlled Ablations and 145-Qubit Hardware Validation *[quantum]*
+- `2026-12-31` **[2612.50806v1](https://arxiv.org/abs/2612.50806v1)** — Zeros of the Deformed Exponential and Conjectures of Sokal *[conjecture]*
+- `2026-12-31` **[2612.50799v1](https://arxiv.org/abs/2612.50799v1)** — AtomLossFEED: decoding delayed erasures with an effective energy *[quantum]*
+- `2026-12-31` **[2612.50792v1](https://arxiv.org/abs/2612.50792v1)** — Exact Edges of Thermal Entanglement Invisible to Every Bipartition in Spin Clusters *[quantum]*
+- `2026-12-31` **[2612.50774v1](https://arxiv.org/abs/2612.50774v1)** — The Hardy threshold for Bernoulli phase opening *[sobolev, hardy]*
+- `2026-12-31` **[2612.50751v1](https://arxiv.org/abs/2612.50751v1)** — Logarithmic-depth quantum circuits for symmetric functions on a tree *[quantum]*
+- `2026-12-31` **[2612.50749v1](https://arxiv.org/abs/2612.50749v1)** — How to Build a Commuting Projector Model *[quantum]*
+- `2026-12-31` **[2612.50741v1](https://arxiv.org/abs/2612.50741v1)** — On the distribution of modular points on deformation spaces *[conjecture]*
