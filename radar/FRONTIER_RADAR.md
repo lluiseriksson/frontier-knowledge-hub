@@ -1,5 +1,5 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2027-01-01 10:13 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **Updated:** `2027-01-01 14:13 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
 - **New items detected this sweep:** `3`
 
 ## 1. Tracked Frontier GitHub Repositories
@@ -25,11 +25,11 @@
 - `2026-12-31T05:50` `0d41d1a8` — Add 5 new verified results (1950 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
-- `2026-12-31T16:58` `374e25f3` — feat(Wikipedia/OctalGamePeriodicity): formalize Guy's periodicity problem for finite octal games (#11110)
-- `2026-12-31T16:58` `e4c2fc89` — feat(Wikipedia/ThrackleConjecture): formalize Conway's thrackle conjecture (#11103)
-- `2026-12-31T16:58` `9d60c637` — fix(Arxiv/2602.02349): record nonunique minimizing boxes (#11012)
-- `2026-12-31T16:57` `099d2229` — feat(ErdosProblems/263): add harmonic/log perturbation variants (#10724)
-- `2026-12-31T16:57` `f2cedd8d` — fix(OEIS/157237): refute the proposed zero set with a gcd certificate (#10563)
+- `2027-01-01T12:33` `41890f07` — feat(Mathoverflow/241732): formalize the question on complete prefixes of the greedy prime-sum sequence (#1253
+- `2027-01-01T12:32` `d8dd130c` — feat(Mathoverflow/382991): Consecutive integers with both Euler totients 3-smooth (#12540)
+- `2027-01-01T12:32` `df4a6158` — feat(Mathoverflow/211283): Decreases in the decimal digit sums of successive powers (#12536)
+- `2027-01-01T12:32` `b3384508` — feat(Mathoverflow/245115): Mersenne numbers with small Carmichael function (#12538)
+- `2027-01-01T12:32` `f7d59a78` — feat(Mathoverflow/396438): formalize the recurrence question for a family of recursive sequences (#12535)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
