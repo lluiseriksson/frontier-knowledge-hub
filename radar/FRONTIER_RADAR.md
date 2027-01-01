@@ -1,6 +1,6 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2027-01-01 00:13 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `5`
+- **Updated:** `2027-01-01 02:13 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `25`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
@@ -81,28 +81,28 @@
 - `2026-11-30T16:21` `98047bee` — create_markets.py: a market without its problem doesn't stop the run
 
 ## 2. Filtered arXiv Frontier Submissions (Latest 25 Matches)
-- `2026-12-30` **[2612.49158v1](https://arxiv.org/abs/2612.49158v1)** — Azimuthal Hanbury Brown--Twiss effect *[quantum]*
-- `2026-12-30` **[2612.49154v1](https://arxiv.org/abs/2612.49154v1)** — An individual bound towards the Ramanujan conjecture *[conjecture]*
-- `2026-12-30` **[2612.49153v1](https://arxiv.org/abs/2612.49153v1)** — The maximal abelian cover of a graph has the largest spectrum and, often, no gaps *[conjecture]*
-- `2026-12-30` **[2612.49147v1](https://arxiv.org/abs/2612.49147v1)** — The Full Diagonal Clifford Hierarchy for Any Prime-Dimensional Qudit from Cyclotomic Quantum Double Codes *[quantum]*
-- `2026-12-30` **[2612.49146v1](https://arxiv.org/abs/2612.49146v1)** — Agentic exploration of topological quantum matter *[quantum]*
-- `2026-12-30` **[2612.49144v1](https://arxiv.org/abs/2612.49144v1)** — Spacetime states, temporal entanglement and the Unruh effect *[quantum]*
-- `2026-12-30` **[2612.49137v1](https://arxiv.org/abs/2612.49137v1)** — Against PVM-fundamentalism: On the philosophy of generalized measurements *[quantum]*
-- `2026-12-30` **[2612.49135v1](https://arxiv.org/abs/2612.49135v1)** — Precision test of leading stringy corrections in polarized IKKT holography: a tale of two edges *[conjecture]*
-- `2026-12-30` **[2612.49123v1](https://arxiv.org/abs/2612.49123v1)** — An Optimal Memory Lower Bound for Learning Parity with Noise *[conjecture]*
-- `2026-12-30` **[2612.49122v1](https://arxiv.org/abs/2612.49122v1)** — Accelerating Neural Quantum States learning with Hamiltonian geometry *[quantum]*
-- `2026-12-30` **[2612.49113v1](https://arxiv.org/abs/2612.49113v1)** — Cosmological constant expansion of (A)dS gravity *[poincaré]*
-- `2026-12-30` **[2612.49108v1](https://arxiv.org/abs/2612.49108v1)** — Quantum limit on fringe narrowing in interferometry with photon-number-resolving detection *[quantum]*
-- `2026-12-30` **[2612.49096v1](https://arxiv.org/abs/2612.49096v1)** — The Steep Approach to Haar: Resource flows of typical superpositions *[quantum]*
-- `2026-12-30` **[2612.49094v1](https://arxiv.org/abs/2612.49094v1)** — Convexity and Schur positivity *[conjecture]*
-- `2026-12-30` **[2612.49092v1](https://arxiv.org/abs/2612.49092v1)** — The AdS$_3$ Mixed-Flux Quantum Spectral Curve *[quantum, conjecture]*
-- `2026-12-30` **[2612.49091v1](https://arxiv.org/abs/2612.49091v1)** — Nonrenormalization from degeneracy in scalar-tensor theories---Consistency of two-scale quadratic DHOST *[quantum]*
-- `2026-12-30` **[2612.49084v1](https://arxiv.org/abs/2612.49084v1)** — Efficient design of quantum repeater protocols under realistic noise *[quantum]*
-- `2026-12-30` **[2612.49078v1](https://arxiv.org/abs/2612.49078v1)** — Optimal quantum dissipative linear ordinary differential equation solver *[quantum]*
-- `2026-12-30` **[2612.49072v1](https://arxiv.org/abs/2612.49072v1)** — Existential Modular Bootstrap *[poincaré]*
-- `2026-12-30` **[2612.49071v1](https://arxiv.org/abs/2612.49071v1)** — A Toda for massive IIA *[conjecture]*
-- `2026-12-30` **[2612.49065v1](https://arxiv.org/abs/2612.49065v1)** — Optimal sequential unitary inversion *[quantum]*
-- `2026-12-30` **[2612.49063v1](https://arxiv.org/abs/2612.49063v1)** — Kerr black-hole higher-spin Lagrangians *[yang-mills]*
-- `2026-12-30` **[2612.49061v1](https://arxiv.org/abs/2612.49061v1)** — Stability from symmetry breaking in critical spin liquids *[quantum]*
-- `2026-12-30` **[2612.49059v1](https://arxiv.org/abs/2612.49059v1)** — Lieb-Schultz-Mattis-Oshikawa-Hastings anomalies in quasicrystalline quantum magnets *[lieb, quantum]*
-- `2026-12-30` **[2612.49029v1](https://arxiv.org/abs/2612.49029v1)** — When error detection beats error mitigation in Hamiltonian simulation *[quantum]*
+- `2026-12-31` **[2612.49704v1](https://arxiv.org/abs/2612.49704v1)** — A universal extension of the normalized Jacobi triple product tails *[conjecture]*
+- `2026-12-31` **[2612.49701v1](https://arxiv.org/abs/2612.49701v1)** — A linear bound for cyclability in k-connected k-regular graphs *[conjecture]*
+- `2026-12-31` **[2612.49697v1](https://arxiv.org/abs/2612.49697v1)** — The Schwarzian limit of the hyperbolic quantum rotor *[quantum, formalization]*
+- `2026-12-31` **[2612.49696v1](https://arxiv.org/abs/2612.49696v1)** — A proof of the Burris--Schelp Conjecture *[conjecture]*
+- `2026-12-31` **[2612.49691v1](https://arxiv.org/abs/2612.49691v1)** — A symmetrized $B_2$ Bailey lemma and Rogers--Ramanujan-type identities *[conjecture]*
+- `2026-12-31` **[2612.49686v1](https://arxiv.org/abs/2612.49686v1)** — One Incorrect Guess: Hat-Guessing Games on Arbitrary Linear Orders *[conjecture]*
+- `2026-12-31` **[2612.49678v1](https://arxiv.org/abs/2612.49678v1)** — Improved bounds on selecting the $i$-th largest of $n$ elements for $n \le 32$ *[conjecture]*
+- `2026-12-31` **[2612.49666v1](https://arxiv.org/abs/2612.49666v1)** — Perfect Quantum Encrypted Cloning: Share Dimension and Clifford Realizations *[quantum]*
+- `2026-12-31` **[2612.49654v1](https://arxiv.org/abs/2612.49654v1)** — On the maximal index of $\mathcal K_{t,t}^{-}$-free unbalanced signed graphs of prescribed size *[extremal]*
+- `2026-12-31` **[2612.49649v1](https://arxiv.org/abs/2612.49649v1)** — Separability probability of two-qubit states with a fixed spectrum *[conjecture]*
+- `2026-12-31` **[2612.49608v1](https://arxiv.org/abs/2612.49608v1)** — ultrafastQ: an open-source library for strong-field and attosecond quantum optics *[quantum]*
+- `2026-12-31` **[2612.49592v1](https://arxiv.org/abs/2612.49592v1)** — Certifying a Frozen Dynamic Quantum Circuit with Deferred Corrections in Lean *[quantum]*
+- `2026-12-31` **[2612.49591v1](https://arxiv.org/abs/2612.49591v1)** — Photonic Quantum Computing: Architectures, Error Correction and Applications *[quantum]*
+- `2026-12-31` **[2612.49578v1](https://arxiv.org/abs/2612.49578v1)** — The size of matchings in 1-planar graphs with minimum degree 7 *[conjecture]*
+- `2026-12-31` **[2612.49565v1](https://arxiv.org/abs/2612.49565v1)** — Matching extendability and factor-criticality of primitive strongly regular graphs *[conjecture]*
+- `2026-12-31` **[2612.49542v1](https://arxiv.org/abs/2612.49542v1)** — Infinite WARM graphs II: Critical regime *[conjecture, polya]*
+- `2026-12-31` **[2612.49537v1](https://arxiv.org/abs/2612.49537v1)** — An explicit Fourier-odd Schwartz function on $\R^{2c}$ vanishing on the integral-spin locus *[conjecture]*
+- `2026-12-31` **[2612.49528v1](https://arxiv.org/abs/2612.49528v1)** — Multicycles in matroids, oriented matroids, and valuated matroids *[matroid]*
+- `2026-12-31` **[2612.49524v1](https://arxiv.org/abs/2612.49524v1)** — QU-MERGE: A Unitary Parallel Quantum State Preparation Algorithm *[quantum]*
+- `2026-12-31` **[2612.49523v1](https://arxiv.org/abs/2612.49523v1)** — The bipartite Ramsey number of $K_{t,t}$ is at most $2^{t-(\log_2 t)^2/1000}$ for sufficiently large $t$ *[ramsey]*
+- `2026-12-31` **[2612.49507v1](https://arxiv.org/abs/2612.49507v1)** — A convergence theorem for quantum feedback networks *[quantum]*
+- `2026-12-31` **[2612.49501v1](https://arxiv.org/abs/2612.49501v1)** — Reducing master-clock phase-noise infidelity in quantum processors with a room-temperature sapphire oscillator *[quantum]*
+- `2026-12-30` **[2612.49476v1](https://arxiv.org/abs/2612.49476v1)** — Multi-mode QED for x-ray waveguides with multiple layers of Mössbauer nuclei *[quantum]*
+- `2026-12-30` **[2612.49465v1](https://arxiv.org/abs/2612.49465v1)** — Multiplier interpolation preservers and their boundary traces *[hardy]*
+- `2026-12-30` **[2612.49452v1](https://arxiv.org/abs/2612.49452v1)** — A sharp inequality between permanents and hafnians, and graphs with a given degree sequence *[permanent, hadamard]*
