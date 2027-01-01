@@ -1,6 +1,6 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2027-01-01 16:13 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `4`
+- **Updated:** `2027-01-01 18:13 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `3`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
@@ -25,11 +25,11 @@
 - `2026-12-31T16:03` `9e38b0df` — Add 26 new verified results (1976 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
-- `2027-01-01T15:04` `b2374a4a` — feat(Mathoverflow/376015): Infinitely many teams of consecutive primes with product N^d ± 1 (#12563)
-- `2027-01-01T15:04` `8a9d92c2` — feat(Mathoverflow/334853): Every positive integer as the rank of an elliptic curve over some number field (#12
-- `2027-01-01T15:04` `04c5e43d` — feat(Mathoverflow/518284): Existence of a finite group with 2 < k_0(G) < Omega(|G|) (#12560)
-- `2027-01-01T15:04` `1e881d55` — feat(Mathoverflow/338415): Ones in the lexicographically first sequence with no arithmetic triple (#12556)
-- `2027-01-01T15:03` `7976188e` — feat(Mathoverflow/338528): Values of the lexicographically first sequence with no collinear triple (#12557)
+- `2027-01-01T17:30` `8f887c20` — feat(Paper): formalize Kourovka 20.93 on finite-group theorems for Shunkov groups (#11584)
+- `2027-01-01T17:22` `fe225782` — feat(Paper): formalize Hadwiger's covering conjecture (#11586)
+- `2027-01-01T17:22` `fce8fb65` — feat(Kourovka/20_78): add Conjecture 20.78 (#11635)
+- `2027-01-01T17:22` `ad2620f3` — feat(Mathoverflow/518352): Formalize eventual domination for sequences without three-term arithmetic progressi
+- `2027-01-01T17:18` `3fbef8af` — feat(Mathoverflow/490792): Is n^6 + 6^n composite for every odd n > 1? (#12571)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
