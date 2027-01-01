@@ -1,14 +1,14 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2027-01-01 08:13 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **Updated:** `2027-01-01 10:13 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
 - **New items detected this sweep:** `3`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
-- `2026-12-31T17:15` `7ae97081` — MAINTENANCE.md: 31 Dec maintainer decisions; 22h progress entry in the standard form
-- `2026-12-31T17:14` `1fab73e2` — Merge #1733: 22h: trefoil pearl number with Klotz's proposal and a lower bound of 14*
-- `2026-12-31T17:13` `b8edc938` — Merge #1722: Create 22h: Pearl necklace number of the trefoil knot
-- `2026-12-31T17:13` `2901188d` — Merge #1715: 22g: consolidate #1684 and #1692 and propose a 3.34* lower bound
-- `2026-12-31T17:12` `6eabcea6` — Merge #1677: 41b: sharp single-Z theorem and matching construction at each sufficiently large fixed gap (Lean,
+- `2027-01-01T09:22` `1516f0c3` — MAINTENANCE.md: the 1 January 2027 pass, and a triage defect it must not fix
+- `2027-01-01T09:02` `b655727a` — progress.md: restore date order at the head of the list
+- `2027-01-01T09:01` `8ce29ae0` — Merge #1783: 70a: asterisked upper bound < 216899/125000 = 1.735192*
+- `2027-01-01T09:01` `5205e2e7` — Merge #1782: 10a: asterisked upper bound < 177959611/100000000 = 1.77959611*
+- `2027-01-01T09:01` `6c236b75` — Merge #1781: 10b: asterisked upper bound 140489573/100000000 = 1.40489573*
 
 ### LuminaBench Solved Conjectures (`https://github.com/LuminaBench/solved-conjectures`)
 - `2026-12-25T21:30` `f19616e1` — Add verified solve midpoint-gamma-gap
