@@ -1,5 +1,5 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2026-12-31 22:13 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **Updated:** `2027-01-01 00:13 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
 - **New items detected this sweep:** `5`
 
 ## 1. Tracked Frontier GitHub Repositories
@@ -25,11 +25,11 @@
 - `2026-12-31T01:41` `ed5cf2ae` — Add 1 new verified result (1917 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
-- `2026-12-31T16:57` `4a4db6c3` — feat(OpenQuantumProblems/30): formalize asymptotic quantum Birkhoff problem (#12724)
-- `2026-12-31T16:56` `12e94b11` — feat(Arxiv/2612.40025): formalize wild-matching Ramsey growth (#12715)
-- `2026-12-31T16:56` `8ad6fd45` — feat(Arxiv/2612.29788): formalize polynomial numerators for Rajchgot series (#12713)
-- `2026-12-31T16:56` `dbc1e9c8` — feat(WrittenOnTheWallII): add 8 refuted total domination bounds for trees (#10160)
-- `2026-12-31T16:56` `7290469c` — feat(Paper): formalize Chomp and infinite 3D Chomp (#9970)
+- `2026-12-31T16:57` `e0fc400b` — [Hilbert 17] State the homogeneous quadratic sum-of-squares case (#10207)
+- `2026-12-31T16:57` `3d6c1414` — feat(WrittenOnTheWallII): refute conjecture 389a floor variant (#10203)
+- `2026-12-31T16:57` `a2635d3f` — feat(ErdosProblems/459): prove erdos_459 and upper_tight inline (#9913)
+- `2026-12-31T16:57` `c5f870e9` — feat(ErdosProblems/712): prove erdos_712.variants.limit_exists (#9818)
+- `2026-12-31T16:57` `a3620e9c` — feat(OEIS/391017): Collatz orbits with a new minimum of a product over terms $\\equiv 4... (#9752)
 
 ### Justin Sun Prize Awards (`https://github.com/TheJustinSunPrize/awards`)
 - `2026-11-25T08:37` `f6ef7124` — Move the JSP-000007 Lean formalization to the award register (#5639)
@@ -53,11 +53,11 @@
 - `2026-12-12T16:13` `6c703810` — Pin Lean 4.24.0 for the Chowla companion
 
 ### OpenAI Math (`https://github.com/openai/math`)
+- `2026-12-31T22:34` `a2bbc6fd` — Merge pull request #12 from openai/codex/update-12-31
+- `2026-12-31T22:12` `c2ab1aac` — Add December 31 mathematics manuscripts and Lean formalizations
 - `2026-12-27T07:10` `0364b3e0` — Merge pull request #11 from openai/codex/update-12-25
 - `2026-12-27T06:53` `5fb5af03` — Add December 25 mathematics manuscripts and Lean formalizations
 - `2026-12-20T01:19` `25d68c07` — Merge pull request #10 from openai/codex/update-12-19
-- `2026-12-20T01:14` `da599f2c` — Add December 19 mathematics manuscripts and Lean formalizations
-- `2026-12-15T07:46` `d8a83e95` — Merge pull request #9 from openai/codex/update-12-14
 
 ### Meta FAIR Atlas-Lean (`https://github.com/facebookresearch/atlas-lean`)
 - `2026-12-31T09:50` `97ec02d0` — Merge 1 changes onto 690e4e0a99f5
