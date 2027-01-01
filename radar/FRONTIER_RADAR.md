@@ -1,6 +1,6 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2027-01-01 20:13 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `2`
+- **Updated:** `2027-01-01 22:13 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `1`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
@@ -18,11 +18,11 @@
 - `2026-12-12T00:21` `3095af08` — Add verified solve orozco-autonomous-4a-third
 
 ### Kolin Huang Open Math Results (`https://github.com/kolinhuang0427/open-math-results`)
+- `2027-01-01T20:50` `4c560170` — Add 6 new verified results (2031 total)
 - `2027-01-01T20:00` `865545f8` — Add 5 new verified results (2025 total)
 - `2027-01-01T16:01` `942586d8` — Add 17 new verified results (2020 total)
 - `2027-01-01T05:46` `e371018e` — Add 12 new verified results (2003 total)
 - `2027-01-01T04:56` `2af986d2` — Add 8 new verified results (1991 total)
-- `2027-01-01T04:06` `fa441097` — Add 7 new verified results (1983 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
 - `2027-01-01T17:30` `8f887c20` — feat(Paper): formalize Kourovka 20.93 on finite-group theorems for Shunkov groups (#11584)
