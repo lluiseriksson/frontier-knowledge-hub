@@ -1,14 +1,14 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2027-01-02 02:13 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `3`
+- **Updated:** `2027-01-02 04:13 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `6`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
-- `2027-01-01T09:22` `1516f0c3` — MAINTENANCE.md: the 1 January 2027 pass, and a triage defect it must not fix
-- `2027-01-01T09:02` `b655727a` — progress.md: restore date order at the head of the list
-- `2027-01-01T09:01` `8ce29ae0` — Merge #1783: 70a: asterisked upper bound < 216899/125000 = 1.735192*
-- `2027-01-01T09:01` `5205e2e7` — Merge #1782: 10a: asterisked upper bound < 177959611/100000000 = 1.77959611*
-- `2027-01-01T09:01` `6c236b75` — Merge #1781: 10b: asterisked upper bound 140489573/100000000 = 1.40489573*
+- `2027-01-02T03:56` `b5becf8f` — progress.md: 23c entry for #1790; MAINTENANCE: the 23c and 89h decisions
+- `2027-01-02T03:56` `2143694f` — Merge #1771: 89h: new constant, the Ramsey multiplicity of K_11, upper bound 0.5888724929 * 2^-54* ([Bus2026-8
+- `2027-01-02T03:56` `087a5bc9` — Merge #1790: 23c: <= 2 (Fourier peeling + Gram-Wick / Palomar v1)
+- `2027-01-02T03:34` `80110112` — Merge #1810: 22c: clarify the trefoil minimality question and update the figure-eight bounds
+- `2027-01-02T03:33` `4a409a83` — triage: separate rows that parse to one value; report consolidations that carry their cluster verbatim; MAINTE
 
 ### LuminaBench Solved Conjectures (`https://github.com/LuminaBench/solved-conjectures`)
 - `2026-12-25T21:30` `f19616e1` — Add verified solve midpoint-gamma-gap
@@ -18,11 +18,11 @@
 - `2026-12-12T00:21` `3095af08` — Add verified solve orozco-autonomous-4a-third
 
 ### Kolin Huang Open Math Results (`https://github.com/kolinhuang0427/open-math-results`)
+- `2027-01-02T03:50` `52645e5a` — Add 9 new verified results (2068 total)
+- `2027-01-02T03:05` `5e3ca46c` — Add 3 new verified results (2059 total)
+- `2027-01-02T02:15` `0b866cba` — Add 9 new verified results (2056 total)
 - `2027-01-02T01:30` `a2f7b819` — Add 3 new verified results (2047 total)
 - `2027-01-02T00:45` `c6a675a0` — Add 5 new verified results (2044 total)
-- `2027-01-01T23:15` `5c1fd50c` — Add 2 new verified results (2039 total)
-- `2027-01-01T22:25` `443a9959` — Add 6 new verified results (2037 total)
-- `2027-01-01T20:50` `4c560170` — Add 6 new verified results (2031 total)
 
 ### DeepMind Formal Conjectures (`https://github.com/google-deepmind/formal-conjectures`)
 - `2027-01-01T17:30` `8f887c20` — feat(Paper): formalize Kourovka 20.93 on finite-group theorems for Shunkov groups (#11584)
