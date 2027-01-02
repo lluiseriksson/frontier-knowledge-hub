@@ -1,14 +1,14 @@
 # AIRR Sovereign Frontier Radar 24/7
-- **Updated:** `2027-01-02 06:13 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
-- **New items detected this sweep:** `2`
+- **Updated:** `2027-01-02 10:13 UTC` (auto-cron every 2h on OVH Limburgo, $0 / 0% Antigravity)
+- **New items detected this sweep:** `3`
 
 ## 1. Tracked Frontier GitHub Repositories
 ### Terence Tao Optimization Problems (`https://github.com/teorth/optimizationproblems`)
-- `2027-01-02T03:56` `b5becf8f` — progress.md: 23c entry for #1790; MAINTENANCE: the 23c and 89h decisions
-- `2027-01-02T03:56` `2143694f` — Merge #1771: 89h: new constant, the Ramsey multiplicity of K_11, upper bound 0.5888724929 * 2^-54* ([Bus2026-8
-- `2027-01-02T03:56` `087a5bc9` — Merge #1790: 23c: <= 2 (Fourier peeling + Gram-Wick / Palomar v1)
-- `2027-01-02T03:34` `80110112` — Merge #1810: 22c: clarify the trefoil minimality question and update the figure-eight bounds
-- `2027-01-02T03:33` `4a409a83` — triage: separate rows that parse to one value; report consolidations that carry their cluster verbatim; MAINTE
+- `2027-01-02T09:12` `ff2b17db` — MAINTENANCE: the 2 Jan scheduled pass, and the five escalations it leaves
+- `2027-01-02T08:56` `bd8bef5d` — Merge #1827: 89f: asterisked lower bound 62148/100000 = 0.62148* ([Guo2027-17c])
+- `2027-01-02T08:56` `c2e8f2e5` — Merge #1826: 17c: asterisked lower bound 186169/100000 = 1.86169* ([Guo2027-17c])
+- `2027-01-02T08:55` `dc3e7182` — Merge #1824: 113b: asterisked lower bound 0.300257622347* ([Anon2027b-113b])
+- `2027-01-02T08:55` `2f78d891` — Merge #1823: 89h: asterisked lower bound 392105107/10^40 = 3.92105107e-32* ([Guo2027-89h])
 
 ### LuminaBench Solved Conjectures (`https://github.com/LuminaBench/solved-conjectures`)
 - `2026-12-25T21:30` `f19616e1` — Add verified solve midpoint-gamma-gap
@@ -81,28 +81,4 @@
 - `2026-11-30T16:21` `98047bee` — create_markets.py: a market without its problem doesn't stop the run
 
 ## 2. Filtered arXiv Frontier Submissions (Latest 25 Matches)
-- `2026-12-31` **[2612.51198v1](https://arxiv.org/abs/2612.51198v1)** — Spherical reduction of five-dimensional Chern-Simons gravity with torsion: black holes, cosmology, and semiclassical backreaction *[quantum, polya]*
-- `2026-12-31` **[2612.51190v1](https://arxiv.org/abs/2612.51190v1)** — A counterexample to the Heppes-Lenz conjecture on coverings of the plane *[conjecture]*
-- `2026-12-31` **[2612.51186v1](https://arxiv.org/abs/2612.51186v1)** — On the Weak Gravity Conjecture in AdS$_5$/CFT$_4$ *[conjecture, extremal]*
-- `2026-12-31` **[2612.51183v1](https://arxiv.org/abs/2612.51183v1)** — Duality and exact reduction for twisted Burnside processes *[conjecture]*
-- `2026-12-31` **[2612.51176v1](https://arxiv.org/abs/2612.51176v1)** — de Sitter holography from a complex conjugate pair of CFTs *[quantum]*
-- `2026-12-31` **[2612.51174v1](https://arxiv.org/abs/2612.51174v1)** — Data analytics via quantum optimization algorithms *[quantum]*
-- `2026-12-31` **[2612.51165v1](https://arxiv.org/abs/2612.51165v1)** — Activation of Network Steering for Two Qubits *[quantum]*
-- `2026-12-31` **[2612.51159v1](https://arxiv.org/abs/2612.51159v1)** — Nonclassicality and noise-induced coherences in coordinate-resolved vibronic motion *[quantum]*
-- `2026-12-31` **[2612.51152v1](https://arxiv.org/abs/2612.51152v1)** — Local feasibility in Polyamorous Scheduling *[polya]*
-- `2026-12-31` **[2612.51148v1](https://arxiv.org/abs/2612.51148v1)** — Supervised extrapolation of quantum many-body eigenstates with neural networks *[quantum]*
-- `2026-12-31` **[2612.51143v1](https://arxiv.org/abs/2612.51143v1)** — A Zero-Sum Characterization of Conference Key Distillation from Stabilizer Codes *[quantum, conjecture]*
-- `2026-12-31` **[2612.51129v1](https://arxiv.org/abs/2612.51129v1)** — Optimal fermionic overlap estimation without classical shadows *[quantum]*
-- `2026-12-31` **[2612.51128v1](https://arxiv.org/abs/2612.51128v1)** — $\mathcal{R}(p,q)-$deformed coherent states and Dicke hypergeometric chain of spin $\left(\frac{1}{2}\right)$: matrix representation of the quantum optical density operator, reproducing kernel and quantum entanglement *[quantum]*
-- `2026-12-31` **[2612.51126v1](https://arxiv.org/abs/2612.51126v1)** — The Glauber dynamics mixes rapidly on $(Δ+2)$-colorings *[conjecture]*
-- `2026-12-31` **[2612.51107v1](https://arxiv.org/abs/2612.51107v1)** — Rainbow Commonness and Uncommonness of Paths *[conjecture]*
-- `2026-12-31` **[2612.51091v1](https://arxiv.org/abs/2612.51091v1)** — Weather-Dependent Wavelength-Protocol Selection for Satellite Quantum Key Distribution *[quantum]*
-- `2026-12-31` **[2612.51080v1](https://arxiv.org/abs/2612.51080v1)** — $\mathcal{R}(p,q)-$deformed Bose-Einstein and Fermi-Dirac statistics of two quantum gases of spin $\left(\frac{1}{2}\right)$ type: hypergeometric representation, probability distributions and conditional entropies *[quantum]*
-- `2026-12-31` **[2612.51078v1](https://arxiv.org/abs/2612.51078v1)** — Quantum Schur transform for the partition algebra *[quantum]*
-- `2026-12-31` **[2612.51064v1](https://arxiv.org/abs/2612.51064v1)** — Hamilton paths with prescribed ends and Hamilton cycles in bounded-composition graphs *[lean 4, conjecture]*
-- `2026-12-31` **[2612.51063v1](https://arxiv.org/abs/2612.51063v1)** — Depth-Optimal Circuits for Coined Quantum Walks on Arbitrary Graphs *[quantum]*
-- `2026-12-31` **[2612.51055v1](https://arxiv.org/abs/2612.51055v1)** — A proof of the Gaitsgory--Raskin characteristic cycle identity in geometric Langlands for central quotients of $\mathrm{SL}_n$ *[lean 4]*
-- `2026-12-31` **[2612.51051v1](https://arxiv.org/abs/2612.51051v1)** — Emergence of wave dynamics from Anosov geodesic flows *[sobolev]*
-- `2026-12-31` **[2612.51045v1](https://arxiv.org/abs/2612.51045v1)** — The Exact Detour Formula for Hidden Permutations with Two Controls *[conjecture]*
-- `2026-12-31` **[2612.51031v1](https://arxiv.org/abs/2612.51031v1)** — Lieb-Schultz-Mattis Anomalies in Aperiodic Systems: Gauging Obstructions and Renormalization *[lieb]*
-- `2026-12-31` **[2612.51024v1](https://arxiv.org/abs/2612.51024v1)** — Criticality enables optimal quantum sensing with noisy detectors *[quantum]*
+- `` **[ERR]()** — arXiv fetch error: IncompleteRead(32768 bytes read, 127050 more expected) *[]*
